@@ -129,3 +129,96 @@ wat er staat, wat het in zijn tijd betekende, en pas daarna wat je ermee kunt. V
 > bekwamer, wie heeft de betere discipline. Wie meer punten scoort, wint; wie minder scoort, zou niet moeten
 > beginnen. Dat klinkt vanzelfsprekend, maar het is een opvallende keuze in een tijd waarin oorlog vaak als
 > zaak van moed, eer en voortekenen werd gezien.
+
+## Deel III: de dertien hoofdstukken nader bekeken (modules 5–7)
+
+Een verdiepingsdeel. Modules 1–4 lopen de tekst in vogelvlucht door; deel III neemt **elk hoofdstuk in
+een eigen les** en legt per hoofdstuk de belangrijkste lessen één voor één uit. De lezer heeft modules 1–4
+gedaan: herhaal de inleiding over Sunzi, de overlevering en de nawerking niet, en schrijf geen alinea's
+die al in modules 1–4 staan (de dubbelingencontrole keurt letterlijke herhaling af). Ga dieper: meer
+verzen, de redenering tussen de verzen, de commentatoren die Giles aanhaalt (Cao Cao, Du Mu, Mei Yaochen,
+Zhang Yu, Li Quan e.a.), en waar de les ophoudt te gelden.
+
+**Opbouw per module (vervangt de lesopbouw van `toepassingen.md`):**
+
+| Les | `kind` | Inhoud |
+|---|---|---|
+| één per hoofdstuk | `theory` | zie hieronder |
+| laatste | `summary` | de kernlessen van de module in lopende tekst en als één overzichtstabel (hoofdstuk, kernles, vers, valkuil), wat je nu kunt, **Bronnen**, `{{ quiz }}` |
+
+De **eerste** hoofdstukles begint met twee of drie zinnen over wat deze module doet, gevolgd door
+`{{ goals }}` en `{{ glossary }}`; daarna direct het hoofdstuk.
+
+**Een hoofdstukles** (5.000–7.000 tekens):
+
+1. Openingspassage: een kernvers als citaat (`>`, eigen vertaling naar Giles, met hoofdstuk en vers),
+   dan een `:::question`-denkvraag.
+2. `## De opbouw van het hoofdstuk`: hoe het hoofdstuk loopt, in een korte alinea (welke versgroepen, welk
+   argument), zodat de lezer het hoofdstuk zelf kan teruglezen.
+3. Per kernles een eigen `##`-kopje dat de les als stelling formuleert (bijv. "Snelheid gaat vóór
+   perfectie"). Daarin steeds: wat er staat (citaat met vers), hoe je het leest (Chinees kernwoord waar
+   relevant, een commentator of vertaalverschil), waarom het in de Strijdende Staten klopte, en waar de les
+   ophoudt of vaak verkeerd wordt gelezen. 3–4 kernlessen per hoofdstuk.
+4. Eén `:::example` waarin een kernles stap voor stap op een situatie wordt toegepast (een historische
+   slag die al in de cursus staat, of een fictieve maar realistische situatie buiten de oorlog).
+5. Oefeningen direct na de kernles waar ze bij horen: 2–3 per les.
+
+**Omvang per module:** 25.000–38.000 tekens, 10–14 oefeningen (bij minstens de helft `feedback`),
+10 toetsvragen. Eén eigen SVG per module (`m05-*`, `m06-*`, `m07-*`). Geen nieuwe tijdlijngebeurtenissen of
+personen; gebruik bestaande id's (`sunzi`, `cao-cao`, `sun-bin`, `han-xin`, `slag-bij-guiling`,
+`slag-bij-maling`, `slag-bij-jingxing`, `strijdende-staten`). Topics: alleen de bestaande uit course.json.
+
+**Kernlessen per hoofdstuk** (richtlijn; verzen volgens Giles; controleer elk vers in de tekst):
+
+- **Module 5 — Plannen vóór de slag (hfst 1–4).**
+  1 *Ji*: de berekening vóór de slag als morele en praktische plicht (v. 1–2, 26); de vijf factoren als
+  checklist, met *dao* als eerste (v. 3–13); de adviseur die luistert blijft, wie niet luistert gaat (v. 15);
+  misleiding als methode, niet als karaktertrek (v. 18–25).
+  2 *Zuozhan*: oorlog als begrotingsvraag (v. 1–4); snelheid vóór perfectie en het gevaar van de lange
+  oorlog (v. 5–7); de logistiek van foerageren, één karrenvracht van de vijand telt voor twintig (v. 9–15);
+  buit, beloning en de goede behandeling van gevangenen (v. 16–18); de generaal als hoeder van het lot van
+  het volk (v. 19–20).
+  3 *Mougong*: het geheel intact laten (v. 1–2); de rangorde en waarom belegeren het slechtst is (v. 3–5);
+  verhoudingen van krachten: omsingelen, aanvallen, verdelen, ontwijken (v. 8–10); de heerser die het leger
+  hindert (v. 11–16); de vijf voorwaarden en "ken de vijand en ken jezelf" (v. 17–18).
+  4 *Xing*: eerst onverslaanbaar worden, de kans tot winnen geeft de vijand (v. 1–4); verdedigen bij tekort,
+  aanvallen bij overvloed (v. 5–7); de overwinning die niemand opmerkt (v. 8–14); eerst winnen, dan de slag
+  zoeken (v. 15); meten, schatten, berekenen, afwegen, winnen, en het beeld van de weegschaal en het
+  opgehoopte water (v. 17–20).
+  SVG: `m05-van-meten-tot-winnen.svg`, de keten van hoofdstuk 4, v. 17–18 (grond → meten → schatten →
+  berekenen → afwegen → overwinning).
+- **Module 6 — Kracht, vorm en beweging (hfst 5–9).**
+  5 *Shi*: organisatie als voorwaarde (v. 1–2); *zheng* en *qi* als paar dat in elkaar overgaat (v. 3–11);
+  *shi* en *jie*: opgebouwde kracht en het moment (v. 12–15); orde onder schijnbare wanorde en de vijand
+  lokken (v. 16–20); kracht zoeken in de situatie, niet in de individuen (v. 21–23).
+  6 *Xushi*: als eerste ter plaatse zijn en de ander laten komen (v. 1–4); waar de vijand niet verdedigt
+  (v. 5–8); concentratie tegen verdeling, wie overal verdedigt is overal zwak (v. 13–18); de vijand peilen
+  (v. 23–24); geen vaste vorm, water, en nooit dezelfde tactiek herhalen (v. 25–34).
+  7 *Junzheng*: de omweg als rechte weg (v. 3–4); de risico's van de wedloop (v. 5–11); voorwaarden voor
+  beweging: bondgenoten, terrein, gidsen (v. 12–14); wind, woud, vuur, berg (v. 17–19); signalen en de moraal
+  van de vijand (v. 23–31); de vuistregels aan het slot, waaronder een omsingeld leger een uitweg laten
+  (v. 32–36).
+  8 *Jiubian*: wegen die je niet neemt en bevelen die je niet opvolgt (v. 3); voordeel en nadeel samen
+  wegen (v. 7–9); vertrouwen op eigen paraatheid, niet op de afwezigheid van de vijand (v. 11); de vijf
+  gevaarlijke eigenschappen van een generaal (v. 12–14).
+  9 *Xingjun*: kamp en positie: hoog, zonnig, met water en terrein (v. 1–17); tekenen lezen, van stof en
+  vogels tot de woorden van gezanten (v. 18–39); niet op aantallen vertrouwen (v. 40–41); eerst binding,
+  dan discipline (v. 42–45).
+  SVG: `m06-concentratie-en-verdeling.svg`, hoofdstuk 6, v. 13–18 (één samengebalde macht tegenover een
+  over tien punten verdeelde verdediger).
+- **Module 7 — Situaties, vuur en spionnen (hfst 10–13).**
+  10 *Dixing*: de zes terreinvormen en wat elk vraagt (v. 1–13); de zes rampen als fouten van de generaal
+  (v. 14–20); terrein helpt, maar de generaal beslist, ook tegen het bevel van de heerser in (v. 21–24);
+  soldaten als kinderen, maar niet verwend (v. 25–26); ken jezelf, de vijand, hemel en aarde (v. 27–31).
+  11 *Jiudi*: de negen situaties en wat elk vraagt (v. 1–14); eerst nemen wat de vijand liefheeft, en
+  snelheid (v. 17–19); diep doordringen en de psychologie van het leger zonder uitweg (v. 20–28, 38–40);
+  de *shuairan*-slang en eendracht (v. 29–31); eerst als een maagd, dan als een haas (v. 68).
+  12 *Huogong*: de vijf aanvallen met vuur en hun voorwaarden (v. 1–13); water snijdt af, vuur vernietigt
+  (v. 14); winst consolideren (v. 15–16); niet uit woede: een boos mens wordt weer blij, een vernietigde
+  staat komt niet terug (v. 17–22).
+  13 *Yongjian*: wie niet betaalt voor inlichtingen, is onmenselijk tegenover zijn volk (v. 1–3);
+  voorkennis komt van mensen, niet van geesten, ervaring of berekening (v. 4–6); de vijf soorten spionnen
+  en de omgezette spion als spil (v. 7–14, 21–26); de verhouding met spionnen: vertrouwen, beloning,
+  geheimhouding, scherpzinnigheid (v. 14–20); spionnen als fundament (v. 27).
+  SVG: `m07-zes-terreinvormen.svg`, de zes terreinvormen van hoofdstuk 10 als zes kleine schematische
+  doorsneden of plattegronden met naam.
