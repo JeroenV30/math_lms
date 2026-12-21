@@ -29,6 +29,8 @@ Je kunt de zes terreinvormen en de zes rampen van hoofdstuk 10 benoemen en met h
 
 ## Bronnen
 
+- [De klassieke Chinese tekst op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261), de editie die voor de uitklapbare passages is gebruikt.
+- [Mark Leenhouts, De kunst van het oorlogvoeren](https://www.bibliotheek.nl/catalogus/titel.ISBN-9789025319090.html/de-kunst-van-het-oorlogvoeren/), een Nederlandse vertaling rechtstreeks uit het Chinees, voor wie het boek in zijn geheel in het Nederlands wil lezen.
 - Lionel Giles, *Sun Tzu on the Art of War* (Londen, 1910): Project Gutenberg, https://www.gutenberg.org/ebooks/132, en Wikisource, https://en.wikisource.org/wiki/The_Art_of_War_(Giles).
 - Chinese tekst en vertalingen naast elkaar: Chinese Text Project, https://ctext.org/art-of-war.
 - Vergelijkende vertalingen: Samuel B. Griffith (1963), Roger T. Ames (1993) en Ralph D. Sawyer, *The Seven Military Classics of Ancient China* (1993).

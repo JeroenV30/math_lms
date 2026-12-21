@@ -4,6 +4,28 @@
 Een leger kan op twee manieren duur zijn: door wat het kost per dag, en door hoeveel dagen het blijft. Welke van de twee denk je dat een staat in de Strijdende Staten het zwaarst viel? En wat zegt het over Sunzi dat hij in een handboek voor generaals zoveel aandacht besteedt aan de schatkist?
 :::
 
+![Rond aardewerken model van een graanschuur op kleine poten, met een breed dak.](/images/art-of-war/m05-han-graanschuur.jpg "Model van een graanschuur, Oostelijke Han-dynastie. The Metropolitan Museum of Art, publiek domein.")
+
+Eeuwen na de Strijdende Staten kregen sommige graven modellen van gebouwen mee. Deze graanschuur helpt je de voorraden uit de kostenrekening voor te stellen. Graan moest eerst worden opgeslagen, voordat het over grote afstanden kon worden vervoerd. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/52010)
+
+## Hoofdstuk in het kort
+
+Een veldtocht begint in dit hoofdstuk als een rekening met dagelijkse uitgaven en eindigt als een last voor de bevolking. Onderweg komen de hoge kosten van vervoer, het verlies aan koopkracht en de uitputting van de krijgsmacht aan bod. Sunzi plaatst die lasten naast de schijnbare voordelen van een overwinning en geeft snelheid een plaats in die afweging.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E4%BD%9C%E6%88%B0%E7%AC%AC%E4%BA%8C). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">作戰第二</span>)</summary>
+<p lang="lzh">孫子曰：凡用兵之法，馳車千駟，革車千乘，帶甲十萬，千里饋糧，則內外之費，賓客之用，膠漆之材，車甲之奉，日費千金，然後十萬之師舉矣。其用戰也，貴勝，久則鈍兵挫銳，攻城則力屈，久暴師則國用不足。夫鈍兵挫銳，屈力殫貨，則諸侯乘其弊而起，雖有智者，不能善其後矣。故兵聞拙速，未睹巧之久也。夫兵久而國利者，未之有也。故不盡知用兵之害者，則不能盡知用兵之利也。</p>
+<p lang="lzh">善用兵者，役不再籍，糧不三載；取用於國，因糧於敵，故軍食可足也。</p>
+<p lang="lzh">國之貧於師者遠輸，遠輸則百姓貧；近師者貴賣，貴賣則百姓財竭，財竭則急於丘役。力屈財殫，中原內虛於家。百姓之費，十去其七；公家之費，破車罷馬，甲胄矢弩，戟楯蔽櫓，丘牛大車，十去其六。</p>
+<p lang="lzh">故智將務食於敵，食敵一鍾，當吾二十鍾；萁稈一石，當吾二十石。</p>
+<p lang="lzh">故殺敵者，怒也；取敵之利者，貨也。故車戰，得車十乘以上，賞其先得者，而更其旌旗。車雜而乘之，卒善而養之，是謂勝敵而益強。</p>
+<p lang="lzh">故兵貴勝，不貴久。故知兵之將，民之司命，國家安危之主也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 2, *Zuozhan* ("Oorlog voeren", Giles: "Waging War"), heeft twintig verzen. Vers 1 geeft de begroting van een leger. De verzen 2 tot en met 7 laten zien wat een lange veldtocht met een staat doet en trekken daaruit de conclusie dat snelheid vóór alles gaat. De verzen 8 tot en met 15 gaan over de voorraad en over foerageren bij de vijand. De verzen 16 tot en met 18 behandelen de buit, de beloning van de soldaten en de behandeling van gevangenen. De verzen 19 en 20 sluiten af met de eindconclusie en met de verantwoordelijkheid van de generaal.

@@ -10,13 +10,19 @@ Je kent *The Art of War* misschien van citaten op posters, in managementboeken o
 
 Schrijf je antwoord voor jezelf op. Aan het eind van de module kun je het vergelijken met wat de tekst en de overlevering laten zien.
 
+![Openliggend bamboeboek met Chinese karakters en koorden tussen de latjes.](/images/art-of-war/m01-bamboeboek-ucr.jpg "Bamboe-exemplaar van de Bingfa uit de collectie van UC Riverside. Foto: vlasta2, CC BY 2.0, verkleind.")
+
+Dit exemplaar laat zien hoe koorden afzonderlijke latjes tot een boek verbinden. Het komt uit de collectie van UC Riverside. De hierboven beschreven vondst van Yinqueshan komt uit een andere tijd. [Foto op Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Bamboo_book_-_binding_-_UCR.jpg) · [Licentie CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+
 ## Waarom een boek lezen en geen samenvatting
 
 Wie vooral bewerkingen voor managers en onderhandelaars leest, houdt losse spreuken over. Wie de tekst zelf leest, ziet een betoog van ongeveer zesduizend Chinese karakters: het begint met een rekensom, gaat via de kosten van een veldtocht naar de vraag hoe je een oorlog het best wint en eindigt bij spionnage. Veel beroemde zinnen betekenen iets anders, of iets bescheidener, als je ziet waar ze staan.
 
 Deze cursus leest het boek hoofdstuk voor hoofdstuk, eerst wat er staat, dan wat het in zijn tijd betekende, en pas daarna wat je ermee kunt. Citaten staan in een eigen Nederlandse vertaling op basis van Lionel Giles (1910, publiek domein), met hoofdstuk en vers. In deze eerste module staat de tekst zelf centraal, plus het eerste hoofdstuk, *Ji*: inschattingen. Je leert in welke wereld het boek ontstond (de Strijdende Staten), wat we weten en niet weten over de auteur, hoe de tekst ons heeft bereikt (van bamboe naar commentaren, drukken en vertalingen) en hoe Sunzi in dertien korte alinea's uitlegt waarom een oorlog begint met rekenen in een tempel.
 
-![De dertien hoofdstukken, verdeeld over de vier modules van deze cursus](/images/art-of-war/m01-dertien-hoofdstukken.svg "De dertien hoofdstukken van Sunzi en hun plaats in deze cursus. Eigen schema.")
+![De dertien hoofdstukken, verdeeld over de eerste vier modules van de cursus.](/images/art-of-war/m01-dertien-hoofdstukken.svg "De hoofdstukken in de eerste vier modules. Eigen schema.")
+
+In deel III heeft ieder hoofdstuk een eigen les met een korte Nederlandse samenvatting, een uitklapbare Chinese tekst, uitleg bij de passages en een kunstwerk of voorwerp dat bij het onderwerp past. Je kunt direct beginnen bij [hoofdstuk 1, Inschattingen](/kennis/art-of-war/cursus/plannen-voor-de-slag/les/hoofdstuk-1-inschattingen).
 
 ## De kernvraag
 

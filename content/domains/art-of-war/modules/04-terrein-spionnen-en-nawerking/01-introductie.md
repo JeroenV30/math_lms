@@ -2,6 +2,8 @@
 
 ## Een boek uit Peking in Parijs
 
+![Titelpagina van Art militaire des Chinois, met onderaan de naam van drukker Didot en het jaartal 1772.](/images/art-of-war/m04-amiot-titelpagina.jpg "Art militaire des Chinois, vertaald door Jean-Joseph-Marie Amiot, Parijs, 1772. Bibliothèque nationale de France, publiek domein.")
+
 In 1772 verscheen in Parijs bij de drukker Didot l'aîné het zevende deel van een reeks *Mémoires concernant l'histoire, les sciences, les arts, les moeurs, les usages, &c. des Chinois*. Het was een bundel van de jezuïet Jean-Joseph-Marie Amiot, die sinds 1751 in Peking woonde. Op de titelpagina staat *Art militaire des Chinois*, en daaronder dat het gaat om een verzameling oude verhandelingen over oorlogvoering, geschreven vóór onze jaartelling door verschillende Chinese generaals. Het eerste van die geschriften is de *Bingfa* van Sunzi (Sun Tzu), hier voor het eerst in een Europese taal. Een digitale kopie van het boek staat bij de Bibliothèque nationale de France (Gallica); de oorspronkelijke drukken zijn te vinden in grote Europese bibliotheken.
 
 Amiot werkte met Chinese edities en commentaren; na Sunzi volgen in de bundel andere militaire klassiekers. Het boek was bedoeld voor een Frans publiek dat in China vooral filosofie, porselein en keizerlijke ceremonieën zocht. Dat er ook een Chinese krijgskunde bestond, was nieuw. 

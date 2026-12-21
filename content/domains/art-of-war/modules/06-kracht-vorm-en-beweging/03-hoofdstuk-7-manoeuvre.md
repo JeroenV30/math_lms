@@ -8,6 +8,28 @@ Hoofdstuk 7, *Junzheng* (Manoeuvre), gaat over de beweging van het leger over de
 Hoe kan een omweg sneller zijn dan een rechte lijn? Bedenk twee situaties, in oorlog of daarbuiten, waarin de kortste route niet de snelste is. Wat moet je dan over de ander weten of hem kunnen laten geloven?
 :::
 
+![Geschilderd berglandschap met smalle paden, bruggen en kleine reizigers tussen steile rotsen.](/images/art-of-war/m06-weg-naar-shu.jpg "De weg naar Shu, 1743. Yuan Yao. Cleveland Museum of Art, CC0.")
+
+De reizigers bij Yuan Yao volgen paden die om steile rotspartijen heen lopen en kloven via bruggen oversteken. Zoek op de rol een plek waar de kortste lijn op papier geen begaanbare weg zou zijn. De Qing-schildering helpt je Sunzi’s onderscheid tussen afstand en bereikbaarheid te zien. [Bekijk de collectiebron](https://www.clevelandart.org/art/2019.167)
+
+## Hoofdstuk in het kort
+
+Wie als eerste een gunstige positie wil bereiken, kan zijn eigen leger met een zware mars uitputten. Vanuit die spanning bespreekt Sunzi het verschil tussen vooruitgang op papier en aankomen als een georganiseerde eenheid. Het hoofdstuk verbindt terrein en plaatselijke kennis met signalen die een groep bij elkaar houden. Bij het beoordelen van een beweging tellen volgens hem ook het ritme en de gemoedstoestand van mensen.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E8%BB%8D%E7%88%AD%E7%AC%AC%E4%B8%83). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">軍爭第七</span>)</summary>
+<p lang="lzh">孫子曰：凡用兵之法，將受命於君，合軍聚衆，交和而舍，莫難於軍爭。軍爭之難者，以迂為直，以患為利。故迂其途，而誘之以利，後人發，先人至，此知迂直之計者也。</p>
+<p lang="lzh">故軍爭為利，軍爭為危。舉軍而爭利，則不及；委軍而爭利，則輜重捐。是故卷甲而趨，日夜不處，倍道兼行，百里而爭利，則擒三軍將，勁者先，疲者後，其法十一而至；五十里而爭利，則蹶上軍將，其法半至；三十里而爭利，則三分之二至。是故軍無輜重則亡，無糧食則亡，無委積則亡。故不知諸侯之謀者，不能豫交；不知山林、險阻、沮澤之形者，不能行軍；不用鄉導者，不能得地利。</p>
+<p lang="lzh">故兵以詐立，以利動，以分合為變者也。故其疾如風，其徐如林，侵掠如火，不動如山，難知如陰，動如雷震。掠鄉分衆，廓地分利，懸權而動。先知迂直之計者勝，此軍爭之法也。</p>
+<p lang="lzh">《軍政》曰：「言不相聞，故為金鼓；視不相見，故為旌旗。」夫金鼓旌旗者，所以一民之耳目也。民既專一，則勇者不得獨進，怯者不得獨退，此用衆之法也。故夜戰多金鼓，晝戰多旌旗，所以變人之耳目也。</p>
+<p lang="lzh">三軍可奪氣，將軍可奪心。是故朝氣銳，晝氣惰，暮氣歸。故善用兵者，避其銳氣，擊其惰歸，此治氣者也；以治待亂，以靜待嘩，此治心者也；以近待遠，以佚待勞，以飽待饑，此治力者也；無邀正正之旗，無擊堂堂之陣，此治變者也。</p>
+<p lang="lzh">故用兵之法，高陵勿向，背丘勿逆，佯北勿從，銳卒勿攻，餌兵勿食，歸師勿遏，圍師必闕，窮寇勿迫，此用兵之法也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Vers 1 tot en met 22 zijn Sunzi's eigen betoog: de omweg (3-4), de kosten van haast (5-11), de voorwaarden voor beweging (12-14) en beelden en regels (15-22). Vers 23 tot en met 37 vormen een aanhangsel dat begint met "Het Boek van het legerbestuur zegt": volgens Giles een uittreksel uit een eerder, verloren boek over oorlog. Over signalen, moraal en vuistregels spreekt dus een oudere bron, niet Sunzi zelf.

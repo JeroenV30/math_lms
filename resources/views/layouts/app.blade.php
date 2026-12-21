@@ -74,9 +74,9 @@
             @if ($currentDomain)
                 {{-- Het actieve domein, met hetzelfde monogram als in de domeinbalk. --}}
                 <span class="h-6 w-px shrink-0 bg-line" aria-hidden="true"></span>
-                <a href="{{ route('domains.show', $currentDomain['id']) }}" class="flex shrink-0 items-center gap-2 rounded-md py-1 pr-2 pl-1 hover:bg-mist">
+                <a href="{{ route('domains.show', $currentDomain['id']) }}" class="flex min-w-0 items-center gap-2 rounded-md py-1 pr-2 pl-1 hover:bg-mist">
                     <x-domain-monogram :domain="$currentDomain" size="sm" />
-                    <span class="text-sm font-semibold text-ink">{{ $currentDomain['name'] }}</span>
+                    <span class="truncate text-sm font-semibold text-ink">{{ $currentDomain['name'] }}</span>
                 </a>
             @endif
 

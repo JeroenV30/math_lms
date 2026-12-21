@@ -16,6 +16,28 @@ Hoofdstuk 5, *Shi* (Momentum), begint niet met een beeld maar met een kwestie va
 Een leger van honderdduizend man kan niet door één bevelhebber worden toegesproken. Wat moet er geregeld zijn voordat zo'n leger zich als één lichaam gedraagt? Bedenk drie dingen voordat je verder leest, en denk daarbij aan wat een grote organisatie van nu nodig heeft.
 :::
 
+![Bronzen klok met een breed, laag kloklichaam en een korte steel.](/images/art-of-war/m06-zheng-klok.jpg "Bronzen signaalklok (zheng), vijfde–derde eeuw v.Chr.. The Metropolitan Museum of Art, publiek domein.")
+
+Een klok van dit type kon een signaal laten horen aan mensen die een gesproken bevel niet tegelijk zouden verstaan. Het voorwerp helpt bij de openingsverzen, waar Sunzi begint met de organisatie en de signalen waarmee een grote groep samen kan handelen. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/61289)
+
+## Hoofdstuk in het kort
+
+Het hoofdstuk begint met indeling en signalen. Die maken samenhang op grotere schaal mogelijk. Daarna volgen het reguliere en het onverwachte als een paar dat steeds van rol kan wisselen. De gespannen kruisboog maakt onderscheid tussen opgebouwde kracht en het ogenblik waarop die vrijkomt. De slotvergelijking met rollende stenen legt het gewicht bij de situatie die de bevelhebber heeft geschapen.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E5%85%B5%E5%8B%A2%E7%AC%AC%E4%BA%94). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">兵勢第五</span>)</summary>
+<p lang="lzh">孫子曰：凡治衆如治寡，分數是也；鬥衆如鬥寡，形名是也；三軍之衆，可使必受敵而無敗者，奇正是也；兵之所加，如以碫投卵者，虛實是也。</p>
+<p lang="lzh">凡戰者，以正合，以奇勝。故善出奇者，無窮如天地，不竭如江海。終而復始，日月是也。死而復生，四時是也。聲不過五，五聲之變，不可勝聽也；色不過五，五色之變，不可勝觀也；味不過五，五味之變，不可勝嘗也；戰勢不過奇正，奇正之變，不可勝窮也。奇正相生，如循環之無端，孰能窮之哉？</p>
+<p lang="lzh">激水之疾，至於漂石者，勢也；鷙鳥之疾，至於毀折者，節也。故善戰者，其勢險，其節短。勢如彍弩，節如發機。</p>
+<p lang="lzh">紛紛紜紜，鬥亂而不可亂也；渾渾沌沌，形圓而不可敗也。亂生於治，怯生於勇，弱生於強。治亂，數也；勇怯，勢也；強弱，形也。</p>
+<p lang="lzh">故善動敵者，形之，敵必從之；予之，敵必取之。以利動之，以卒待之。</p>
+<p lang="lzh">故善戰者，求之於勢，不責於人，故能擇人而任勢。任勢者，其戰人也，如轉木石。木石之性，安則靜，危則動，方則止，圓則行。故善戰人之勢，如轉圓石於千仞之山者，勢也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Vers 1 tot en met 11 behandelen de indeling en het paar *zheng* en *qi*. Vers 12 tot en met 20 gaan over *shi* zelf (bergbeek, valk, kruisboog) en over schijnbare wanorde en zwakte. Vers 21 tot en met 23 trekken de conclusie: zoek de kracht in de situatie, niet in de soldaten.

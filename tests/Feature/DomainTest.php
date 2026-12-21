@@ -351,7 +351,7 @@ class DomainTest extends TestCase
     {
         $domains = app(DomainService::class)->all();
 
-        $this->assertCount(19, $domains);
+        $this->assertCount(20, $domains);
         $this->assertSame('wiskunde', $domains->first()['id']);
 
         foreach ($domains as $domain) {

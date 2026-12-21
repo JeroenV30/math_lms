@@ -8,6 +8,8 @@ Drie veranderingen maken begrijpelijk waarom een boek als dit toen kon ontstaan.
 
 In zo'n wereld wordt oorlog een kwestie van organisatie, bevoorrading en berekening. Dat verklaart de figuur van de strateeg: een adviseur die van hof naar hof trekt. Sunzi en Sun Bin horen in die traditie. In 221 voor Christus maakte Qin onder de latere eerste keizer een eind aan de strijd door de laatste rivaal, Qi, te onderwerpen.
 
+![Plat bronzen wijnvat met koperinleg uit de periode van de Strijdende Staten.](/images/art-of-war/m01-bronzen-wijnvat.jpg "Wijnvat (bianhu) uit China, vierde–derde eeuw v.Chr., maker onbekend. The Metropolitan Museum of Art, publiek domein.")
+
 {{ exercises: 01-001 }}
 
 ## Wie was Sunzi?

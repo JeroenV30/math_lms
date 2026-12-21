@@ -8,6 +8,28 @@ Hoofdstuk 9, *Xingjun* (Op mars), is met 45 verzen het langste hoofdstuk van dez
 Van een concurrent of onderhandelingspartner zie je alleen wat hij doet, niet wat hij denkt. Welke twee of drie gedragingen zou je als betrouwbaar teken lezen, en welke zou iemand kunnen fabriceren die weet dat jij erop let?
 :::
 
+![Aardewerken paard met een zadel en een gevlekte vacht in wit en warme bruintinten.](/images/art-of-war/m06-tang-paard.jpg "Geglazuurd paard, late zevende of vroege achtste eeuw. The Metropolitan Museum of Art, publiek domein.")
+
+Het Tang-paard brengt de schaal van het landschap terug naar die van een reizend lichaam. Het zadel is zichtbaar. In dit hoofdstuk vraagt Sunzi wat mensen en dieren onderweg nodig hebben en hoe de omgeving hun beweging beïnvloedt. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/42189)
+
+## Hoofdstuk in het kort
+
+Dit hoofdstuk beweegt van de keuze van een plaats naar het lezen van wat er rondom een leger gebeurt. Stof, geluiden en het gedrag van gezanten dienen als aanwijzingen die interpretatie vragen. Aan het einde verschuift het perspectief naar de eigen groep. Sunzi verbindt de werking van regels met de vraag of mensen al aan hun leiding gehecht zijn.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E8%A1%8C%E8%BB%8D%E7%AC%AC%E4%B9%9D). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">行軍第九</span>)</summary>
+<p lang="lzh">孫子曰：凡處軍相敵，絕山依谷，視生處高，戰隆無登，此處山之軍也。絕水必遠水，客絕水而來，勿迎之于水內，令半濟而擊之，利；欲戰者，無附于水而迎客，視生處高，無迎水流，此處水上之軍也。絕斥澤，惟亟去無留，若交軍於斥澤之中，必依水草，而背衆樹，此處斥澤之軍也。平陸處易，而右背高，前死後生，此處平陸之軍也。凡此四軍之利，黃帝之所以勝四帝也。</p>
+<p lang="lzh">凡軍好高而惡下，貴陽而賤陰，養生而處實，軍無百疾，是謂必勝。丘陵堤防，必處其陽，而右背之，此兵之利，地之助也。上雨，水沫至，欲涉者，待其定也。</p>
+<p lang="lzh">凡地有絕澗，遇天井、天牢、天羅、天陷、天隙，必亟去之，勿近也。吾遠之，敵近之；吾迎之，敵背之。軍旁有險阻、潢井、葭葦、林木、蘙薈者，必謹覆索之，此伏奸之所處也。</p>
+<p lang="lzh">敵近而靜者，恃其險也；遠而挑戰者，欲人之進也；其所居易者，利也；衆樹動者，來也；衆草多障者，疑也；鳥起者，伏也；獸駭者，覆也；塵高而銳者，車來也；卑而廣者，徒來也；散而條達者，樵采也；少而往來者，營軍也；辭卑而益備者，進也；辭強而進驅者，退也；輕車先出，居其側者，陣也；無約而請和者，謀也；奔走而陳兵者，期也；半進半退者，誘也；杖而立者，饑也；汲而先飲者，渴也；見利而不進者，勞也；鳥集者，虛也；夜呼者，恐也；軍擾者，將不重也；旌旗動者，亂也；吏怒者，倦也；粟馬肉食，軍無懸缻，而不返其舍者，窮寇也；諄諄翕翕，徐與人言者，失衆也；數賞者，窘也；數罰者，困也；先暴而後畏其衆者，不精之至也；來委謝者，欲休息也。兵怒而相迎，久而不合，又不相去，必謹察之。</p>
+<p lang="lzh">故兵非貴益多也，惟無武進，足以併力、料敵、取人而已。夫惟無慮而易敵者，必擒於人。</p>
+<p lang="lzh">卒未親附而罰之，則不服，不服則難用也。卒已親附而罰不行，則不可用也。故令之以文，齊之以武，是謂必取。令素行以教其民，則民服；令素不行以教其民，則民不服。令素行者，與衆相得也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Vers 1 tot en met 17 gaan over kamp en positie, vers 18 tot en met 39 geven een lange reeks tekens waaruit je de vijand afleest, vers 40 en 41 gaan over aantallen, en vers 42 tot en met 45 over de verhouding tussen bevelhebber en soldaten: eerst binding, dan discipline.

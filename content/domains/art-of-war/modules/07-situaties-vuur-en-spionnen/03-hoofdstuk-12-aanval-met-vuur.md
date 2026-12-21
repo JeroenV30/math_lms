@@ -6,6 +6,23 @@
 Een brand is het meest dramatische wapen dat een leger in de oudheid kon inzetten, en het minst te beheersen. Welke voorwaarden moeten kloppen voordat je zoiets durft te ontsteken, en wat moet je vooraf weten over wat het vuur ná de brand doet?
 :::
 
+![Bronzen lamp met een ondiepe ronde schaal op een slanke voet.](/images/art-of-war/m07-han-lamp.jpg "Bronzen lamp uit de Han-dynastie. The Metropolitan Museum of Art, publiek domein.")
+
+De lamp toont een alledaagse verschijningsvorm van vuur in het oude China. Bij Sunzi staat de beheersing van de gevolgen centraal. Lees bij dit beeld de slotalinea over beslissen in woede en over gevolgen die je achteraf niet meer ongedaan kunt maken. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/61050)
+
+## Hoofdstuk in het kort
+
+Vuur verschijnt in dit hoofdstuk als een middel waarvan de gevolgen zwaar kunnen zijn en waarvan het verloop van omstandigheden afhangt. Het zwaartepunt van het slot ligt bij de beslissing van de heerser en de bevelhebber. Gemoedstoestanden kunnen omslaan, maar een vernietigde staat en gestorven mensen keren niet terug. De laatste alinea maakt van dat verschil een argument voor terughoudendheid.
+
+## De brontekst
+
+Het bronfragment hieronder bevat de slotalinea over besluitvorming en de gevolgen van vernietiging. Het volgt de Chinese editie van de *Bingfa* op Wikisource. De versnummers bij de Nederlandse citaten in deze les komen uit Lionel Giles' uitgave uit 1910.
+
+<details class="callout">
+<summary>Toon de slotalinea in klassiek Chinees (<span lang="lzh">火攻第十二</span>)</summary>
+<p lang="lzh">夫戰勝攻取，而不修其功者凶，命曰「費留」。故曰：明主慮之，良將修之，非利不動，非得不用，非危不戰。主不可以怒而興師，將不可以慍而致戰。合於利而動，不合於利而止。怒可以復喜，慍可以復悅，亡國不可以復存，死者不可以復生。故明主慎之，良將警之，此安國全軍之道也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 12 (*Huogong*, Aanval met vuur) is een kort hoofdstuk van tweeëntwintig verzen. Het hoofdstuk heeft een opmerkelijke vorm, want het begint technisch en eindigt moreel. Vers 1–4 noemt vijf doelen voor een vuuraanval en de voorwaarden van middelen, seizoen en dag. Vers 5–12 beschrijft vijf ontwikkelingen waarop je moet kunnen antwoorden. Vers 13–14 vergelijkt vuur met water. Vers 15–16 gaat in een lastig te lezen passage over wat je met een behaalde overwinning doet, en vers 17–22 sluit af met de waarschuwing dat niemand uit woede moet beginnen. Het vuur vormt dus eigenlijk de aanleiding voor een betoog over zelfbeheersing: hoe sterker het middel, hoe strenger de voorwaarden om het te gebruiken.

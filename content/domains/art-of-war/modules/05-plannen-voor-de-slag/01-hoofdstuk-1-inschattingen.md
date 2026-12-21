@@ -10,6 +10,26 @@ Modules 1 tot en met 4 liepen de tekst van Sunzi (Sun Tzu) in vogelvlucht door. 
 Waarom zou een tekst over oorlog beginnen met een plicht om iets te onderzoeken, in plaats van met een raad om te vechten? Wat verandert er aan een besluit als je het ziet als iets wat je moet kunnen verantwoorden tegenover mensen die er hun leven bij kunnen verliezen? Schrijf in twee zinnen op wat jij verwacht, en vergelijk dat met wat je hieronder leest.
 :::
 
+![Bronzen schaal op een voet, met een deksel en twee ringvormige handvatten.](/images/art-of-war/m05-rituele-graanschaal.jpg "Rituele graanschaal (dou), vijfde eeuw v.Chr.. The Metropolitan Museum of Art, publiek domein.")
+
+Dit bronzen graanvat stamt uit de periode van de Strijdende Staten. Het geeft je een beeld van het rituele vaatwerk uit de wereld waarin Sunzi de afweging vooraf in een voorouderlijke tempel plaatst. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/49495)
+
+## Hoofdstuk in het kort
+
+Sunzi behandelt de beslissing om oorlog te voeren als een zaak van leven en dood voor de staat. Hij laat de bevelhebbers vijf factoren wegen en stelt zeven vragen om beide partijen te vergelijken. De berekening in de voorouderlijke tempel geeft richting, terwijl de bevelhebber ruimte houdt om zijn oordeel aan te passen. De passage over misleiding staat tussen de afweging vooraf en het slot over de gevolgen van gebrekkige voorbereiding.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E5%A7%8B%E8%A8%88%E7%AC%AC%E4%B8%80). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">始計第一</span>)</summary>
+<p lang="lzh">孫子曰：兵者，國之大事，死生之地，存亡之道，不可不察也。故經之以五事，校之以計，而索其情：一曰道，二曰天，三曰地，四曰將，五曰法。</p>
+<p lang="lzh">道者，令民與上同意，可與之死，可與之生，而不畏危也。天者，陰陽、寒暑、時制也。地者，高下、遠近、險易、廣狹、死生也。將者，智、信、仁、勇、嚴也。法者，曲制、官道、主用也。凡此五者，將莫不聞，知之者勝，不知者不勝。故校之以七計而索其情，曰：主孰有道？將孰有能？天地孰得？法令孰行？兵眾孰強？士卒孰練？賞罰孰明？吾以此知勝負矣。</p>
+<p lang="lzh">將聽吾計，用之必勝，留之；將不聽吾計，用之必敗，去之。計利以聽，乃為之勢，以佐其外。勢者，因利而制權也。兵者，詭道也。故能而示之不能，用而示之不用，近而示之遠，遠而示之近。利而誘之，亂而取之，實而備之，強而避之，怒而撓之，卑而驕之，佚而勞之，親而離之。攻其無備，出其不意。此兵家之勝，不可先傳也。</p>
+<p lang="lzh">夫未戰而廟算勝者，得算多也；未戰而廟算不勝者，得算少也。多算勝，少算不勝，而況於無算乎？吾以此觀之，勝負見矣。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 1 heet *Ji*, "Inschattingen" (Giles: "Laying Plans"), en telt zesentwintig verzen. Ze vallen in vijf groepen. Vers 1 en 2 stellen dat de krijgskunst een onderzoeksplicht is. De verzen 3 tot en met 11 noemen de vijf constante factoren en leggen elk kort uit. De verzen 12 tot en met 14 maken van die factoren zeven vergelijkende vragen, waarmee Sunzi zegt overwinning of nederlaag te kunnen voorspellen. De verzen 15 tot en met 17 gaan over de raadsman en de ruimte voor omstandigheden. De verzen 18 tot en met 25 behandelen de misleiding, en vers 26 sluit af met een beeld: de generaal die in zijn tempel rekent.

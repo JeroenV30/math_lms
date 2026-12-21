@@ -6,6 +6,27 @@
 Een organisatie geeft jaarlijks miljoenen uit aan een project, maar weigert een klein bedrag voor een onderzoek dat zou laten zien of de klant het project wel wil. Is die weigering voorzichtigheid of nalatigheid, en wat zou je als bestuurder nodig hebben om het verschil te zien?
 :::
 
+![Vierkant bronzen zegel met ingesneden Chinese karakters, rechtop op een lichte sokkel.](/images/art-of-war/m07-han-zegel.jpg "Bronzen zegel uit de Oostelijke Han-dynastie. Nationaal Museum van China. Foto: Gary Todd, CC0.")
+
+Dit zegel werd volgens de collectiegegevens aan een Xiongnu-leider verleend. Het maakt de vraag naar afzenders concreet. Een herkenbaar teken kan helpen vaststellen van wie een bericht afkomstig is. Sunzi vraagt daarnaast hoe een afzender aan diens kennis komt. [Bekijk de collectiebron](https://commons.wikimedia.org/wiki/File:Eastern_Han_Bronze_Seal_(9832420164).jpg)
+
+## Hoofdstuk in het kort
+
+Sunzi opent met de maatschappelijke kosten van oorlog om uit te leggen waarom een heerser in betrouwbare informatie moet investeren. Voorkennis komt in zijn betoog van mensen die toegang hebben tot relevante feiten. De verschillende rollen in de tekst laten zien hoe afhankelijk zulke berichten zijn van bron, toegang en motief. Daarmee eindigt het boek bij de kwaliteit van de informatie waarop de berekeningen uit het eerste hoofdstuk rusten.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E7%94%A8%E9%96%93%E7%AC%AC%E5%8D%81%E4%B8%89). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">用間第十三</span>)</summary>
+<p lang="lzh">孫子曰：凡興師十萬，出征千里，百姓之費，公家之奉，日費千金，內外騷動，怠于道路，不得操事者，七十萬家。相守數年，以爭一日之勝，而愛爵祿百金，不知敵之情者，不仁之至也，非人之將也，非主之佐也，非勝之主也。故明君賢將，所以動而勝人，成功出於眾者，先知也。先知者，不可取於鬼神，不可象於事，不可驗於度，必取於人，知敵之情者也。</p>
+<p lang="lzh">故用間有五：有鄉間，有內間，有反間，有死間，有生間。五間俱起，莫知其道，是謂「神紀」，人君之寶也。鄉間者，因其鄉人而用之；內間者，因其官人而用之；反間者，因其敵間而用之；死間者，為誑事於外，令吾間知之，而傳於敵間也；生間者，反報也。</p>
+<p lang="lzh">故三軍之事，莫親於間，賞莫厚於間，事莫密於間，非聖智不能用間，非仁義不能使間，非微妙不能得間之實。微哉！微哉！無所不用間也。間事未發而先聞者，間與所告者皆死。</p>
+<p lang="lzh">凡軍之所欲擊，城之所欲攻，人之所欲殺，必先知其守將、左右、謁者、門者、舍人之姓名，令吾間必索知之。必索敵人之間來間我者，因而利之，導而舍之，故反間可得而用也；因是而知之，故鄉間、內間可得而使也；因是而知之，故死間為誑事，可使告敵；因是而知之，故生間可使如期。五間之事，主必知之，知之必在於反間，故反間不可不厚也。</p>
+<p lang="lzh">昔殷之興也，伊摯在夏；周之興也，呂牙在殷。故明君賢將，能以上智為間者，必成大功。此兵之要，三軍之所恃而動也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 13 (*Yongjian*, Het gebruik van spionnen) is het laatste van de dertien en heeft een heldere opbouw. Vers 1–3 maakt een rekensom: wat kost een veldtocht en wat kost inlichtingen. Vers 4–6 stelt dat voorkennis van mensen moet komen. Vers 7–13 noemt vijf soorten spionnen en wat ze doen. Vers 14–20 gaat over de omgang met spionnen: beloning, geheimhouding en de eigenschappen die een heerser nodig heeft. Vers 21–25 laat zien dat de omgezette spion de spil van het geheel is, en vers 26–27 sluit het boek af met twee voorbeelden uit de oudheid en een slotregel. Het hoofdstuk is dus geen verhandeling over sluipen en verraad, maar een betoog over het inrichten van een inlichtingenapparaat en over de plicht om dat te doen.

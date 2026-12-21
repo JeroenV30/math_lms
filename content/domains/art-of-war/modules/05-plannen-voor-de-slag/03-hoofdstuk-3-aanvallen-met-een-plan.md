@@ -4,6 +4,30 @@
 Stel dat je een conflict wint, maar dat wat je wilde hebben er daarna beschadigd of leeggehaald uitziet. Was dat een overwinning? Bedenk een situatie (een rechtszaak, een staking, een concurrentiestrijd) waarin het slagen van je doel en het winnen van het gevecht niet hetzelfde zijn.
 :::
 
+![Versierde achterkant van een ronde bronzen spiegel met een achtpuntige figuur rond het midden.](/images/art-of-war/m05-han-spiegel.jpg "Bronzen spiegel, eerste eeuw v.Chr.. The Metropolitan Museum of Art, publiek domein.")
+
+De foto toont de versierde achterkant. Aan de andere kant kon de eigenaar zichzelf zien. Dat maakt dit voorwerp uit de Westelijke Han-dynastie een passend beeld bij het slot van het hoofdstuk, waarin kennis van jezelf even zwaar telt als kennis van de ander. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/61392)
+
+## Hoofdstuk in het kort
+
+De waarde van een overwinning hangt voor Sunzi ook af van wat er daarna overblijft. Zijn rangorde loopt van het doorkruisen van plannen tot het belegeren van een stad als laatste middel. Hij bespreekt vervolgens de rol van de bevelhebber en het risico van ingrijpen door de heerser. Het slot plaatst kennis van jezelf en kennis van de tegenpartij naast elkaar.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E8%AC%80%E6%94%BB%E7%AC%AC%E4%B8%89). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">謀攻第三</span>)</summary>
+<p lang="lzh">孫子曰：凡用兵之法，全國為上，破國次之；全軍為上，破軍次之；全旅為上，破旅次之；全卒為上，破卒次之；全伍為上，破伍次之。是故百戰百勝，非善之善者也；不戰而屈人之兵，善之善者也。</p>
+<p lang="lzh">故上兵伐謀，其次伐交，其次伐兵，其下攻城。攻城之法，為不得已。修櫓轒轀，具器械，三月而後成；距闉，又三月而後已。將不勝其忿，而蟻附之，殺士三分之一，而城不拔者，此攻之災也。</p>
+<p lang="lzh">故善用兵者，屈人之兵而非戰也，拔人之城而非攻也，毀人之國而非久也，必以全爭於天下，故兵不頓而利可全，此謀攻之法也。</p>
+<p lang="lzh">故用兵之法，十則圍之，五則攻之，倍則分之，敵則能戰之，少則能守之，不若則能避之。故小敵之堅，大敵之擒也。</p>
+<p lang="lzh">夫將者，國之輔也。輔周則國必強，輔隙則國必弱。</p>
+<p lang="lzh">故君之所以患於軍者三：不知軍之不可以進而謂之進，不知軍之不可以退而謂之退，是為縻軍；不知三軍之事，而同三軍之政，則軍士惑矣；不知三軍之權，而同三軍之任，則軍士疑矣。三軍既惑且疑，則諸侯之難至矣，是謂亂軍引勝。</p>
+<p lang="lzh">故知勝有五：知可以戰與不可以戰者勝，識衆寡之用者勝，上下同欲者勝，以虞待不虞者勝，將能而君不御者勝。此五者，知勝之道也。</p>
+<p lang="lzh">故曰：知彼知己，百戰不殆；不知彼而知己，一勝一負；不知彼不知己，每戰必殆。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 3, *Mougong* ("Aanvallen met een plan", Giles: "Attack by Stratagem"), telt achttien verzen. De verzen 1 en 2 stellen dat heel laten beter is dan vernietigen. De verzen 3 tot en met 7 geven de rangorde van handelingen en leggen uit waarom een beleg het slechtst is. De verzen 8 tot en met 10 koppelen de handelwijze aan de verhouding van de krachten. De verzen 11 tot en met 16 gaan over de heerser die het leger in de weg staat, en de verzen 17 en 18 geven de vijf voorwaarden voor overwinning en de beroemde slotzin over kennis.

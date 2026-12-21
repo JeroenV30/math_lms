@@ -4,6 +4,27 @@
 Welke dingen in een conflict kun je zelf regelen, en welke geeft alleen de tegenstander jou? Maak twee lijstjes voor een situatie die jij kent, bijvoorbeeld een sollicitatie, een onderhandeling of een wedstrijd, en bedenk daarna wat het betekent om eerst het eerste lijstje op orde te brengen.
 :::
 
+![IJzeren gewicht met een handgreep en een rechthoekige bronzen plaat met inscriptie.](/images/art-of-war/m05-qin-gewicht.jpg "IJzeren gewicht met bronzen inscriptie, Qin-dynastie. Foto: Augoustoshai, CC BY-SA 4.0, verkleind.")
+
+Dit gewicht werd gevonden in Tianshui, in de huidige provincie Gansu. Het maakt de slotvergelijking concreet. Sunzi laat het verschil tussen twee partijen zien als een gewichtsverschil dat je op een weegschaal kunt aflezen. [Bekijk de collectiebron](https://commons.wikimedia.org/wiki/File:%E7%A7%A6%E9%93%9C%E8%AF%8F%E9%93%81%E6%9D%8304975.jpg) · [Licentie CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+## Hoofdstuk in het kort
+
+Sunzi maakt onderscheid tussen een sterke eigen opstelling en de gelegenheid die een tegenstander biedt. De kundige bevelhebber heeft zijn voorwaarden al geschapen als de overwinning voor anderen zichtbaar wordt. Het laatste deel voert de lezer van het meten van het terrein naar de weegschaal en het beeld van opgehoopt water. Beide beelden maken een vooraf opgebouwd verschil zichtbaar.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E8%BB%8D%E5%BD%A2%E7%AC%AC%E5%9B%9B). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">軍形第四</span>)</summary>
+<p lang="lzh">孫子曰：昔之善戰者，先為不可勝，以待敵之可勝。不可勝在己，可勝在敵。故善戰者，能為不可勝，不能使敵之必可勝。故曰：勝可知，而不可為。</p>
+<p lang="lzh">不可勝者，守也；可勝者，攻也。守則不足，攻則有餘。善守者，藏於九地之下；善攻者，動於九天之上，故能自保而全勝也。</p>
+<p lang="lzh">見勝不過衆人之所知，非善之善者也；戰勝而天下曰善，非善之善者也。故舉秋毫不為多力，見日月不為明目，聞雷霆不為聰耳。</p>
+<p lang="lzh">古之所謂善戰者，勝於易勝者也。故善戰者之勝也，無智名，無勇功。故其戰勝不忒。不忒者，其所措必勝，勝已敗者也。故善戰者，立於不敗之地，而不失敵之敗也。是故勝兵先勝而後求戰，敗兵先戰而後求勝。善用兵者，修道而保法，故能為勝敗之政。</p>
+<p lang="lzh">兵法：一曰度，二曰量，三曰數，四曰稱，五曰勝。地生度，度生量，量生數，數生稱，稱生勝。故勝兵若以鎰稱銖，敗兵若以銖稱鎰。勝者之戰民也，若決積水於千仞之溪者，形也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Hoofdstuk 4, *Xing* ("Opstelling", Giles: "Tactical Dispositions"), telt twintig verzen. De verzen 1 tot en met 4 scheiden wat je zelf in de hand hebt van wat de vijand je geeft. De verzen 5 tot en met 7 koppelen verdedigen en aanvallen aan het verschil in kracht. De verzen 8 tot en met 14 beschrijven de overwinning die niemand opmerkt, en vers 15 en 16 trekken daaruit de regel dat je eerst wint en dan pas de slag zoekt. De verzen 17 tot en met 20 geven de keten van meten tot winnen en sluiten af met twee beelden: de weegschaal en het opgehoopte water.

@@ -8,6 +8,26 @@ Hoofdstuk 8, *Jiubian* (De negen variaties), is het kortste hoofdstuk van de der
 Bedenk een regel uit je eigen werk of leven die meestal goed is, maar die je in een bepaalde situatie moet laten liggen. Hoe herken je dat die situatie zich voordoet, en wie mag dat beslissen?
 :::
 
+![Hangrol met bamboebladeren en dunne takken die over een rots uitwaaieren.](/images/art-of-war/m06-bamboe-in-de-wind.jpg "Bamboe in de wind, omstreeks 1460. Xia Chang. The Metropolitan Museum of Art, publiek domein.")
+
+Xia Chang laat de wind zien via iets dat erop reageert. Kijk hoe de richting van de bladeren en takken verandert over de rol. Gebruik dit beeld uit de Ming-dynastie om bij Sunzi het verschil tussen een vaste regel en een passend antwoord op omstandigheden te onthouden. [Bekijk de collectiebron](https://www.metmuseum.org/art/collection/search/44590)
+
+## Hoofdstuk in het kort
+
+Sunzi onderzoekt wanneer het verstandig is een gangbare raad of zelfs een bevel te heroverwegen. Een gunstig vooruitzicht kan kosten verbergen en een tegenslag kan een mogelijkheid openen. Aan het eind noemt hij vijf neigingen waardoor een bevelhebber voorspelbaar of roekeloos kan handelen. Zo gaat het korte hoofdstuk tegelijk over het wegen van omstandigheden en het toetsen van het eigen oordeel.
+
+## De brontekst
+
+De Chinese tekst volgt [de editie op Wikisource](https://zh.wikisource.org/w/index.php?oldid=12193261#%E4%B9%9D%E8%AE%8A%E7%AC%AC%E5%85%AB). De versnummers bij de Nederlandse citaten in deze les komen uit [Lionel Giles (1910)](https://www.gutenberg.org/ebooks/132).
+
+<details class="callout">
+<summary>Toon het klassieke Chinees (<span lang="lzh">九變第八</span>)</summary>
+<p lang="lzh">孫子曰：凡用兵之法，將受命於君，合軍聚眾。圮地無舍，衢地合交，絕地無留，圍地則謀，死地則戰。途有所不由，軍有所不擊，城有所不攻，地有所不爭，君命有所不受。故將通於九變之利者，知用兵矣；將不通於九變之利，雖知地形，不能得地之利矣；治兵不知九變之術，雖知地利，不能得人之用矣。</p>
+<p lang="lzh">是故智者之慮，必雜於利害，雜於利而務可信也，雜於害而患可解也。是故屈諸侯者以害，役諸侯者以業，趨諸侯者以利。</p>
+<p lang="lzh">故用兵之法，無恃其不來，恃吾有以待之；無恃其不攻，恃吾有所不可攻也。</p>
+<p lang="lzh">故將有五危︰必死，可殺也﹔必生，可虜也﹔忿速，可侮也﹔廉潔，可辱也﹔愛民，可煩也。凡此五者，將之過也，用兵之災也。覆軍殺將，必以五危，不可不察也。</p>
+</details>
+
 ## De opbouw van het hoofdstuk
 
 Sunzi somt geen negen variaties op. Giles volgt Wang Xi: "negen" staat voor een onbepaald groot aantal. Vers 1 is vrijwel gelijk aan hoofdstuk 7, vers 1. Het hoofdstuk is te lezen in vier stappen: de verboden van vers 2 en 3, de afweging van voordeel en nadeel in vers 6 tot en met 10, de eigen paraatheid van vers 11 en de vijf gevaarlijke eigenschappen van vers 12 tot en met 14.
