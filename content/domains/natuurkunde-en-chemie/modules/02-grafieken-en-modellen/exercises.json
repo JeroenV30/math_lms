@@ -1,0 +1,1028 @@
+{
+  "exercises": [
+    {
+      "id": "02-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Je bepaalt op vooraf gekozen tijdstippen hoeveel water een vat bevat. Je weegt het water in gram en wilt de massa uitzetten als functie van de tijd. Welk opschrift hoort bij de horizontale as?",
+      "choices": [
+        "Massa (g)",
+        "Tijd (s)",
+        "Tijd",
+        "Massastroom (g/s)"
+      ],
+      "answer": "Tijd (s)",
+      "hints": [
+        "Van welke grootheid kies je zelf de waarden?",
+        "In een grafiek van $y$ als functie van $x$ komt $x$ horizontaal."
+      ],
+      "solution": [
+        "Je kiest de tijdstippen en leest de bijbehorende massa's af.",
+        "Zet de tijd met een tijdseenheid op de horizontale as en de massa in gram op de verticale as."
+      ],
+      "feedback": [
+        {
+          "answer": "Massa (g)",
+          "message": "De massa is hier de uitkomst van je meting. Die lees je verticaal af."
+        },
+        {
+          "answer": "Tijd",
+          "message": "Bij een getal op de tijdas moet je ook kunnen zien of het om seconden of minuten gaat."
+        },
+        {
+          "answer": "Massastroom (g/s)",
+          "message": "De massastroom geeft aan hoeveel massa er per seconde bijkomt. Je kiest hier alleen de afleestijden."
+        }
+      ],
+      "topics": [
+        "graphs",
+        "units"
+      ]
+    },
+    {
+      "id": "02-002",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lineaire tijdas loopt in 12 gelijke vakken van $0$ tot $18\\ \\text{s}$. Welk tijdstip in seconden hoort bij de streep na het vijfde vak, gerekend vanaf nul? Geef één decimaal.",
+      "unit": "s",
+      "tolerance": 0.05,
+      "answer": 7.5,
+      "hints": [
+        "Bereken eerst de tijd die één vak voorstelt.",
+        "Na het vijfde vak is vijf keer die tijd verstreken."
+      ],
+      "solution": [
+        "Eén vak stelt $18\\ \\text{s}/12=1{,}5\\ \\text{s}$ voor.",
+        "Na vijf vakken kom je op $5\\times 1{,}5\\ \\text{s}=7{,}5\\ \\text{s}$. Dat ligt iets voor het midden van de as."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Elk vak stelt meer dan één seconde voor. Deel de totale tijd door het aantal vakken."
+        },
+        {
+          "answer": 9,
+          "message": "Negen seconden ligt op de helft van de as. Daar zijn zes vakken verstreken."
+        }
+      ],
+      "topics": [
+        "graphs",
+        "units"
+      ]
+    },
+    {
+      "id": "02-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een balans geeft een massa van $(365\\pm 8)\\ \\text{g}$. Op welke massa in gram ligt het onderste uiteinde van de verticale foutbalk die deze onzekerheid weergeeft?",
+      "unit": "g",
+      "answer": 357,
+      "hints": [
+        "De stip ligt in het midden van de foutbalk.",
+        "Ga vanaf de stip één keer de opgegeven onzekerheid omlaag."
+      ],
+      "solution": [
+        "De aflezing is $365\\ \\text{g}$. De ondergrens ligt daar $8\\ \\text{g}$ onder.",
+        "De ondergrens is $365\\ \\text{g}-8\\ \\text{g}=357\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 373,
+          "message": "Dat is het bovenste uiteinde. Zoek het uiteinde met de kleinste massa."
+        },
+        {
+          "answer": 361,
+          "message": "Het getal achter het plusteken en minteken geldt voor één kant van de balk. Je hoeft het niet te halveren."
+        }
+      ],
+      "topics": [
+        "graphs",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "02-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je zet een massa van $(120\\pm 4)\\ \\text{g}$ met een verticale foutbalk uit tegen de tijd. De tijdsonzekerheid is verwaarloosbaar. Het model voorspelt op dat tijdstip $123\\ \\text{g}$. Wat kun je uit deze ene vergelijking afleiden?",
+      "choices": [
+        "Het model is weerlegd omdat de voorspelling boven de stip ligt.",
+        "De balans wijst bij elke meting 3 g te weinig aan.",
+        "De voorspelling ligt binnen de foutbalk van deze meting.",
+        "De hele modellijn is met deze meting bevestigd."
+      ],
+      "answer": "De voorspelling ligt binnen de foutbalk van deze meting.",
+      "hints": [
+        "Bepaal hoe ver de voorspelling van de aflezing af ligt.",
+        "Vergelijk die afstand met de afstand van de stip tot één uiteinde van de balk."
+      ],
+      "solution": [
+        "Het verschil is $123\\ \\text{g}-120\\ \\text{g}=3\\ \\text{g}$.",
+        "Dat is minder dan $4\\ \\text{g}$. De voorspelling past bij deze aflezing binnen de opgegeven onzekerheid."
+      ],
+      "feedback": [
+        {
+          "answer": "Het model is weerlegd omdat de voorspelling boven de stip ligt.",
+          "message": "De stip is de aflezing. De balk geeft aan hoeveel afwijking je hier nog met de onzekerheid kunt verklaren."
+        },
+        {
+          "answer": "De balans wijst bij elke meting 3 g te weinig aan.",
+          "message": "Een enkele afwijking laat je niet zien of de balans steeds dezelfde fout maakt."
+        },
+        {
+          "answer": "De hele modellijn is met deze meting bevestigd.",
+          "message": "Je hebt alleen de voorspelling op één tijdstip getoetst."
+        }
+      ],
+      "topics": [
+        "graphs",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "02-005",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je hebt een lege grafiek met assen voor tijd en watermassa. De balans toont de totale massa van het vat met water. De massa van het lege vat is bekend. Orden de handelingen vanaf het aflezen tot en met het toevoegen van de onzekerheid aan de getekende punten.",
+      "answer": [
+        "Noteer de totale massa bij elk tijdstip.",
+        "Trek per aflezing de massa van het lege vat af.",
+        "Zet de berekende watermassa's in de grafiek uit.",
+        "Teken bij elke stip de bijbehorende foutbalk."
+      ],
+      "hints": [
+        "De balans geeft de massa van het vat en het water samen.",
+        "Bepaal eerst de juiste hoogte van een stip. Voeg daarna de onzekerheid toe."
+      ],
+      "solution": [
+        "Leg eerst de aflezingen met hun tijdstippen vast en bereken vervolgens de massa van alleen het water.",
+        "Teken elk punt met de watermassa als verticale waarde. Teken de onzekerheid rondom dit punt."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Noteer de totale massa bij elk tijdstip.",
+            "Zet de berekende watermassa's in de grafiek uit.",
+            "Trek per aflezing de massa van het lege vat af.",
+            "Teken bij elke stip de bijbehorende foutbalk."
+          ],
+          "message": "Als je de aflezingen direct uitzet, teken je ook de massa van het vat mee. Haal die eerst van de aflezingen af."
+        }
+      ],
+      "topics": [
+        "graphs",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "02-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een rechte modellijn voor de totale massa van een vulvat loopt door $320\\ \\text{g}$ bij $3\\ \\text{s}$ en $470\\ \\text{g}$ bij $9\\ \\text{s}$. Hoe groot is de helling in gram per seconde?",
+      "unit": "g/s",
+      "answer": 25,
+      "hints": [
+        "Neem voor beide grootheden de eindwaarde min de beginwaarde.",
+        "Deel het massaverschil door de verstreken tijd."
+      ],
+      "solution": [
+        "De massa groeit met $470\\ \\text{g}-320\\ \\text{g}=150\\ \\text{g}$ in $9\\ \\text{s}-3\\ \\text{s}=6\\ \\text{s}$.",
+        "De helling is $150\\ \\text{g}/(6\\ \\text{s})=25\\ \\text{g/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 150,
+          "message": "Je hebt de massatoename over de hele periode. Verdeel die over de zes seconden."
+        }
+      ],
+      "topics": [
+        "linear-fit",
+        "units"
+      ]
+    },
+    {
+      "id": "02-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je zet de massa van een tank in kilogram uit tegen de tijd in seconden. Tijdens het leeglopen heeft de lijn een helling van $-0{,}30\\ \\text{kg/s}$. Wat betekent dat voor elk tijdvak van één seconde waarin dit model geldt?",
+      "choices": [
+        "De massa neemt met 0,30 kg af.",
+        "De massa blijft 0,30 kg.",
+        "De massa neemt met 0,30 kg toe.",
+        "De tank verliest één kilogram in 0,30 seconde."
+      ],
+      "answer": "De massa neemt met 0,30 kg af.",
+      "hints": [
+        "Het teken geeft aan in welke richting de massa verandert.",
+        "Bekijk welke eenheid in de teller van de helling staat."
+      ],
+      "solution": [
+        "De massaverandering in één seconde is $-0{,}30\\ \\text{kg/s}\\times 1\\ \\text{s}=-0{,}30\\ \\text{kg}$.",
+        "De massa neemt dus elke seconde met 0,30 kg af."
+      ],
+      "feedback": [
+        {
+          "answer": "De massa blijft 0,30 kg.",
+          "message": "De helling geeft aan hoeveel de massa verandert. Bij een constante massa is de helling nul."
+        },
+        {
+          "answer": "De massa neemt met 0,30 kg toe.",
+          "message": "De helling is negatief. De aflezing wordt dus steeds kleiner."
+        },
+        {
+          "answer": "De tank verliest één kilogram in 0,30 seconde.",
+          "message": "Je leest de eenheid als seconden per kilogram. Hier staat kilogram per seconde."
+        }
+      ],
+      "topics": [
+        "linear-fit",
+        "units"
+      ]
+    },
+    {
+      "id": "02-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een pomp vult vanaf $t=0$ een leeg vat van $0{,}40\\ \\text{kg}$ met een constante toevoer van $0{,}05\\ \\text{kg/s}$. Er gaat geen water verloren. Welke massa is volgens dit model recht evenredig met de verstreken tijd?",
+      "choices": [
+        "Alleen de totale massa van vat en water",
+        "Beide massa's",
+        "Geen van beide massa's",
+        "Alleen de massa van het water"
+      ],
+      "answer": "Alleen de massa van het water",
+      "hints": [
+        "Ga na wat de twee massa's op tijdstip nul zijn.",
+        "Bij recht evenredige grootheden hoort een verdubbeling van de invoer bij een verdubbeling van de uitkomst."
+      ],
+      "solution": [
+        "De watermassa is $m_\\text{water}=(0{,}05\\ \\text{kg/s})\\,t$. De verhouding van de watermassa tot de tijd is voor elke positieve tijd gelijk.",
+        "Bij de totale massa komt er steeds $0{,}40\\ \\text{kg}$ bij voor het vat. Die lijn snijdt de verticale as boven nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen de totale massa van vat en water",
+          "message": "De totale massa heeft al een positieve waarde bij de start. Welke lijn gaat wel door de oorsprong?"
+        },
+        {
+          "answer": "Beide massa's",
+          "message": "De lijnen hebben dezelfde helling, maar alleen de watermassa begint bij nul."
+        },
+        {
+          "answer": "Geen van beide massa's",
+          "message": "De watermassa begint bij nul en neemt iedere seconde met dezelfde hoeveelheid toe."
+        }
+      ],
+      "topics": [
+        "proportionality",
+        "linear-fit"
+      ]
+    },
+    {
+      "id": "02-009",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Voor een sensor geldt $U=am+b$. De helling is $1{,}5\\ \\text{V/kg}$. Bij een massa van $0{,}40\\ \\text{kg}$ meet je $0{,}85\\ \\text{V}$. Bereken het snijpunt $b$ met de spanningsas in volt op twee decimalen.",
+      "unit": "V",
+      "tolerance": 0.005,
+      "answer": 0.25,
+      "hints": [
+        "Welke spanning verklaart de belasting op zichzelf?",
+        "Trek die bijdrage af van de gemeten spanning."
+      ],
+      "solution": [
+        "De bijdrage van de massa is $am=1{,}5\\ \\text{V/kg}\\times 0{,}40\\ \\text{kg}=0{,}60\\ \\text{V}$.",
+        "Er blijft $b=0{,}85\\ \\text{V}-0{,}60\\ \\text{V}=0{,}25\\ \\text{V}$ over. Dat is de spanning bij een lege sensor."
+      ],
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "Dat is de bijdrage van de belasting. Hoeveel spanning blijft er zonder die belasting over?"
+        },
+        {
+          "answer": 1.45,
+          "message": "De gemeten spanning bevat de bijdrage van de massa al. Trek die bijdrage eraf."
+        }
+      ],
+      "topics": [
+        "linear-fit",
+        "models"
+      ]
+    },
+    {
+      "id": "02-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een sensor reageert lineair. Zonder belasting is de spanning $0{,}20\\ \\text{V}$ en bij $0{,}80\\ \\text{kg}$ is die $1{,}80\\ \\text{V}$. Welke massa in kilogram hoort bij $1{,}10\\ \\text{V}$? Geef twee decimalen.",
+      "unit": "kg",
+      "tolerance": 0.005,
+      "answer": 0.45,
+      "hints": [
+        "Bereken de toename van de spanning per kilogram uit de twee bekende meetpunten.",
+        "Trek de beginspanning van de nieuwe aflezing af en deel door de helling."
+      ],
+      "solution": [
+        "De helling is $(1{,}80\\ \\text{V}-0{,}20\\ \\text{V})/(0{,}80\\ \\text{kg})=2{,}0\\ \\text{V/kg}$.",
+        "De belasting levert $1{,}10\\ \\text{V}-0{,}20\\ \\text{V}=0{,}90\\ \\text{V}$.",
+        "De massa is $0{,}90\\ \\text{V}/(2{,}0\\ \\text{V/kg})=0{,}45\\ \\text{kg}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.55,
+          "message": "Ook bij nul kilogram is er een spanning. Trek die eerst af van de aflezing bij de onbekende massa."
+        },
+        {
+          "answer": 0.9,
+          "message": "Dit getal geeft de spanning boven de beginwaarde weer. Reken die spanning om naar kilogram."
+        }
+      ],
+      "topics": [
+        "linear-fit",
+        "models",
+        "units"
+      ]
+    },
+    {
+      "id": "02-011",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "proportionality",
+        "models"
+      ],
+      "question": "Een knikker vertrekt uit rust. Volgens het model is de afgelegde afstand evenredig met het kwadraat van de tijd. Na $0{,}40\\ \\text{s}$ is de afstand $12\\ \\text{cm}$. Hoeveel centimeter voorspelt het model na $1{,}20\\ \\text{s}$?",
+      "answer": 108,
+      "hints": [
+        "Deel eerst de twee tijden door elkaar. Wat doet de exponent met die factor?"
+      ],
+      "solution": [
+        "De tijd wordt $1{,}20\\ \\text{s}/(0{,}40\\ \\text{s})=3$ keer zo groot.",
+        "De afstand wordt $3^2=9$ keer zo groot. Je vindt $9\\cdot12\\ \\text{cm}=108\\ \\text{cm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Je hebt de afstand met dezelfde factor vermenigvuldigd als de tijd. Kwadrateer de factor in de tijd."
+        },
+        {
+          "answer": 48,
+          "message": "Een verviervoudiging hoort bij een verdubbeling van de tijd. Bereken de verhouding van de gegeven tijden."
+        }
+      ],
+      "unit": "cm"
+    },
+    {
+      "id": "02-012",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "units"
+      ],
+      "question": "Een karretje volgt het model $s=kt^2$. Na $2{,}0\\ \\text{s}$ heeft het $72\\ \\text{cm}$ afgelegd. Bepaal $k$ in $\\text{m/s}^2$ op twee decimalen.",
+      "answer": 0.18,
+      "hints": [
+        "Schrijf eerst de afstand in meters en deel dan door het kwadraat van de tijd."
+      ],
+      "solution": [
+        "De afstand is $0{,}72\\ \\text{m}$. Het kwadraat van de tijd is $4{,}0\\ \\text{s}^2$.",
+        "Je vindt $k=0{,}72\\ \\text{m}/(4{,}0\\ \\text{s}^2)=0{,}18\\ \\text{m/s}^2$."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Zo vind je de waarde in centimeter per seconde kwadraat. Druk de lengte uit in meters."
+        },
+        {
+          "answer": 0.36,
+          "message": "Je hebt gedeeld door de tijd. De constante in dit model krijg je door te delen door de tijd in het kwadraat."
+        }
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.005
+    },
+    {
+      "id": "02-013",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "graphs",
+        "linear-fit"
+      ],
+      "question": "Je wilt de constante $k$ in $s=kt^2$ grafisch schatten uit een tabel met tijden en afstanden. Zet de bewerkingen in de volgorde waarin je de uitkomst van elke stap voor de volgende gebruikt.",
+      "answer": [
+        "Bereken voor elk tijdstip het kwadraat van de tijd.",
+        "Zet de afstand uit tegen de berekende kwadraten.",
+        "Trek een passende rechte door de puntenwolk.",
+        "Bepaal de helling uit twee punten op die rechte."
+      ],
+      "hints": [
+        "Maak eerst de gegevens voor de nieuwe horizontale as."
+      ],
+      "solution": [
+        "Met de kwadraten van de tijden maak je de grafiek van $s$ tegen $t^2$. Zoek daarin een rechte die de meetreeks goed beschrijft.",
+        "Kies twee ver uiteenliggende punten op die rechte. De verhouding van de verticale tot de horizontale verandering geeft $k$."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken voor elk tijdstip het kwadraat van de tijd.",
+            "Zet de afstand uit tegen de berekende kwadraten.",
+            "Bepaal de helling uit twee punten op die rechte.",
+            "Trek een passende rechte door de puntenwolk."
+          ],
+          "message": "De helling moet die van de passende rechte zijn. Je kunt pas punten op die rechte kiezen zodra je haar hebt getekend."
+        }
+      ]
+    },
+    {
+      "id": "02-014",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "graphs",
+        "linear-fit",
+        "units"
+      ],
+      "question": "Een grafiek van afstand tegen het kwadraat van de tijd heeft een rechte werklijn. Bij $2{,}0\\ \\text{s}^2$ lees je $0{,}34\\ \\text{m}$ af en bij $8{,}0\\ \\text{s}^2$ lees je $1{,}24\\ \\text{m}$ af. Bereken de helling in $\\text{m/s}^2$ op twee decimalen.",
+      "answer": 0.15,
+      "hints": [
+        "De horizontale coördinaten zijn al kwadraten. Neem het verschil tussen de coördinaten op elke as."
+      ],
+      "solution": [
+        "De verticale stap is $(1{,}24-0{,}34)\\ \\text{m}=0{,}90\\ \\text{m}$. Horizontaal is de stap $(8{,}0-2{,}0)\\ \\text{s}^2=6{,}0\\ \\text{s}^2$.",
+        "De helling bedraagt $0{,}90\\ \\text{m}/(6{,}0\\ \\text{s}^2)=0{,}15\\ \\text{m/s}^2$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.17,
+          "message": "Je deelt de eerste afstand door de eerste horizontale coördinaat. Dat werkt alleen voor een rechte door de oorsprong."
+        },
+        {
+          "answer": 0.015,
+          "message": "Op de horizontale as staat het kwadraat al. Kwadrateer de afgelezen getallen niet nogmaals."
+        }
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.0049
+    },
+    {
+      "id": "02-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "proportionality",
+        "units"
+      ],
+      "question": "Een pomp vult een leeg vat bij een constant debiet van $0{,}30\\ \\text{L/s}$ in $24\\ \\text{s}$. Hoeveel seconden duurt het vullen van dat lege vat bij een constant debiet van $0{,}45\\ \\text{L/s}$?",
+      "answer": 16,
+      "hints": [
+        "Het volume dat in het vat past blijft gelijk."
+      ],
+      "solution": [
+        "Het volume is $0{,}30\\ \\text{L/s}\\cdot24\\ \\text{s}=7{,}2\\ \\text{L}$.",
+        "De nieuwe vultijd is $7{,}2\\ \\text{L}/(0{,}45\\ \\text{L/s})=16\\ \\text{s}$. Een hoger debiet geeft inderdaad een kortere tijd."
+      ],
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Een groter debiet verkort de vultijd. Deel de oude tijd door de factor waarmee het debiet is toegenomen."
+        }
+      ],
+      "unit": "s"
+    },
+    {
+      "id": "02-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "proportionality",
+        "graphs"
+      ],
+      "question": "De vultijd $t$ van een bak is omgekeerd evenredig met het positieve debiet $Q$. Je zet de vultijd verticaal uit. Met welke horizontale as krijg je een rechte door de oorsprong?",
+      "answer": "Horizontaal staat één gedeeld door het debiet.",
+      "hints": [
+        "Schrijf de vultijd als een vast volume maal een veranderlijke factor."
+      ],
+      "solution": [
+        "Uit $Qt=V$ volgt $t=V\\cdot(1/Q)$. De vultijd is dus recht evenredig met $1/Q$. De helling is het volume $V$."
+      ],
+      "feedback": [
+        {
+          "answer": "Horizontaal staat het debiet.",
+          "message": "Bij verdubbeling van het debiet halveert de tijd. Op een rechte door de oorsprong zou de tijd juist verdubbelen."
+        },
+        {
+          "answer": "Horizontaal staat het kwadraat van het debiet.",
+          "message": "Verdubbelt het debiet, dan verviervoudigt het kwadraat. De vultijd neemt daarbij juist af."
+        }
+      ],
+      "choices": [
+        "Horizontaal staat het debiet.",
+        "Horizontaal staat één gedeeld door het debiet.",
+        "Horizontaal staat het kwadraat van het debiet."
+      ]
+    },
+    {
+      "id": "02-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "models",
+        "units"
+      ],
+      "question": "Een model voorspelt bij een bepaald tijdstip een afstand van $34{,}0\\ \\text{cm}$. Je meet $33{,}2\\ \\text{cm}$. Wat is het residu in millimeter, inclusief het teken?",
+      "answer": -8,
+      "hints": [
+        "Bereken de meting min de voorspelling en controleer de gevraagde lengte-eenheid."
+      ],
+      "solution": [
+        "Het residu is $(33{,}2-34{,}0)\\ \\text{cm}=-0{,}8\\ \\text{cm}=-8\\ \\text{mm}$.",
+        "De meting ligt onder de voorspelling. Het minteken klopt dus."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Het model overschat de afstand. Je trekt de voorspelling van de meting af, zodat je een negatieve uitkomst krijgt."
+        },
+        {
+          "answer": -0.8,
+          "message": "Je hebt het residu in centimeter berekend. In elke centimeter zitten tien millimeter."
+        }
+      ],
+      "unit": "mm"
+    },
+    {
+      "id": "02-018",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "models",
+        "units"
+      ],
+      "question": "Een meetwagen volgt volgens een model $s=kt^2$ met $k=0{,}20\\ \\text{m/s}^2$. Je meet na $1{,}5\\ \\text{s}$ een afstand van $46{,}3\\ \\text{cm}$. Geef het residu in centimeter op één decimaal.",
+      "answer": 1.3,
+      "hints": [
+        "Bereken de modelafstand in meters en zet die om naar centimeters voordat je het verschil neemt."
+      ],
+      "solution": [
+        "De voorspelling is $0{,}20\\ \\text{m/s}^2\\cdot(1{,}5\\ \\text{s})^2=0{,}45\\ \\text{m}=45\\ \\text{cm}$.",
+        "De gemeten afstand is groter. Het residu is $(46{,}3-45)\\ \\text{cm}=1{,}3\\ \\text{cm}$."
+      ],
+      "feedback": [
+        {
+          "answer": -1.3,
+          "message": "Je hebt de aflezing afgetrokken van het model. De gemeten afstand ligt boven de voorspelling en levert dus een positief residu."
+        },
+        {
+          "answer": 16.3,
+          "message": "Controleer de exponent in de formule. De factor bij de constante is het kwadraat van de tijd."
+        }
+      ],
+      "unit": "cm",
+      "tolerance": 0.05
+    },
+    {
+      "id": "02-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "uncertainty",
+        "models"
+      ],
+      "question": "Bij vijf opeenvolgende tijdstippen zijn de residuen in millimeter $+1$, $-1$, $-3$, $-5$ en $-7$. De uiterste afleesfout is $2\\ \\text{mm}$. De voorspellingen staan vast en de tijden zijn exact. Wat kun je uit deze reeks afleiden?",
+      "answer": "De laatste drie voorspellingen zijn te hoog om het verschil alleen met de afleesfout te verklaren.",
+      "hints": [
+        "Vergelijk elk residu met de foutgrens. Bedenk vervolgens welke waarde je bij een negatief residu hebt overschat."
+      ],
+      "solution": [
+        "De absolute afwijkingen zijn $1$, $1$, $3$, $5$ en $7\\ \\text{mm}$. Alleen de laatste drie zijn groter dan $2\\ \\text{mm}$.",
+        "Die drie residuen zijn negatief. De voorspelde waarden liggen dus boven de metingen. De oorzaak volgt niet uit het teken."
+      ],
+      "feedback": [
+        {
+          "answer": "De laatste drie voorspellingen zijn te laag om het verschil alleen met de afleesfout te verklaren.",
+          "message": "Een negatief residu betekent dat de meting lager ligt dan de voorspelling."
+        },
+        {
+          "answer": "Alle verschillen zijn met de afleesfout te verklaren doordat de reeks beide tekens bevat.",
+          "message": "Een wisseling van teken heft een overschrijding van de foutgrens bij een afzonderlijke meting niet op."
+        }
+      ],
+      "choices": [
+        "De laatste drie voorspellingen zijn te laag om het verschil alleen met de afleesfout te verklaren.",
+        "De laatste drie voorspellingen zijn te hoog om het verschil alleen met de afleesfout te verklaren.",
+        "Alle verschillen zijn met de afleesfout te verklaren doordat de reeks beide tekens bevat."
+      ]
+    },
+    {
+      "id": "02-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "linear-fit",
+        "models"
+      ],
+      "question": "Een voorwerp is na $2{,}0\\ \\text{s}$ op $1{,}2\\ \\text{m}$ van de start en na $6{,}0\\ \\text{s}$ op $4{,}0\\ \\text{m}$. Schat door lineaire interpolatie de afstand na $3{,}0\\ \\text{s}$ in meter op één decimaal.",
+      "answer": 1.9,
+      "hints": [
+        "Welk deel van het tijdvak van $2{,}0$ tot $6{,}0\\ \\text{s}$ is na de eerste extra seconde verstreken?"
+      ],
+      "solution": [
+        "Het tijdvak duurt $4{,}0\\ \\text{s}$. De eerste seconde beslaat een kwart daarvan.",
+        "De toename over het hele tijdvak is $(4{,}0-1{,}2)\\ \\text{m}=2{,}8\\ \\text{m}$. Na een kwart komt er volgens de rechte $0{,}7\\ \\text{m}$ bij.",
+        "De geschatte afstand is $1{,}2\\ \\text{m}+0{,}7\\ \\text{m}=1{,}9\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 2.6,
+          "message": "Het gemiddelde van de afstanden hoort bij het midden van het tijdvak, na vier seconden."
+        },
+        {
+          "answer": 0.7,
+          "message": "Dat is alleen de toename in de extra seconde. Bij het eerste meetpunt heeft het voorwerp al een afstand afgelegd."
+        }
+      ],
+      "unit": "m",
+      "tolerance": 0.05
+    },
+    {
+      "id": "02-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "graphs"
+      ],
+      "question": "Een temperatuursensor is gekalibreerd tussen $10$ en $40\\ ^\\circ\\text{C}$. De ijklijn is daar vrijwel recht. Hoe beoordeel je het gebruik van die lijn om een temperatuur van $55\\ ^\\circ\\text{C}$ te bepalen?",
+      "answer": "Je extrapoleert en moet de ijklijn ook bij hogere temperaturen toetsen.",
+      "hints": [
+        "Vergelijk de beoogde temperatuur met de hoogste temperatuur waarbij de sensor is gecontroleerd."
+      ],
+      "solution": [
+        "De gevraagde $55\\ ^\\circ\\text{C}$ ligt buiten het onderzochte bereik. Daar kan de sensor anders reageren. Een onafhankelijke referentiemeting rond die temperatuur controleert de extrapolatie."
+      ],
+      "feedback": [
+        {
+          "answer": "Je interpoleert omdat je dezelfde ijklijn gebruikt.",
+          "message": "Bij interpolatie ligt de gezochte waarde tussen de grenzen van het onderzochte gebied. De gebruikte formule verandert die grenzen niet."
+        },
+        {
+          "answer": "Je extrapoleert en de rechte vorm garandeert dezelfde nauwkeurigheid.",
+          "message": "Een rechte in het onderzochte gebied kan daarbuiten afbuigen. De nauwkeurigheid buiten dat gebied is nog onbekend."
+        }
+      ],
+      "choices": [
+        "Je extrapoleert en moet de ijklijn ook bij hogere temperaturen toetsen.",
+        "Je interpoleert omdat je dezelfde ijklijn gebruikt.",
+        "Je extrapoleert en de rechte vorm garandeert dezelfde nauwkeurigheid."
+      ]
+    },
+    {
+      "id": "02-022",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "question": "Een camera meet de positie van een karretje op een rechte baan. Bij afstanden van $10$, $20$, $30$ en $40\\ \\text{cm}$ vanaf de start zijn de residuen achtereenvolgens $0$, $+1$, $-4$ en $-8\\ \\text{mm}$. De toegestane afwijking is $2\\ \\text{mm}$. Beschrijf waar het model aan die eis voldoet. Ontwerp een controle waarmee je kunt nagaan of de beeldschaal aan het einde van de baan de afwijking kan verklaren.",
+      "answer": "Alleen de eerste twee meetpunten voldoen. Vergelijk bekende afstanden langs de hele baan met de afstanden die de camera aangeeft.",
+      "hints": [
+        "Kun je de camera controleren zonder dat het karretje beweegt?"
+      ],
+      "solution": [
+        "Bij $10$ en $20\\ \\text{cm}$ blijft het verschil binnen $2\\ \\text{mm}$. Bij $30$ en $40\\ \\text{cm}$ is de afgelezen positie te laag. De plaats waar de tolerantie voor het eerst wordt overschreden, ligt met deze gegevens nog niet vast.",
+        "Leg een meetlat met bekende schaal in het vlak van de beweging en laat de camera ongewijzigd. Bepaal de positie van elke markering op dezelfde manier als bij het karretje.",
+        "Als de camera de laatste twee markeringen ook ongeveer $4$ en $8\\ \\text{mm}$ te laag aangeeft, kan de beeldschaal het patroon verklaren. Meet je overal de juiste positie binnen een millimeter, dan moet je voor de grote afwijkingen ook een andere oorzaak zoeken."
+      ]
+    },
+    {
+      "id": "02-023",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "proportionality"
+      ],
+      "question": "Je gebruikt een waterstraal om de roltijden van een kogel te vergelijken. De straal wordt tijdens de reeks steeds zwakker. Je neemt bij de berekening aan dat er nog net zoveel water per seconde uitstroomt als bij het begin. Wat gebeurt er met de berekende tijd van een late proef?",
+      "solution": [
+        "Je berekent $t=m/q$ met de oorspronkelijke massastroom $q$.",
+        "Je deelt de watermassa door een te grote waarde. Daardoor onderschat je de roltijd."
+      ],
+      "type": "choice",
+      "choices": [
+        "Je schat de tijd te lang.",
+        "Je schat de tijd te kort.",
+        "De tijd blijft juist als je de massa van het glas aftrekt."
+      ],
+      "answer": "Je schat de tijd te kort.",
+      "feedback": [
+        {
+          "answer": "Je schat de tijd te lang.",
+          "message": "In dezelfde tijd vang je minder water op. Bij de oude, hogere massastroom zou je die hoeveelheid juist eerder hebben bereikt."
+        },
+        {
+          "answer": "De tijd blijft juist als je de massa van het glas aftrekt.",
+          "message": "De lege glasmassa aftrekken corrigeert het nulpunt. De veranderde uitstroom blijft van invloed."
+        }
+      ],
+      "hints": [
+        "Welke invloed heeft een afnemende uitstroom op de watermassa bij dezelfde roltijd?"
+      ]
+    },
+    {
+      "id": "02-024",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "proportionality"
+      ],
+      "question": "Een kogel rolt vanuit rust door een goot. Voor het hele traject van $1{,}80\\ \\text{m}$ heeft hij $6{,}0\\ \\text{s}$ nodig. Na hoeveel seconden heeft hij volgens $s=kt^2$ de eerste $20\\ \\text{cm}$ afgelegd? Geef je antwoord in s als geheel getal.",
+      "solution": [
+        "De verhouding van de afstanden is $0{,}20\\ \\text{m}/(1{,}80\\ \\text{m})=1/9$.",
+        "De verhouding van de tijden is $\\sqrt{1/9}=1/3$. De gezochte tijd is $6{,}0\\ \\text{s}/3=2{,}0\\ \\text{s}$."
+      ],
+      "type": "numeric",
+      "answer": 2,
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Na de helft van de tijd is een kwart van de afstand afgelegd. Dat zou hier 45 cm zijn."
+        }
+      ],
+      "hints": [
+        "Deel de kortste afstand door de langste. Welke bewerking maakt kwadrateren ongedaan?"
+      ]
+    },
+    {
+      "id": "02-025",
+      "mode": "independent",
+      "difficulty": 2,
+      "type": "numeric",
+      "topics": [
+        "linear-fit",
+        "units"
+      ],
+      "question": "Een werklijn voor een veer geeft de stand van een wijzer volgens $L=80{,}0\\ \\text{mm}+(0{,}200\\ \\text{mm/g})\\,m$. Welke stand in mm verwacht je bij een toegevoegde massa van $120\\ \\text{g}$?",
+      "unit": "mm",
+      "answer": 104,
+      "hints": [
+        "Bereken eerst hoe ver de wijzer vanaf de beginstand opschuift.",
+        "Tel de verschuiving op bij de stand met een leeg schaaltje."
+      ],
+      "solution": [
+        "De verschuiving is $0{,}200\\ \\text{mm/g}\\cdot120\\ \\text{g}=24{,}0\\ \\text{mm}$.",
+        "De stand wordt $80{,}0\\ \\text{mm}+24{,}0\\ \\text{mm}=104{,}0\\ \\text{mm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Je hebt de verschuiving berekend. Waar stond de wijzer voordat je de massa toevoegde?"
+        }
+      ]
+    },
+    {
+      "id": "02-026",
+      "mode": "independent",
+      "difficulty": 2,
+      "type": "decimal",
+      "topics": [
+        "models",
+        "linear-fit"
+      ],
+      "question": "Bij $60\\ \\text{g}$ wijst een veer $92{,}2\\ \\text{mm}$ aan. Het model is $L=82{,}0\\ \\text{mm}+(0{,}180\\ \\text{mm/g})\\,m$. Bereken het residu in mm op één decimaal.",
+      "unit": "mm",
+      "tolerance": 0.049,
+      "answer": -0.6,
+      "hints": [
+        "Vul eerst de massa in de werklijn in.",
+        "Trek de voorspelling van de aflezing af."
+      ],
+      "solution": [
+        "De voorspelling is $82{,}0\\ \\text{mm}+0{,}180\\ \\text{mm/g}\\cdot60\\ \\text{g}=92{,}8\\ \\text{mm}$.",
+        "Het residu is $92{,}2\\ \\text{mm}-92{,}8\\ \\text{mm}=-0{,}6\\ \\text{mm}$. De aflezing ligt onder de voorspelling."
+      ],
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "Let op de volgorde van de aftrekking. De wijzer geeft een kleinere waarde aan dan het model voorspelt."
+        },
+        {
+          "answer": 92.8,
+          "message": "Dat is de verwachte stand. Hoe ver ligt de aflezing erboven of eronder?"
+        }
+      ]
+    },
+    {
+      "id": "02-027",
+      "mode": "independent",
+      "difficulty": 3,
+      "type": "choice",
+      "topics": [
+        "graphs",
+        "linear-fit",
+        "uncertainty"
+      ],
+      "question": "Bij toenemende massa zijn de residuen van een werklijn achtereenvolgens $-0{,}6$, $-0{,}5$, $+0{,}1$, $+0{,}4$ en $+0{,}6$ millimeter. De afleesfout bedraagt maximaal $0{,}8\\ \\text{mm}$. Welke aanpassing zou je op grond van dit patroon onderzoeken?",
+      "choices": [
+        "De hele lijn omhoog schuiven.",
+        "De lijn steiler maken rond het middelste meetpunt.",
+        "De lijn vlakker maken rond het middelste meetpunt.",
+        "De afleesfout op nul stellen."
+      ],
+      "answer": "De lijn steiler maken rond het middelste meetpunt.",
+      "hints": [
+        "Welke stand voorspelt de lijn aan de lichte kant vergeleken met de aflezing?",
+        "Bedenk in welke richting beide uiteinden van de lijn moeten bewegen."
+      ],
+      "solution": [
+        "De aflezingen liggen bij kleine massa's onder de lijn en bij grote massa's erboven. Een steilere lijn rond het midden kan beide afwijkingen verkleinen.",
+        "Alle residuen vallen nog binnen de foutgrens. Het patroon geeft aanleiding voor een vervolgproef."
+      ],
+      "feedback": [
+        {
+          "answer": "De hele lijn omhoog schuiven.",
+          "message": "Daarmee maak je de voorspelling bij kleine massa's nog hoger, terwijl ze daar al te hoog is."
+        },
+        {
+          "answer": "De lijn vlakker maken rond het middelste meetpunt.",
+          "message": "Een vlakkere lijn maakt de voorspellingen rechts nog kleiner. Daar zijn ze al te laag."
+        },
+        {
+          "answer": "De afleesfout op nul stellen.",
+          "message": "De afwijkingen geven informatie over de lijn. De afleesfout hangt af van de meetopstelling en de werkwijze."
+        }
+      ]
+    },
+    {
+      "id": "02-028",
+      "mode": "challenge",
+      "difficulty": 4,
+      "type": "text",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "question": "Twee modellen voor een veer zijn $L_A=80{,}0\\ \\text{mm}+(0{,}200\\ \\text{mm/g})\\,m$ en $L_B=82{,}0\\ \\text{mm}+(0{,}180\\ \\text{mm/g})\\,m$. Kies een controlemassa tussen 0 en 200 gram, inclusief de grenzen, waarbij de afleesbereiken gescheiden zijn bij een maximale fout van $0{,}8\\ \\text{mm}$. Geef de twee bereiken en je beslisregel.",
+      "answer": "Bij 0 gram lopen de bereiken van 79,2 tot 80,8 mm en van 81,2 tot 82,8 mm. Kies alleen een model dat met de aflezing verenigbaar is.",
+      "hints": [
+        "Bij 100 gram vallen de voorspellingen samen. Ga zo ver mogelijk van die massa af.",
+        "De voorspellingen moeten meer dan tweemaal de maximale afleesfout uit elkaar liggen."
+      ],
+      "solution": [
+        "Bij een leeg schaaltje geeft A $80{,}0\\ \\text{mm}$ en B $82{,}0\\ \\text{mm}$. Het verschil van $2{,}0\\ \\text{mm}$ is groter dan $2\\cdot0{,}8\\ \\text{mm}=1{,}6\\ \\text{mm}$.",
+        "Van $79{,}2$ tot en met $80{,}8\\ \\text{mm}$ past alleen A. Van $81{,}2$ tot en met $82{,}8\\ \\text{mm}$ past alleen B. Buiten beide bereiken controleer je de opstelling en de modellen.",
+        "Ook $200\\ \\text{g}$ is een goede keuze. Dan ligt A tussen $119{,}2$ en $120{,}8\\ \\text{mm}$ en B tussen $117{,}2$ en $118{,}8\\ \\text{mm}$."
+      ]
+    },
+    {
+      "id": "02-029",
+      "mode": "independent",
+      "difficulty": 3,
+      "type": "numeric",
+      "topics": [
+        "linear-fit",
+        "units"
+      ],
+      "question": "Een wijzer staat op $105{,}0\\ \\text{mm}$. Voor de toegevoegde massa $m$ geldt de werklijn $L=80{,}0\\ \\text{mm}+(0{,}200\\ \\text{mm/g})\\,m$. Hoe groot is de geschatte massa in g?",
+      "unit": "g",
+      "answer": 125,
+      "hints": [
+        "Trek de nulstand van de wijzerstand af.",
+        "De helling geeft millimeters per gram. Hoe reken je millimeters terug naar grammen?"
+      ],
+      "solution": [
+        "De wijzer is $105{,}0\\ \\text{mm}-80{,}0\\ \\text{mm}=25{,}0\\ \\text{mm}$ opgeschoven.",
+        "Daaruit volgt $m=25{,}0\\ \\text{mm}/(0{,}200\\ \\text{mm/g})=125\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 525,
+          "message": "Je hebt ook de nulstand meegerekend. Hoeveel millimeter is de wijzer werkelijk opgeschoven?"
+        },
+        {
+          "answer": 5,
+          "message": "Vermenigvuldigen met millimeters per gram levert geen massa op. Deel de verschuiving door de helling."
+        }
+      ]
+    },
+    {
+      "id": "02-030",
+      "mode": "challenge",
+      "difficulty": 4,
+      "type": "text",
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "question": "Een werklijn is met vijf massa's van 60 tot 140 gram gecontroleerd. De grootste absolute afwijking was $0{,}2\\ \\text{mm}$ bij een maximale afleesfout van $0{,}8\\ \\text{mm}$. De helling is $0{,}200\\ \\text{mm/g}$. Een collega wil met deze lijn een voorwerp van ongeveer 180 gram wegen en claimt een nauwkeurigheid van 1 gram. Beoordeel beide keuzes en stel een controle voor.",
+      "answer": "Bij 180 gram extrapoleer je. Alleen al de afleesfout kan 4 gram verschil geven. Controleer met bekende massa's rond 180 gram en verbeter de aflezing.",
+      "hints": [
+        "Welke massa's zijn werkelijk beproefd?",
+        "Reken de maximale afleesfout met de helling om naar gram."
+      ],
+      "solution": [
+        "De werklijn is bij $180\\ \\text{g}$ nog niet gecontroleerd. De kleine residuen tot $140\\ \\text{g}$ geven daarover geen uitsluitsel.",
+        "Alleen de aflezing kan al $0{,}8\\ \\text{mm}/(0{,}200\\ \\text{mm/g})=4\\ \\text{g}$ verschil geven. Het grootste waargenomen residu is geen bovengrens voor een volgende afleesfout.",
+        "Controleer met bekende massa's rond $180\\ \\text{g}$ als de veer daarvoor geschikt is. Voor een afwijking van hoogstens $1\\ \\text{g}$ moet de afleesfout hoogstens $0{,}2\\ \\text{mm}$ zijn en moet je ook de onzekerheid van de werklijn zelf beoordelen."
+      ]
+    },
+    {
+      "id": "02-031",
+      "mode": "independent",
+      "difficulty": 2,
+      "type": "choice",
+      "topics": [
+        "graphs",
+        "proportionality"
+      ],
+      "question": "De plaats van een wagentje volgt $x=1{,}20\\ \\text{m}+(0{,}40\\ \\text{m/s})\\,t$. Je trekt van elke plaats de beginplaats af en zet de verplaatsing uit tegen de tijd. Wat verandert er aan de grafiek?",
+      "choices": [
+        "De helling wordt nul.",
+        "De helling en het snijpunt blijven gelijk.",
+        "De lijn gaat door de oorsprong en houdt dezelfde helling.",
+        "De helling wordt tweemaal zo groot."
+      ],
+      "answer": "De lijn gaat door de oorsprong en houdt dezelfde helling.",
+      "hints": [
+        "Welke verplaatsing is er op het begintijdstip?",
+        "Vergelijk de verschillen tussen twee plaatsen voor en na de aftrekking."
+      ],
+      "solution": [
+        "Na aftrek van de beginplaats blijft $x-x_0=(0{,}40\\ \\text{m/s})\\,t$ over. Bij $t=0$ is de verplaatsing nul.",
+        "Het verschil tussen twee plaatsen verandert niet. De helling blijft $0{,}40\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": "De helling wordt nul.",
+          "message": "De verplaatsing begint bij nul en neemt daarna toe. Een helling van nul zou stilstand betekenen."
+        },
+        {
+          "answer": "De helling en het snijpunt blijven gelijk.",
+          "message": "De eerste plaats was 1,20 meter. Wat is de eerste verplaatsing?"
+        },
+        {
+          "answer": "De helling wordt tweemaal zo groot.",
+          "message": "Je verschuift alle punten over dezelfde afstand. Het verschil tussen twee hoogten blijft gelijk."
+        }
+      ]
+    },
+    {
+      "id": "02-032",
+      "mode": "independent",
+      "difficulty": 2,
+      "type": "decimal",
+      "topics": [
+        "models",
+        "linear-fit"
+      ],
+      "question": "Op een rechte baan is de plaats bij $2\\ \\text{s}$ volgens een lineair model $2{,}00\\ \\text{m}$ en bij $6\\ \\text{s}$ is die $3{,}60\\ \\text{m}$. Welke plaats voorspelt het model bij $3{,}5\\ \\text{s}$? Geef je antwoord in m op twee decimalen.",
+      "answer": 2.6,
+      "unit": "m",
+      "tolerance": 0.0049,
+      "hints": [
+        "Bepaal de helling uit de verschillen in plaats en tijd.",
+        "Hoeveel tijd is er verstreken sinds het eerste gegeven punt?"
+      ],
+      "solution": [
+        "De helling is $(3{,}60\\ \\text{m}-2{,}00\\ \\text{m})/(6\\ \\text{s}-2\\ \\text{s})=0{,}40\\ \\text{m/s}$.",
+        "Sinds het eerste punt is $3{,}5\\ \\text{s}-2\\ \\text{s}=1{,}5\\ \\text{s}$ verstreken. De plaats is $2{,}00\\ \\text{m}+0{,}40\\ \\text{m/s}\\cdot1{,}5\\ \\text{s}=2{,}60\\ \\text{m}$. Dit is interpolatie."
+      ],
+      "feedback": [
+        {
+          "answer": 3.4,
+          "message": "Het wagentje is pas op 2 seconden bij 2,00 meter. Reken vanaf dat tijdstip verder."
+        },
+        {
+          "answer": 0.6,
+          "message": "Je hebt de verplaatsing sinds 2 seconden gevonden. Tel de plaats op dat tijdstip erbij op."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "title": "Hoofdstuktoets – Grafieken, modellen en verbanden",
+  "intro": "Je krijgt 15 vragen. Houd bij het rekenen de eenheden bij en rond pas het eindresultaat af. Met 70% rond je de module af. Vanaf 85% beheers je de module.",
+  "questions": [
+    {
+      "id": "02-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "graphs",
+        "units"
+      ],
+      "question": "Je stelt een pomp in op verschillende debieten in liter per minuut en meet hoe lang het duurt om een vat te vullen. Hoe teken je de vultijd als functie van het debiet?",
+      "solution": [
+        "Zet de ingestelde grootheid op de horizontale as. Bij elke instelling lees je verticaal de vultijd af.",
+        "Het debiet heeft als eenheid L/min en de vultijd meet je in minuten."
+      ],
+      "type": "choice",
+      "choices": [
+        "Horizontaal de tijd (min), verticaal het debiet (L/min).",
+        "Horizontaal het debiet (L/min), verticaal de tijd (min).",
+        "Horizontaal het volume (L), verticaal de tijd (min).",
+        "Horizontaal het debiet (L), verticaal de tijd (min)."
+      ],
+      "answer": "Horizontaal het debiet (L/min), verticaal de tijd (min).",
+      "feedback": [
+        {
+          "answer": "Horizontaal de tijd (min), verticaal het debiet (L/min).",
+          "message": "Zo lees je het debiet als functie van de tijd. Je zoekt de tijd bij een ingesteld debiet."
+        },
+        {
+          "answer": "Horizontaal het volume (L), verticaal de tijd (min).",
+          "message": "Het te vullen volume blijft bij deze proef gelijk. De pompinstelling varieert."
+        },
+        {
+          "answer": "Horizontaal het debiet (L), verticaal de tijd (min).",
+          "message": "Liter is een volume. Het debiet is een volume per tijdseenheid."
+        }
+      ]
+    },
+    {
+      "id": "02-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "graphs",
+        "uncertainty"
+      ],
+      "question": "Een meetpunt heeft een verticale foutbalk van $7{,}6$ tot $8{,}4\\ \\text{mm}$. De aflezing ligt precies in het midden. Hoe groot is de onzekerheid aan één kant van de aflezing in mm? Geef één decimaal.",
+      "solution": [
+        "De totale lengte op de schaal is $8{,}4\\ \\text{mm}-7{,}6\\ \\text{mm}=0{,}8\\ \\text{mm}$.",
+        "Aan één kant vind je $0{,}8\\ \\text{mm}/2=0{,}4\\ \\text{mm}$."
+      ],
+      "type": "decimal",
+      "answer": 0.4,
+      "unit": "mm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.8,
+          "message": "De totale lengte van de balk omvat de onzekerheid aan beide kanten."
+        }
+      ]
+    },
+    {
+      "id": "02-T03",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "linear-fit",
+        "units"
+      ],
+      "question": "Tijdens een proef daalt het waterpeil langs een rechte modellijn van $65\\ \\text{cm}$ bij $2\\ \\text{min}$ naar $41\\ \\text{cm}$ bij $8\\ \\text{min}$. Wat is de helling in cm/min, met teken?",
+      "solution": [
+        "Bij toenemende tijd verandert de hoogte met $(41-65)\\ \\text{cm}=-24\\ \\text{cm}$.",
+        "De helling is $-24\\ \\text{cm}/(6\\ \\text{min})=-4\\ \\text{cm/min}$."
+      ],
+      "type": "numeric",
+      "answer": -4,
+      "unit": "cm/min",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De lijn loopt omlaag. Trek de vroegere hoogte van de latere af."
+        }
+      ]
+    },
+    {
+      "id": "02-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "linear-fit",
+        "proportionality"
+      ],
+      "question": "Een druksensor geeft bij nul overdruk $0{,}30\\ \\text{V}$ aan. Bij elke toename van de overdruk met $10\\ \\text{kPa}$ komt er $0{,}20\\ \\text{V}$ bij. Welke grootheid is volgens dit model recht evenredig met de overdruk?",
+      "solution": [
+        "De gelijke toenamen wijzen op een rechte lijn.",
+        "Trek de beginwaarde af. De resterende spanning neemt per 10 kPa met 0,20 V toe en begint bij nul."
+      ],
+      "type": "choice",
+      "choices": [
+        "De gemeten spanning zelf.",
+        "De spanning vermeerderd met 0,30 V.",
+        "De spanning verminderd met 0,30 V.",
+        "De spanning gedeeld door 0,30 V."
+      ],
+      "answer": "De spanning verminderd met 0,30 V.",
+      "feedback": [
+        {
+          "answer": "De gemeten spanning zelf.",
+          "message": "Bij nul overdruk is de spanning al 0,30 V. De lijn gaat dus niet door de oorsprong."
+        },
+        {
+          "answer": "De spanning vermeerderd met 0,30 V.",
+          "message": "Hiermee wordt het snijpunt met de verticale as nog hoger."
+        },
+        {
+          "answer": "De spanning gedeeld door 0,30 V.",
+          "message": "Bij nul overdruk levert dit 1 op. Voor recht evenredigheid moet de uitkomst daar nul zijn."
+        }
+      ]
+    },
+    {
+      "id": "02-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "proportionality",
+        "models"
+      ],
+      "question": "Een pomp vult een tank bij een constant debiet van $12\\ \\text{L/min}$ in $15\\ \\text{min}$. Hoeveel minuten kost dezelfde vulling bij $20\\ \\text{L/min}$ als er geen vloeistof verloren gaat?",
+      "solution": [
+        "Het volume is $12\\ \\text{L/min}\\times15\\ \\text{min}=180\\ \\text{L}$.",
+        "De nieuwe vultijd is $180\\ \\text{L}/(20\\ \\text{L/min})=9\\ \\text{min}$."
+      ],
+      "type": "numeric",
+      "answer": 9,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Bij een groter debiet hoef je minder lang te pompen. Houd het product van tijd en debiet gelijk."
+        }
+      ]
+    },
+    {
+      "id": "02-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "graphs"
+      ],
+      "question": "Je onderzoekt met positieve tijden of $s=kt^2$ een bruikbaar model is. Orden de stappen vanaf de ruwe meettabel. Bepaal $k$ grafisch en gebruik die waarde voor een nieuwe voorspelling.",
+      "solution": [
+        "De horizontale coördinaten zijn de kwadraten van de tijden. Pas na het tekenen kun je de helling bepalen.",
+        "De helling is $k$. Vermenigvuldig haar met het kwadraat van de nieuwe tijd."
+      ],
+      "type": "order",
+      "answer": [
+        "Bereken per rij het kwadraat van de tijd.",
+        "Teken de afstand tegen de berekende tijdkwadraten.",
+        "Lees de helling van de passende rechte door de oorsprong af.",
+        "Bereken met die helling de afstand bij een nieuwe tijd."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken per rij het kwadraat van de tijd.",
+            "Lees de helling van de passende rechte door de oorsprong af.",
+            "Teken de afstand tegen de berekende tijdkwadraten.",
+            "Bereken met die helling de afstand bij een nieuwe tijd."
+          ],
+          "message": "Om de helling grafisch te bepalen heb je de getekende punten nodig."
+        }
+      ]
+    },
+    {
+      "id": "02-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "graphs",
+        "models"
+      ],
+      "question": "Bij een beweging vanuit rust geldt $s=kt^2$. Na $3{,}0\\ \\text{s}$ is $s=0{,}72\\ \\text{m}$. Hoeveel meter is er vanaf de start afgelegd na $5{,}0\\ \\text{s}$? Geef één decimaal.",
+      "solution": [
+        "De factor in de tijd is $5/3$. De factor in de afstand is $(5/3)^2=25/9$.",
+        "Daarmee vind je $0{,}72\\ \\text{m}\\times25/9=2{,}0\\ \\text{m}$."
+      ],
+      "type": "decimal",
+      "answer": 2,
+      "unit": "m",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "Bij dit verband moet je de tijdverhouding nog kwadrateren."
+        }
+      ]
+    },
+    {
+      "id": "02-T08",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "models",
+        "proportionality"
+      ],
+      "question": "In de Discorsi beschrijft Galilei hoe tijdens een afdaling water werd opgevangen en gewogen. Welke voorwaarde maakt de verhouding van de netto watermassa’s gelijk aan de verhouding van de afdaaltijden?",
+      "solution": [
+        "Bij een constante massastroom $q$ is $m=qt$. In de verhouding $m_2/m_1$ valt dezelfde $q$ weg. Je houdt $t_2/t_1$ over."
+      ],
+      "type": "choice",
+      "choices": [
+        "De opgevangen massa per seconde blijft bij beide proeven gelijk.",
+        "De kogel legt in beide proeven dezelfde afstand af.",
+        "Het lege opvangglas heeft bij beide proeven dezelfde massa.",
+        "De kogel rolt tijdens beide proeven met constante snelheid."
+      ],
+      "answer": "De opgevangen massa per seconde blijft bij beide proeven gelijk.",
+      "feedback": [
+        {
+          "answer": "De kogel legt in beide proeven dezelfde afstand af.",
+          "message": "Het water dient juist om tijden voor verschillende afstanden te kunnen vergelijken. De werking van de klok hangt van de stroom af."
+        },
+        {
+          "answer": "Het lege opvangglas heeft bij beide proeven dezelfde massa.",
+          "message": "Na aftrek van de glasmassa telt de uitstroom. Dezelfde glazen kunnen verschillende waterstromen opvangen."
+        },
+        {
+          "answer": "De kogel rolt tijdens beide proeven met constante snelheid.",
+          "message": "De klok moet ook versnelde bewegingen kunnen meten. De snelheid van de kogel bepaalt de uitstroom niet."
+        }
+      ]
+    },
+    {
+      "id": "02-T09",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "linear-fit",
+        "models"
+      ],
+      "question": "Een thermometer geeft bij $10\\ \\text{°C}$ een spanning van $0{,}60\\ \\text{V}$ en bij $30\\ \\text{°C}$ een spanning van $1{,}40\\ \\text{V}$. Welke spanning in V verwacht je bij $22\\ \\text{°C}$ volgens lineaire interpolatie? Geef twee decimalen.",
+      "solution": [
+        "De temperatuur ligt $(22-10)/(30-10)=0{,}60$ van het interval boven het onderste punt.",
+        "De spanning is $0{,}60\\ \\text{V}+0{,}60\\times0{,}80\\ \\text{V}=1{,}08\\ \\text{V}$."
+      ],
+      "type": "decimal",
+      "answer": 1.08,
+      "unit": "V",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.48,
+          "message": "Je hebt de toename berekend. Tel er de spanning bij 10 °C bij op."
+        }
+      ]
+    },
+    {
+      "id": "02-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "models",
+        "units"
+      ],
+      "question": "Een model voorspelt bij een belasting een uitrekking van $0{,}0124\\ \\text{m}$. Je meet $11{,}9\\ \\text{mm}$. Bereken het residu in mm met één decimaal.",
+      "solution": [
+        "De voorspelling is $0{,}0124\\ \\text{m}=12{,}4\\ \\text{mm}$.",
+        "Het residu is $11{,}9\\ \\text{mm}-12{,}4\\ \\text{mm}=-0{,}5\\ \\text{mm}$."
+      ],
+      "type": "decimal",
+      "answer": -0.5,
+      "unit": "mm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "Het meetpunt ligt onder de voorspelling. Het residu is dus negatief."
+        }
+      ]
+    },
+    {
+      "id": "02-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "question": "Bij toenemende belasting zijn de residuen van een rechte lijn achtereenvolgens $+0{,}6$, $+0{,}1$, $-0{,}5$, $-0{,}6$, $-0{,}4$, $+0{,}1$ en $+0{,}7\\ \\text{mm}$. De maximale afleesfout is $0{,}8\\ \\text{mm}$. Wat kun je concluderen?",
+      "solution": [
+        "De absolute afwijkingen blijven onder de grens. De punten liggen aan de uiteinden boven de lijn en in het midden eronder.",
+        "Die regelmaat kan op kromming wijzen. Herhaal de proef en onderzoek ook de meetmethode."
+      ],
+      "type": "choice",
+      "choices": [
+        "De rechte is bewezen omdat elke foutbalk de lijn raakt.",
+        "De tekenwisseling bewijst dat de meetlat verkeerd staat.",
+        "De lijn blijft mogelijk. Onderzoek met nieuwe metingen of het gebogen patroon terugkomt.",
+        "Laat de twee buitenste punten weg omdat hun residuen positief zijn."
+      ],
+      "answer": "De lijn blijft mogelijk. Onderzoek met nieuwe metingen of het gebogen patroon terugkomt.",
+      "feedback": [
+        {
+          "answer": "De rechte is bewezen omdat elke foutbalk de lijn raakt.",
+          "message": "Er kunnen meer modellen door dezelfde foutbalken gaan. Kijk ook naar de volgorde van de afwijkingen."
+        },
+        {
+          "answer": "De tekenwisseling bewijst dat de meetlat verkeerd staat.",
+          "message": "Een vast verschoven meetlat geeft een vaste bijdrage. Uit deze reeks alleen volgt de oorzaak niet."
+        },
+        {
+          "answer": "Laat de twee buitenste punten weg omdat hun residuen positief zijn.",
+          "message": "Een positief residu is geen reden om een waarneming te verwijderen."
+        }
+      ]
+    },
+    {
+      "id": "02-T12",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "models",
+        "units"
+      ],
+      "question": "Rangschik de vier metingen van het kleinste naar het grootste residu. Gebruik het teken en reken eerst alle lengtes om naar millimeter.",
+      "solution": [
+        "Alle voorspellingen zijn $20\\ \\text{mm}$. De gemeten waarden in oplopende volgorde zijn $18$, $19$, $21$ en $23\\ \\text{mm}$.",
+        "De residuen in diezelfde volgorde zijn $-2$, $-1$, $+1$ en $+3\\ \\text{mm}$."
+      ],
+      "type": "order",
+      "answer": [
+        "Gemeten 1,8 cm, voorspeld 20 mm",
+        "Gemeten 19 mm, voorspeld 2,0 cm",
+        "Gemeten 21 mm, voorspeld 2,0 cm",
+        "Gemeten 2,3 cm, voorspeld 20 mm"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Gemeten 1,8 cm, voorspeld 20 mm",
+            "Gemeten 21 mm, voorspeld 2,0 cm",
+            "Gemeten 19 mm, voorspeld 2,0 cm",
+            "Gemeten 2,3 cm, voorspeld 20 mm"
+          ],
+          "message": "Bij gelijke absolute afwijking komt het negatieve residu vóór het positieve."
+        }
+      ]
+    },
+    {
+      "id": "02-T13",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "linear-fit",
+        "uncertainty"
+      ],
+      "question": "Een niveausensor heeft een vaste werklijn met een helling van $0{,}025\\ \\text{V/cm}$ en een beginspanning van $0{,}40\\ \\text{V}$. De spanning kan maximaal $0{,}03\\ \\text{V}$ afwijken door het aflezen. Hoe groot is daardoor de maximale afwijking in het berekende niveau in cm? Geef één decimaal.",
+      "solution": [
+        "Bij een verschil valt de beginspanning weg. Elke centimeter komt overeen met $0{,}025\\ \\text{V}$.",
+        "De afwijking is $0{,}03\\ \\text{V}/(0{,}025\\ \\text{V/cm})=1{,}2\\ \\text{cm}$."
+      ],
+      "type": "decimal",
+      "answer": 1.2,
+      "unit": "cm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 2.4,
+          "message": "Je zoekt de afwijking naar één kant. De volledige breedte van het interval is tweemaal zo groot."
+        }
+      ]
+    },
+    {
+      "id": "02-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "models",
+        "linear-fit"
+      ],
+      "question": "Je kalibreert een sensor tussen 10 en 50 °C. Binnen dat bereik blijven de residuen van een rechte lijn klein en zonder herkenbaar patroon. Je wilt de sensor bij 80 °C gebruiken. Wat ondersteunt die toepassing het best?",
+      "solution": [
+        "Bij 80 °C extrapoleer je. Nieuwe referentiemetingen kunnen een verandering in gevoeligheid aan het licht brengen.",
+        "Vergelijk de afwijkingen op de nieuwe punten met de toegestane fout voor de toepassing."
+      ],
+      "type": "choice",
+      "choices": [
+        "Meet vaker bij 30 °C om de spreiding daar kleiner te maken.",
+        "Controleer met een onafhankelijke referentie bij 80 °C en op enkele tussenliggende temperaturen.",
+        "Bereken de spanning bij 80 °C met meer decimalen.",
+        "Verleng de rechte zolang die in het bestaande gebied binnen alle foutbalken blijft."
+      ],
+      "answer": "Controleer met een onafhankelijke referentie bij 80 °C en op enkele tussenliggende temperaturen.",
+      "feedback": [
+        {
+          "answer": "Meet vaker bij 30 °C om de spreiding daar kleiner te maken.",
+          "message": "Je leert zo meer over de herhaalbaarheid bij 30 °C. De vorm van de werklijn bij 80 °C blijft onbekend."
+        },
+        {
+          "answer": "Bereken de spanning bij 80 °C met meer decimalen.",
+          "message": "Extra cijfers geven geen informatie over het gedrag buiten het onderzochte gebied."
+        },
+        {
+          "answer": "Verleng de rechte zolang die in het bestaande gebied binnen alle foutbalken blijft.",
+          "message": "De lijn doortrekken levert een voorspelling op. De vraag is of die klopt."
+        }
+      ]
+    },
+    {
+      "id": "02-T15",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "models",
+        "uncertainty"
+      ],
+      "question": "Voor een controle krijg je één meting. De voorspellingen van A en B voor drie mogelijke instellingen zijn exact gegeven. De maximale meetfout is bij elke instelling $0{,}4\\ \\text{mm}$. Bij welke instelling zijn de twee mogelijke afleesbereiken volledig gescheiden?",
+      "solution": [
+        "De afstand tussen de voorspellingen moet groter zijn dan $2\\times0{,}4\\ \\text{mm}=0{,}8\\ \\text{mm}$.",
+        "Alleen bij III is het verschil $0{,}9\\ \\text{mm}$. Het eerste bereik eindigt bij $15{,}4\\ \\text{mm}$ en het tweede begint bij $15{,}5\\ \\text{mm}$."
+      ],
+      "type": "choice",
+      "choices": [
+        "I met 9,0 en 9,7 mm.",
+        "II met 12,0 en 12,8 mm.",
+        "III met 15,0 en 15,9 mm.",
+        "Bij alle drie de instellingen."
+      ],
+      "answer": "III met 15,0 en 15,9 mm.",
+      "feedback": [
+        {
+          "answer": "I met 9,0 en 9,7 mm.",
+          "message": "De bereiken overlappen van 9,3 tot en met 9,4 mm."
+        },
+        {
+          "answer": "II met 12,0 en 12,8 mm.",
+          "message": "De aflezing 12,4 mm past nog precies bij beide modellen."
+        },
+        {
+          "answer": "Bij alle drie de instellingen.",
+          "message": "Beide voorspellingen hebben aan weerszijden ruimte voor een meetfout."
+        }
+      ]
+    }
+  ]
+}

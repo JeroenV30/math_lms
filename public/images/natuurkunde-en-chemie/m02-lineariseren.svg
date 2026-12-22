@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 338" role="img" aria-labelledby="title desc">
+  <title id="title">De afstand van een rollende kogel tegen de tijd en tegen het kwadraat van de tijd</title>
+  <desc id="desc">Links liggen de vijf punten op een parabool, rechts op een rechte door de oorsprong. Het punt bij drie seconden en 0,90 meter verschuift naar negen vierkante seconden en dezelfde afstand.</desc>
+  <defs>
+    <g id="axes">
+      <path d="M0 -48H272 M0 -96H272 M0 -144H272 M0 -192H272 M68 0V-192 M136 0V-192 M204 0V-192 M272 0V-192" stroke="#d6dce5" fill="none"/>
+      <path d="M0 -202V0H282" stroke="#1f2933" stroke-width="2" fill="none"/>
+      <g text-anchor="end">
+        <text x="-10" y="6">0</text>
+        <text x="-10" y="-42">0,4</text>
+        <text x="-10" y="-90">0,8</text>
+        <text x="-10" y="-138">1,2</text>
+        <text x="-10" y="-186">1,6</text>
+      </g>
+      <text x="0" y="-217" font-weight="600">Afstand (m)</text>
+    </g>
+    <circle id="point" r="5" fill="#3b5bdb" stroke="#fff" stroke-width="1.5"/>
+    <circle id="selected" r="7" fill="#9c6b30" stroke="#fff" stroke-width="2"/>
+  </defs>
+  <rect width="720" height="338" fill="#fff" rx="8"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#1f2933">
+    <g transform="translate(60 254)">
+      <use href="#axes"/>
+      <path d="M0 -108H204V0" fill="none" stroke="#9c6b30" stroke-width="2" stroke-dasharray="5 4"/>
+      <path d="M0 0Q136 0 272 -192" fill="none" stroke="#3b5bdb" stroke-width="3"/>
+      <use href="#point"/>
+      <use href="#point" x="68" y="-12"/>
+      <use href="#point" x="136" y="-48"/>
+      <use href="#selected" x="204" y="-108"/>
+      <use href="#point" x="272" y="-192"/>
+      <g text-anchor="middle">
+        <text y="25">0</text><text x="68" y="25">1</text><text x="136" y="25">2</text>
+        <text x="204" y="25" fill="#80521e" font-weight="700">3</text><text x="272" y="25">4</text>
+        <text x="136" y="60" font-weight="600">Tijd (s)</text>
+      </g>
+    </g>
+    <g transform="translate(420 254)">
+      <use href="#axes"/>
+      <path d="M0 -108H153V0" fill="none" stroke="#9c6b30" stroke-width="2" stroke-dasharray="5 4"/>
+      <path d="M0 0L272 -192" fill="none" stroke="#3b5bdb" stroke-width="3"/>
+      <use href="#point"/>
+      <use href="#point" x="17" y="-12"/>
+      <use href="#point" x="68" y="-48"/>
+      <use href="#selected" x="153" y="-108"/>
+      <use href="#point" x="272" y="-192"/>
+      <g text-anchor="middle">
+        <text y="25">0</text><text x="68" y="25">4</text><text x="136" y="25">8</text>
+        <text x="153" y="25" fill="#80521e" font-weight="700">9</text>
+        <text x="204" y="25">12</text><text x="272" y="25">16</text>
+        <text x="136" y="60" font-weight="600">Tijd in het kwadraat (s²)</text>
+      </g>
+    </g>
+  </g>
+</svg>

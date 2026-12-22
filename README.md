@@ -21,7 +21,7 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 |---|---|---|---|---|---|---|
 | Wiskunde | 42 van 42 | 330 | 1.746 | 630 | 60 | 23 |
 | Geschiedenis | 10 van 23 | 80 | 335 | 150 | 104 | 64 |
-| Natuurkunde & chemie | 1 van 25 | 8 | 39 | 15 | 10 | 5 |
+| Natuurkunde & chemie | 2 van 25 | 16 | 71 | 30 | 11 | 6 |
 | Biologie | 1 van 21 | 8 | 37 | 15 | 16 | 14 |
 | Aarde & ruimte | 1 van 17 | 8 | 39 | 15 | 18 | 16 |
 | Mens & maatschappij | 1 van 18 | 8 | 36 | 15 | 9 | 7 |

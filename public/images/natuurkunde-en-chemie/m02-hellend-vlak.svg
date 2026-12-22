@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 258" role="img" aria-labelledby="title desc">
+  <title id="title">De eerste meting en twee voorspellingen</title>
+  <desc id="desc">Een bronzen kogel rolt van linksboven naar rechtsonder. Langs de goot is de afstand vanaf de start gemarkeerd op 20, 40 en 80 cm.</desc>
+  <defs>
+    <radialGradient id="bronze" cx=".32" cy=".25" r=".75">
+      <stop stop-color="#ffebbc"/><stop offset=".47" stop-color="#ca904d"/><stop offset="1" stop-color="#74471e"/>
+    </radialGradient>
+    <pattern id="ruler" width="32" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 0v10m16-10v5" stroke="#766048" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="258" rx="14" fill="#faf8f3"/>
+  <g transform="translate(60 88) rotate(12)">
+    <path d="M-25 0H558V22H-25Z" fill="#e9dcc6" stroke="#8f724f" stroke-width="1.5"/>
+    <path d="M0 0H544V12H0Z" fill="url(#ruler)"/>
+    <path d="M-25 0H558" stroke="#1f2933" stroke-width="3"/>
+    <circle cy="-20" r="19" fill="url(#bronze)" stroke="#71411a" stroke-width="1.5"/>
+    <path d="M33-18h53l-9-6m9 6-9 6" fill="none" stroke="#9c6b30" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M0 0v26M128-44v70" stroke="#1f2933" stroke-width="2.5"/>
+    <path d="M256-44v70M512-44v70" stroke="#3b5bdb" stroke-width="2.5" stroke-dasharray="6 3"/>
+    <circle cx="128" cy="-19" r="17" stroke="#1f2933" fill="#f3e7d4" stroke-width="2"/>
+    <g fill="#3b5bdb"><circle cx="256" r="5"/><circle cx="512" r="5"/></g>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="18" text-anchor="middle" fill="#1f2933">
+    <text x="64" y="34">Start</text><text x="54" y="137">0 cm</text>
+    <text x="195" y="55">Na 1 s</text><text x="177" y="164">20 cm</text>
+    <g fill="#304bc2" font-weight="bold">
+      <text x="322" y="83">Na 2 s?</text><text x="304" y="190">40 cm</text>
+      <text x="573" y="137">Na 2 s?</text><text x="555" y="244">80 cm</text>
+    </g>
+  </g>
+</svg>

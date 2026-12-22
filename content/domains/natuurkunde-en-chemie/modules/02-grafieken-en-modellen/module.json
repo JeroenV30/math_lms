@@ -3,7 +3,7 @@
   "slug": "grafieken-en-modellen",
   "title": "Grafieken, modellen en verbanden",
   "part": 1,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende eeuw",
   "estimated_difficulty": 2,
   "estimated_minutes": 180,
@@ -14,9 +14,151 @@
     "models",
     "graphs",
     "proportionality",
-    "linear-fit"
+    "linear-fit",
+    "uncertainty",
+    "units"
   ],
   "core_question": "Wanneer mag je een verband uit een handvol meetpunten als natuurwet beschouwen?",
   "summary": "Van tabel naar grafiek naar formule: rechte lijnen, evenredigheid, machtsverbanden, lineariseren en het bepalen van de geldigheidsgrens van een model.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt een meetreeks in een grafiek zetten met een passende schaal, eenheden en foutbalken.",
+    "Je kunt de helling en het snijpunt van een werklijn berekenen en uitleggen wat ze in de proef betekenen.",
+    "Je kunt rechte evenredigheid, een lineair verband met een beginwaarde, een kwadratisch verband en omgekeerde evenredigheid onderscheiden.",
+    "Je kunt een kwadratisch verband onderzoeken door de uitkomst tegen het kwadraat van de invoer uit te zetten.",
+    "Je kunt met Galilei's watermeting uitleggen onder welke voorwaarde je tijdverhoudingen uit massa's mag afleiden.",
+    "Je kunt residuen berekenen en met hun patroon en de meetonzekerheid beoordelen hoe goed een model past.",
+    "Je kunt interpolatie en extrapolatie onderscheiden, het geldigheidsgebied onderbouwen en een controlemeting kiezen die twee modellen uit elkaar houdt."
+  ],
+  "glossary": [
+    {
+      "term": "Model",
+      "definition": "Een vereenvoudigde beschrijving waarmee je onder bepaalde voorwaarden een voorspelling kunt doen."
+    },
+    {
+      "term": "Foutbalk",
+      "definition": "Een lijnstuk bij een meetpunt dat een opgegeven onzekerheid of spreiding weergeeft. Het bijschrift vertelt welke."
+    },
+    {
+      "term": "Werklijn",
+      "definition": "Een lijn of kromme die een bekende invoer koppelt aan de aflezing van een instrument. Je kunt haar ook omgekeerd gebruiken."
+    },
+    {
+      "term": "Helling",
+      "definition": "De verandering van de verticale grootheid per eenheid van de horizontale grootheid."
+    },
+    {
+      "term": "Snijpunt met de verticale as",
+      "definition": "Het punt waar de invoer nul is. De hoogte geeft de bijbehorende modelwaarde."
+    },
+    {
+      "term": "Recht evenredig",
+      "definition": "Als je de invoer met een factor vermenigvuldigt, verandert de uitkomst met dezelfde factor. De grafiek is een rechte door de oorsprong."
+    },
+    {
+      "term": "Omgekeerd evenredig",
+      "definition": "De invoer en de uitkomst hebben een constant product. Bij tweemaal zoveel invoer halveert de uitkomst."
+    },
+    {
+      "term": "Lineariseren",
+      "definition": "De grootheden op de assen zo kiezen of omrekenen dat het onderzochte model een rechte lijn oplevert."
+    },
+    {
+      "term": "Residu",
+      "definition": "De gemeten waarde min de voorspelling bij dezelfde invoer. Een negatief residu hoort bij een punt onder de modellijn."
+    },
+    {
+      "term": "Interpolatie",
+      "definition": "Een waarde schatten tussen gemeten waarden van de invoer."
+    },
+    {
+      "term": "Extrapolatie",
+      "definition": "Een voorspelling doen buiten het bereik van de gemeten invoerwaarden."
+    },
+    {
+      "term": "Geldigheidsgebied",
+      "definition": "Het bereik en de omstandigheden waarin een model voldoende nauwkeurig is voor het beoogde gebruik."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Lineaire werklijn",
+      "latex": "y=ax+b,\\qquad a=\\frac{y_2-y_1}{x_2-x_1}",
+      "usage": "Kies twee verschillende invoerwaarden op de rechte. De hoogte bij nul is b.",
+      "origin": "Gelijke stappen langs de horizontale as geven op een rechte gelijke verticale veranderingen."
+    },
+    {
+      "name": "Kwadratisch verband vanuit de oorsprong",
+      "latex": "s=kt^2",
+      "usage": "Zet de afgelegde weg uit tegen het kwadraat van de tijd. De helling van de rechte is k.",
+      "origin": "Bij gelijkmatige versnelling vanuit rust groeien de gemiddelde snelheid en de tijd met dezelfde factor."
+    },
+    {
+      "name": "Omgekeerde evenredigheid bij een vast volume",
+      "latex": "t=\\frac{V}{Q}",
+      "usage": "Bereken de vultijd bij een constant positief volumedebiet.",
+      "origin": "De hoeveelheid die per seconde binnenkomt, vermenigvuldigd met de tijd, geeft het toegevoegde volume."
+    },
+    {
+      "name": "Residu van een meetpunt",
+      "latex": "r=y_{\\text{meting}}-y_{\\text{model}}",
+      "usage": "Vergelijk de afwijking met de meetonzekerheid en zoek patronen in de hele reeks.",
+      "origin": "Je trekt de voorspelde trend van de meetreeks af."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "het-hellend-vlak",
+      "title": "Het hellend vlak",
+      "file": "01-het-hellend-vlak.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "van-meettabel-naar-grafiek",
+      "title": "Van meettabel naar grafiek",
+      "file": "02-van-meettabel-naar-grafiek.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "recht-evenredig-of-lineair",
+      "title": "Recht evenredig of lineair",
+      "file": "03-recht-evenredig-of-lineair.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "machtsverbanden-herkennen",
+      "title": "Machtsverbanden herkennen",
+      "file": "04-machtsverbanden-herkennen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "past-het-model-bij-de-metingen",
+      "title": "Past het model bij de metingen?",
+      "file": "05-past-het-model-bij-de-metingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "galilei-en-de-valbeweging",
+      "title": "Galilei en de valbeweging",
+      "file": "06-galilei-en-de-valbeweging.md",
+      "kind": "history"
+    },
+    {
+      "slug": "een-werklijn-testen",
+      "title": "Een werklijn testen",
+      "file": "07-een-werklijn-testen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "discorsi-1638"
+  ],
+  "people": [
+    "galilei"
+  ]
 }
