@@ -154,10 +154,18 @@ class DomainTest extends TestCase
         $this->assertSame('building', $domains->stage($domains->find('biologie')));
         $this->assertSame('planned', $domains->stage(['id' => 'x', 'status' => 'planned']));
 
-        // Kaart en zijbalk gebruiken hetzelfde label; elk domein heeft inmiddels een cursus met moduleplan,
-        // dus de zijbalk toont hoeveel modules klaar zijn.
+        // Controleer de kaart en de zijbalk ook als er meer modules verschijnen.
         $page = $this->get('/kaart')->assertOk()->assertSee('>in opbouw</span>', false)->assertDontSee('in voorbereiding');
-        $this->assertMatchesRegularExpression('/1 van \d+ modules/', $page->getContent());
+        foreach ($domains->inSection('kennis') as $domain) {
+            if ($domains->stage($domain) !== 'building') {
+                continue;
+            }
+
+            $modules = app(CourseRegistry::class)->for($domain['id'])->modules();
+            $label = $modules->where('status', 'available')->count().' van '.$modules->count().' modules';
+            $page->assertSee($domain['name'].' — in opbouw, '.$label)
+                ->assertSee($label.' beschikbaar');
+        }
     }
 
     public function test_page_headers_share_one_breadcrumb_trail(): void

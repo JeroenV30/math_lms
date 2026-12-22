@@ -1,0 +1,936 @@
+{
+  "exercises": [
+    {
+      "id": "02-001",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Een analyse geeft voor twee suikers dezelfde aantallen koolstof-, waterstof- en zuurstofatomen per molecuul. Wat kun je daaruit met zekerheid afleiden?",
+      "hints": [
+        "Welke gegevens worden in een molecuulformule samengevat?"
+      ],
+      "solution": [
+        "De formule vermeldt de soorten atomen en hun aantallen. De onderlinge verbindingen kunnen verschillen."
+      ],
+      "type": "choice",
+      "choices": [
+        "De atomen zitten in precies dezelfde volgorde aan elkaar.",
+        "De molecuulformules komen overeen.",
+        "Dezelfde enzymen zullen beide suikers even goed binden."
+      ],
+      "answer": "De molecuulformules komen overeen.",
+      "feedback": [
+        {
+          "answer": "De atomen zitten in precies dezelfde volgorde aan elkaar.",
+          "message": "De analyse telt atomen. Ze brengt de bindingen niet in kaart."
+        },
+        {
+          "answer": "Dezelfde enzymen zullen beide suikers even goed binden.",
+          "message": "Voor binding is ook de ruimtelijke ligging van de atomen van belang."
+        }
+      ]
+    },
+    {
+      "id": "02-002",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Bij volledige hydrolyse levert elk maltosemolecuul twee glucosemoleculen. Hoeveel glucosemoleculen ontstaan uit 45 moleculen maltose?",
+      "hints": [
+        "Teken wat er uit één maltosemolecuul ontstaat."
+      ],
+      "solution": [
+        "Elk van de 45 moleculen levert twee glucosemoleculen. Je vindt $45\\times2=90$ moleculen glucose."
+      ],
+      "type": "numeric",
+      "answer": 90,
+      "unit": "moleculen",
+      "feedback": [
+        {
+          "answer": 45,
+          "message": "Het aantal uitgangsmoleculen is gegeven. Elke splitsing levert twee moleculen op."
+        }
+      ]
+    },
+    {
+      "id": "02-003",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules",
+        "scale-levels"
+      ],
+      "question": "Orden de verklaring voor de stevigheid van cellulose van de stand van een binding naar de eigenschap van de celwand.",
+      "hints": [
+        "Begin met de kleinste eenheid en kijk wat er op elk volgend niveau ontstaat."
+      ],
+      "solution": [
+        "De koppeling beïnvloedt eerst de vorm van afzonderlijke ketens. Hun vorm maakt bundeling mogelijk. Veel contacten tussen ketens dragen samen bij aan de stevigheid van de wand."
+      ],
+      "type": "order",
+      "answer": [
+        "Glucose-eenheden zijn via bètabindingen gekoppeld.",
+        "De ketens zijn daardoor gestrekt.",
+        "Ketens liggen naast elkaar en vormen bundels.",
+        "Bundels helpen de wand trekkracht te weerstaan."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Glucose-eenheden zijn via bètabindingen gekoppeld.",
+            "Ketens liggen naast elkaar en vormen bundels.",
+            "De ketens zijn daardoor gestrekt.",
+            "Bundels helpen de wand trekkracht te weerstaan."
+          ],
+          "message": "De vorm van één keten helpt juist te verklaren hoe meerdere ketens bij elkaar kunnen liggen."
+        }
+      ]
+    },
+    {
+      "id": "02-004",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules",
+        "enzymes"
+      ],
+      "question": "Een stof uit een plant bevordert de splitsing van een binding in amylose. Cellulose blijft bij dezelfde vergelijking intact. Welke uitleg past daarbij?",
+      "hints": [
+        "Let op de stand van de gekoppelde suikerringen."
+      ],
+      "solution": [
+        "Amylose en cellulose bevatten glucose. De alfa- en bètabindingen laten de eenheden echter anders op elkaar aansluiten. Een enzym kan daar gevoelig voor zijn."
+      ],
+      "type": "choice",
+      "choices": [
+        "De koppeling tussen de glucose-eenheden verschilt.",
+        "Cellulose bestaat uit aminozuren.",
+        "De plant besluit haar wand te sparen."
+      ],
+      "answer": "De koppeling tussen de glucose-eenheden verschilt.",
+      "feedback": [
+        {
+          "answer": "Cellulose bestaat uit aminozuren.",
+          "message": "Cellulose is een polysacharide. Na volledige splitsing levert het glucose."
+        },
+        {
+          "answer": "De plant besluit haar wand te sparen.",
+          "message": "Een doel beschrijft geen fysisch verschil tussen de ketens waarmee een enzym in aanraking komt."
+        }
+      ]
+    },
+    {
+      "id": "02-005",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "In een model zijn 18.000 glucose-eenheden gelijk verdeeld over oplosbare ketens van 600 eenheden. Hoeveel afzonderlijke ketens bevat dit model?",
+      "hints": [
+        "Het totale aantal eenheden is de ketenlengte maal het aantal ketens."
+      ],
+      "solution": [
+        "Deel de 18.000 eenheden door 600 eenheden per keten. Dat geeft 30 ketens.",
+        "Ter controle bevat een groep van 30 ketens van deze lengte samen 18.000 eenheden."
+      ],
+      "type": "numeric",
+      "answer": 30,
+      "unit": "ketens",
+      "feedback": [
+        {
+          "answer": 600,
+          "message": "Het getal 600 beschrijft de lengte van één keten. Je zoekt het aantal ketens."
+        }
+      ]
+    },
+    {
+      "id": "02-006",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Welk deel van een fosfolipide verwacht je aan het oppervlak van een gewone lipidendubbellaag in contact met het water?",
+      "hints": [
+        "Welke groep kan gunstige contacten maken met water?"
+      ],
+      "solution": [
+        "De hydrofiele koppen liggen aan beide waterzijden. De hydrofobe staarten wijzen naar het midden van de laag."
+      ],
+      "type": "choice",
+      "choices": [
+        "De uiteinden van de twee vetzuurstaarten.",
+        "Aan de binnenzijde de kop en aan de buitenzijde de staarten.",
+        "De fosfaatbevattende kop."
+      ],
+      "answer": "De fosfaatbevattende kop.",
+      "feedback": [
+        {
+          "answer": "De uiteinden van de twee vetzuurstaarten.",
+          "message": "De uiteinden van de staarten zijn hydrofoob. Ze liggen vooral tussen de twee rijen koppen."
+        },
+        {
+          "answer": "Aan de binnenzijde de kop en aan de buitenzijde de staarten.",
+          "message": "Aan beide zijden van het membraan bevindt zich water. De koppen kunnen aan beide zijden contact met water maken."
+        }
+      ]
+    },
+    {
+      "id": "02-007",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Welke eigenschap blijft rechtstreeks af te lezen uit een telling van alle losse aminozuren na volledige splitsing van een eiwit?",
+      "hints": [
+        "Bedenk welke gegevens je zonder de intacte keten kunt verzamelen."
+      ],
+      "solution": [
+        "Je kunt de vrijgekomen aminozuren per soort tellen. De oorspronkelijke buren en de ruimtelijke contacten zijn uit die telling verdwenen."
+      ],
+      "type": "choice",
+      "choices": [
+        "De plaats van elke bouwsteen in de keten.",
+        "Het aantal bouwstenen van elke soort.",
+        "De vorm van de bindingsholte."
+      ],
+      "answer": "Het aantal bouwstenen van elke soort.",
+      "feedback": [
+        {
+          "answer": "De plaats van elke bouwsteen in de keten.",
+          "message": "Dezelfde aantallen laten verschillende volgorden toe."
+        },
+        {
+          "answer": "De vorm van de bindingsholte.",
+          "message": "De holte ontstond door vouwing. De losse bouwstenen vormen die holte niet meer."
+        }
+      ]
+    },
+    {
+      "id": "02-008",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Een onvertakte open keten telt 86 aminozuren. Elk volgend aminozuur zit met één peptidebinding aan zijn voorganger. Hoeveel peptidebindingen bevat de keten?",
+      "hints": [
+        "Begin met één los aminozuur en voeg er in gedachten telkens één toe."
+      ],
+      "solution": [
+        "Het eerste aminozuur heeft geen voorganger. Elk van de overige 85 voegt één peptidebinding toe."
+      ],
+      "type": "numeric",
+      "answer": 85,
+      "unit": "bindingen",
+      "feedback": [
+        {
+          "answer": 86,
+          "message": "Je telt dan ook een binding vóór het eerste aminozuur. Het gaat om een open keten."
+        }
+      ]
+    },
+    {
+      "id": "02-009",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Een eiwit vormt een met water gevuld kanaal dwars door een celmembraan. Welke verdeling van zijketens verwacht je vooral ter hoogte van de vetzuurstaarten?",
+      "hints": [
+        "Onderscheid de buitenzijde van het kanaal van de wand van de doorgang."
+      ],
+      "solution": [
+        "De buitenkant raakt de hydrofobe staarten. De binnenwand van de doorgang maakt contact met water, waaraan polaire groepen kunnen bijdragen."
+      ],
+      "type": "choice",
+      "choices": [
+        "Buiten veel geladen groepen, in de doorgang veel hydrofobe groepen.",
+        "Overal uitsluitend hydrofobe groepen.",
+        "Buiten veel hydrofobe groepen, in de doorgang veel polaire groepen."
+      ],
+      "answer": "Buiten veel hydrofobe groepen, in de doorgang veel polaire groepen.",
+      "feedback": [
+        {
+          "answer": "Buiten veel geladen groepen, in de doorgang veel hydrofobe groepen.",
+          "message": "Daarmee plaats je juist de geladen groepen in het hydrofobe midden van de lipidenlaag."
+        },
+        {
+          "answer": "Overal uitsluitend hydrofobe groepen.",
+          "message": "In de doorgang is ook water aanwezig. Een polaire binnenwand kan daarmee gunstige contacten aangaan."
+        }
+      ]
+    },
+    {
+      "id": "02-010",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Orden de verklaring voor het ondoorzichtig worden van eiwit bij het koken. Begin met de invloed van warmte op de gevouwen ketens.",
+      "hints": [
+        "Welke verandering maakt nieuwe contacten tussen verschillende moleculen mogelijk?"
+      ],
+      "solution": [
+        "De warmte kan de vouwing verstoren. Daardoor komen groepen vrij die aan naburige ketens hechten. Het gevormde netwerk verstrooit licht."
+      ],
+      "type": "order",
+      "answer": [
+        "Warmte verstoort contacten binnen de gevouwen eiwitten.",
+        "Eerder verborgen groepen komen vrij te liggen.",
+        "Verschillende ketens hechten aan elkaar.",
+        "De ontstane structuren verstrooien licht."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Warmte verstoort contacten binnen de gevouwen eiwitten.",
+            "Verschillende ketens hechten aan elkaar.",
+            "Eerder verborgen groepen komen vrij te liggen.",
+            "De ontstane structuren verstrooien licht."
+          ],
+          "message": "Bij deze verklaring moeten de verborgen groepen eerst vrijkomen voordat ze contact met andere ketens kunnen maken."
+        }
+      ]
+    },
+    {
+      "id": "02-011",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules"
+      ],
+      "question": "Langs één DNA-keten lees je de basen C, T, A en G. Welke basen liggen daar recht tegenover als je de vier paren in dezelfde volgorde langsloopt?",
+      "hints": [
+        "In DNA vormt G een paar met C en A met T."
+      ],
+      "solution": [
+        "Vervang elke base op haar eigen plek door haar partner. C paart met G, T met A, A met T en G met C."
+      ],
+      "type": "choice",
+      "choices": [
+        "G, A, T en C.",
+        "G, A, U en C.",
+        "C, T, A en G."
+      ],
+      "answer": "G, A, T en C.",
+      "feedback": [
+        {
+          "answer": "G, A, U en C.",
+          "message": "U kom je meestal in RNA tegen. In deze DNA-dubbelhelix ligt T tegenover A."
+        },
+        {
+          "answer": "C, T, A en G.",
+          "message": "De tweede keten bevat op elke plaats de complementaire base."
+        }
+      ]
+    },
+    {
+      "id": "02-012",
+      "mode": "guided",
+      "difficulty": 3,
+      "topics": [
+        "biomolecules",
+        "enzymes"
+      ],
+      "question": "In twee cellen zijn gelijke aantallen exemplaren van een eiwit aanwezig. In de ene cel is op één plaats een geladen aminozuur vervangen door een ongeladen aminozuur. Noem twee manieren waarop daardoor de binding van een suiker minder goed kan verlopen.",
+      "hints": [
+        "Denk zowel aan één plaats in het eiwit als aan de vouwing van de hele keten."
+      ],
+      "solution": [
+        "Als de lading een groep van de suiker hielp binden, kan dat contact wegvallen.",
+        "Als de lading de gevouwen vorm hielp stabiliseren, kan de bindingsholte van vorm veranderen. Het aantal exemplaren zegt nog weinig over hun vouwing."
+      ],
+      "type": "text",
+      "answer": "Een direct contact met de suiker kan verzwakken. Ook kan de vouwing veranderen.",
+      "min_length": 40
+    },
+    {
+      "id": "02-013",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "biomolecules",
+        "enzymes"
+      ],
+      "question": "Een lactasemolecuul heeft achtereenvolgens 65 moleculen lactose gesplitst. Bij elke splitsing ontstaan één glucose- en één galactosemolecuul. Hoeveel vrije suikermoleculen van beide soorten samen zijn gevormd?",
+      "hints": [
+        "Tel beide producten per cyclus."
+      ],
+      "solution": [
+        "Er ontstaan 65 glucosemoleculen en 65 galactosemoleculen. Samen zijn dat 130 moleculen."
+      ],
+      "type": "numeric",
+      "answer": 130,
+      "unit": "moleculen",
+      "feedback": [
+        {
+          "answer": 65,
+          "message": "Je hebt één soort product geteld. De andere soort ontstaat bij elke splitsing ook."
+        }
+      ]
+    },
+    {
+      "id": "02-014",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Een klein molecuul bindt op de actieve plaats van een enzym. Welke aanvullende waarneming ondersteunt dat dit molecuul ook een substraat is?",
+      "hints": [
+        "Wat gebeurt er met een substraat nadat het bindt?"
+      ],
+      "solution": [
+        "Ook een remmer kan binden. Omzetting van het gebonden molecuul in reactieproducten laat zien dat het aan de reactie deelneemt."
+      ],
+      "type": "choice",
+      "choices": [
+        "Het neemt tijdelijk de plaats van een ander molecuul in.",
+        "Het wordt door de werking van het enzym omgezet in herkenbare producten.",
+        "Het is kleiner dan het hele eiwit."
+      ],
+      "answer": "Het wordt door de werking van het enzym omgezet in herkenbare producten.",
+      "feedback": [
+        {
+          "answer": "Het neemt tijdelijk de plaats van een ander molecuul in.",
+          "message": "Ook een remmer die zelf onveranderd blijft kan die plaats bezetten."
+        },
+        {
+          "answer": "Het is kleiner dan het hele eiwit.",
+          "message": "De afmetingen zeggen weinig over de ligging van de bindingen die moeten veranderen."
+        }
+      ]
+    },
+    {
+      "id": "02-015",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Zet de gebeurtenissen van één vereenvoudigde enzymcyclus op volgorde. Begin met een vrij enzym en eindig met de vrijgekomen producten.",
+      "hints": [
+        "In dit model vindt na het eerste contact een aanpassing van de vorm plaats."
+      ],
+      "solution": [
+        "In dit model gaat het eerste contact vooraf aan de vormaanpassing. Die brengt groepen in de juiste positie voor de omzetting. Daarna komen de producten vrij."
+      ],
+      "type": "order",
+      "answer": [
+        "Het substraat bindt aan de actieve plaats.",
+        "Groepen van het enzym verschuiven om het substraat heen.",
+        "Het gebonden substraat wordt omgezet.",
+        "De producten laten los en de plaats komt vrij."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Het substraat bindt aan de actieve plaats.",
+            "Het gebonden substraat wordt omgezet.",
+            "Groepen van het enzym verschuiven om het substraat heen.",
+            "De producten laten los en de plaats komt vrij."
+          ],
+          "message": "De genoemde verschuiving brengt de reagerende groepen bijeen en gaat in dit model aan de omzetting vooraf."
+        }
+      ]
+    },
+    {
+      "id": "02-016",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Op een energiediagram vergelijk je dezelfde reactie met en zonder katalysator. Welke verandering verwacht je door de katalysator?",
+      "hints": [
+        "Vergelijk de top met het begin en het eind."
+      ],
+      "solution": [
+        "De katalysator maakt een route met een lagere activeringsenergie mogelijk. Voor dezelfde begin- en eindtoestand verandert het energieverschil niet."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een lagere barrière bij gelijkblijvende energie van beginstoffen en producten.",
+        "Een lager energieniveau van uitsluitend de producten.",
+        "Een hogere barrière waardoor het substraat meer energie krijgt."
+      ],
+      "answer": "Een lagere barrière bij gelijkblijvende energie van beginstoffen en producten.",
+      "feedback": [
+        {
+          "answer": "Een lager energieniveau van uitsluitend de producten.",
+          "message": "De producten zijn dezelfde stoffen onder dezelfde omstandigheden. Hun energieniveau blijft gelijk."
+        },
+        {
+          "answer": "Een hogere barrière waardoor het substraat meer energie krijgt.",
+          "message": "Een hogere barrière maakt het voor minder moleculen mogelijk om de overgang te maken."
+        }
+      ]
+    },
+    {
+      "id": "02-017",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Een gesloten systeem is in chemisch evenwicht. Een enzym versnelt zowel de heenreactie als de terugreactie. Wat verwacht je bij gelijkblijvende omstandigheden en verwaarloosbare binding van de totale voorraad aan het enzym?",
+      "hints": [
+        "Wat betekent evenwicht voor de twee tegengestelde snelheden?"
+      ],
+      "solution": [
+        "Bij evenwicht heffen de twee snelheden elkaar op. Een katalysator verschuift de ligging van dat evenwicht niet."
+      ],
+      "type": "choice",
+      "choices": [
+        "Alle beginstoffen verdwijnen omdat de barrière lager is.",
+        "Alle afzonderlijke omzettingen stoppen.",
+        "Beide omzettingen kunnen sneller lopen terwijl de netto hoeveelheden gelijk blijven."
+      ],
+      "answer": "Beide omzettingen kunnen sneller lopen terwijl de netto hoeveelheden gelijk blijven.",
+      "feedback": [
+        {
+          "answer": "Alle beginstoffen verdwijnen omdat de barrière lager is.",
+          "message": "Ook de terugweg wordt gemakkelijker. De ligging van het evenwicht volgt uit de begin- en eindtoestanden."
+        },
+        {
+          "answer": "Alle afzonderlijke omzettingen stoppen.",
+          "message": "Bij dynamisch evenwicht blijven omzettingen in beide richtingen mogelijk."
+        }
+      ]
+    },
+    {
+      "id": "02-018",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "biomolecules",
+        "enzymes"
+      ],
+      "question": "Een student zegt dat elk enzym een eiwit moet zijn omdat enzymen reacties versnellen. Geef een tegenvoorbeeld en leg uit welke twee eigenschappen de student door elkaar haalt.",
+      "hints": [
+        "Vergelijk de bouwstenen van een molecuul met de rol die het in een reactie vervult."
+      ],
+      "solution": [
+        "Een ribozym bestaat uit RNA en kan een reactie versnellen. RNA in het ribosoom draagt bijvoorbeeld bij aan de vorming van peptidebindingen.",
+        "De term eiwit verwijst naar ketens van aminozuren. Een enzym herken je aan zijn katalytische werking."
+      ],
+      "type": "text",
+      "answer": "Ook katalytisch RNA kan als enzym werken. Eiwit beschrijft de bouw, enzym de werking.",
+      "min_length": 40
+    },
+    {
+      "id": "02-019",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "context": "Na 2 minuten is er 9 µmol product, na 6 minuten 23 µmol. Er wordt geen product verbruikt.",
+      "question": "Hoe groot is de gemiddelde vormingssnelheid van het product in µmol/min? Geef één decimaal.",
+      "hints": [
+        "Bereken eerst wat er in het tijdvak bij komt."
+      ],
+      "solution": [
+        "De toename is $23-9=14$ µmol in $6-2=4$ minuten.",
+        "De snelheid is $14/4=3{,}5$ µmol/min."
+      ],
+      "type": "decimal",
+      "answer": 3.5,
+      "unit": "µmol/min",
+      "tolerance": 0.049,
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Je hebt de hoeveelheid gevormd product gevonden. Deel die nog door de duur van het tijdvak."
+        }
+      ]
+    },
+    {
+      "id": "02-020",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Je wilt de snelheid van productvorming tussen minuut 3 en minuut 7 berekenen. Volg de gegeven meetmomenten in de tijd en orden de verwerking tot een uitkomst per minuut.",
+      "hints": [
+        "Voor een verschil heb je beide aflezingen nodig."
+      ],
+      "solution": [
+        "De twee aflezingen leveren het verschil. Elke minuut levert gemiddeld een kwart van de toename over deze vier minuten."
+      ],
+      "type": "order",
+      "answer": [
+        "Lees de hoeveelheid na 3 minuten af.",
+        "Lees de hoeveelheid na 7 minuten af.",
+        "Trek de eerste aflezing van de tweede af.",
+        "Deel de toename door 4 minuten."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lees de hoeveelheid na 3 minuten af.",
+            "Trek de eerste aflezing van de tweede af.",
+            "Lees de hoeveelheid na 7 minuten af.",
+            "Deel de toename door 4 minuten."
+          ],
+          "message": "Zonder de tweede aflezing ken je de eindwaarde van het interval nog niet."
+        }
+      ]
+    },
+    {
+      "id": "02-021",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "context": "In een oefenreeks stijgt de hoeveelheid product van 0 µmol bij de start naar 16 µmol na 2 minuten en 20 µmol na 4 minuten. Het product wordt niet verder omgezet.",
+      "question": "Hoeveel procent lager was de gemiddelde snelheid in de laatste twee minuten dan in de eerste twee minuten? Geef een geheel percentage.",
+      "hints": [
+        "Gebruik de eerste snelheid als vergelijkingsbasis."
+      ],
+      "solution": [
+        "Eerst komt er 16 µmol bij in twee minuten, daarna 4 µmol in twee minuten. De snelheden zijn 8 en 2 µmol/min.",
+        "De daling is $8-2=6$ µmol/min. Ten opzichte van de beginsnelheid is dat $6/8\\times100\\%=75\\%$."
+      ],
+      "type": "numeric",
+      "answer": 75,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Dat is het deel dat nog over is. Gevraagd wordt welk deel is weggevallen."
+        }
+      ]
+    },
+    {
+      "id": "02-022",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "context": "Bij gelijke hoeveelheden enzym zijn de beginsnelheden bij 1, 5, 25 en 125 mmol/L substraat respectievelijk 3, 9, 14 en 15 µmol/min.",
+      "question": "Welke verklaring past het best bij het afvlakken van deze reeks?",
+      "hints": [
+        "Bedenk waar een bezet enzym tijd aan besteedt."
+      ],
+      "solution": [
+        "Hoe minder tijd de plaatsen vrij blijven, hoe minder extra substraat de snelheid nog kan verhogen. De duur van een omzettingscyclus gaat dan overheersen."
+      ],
+      "type": "choice",
+      "choices": [
+        "Bij veel substraat is alle productvorming gestopt.",
+        "Bij veel substraat zijn bijna alle werkzame plaatsen voortdurend bezet.",
+        "Tijdens de laatste meting is de hele voorraad al opgebruikt."
+      ],
+      "answer": "Bij veel substraat zijn bijna alle werkzame plaatsen voortdurend bezet.",
+      "feedback": [
+        {
+          "answer": "Bij veel substraat is alle productvorming gestopt.",
+          "message": "De gemeten snelheid blijft juist hoog. De grafiek geeft de snelheid zelf weer."
+        },
+        {
+          "answer": "Tijdens de laatste meting is de hele voorraad al opgebruikt.",
+          "message": "De metingen betreffen het begin van afzonderlijke reacties met steeds meer substraat."
+        }
+      ]
+    },
+    {
+      "id": "02-023",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "enzymes",
+        "scientific-method"
+      ],
+      "question": "Een onderzoeker meet de beginsnelheid bij verschillende substraatconcentraties. Waarom kan een heel kort meetinterval bij een onnauwkeurige meter een slechte schatting geven?",
+      "hints": [
+        "Vergelijk de grootte van de afleesfout met de verandering die je wilt meten."
+      ],
+      "solution": [
+        "De snelheid volgt uit een verschil. Bij een zeer klein verschil kunnen de afleesfouten de uitkomst sterk beïnvloeden."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een kort interval bevat altijd meer omgezet substraat dan een lang interval.",
+        "De tijdseenheid verandert als het interval kort is.",
+        "Het verschil tussen de aflezingen kan ongeveer even groot zijn als de meetfout."
+      ],
+      "answer": "Het verschil tussen de aflezingen kan ongeveer even groot zijn als de meetfout.",
+      "feedback": [
+        {
+          "answer": "Een kort interval bevat altijd meer omgezet substraat dan een lang interval.",
+          "message": "Bij een gelijke positieve snelheid is de gevormde hoeveelheid in een korter interval juist kleiner."
+        },
+        {
+          "answer": "De tijdseenheid verandert als het interval kort is.",
+          "message": "Je kunt elk interval naar minuten omrekenen. Het probleem zit in de afleesbaarheid van de verandering."
+        }
+      ]
+    },
+    {
+      "id": "02-024",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "enzymes",
+        "scientific-method"
+      ],
+      "context": "Twee even grote monsters beginnen elk met 80 µmol substraat en zonder product. B bevat tweemaal zoveel enzym als A. Per molecuul substraat ontstaat één molecuul product. Na een uur is in beide monsters 80 µmol product aanwezig.",
+      "question": "Een student concludeert dat de hoeveelheid enzym geen invloed heeft op de reactiesnelheid. Beoordeel die conclusie en noem een vergelijking die meer zegt over de snelheid.",
+      "hints": [
+        "Wat volgt uit de voorraad en wat volgt uit het tijdsverloop?"
+      ],
+      "solution": [
+        "Elk monster kan uit de beschikbare voorraad maar 80 µmol product vormen. Aan het eind is die grens in beide bereikt.",
+        "Een grotere hoeveelheid enzym kan die grens eerder bereiken. Vergelijk de beginsnelheden bij gelijke beginconcentratie, gelijke temperatuur en gelijk volume."
+      ],
+      "type": "text",
+      "answer": "De gelijke eindhoeveelheid volgt uit de beginvoorraad. Vergelijk de toename in het eerste, nog vrijwel lineaire tijdvak.",
+      "min_length": 40
+    },
+    {
+      "id": "02-025",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "context": "Een eiwit vertoont eerst een activiteit van 30 µmol/min, in de kou 9 µmol/min en na terugkeer naar de begintemperatuur 27 µmol/min.",
+      "question": "Hoeveel procent van de oorspronkelijke activiteit vind je na terugkeer op de begintemperatuur terug?",
+      "hints": [
+        "Vergelijk de laatste snelheid met de eerste."
+      ],
+      "solution": [
+        "De activiteit na terugkeer is 27 µmol/min. Deel door de beginwaarde 30 µmol/min.",
+        "Je vindt $27/30\\times100\\%=90\\%$."
+      ],
+      "type": "numeric",
+      "answer": 90,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Je hebt de activiteit tijdens de kou vergeleken met de beginsnelheid. Gebruik de meting na terugkeer."
+        }
+      ]
+    },
+    {
+      "id": "02-026",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "enzymes",
+        "scientific-method"
+      ],
+      "context": "Oefendata bij 10, 30 en 50 °C. Tijdens een kort tijdvak zijn de snelheden respectievelijk 2, 8 en 10 µmol/min. Over een langer tijdvak zijn ze respectievelijk 2, 7 en 3 µmol/min.",
+      "question": "Welke conclusie over het temperatuuroptimum is hier het best onderbouwd?",
+      "hints": [
+        "Maak onderscheid tussen waargenomen temperaturen en alle mogelijke tussenwaarden."
+      ],
+      "solution": [
+        "De maxima in de tabel horen bij 50 °C en 30 °C. Het exacte optimum kan tussen de onderzochte waarden liggen."
+      ],
+      "type": "choice",
+      "choices": [
+        "Het optimum van dit enzym is altijd precies 50 °C.",
+        "Bij de korte meting ligt de hoogste gemeten activiteit bij een hogere temperatuur dan bij de lange meting.",
+        "De lagere waarde na langere tijd bewijst dat alle enzymen bij 50 °C onherstelbaar zijn veranderd."
+      ],
+      "answer": "Bij de korte meting ligt de hoogste gemeten activiteit bij een hogere temperatuur dan bij de lange meting.",
+      "feedback": [
+        {
+          "answer": "Het optimum van dit enzym is altijd precies 50 °C.",
+          "message": "De lange meting heeft haar hoogste waarde bij 30 °C. Ook zijn veel tussenwaarden niet onderzocht."
+        },
+        {
+          "answer": "De lagere waarde na langere tijd bewijst dat alle enzymen bij 50 °C onherstelbaar zijn veranderd.",
+          "message": "Er is nog activiteit gemeten. Voor blijvende schade heb je ook informatie na afkoelen nodig."
+        }
+      ]
+    },
+    {
+      "id": "02-027",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Een pH-verandering maakt een negatief geladen groep in de actieve plaats neutraal. Welk direct gevolg verwacht je voor het contact met een positief geladen deel van het substraat?",
+      "hints": [
+        "Welke kracht ontstaat tussen tegengesteld geladen groepen?"
+      ],
+      "solution": [
+        "Het verdwijnen van de negatieve lading vermindert de aantrekking van het positieve deel. De rest van het eiwit kan nog gevouwen zijn."
+      ],
+      "type": "choice",
+      "choices": [
+        "De elektrische aantrekking via die groep wordt zwakker.",
+        "De groep zal het positieve deel nu even sterk afstoten.",
+        "De peptidebindingen zijn daardoor allemaal verbroken."
+      ],
+      "answer": "De elektrische aantrekking via die groep wordt zwakker.",
+      "feedback": [
+        {
+          "answer": "De groep zal het positieve deel nu even sterk afstoten.",
+          "message": "Voor die verklaring zou de groep zelf positief moeten worden. Ze is neutraal geworden."
+        },
+        {
+          "answer": "De peptidebindingen zijn daardoor allemaal verbroken.",
+          "message": "Een verandering van lading kan lokaal optreden zonder de keten in losse bouwstenen te splitsen."
+        }
+      ]
+    },
+    {
+      "id": "02-028",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "enzymes"
+      ],
+      "question": "Een remmer en een substraat binden omkeerbaar aan dezelfde plaats en sluiten elkaar daar uit. Wat voorspelt het eenvoudige competitieve model als de concentratie van de remmer gelijk blijft en er zeer veel substraat aanwezig is?",
+      "hints": [
+        "Welk molecuul zal een vrijkomende plaats dan het vaakst innemen?"
+      ],
+      "solution": [
+        "Een hoge concentratie substraat vergroot de kans dat het substraat een vrijkomende plaats bezet. Bij zuiver competitieve remming blijft dezelfde maximale snelheid bereikbaar als grens."
+      ],
+      "type": "choice",
+      "choices": [
+        "De remmer blijft voorgoed op elke bezette plaats zitten.",
+        "De snelheid blijft evenredig met de concentratie stijgen zonder bovengrens.",
+        "De snelheid nadert de bovengrens zonder remmer."
+      ],
+      "answer": "De snelheid nadert de bovengrens zonder remmer.",
+      "feedback": [
+        {
+          "answer": "De remmer blijft voorgoed op elke bezette plaats zitten.",
+          "message": "De binding is omkeerbaar. Bezetting kan dus wisselen."
+        },
+        {
+          "answer": "De snelheid blijft evenredig met de concentratie stijgen zonder bovengrens.",
+          "message": "Ook wanneer de remmer zelden bindt, kost elke omzetting tijd."
+        }
+      ]
+    },
+    {
+      "id": "02-029",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "enzymes",
+        "metabolism"
+      ],
+      "question": "In de route A → B → C → D remt D het eerste enzym via een regelplaats. Orden de gevolgen vanaf een plotselinge daling van het verbruik van D. Aanvankelijk blijven alle aanvoersnelheden gelijk.",
+      "hints": [
+        "Volg eerst de voorraad van D en daarna de kans op binding."
+      ],
+      "solution": [
+        "De aanvoer van D is eerst groter dan het verbruik. Een hogere concentratie D verhoogt de bezetting van de regelplaats. Daardoor neemt de vorming van B af."
+      ],
+      "type": "order",
+      "answer": [
+        "De cel verbruikt minder D per minuut.",
+        "De voorraad D loopt op.",
+        "Meer regelplaatsen op het eerste enzym raken door D bezet.",
+        "Per minuut ontstaat minder B uit A."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De cel verbruikt minder D per minuut.",
+            "Meer regelplaatsen op het eerste enzym raken door D bezet.",
+            "De voorraad D loopt op.",
+            "Per minuut ontstaat minder B uit A."
+          ],
+          "message": "De hogere bezetting volgt hier uit een grotere voorraad D. Die moet dus eerst toenemen."
+        }
+      ]
+    },
+    {
+      "id": "02-030",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "metabolism",
+        "enzymes"
+      ],
+      "context": "In een model A → B → C beïnvloedt C de eerste omzetting. Na remming ontstaat uit B nog 3 µmol C per minuut, terwijl 5 µmol C per minuut wordt verbruikt.",
+      "question": "Een student denkt dat de voorraad C gelijk blijft zodra het eerste enzym van een route geremd wordt. Leg uit waarom dit niet hoeft en voorspel de richting van de eerste verandering van de voorraad C in het gegeven geval.",
+      "hints": [
+        "Welke stap maakt C en welke stap verbruikt C?"
+      ],
+      "solution": [
+        "De remming vermindert de aanvoer via B. Zolang er 5 µmol per minuut wordt verbruikt en er 3 µmol per minuut bijkomt, wordt de voorraad elke minuut 2 µmol kleiner.",
+        "Of de voorraad later stabiel wordt, hangt ook af van aanpassingen van aanvoer en verbruik."
+      ],
+      "type": "text",
+      "answer": "C neemt eerst af doordat het verbruik groter is dan de vorming. Een nieuw evenwicht volgt daar niet automatisch uit.",
+      "min_length": 40
+    },
+    {
+      "id": "02-031",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "scientific-method",
+        "metabolism"
+      ],
+      "question": "Welke waarneming past zowel bij de verklaring dat alleen een intacte gistcel alcoholische gisting kan uitvoeren als bij de verklaring dat stoffen uit gist ook zelfstandig kunnen werken?",
+      "hints": [
+        "Zoek een situatie waarin de cel én haar inhoud aanwezig zijn."
+      ],
+      "solution": [
+        "Een levende cel bevat ook de stoffen waaraan de tweede verklaring de omzetting toeschrijft. Beide verklaringen laten dus gisting in een levende cel toe."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een aantoonbaar celvrije vloeistof uit gist zet suiker om in ethanol.",
+        "Levende gist zet suiker om in onder meer ethanol.",
+        "Er ontstaat ethanol uit suiker in een mengsel van alleen de afzonderlijke werkzame stoffen uit gist."
+      ],
+      "answer": "Levende gist zet suiker om in onder meer ethanol.",
+      "feedback": [
+        {
+          "answer": "Een aantoonbaar celvrije vloeistof uit gist zet suiker om in ethanol.",
+          "message": "Deze waarneming spreekt de strikte eis van intacte cellen tegen."
+        },
+        {
+          "answer": "Er ontstaat ethanol uit suiker in een mengsel van alleen de afzonderlijke werkzame stoffen uit gist.",
+          "message": "In dit geval zou de omzetting juist buiten intacte cellen verlopen. De eerste verklaring sluit dat uit."
+        }
+      ]
+    },
+    {
+      "id": "02-032",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "scientific-method",
+        "metabolism"
+      ],
+      "question": "Een auteur schrijft dat vloeistof uit gist suiker heeft omgezet zonder dat er intacte cellen nodig waren. Welke twee grootheden zou je in een figuur willen vergelijken om de verklaring door enkele resterende cellen te beoordelen? Benoem wat een verschil zou betekenen.",
+      "hints": [
+        "Combineer een bovengrens voor het aantal resterende cellen met een bovengrens voor hun mogelijke bijdrage."
+      ],
+      "solution": [
+        "Geef zowel het waargenomen product als de grootste bijdrage die het geschatte maximumaantal cellen in die tijd kan leveren. Neem de onzekerheid van beide mee.",
+        "Als zelfs de kleinste aannemelijke productvorming boven de grootste aannemelijke bijdrage van de cellen ligt, schiet die verklaring tekort. Overlap laat de vraag open."
+      ],
+      "type": "text",
+      "answer": "Vergelijk de gemeten vorming met de maximale bijdrage van alle mogelijk aanwezige cellen in hetzelfde tijdvak.",
+      "min_length": 40
+    }
+  ]
+}

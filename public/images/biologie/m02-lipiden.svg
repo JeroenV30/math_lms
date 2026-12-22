@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 404" role="img" aria-labelledby="title desc">
+  <title id="title">Voorraden en membranen</title>
+  <desc id="desc">Een vet draagt drie vetzuurketens. In een dubbele laag wijzen de koppen naar het water en de staarten naar elkaar.</desc>
+  <rect width="640" height="404" fill="#fff" rx="8"/>
+  <g font-family="Arial, sans-serif" font-size="18" fill="#1f2933">
+    <defs>
+      <g id="lipide">
+        <path d="M-5 6V40L-10 48V57M5 6V57" fill="none" stroke="#9c6b30" stroke-width="4" stroke-linecap="round"/>
+        <circle r="11" fill="#3b5bdb" stroke="#2747b1" stroke-width="1.5"/>
+      </g>
+      <g id="rij">
+        <use href="#lipide" x="0"/>
+        <use href="#lipide" x="28"/>
+        <use href="#lipide" x="56"/>
+        <use href="#lipide" x="84"/>
+        <use href="#lipide" x="112"/>
+        <use href="#lipide" x="140"/>
+        <use href="#lipide" x="168"/>
+        <use href="#lipide" x="196"/>
+        <use href="#lipide" x="224"/>
+        <use href="#lipide" x="252"/>
+        <use href="#lipide" x="280"/>
+        <use href="#lipide" x="308"/>
+        <use href="#lipide" x="336"/>
+      </g>
+    </defs>
+    <g text-anchor="middle" font-weight="bold">
+      <text x="154" y="33">Triglyceride</text>
+      <text x="469" y="33">Fosfolipide</text>
+    </g>
+    <g stroke="#9c6b30" fill="none" stroke-width="7" stroke-linecap="round">
+      <path d="M85 65H215M85 93H166L191 108H215M85 121H215"/>
+      <path d="M426 80H553M426 106H506L525 121H553"/>
+    </g>
+    <g fill="#455466">
+      <rect x="76" y="55" width="17" height="76" rx="6"/>
+      <rect x="415" y="69" width="17" height="48" rx="6"/>
+    </g>
+    <circle cx="389" cy="93" r="26" fill="#3b5bdb"/>
+    <text x="154" y="161" text-anchor="middle">Drie vetzuurketens</text>
+    <text x="469" y="161" text-anchor="middle">Kop en twee vetzuurketens</text>
+    <rect x="17" y="181" width="606" height="209" rx="9" fill="#edf4ff"/>
+    <rect x="17" y="232" width="606" height="108" fill="#fcf5e8"/>
+    <use href="#rij" transform="translate(50 226)"/>
+    <use href="#rij" transform="translate(50 346) scale(1 -1)"/>
+    <g text-anchor="middle">
+      <text x="529" y="215" fill="#2747b1">Water</text>
+      <text x="529" y="280" fill="#85551c">Hydrofobe</text>
+      <text x="529" y="303" fill="#85551c">staarten</text>
+      <text x="529" y="373" fill="#2747b1">Water</text>
+    </g>
+  </g>
+</svg>

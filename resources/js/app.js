@@ -13,6 +13,8 @@ import { dice, normalDistribution, regression, sampling } from './visualisations
 import { rightTriangle } from './visualisations/right-triangle';
 import { boxplot } from './visualisations/boxplot';
 import { unitCircle } from './visualisations/unit-circle';
+import { moonPhases } from './visualisations/moon-phases';
+import { rateComparison } from './visualisations/rate-comparison';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -46,6 +48,8 @@ Alpine.data('dice', dice);
 Alpine.data('rightTriangle', rightTriangle);
 Alpine.data('boxplot', boxplot);
 Alpine.data('unitCircle', unitCircle);
+Alpine.data('moonPhases', moonPhases);
+Alpine.data('rateComparison', rateComparison);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

@@ -3,7 +3,7 @@
   "slug": "biomoleculen-en-enzymen",
   "title": "Biomoleculen en enzymen",
   "part": 1,
-  "status": "planned",
+  "status": "available",
   "historical_period": "19e eeuw",
   "estimated_difficulty": 2,
   "estimated_minutes": 180,
@@ -13,9 +13,152 @@
   "topics": [
     "biomolecules",
     "enzymes",
-    "metabolism"
+    "metabolism",
+    "scientific-method",
+    "scale-levels"
   ],
   "core_question": "Hoe kan een cel duizenden chemische reacties tegelijk laten verlopen zonder dat ze door elkaar lopen?",
-  "summary": "Koolhydraten, vetten, eiwitten en nucleïnezuren als bouwstenen en brandstof, en enzymen als katalysatoren; vanaf Büchners celvrije gisting tot reactiesnelheid, temperatuur en remming.",
-  "lessons": []
+  "summary": "Van Buchners celvrije gisting naar de bouw van biomoleculen. Je onderzoekt hoe enzymen reacties versnellen, hoe je hun werking meet en hoe een cel haar stofwisseling regelt.",
+  "learning_goals": [
+    "Je kunt de bouw van koolhydraten, lipiden, eiwitten en nucleïnezuren in verband brengen met hun functies in een cel.",
+    "Je kunt uitleggen hoe de volgorde van aminozuren en de vouwing van een eiwit de binding van een substraat beïnvloeden.",
+    "Je kunt de rol van een enzym bij de verandering van de activeringsenergie en het bereiken van evenwicht beschrijven.",
+    "Je kunt reactiesnelheden berekenen en uit meetreeksen afleiden wanneer verzadiging een aannemelijke verklaring is.",
+    "Je kunt de invloed van temperatuur, pH en remmers beoordelen en aanwijzen welke vergelijking een verklaring toetst.",
+    "Je kunt in een stofwisselingsroute voorspellen hoe een voorraad verandert en hoe negatieve terugkoppeling die verandering kan temperen.",
+    "Je kunt uitleggen welke conclusie Buchners onderzoek naar celvrije gisting rechtvaardigt en wat uit die waarneming nog niet volgt."
+  ],
+  "glossary": [
+    {
+      "term": "Biomolecuul",
+      "definition": "Molecuul dat deel uitmaakt van een organisme of betrokken is bij zijn levensprocessen."
+    },
+    {
+      "term": "Polymeer",
+      "definition": "Groot molecuul dat is opgebouwd uit een reeks gekoppelde bouwstenen."
+    },
+    {
+      "term": "Hydrolyse",
+      "definition": "Splitsing van een binding waarbij een watermolecuul wordt opgenomen."
+    },
+    {
+      "term": "Koolhydraat",
+      "definition": "Suiker of een stof die is opgebouwd uit gekoppelde suikereenheden, zoals zetmeel."
+    },
+    {
+      "term": "Lipiden",
+      "definition": "Groep stoffen met grote hydrofobe delen, waaronder vetten en fosfolipiden."
+    },
+    {
+      "term": "Eiwit",
+      "definition": "Een of meer ketens van aminozuren waarvan de ruimtelijke structuur mede de werking bepaalt."
+    },
+    {
+      "term": "Nucleïnezuur",
+      "definition": "Keten van nucleotiden, zoals DNA of RNA. De volgorde van de basen kan informatie dragen."
+    },
+    {
+      "term": "Denaturatie",
+      "definition": "Verlies van de gebruikelijke ruimtelijke structuur van bijvoorbeeld een eiwit."
+    },
+    {
+      "term": "Enzym",
+      "definition": "Biologische katalysator die een bepaalde reactie versnelt en na een volledige cyclus weer beschikbaar is."
+    },
+    {
+      "term": "Substraat",
+      "definition": "Stof die door de werking van een enzym wordt omgezet."
+    },
+    {
+      "term": "Actieve plaats",
+      "definition": "Gebied van een enzym waar een substraat bindt en de omzetting plaatsvindt."
+    },
+    {
+      "term": "Activeringsenergie",
+      "definition": "Energiebarrière die moet worden overwonnen om een reactie te laten verlopen."
+    },
+    {
+      "term": "Verzadiging",
+      "definition": "Toestand waarin vrijwel alle actieve plaatsen bezet zijn en extra substraat de snelheid nauwelijks meer verhoogt."
+    },
+    {
+      "term": "Competitieve remming",
+      "definition": "Remming waarbij substraat en remmer elkaar uitsluiten bij binding aan het enzym."
+    },
+    {
+      "term": "Stofwisseling",
+      "definition": "Geheel van de chemische omzettingen in een cel of organisme."
+    },
+    {
+      "term": "Negatieve terugkoppeling",
+      "definition": "Regeling waarbij het gevolg van een verandering die verandering afzwakt. Een voorbeeld is een eindproduct dat een eerdere omzetting in zijn eigen route remt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gemiddelde productvorming per tijdseenheid",
+      "latex": "v=\\frac{n_2-n_1}{t_2-t_1}",
+      "usage": "Deel de toename van de hoeveelheid product door de duur van het tijdvak. Als er ook product wordt verbruikt, meet je de netto toename per tijdseenheid.",
+      "origin": "De helling van de lijn tussen twee punten in een grafiek van hoeveelheid tegen tijd."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "gisting-zonder-cellen",
+      "title": "Gisting zonder cellen",
+      "file": "01-gisting-zonder-cellen.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "voorraad-en-begrenzing",
+      "title": "Voorraad en begrenzing",
+      "file": "02-voorraad-en-begrenzing.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-volgorde-naar-vorm",
+      "title": "Van volgorde naar vorm",
+      "file": "03-van-volgorde-naar-vorm.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-actieve-plaats",
+      "title": "De actieve plaats",
+      "file": "04-de-actieve-plaats.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "reactiesnelheid",
+      "title": "Reactiesnelheid meten",
+      "file": "05-reactiesnelheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "regeling-in-de-cel",
+      "title": "Regeling in de cel",
+      "file": "06-regeling-in-de-cel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-vraag-van-buchner",
+      "title": "De vraag van Buchner",
+      "file": "07-de-vraag-van-buchner.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "traube-fermentwerking-1858",
+    "buchner-celvrije-gisting-1897"
+  ],
+  "people": [
+    "louis-pasteur",
+    "moritz-traube",
+    "buchner"
+  ]
 }

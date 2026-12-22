@@ -1,0 +1,417 @@
+{
+  "title": "Hoofdstuktoets – Energie in de cel",
+  "intro": "Bij de 15 vragen volg je stoffen en energie door de cel. Let bij elke berekening op wat er al is meegeteld en welke uitkomst er wordt gevraagd.",
+  "questions": [
+    {
+      "id": "03-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "atp"
+      ],
+      "question": "Wat verklaart dat een membraanpomp zowel bij afbraak van glucose als bij afbraak van vetzuren kan blijven werken?",
+      "type": "choice",
+      "choices": [
+        "Beide brandstoffen passen op de bindingsplaats voor ATP.",
+        "Uit beide afbraakroutes kan de cel ATP verkrijgen.",
+        "Een membraanpomp neemt alle warmte uit de omgeving op."
+      ],
+      "answer": "Uit beide afbraakroutes kan de cel ATP verkrijgen.",
+      "feedback": [
+        {
+          "answer": "Beide brandstoffen passen op de bindingsplaats voor ATP.",
+          "message": "De bindingsplaats herkent de bouw van ATP."
+        },
+        {
+          "answer": "Een membraanpomp neemt alle warmte uit de omgeving op.",
+          "message": "Warmte alleen verzorgt de gerichte veranderingen van de pomp niet."
+        }
+      ],
+      "solution": [
+        "Beide brandstoffen kunnen bijdragen aan de vorming van ATP. Het eiwit gebruikt vervolgens ATP om ionen te verplaatsen."
+      ]
+    },
+    {
+      "id": "03-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "atp"
+      ],
+      "context": "Een gesloten rekenmodel begint met 600 ATP-moleculen. Tijdens een tijdvak ontstaan 260 nieuwe ATP-moleculen. Op het einde zijn er 550 aanwezig.",
+      "question": "Hoeveel ATP-moleculen zijn in dit tijdvak verbruikt?",
+      "type": "numeric",
+      "answer": 310,
+      "unit": "ATP-moleculen",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "De afname van de voorraad is kleiner dan het verbruik doordat ook ATP is gevormd."
+        }
+      ],
+      "solution": [
+        "Zonder verbruik zouden er $600+260=860$ ATP-moleculen zijn.",
+        "Er zijn er $860-550=310$ verbruikt."
+      ]
+    },
+    {
+      "id": "03-T03",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Waar vindt in een menselijke spiercel de eerste afbraak van vrije glucose tot twee pyruvaatmoleculen plaats?",
+      "type": "choice",
+      "choices": [
+        "In de matrix van het mitochondrium.",
+        "In het binnenmembraan van het mitochondrium.",
+        "In het cytosol."
+      ],
+      "answer": "In het cytosol.",
+      "feedback": [
+        {
+          "answer": "In de matrix van het mitochondrium.",
+          "message": "Daar vindt de omzetting van pyruvaat naar acetyl-CoA plaats."
+        },
+        {
+          "answer": "In het binnenmembraan van het mitochondrium.",
+          "message": "Daar bevinden zich de ademhalingsketen en ATP-synthase."
+        }
+      ],
+      "solution": [
+        "De glycolyse speelt zich af in het cytosol. Pyruvaat kan daarna naar een mitochondrium gaan."
+      ]
+    },
+    {
+      "id": "03-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Zet de stappen van aerobe glucoseafbraak op volgorde. Volg daarbij de vorming van de eerste citraatmoleculen vanaf vrije glucose.",
+      "type": "order",
+      "answer": [
+        "De suiker met zes koolstofatomen wordt in de glycolyse gesplitst.",
+        "In het cytosol ontstaat pyruvaat.",
+        "Pyruvaat levert in de matrix een acetylgroep.",
+        "De acetylgroep wordt met oxaalacetaat opgenomen in citraat."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De suiker met zes koolstofatomen wordt in de glycolyse gesplitst.",
+            "Pyruvaat levert in de matrix een acetylgroep.",
+            "In het cytosol ontstaat pyruvaat.",
+            "De acetylgroep wordt met oxaalacetaat opgenomen in citraat."
+          ],
+          "message": "Pyruvaat is eerst als uitgangsstof nodig voor de vorming van de acetylgroep."
+        }
+      ],
+      "solution": [
+        "Na de splitsing levert de glycolyse pyruvaat. Dat moet een koolstofatoom verliezen voordat de resterende groep zich met oxaalacetaat kan verbinden."
+      ]
+    },
+    {
+      "id": "03-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration",
+        "atp"
+      ],
+      "context": "Per glucose worden in de eerste stappen twee ATP gebruikt. Daarna ontstaan twee takken die elk twee ATP vormen.",
+      "question": "Hoeveel ATP-moleculen levert de glycolyse van zeven glucosemoleculen netto op?",
+      "type": "numeric",
+      "answer": 14,
+      "unit": "ATP-moleculen",
+      "feedback": [
+        {
+          "answer": 28,
+          "message": "De twee verbruikte ATP per glucose moeten van de vorming af."
+        }
+      ],
+      "solution": [
+        "Per glucose ontstaan vier ATP en zijn er twee nodig. Zeven glucosemoleculen geven netto $7\\times(4-2)=14$ ATP-moleculen."
+      ]
+    },
+    {
+      "id": "03-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "fermentation"
+      ],
+      "context": "Een volwassen rode bloedcel van een mens vormt uit glucose twee lactaatmoleculen. De cel bevat geen mitochondriën.",
+      "question": "Welk product neemt bij deze route rechtstreeks de elektronen van NADH op?",
+      "type": "choice",
+      "choices": [
+        "Pyruvaat.",
+        "Zuurstof.",
+        "Koolstofdioxide."
+      ],
+      "answer": "Pyruvaat.",
+      "feedback": [
+        {
+          "answer": "Zuurstof.",
+          "message": "De genoemde cel mist de mitochondriale ademhalingsketen."
+        },
+        {
+          "answer": "Koolstofdioxide.",
+          "message": "Bij de vorming van lactaat blijven alle drie de koolstofatomen in het molecuul."
+        }
+      ],
+      "solution": [
+        "Pyruvaat neemt elektronen op en wordt lactaat. Daarbij komt de geoxideerde drager opnieuw beschikbaar voor de glycolyse."
+      ]
+    },
+    {
+      "id": "03-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Een zuurstofmolecuul neemt in de ademhalingsketen vier elektronen op en levert met protonen twee watermoleculen. Hoeveel watermoleculen ontstaan in deze stap bij de overdracht van 48 elektronen aan zuurstof?",
+      "type": "numeric",
+      "answer": 24,
+      "unit": "watermoleculen",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Dit is het aantal zuurstofmoleculen. Elk daarvan levert twee watermoleculen."
+        }
+      ],
+      "solution": [
+        "Er zijn $48/4=12$ zuurstofmoleculen nodig. Deze leveren $12\\times2=24$ watermoleculen."
+      ]
+    },
+    {
+      "id": "03-T08",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "fermentation"
+      ],
+      "context": "Bij alcoholische gisting gaan alle koolstofatomen uit 21 glucosemoleculen naar ethanol en 42 moleculen koolstofdioxide. Glucose bevat zes koolstofatomen per molecuul.",
+      "question": "Hoeveel koolstofatomen uit de glucose zijn na de beschreven omzetting in ethanol aanwezig?",
+      "type": "numeric",
+      "answer": 84,
+      "unit": "koolstofatomen",
+      "feedback": [
+        {
+          "answer": 42,
+          "message": "Je telt de koolstof in het gas. Zoek de koolstof in het andere product."
+        }
+      ],
+      "solution": [
+        "De uitgangshoeveelheid bevat $21\\times6=126$ koolstofatomen. De 42 koolstofdioxidemoleculen bevatten 42 koolstofatomen.",
+        "In ethanol blijven $126-42=84$ koolstofatomen over."
+      ]
+    },
+    {
+      "id": "03-T09",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration",
+        "atp"
+      ],
+      "question": "Zet de onderzoeksmomenten in historische volgorde, het vroegste eerst. Onderscheid bij Mitchell zijn eerste voorstel van zijn latere terugblik.",
+      "type": "order",
+      "answer": [
+        "Lavoisier en Laplace beschrijven de ijscalorimeter.",
+        "Krebs en Johnson beschrijven de citroenzuurcyclus.",
+        "Mitchell stelt de chemiosmotische hypothese voor.",
+        "Mitchell kijkt in zijn Nobellezing terug op zijn hypothese."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lavoisier en Laplace beschrijven de ijscalorimeter.",
+            "Mitchell stelt de chemiosmotische hypothese voor.",
+            "Krebs en Johnson beschrijven de citroenzuurcyclus.",
+            "Mitchell kijkt in zijn Nobellezing terug op zijn hypothese."
+          ],
+          "message": "De cyclus werd al in 1937 beschreven. De hypothese over de koppeling via het membraan volgde in 1961."
+        }
+      ],
+      "solution": [
+        "De calorimeterbeschrijving dateert uit 1783. De cyclus werd in 1937 beschreven. Mitchells voorstel uit 1961 ging vooraf aan zijn Nobellezing in 1978."
+      ]
+    },
+    {
+      "id": "03-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "context": "Een model start met ongemerkt oxaalacetaat en een acetylgroep met twee gemerkte koolstofatomen. Na één omloop bevat het oxaalacetaat twee gemerkte koolstofatomen en komt er ongemerkt koolstofdioxide vrij.",
+      "question": "Welke uitspraak over de resultaten van het model is verantwoord?",
+      "type": "choice",
+      "choices": [
+        "De eerste omloop heeft de twee aangevoerde C-atomen al volledig verwijderd.",
+        "De terugvorming van oxaalacetaat vereist dat alle oorspronkelijke atomen behouden blijven.",
+        "De cyclus herstelt het type molecuul terwijl de herkomst van de atomen verandert."
+      ],
+      "answer": "De cyclus herstelt het type molecuul terwijl de herkomst van de atomen verandert.",
+      "feedback": [
+        {
+          "answer": "De eerste omloop heeft de twee aangevoerde C-atomen al volledig verwijderd.",
+          "message": "De nieuwe atomen zijn teruggevonden in het oxaalacetaat."
+        },
+        {
+          "answer": "De terugvorming van oxaalacetaat vereist dat alle oorspronkelijke atomen behouden blijven.",
+          "message": "De merktekens verraden juist een verandering van herkomst."
+        }
+      ],
+      "solution": [
+        "Oxaalacetaat wordt teruggevormd. Twee van zijn koolstofatomen dragen na afloop het merkteken dat aanvankelijk alleen in de acetylgroep zat."
+      ]
+    },
+    {
+      "id": "03-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "cellular-respiration",
+        "atp"
+      ],
+      "context": "Reken per glucose met tien NADH die via de gekozen ingangen gemiddeld elk 2,5 ATP opleveren en twee $\\mathrm{FADH_2}$ die elk 1,5 ATP opleveren. Er komen bovendien netto vier ATP-equivalenten direct uit de reacties.",
+      "question": "Hoeveel ATP-equivalenten levert de volledige verwerking van drie glucosemoleculen in dit model op?",
+      "type": "numeric",
+      "answer": 96,
+      "unit": "ATP-equivalenten",
+      "feedback": [
+        {
+          "answer": 84,
+          "message": "Je hebt de rechtstreeks gevormde vier per glucose nog niet meegerekend."
+        }
+      ],
+      "solution": [
+        "Per glucose is de bijdrage van de dragers $10\\times2{,}5+2\\times1{,}5=28$ ATP-equivalenten.",
+        "Met de rechtstreeks gevormde vier krijg je $3\\times(28+4)=96$ ATP-equivalenten."
+      ]
+    },
+    {
+      "id": "03-T12",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "context": "Twee modelmembranen dragen per seconde evenveel elektronen aan zuurstof over. Beide beschikken over voldoende ADP en fosfaat. A levert 80 ATP per seconde en B levert er 45.",
+      "question": "Welke verandering kan verklaren dat systeem B minder ATP levert dan systeem A?",
+      "type": "choice",
+      "choices": [
+        "B draagt geen elektronen aan zuurstof over.",
+        "Bij B keren meer protonen buiten ATP-synthase om terug.",
+        "B heeft geen ADP beschikbaar."
+      ],
+      "answer": "Bij B keren meer protonen buiten ATP-synthase om terug.",
+      "feedback": [
+        {
+          "answer": "B draagt geen elektronen aan zuurstof over.",
+          "message": "Beide dragen volgens de waarneming evenveel elektronen aan zuurstof over."
+        },
+        {
+          "answer": "B heeft geen ADP beschikbaar.",
+          "message": "Volgens de gegevens is in beide systemen genoeg ADP aanwezig."
+        }
+      ],
+      "solution": [
+        "De alternatieve terugweg koppelt de protonenstroom deels los van ATP-vorming. Bij dezelfde elektronenoverdracht kan de ATP-opbrengst dus dalen."
+      ]
+    },
+    {
+      "id": "03-T13",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "fermentation",
+        "cellular-respiration"
+      ],
+      "context": "Een model kent uitsluitend volledige aerobe glucoseafbraak en melkzuurgisting. Alle koolstof uit de verwerkte glucose wordt teruggevonden in 18 lactaatmoleculen en 12 koolstofdioxidemoleculen.",
+      "question": "Welke van de twee toegestane routes draagt bij aan de gemeten omzetting?",
+      "type": "choice",
+      "choices": [
+        "Beide routes dragen bij.",
+        "Alleen de volledige aerobe afbraak.",
+        "Alleen de melkzuurgisting."
+      ],
+      "answer": "Beide routes dragen bij.",
+      "feedback": [
+        {
+          "answer": "Alleen de volledige aerobe afbraak.",
+          "message": "Die zou alle koolstof in koolstofdioxide terugbrengen en geen lactaat opleveren."
+        },
+        {
+          "answer": "Alleen de melkzuurgisting.",
+          "message": "Daarbij blijft alle koolstof in lactaat. De vorming van koolstofdioxide vraagt hier een andere route."
+        }
+      ],
+      "solution": [
+        "Lactaat wijst binnen deze twee mogelijkheden op gisting. De netto vorming van koolstofdioxide vereist ook volledige aerobe afbraak."
+      ]
+    },
+    {
+      "id": "03-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "context": "Zonder stof A is de zuurstofopname 23 eenheden en met A 40. Oxidatie van A zelf kan maximaal 5 eenheden kosten.",
+      "question": "Zet de stappen in de redenering in volgorde, van de twee ruwe metingen naar een mogelijke verklaring. Gebruik de toename om de bovengrens te toetsen.",
+      "type": "order",
+      "answer": [
+        "Bereken het verschil tussen de opnamen met en zonder A.",
+        "Vergelijk de extra opname met de maximale bijdrage van A.",
+        "Bepaal welk deel van het verschil minstens onverklaard blijft.",
+        "Stel een verklaring voor de resterende opname voor."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vergelijk de extra opname met de maximale bijdrage van A.",
+            "Bereken het verschil tussen de opnamen met en zonder A.",
+            "Bepaal welk deel van het verschil minstens onverklaard blijft.",
+            "Stel een verklaring voor de resterende opname voor."
+          ],
+          "message": "Je kunt de extra opname pas vergelijken met de bovengrens als je de controle hebt afgetrokken."
+        }
+      ],
+      "solution": [
+        "De toename is 17 eenheden. De bovengrens is 5, zodat minstens 12 eenheden om uitleg vragen. Mogelijk bevordert A de omzetting van een andere stof."
+      ]
+    },
+    {
+      "id": "03-T15",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "fermentation",
+        "atp"
+      ],
+      "context": "Een modelcel verwerkt 40 glucosemoleculen en vormt netto 360 ATP. Er zijn twee mogelijke routes. Volledige aerobe afbraak levert in dit model precies 30 ATP per glucose en melkzuurgisting precies 2 ATP.",
+      "question": "Welk percentage van de glucosemoleculen volgt de aerobe route? Geef een geheel aantal procent.",
+      "type": "numeric",
+      "answer": 25,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Tien is het aantal moleculen. Reken dit om naar een percentage van de veertig."
+        }
+      ],
+      "solution": [
+        "Bij uitsluitend gisting ontstaan $40\\times2=80$ ATP. Er zijn dus $360-80=280$ ATP extra.",
+        "Elke glucose die de aerobe route volgt levert $30-2=28$ extra ATP. Dat zijn $280/28=10$ glucosemoleculen.",
+        "Het aandeel is $10/40\\times100=25$ procent."
+      ]
+    }
+  ]
+}

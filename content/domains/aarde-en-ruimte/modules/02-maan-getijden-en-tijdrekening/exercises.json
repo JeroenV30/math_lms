@@ -1,0 +1,907 @@
+{
+  "exercises": [
+    {
+      "id": "02-001",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Bij eerste kwartier zie je een halve maanschijf verlicht. Welk deel van het hele maanoppervlak krijgt dan bij benadering direct zonlicht?",
+      "hints": [
+        "Denk aan de kant van de maan die je vanaf de aarde niet ziet."
+      ],
+      "solution": [
+        "Bij vrijwel evenwijdige zonnestralen krijgt een halve bol licht. Je ziet bij eerste kwartier slechts een deel van die verlichte helft."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een kwart.",
+        "De helft.",
+        "Het hele oppervlak."
+      ],
+      "answer": "De helft.",
+      "feedback": [
+        {
+          "answer": "Een kwart.",
+          "message": "Een kwart van de hele bol is op dat moment zowel zichtbaar als verlicht. Een ander verlicht deel ligt buiten je blikveld."
+        },
+        {
+          "answer": "Het hele oppervlak.",
+          "message": "Op de helft die van de zon af is gekeerd, valt geen direct zonlicht."
+        }
+      ]
+    },
+    {
+      "id": "02-002",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "moon"
+      ],
+      "question": "Begin bij nieuwe maan en orden de vier hoofdfasen binnen één cyclus in de tijd.",
+      "hints": [
+        "De maan is eerst wassend."
+      ],
+      "solution": [
+        "Na nieuwe maan neemt het verlichte deel toe tot volle maan. In de tweede helft van de cyclus neemt het af."
+      ],
+      "type": "order",
+      "answer": [
+        "Nieuwe maan",
+        "Eerste kwartier",
+        "Volle maan",
+        "Laatste kwartier"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Nieuwe maan",
+            "Eerste kwartier",
+            "Laatste kwartier",
+            "Volle maan"
+          ],
+          "message": "Het laatste kwartier is de afnemende halve maan na volle maan."
+        }
+      ]
+    },
+    {
+      "id": "02-003",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "moon",
+        "calendar"
+      ],
+      "question": "Hoeveel dagen langer duurt een synodische maand van 29,53 dagen dan een siderische maand van 27,32 dagen? Geef twee decimalen.",
+      "hints": [
+        "Trek de kortere periode van de langere af."
+      ],
+      "solution": [
+        "Je vindt $29{,}53-27{,}32=2{,}21$ dagen.",
+        "Na een omloop ten opzichte van de sterren moet de maan de veranderde richting naar de zon nog inhalen."
+      ],
+      "type": "decimal",
+      "answer": 2.21,
+      "unit": "dagen",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 56.85,
+          "message": "Je hebt de twee perioden opgeteld. Gevraagd is het verschil."
+        }
+      ]
+    },
+    {
+      "id": "02-004",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Stel dat de maan in 27,32 dagen met constante hoeksnelheid één volle omloop langs de sterren maakt. Over hoeveel graden verplaatst ze zich in 3 dagen? Rond af op één decimaal.",
+      "hints": [
+        "Bepaal eerst de hoek per dag."
+      ],
+      "solution": [
+        "In een omloop legt de maan $360^\\circ$ af.",
+        "Na drie dagen is dat $360^\\circ\\times3/27{,}32\\approx39{,}5^\\circ$."
+      ],
+      "type": "decimal",
+      "answer": 39.5,
+      "unit": "°",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 13.2,
+          "message": "Dat is de verplaatsing per dag. Je meet drie dagen lang."
+        }
+      ]
+    },
+    {
+      "id": "02-005",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon"
+      ],
+      "question": "Een maanbewoner kijkt vanuit het midden van de achterkant van de maan naar de hemel. Het is op aarde nieuwe maan. Welke situatie past bij het model van gebonden rotatie?",
+      "hints": [
+        "Waar ligt de door de zon beschenen helft bij nieuwe maan?"
+      ],
+      "solution": [
+        "Bij nieuwe maan staat de maan tussen de aarde en de zon. De achterkant staat in het zonlicht en de aarde ligt voor deze bewoner achter de horizon."
+      ],
+      "type": "choice",
+      "choices": [
+        "Het is er altijd nacht doordat de maan ons dezelfde kant toekeert.",
+        "De aarde staat hoog boven de horizon en bedekt de zon.",
+        "Het is er dag en de aarde is er niet zichtbaar."
+      ],
+      "answer": "Het is er dag en de aarde is er niet zichtbaar.",
+      "feedback": [
+        {
+          "answer": "Het is er altijd nacht doordat de maan ons dezelfde kant toekeert.",
+          "message": "Gebonden rotatie beschrijft de draaiing ten opzichte van de aarde. Ook de achterkant ontvangt zonlicht."
+        },
+        {
+          "answer": "De aarde staat hoog boven de horizon en bedekt de zon.",
+          "message": "Vanuit het midden van de achterkant is de aarde niet zichtbaar."
+        }
+      ]
+    },
+    {
+      "id": "02-006",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Tijdens een volle maan schuift in enkele uren een gebogen schaduw over de maanschijf. Welke volgorde langs de lichtweg past bij die waarneming?",
+      "hints": [
+        "Zoek het lichaam dat de schaduw op de maan werpt."
+      ],
+      "solution": [
+        "De aarde onderschept bij een maansverduistering het licht tussen de zon en de maan."
+      ],
+      "type": "choice",
+      "choices": [
+        "Aarde, zon, maan.",
+        "Zon, maan, aarde.",
+        "Zon, aarde, maan."
+      ],
+      "answer": "Zon, aarde, maan.",
+      "feedback": [
+        {
+          "answer": "Zon, maan, aarde.",
+          "message": "Dan kan de maan een schaduw op de aarde werpen. Dit past bij nieuwe maan."
+        },
+        {
+          "answer": "Aarde, zon, maan.",
+          "message": "De beschrijving begint bij de lichtbron. De maan draait bovendien om de aarde, ruim binnen de afstand tot de zon."
+        }
+      ]
+    },
+    {
+      "id": "02-007",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "In een model ligt de maan op 50 cm van het aardmiddelpunt. Bij de grootste afwijking van het vlak van de aardbaan is de hoogte boven dat vlak 8,7% van die afstand. Hoeveel cm is die hoogte? Geef twee decimalen.",
+      "hints": [
+        "Schrijf 8,7% als een breuk met noemer 100."
+      ],
+      "solution": [
+        "Je vermenigvuldigt de afstand met $8{,}7/100=0{,}087$.",
+        "De hoogte is $50\\ \\text{cm}\\times0{,}087=4{,}35\\ \\text{cm}$."
+      ],
+      "type": "decimal",
+      "answer": 4.35,
+      "unit": "cm",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 43.5,
+          "message": "Dat is 87% van de afstand. Deel het percentage door honderd."
+        }
+      ]
+    },
+    {
+      "id": "02-008",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon"
+      ],
+      "question": "De maan staat bij volle maan ver van beide knopen van haar baan. Wat verwacht je bij die volle maan?",
+      "hints": [
+        "Vergelijk de hoogte van de maan met die van de aardse schaduw."
+      ],
+      "solution": [
+        "Bij volle maan kan de aarde een schaduw op de maan werpen. Ver van de knopen gaat de maan boven of onder die schaduw langs."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een totale maansverduistering.",
+        "Een normale volle maan zonder verduistering.",
+        "Een ringvormige zonsverduistering."
+      ],
+      "answer": "Een normale volle maan zonder verduistering.",
+      "feedback": [
+        {
+          "answer": "Een totale maansverduistering.",
+          "message": "Voor een totale verduistering moet de hele maan in de kernschaduw komen. De fase alleen volstaat niet."
+        },
+        {
+          "answer": "Een ringvormige zonsverduistering.",
+          "message": "Een zonsverduistering vereist nieuwe maan."
+        }
+      ]
+    },
+    {
+      "id": "02-009",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Een waarnemer op de maan ziet de aarde een deel van de zonneschijf bedekken. Een deel van de zon is nog direct zichtbaar. Waar staat de waarnemer?",
+      "hints": [
+        "Let op het verschil tussen gedeeltelijke en volledige afdekking."
+      ],
+      "solution": [
+        "In de halfschaduw blijft een deel van de lichtbron zichtbaar."
+      ],
+      "type": "choice",
+      "choices": [
+        "In de halfschaduw van de aarde.",
+        "In de kernschaduw van de aarde.",
+        "Buiten iedere aardse schaduw."
+      ],
+      "answer": "In de halfschaduw van de aarde.",
+      "feedback": [
+        {
+          "answer": "Buiten iedere aardse schaduw.",
+          "message": "Daar zou de hele zonneschijf zichtbaar zijn."
+        },
+        {
+          "answer": "In de kernschaduw van de aarde.",
+          "message": "Vanuit de kernschaduw is de hele zonneschijf afgedekt."
+        }
+      ]
+    },
+    {
+      "id": "02-010",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "calendar"
+      ],
+      "question": "Vandaag valt nieuwe maan samen met een passage door de stijgende knoop. De tijd tot de volgende nieuwe maan is in een model 29,53 dagen en die tot de volgende passage door de stijgende knoop 27,21 dagen. Hoeveel dagen is de maan bij de volgende nieuwe maan al voorbij die passage? Geef twee decimalen.",
+      "hints": [
+        "Beide perioden beginnen op hetzelfde tijdstip."
+      ],
+      "solution": [
+        "De knoop wordt eerst bereikt.",
+        "Bij nieuwe maan is sinds de passage $29{,}53-27{,}21=2{,}32$ dagen verstreken."
+      ],
+      "type": "decimal",
+      "answer": 2.32,
+      "unit": "dagen",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 27.21,
+          "message": "Dat is de hele periode tussen de knooppassages."
+        }
+      ]
+    },
+    {
+      "id": "02-011",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "observation",
+        "scale"
+      ],
+      "question": "Een opening van 4 mm op 45 cm van je oog bedekt de maanschijf precies. Op welke afstand van je oog in cm past de schijf precies in een opening van 6 mm? Geef je antwoord op één decimaal.",
+      "hints": [
+        "De verhouding tussen diameter en afstand blijft gelijk."
+      ],
+      "solution": [
+        "De opening is $6/4=1{,}5$ keer zo breed.",
+        "De afstand moet met dezelfde factor toenemen tot $45\\ \\text{cm}\\times1{,}5=67{,}5\\ \\text{cm}$."
+      ],
+      "type": "decimal",
+      "answer": 67.5,
+      "unit": "cm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Met een grotere opening moet je juist verder van je oog af om dezelfde hoek te houden."
+        }
+      ]
+    },
+    {
+      "id": "02-012",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Op twee beelden met dezelfde vergroting vult de maan precies evenveel beeldpunten als een veel verder gelegen bol. Wat kun je daaruit afleiden?",
+      "hints": [
+        "Welke grootte geeft een foto rechtstreeks weer?"
+      ],
+      "solution": [
+        "De hoekdiameters zijn gelijk. Bij dezelfde hoek hoort op grotere afstand een grotere diameter."
+      ],
+      "type": "choice",
+      "choices": [
+        "De verre bol heeft een grotere werkelijke diameter.",
+        "De twee diameters in kilometer zijn gelijk.",
+        "De maan is in werkelijkheid groter dan de verre bol."
+      ],
+      "answer": "De verre bol heeft een grotere werkelijke diameter.",
+      "feedback": [
+        {
+          "answer": "De twee diameters in kilometer zijn gelijk.",
+          "message": "Een gelijke hoekdiameter zegt iets over de verhouding van diameter en afstand."
+        },
+        {
+          "answer": "De maan is in werkelijkheid groter dan de verre bol.",
+          "message": "Een kleinere bol zou op grotere afstand nog kleiner lijken."
+        }
+      ]
+    },
+    {
+      "id": "02-013",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "scale"
+      ],
+      "question": "Een lichtpuls gaat in totaal 2,50 s heen en terug tussen een sterrenwacht en een reflector. Neem een lichtsnelheid van 300.000 km/s en gelijke afstanden voor beide reizen. Bereken de enkele afstand in hele km.",
+      "hints": [
+        "Hoeveel tijd duurt één enkele reis?"
+      ],
+      "solution": [
+        "Een enkele reis duurt $2{,}50/2=1{,}25$ s.",
+        "De afstand is $300\\,000\\ \\text{km/s}\\times1{,}25\\ \\text{s}=375\\,000\\ \\text{km}$."
+      ],
+      "type": "numeric",
+      "answer": 375000,
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 750000,
+          "message": "Dit is de lengte van de heenweg en de terugweg samen."
+        }
+      ]
+    },
+    {
+      "id": "02-014",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "scale"
+      ],
+      "question": "Een reflector bevindt zich in een model op 390.000 km van een station. Licht reist met 300.000 km/s. Na hoeveel seconden komt een teruggekaatste puls weer bij het station aan? Geef één decimaal.",
+      "hints": [
+        "De puls legt de afstand twee keer af."
+      ],
+      "solution": [
+        "De reis is $2\\times390\\,000=780\\,000$ km lang.",
+        "De verstreken tijd is $780\\,000\\ \\text{km}/(300\\,000\\ \\text{km/s})=2{,}6\\ \\text{s}$."
+      ],
+      "type": "decimal",
+      "answer": 2.6,
+      "unit": "s",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1.3,
+          "message": "Na deze tijd bereikt de puls het paneel. Hij moet nog terug."
+        }
+      ]
+    },
+    {
+      "id": "02-015",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "scale"
+      ],
+      "question": "In een model is de aarde 6,4 cm breed. Neem voor de echte aarddiameter 12.800 km en voor de afstand tussen de middelpunten van aarde en maan 384.000 km. Hoeveel cm liggen de middelpunten in dit model uit elkaar? Geef een geheel aantal cm.",
+      "hints": [
+        "Hoe vaak past de aarddiameter in de afstand?"
+      ],
+      "solution": [
+        "De afstand omvat $384\\,000/12\\,800=30$ aarddiameters.",
+        "Dat is op schaal $30\\times6{,}4\\ \\text{cm}=192\\ \\text{cm}$."
+      ],
+      "type": "numeric",
+      "answer": 192,
+      "unit": "cm",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Dit is het aantal aarddiameters. Reken nog om naar centimeters op schaal."
+        }
+      ]
+    },
+    {
+      "id": "02-016",
+      "mode": "challenge",
+      "difficulty": 3,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "question": "Twee sterrenwachten ontvangen op dezelfde dag iets verschillende looptijden voor laserlicht van en naar dezelfde maanreflector. Een onderzoeker besluit daaruit dat er een klok kapot is. Geef twee andere verklaringen en beschrijf hoe je een ervan zou controleren.",
+      "hints": [
+        "Bedenk waar de uiteinden van het meettraject liggen en door welke lagen het licht reist."
+      ],
+      "solution": [
+        "De stations kunnen op verschillende afstanden van het paneel liggen doordat ze op verschillende plekken op de aardbol staan. Ook de lengte van de lichtweg door de dampkring kan verschillen.",
+        "Bereken voor de twee posities op het meettijdstip de verwachte afstanden tot het paneel. Vergelijk het voorspelde tijdverschil met het gemeten verschil. Pas na zulke correcties kun je de klokken beoordelen."
+      ],
+      "type": "text",
+      "answer": "De plaats van het station en de weg door de dampkring kunnen verschillen. Vergelijk de gemeten tijden met de tijden die uit de stationsposities volgen."
+    },
+    {
+      "id": "02-017",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "question": "Een peilschaal geeft bij hoogwater 1,47 m en bij het aangrenzende laagwater −0,63 m aan. Bereken het getijverschil in meter op twee decimalen.",
+      "hints": [
+        "Teken een verticale as en markeer beide standen."
+      ],
+      "solution": [
+        "Trek de lage stand van de hoge af.",
+        "Het verschil is $1{,}47\\ \\text{m}-(-0{,}63\\ \\text{m})=2{,}10\\ \\text{m}$."
+      ],
+      "type": "decimal",
+      "answer": 2.1,
+      "unit": "m",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.84,
+          "message": "De lage stand ligt onder nul. Om vanaf die stand op nul te komen stijgt het water al 0,63 m."
+        }
+      ]
+    },
+    {
+      "id": "02-018",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "moon"
+      ],
+      "question": "Je staat aan de kant van de aarde die het verst van de maan ligt. Hoe is de versnelling door de maan daar gericht en hoe groot is ze vergeleken met die in het aardmiddelpunt? Bekijk de versnellingen voordat je ze van elkaar aftrekt.",
+      "hints": [
+        "De zwaartekracht van de maan is aantrekkend."
+      ],
+      "solution": [
+        "Ook aan de verste kant is de versnelling naar de maan gericht. De grotere afstand maakt haar kleiner dan in het middelpunt."
+      ],
+      "type": "choice",
+      "choices": [
+        "Naar de maan en kleiner dan in het middelpunt.",
+        "Van de maan af.",
+        "Naar de maan en groter dan in het middelpunt."
+      ],
+      "answer": "Naar de maan en kleiner dan in het middelpunt.",
+      "feedback": [
+        {
+          "answer": "Van de maan af.",
+          "message": "Die richting verschijnt pas als je de versnelling van het middelpunt aftrekt."
+        },
+        {
+          "answer": "Naar de maan en groter dan in het middelpunt.",
+          "message": "De verre kant ligt verder van de maan dan het middelpunt en ondervindt minder aantrekking."
+        }
+      ]
+    },
+    {
+      "id": "02-019",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "moon"
+      ],
+      "question": "Zet de vier plaatsen op de lijn door de middelpunten van aarde en maan in volgorde van de kleinste naar de grootste versnelling door de maan. Beschouw alleen de aantrekkingskracht van de maan.",
+      "hints": [
+        "Begin zo ver mogelijk van de maan."
+      ],
+      "solution": [
+        "De grootte van de versnelling door de maan neemt toe naarmate de afstand tot de maan kleiner wordt."
+      ],
+      "type": "order",
+      "answer": [
+        "Aardoppervlak aan de verre kant",
+        "Middelpunt van de aarde",
+        "Halverwege het middelpunt en de nabije kant",
+        "Aardoppervlak aan de nabije kant"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Aardoppervlak aan de verre kant",
+            "Halverwege het middelpunt en de nabije kant",
+            "Middelpunt van de aarde",
+            "Aardoppervlak aan de nabije kant"
+          ],
+          "message": "Het punt halverwege aan de nabije kant ligt dichter bij de maan dan het middelpunt."
+        }
+      ]
+    },
+    {
+      "id": "02-020",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "calendar"
+      ],
+      "question": "Om 09.15 uur is het hoogwater. In een model duurt het 12 uur en 25 minuten tot het volgende hoogwater. Hoeveel minuten na 21.00 uur is dat volgende hoogwater? Geef een geheel aantal minuten.",
+      "hints": [
+        "Tel eerst twaalf uur bij 09.15 uur op."
+      ],
+      "solution": [
+        "Na twaalf uur is het 21.15 uur. Tel er 25 minuten bij op.",
+        "Om 21.40 uur is het dus weer hoogwater, 40 minuten na 21.00 uur."
+      ],
+      "type": "numeric",
+      "answer": 40,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Het eerste hoogwater viel al een kwartier na het hele uur."
+        }
+      ]
+    },
+    {
+      "id": "02-021",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "moon"
+      ],
+      "question": "Waarom kan ook bij volle maan springtij optreden terwijl zon en maan aan tegenovergestelde kanten van de aarde staan?",
+      "hints": [
+        "Teken voor beide hemellichamen de vervorming aan de nabije en aan de verre kant."
+      ],
+      "solution": [
+        "Beide getijwerkingen geven een uitrekking in twee tegengestelde richtingen. Bij volle maan vallen de lange assen vrijwel samen."
+      ],
+      "type": "choice",
+      "choices": [
+        "De maan schakelt bij volle maan de aantrekking van de zon uit.",
+        "De volle maan heeft een grotere massa dan de nieuwe maan.",
+        "De twee getijwerkingen versterken elkaar langs dezelfde as."
+      ],
+      "answer": "De twee getijwerkingen versterken elkaar langs dezelfde as.",
+      "feedback": [
+        {
+          "answer": "De maan schakelt bij volle maan de aantrekking van de zon uit.",
+          "message": "Beide aantrekkingen blijven bestaan. Voor getijden vergelijk je de verschillen over de aarde."
+        },
+        {
+          "answer": "De volle maan heeft een grotere massa dan de nieuwe maan.",
+          "message": "De fase verandert het verlichte deel dat je ziet. De massa blijft daarbij gelijk."
+        }
+      ]
+    },
+    {
+      "id": "02-022",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "calendar"
+      ],
+      "question": "Een eenvoudig model heeft twee gelijk verdeelde perioden van springtij per synodische maand van 29,53 dagen. Hoeveel dagen liggen de opeenvolgende maxima van het getijverschil uit elkaar? Rond af op één decimaal.",
+      "hints": [
+        "Hoeveel gelijke tussenpozen passen er in één cyclus?"
+      ],
+      "solution": [
+        "Deel de tijd van de hele cyclus door twee.",
+        "Je vindt $29{,}53/2=14{,}765$ dagen, afgerond 14,8 dagen."
+      ],
+      "type": "decimal",
+      "answer": 14.8,
+      "unit": "dagen",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 7.4,
+          "message": "Dat is ongeveer de tijd van springtij tot doodtij."
+        }
+      ]
+    },
+    {
+      "id": "02-023",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "calendar",
+        "moon"
+      ],
+      "question": "Een maanzonnekalender telt in 19 jaar 235 maanden. Elk jaar heeft twaalf of dertien maanden. Hoeveel jaren hebben dertien maanden? Geef een geheel aantal jaren.",
+      "hints": [
+        "Bereken eerst het aantal maanden zonder extra maanden."
+      ],
+      "solution": [
+        "Negentien jaren van twaalf maanden omvatten $19\\times12=228$ maanden.",
+        "Het verschil is $235-228=7$ maanden. Elk langer jaar levert één maand extra, dus je hebt zeven langere jaren nodig."
+      ],
+      "type": "numeric",
+      "answer": 7,
+      "unit": "jaar",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Twaalf is hier het aantal jaren zonder extra maand."
+        }
+      ]
+    },
+    {
+      "id": "02-024",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "calendar"
+      ],
+      "question": "Een kalender heeft 110 maanden van 29 dagen en 125 maanden van 30 dagen. Hoeveel dagen duurt de hele cyclus? Geef het gehele aantal dagen.",
+      "hints": [
+        "Bereken voor elke soort maand het aantal dagen."
+      ],
+      "solution": [
+        "De korte maanden tellen samen $110\\times29=3\\,190$ dagen.",
+        "De lange tellen $125\\times30=3\\,750$ dagen. Samen zijn het $3\\,190+3\\,750=6\\,940$ dagen."
+      ],
+      "type": "numeric",
+      "answer": 6940,
+      "unit": "dagen",
+      "feedback": [
+        {
+          "answer": 7050,
+          "message": "Je hebt alle maanden als maanden van dertig dagen geteld."
+        }
+      ]
+    },
+    {
+      "id": "02-025",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "moon",
+        "calendar"
+      ],
+      "question": "Na een saros herhaalt de stand van de maan ten opzichte van de zon en de knopen zich ongeveer. De periode omvat naast hele dagen nog bijna acht uur. Waarom ziet een waarnemer in dezelfde stad dan vaak geen tweede totale zonsverduistering?",
+      "hints": [
+        "Wat gebeurt er met een plaats op aarde in acht uur?"
+      ],
+      "solution": [
+        "De aarde draait in acht uur ongeveer een derde slag. De smalle baan van de kernschaduw kan daardoor op heel andere lengtegraden liggen."
+      ],
+      "type": "choice",
+      "choices": [
+        "De maan staat na een saros altijd in het laatste kwartier.",
+        "De aarde is tijdens het deel van een dag verder gedraaid.",
+        "De vorige verduistering maakte de maan tijdelijk ondoorzichtig."
+      ],
+      "answer": "De aarde is tijdens het deel van een dag verder gedraaid.",
+      "feedback": [
+        {
+          "answer": "De maan staat na een saros altijd in het laatste kwartier.",
+          "message": "De saros telt 223 volledige fasecycli. Na een zonsverduistering kom je weer bij nieuwe maan uit."
+        },
+        {
+          "answer": "De vorige verduistering maakte de maan tijdelijk ondoorzichtig.",
+          "message": "Het is de plaats van de schaduw die verandert. Het maanoppervlak laat ook tussen verduisteringen geen zonlicht door."
+        }
+      ]
+    },
+    {
+      "id": "02-026",
+      "mode": "challenge",
+      "difficulty": 3,
+      "topics": [
+        "calendar",
+        "moon"
+      ],
+      "question": "Een kalendercommissie wil elke maand bij nieuwe maan laten beginnen, elk jaar precies twaalf maanden tellen en nieuwjaar dicht bij het begin van de lente houden. Gebruik 29,53 dagen per maand en 365,24 dagen per seizoensjaar. Leg uit waar de eisen botsen en geef één aanpassing.",
+      "hints": [
+        "Bereken de duur van twaalf maanmaanden."
+      ],
+      "solution": [
+        "Twaalf maanmaanden duren ongeveer 354,36 dagen. Dat scheelt 10,88 dagen per jaar. Nieuwjaar valt zo steeds eerder in het seizoensjaar.",
+        "Laat in sommige jaren een extra maanmaand toe. Je kunt ook de koppeling met nieuwe maan loslaten en een zonnekalender gebruiken."
+      ],
+      "type": "text",
+      "answer": "Een jaar van twaalf maanmaanden is ongeveer elf dagen te kort. Met af en toe een extra maand kun je de seizoenen blijven volgen."
+    },
+    {
+      "id": "02-027",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "question": "In een oefenhaven geeft de peilschaal 2,30 m bij hoogwater en 0,10 m bij het volgende laagwater aan. Bereken het getijverschil in meter met één decimaal.",
+      "hints": [
+        "Beide getallen zijn positief."
+      ],
+      "solution": [
+        "Trek de lage stand af van de hoge.",
+        "Het verschil is $2{,}30-0{,}10=2{,}20$ m, dus 2,2 m."
+      ],
+      "type": "decimal",
+      "answer": 2.2,
+      "unit": "m",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 2.4,
+          "message": "Je telt de stand bij laagwater op. Die staat nu boven nul."
+        }
+      ]
+    },
+    {
+      "id": "02-028",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "observation",
+        "tides"
+      ],
+      "question": "In haven A staat het peil op 1,70 m en in haven B op 2,10 m. De peilschalen hebben ieder een eigen nulpunt waarvan de onderlinge hoogte onbekend is. Welke conclusie is gerechtvaardigd?",
+      "hints": [
+        "Denk aan de hoogte van het nulpunt van elke liniaal."
+      ],
+      "solution": [
+        "Het verschil van de aflezingen is 0,40 m. Voor de werkelijke hoogten ten opzichte van hetzelfde vlak ontbreken de hoogten van de nulpunten."
+      ],
+      "type": "choice",
+      "choices": [
+        "Het water staat in B precies 40 cm hoger dan in A.",
+        "In B is het water 40 cm dieper.",
+        "De aflezing in B is 40 cm groter. Het werkelijke hoogteverschil is onbekend."
+      ],
+      "answer": "De aflezing in B is 40 cm groter. Het werkelijke hoogteverschil is onbekend.",
+      "feedback": [
+        {
+          "answer": "Het water staat in B precies 40 cm hoger dan in A.",
+          "message": "Dat volgt alleen als de nulpunten op dezelfde hoogte liggen."
+        },
+        {
+          "answer": "In B is het water 40 cm dieper.",
+          "message": "Voor de diepte moet je ook de ligging van de bodem kennen."
+        }
+      ]
+    },
+    {
+      "id": "02-029",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "question": "Een waarnemer berekent een getijverschil van 3,40 m uit twee peilaflezingen. Beide kunnen maximaal 0,05 m afwijken, in beide richtingen. Hoe klein kan het werkelijke getijverschil dan zijn? Geef je antwoord in meter op twee decimalen.",
+      "hints": [
+        "Neem de kleinste mogelijke hoge stand en de grootste mogelijke lage stand."
+      ],
+      "solution": [
+        "De hoge stand kan 0,05 m lager zijn en de lage stand 0,05 m hoger.",
+        "De ondergrens is $3{,}40-0{,}05-0{,}05=3{,}30$ m."
+      ],
+      "type": "decimal",
+      "answer": 3.3,
+      "unit": "m",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 3.35,
+          "message": "Ook de tweede aflezing kan het verschil nog 0,05 m kleiner maken."
+        }
+      ]
+    },
+    {
+      "id": "02-030",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "question": "In een zeearm valt een hoogwater om 18.06 uur bij de monding en om 19.31 uur bij een tweede meetpost. Hoeveel minuten later treedt dit hoogwater op bij de tweede post? Geef het gehele aantal minuten.",
+      "hints": [
+        "Bereken de tijd tot 19.06 uur en dan de rest."
+      ],
+      "solution": [
+        "Van 18.06 uur tot 19.06 uur verstrijken 60 minuten. Tot 19.31 uur komen daar 25 minuten bij.",
+        "De vertraging is 85 minuten."
+      ],
+      "type": "numeric",
+      "answer": 85,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 125,
+          "message": "Eén uur en 25 minuten is geen 125 minuten. Een uur telt 60 minuten."
+        }
+      ]
+    },
+    {
+      "id": "02-031",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "question": "Twee havens hadden op dag 2 en dag 17 een groot getijverschil en op dag 9 een klein getijverschil. In de ene haven kun je na dag 17 nog zes dagen meten, in de andere dagelijks. Ontwerp een toets van de voorspelling dat de grote en kleine verschillen weer ongeveer gelijktijdig optreden. Noem ook een uitkomst die daartegen pleit.",
+      "hints": [
+        "Schat de volgende top en het volgende dal. Kies ook dagen vlak naast je schattingen."
+      ],
+      "solution": [
+        "Het tijdvak tussen de twee grote verschillen is ongeveer 15 dagen. Zoek een klein verschil rond dag 24 en een groot rond dag 32. Meet bijvoorbeeld op dag 23, 24, 25, 31, 32 en 33.",
+        "Bepaal in beide havens het verschil van hoogwater en aangrenzend laagwater. Als de ene reeks rond dag 32 een top vertoont en de andere er juist een minimum heeft, past dat slecht bij de voorspelling. Controleer ook het weer."
+      ],
+      "type": "text",
+      "answer": "Vergelijk per haven de getijverschillen rond dag 24 en 32. Een top in de ene reeks tegelijk met een dal in de andere spreekt de voorspelling tegen."
+    },
+    {
+      "id": "02-032",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "moon",
+        "scale"
+      ],
+      "question": "Op een foto met vaste vergroting is de volle maan 95 beeldpunten breed bij een afstand van 400.000 km. Op een tweede foto is ze 100 beeldpunten breed. Neem aan dat de breedte omgekeerd evenredig is met de afstand. Bereken de tweede afstand in hele km.",
+      "hints": [
+        "Houd het product van breedte en afstand gelijk."
+      ],
+      "solution": [
+        "Noem de tweede afstand $d$. Dan is $100d=95\\times400\\,000\\ \\text{km}$.",
+        "De uitkomst is $d=380\\,000\\ \\text{km}$. Het grotere beeld past bij de kleinere afstand."
+      ],
+      "type": "numeric",
+      "answer": 380000,
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 420000,
+          "message": "Een groter beeld hoort in dit model bij een kleinere afstand."
+        }
+      ]
+    }
+  ]
+}

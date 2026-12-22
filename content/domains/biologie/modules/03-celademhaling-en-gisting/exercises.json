@@ -1,0 +1,928 @@
+{
+  "exercises": [
+    {
+      "id": "03-001",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "atp"
+      ],
+      "question": "Bij elke volledige ronde van de natrium-kaliumpomp wordt één ATP omgezet. Wat gebeurt er met de buitenste fosfaatgroep van dat ATP?",
+      "type": "choice",
+      "choices": [
+        "Ze gaat samen met natrium naar buiten.",
+        "Ze bindt tijdelijk aan het pompeiwit en komt daarna vrij.",
+        "Ze blijft aan het gevormde ADP vastzitten."
+      ],
+      "answer": "Ze bindt tijdelijk aan het pompeiwit en komt daarna vrij.",
+      "feedback": [
+        {
+          "answer": "Ze gaat samen met natrium naar buiten.",
+          "message": "De natriumionen verlaten het eiwit aan de buitenkant. De fosfaatgroep bindt tijdelijk aan het eiwit zelf."
+        },
+        {
+          "answer": "Ze blijft aan het gevormde ADP vastzitten.",
+          "message": "Dan zouden er nog drie fosfaatgroepen aan het adenosinedeel zitten."
+        }
+      ],
+      "hints": [
+        "Denk aan de tijdelijke verandering van de vorm van het eiwit."
+      ],
+      "solution": [
+        "De overdracht aan het eiwit verandert de vorm van de pomp. Bij het terugkeren naar de uitgangstoestand komt de fosfaatgroep weer vrij."
+      ]
+    },
+    {
+      "id": "03-002",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "atp"
+      ],
+      "question": "Zet de gebeurtenissen bij de natrium-kaliumpomp in volgorde. Begin met binding van natrium aan de binnenkant en eindig met afgifte van kalium.",
+      "type": "order",
+      "answer": [
+        "Natrium bindt aan de binnenkant.",
+        "Een fosfaatgroep van ATP bindt aan de pomp.",
+        "Natrium komt buiten vrij en kalium bindt.",
+        "De fosfaatgroep laat los van de pomp.",
+        "Kalium komt aan de binnenkant vrij."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Natrium bindt aan de binnenkant.",
+            "Een fosfaatgroep van ATP bindt aan de pomp.",
+            "De fosfaatgroep laat los van de pomp.",
+            "Natrium komt buiten vrij en kalium bindt.",
+            "Kalium komt aan de binnenkant vrij."
+          ],
+          "message": "De pomp bindt kalium aan de buitenkant voordat de fosfaatgroep loslaat."
+        }
+      ],
+      "hints": [
+        "De pomp kan de ionen pas aan de andere kant afgeven nadat haar vorm is veranderd."
+      ],
+      "solution": [
+        "Na de overdracht van fosfaat gaat de pomp naar buiten open. Kalium bindt nadat natrium is vrijgekomen.",
+        "Het loslaten van fosfaat maakt de terugkeer naar de oorspronkelijke vorm mogelijk."
+      ]
+    },
+    {
+      "id": "03-003",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "atp"
+      ],
+      "question": "Een modelcel begint met 950 ATP-moleculen. In één seconde worden er 180 verbruikt en 160 gevormd. Hoeveel ATP-moleculen zijn er na die seconde over?",
+      "type": "numeric",
+      "answer": 930,
+      "unit": "ATP-moleculen",
+      "feedback": [
+        {
+          "answer": 770,
+          "message": "Je hebt het verbruik afgetrokken. De nieuw gevormde moleculen komen er ook bij."
+        }
+      ],
+      "hints": [
+        "Bereken eerst het verschil tussen vorming en verbruik."
+      ],
+      "solution": [
+        "Er verdwijnen netto $180-160=20$ ATP-moleculen.",
+        "De voorraad wordt $950-20=930$ ATP-moleculen."
+      ]
+    },
+    {
+      "id": "03-004",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "atp"
+      ],
+      "question": "Een cel houdt haar voorraad ATP gedurende een minuut constant. Er komen geen ATP-moleculen de cel in en er verlaten er ook geen de cel. Welke conclusie is gerechtvaardigd?",
+      "type": "choice",
+      "choices": [
+        "Er is geen ATP gebruikt.",
+        "Per minuut is evenveel ATP gevormd als verbruikt.",
+        "De cel heeft geen energie nodig."
+      ],
+      "answer": "Per minuut is evenveel ATP gevormd als verbruikt.",
+      "feedback": [
+        {
+          "answer": "Er is geen ATP gebruikt.",
+          "message": "Ook bij een hoge verbruikssnelheid kan de voorraad gelijk blijven."
+        },
+        {
+          "answer": "De cel heeft geen energie nodig.",
+          "message": "Het herstellen van ATP uit ADP en fosfaat kost energie."
+        }
+      ],
+      "hints": [
+        "Welke twee hoeveelheden kunnen even groot zijn?"
+      ],
+      "solution": [
+        "Een gelijkblijvende voorraad betekent dat de vorming het verbruik precies compenseert. De grootte van beide volgt daar nog niet uit."
+      ]
+    },
+    {
+      "id": "03-005",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "atp"
+      ],
+      "question": "Een enzym in het cytosol splitst ATP met water. Een ionenpomp in het membraan kan zelf geen ATP meer binden. Leg uit waarom de ATP-omzetting in het cytosol de pomp niet vanzelf laat werken.",
+      "type": "text",
+      "answer": "De overdracht van fosfaat aan de pomp koppelt ATP-omzetting aan vormverandering. Die koppeling ontbreekt.",
+      "hints": [
+        "Hoe bereikt de fosfaatgroep normaal het pompeiwit?"
+      ],
+      "solution": [
+        "Bij de werkende pomp bindt een fosfaatgroep tijdelijk aan het eiwit. Daardoor verandert het eiwit van vorm.",
+        "Een losse hydrolyse elders laat die gerichte reeks veranderingen achterwege. Warmte uit de reactie kan deze overdracht niet vervangen."
+      ]
+    },
+    {
+      "id": "03-006",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Een molecuul glucose wordt in het cytosol omgezet in twee pyruvaatmoleculen. Welke uitspraak over de koolstof in deze glycolyse klopt?",
+      "type": "choice",
+      "choices": [
+        "Elk pyruvaat bevat drie van de zes koolstofatomen.",
+        "Twee koolstofatomen verlaten de glycolyse als koolstofdioxide.",
+        "Alle zes koolstofatomen zitten in het gevormde ATP."
+      ],
+      "answer": "Elk pyruvaat bevat drie van de zes koolstofatomen.",
+      "feedback": [
+        {
+          "answer": "Twee koolstofatomen verlaten de glycolyse als koolstofdioxide.",
+          "message": "Dan bleven er maar vier koolstofatomen over voor twee pyruvaatmoleculen."
+        },
+        {
+          "answer": "Alle zes koolstofatomen zitten in het gevormde ATP.",
+          "message": "Bij de vorming van ATP krijgt ADP er een fosfaatgroep bij. De glucose levert hierbij geen koolstof aan ADP."
+        }
+      ],
+      "hints": [
+        "Tel de koolstofatomen aan het begin en aan het einde."
+      ],
+      "solution": [
+        "Twee pyruvaatmoleculen met elk drie koolstofatomen bevatten samen de oorspronkelijke zes koolstofatomen."
+      ]
+    },
+    {
+      "id": "03-007",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration",
+        "atp"
+      ],
+      "question": "Orden de hoofdfasen van de glycolyse vanaf de opname van vrije glucose tot de vorming van pyruvaat.",
+      "type": "order",
+      "answer": [
+        "Een eerste fosfaatgroep gaat van ATP naar glucose.",
+        "Een tweede fosfaatgroep wordt aan de omgevormde suiker toegevoegd.",
+        "De suiker met zes koolstofatomen wordt gesplitst.",
+        "Bij oxidatie van beide delen ontstaat NADH.",
+        "De laatste ATP-vormende stap levert pyruvaat."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Een eerste fosfaatgroep gaat van ATP naar glucose.",
+            "De suiker met zes koolstofatomen wordt gesplitst.",
+            "Een tweede fosfaatgroep wordt aan de omgevormde suiker toegevoegd.",
+            "Bij oxidatie van beide delen ontstaat NADH.",
+            "De laatste ATP-vormende stap levert pyruvaat."
+          ],
+          "message": "De tweede investering vindt nog plaats aan een suiker met zes koolstofatomen."
+        }
+      ],
+      "hints": [
+        "De eerste fosfaatoverdracht gebruikt ATP. Later wordt ATP gevormd."
+      ],
+      "solution": [
+        "Beide investeringen gaan vooraf aan de splitsing. Pas in de reacties van de twee takken komen de overdrachten aan de elektronenacceptor en aan ADP."
+      ]
+    },
+    {
+      "id": "03-008",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Een tussenproduct van de glycolyse staat elektronen af aan $\\mathrm{NAD^+}$. Welke stof wordt hierbij gereduceerd?",
+      "type": "choice",
+      "choices": [
+        "Het tussenproduct.",
+        "Zuurstof uit de lucht.",
+        "De drager die NADH wordt."
+      ],
+      "answer": "De drager die NADH wordt.",
+      "feedback": [
+        {
+          "answer": "Het tussenproduct.",
+          "message": "Dit staat juist elektronen af en wordt dus geoxideerd."
+        },
+        {
+          "answer": "Zuurstof uit de lucht.",
+          "message": "De glycolyse heeft bij deze reactie geen moleculaire zuurstof nodig."
+        }
+      ],
+      "hints": [
+        "Reductie betekent dat een stof elektronen opneemt."
+      ],
+      "solution": [
+        "De drager neemt elektronen en een proton op. Zo ontstaat de gereduceerde vorm NADH."
+      ]
+    },
+    {
+      "id": "03-009",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "In een model is er voldoende glucose maar zijn slechts 36 moleculen $\\mathrm{NAD^+}$ beschikbaar. Elke volledig doorlopen glycolyse gebruikt er twee per glucose. Hoeveel glucosemoleculen kunnen de hele route doorlopen als geen drager wordt teruggevormd?",
+      "type": "numeric",
+      "answer": 18,
+      "unit": "glucosemoleculen",
+      "feedback": [
+        {
+          "answer": 72,
+          "message": "Je gebruikt twee dragers per glucose. Deel de voorraad door twee."
+        }
+      ],
+      "hints": [
+        "Maak groepjes van twee dragers."
+      ],
+      "solution": [
+        "De beschikbare 36 dragers volstaan voor $36/2=18$ glucosemoleculen. Daarna zijn alle dragers in de vorm NADH aanwezig."
+      ]
+    },
+    {
+      "id": "03-010",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration",
+        "atp"
+      ],
+      "question": "Bij de glycolyse van één glucose worden twee ATP gebruikt en ontstaan er twee takken die elk twee ATP vormen. Hoeveel ATP-moleculen komen er netto bij als acht glucosemoleculen worden omgezet?",
+      "type": "numeric",
+      "answer": 16,
+      "unit": "ATP-moleculen",
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "Dit is de bruto opbrengst. Voor elke glucose zijn er eerst twee ATP nodig."
+        }
+      ],
+      "hints": [
+        "Bereken de bruto opbrengst en trek de investering af."
+      ],
+      "solution": [
+        "Per glucose ontstaan $2\\times2=4$ ATP. Netto blijven er $4-2=2$ over.",
+        "Acht glucosemoleculen leveren $8\\times2=16$ ATP-moleculen netto."
+      ]
+    },
+    {
+      "id": "03-011",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Een pyruvaatmolecuul levert één acetylgroep en één koolstofdioxidemolecuul. Waar komt het derde koolstofatoom terecht als de acetylgroep er twee bevat?",
+      "type": "choice",
+      "choices": [
+        "In NADH.",
+        "In het co-enzym A dat al aanwezig was.",
+        "In het afgesplitste koolstofdioxide."
+      ],
+      "answer": "In het afgesplitste koolstofdioxide.",
+      "feedback": [
+        {
+          "answer": "In NADH.",
+          "message": "De drager neemt elektronen en een proton op. Er wordt geen koolstof aan toegevoegd."
+        },
+        {
+          "answer": "In het co-enzym A dat al aanwezig was.",
+          "message": "Het co-enzym bindt de acetylgroep. Zijn eigen koolstofskelet was er al."
+        }
+      ],
+      "hints": [
+        "Tel alleen de koolstof die van pyruvaat komt."
+      ],
+      "solution": [
+        "Van de drie koolstofatomen gaan er twee naar de acetylgroep en één naar koolstofdioxide."
+      ]
+    },
+    {
+      "id": "03-012",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Vijf glucosemoleculen leveren elk twee pyruvaat. Elk pyruvaat verliest één koolstofatoom bij de vorming van een acetylgroep. Hoeveel koolstofatomen uit glucose zitten daarna samen in de acetylgroepen?",
+      "type": "numeric",
+      "answer": 20,
+      "unit": "koolstofatomen",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Je telt de acetylgroepen. Elke groep heeft twee koolstofatomen."
+        }
+      ],
+      "hints": [
+        "Elke acetylgroep bevat twee koolstofatomen."
+      ],
+      "solution": [
+        "Er zijn $5\\times2=10$ pyruvaatmoleculen en dus tien acetylgroepen.",
+        "Daarin zitten $10\\times2=20$ koolstofatomen uit glucose."
+      ]
+    },
+    {
+      "id": "03-013",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Zet de omzettingen in één omloop van de citroenzuurcyclus op volgorde. Begin met de opname van de acetylgroep.",
+      "type": "order",
+      "answer": [
+        "De acetylgroep verbindt zich met oxaalacetaat tot citraat.",
+        "Na de eerste afsplitsing van koolstofdioxide blijven vijf C-atomen over.",
+        "Na de tweede afsplitsing blijven vier C-atomen over.",
+        "Uit de verbinding met vier C-atomen ontstaat weer oxaalacetaat."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De acetylgroep verbindt zich met oxaalacetaat tot citraat.",
+            "Na de eerste afsplitsing van koolstofdioxide blijven vijf C-atomen over.",
+            "Uit de verbinding met vier C-atomen ontstaat weer oxaalacetaat.",
+            "Na de tweede afsplitsing blijven vier C-atomen over."
+          ],
+          "message": "Eerst moet de verbinding met vier koolstofatomen ontstaan. Daarna kan de cyclus oxaalacetaat terugleveren."
+        }
+      ],
+      "hints": [
+        "Na citraat daalt het aantal koolstofatomen tweemaal met één."
+      ],
+      "solution": [
+        "Twee en vier koolstofatomen geven samen zes. Twee opeenvolgende afsplitsingen brengen het aantal terug tot vier. De laatste omzettingen herstellen het oxaalacetaat."
+      ]
+    },
+    {
+      "id": "03-014",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "context": "Aan het begin is al het oxaalacetaat ongemerkt. Een acetylgroep met twee gemerkte C-atomen wordt opgenomen. Twee ongemerkte C-atomen verlaten de cyclus als koolstofdioxide. Na afloop bevat oxaalacetaat beide gemerkte atomen.",
+      "question": "Welke conclusie volgt uit het terugvinden van de gemerkte koolstofatomen na één omloop?",
+      "type": "choice",
+      "choices": [
+        "De eerste omloop heeft geen koolstofdioxide gevormd.",
+        "Een teruggevormde stof kan andere atomen bevatten dan bij de start.",
+        "De acetylgroep kon geen onderdeel zijn van citraat."
+      ],
+      "answer": "Een teruggevormde stof kan andere atomen bevatten dan bij de start.",
+      "feedback": [
+        {
+          "answer": "De eerste omloop heeft geen koolstofdioxide gevormd.",
+          "message": "De twee ongemerkte atomen zijn wel degelijk als koolstofdioxide vertrokken."
+        },
+        {
+          "answer": "De acetylgroep kon geen onderdeel zijn van citraat.",
+          "message": "De gemerkte atomen zitten na afloop juist in een product van de cyclus."
+        }
+      ],
+      "hints": [
+        "De samenstelling van een molecuul en de herkomst van de atomen zijn twee verschillende vragen."
+      ],
+      "solution": [
+        "De naam oxaalacetaat beschrijft de structuur. De twee nieuwe atomen laten zien dat de herkomst van de koolstof is veranderd."
+      ]
+    },
+    {
+      "id": "03-015",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "question": "Per omloop van de citroenzuurcyclus ontstaan drie NADH en één GTP. Voor elke glucose zijn er twee omlopen. Hoeveel NADH ontstaan uitsluitend in de cyclus bij de afbraak van vier glucosemoleculen?",
+      "type": "numeric",
+      "answer": 24,
+      "unit": "NADH-moleculen",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Per glucose komt de cyclus twee keer aan bod."
+        }
+      ],
+      "hints": [
+        "Bereken eerst het aantal omlopen."
+      ],
+      "solution": [
+        "Vier glucosemoleculen leveren samen acht omlopen. Er ontstaan $8\\times3=24$ NADH-moleculen."
+      ]
+    },
+    {
+      "id": "03-016",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Een cel voert langdurig oxaalacetaat uit de citroenzuurcyclus af voor de opbouw van andere stoffen. Geen enkele andere reactie vult het verlies aan. Wat verwacht je van de verwerking van acetylgroepen? Verklaar je voorspelling.",
+      "type": "text",
+      "answer": "De beschikbare hoeveelheid oxaalacetaat neemt af. Uiteindelijk ontbreekt de reactiepartner voor acetylgroepen.",
+      "hints": [
+        "Welke stof moet aan het begin van elke omloop al aanwezig zijn?"
+      ],
+      "solution": [
+        "Een intacte omloop herstelt alleen de hoeveelheid oxaalacetaat waarmee hij begon. Hij levert geen extra oxaalacetaat om het verlies te compenseren.",
+        "Bij een steeds kleinere voorraad kan de vorming van citraat beperkend worden. Zonder oxaalacetaat stopt de opname van nieuwe acetylgroepen."
+      ]
+    },
+    {
+      "id": "03-017",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "question": "Je volgt de zuurstofatomen uit een molecuul zuurstofgas dat aan het einde van de ademhalingsketen elektronen opneemt. In welk direct reactieproduct zitten die atomen?",
+      "type": "choice",
+      "choices": [
+        "Water.",
+        "Koolstofdioxide.",
+        "Pyruvaat."
+      ],
+      "answer": "Water.",
+      "feedback": [
+        {
+          "answer": "Koolstofdioxide.",
+          "message": "Bij deze laatste overdracht komt geen koolstofverbinding kijken."
+        },
+        {
+          "answer": "Pyruvaat.",
+          "message": "Pyruvaat ontstaat in het cytosol bij de glycolyse."
+        }
+      ],
+      "hints": [
+        "Zoek een product van zuurstof, protonen en elektronen."
+      ],
+      "solution": [
+        "Het zuurstofmolecuul neemt vier elektronen op. Samen met vier protonen ontstaan twee moleculen water."
+      ]
+    },
+    {
+      "id": "03-018",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "question": "Orden de oorzaken en gevolgen in het model van oxidatieve fosforylering. Begin bij NADH in de matrix.",
+      "type": "order",
+      "answer": [
+        "NADH staat elektronen af aan de keten.",
+        "De keten pompt met de vrijgekomen energie protonen naar buiten de matrix.",
+        "Over het binnenmembraan ontstaat een elektrochemische gradiënt.",
+        "Protonen keren via ATP-synthase terug naar de matrix.",
+        "ATP-synthase levert ATP uit ADP en fosfaat."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "NADH staat elektronen af aan de keten.",
+            "De keten pompt met de vrijgekomen energie protonen naar buiten de matrix.",
+            "Protonen keren via ATP-synthase terug naar de matrix.",
+            "Over het binnenmembraan ontstaat een elektrochemische gradiënt.",
+            "ATP-synthase levert ATP uit ADP en fosfaat."
+          ],
+          "message": "Zonder gradiënt is er nog geen aandrijvende kracht voor deze terugstroom."
+        }
+      ],
+      "hints": [
+        "De opbouw van een verschil gaat vooraf aan het benutten ervan."
+      ],
+      "solution": [
+        "Elektronenoverdracht maakt het pompen mogelijk. De ontstane gradiënt drijft de terugstroom en daarmee ATP-synthese aan."
+      ]
+    },
+    {
+      "id": "03-019",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "question": "Stel dat een binnenmembraan een gemakkelijke terugweg voor protonen heeft buiten ATP-synthase om. Wat verwacht je bij dezelfde aanvoer van elektronen?",
+      "type": "choice",
+      "choices": [
+        "Elk terugkerend proton drijft ATP-synthase aan.",
+        "De matrix kan geen protonen meer ontvangen.",
+        "Een kleiner deel van de protonenstroom draagt bij aan ATP-vorming."
+      ],
+      "answer": "Een kleiner deel van de protonenstroom draagt bij aan ATP-vorming.",
+      "feedback": [
+        {
+          "answer": "Elk terugkerend proton drijft ATP-synthase aan.",
+          "message": "Een proton op de alternatieve route gaat juist buiten dat eiwit om."
+        },
+        {
+          "answer": "De matrix kan geen protonen meer ontvangen.",
+          "message": "Er is een extra route naar de matrix ontstaan."
+        }
+      ],
+      "hints": [
+        "Welke terugweg is gekoppeld aan ATP-vorming?"
+      ],
+      "solution": [
+        "De alternatieve terugweg verbruikt een deel van de gradiënt zonder ATP-synthase aan te drijven. De opbrengst per elektronenpaar kan afnemen."
+      ]
+    },
+    {
+      "id": "03-020",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "atp"
+      ],
+      "question": "In een model tellen acht NADH uit de matrix elk voor gemiddeld 2,5 ATP en twee $\\mathrm{FADH_2}$ elk voor gemiddeld 1,5 ATP. Hoeveel ATP-moleculen verwacht je samen uit deze overdrachten?",
+      "type": "numeric",
+      "answer": 23,
+      "unit": "ATP-moleculen",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "De twee dragers die later in de keten instappen leveren minder dan 2,5 ATP per stuk."
+        }
+      ],
+      "hints": [
+        "Bereken de bijdragen van beide soorten dragers apart."
+      ],
+      "solution": [
+        "De acht NADH leveren gemiddeld $8\\times2{,}5=20$ ATP. De andere twee dragers leveren $2\\times1{,}5=3$ ATP.",
+        "Samen verwacht je 23 ATP-moleculen."
+      ]
+    },
+    {
+      "id": "03-021",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "question": "Een cel vormt bij volledige afbraak van één glucose vier ATP-equivalenten rechtstreeks. De dragers uit de matrix leveren 23 ATP en de twee NADH uit het cytosol leveren via hun shuttle elk gemiddeld 1,5 ATP. Hoeveel ATP-equivalenten zijn dat samen per glucose?",
+      "type": "numeric",
+      "answer": 30,
+      "unit": "ATP-equivalenten",
+      "feedback": [
+        {
+          "answer": 26,
+          "message": "Dit is de bijdrage via de ademhalingsketen. Tel ook de rechtstreekse vorming mee."
+        }
+      ],
+      "hints": [
+        "De vier rechtstreeks gevormde ATP-equivalenten staan los van de bijdragen van de dragers."
+      ],
+      "solution": [
+        "De shuttle levert $2\\times1{,}5=3$ ATP. Met de overige bijdragen krijg je $4+23+3=30$ ATP-equivalenten."
+      ]
+    },
+    {
+      "id": "03-022",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "context": "P en Q breken glucose volledig af. Ze verschillen alleen in het systeem voor overdracht van elektronen vanuit het cytosol. P vormt in het model 30 ATP per glucose en Q vormt er 32.",
+      "question": "Wat is in het model de beste verklaring voor het verschil in opbrengst tussen cel P en cel Q?",
+      "type": "choice",
+      "choices": [
+        "Bij Q kunnen de elektronen van de twee NADH uit de glycolyse eerder in de keten instappen.",
+        "Bij P ontstaat maar één pyruvaat per glucose.",
+        "Bij Q bevatten de glucosemoleculen meer koolstofatomen."
+      ],
+      "answer": "Bij Q kunnen de elektronen van de twee NADH uit de glycolyse eerder in de keten instappen.",
+      "feedback": [
+        {
+          "answer": "Bij P ontstaat maar één pyruvaat per glucose.",
+          "message": "Beide cellen verwerken de volledige glucose via de gebruikelijke glycolyse met twee pyruvaat."
+        },
+        {
+          "answer": "Bij Q bevatten de glucosemoleculen meer koolstofatomen.",
+          "message": "Elk glucosemolecuul heeft zes koolstofatomen."
+        }
+      ],
+      "hints": [
+        "Let op de plaats waar elektronen de keten binnenkomen."
+      ],
+      "solution": [
+        "Een eerdere ingang kan meer protonentransport opleveren. De twee elektronenparen kunnen zo samen twee ATP extra opleveren."
+      ]
+    },
+    {
+      "id": "03-023",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "fermentation",
+        "atp"
+      ],
+      "question": "Een volwassen menselijke rode bloedcel heeft geen mitochondriën. Hoe kan de cel toch langdurig ATP vormen uit glucose?",
+      "type": "choice",
+      "choices": [
+        "Ze gebruikt de glycolyse en vormt bij de omzetting van pyruvaat in lactaat de benodigde drager terug.",
+        "Hemoglobine draagt de opgenomen zuurstof over aan het ontbrekende binnenmembraan.",
+        "Ze gebruikt alleen de citroenzuurcyclus in het cytosol."
+      ],
+      "answer": "Ze gebruikt de glycolyse en vormt bij de omzetting van pyruvaat in lactaat de benodigde drager terug.",
+      "feedback": [
+        {
+          "answer": "Hemoglobine draagt de opgenomen zuurstof over aan het ontbrekende binnenmembraan.",
+          "message": "Een eiwit dat zuurstof vervoert vervangt de membraaneiwitten van de ademhalingsketen niet."
+        },
+        {
+          "answer": "Ze gebruikt alleen de citroenzuurcyclus in het cytosol.",
+          "message": "Deze cyclus vindt in menselijke cellen met mitochondriën grotendeels in de matrix plaats."
+        }
+      ],
+      "hints": [
+        "Waar vindt de glycolyse plaats?"
+      ],
+      "solution": [
+        "Glycolyse in het cytosol levert netto ATP. De vorming van lactaat herstelt de voorraad van de geoxideerde drager."
+      ]
+    },
+    {
+      "id": "03-024",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "fermentation"
+      ],
+      "question": "Een spier neemt zuurstof op en geeft tegelijkertijd lactaat af. Welke verklaring past bij die combinatie?",
+      "type": "choice",
+      "choices": [
+        "De waarnemingen sluiten elkaar uit.",
+        "Een deel van het NADH wordt via lactaatvorming geoxideerd en andere elektronen gaan naar zuurstof.",
+        "Zuurstof wordt bij de vorming van lactaat direct in lactaat ingebouwd."
+      ],
+      "answer": "Een deel van het NADH wordt via lactaatvorming geoxideerd en andere elektronen gaan naar zuurstof.",
+      "feedback": [
+        {
+          "answer": "De waarnemingen sluiten elkaar uit.",
+          "message": "Lactaatvorming kan samengaan met zuurstofopname."
+        },
+        {
+          "answer": "Zuurstof wordt bij de vorming van lactaat direct in lactaat ingebouwd.",
+          "message": "Voor de omzetting van pyruvaat in lactaat is geen zuurstofgas nodig."
+        }
+      ],
+      "hints": [
+        "Vergelijk de snelheid van de glycolyse met die van de overdracht van elektronen naar mitochondriën."
+      ],
+      "solution": [
+        "De glycolyse kan meer NADH aanleveren dan de shuttles op dat moment kunnen verwerken. Dan kan ook lactaatvorming bijdragen aan herstel van de drager."
+      ]
+    },
+    {
+      "id": "03-025",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "fermentation"
+      ],
+      "question": "Volg één koolstofhoudend tussenproduct bij alcoholische gisting. Orden de gebeurtenissen van vrije glucose tot ethanol.",
+      "type": "order",
+      "answer": [
+        "Glucose krijgt in de glycolyse een eerste fosfaatgroep.",
+        "Na splitsing en verdere omzetting ontstaat pyruvaat.",
+        "Pyruvaat verliest koolstofdioxide en levert ethanal.",
+        "Ethanal neemt elektronen van NADH op en wordt ethanol."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Glucose krijgt in de glycolyse een eerste fosfaatgroep.",
+            "Na splitsing en verdere omzetting ontstaat pyruvaat.",
+            "Ethanal neemt elektronen van NADH op en wordt ethanol.",
+            "Pyruvaat verliest koolstofdioxide en levert ethanal."
+          ],
+          "message": "Het molecuul ethanal moet ontstaan voordat het elektronen kan opnemen."
+        }
+      ],
+      "hints": [
+        "De afscheiding van gas komt vóór de overdracht van elektronen aan ethanal."
+      ],
+      "solution": [
+        "De glycolyse levert pyruvaat met drie C-atomen. Door afsplitsing van één C-atoom ontstaat ethanal. Reductie van ethanal levert ethanol."
+      ]
+    },
+    {
+      "id": "03-026",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "fermentation"
+      ],
+      "question": "Bij volledige alcoholische gisting levert één glucose twee ethanolmoleculen met elk twee koolstofatomen. Hoeveel koolstofatomen belanden bij de omzetting van vijftien glucosemoleculen in ethanol?",
+      "type": "numeric",
+      "answer": 60,
+      "unit": "koolstofatomen",
+      "feedback": [
+        {
+          "answer": 90,
+          "message": "Dit zijn alle koolstofatomen van glucose. Een deel komt in koolstofdioxide terecht."
+        }
+      ],
+      "hints": [
+        "Bereken hoeveel koolstofatomen er in twee ethanolmoleculen zitten."
+      ],
+      "solution": [
+        "Per glucose zitten $2\\times2=4$ koolstofatomen in ethanol. Bij vijftien glucosemoleculen zijn dat $15\\times4=60$ koolstofatomen."
+      ]
+    },
+    {
+      "id": "03-027",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "fermentation",
+        "cellular-respiration"
+      ],
+      "question": "Je ziet in een gasmeting dat een cel koolstofdioxide afgeeft. Welke conclusie kun je uit die ene waarneming trekken als glucose de enige brandstof is?",
+      "type": "choice",
+      "choices": [
+        "De cel voert uitsluitend alcoholische gisting uit.",
+        "Alle glucose wordt volledig aeroob afgebroken.",
+        "Zowel alcoholische gisting als aerobe afbraak kan het gas verklaren."
+      ],
+      "answer": "Zowel alcoholische gisting als aerobe afbraak kan het gas verklaren.",
+      "feedback": [
+        {
+          "answer": "De cel voert uitsluitend alcoholische gisting uit.",
+          "message": "Ook bij aerobe glucoseafbraak ontstaat koolstofdioxide."
+        },
+        {
+          "answer": "Alle glucose wordt volledig aeroob afgebroken.",
+          "message": "De koolstofdioxide kan ook bij alcoholische gisting ontstaan."
+        }
+      ],
+      "hints": [
+        "Bij welke routes verdwijnt koolstof uit de organische producten?"
+      ],
+      "solution": [
+        "Bij alcoholische gisting komt gas vrij als pyruvaat in ethanal verandert. Bij aerobe afbraak ontstaat het onder meer in de citroenzuurcyclus. Aanvullende gegevens zijn nodig."
+      ]
+    },
+    {
+      "id": "03-028",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "fermentation",
+        "atp"
+      ],
+      "question": "Een modelcel vormt bij volledige aerobe afbraak gemiddeld 30 ATP per glucose en verwerkt zo 18 glucosemoleculen per seconde. Hoeveel glucosemoleculen per seconde zou ze bij uitsluitend melkzuurgisting met twee ATP per glucose nodig hebben voor dezelfde ATP-vorming?",
+      "type": "numeric",
+      "answer": 270,
+      "unit": "glucosemoleculen/s",
+      "feedback": [
+        {
+          "answer": 540,
+          "message": "Dit is de gevraagde ATP-vorming per seconde. Elke glucose levert twee ATP."
+        }
+      ],
+      "hints": [
+        "Bereken eerst de gewenste hoeveelheid ATP per seconde."
+      ],
+      "solution": [
+        "De gevraagde snelheid is $18\\times30=540$ ATP per seconde.",
+        "Bij twee ATP per glucose is daarvoor $540/2=270$ glucosemoleculen per seconde nodig."
+      ]
+    },
+    {
+      "id": "03-029",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "context": "Een ijscalorimeter vangt het smeltwater op dat in één uur ontstaat rond een warmtebron. De kamer kan ook warmte leveren.",
+      "question": "Welke vergelijking is het meest geschikt om de bijdrage van de omgeving aan de gemeten warmte te schatten?",
+      "type": "choice",
+      "choices": [
+        "Dezelfde calorimeter zonder de bron, bij dezelfde kamertemperatuur en meetduur.",
+        "Een calorimeter met dezelfde bron in een warmere kamer.",
+        "Een dubbel zo lange meting met dezelfde bron."
+      ],
+      "answer": "Dezelfde calorimeter zonder de bron, bij dezelfde kamertemperatuur en meetduur.",
+      "feedback": [
+        {
+          "answer": "Een calorimeter met dezelfde bron in een warmere kamer.",
+          "message": "Dan verandert de bijdrage van de omgeving die je juist wilt schatten."
+        },
+        {
+          "answer": "Een dubbel zo lange meting met dezelfde bron.",
+          "message": "De bijdrage van de bron zelf blijft dan ook in de uitkomst zitten."
+        }
+      ],
+      "hints": [
+        "Kies een vergelijking waarbij de onderzochte warmtebron het enige bedoelde verschil is."
+      ],
+      "solution": [
+        "De controle zonder bron geeft een schatting van het smelten door invloeden van buiten. Meetduur en omstandigheden moeten overeenkomen."
+      ]
+    },
+    {
+      "id": "03-030",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "cellular-respiration"
+      ],
+      "context": "In een denkbeeldige vergelijking neemt een weefsel zonder toevoeging 32 eenheden zuurstof op en met een toegevoegd organisch zuur 48. Volledige oxidatie van de toevoeging alleen vereist hoogstens zes eenheden. De overige omstandigheden zijn gelijk.",
+      "question": "Kan de volledige oxidatie van uitsluitend het toegevoegde zuur de extra zuurstofopname verklaren? Geef een berekening en één alternatieve verklaring.",
+      "type": "text",
+      "answer": "De toename is 16 eenheden. Ten minste 10 daarvan vragen om een aanvullende verklaring, bijvoorbeeld extra omzetting van al aanwezige brandstof.",
+      "hints": [
+        "Vergelijk de toename van de opname met de maximale bijdrage van het zuur."
+      ],
+      "solution": [
+        "Het verschil is $48-32=16$ eenheden. De maximale directe bijdrage is zes, dus er blijven minstens tien over.",
+        "Het zuur zou als terugkerend tussenproduct de omzetting van andere stoffen kunnen bevorderen. De getallen bewijzen geen specifieke cyclus."
+      ]
+    },
+    {
+      "id": "03-031",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "atp",
+        "cellular-respiration"
+      ],
+      "context": "Drie modellen bevatten evenveel ATP-synthase, ADP en fosfaat. In hetzelfde korte tijdvak vormt A met elektronenoverdracht en gradiënt 96 ATP. B heeft alleen elektronenoverdracht en vormt geen ATP. C begint met een gradiënt zonder elektronenoverdracht en vormt 24 ATP.",
+      "question": "Beoordeel of gelijktijdige elektronenoverdracht voldoende en of ze noodzakelijk is voor ATP-vorming in dit model. Beschrijf de ontbrekende controle en voorspel haar uitkomst.",
+      "type": "text",
+      "answer": "Elektronenoverdracht is op zichzelf onvoldoende en bij een bestaande gradiënt tijdelijk overbodig. Zonder beide verwacht je geen ATP.",
+      "hints": [
+        "Zoek eerst een rij waarin elektronenoverdracht geen ATP oplevert. Zoek dan een rij waarin ATP zonder die overdracht ontstaat."
+      ],
+      "solution": [
+        "A en B verschillen in gradiënt. In B is de elektronenoverdracht op zichzelf onvoldoende.",
+        "C laat zien dat een al aanwezige gradiënt tijdelijk kan volstaan. Voeg een vergelijking zonder beide toe met verder dezelfde componenten. Zonder andere energiebron verwacht je nul gevormde ATP."
+      ]
+    },
+    {
+      "id": "03-032",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "fermentation",
+        "atp"
+      ],
+      "question": "Een modelcel breekt 35 glucosemoleculen volledig aeroob af met 30 ATP per glucose en zet er 15 om via melkzuurgisting met twee ATP per glucose. Hoeveel ATP-moleculen levert dat gemiddeld per glucose op? Geef één decimaal.",
+      "type": "decimal",
+      "answer": 21.6,
+      "tolerance": 0.05,
+      "unit": "ATP per glucose",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Het gewone gemiddelde van 30 en 2 geldt als beide routes evenveel glucose verwerken."
+        }
+      ],
+      "hints": [
+        "Deel de som van beide opbrengsten door het totale aantal glucosemoleculen."
+      ],
+      "solution": [
+        "De routes leveren samen $35\\times30+15\\times2=1\\,080$ ATP-moleculen.",
+        "Verdeeld over vijftig glucosemoleculen is dat $1\\,080/50=21{,}6$ ATP per glucose."
+      ]
+    }
+  ]
+}

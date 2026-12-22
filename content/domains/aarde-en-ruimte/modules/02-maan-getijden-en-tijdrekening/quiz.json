@@ -1,0 +1,432 @@
+{
+  "title": "Hoofdstuktoets – De maan, de getijden en de tijdrekening",
+  "intro": "Je krijgt vijftien vragen. Gebruik de getallen in de vraag, reken met de aangegeven eenheden en rond pas de einduitkomst af.",
+  "questions": [
+    {
+      "id": "02-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "context": "Drie foto’s met telkens twee dagen ertussen tonen achtereenvolgens een brede sikkel, een half verlichte schijf en een voor meer dan de helft verlichte schijf.",
+      "question": "Bij welke hoofdfase past het middelste beeld van de reeks het best?",
+      "solution": [
+        "De verlichte schijf wordt groter. Een wassende halve maan is het eerste kwartier."
+      ],
+      "type": "choice",
+      "choices": [
+        "Laatste kwartier.",
+        "Eerste kwartier.",
+        "Volle maan."
+      ],
+      "answer": "Eerste kwartier.",
+      "feedback": [
+        {
+          "answer": "Laatste kwartier.",
+          "message": "Bij het laatste kwartier zou het verlichte deel daarna kleiner worden."
+        },
+        {
+          "answer": "Volle maan.",
+          "message": "Bij volle maan is vrijwel de hele schijf verlicht."
+        }
+      ]
+    },
+    {
+      "id": "02-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "moon"
+      ],
+      "question": "Waarom zien we vanaf de aarde tijdens een omloop steeds ongeveer dezelfde kant van de maan?",
+      "solution": [
+        "De rotatie van de maan houdt gelijke tred met haar omloop ten opzichte van de sterren. Zo blijft dezelfde kant naar de aarde gekeerd."
+      ],
+      "type": "choice",
+      "choices": [
+        "De maan draait eenmaal om haar as per siderische maand, in dezelfde zin als haar omloop.",
+        "De maan draait niet om haar as.",
+        "De zon verlicht altijd dezelfde helft van het maanoppervlak."
+      ],
+      "answer": "De maan draait eenmaal om haar as per siderische maand, in dezelfde zin als haar omloop.",
+      "feedback": [
+        {
+          "answer": "De maan draait niet om haar as.",
+          "message": "Zonder draaiing zou de maan na een halve omloop haar andere kant naar ons keren."
+        },
+        {
+          "answer": "De zon verlicht altijd dezelfde helft van het maanoppervlak.",
+          "message": "Aan de achterkant wisselen dag en nacht ook af."
+        }
+      ]
+    },
+    {
+      "id": "02-T03",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "calendar",
+        "moon",
+        "tides"
+      ],
+      "question": "Orden de perioden van kort naar lang. Gebruik de gemiddelde duur.",
+      "solution": [
+        "Het dubbeldaagse maangetij geeft ongeveer 12 uur en 25 minuten tussen de toppen. Een getijdendag duurt bijna 25 uur. De siderische maand duurt ongeveer 27,32 dagen en de synodische ongeveer 29,53 dagen."
+      ],
+      "type": "order",
+      "answer": [
+        "Tussen twee toppen van het dubbeldaagse maangetij",
+        "Een getijdendag",
+        "Een siderische maand",
+        "Een synodische maand"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Tussen twee toppen van het dubbeldaagse maangetij",
+            "Een getijdendag",
+            "Een synodische maand",
+            "Een siderische maand"
+          ],
+          "message": "De maan moet na een omloop langs de sterren nog de opgeschoven richting naar de zon inhalen."
+        }
+      ]
+    },
+    {
+      "id": "02-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "calendar"
+      ],
+      "context": "In een logboek staan vier opeenvolgende volle manen. Neem voor de tijd van volle maan tot volle maan 29,53 dagen.",
+      "question": "Hoeveel dagen bestrijkt de reeks van de eerste tot de laatste genoteerde volle maan volgens het model? Geef twee decimalen.",
+      "solution": [
+        "Vier opeenvolgende volle manen begrenzen drie perioden.",
+        "De duur is $3\\times29{,}53=88{,}59$ dagen."
+      ],
+      "type": "decimal",
+      "answer": 88.59,
+      "unit": "dagen",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 118.12,
+          "message": "Je telt vier tijdvakken. De eerste volle maan is het begin van de meting."
+        }
+      ]
+    },
+    {
+      "id": "02-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "context": "Een berekening geeft volle maan om middernacht. De maanbaan helt ongeveer 5° ten opzichte van het vlak van de aardbaan.",
+      "question": "Welke extra informatie is nodig om te beoordelen of die nacht een maansverduistering mogelijk is?",
+      "solution": [
+        "De maan moet bij volle maan ook dicht genoeg bij het vlak van de aardbaan staan. Dat gebeurt in de buurt van een knoop."
+      ],
+      "type": "choice",
+      "choices": [
+        "Of het op de achterkant van de maan dag is.",
+        "Of in een haven het grootste getijverschil van de maand is gemeten.",
+        "Hoe ver de maan van de dichtstbijzijnde knoop staat."
+      ],
+      "answer": "Hoe ver de maan van de dichtstbijzijnde knoop staat.",
+      "feedback": [
+        {
+          "answer": "Of het op de achterkant van de maan dag is.",
+          "message": "De verlichting van de achterkant vertelt je niet hoe ver de maan uit het baanvlak staat."
+        },
+        {
+          "answer": "Of in een haven het grootste getijverschil van de maand is gemeten.",
+          "message": "Het getijverschil hangt ook van de haven af en levert geen betrouwbare positie ten opzichte van een knoop."
+        }
+      ]
+    },
+    {
+      "id": "02-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "moon",
+        "scale"
+      ],
+      "context": "Een laserpuls wordt om 03.00 uur uitgezonden. Na 2,48 s ontvangt het station de echo van een maanreflector. Neem voor de lichtsnelheid 300.000 km/s.",
+      "question": "Hoeveel kilometer scheidt het meetstation van de reflector? Gebruik een gelijke heen- en terugweg en geef een geheel aantal km.",
+      "solution": [
+        "De enkele reis duurt $2{,}48/2=1{,}24$ s.",
+        "De afstand is $1{,}24\\ \\text{s}\\times300\\,000\\ \\text{km/s}=372\\,000\\ \\text{km}$."
+      ],
+      "type": "numeric",
+      "answer": 372000,
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 744000,
+          "message": "De gemeten tijd omvat beide reizen."
+        }
+      ]
+    },
+    {
+      "id": "02-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "moon"
+      ],
+      "question": "Wanneer verwacht je volgens het evenwichtsmodel het kleinste getijverschil?",
+      "solution": [
+        "Bij eerste en laatste kwartier werken de getijvervormingen van zon en maan elkaar gedeeltelijk tegen."
+      ],
+      "type": "choice",
+      "choices": [
+        "Als de richting naar de maan haaks staat op die naar de zon.",
+        "Als de maan tussen aarde en zon staat.",
+        "Als de aarde tussen zon en maan staat."
+      ],
+      "answer": "Als de richting naar de maan haaks staat op die naar de zon.",
+      "feedback": [
+        {
+          "answer": "Als de maan tussen aarde en zon staat.",
+          "message": "Bij nieuwe maan versterken de getijwerkingen elkaar."
+        },
+        {
+          "answer": "Als de aarde tussen zon en maan staat.",
+          "message": "Bij volle maan liggen de lange assen van de twee vervormingen in elkaars verlengde."
+        }
+      ]
+    },
+    {
+      "id": "02-T08",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "context": "| Haven | Hoogwater (m) | Laagwater (m) |\n|---|---:|---:|\n| P | 1,60 | −0,70 |\n| Q | 2,55 | 0,85 |",
+      "question": "Hoeveel groter is het getijverschil in haven P dan in haven Q? Geef het verschil in meter op twee decimalen.",
+      "solution": [
+        "In P vind je $1{,}60-(-0{,}70)=2{,}30$ m. In Q is dat $2{,}55-0{,}85=1{,}70$ m.",
+        "Het verschil is $2{,}30-1{,}70=0{,}60$ m."
+      ],
+      "type": "decimal",
+      "answer": 0.6,
+      "unit": "m",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.95,
+          "message": "Je vergelijkt alleen de hoogwaterstanden. Bepaal eerst het getijverschil per haven."
+        }
+      ]
+    },
+    {
+      "id": "02-T09",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "calendar"
+      ],
+      "question": "Hoeveel dagen telt een tijdvak van 400 jaren in de gregoriaanse kalender als elk gewoon jaar 365 dagen heeft en er in dat tijdvak precies 97 extra dagen zijn? Geef het gehele aantal dagen.",
+      "solution": [
+        "De gewone dagen tellen op tot $400\\times365=146\\,000$ dagen.",
+        "Tel daar de 97 extra dagen bij op. Je vindt 146.097 dagen."
+      ],
+      "type": "numeric",
+      "answer": 146097,
+      "unit": "dagen",
+      "feedback": [
+        {
+          "answer": 146100,
+          "message": "Bij één extra dag per vier jaar zou je honderd dagen toevoegen. De gregoriaanse regel slaat er drie over."
+        }
+      ]
+    },
+    {
+      "id": "02-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "observation",
+        "moon",
+        "scale"
+      ],
+      "question": "Je wilt de diameter van de maan bepalen uit de looptijd van een lichtpuls en een bekende verhouding van diameter tot afstand. Orden de stappen vanaf het uitzenden en gebruik elke uitkomst in de volgende stap. Neem gelijke lichtwegen aan en verwaarloos de afmetingen van de aarde bij de afstandsbepaling.",
+      "solution": [
+        "Het tijdsverschil geeft met de lichtsnelheid de totale weg. Na halvering heb je de afstand. De verhouding van diameter tot afstand vermenigvuldig je met die afstand."
+      ],
+      "type": "order",
+      "answer": [
+        "Registreer het tijdstip van uitzenden.",
+        "Registreer de echo en bepaal het tijdsverschil.",
+        "Vermenigvuldig dat tijdsverschil met de lichtsnelheid.",
+        "Halveer de totale lengte van de lichtweg.",
+        "Vermenigvuldig de enkele afstand met de gegeven verhouding."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Registreer het tijdstip van uitzenden.",
+            "Registreer de echo en bepaal het tijdsverschil.",
+            "Vermenigvuldig dat tijdsverschil met de lichtsnelheid.",
+            "Vermenigvuldig de enkele afstand met de gegeven verhouding.",
+            "Halveer de totale lengte van de lichtweg."
+          ],
+          "message": "De verhouding is gebaseerd op de enkele afstand tot de maan."
+        }
+      ]
+    },
+    {
+      "id": "02-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "calendar",
+        "moon"
+      ],
+      "context": "Reken in een vereenvoudigde maankalender met twaalf maanden van elk 29,53 dagen per jaar. Een seizoensjaar duurt 365,24 dagen.",
+      "question": "Hoeveel dagen komt de kalender na drie jaren tekort ten opzichte van drie seizoensjaren? Geef twee decimalen.",
+      "solution": [
+        "De kalender telt per jaar $12\\times29{,}53=354{,}36$ dagen.",
+        "Het verschil is $365{,}24-354{,}36=10{,}88$ dagen per jaar. Na drie jaren is dat 32,64 dagen."
+      ],
+      "type": "decimal",
+      "answer": 32.64,
+      "unit": "dagen",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 10.88,
+          "message": "Dit is het tekort in één jaar. De kalender krijgt in geen van de drie jaren een extra maand."
+        }
+      ]
+    },
+    {
+      "id": "02-T12",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "calendar",
+        "moon",
+        "observation"
+      ],
+      "context": "Een antieke spiraal telt 235 maandvakjes. Dezelfde twaalf maandnamen keren terug. De duur van 235 maanmaanden verschilt maar enkele uren van negentien seizoensjaren.",
+      "question": "Welke conclusie over de functie van de wijzerplaat wordt hierdoor het best ondersteund?",
+      "solution": [
+        "De terugkerende maandnamen en het aantal vakjes wijzen samen op een poging om fasen en seizoenen te verbinden. Ze geven geen plaatselijke getijden en geen exacte herhaling van de omstandigheden voor een verduistering."
+      ],
+      "type": "choice",
+      "choices": [
+        "De plaat gaf de tijd van hoogwater voor elke Griekse haven.",
+        "De plaat hielp maanmaanden bij de seizoenen te houden.",
+        "De plaat wees elke 235 maanden een identieke zonsverduistering in dezelfde stad aan."
+      ],
+      "answer": "De plaat hielp maanmaanden bij de seizoenen te houden.",
+      "feedback": [
+        {
+          "answer": "De plaat gaf de tijd van hoogwater voor elke Griekse haven.",
+          "message": "Getijtijden zijn plaatsgebonden en volgen niet rechtstreeks uit een maandnaam."
+        },
+        {
+          "answer": "De plaat wees elke 235 maanden een identieke zonsverduistering in dezelfde stad aan.",
+          "message": "Voor een verduistering moet ook de knoopstand kloppen. De zichtbaarheid verschilt per plaats."
+        }
+      ]
+    },
+    {
+      "id": "02-T13",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "scale",
+        "observation"
+      ],
+      "context": "Een tweede laserpuls van een meetstation naar een maanreflector en terug is 0,000004 s langer onderweg dan de eerste. Neem gelijke heen- en terugwegen, dezelfde meetomstandigheden en een lichtsnelheid van 300.000 km/s.",
+      "question": "Met hoeveel meter verandert de enkele afstand tot het paneel volgens dit model? Geef een geheel aantal meter.",
+      "solution": [
+        "De extra lichtweg bedraagt $0{,}000004\\ \\text{s}\\times300\\,000\\ \\text{km/s}=1{,}2\\ \\text{km}$.",
+        "De enkele afstand neemt toe met 0,6 km, dus 600 m."
+      ],
+      "type": "numeric",
+      "answer": 600,
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 1200,
+          "message": "Het verschil in looptijd betreft de hele heen- en terugreis."
+        }
+      ]
+    },
+    {
+      "id": "02-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "tides",
+        "observation"
+      ],
+      "context": "Een ploeg meet op dag 2, 4 en 6 een getijverschil van respectievelijk 2,3 m, 2,8 m en 2,4 m. Voor elk berekend verschil geldt een maximale afwijking van 0,1 m. Op de andere dagen is niet gemeten.",
+      "question": "Welke uitspraak over de dag van het grootste getijverschil wordt door de reeks gedragen?",
+      "solution": [
+        "Dag 4 heeft zelfs met de onzekerheid de hoogste gemeten waarde. Op niet bemeten dagen kan het verschil nog groter zijn geweest."
+      ],
+      "type": "choice",
+      "choices": [
+        "Het werkelijke maximum viel precies op dag 4.",
+        "De afwijking maakt het onmogelijk om de drie metingen onderling te ordenen.",
+        "Van de drie gemeten dagen heeft dag 4 het grootste verschil. De precieze dag van de top blijft onzeker."
+      ],
+      "answer": "Van de drie gemeten dagen heeft dag 4 het grootste verschil. De precieze dag van de top blijft onzeker.",
+      "feedback": [
+        {
+          "answer": "Het werkelijke maximum viel precies op dag 4.",
+          "message": "Voor dag 3 en dag 5 ontbreken gegevens. Daar kan het verschil groter zijn geweest."
+        },
+        {
+          "answer": "De afwijking maakt het onmogelijk om de drie metingen onderling te ordenen.",
+          "message": "De ondergrens voor dag 4 ligt boven de bovengrenzen van beide andere dagen."
+        }
+      ]
+    },
+    {
+      "id": "02-T15",
+      "mode": "independent",
+      "difficulty": 4,
+      "topics": [
+        "moon",
+        "observation"
+      ],
+      "context": "Op een dag met een totale zonsverduistering start een berekening. Na 223 fasecycli zijn er 6.585,32 dagen voorbij. Na 242 omlopen ten opzichte van de knopen zijn er 6.585,36 dagen voorbij.",
+      "question": "Wat is de sterkste conclusie over de volgende zonsverduistering uit dezelfde reeks?",
+      "solution": [
+        "De fase en de afstand tot de knoop keren ongeveer terug. In het resterende deel van een dag draait de aarde verder, waardoor de schaduw andere plaatsen kan treffen."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een vergelijkbare verduistering is mogelijk, maar de zichtbaarheid in de oorspronkelijke stad is onzeker.",
+        "Het verschil van 0,04 dag sluit iedere verduistering uit.",
+        "De schaduw volgt exact hetzelfde pad omdat het aantal fasecycli geheel is."
+      ],
+      "answer": "Een vergelijkbare verduistering is mogelijk, maar de zichtbaarheid in de oorspronkelijke stad is onzeker.",
+      "feedback": [
+        {
+          "answer": "Het verschil van 0,04 dag sluit iedere verduistering uit.",
+          "message": "Een verduistering kan ook optreden op enige afstand van een knoop. Volstrekt gelijke perioden zijn niet nodig."
+        },
+        {
+          "answer": "De schaduw volgt exact hetzelfde pad omdat het aantal fasecycli geheel is.",
+          "message": "Een hele fasecyclus is geen geheel aantal etmalen. De aarde is anders ten opzichte van de schaduw gedraaid."
+        }
+      ]
+    }
+  ]
+}

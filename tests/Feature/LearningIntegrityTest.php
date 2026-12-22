@@ -97,11 +97,12 @@ class LearningIntegrityTest extends TestCase
 
     public function test_a_growing_domain_shows_how_many_modules_are_ready(): void
     {
-        // Echte content: biologie heeft een moduleplan en alleen module 1; wiskunde en geschiedenis zijn af.
-        $this->refreshApplication();
         $domains = app(DomainService::class);
+        // De vaste testcursus bevat één beschikbare en één geplande module.
+        $inProgress = [...$domains->find('wiskunde'), 'status' => 'planned'];
 
-        $this->assertMatchesRegularExpression('/^1 van \d+ modules$/', $domains->progressLabel($domains->find('biologie')));
+        $this->assertSame('1 van 2 modules', $domains->progressLabel($inProgress));
+        $this->assertNull($domains->progressLabel($domains->find('biologie')));
         $this->assertNull($domains->progressLabel($domains->find('wiskunde')));
         $this->assertNull($domains->progressLabel($domains->find('geschiedenis')));
     }

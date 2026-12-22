@@ -3,8 +3,8 @@
   "slug": "maan-getijden-en-tijdrekening",
   "title": "De maan, de getijden en de tijdrekening",
   "part": 1,
-  "status": "planned",
-  "historical_period": "Oudheid tot zeventiende eeuw",
+  "status": "available",
+  "historical_period": "Oudheid tot heden",
   "estimated_difficulty": 2,
   "estimated_minutes": 180,
   "prerequisites": [
@@ -14,9 +14,158 @@
     "moon",
     "tides",
     "calendar",
-    "observation"
+    "observation",
+    "scale"
   ],
   "core_question": "Waarom bepaalt de beweging van de maan onze kalender en het water in de zee?",
   "summary": "Maanfasen, verduisteringen, de afstand tot de maan, het ontstaan van getijden en de moeizame afstemming van maan- en zonnejaar in kalenders.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt uit de richtingen van zon en maan de fase verklaren en uitleggen waarom we steeds ongeveer dezelfde kant van de maan zien.",
+    "Je kunt de siderische, synodische en draconitische maand onderscheiden en de verschillen tussen hun lengten verklaren.",
+    "Je kunt bepalen welke fase en baanstand nodig zijn voor een zonsverduistering of maansverduistering.",
+    "Je kunt met een hoekmeting, een schaalmodel en de looptijd van een lichtpuls aan de afmetingen en de afstand van de maan rekenen.",
+    "Je kunt de getijwerking aan twee kanten van de aarde verklaren en de maanfasen met springtij en doodtij verbinden.",
+    "Je kunt gemeten waterstanden vergelijken en aangeven wat de meetfrequentie en de onzekerheid betekenen voor je conclusie.",
+    "Je kunt met de maand- en jaarlengte de extra maanden of dagen in een kalender verklaren en de twee spiralen van het mechanisme van Antikythera duiden."
+  ],
+  "glossary": [
+    {
+      "term": "Maanfase",
+      "definition": "De vorm van het deel van de maanschijf dat je vanaf de aarde direct door de zon verlicht ziet."
+    },
+    {
+      "term": "Terminator",
+      "definition": "De grens tussen dag en nacht op een hemellichaam."
+    },
+    {
+      "term": "Gebonden rotatie",
+      "definition": "De maan draait in één omloop ook één keer om haar as. Ze keert daardoor ongeveer dezelfde kant naar de aarde."
+    },
+    {
+      "term": "Siderische maand",
+      "definition": "De tijd voor een omloop van de maan ten opzichte van de sterren, gemiddeld 27,32 dagen."
+    },
+    {
+      "term": "Synodische maand",
+      "definition": "De tijd tussen twee opeenvolgende nieuwe manen, gemiddeld 29,53 dagen."
+    },
+    {
+      "term": "Knoop",
+      "definition": "Een van de twee plaatsen waar de maan het vlak van de aardbaan kruist."
+    },
+    {
+      "term": "Draconitische maand",
+      "definition": "De tijd tussen twee opeenvolgende passages van de maan door dezelfde knoop, gemiddeld 27,21 dagen."
+    },
+    {
+      "term": "Kernschaduw",
+      "definition": "Gebied waar de lichtbron helemaal is afgedekt."
+    },
+    {
+      "term": "Halfschaduw",
+      "definition": "Gebied waar een deel van de lichtbron nog zichtbaar is."
+    },
+    {
+      "term": "Hoekdiameter",
+      "definition": "Hoek tussen de kijkrichtingen naar twee tegenoverliggende randen van een schijf."
+    },
+    {
+      "term": "Looptijd",
+      "definition": "Tijd tussen het uitzenden en het ontvangen van een signaal."
+    },
+    {
+      "term": "Getijverschil",
+      "definition": "Verschil in hoogte tussen een hoogwater en een aangrenzend laagwater."
+    },
+    {
+      "term": "Springtij",
+      "definition": "Periode met een groter getijverschil rond of na nieuwe of volle maan."
+    },
+    {
+      "term": "Doodtij",
+      "definition": "Periode met een kleiner getijverschil rond of na eerste of laatste kwartier."
+    },
+    {
+      "term": "Tropisch jaar",
+      "definition": "Tijdsduur van een volledige cyclus van de seizoenen, ongeveer 365,2422 dagen."
+    },
+    {
+      "term": "Cyclus van Meton",
+      "definition": "Periode van 235 synodische maanden, bijna gelijk aan negentien tropische jaren."
+    },
+    {
+      "term": "Saros",
+      "definition": "Periode van 223 synodische maanden waarna een vergelijkbare verduistering kan optreden."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Afstand uit de looptijd van licht",
+      "latex": "d=\\frac{ct}{2}",
+      "usage": "Vermenigvuldig de lichtsnelheid met de tijd voor de hele reis en halveer de uitkomst.",
+      "origin": "De lichtpuls legt de afstand naar de reflector en weer terug af. We nemen beide afstanden even groot."
+    },
+    {
+      "name": "Getijverschil",
+      "latex": "\\Delta h=h_{\\text{hoog}}-h_{\\text{laag}}",
+      "usage": "Neem een hoogwater en een aangrenzend laagwater op dezelfde peilschaal.",
+      "origin": "Bij het aftrekken valt het vaste nulpeil weg."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "een-kalender-uit-zee",
+      "title": "Een kalender uit zee",
+      "file": "01-een-kalender-uit-zee.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "de-verlichte-helft",
+      "title": "De verlichte helft",
+      "file": "02-de-verlichte-helft.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "wanneer-de-schaduw-raakt",
+      "title": "Wanneer de schaduw raakt",
+      "file": "03-wanneer-de-schaduw-raakt.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "hoe-ver-is-de-maan",
+      "title": "Hoe ver is de maan?",
+      "file": "04-hoe-ver-is-de-maan.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "het-water-aan-de-kust",
+      "title": "Het water aan de kust",
+      "file": "05-het-water-aan-de-kust.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-twee-spiralen",
+      "title": "De twee spiralen",
+      "file": "06-de-twee-spiralen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "twee-havens",
+      "title": "Twee havens",
+      "file": "07-twee-havens.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "antikythera-mechanisme",
+    "gregoriaanse-kalender-1582",
+    "apollo-11-maanreflector"
+  ],
+  "people": []
 }

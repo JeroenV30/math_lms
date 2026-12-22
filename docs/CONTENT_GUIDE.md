@@ -323,6 +323,8 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `right-triangle` | `angle` (1–89 graden), `hypotenuse` (1–20) | Rechthoekige driehoek met schuifregelaars; aanliggende en overstaande zijde, sinus, cosinus en tangens |
 | `boxplot` | `values` (getallen gescheiden door `;`) | Boxplot met minimum/maximumsnorren, kwartielen zonder de middelste observatie bij oneven n, populatie- en steekproefspreiding |
 | `unit-circle` | `angle` (−360 tot 720 graden) | Georiënteerde hoek, radialen en getekende sinus/cosinus; tangens is ongedefinieerd bij verticale richtingen |
+| `moon-phases` | `angle` (0 tot 360 graden, stappen van 5, standaard 60) | Maanbaan en verlichte schijf vanaf de aarde. De hoek neemt toe vanaf nieuwe maan ten opzichte van de zon. |
+| `rate-comparison` | `times`, `a`, `b` (even lange reeksen met `;`, oplopende tijdstippen), `quantity`, `unit`, `timeunit` | Vergelijk gemiddelde snelheden tussen twee meetmomenten, met of zonder aftrek van de beginwaarden. |
 | `stats` | `values` (bv. `"4; 6; 6; 7; 9"`) | Stippendiagram met gemiddelde, mediaan, modus en spreidingsbreedte; waarden toevoegen/verwijderen |
 | `powers` | `base`, `max` | Tabel van machten met groeibalken |
 | `coordinate-grid` | `size` (3–10), `points` (bv. `"(2;3) (-4;1)"`), `connect` | Assenstelsel; punten aanklikken, kwadranten, helling tussen twee punten |
