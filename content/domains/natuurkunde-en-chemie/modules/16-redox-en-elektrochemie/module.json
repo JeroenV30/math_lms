@@ -3,11 +3,12 @@
   "slug": "redox-en-elektrochemie",
   "title": "Redox en elektrochemie",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 225,
   "prerequisites": [
+    13,
     14,
     15
   ],
@@ -18,5 +19,46 @@
   ],
   "core_question": "Hoe levert een chemische reactie elektrische stroom, en hoe dwing je met stroom een reactie af?",
   "summary": "Oxidatie en reductie, halfreacties, de spanningsreeks, galvanische cellen en elektrolyse, van Volta en Faraday tot moderne batterijen.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt oxidatiegetallen bepalen, oxidator en reductor aanwijzen en halfreacties optellen met behoud van atomen en lading.",
+    "Je kunt de ladingsdragers, reactierichtingen en elektrodepolen in een galvanische cel en een elektrolysecel verklaren.",
+    "Je kunt uit standaardreductiepotentialen en activiteiten een celspanning voorspellen en het verband met vrije energie en evenwicht uitleggen.",
+    "Je kunt stroom en tijd omrekenen naar lading, productmassa en rendement en de rol van spanning in de energiebalans verklaren.",
+    "Je kunt een meetreeks met onzekerheidsgrenzen vergelijken met een theoretische afzetting en een vervolgmeting ontwerpen die mogelijke oorzaken onderscheidt.",
+    "Je kunt Volta, Faraday en Daniell verbinden met de overgang van een herhaalbare stroombron naar kwantitatieve omzettingsmetingen en stabielere cellen."
+  ],
+  "glossary": [
+    {"term": "Oxidatie", "definition": "Overgang waarbij het oxidatiegetal van een atoom stijgt door formele afgifte van elektronen."},
+    {"term": "Reductie", "definition": "Overgang waarbij het oxidatiegetal van een atoom daalt door formele opname van elektronen."},
+    {"term": "Oxidator", "definition": "Reagerende soort die elektronen opneemt en daarbij zelf wordt gereduceerd."},
+    {"term": "Reductor", "definition": "Reagerende soort die elektronen afstaat en daarbij zelf wordt geoxideerd."},
+    {"term": "Oxidatiegetal", "definition": "Formele lading die je aan een atoom toekent om veranderingen in elektronenverdeling te tellen."},
+    {"term": "Halfreactie", "definition": "Reactievergelijking voor de afgifte of opname van elektronen binnen één redoxpaar."},
+    {"term": "Anode", "definition": "Elektrode waar oxidatie plaatsvindt."},
+    {"term": "Kathode", "definition": "Elektrode waar reductie plaatsvindt."},
+    {"term": "Galvanische cel", "definition": "Cel die elektrische arbeid levert door een thermodynamisch gunstige chemische omzetting."},
+    {"term": "Elektrolyse", "definition": "Chemische omzetting waarbij een externe elektrische voeding de stroom levert."},
+    {"term": "Standaardreductiepotentiaal", "definition": "Elektrodepotentiaal voor een reductie ten opzichte van de standaardwaterstofelektrode, bij standaardactiviteiten en een gegeven temperatuur."},
+    {"term": "Constante van Faraday", "definition": "Grootte van de elektrische lading van één mol elementaire ladingen, afgerond 96 485 coulomb per mol."},
+    {"term": "Stroomrendement", "definition": "Fractie van de getransporteerde lading die aan de gewenste reactie wordt toegerekend."}
+  ],
+  "formulas": [
+    {"name": "Standaardcelspanning", "latex": "E^\\circ=E^\\circ_\\mathrm{kat}-E^\\circ_\\mathrm{an}", "usage": "Gebruik aan beide kanten de standaardreductiepotentiaal.", "origin": "Definitie van het verschil tussen twee elektrodepotentialen."},
+    {"name": "Spanning en vrije energie", "latex": "\\Delta_\\mathrm{r}G=-nFE", "usage": "Reversibele spanning bij overdracht van n mol elektronen per mol reactie.", "origin": "Maximale elektrische arbeid bij constante temperatuur en druk."},
+    {"name": "Nernstvergelijking", "latex": "E=E^\\circ-\\frac{RT}{nF}\\ln Q_\\mathrm{r}", "usage": "Bereken de reversibele celspanning voor gegeven activiteiten en temperatuur.", "origin": "Combineert de concentratieafhankelijkheid van vrije energie met elektrische arbeid."},
+    {"name": "Getransporteerde lading", "latex": "q=It", "usage": "Bereken coulomb uit ampère en seconde bij constante stroom.", "origin": "Stroomsterkte is lading per tijdseenheid."},
+    {"name": "Ideale gevormde massa", "latex": "m=\\frac{Mq}{zF}", "usage": "Gebruik z elektronen per gevormd deeltje, bij volledige omzetting naar het doelproduct.", "origin": "Wet van Faraday en molaire massa."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "De cel van Daniell", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "oxidatie-en-reductie", "title": "Oxidatie en reductie", "file": "02-oxidatie-en-reductie.md", "kind": "theory"},
+    {"slug": "galvanische-cellen", "title": "Galvanische cellen", "file": "03-galvanische-cellen.md", "kind": "theory"},
+    {"slug": "spanningsreeks-en-evenwicht", "title": "Spanningsreeks en evenwicht", "file": "04-spanningsreeks-en-evenwicht.md", "kind": "theory"},
+    {"slug": "elektrolyse-en-batterijen", "title": "Elektrolyse en batterijen", "file": "05-elektrolyse-en-batterijen.md", "kind": "theory"},
+    {"slug": "van-volta-tot-lithium-ion", "title": "Van Volta tot lithium-ion", "file": "06-van-volta-tot-lithium-ion.md", "kind": "history"},
+    {"slug": "datapracticum-koperafzetting", "title": "Datapracticum koperafzetting", "file": "07-datapracticum-koperafzetting.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["volta-zuil-1800", "faraday-elektrolyse-1834", "daniell-cel-1836"],
+  "people": ["alessandro-volta", "michael-faraday", "john-frederic-daniell"]
 }

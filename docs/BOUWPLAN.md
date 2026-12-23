@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 122 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 120 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 44 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 42 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **122** |
+| | **Totaal** | **120** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 15–16, het vervolg van *Chemische reacties*.
+De volgende batch is Natuurkunde & chemie 17–19, *Elektriciteit en magnetisme*.
+
+## Afgerond · Reactiesnelheid, evenwicht en elektrochemie
+
+Natuurkunde & chemie 15–16 tellen samen 16 lessen, 69 oefeningen, 30 toetsvragen en vier diagrammen.
+
+- 15 · [Reactiesnelheid en evenwicht](../content/domains/natuurkunde-en-chemie/modules/15-reactiesnelheid-en-evenwicht/module.json). Je bepaalt een snelheidswet uit meetreeksen en vergelijkt twee reacties met en zonder katalysator. Je onderzoekt wat er verandert aan de snelheid en aan de evenwichtssamenstelling.
+- 16 · [Redox en elektrochemie](../content/domains/natuurkunde-en-chemie/modules/16-redox-en-elektrochemie/module.json). Je volgt de elektronen in een Daniellcel. Bij een gesimuleerde koperafzetting toets je of de gemeten massa past bij de voorspelling uit stroomsterkte en tijd.
 
 ## Afgerond · Rekenen aan reacties en oplossingen
 

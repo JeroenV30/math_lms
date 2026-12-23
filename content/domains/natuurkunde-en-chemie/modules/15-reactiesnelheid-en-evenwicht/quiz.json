@@ -1,0 +1,434 @@
+{
+  "title": "Hoofdstuktoets – Reactiesnelheid en evenwicht",
+  "intro": "15 vragen over snelheden, meetonzekerheid en evenwicht. Je hebt 70% nodig om de module af te ronden en 85% voor het niveau beheerst.",
+  "questions": [
+    {
+      "id": "15-T01",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "De concentratie van X neemt in $24{,}0\\ \\text{s}$ toe van $1{,}2$ naar $4{,}8\\ \\text{mmol/L}$. Bereken de gemiddelde vormingssnelheid van X in mmol/(L·s).",
+      "answer": 0.15,
+      "solution": [
+        "De concentratietoename is $3{,}6\\ \\text{mmol/L}$. Deel door $24{,}0\\ \\text{s}$ voor $0{,}15\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.2,
+          "message": "Trek de beginconcentratie van de eindconcentratie af vóór je door de tijd deelt."
+        }
+      ]
+    },
+    {
+      "id": "15-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Wat gebeurt er als je aan een gesloten systeem in chemisch evenwicht een geschikte katalysator toevoegt bij dezelfde temperatuur, terwijl de katalysator zelf geen merkbare hoeveelheid reactant bindt?",
+      "answer": "De bruto omzettingen kunnen in beide richtingen sneller verlopen.",
+      "solution": [
+        "De katalysator kan beide omzettingen versnellen. Hun verschil blijft in evenwicht nul."
+      ],
+      "topics": [
+        "catalysis",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "De hoeveelheid product stijgt langzaam.",
+        "De netto-omzettingssnelheid gaat toenemen.",
+        "De bruto omzettingen kunnen in beide richtingen sneller verlopen.",
+        "De evenwichtsconstante verschuift naar een hogere waarde."
+      ],
+      "feedback": [
+        {
+          "answer": "De hoeveelheid product stijgt langzaam.",
+          "message": "De eindverhouding is al bereikt en de temperatuur blijft gelijk."
+        },
+        {
+          "answer": "De netto-omzettingssnelheid gaat toenemen.",
+          "message": "De twee bruto omzettingen blijven elkaar compenseren."
+        },
+        {
+          "answer": "De evenwichtsconstante verschuift naar een hogere waarde.",
+          "message": "De katalysator verandert de route tussen dezelfde begin- en eindtoestand. Bij dezelfde temperatuur blijft K gelijk."
+        }
+      ]
+    },
+    {
+      "id": "15-T03",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij vast volume verloopt $2\\mathrm{X}\\to3\\mathrm{Y}$. Y wordt gevormd met een gemiddelde snelheid van $0{,}36\\ \\text{mmol/(L·s)}$. Bereken de genormaliseerde reactiesnelheid voor deze vergelijking in mmol/(L·s).",
+      "answer": 0.12,
+      "solution": [
+        "Voor iedere reactie-eenheid ontstaan drie eenheden Y. Dus $0{,}36\\ \\text{mmol/(L·s)}/3=0{,}12\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "stoichiometry"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.18,
+          "message": "De gegeven snelheid hoort bij Y. Gebruik de coëfficiënt van Y voor deze omrekening."
+        }
+      ]
+    },
+    {
+      "id": "15-T04",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de vier mijlpalen uit de ontwikkeling van het chemisch evenwicht en de ammoniaksynthese van vroeg naar laat.",
+      "answer": [
+        "Guldberg en Waage publiceren hun eerste studie.",
+        "Le Châtelier formuleert zijn principe.",
+        "Le Rossignol verkrijgt een ammoniakmonster in Karlsruhe.",
+        "De fabriek in Oppau begint met industriële productie."
+      ],
+      "solution": [
+        "Deze mijlpalen dateren uit 1864, 1884, 1909 en 1913."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "le-chatelier"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Le Châtelier formuleert zijn principe.",
+            "Guldberg en Waage publiceren hun eerste studie.",
+            "Le Rossignol verkrijgt een ammoniakmonster in Karlsruhe.",
+            "De fabriek in Oppau begint met industriële productie."
+          ],
+          "message": "Plaats de massawerkingsstudie vóór de publicatie van Le Châtelier. De demonstratie met het monster komt vervolgens vóór de start van de productie in Oppau."
+        }
+      ]
+    },
+    {
+      "id": "15-T05",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij drie proeven op dezelfde temperatuur beschrijft $v_0=k[\\mathrm{A}]_0^m[\\mathrm{B}]_0^n$ de beginsnelheid. Verdubbeling van alleen A zorgt voor een factor twee in de snelheid. Verdubbeling van alleen B zorgt voor een factor vier. Wat is de totale gehele reactieorde?",
+      "answer": 3,
+      "solution": [
+        "Verdubbeling van A geeft een eerste macht en verdubbeling van B een tweede macht. De som van de exponenten is drie."
+      ],
+      "topics": [
+        "reaction-rate",
+        "rate-law"
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De gemeten snelheidsfactoren zijn niet de exponenten. Bepaal eerst welke machten van twee de factoren opleveren."
+        }
+      ]
+    },
+    {
+      "id": "15-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een omzetting met $v_0=k[\\mathrm{A}]_0^2[\\mathrm{B}]_0$ heeft beginsnelheid $0{,}32\\ \\text{mmol/(L·s)}$. Je verdubbelt A en verlaagt B tot drie kwart van de oorspronkelijke beginconcentratie. Bereken de nieuwe beginsnelheid in mmol/(L·s) bij gelijke temperatuur.",
+      "answer": 0.96,
+      "solution": [
+        "De modelwet voorspelt een factor $2^2\\cdot 0{,}75=3{,}0$. Daarmee wordt de beginsnelheid $0{,}96\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "rate-law"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.48,
+          "message": "A staat tot de tweede macht. De verdubbeling van A werkt door met een factor vier."
+        }
+      ]
+    },
+    {
+      "id": "15-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gesloten modelvat voor A ⇌ B komt bij vaste temperatuur in twee proeven op vergelijkbare eindverhoudingen uit. In de ene proef bevatte het beginmengsel vooral A, in de andere vooral B. De totale concentratie was gelijk. Welke interpretatie past het beste?",
+      "answer": "De benadering vanuit beide kanten ondersteunt de hypothese van een dynamisch evenwicht.",
+      "solution": [
+        "Een gemeenschappelijke stabiele eindverhouding vanuit twee verschillende startsituaties is een toetsbare voorspelling van het evenwichtsmodel."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "scientific-method"
+      ],
+      "choices": [
+        "In beide proeven was de heengaande snelheid steeds even groot als de teruggaande.",
+        "De benadering vanuit beide kanten ondersteunt de hypothese van een dynamisch evenwicht.",
+        "Omdat het eindresultaat overeenkomt, hadden A en B halverwege dezelfde concentratie.",
+        "De eerste proef bewijst dat uitsluitend de heengaande reactie kan optreden."
+      ],
+      "feedback": [
+        {
+          "answer": "In beide proeven was de heengaande snelheid steeds even groot als de teruggaande.",
+          "message": "Tijdens verandering van samenstelling zijn de bruto snelheden uit balans."
+        },
+        {
+          "answer": "Omdat het eindresultaat overeenkomt, hadden A en B halverwege dezelfde concentratie.",
+          "message": "De gevolgde trajecten kunnen verschillen. De eindverhoudingen geven geen informatie over een bepaalde tussentijd."
+        },
+        {
+          "answer": "De eerste proef bewijst dat uitsluitend de heengaande reactie kan optreden.",
+          "message": "Vanuit een B-rijk mengsel leidt hetzelfde model juist ook tot netto vorming van A."
+        }
+      ]
+    },
+    {
+      "id": "15-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee reacties geven verschillende beginhellingen in een concentratiegrafiek. Het warme mengsel reageert sneller, maar daarin start ook de concentratie van reactant A hoger. Hoe toets je het afzonderlijke effect van temperatuur?",
+      "answer": "Herhaal de metingen bij gelijke beginconcentraties op twee temperaturen.",
+      "solution": [
+        "Een gecontroleerde vergelijking verandert de temperatuur terwijl je de beginconcentraties en overige relevante omstandigheden gelijk houdt."
+      ],
+      "topics": [
+        "reaction-rate",
+        "scientific-method"
+      ],
+      "choices": [
+        "Herhaal de metingen bij gelijke beginconcentraties op twee temperaturen.",
+        "Vergelijk de eindconcentraties van de huidige proeven.",
+        "Verleng alleen het meetinterval van de warme proef.",
+        "Voeg aan de koude proef een katalysator toe."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk de eindconcentraties van de huidige proeven.",
+          "message": "Een verschil in eindconcentratie wijst nog geen mogelijke oorzaak van het verschil in beginsnelheid aan."
+        },
+        {
+          "answer": "Verleng alleen het meetinterval van de warme proef.",
+          "message": "Anders meten kan het effect van de verschillende beginconcentraties niet uit de meting halen."
+        },
+        {
+          "answer": "Voeg aan de koude proef een katalysator toe.",
+          "message": "Een katalysator is een aanvullende verandering die het afzonderlijke temperatuureffect niet identificeert."
+        }
+      ]
+    },
+    {
+      "id": "15-T09",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor $2\\mathrm{X}(g)\\rightleftharpoons\\mathrm{Y}(g)$ zijn bij evenwicht $p_\\mathrm{X}=0{,}20\\ \\text{bar}$ en $p_\\mathrm{Y}=0{,}64\\ \\text{bar}$. Gebruik $p^\\circ=1\\ \\text{bar}$ en het ideale-gasmodel. Bereken de dimensieloze evenwichtsconstante voor de geschreven vergelijking.",
+      "answer": 16,
+      "solution": [
+        "De drukverhoudingen zijn $0{,}20$ en $0{,}64$. In evenwicht geldt $K=0{,}64/(0{,}20)^2=16$."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "equilibrium-constant"
+      ],
+      "feedback": [
+        {
+          "answer": 3.2,
+          "message": "Gebruik voor X het kwadraat van de relatieve partiële druk, omdat de stoichiometrische coëfficiënt twee is."
+        }
+      ]
+    },
+    {
+      "id": "15-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideaal gasmengsel met $\\mathrm{A}(g)\\rightleftharpoons\\mathrm{B}(g)+\\mathrm{C}(g)$ is in evenwicht. Het volume wordt snel gehalveerd terwijl de temperatuur gelijk blijft. Welke voorspelling klopt?",
+      "answer": "Het quotiënt wordt groter dan K en er vormt zich netto meer A.",
+      "solution": [
+        "Alle partiële drukken verdubbelen. Daardoor wordt de teller viermaal zo groot en de noemer tweemaal zo groot. Q wordt groter dan K en er treedt netto terugreactie op."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "Het quotiënt wordt kleiner dan K en er vormt zich netto meer B en C.",
+        "De evenwichtsconstante halveert en geen van de concentraties verandert.",
+        "De drukfactor valt in het quotiënt weg en er is geen netto-omzetting.",
+        "Het quotiënt wordt groter dan K en er vormt zich netto meer A."
+      ],
+      "feedback": [
+        {
+          "answer": "Het quotiënt wordt kleiner dan K en er vormt zich netto meer B en C.",
+          "message": "De teller bevat twee drukfactoren en de noemer één. Daardoor neemt Q toe."
+        },
+        {
+          "answer": "De evenwichtsconstante halveert en geen van de concentraties verandert.",
+          "message": "Een volumeverandering bij dezelfde temperatuur verandert de waarde van K niet."
+        },
+        {
+          "answer": "De drukfactor valt in het quotiënt weg en er is geen netto-omzetting.",
+          "message": "Links staat één gasdeeltje per reactiegroep en rechts twee. Een factor twee blijft in het quotiënt over."
+        }
+      ]
+    },
+    {
+      "id": "15-T11",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een verdund modelmengsel met $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ heeft bij de gekozen temperatuur $K=1{,}5$. Na verwijdering van een deel van B meet je direct $[\\mathrm{A}]=3{,}0\\ \\text{mmol/L}$ en $[\\mathrm{B}]=3{,}0\\ \\text{mmol/L}$. Het volume en het totaal van A plus B blijven vanaf dat moment constant. Bereken de nieuwe evenwichtsconcentratie van A in mmol/L.",
+      "answer": 2.4,
+      "solution": [
+        "Er is in totaal $6{,}0\\ \\text{mmol/L}$. In het nieuwe evenwicht is $[\\mathrm{B}]=1{,}5[\\mathrm{A}]$, dus vind je voor A $6{,}0\\ \\text{mmol/L}/2{,}5=2{,}4\\ \\text{mmol/L}$. De verhouding van de concentraties wordt $3{,}6/2{,}4=1{,}5$."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "unit": "mmol/L",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 3.6,
+          "message": "Dat is de evenwichtsconcentratie van B. Bij K groter dan één is in dit model meer B dan A aanwezig."
+        }
+      ]
+    },
+    {
+      "id": "15-T12",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de analyse van een experiment met snelle verwijdering van product uit een evenwichtsmengsel bij vaste temperatuur. Begin vóór de ingreep en eindig met de toets van de voorspelling.",
+      "answer": [
+        "Meet de oorspronkelijke evenwichtssamenstelling.",
+        "Verwijder product en bepaal de samenstelling direct na de ingreep.",
+        "Vergelijk het nieuwe quotiënt met de evenwichtsconstante.",
+        "Meet of de reactie daarna in de voorspelde richting verloopt."
+      ],
+      "solution": [
+        "De uitgangstoestand bepaalt het vertrekpunt. Na de ingreep geeft Q de actuele samenstelling. Vergelijk met de ongewijzigde K en toets de voorspelling met vertraagde metingen."
+      ],
+      "topics": [
+        "le-chatelier",
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Verwijder product en bepaal de samenstelling direct na de ingreep.",
+            "Meet de oorspronkelijke evenwichtssamenstelling.",
+            "Vergelijk het nieuwe quotiënt met de evenwichtsconstante.",
+            "Meet of de reactie daarna in de voorspelde richting verloopt."
+          ],
+          "message": "Een meting van de uitgangstoestand komt vóór de meting waarin de ingreep al heeft plaatsgevonden."
+        }
+      ]
+    },
+    {
+      "id": "15-T13",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een verdund model met $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ geldt $K=3$ bij de eerste temperatuur en $K=2$ bij de tweede. Het mengsel is in evenwicht bij de eerste temperatuur. Je brengt het snel op de tweede temperatuur en verdunt daarbij beide concentraties met dezelfde factor. Voorspel de netto-omzetting na de ingreep.",
+      "answer": "B gaat over in A, want Q is groter dan de nieuwe K.",
+      "solution": [
+        "De gelijke verdunning laat Q in dit één-op-éénmodel gelijk. Er ontstaat netto A doordat Q = 3 en de nieuwe K = 2."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "A gaat over in B, want het mengsel is verdund.",
+        "Er is geen netto-omzetting, want de concentratieverhouding blijft tijdens de ingreep gelijk.",
+        "B gaat over in A, want Q is groter dan de nieuwe K.",
+        "A gaat over in B, want de nieuwe K is kleiner."
+      ],
+      "feedback": [
+        {
+          "answer": "A gaat over in B, want het mengsel is verdund.",
+          "message": "Dezelfde verdunningsfactor valt weg uit het quotiënt van B en A."
+        },
+        {
+          "answer": "Er is geen netto-omzetting, want de concentratieverhouding blijft tijdens de ingreep gelijk.",
+          "message": "De verhouding blijft direct na verdunning gelijk, maar moet worden vergeleken met de nieuwe K."
+        },
+        {
+          "answer": "A gaat over in B, want de nieuwe K is kleiner.",
+          "message": "De waarde 3 van Q is bij de nieuwe temperatuur te groot. Voor netto vorming van B zou Q te klein moeten zijn."
+        }
+      ]
+    },
+    {
+      "id": "15-T14",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De productconcentratie stijgt binnen $25\\ \\text{s}$ van $2{,}0$ naar $2{,}4\\ \\text{mmol/L}$. De absolute foutgrenzen van de twee concentraties zijn respectievelijk $0{,}04$ en $0{,}06\\ \\text{mmol/L}$ en de tijdsfout is verwaarloosbaar. Bereken de kleinst mogelijke gemiddelde vormingssnelheid in mmol/(L·s).",
+      "answer": 0.012,
+      "solution": [
+        "De kleinste mogelijke toename volgt door de beginwaarde zo groot en de eindwaarde zo klein mogelijk te nemen. Dan is het verschil $(2{,}4-0{,}06)-(2{,}0+0{,}04)=0{,}30\\ \\text{mmol/L}$. Over $25\\ \\text{s}$ krijg je $0{,}012\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "uncertainty"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 0.016,
+          "message": "Dat volgt uit de centrale waarden. Gebruik voor het kleinste verschil een hoge beginwaarde en een lage eindwaarde."
+        }
+      ]
+    },
+    {
+      "id": "15-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In twee gesloten verdunde modellen geldt steeds $[\\mathrm{A}]+[\\mathrm{B}]=10{,}0\\ \\text{mmol/L}$ zonder relevante onzekerheid. Bij een stabiele eindtoestand meet je in vat X $[\\mathrm{B}]=(7{,}0\\pm0{,}2)\\ \\text{mmol/L}$ en in vat Y $(6{,}7\\pm0{,}2)\\ \\text{mmol/L}$. Wat kun je zeggen over het verschil tussen de eindverhoudingen $[\\mathrm{B}]/[\\mathrm{A}]$?",
+      "answer": "De intervallen voor de verhoudingen overlappen.",
+      "solution": [
+        "De B-intervallen delen het bereik van 6,8 tot 6,9 mmol/L. Omdat A per vat volgt uit het vaste totaal, passen bij die gedeelde B-waarden ook gedeelde waarden van de eindverhouding."
+      ],
+      "topics": [
+        "uncertainty",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "X heeft noodzakelijk de grootste verhouding.",
+        "De intervallen voor de verhoudingen overlappen.",
+        "X en Y hebben bewezen dezelfde verhouding.",
+        "Y heeft de grootste verhouding omdat daar meer A aanwezig is."
+      ],
+      "feedback": [
+        {
+          "answer": "X heeft noodzakelijk de grootste verhouding.",
+          "message": "De centrale schatting voor X is groter, maar de foutgrenzen van de B-concentraties overlappen."
+        },
+        {
+          "answer": "X en Y hebben bewezen dezelfde verhouding.",
+          "message": "Overlappende intervallen laten een gemeenschappelijke uitkomst toe. Ze bewijzen geen gelijkheid."
+        },
+        {
+          "answer": "Y heeft de grootste verhouding omdat daar meer A aanwezig is.",
+          "message": "Bij gelijk totaal werkt een grotere concentratie A samen met een kleinere concentratie B, zodat de centrale verhouding voor Y juist lager is."
+        }
+      ]
+    }
+  ]
+}

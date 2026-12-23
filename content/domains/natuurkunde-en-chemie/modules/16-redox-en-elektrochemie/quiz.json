@@ -1,0 +1,455 @@
+{
+  "title": "Hoofdstuktoets – Redox en elektrochemie",
+  "intro": "15 vragen over oxidatie en reductie, spanning, lading en meetgegevens.",
+  "questions": [
+    {
+      "id": "16-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke verandering beschrijft oxidatie van $\\mathrm{Fe^{2+}}$?",
+      "answer": "$\\mathrm{Fe^{2+}}$ gaat over in $\\mathrm{Fe^{3+}}$ en geeft één elektron af.",
+      "hints": [
+        "Vergelijk het teken van de verandering in lading."
+      ],
+      "solution": [
+        "Bij oxidatie stijgt het oxidatiegetal. Het ijzerion met lading +2 verliest één elektron en eindigt met lading +3."
+      ],
+      "topics": [
+        "redox"
+      ],
+      "type": "choice",
+      "choices": [
+        "$\\mathrm{Fe^{2+}}$ gaat over in $\\mathrm{Fe^{3+}}$ en neemt één elektron op.",
+        "$\\mathrm{Fe^{2+}}$ gaat over in Fe en neemt twee elektronen op.",
+        "$\\mathrm{Fe^{2+}}$ gaat over in $\\mathrm{Fe^{3+}}$ en geeft één elektron af.",
+        "$\\mathrm{Fe^{2+}}$ gaat over in Fe en geeft twee elektronen af."
+      ],
+      "feedback": [
+        {
+          "answer": "$\\mathrm{Fe^{2+}}$ gaat over in $\\mathrm{Fe^{3+}}$ en neemt één elektron op.",
+          "message": "Een positiever ion heeft minder elektronen."
+        },
+        {
+          "answer": "$\\mathrm{Fe^{2+}}$ gaat over in Fe en neemt twee elektronen op.",
+          "message": "Dat is elektronopname en dus reductie."
+        },
+        {
+          "answer": "$\\mathrm{Fe^{2+}}$ gaat over in Fe en geeft twee elektronen af.",
+          "message": "Om te neutraliseren moet een positief ion elektronen opnemen."
+        }
+      ]
+    },
+    {
+      "id": "16-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Voor koperafzetting wordt $8\\ \\text{mmol}$ $\\mathrm{Cu^{2+}}$ volledig omgezet in vast koper. Hoeveel mmol elektronen nemen deze ionen op?",
+      "answer": 16,
+      "hints": [
+        "Lees de lading van het koperion."
+      ],
+      "solution": [
+        "Elk $\\mathrm{Cu^{2+}}$ neemt twee elektronen op. Dus $2\\times8\\ \\text{mmol}=16\\ \\text{mmol}$."
+      ],
+      "topics": [
+        "redox"
+      ],
+      "type": "numeric",
+      "unit": "mmol",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De hoeveelheid elektronen moet groter zijn dan de hoeveelheid koperionen. Elk ion vraagt twee elektronen."
+        }
+      ]
+    },
+    {
+      "id": "16-T03",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een galvanische cel werkt spontaan, terwijl dezelfde gewenste stofomzetting in een tweede geval met elektrolyse wordt afgedwongen. Aan welke elektrode vindt in beide bedrijfswijzen reductie plaats?",
+      "answer": "Aan de kathode, die in beide gevallen elektronen aan een reactie aflevert.",
+      "hints": [
+        "Welke naam volgt de reactie en welke volgt de polariteit?"
+      ],
+      "solution": [
+        "De reactienaam bepaalt de elektrodenaam. Reductie vindt plaats waar elektronen door een soort worden opgenomen, dus aan de kathode."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "choice",
+      "choices": [
+        "Aan de kathode, die in beide gevallen elektronen aan een reactie aflevert.",
+        "Aan de positieve elektrode, omdat haar teken de reactie bepaalt.",
+        "Aan de anode, want daar beginnen de elektronen te lopen.",
+        "Aan de negatieve elektrode, want die heeft overtollige elektronen."
+      ],
+      "feedback": [
+        {
+          "answer": "Aan de positieve elektrode, omdat haar teken de reactie bepaalt.",
+          "message": "In een elektrolysecel is de positieve elektrode de anode."
+        },
+        {
+          "answer": "Aan de anode, want daar beginnen de elektronen te lopen.",
+          "message": "De anode is gedefinieerd als de plaats van oxidatie."
+        },
+        {
+          "answer": "Aan de negatieve elektrode, want die heeft overtollige elektronen.",
+          "message": "In een galvanische cel vindt reductie aan de positieve elektrode plaats."
+        }
+      ]
+    },
+    {
+      "id": "16-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet deze gebeurtenissen in chronologische volgorde, de oudste eerst.",
+      "answer": [
+        "Volta publiceert zijn brief over de zuil.",
+        "Faraday presenteert de zevende reeks over elektrochemische ontleding.",
+        "Daniell introduceert zijn cel.",
+        "De Nobelprijs voor de ontwikkeling van lithium-ionbatterijen wordt toegekend."
+      ],
+      "hints": [
+        "Bedenk welke ontwikkeling een bron voor langdurige stroom leverde."
+      ],
+      "solution": [
+        "De opeenvolgende jaartallen zijn 1800, 1834, 1836 en 2019."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "order",
+      "feedback": [
+        {
+          "answer": [
+            "Faraday presenteert de zevende reeks over elektrochemische ontleding.",
+            "Volta publiceert zijn brief over de zuil.",
+            "Daniell introduceert zijn cel.",
+            "De Nobelprijs voor de ontwikkeling van lithium-ionbatterijen wordt toegekend."
+          ],
+          "message": "De zuil was al beschikbaar voordat Faraday doorgestroomde lading aan chemische omzetting koppelde."
+        }
+      ]
+    },
+    {
+      "id": "16-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een cel reduceert $\\mathrm{Cu^{2+}}$ met standaardreductiepotentiaal $+0{,}340\\ \\text{V}$ en oxideert metaal met standaardreductiepotentiaal $-0{,}440\\ \\text{V}$. Bereken de standaardcelspanning in V.",
+      "answer": 0.78,
+      "hints": [
+        "Trek de tabelwaarde van de anode af van die van de kathode."
+      ],
+      "solution": [
+        "$E^\\circ=0{,}340\\ \\text{V}-(-0{,}440\\ \\text{V})=0{,}780\\ \\text{V}$."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "decimal",
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": -0.1,
+          "message": "Het verschil vereist aftrekken van de negatieve anodewaarde. Je hebt de twee reductiepotentialen opgeteld."
+        }
+      ],
+      "tolerance": 0.002
+    },
+    {
+      "id": "16-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een rapport over een elektrochemische cel geeft $0{,}180\\ \\text{A}$ gedurende 12,0 minuten bij constante stroom. Bereken de lading in C.",
+      "answer": 129.6,
+      "hints": [
+        "Een ampère is één coulomb per seconde."
+      ],
+      "solution": [
+        "$12{,}0\\ \\text{min}=720\\ \\text{s}$. Daardoor is $q=0{,}180\\ \\text{A}\\times720\\ \\text{s}=129{,}6\\ \\text{C}$."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "decimal",
+      "unit": "C",
+      "feedback": [
+        {
+          "answer": 2.16,
+          "message": "Dat is de getalswaarde in ampère-minuut. Gebruik een tijd in seconden."
+        }
+      ],
+      "tolerance": 0.2
+    },
+    {
+      "id": "16-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een cel geeft zonder belasting 1,08 V. Bij een grote stroom daalt haar klemspanning naar 0,10 V en na uitschakelen van de belasting herstelt zij vrijwel meteen tot 1,07 V. Welke verklaring past het best bij dit patroon?",
+      "answer": "Het grootste deel van de dip hangt samen met de belasting.",
+      "hints": [
+        "Vergelijk de openklemmetingen vóór en na de belasting."
+      ],
+      "solution": [
+        "Door het snelle herstel van bijna de oorspronkelijke spanning passen spanningsverliezen onder belasting beter bij de dip dan een blijvende verandering van de drijvende kracht."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "choice",
+      "choices": [
+        "De cel bereikt onder zware belasting definitief chemisch evenwicht.",
+        "De concentraties worden tijdens de stroomstop teruggebracht naar standaardtoestand.",
+        "Het herstel bewijst dat de capaciteit voldoende is voor iedere belasting.",
+        "Het grootste deel van de dip hangt samen met de belasting."
+      ],
+      "feedback": [
+        {
+          "answer": "De cel bereikt onder zware belasting definitief chemisch evenwicht.",
+          "message": "Bij een blijvend chemisch evenwicht zou de reversibele spanning na uitschakeling vrijwel nul blijven."
+        },
+        {
+          "answer": "De concentraties worden tijdens de stroomstop teruggebracht naar standaardtoestand.",
+          "message": "Het herstel bewijst geen activiteit van één voor alle opgeloste soorten."
+        },
+        {
+          "answer": "Het herstel bewijst dat de capaciteit voldoende is voor iedere belasting.",
+          "message": "Een korte spanningsmeting bepaalt de gebruiksduur bij andere belastingen niet."
+        }
+      ]
+    },
+    {
+      "id": "16-T08",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor de opgeschreven reactierichting geldt bij $25\\ ^\\circ\\text{C}$: $E^\\circ=0{,}500\\ \\text{V}$ en $n=2$. Het reactiequotiënt neemt toe van 1 tot 1000. Gebruik de Nernstfactor $0{,}05916\\ \\text{V}$. Bereken de uiteindelijke celspanning in V.",
+      "answer": 0.411,
+      "hints": [
+        "Bepaal eerst of je spanning groter of kleiner dan de standaardwaarde wordt."
+      ],
+      "solution": [
+        "De logaritme van 1000 is 3. De correctie is $(0{,}05916\\ \\text{V}/2)\\times3=0{,}08874\\ \\text{V}$. Na aftrekken resteert $0{,}41126\\ \\text{V}$."
+      ],
+      "topics": [
+        "chemical-thermodynamics"
+      ],
+      "type": "decimal",
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 0.589,
+          "message": "Het quotiënt is groter dan één en de correctie verlaagt de spanning."
+        }
+      ],
+      "tolerance": 0.002
+    },
+    {
+      "id": "16-T09",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideale cel met twee gelijke koperelektroden heeft $E^\\circ=0$. Tijdens ontladen naderen de koperionactiviteiten aan weerszijden elkaar. Wat doet de reversibele celspanning?",
+      "answer": "Zij nadert nul, doordat de activiteitsverhouding één nadert.",
+      "hints": [
+        "Wat is de logaritme van een verhouding één?"
+      ],
+      "solution": [
+        "De Nernstterm wordt kleiner in grootte als de logaritme van de verhouding nul nadert. De standaardcelspanning is nul."
+      ],
+      "topics": [
+        "chemical-thermodynamics"
+      ],
+      "type": "choice",
+      "choices": [
+        "Zij neemt toe, doordat beide oplossingen meer koperionen krijgen.",
+        "Zij nadert nul, doordat de activiteitsverhouding één nadert.",
+        "Zij blijft positief zodra bij één elektrode afzetting is begonnen.",
+        "Zij nadert de standaardreductiepotentiaal van koper tegenover waterstof."
+      ],
+      "feedback": [
+        {
+          "answer": "Zij neemt toe, doordat beide oplossingen meer koperionen krijgen.",
+          "message": "In een concentratiecel wordt aan de ene kant koper afgezet en komt aan de andere kant koper in oplossing."
+        },
+        {
+          "answer": "Zij blijft positief zodra bij één elektrode afzetting is begonnen.",
+          "message": "De drijvende kracht hangt af van de actuele activiteitsverhouding."
+        },
+        {
+          "answer": "Zij nadert de standaardreductiepotentiaal van koper tegenover waterstof.",
+          "message": "De referentiewaarde komt aan beide kanten van dezelfde cel voor en valt weg in het verschil."
+        }
+      ]
+    },
+    {
+      "id": "16-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een denkbeeldige kathode zet bij een lading van $450\\ \\text{C}$ uitsluitend $\\mathrm{Cu^{2+}}$ om in Cu. Gebruik $F=96\\,485\\ \\text{C/mol}$ en $M(\\mathrm{Cu})=63{,}55\\ \\text{g/mol}$. Bereken de massa in mg.",
+      "answer": 148.2,
+      "hints": [
+        "Twee mol elektronen hoort bij één mol product."
+      ],
+      "solution": [
+        "Deel $450\\ \\text{C}$ door $2F$ voor $0{,}002332\\ \\text{mol}$ Cu. Vermenigvuldigen met $63{,}55\\ \\text{g/mol}$ geeft ongeveer $0{,}1482\\ \\text{g}$ of $148{,}2\\ \\text{mg}$."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "decimal",
+      "unit": "mg",
+      "feedback": [
+        {
+          "answer": 296.4,
+          "message": "Je hebt voor ieder koperion slechts één elektron gerekend. De ionlading is +2."
+        }
+      ],
+      "tolerance": 0.4
+    },
+    {
+      "id": "16-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een analist kiest voor afzetting van metaal M een stroom-tijdmodel, een halfreactie en een molaire massa. Orden de berekende grootheden van onbewerkte stroomgegevens naar ideale afzetmassa. Gebruik de stofhoeveelheid elektronen expliciet.",
+      "answer": [
+        "Lading die door de cel passeert.",
+        "Stofhoeveelheid verplaatste elektronen.",
+        "Stofhoeveelheid gevormd metaal.",
+        "Massa van het gevormde metaal."
+      ],
+      "hints": [
+        "Welke grootheid heeft coulomb als eenheid?"
+      ],
+      "solution": [
+        "Uit de stroom over tijd volgt lading. Met Faradays constante, de verhouding uit de halfreactie en de molaire massa volgt stap voor stap de ideale productmassa."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "order",
+      "feedback": [
+        {
+          "answer": [
+            "Stofhoeveelheid verplaatste elektronen.",
+            "Lading die door de cel passeert.",
+            "Stofhoeveelheid gevormd metaal.",
+            "Massa van het gevormde metaal."
+          ],
+          "message": "Bereken eerst de getransporteerde lading. Daarna pas kun je met Faradays constante naar mol elektronen."
+        }
+      ]
+    },
+    {
+      "id": "16-T12",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een fabrieksrapport geeft $720\\ \\text{C}$ bij een constante spanning van $2{,}50\\ \\text{V}$. De tegenproef levert dezelfde omzetting bij $2{,}00\\ \\text{V}$ en dezelfde lading. Hoeveel kJ minder gebruikt de tegenproef?",
+      "answer": 0.36,
+      "hints": [
+        "Bereken het verschil in energie per coulomb."
+      ],
+      "solution": [
+        "De tegenproef bespaart $0{,}50\\ \\text{J}$ per coulomb. Voor $720\\ \\text{C}$ is dat $360\\ \\text{J}$, ofwel $0{,}360\\ \\text{kJ}$."
+      ],
+      "topics": [
+        "chemical-thermodynamics"
+      ],
+      "type": "decimal",
+      "unit": "kJ",
+      "feedback": [
+        {
+          "answer": 360,
+          "message": "Dit getal hoort bij joule. Deel door duizend voor kilojoule."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "16-T13",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een verzonnen proef voorspelt bij volledige koperafzetting $125\\pm3\\ \\text{mg}$ uit de gemeten lading. De balans geeft $113\\pm2\\ \\text{mg}$. Hoe groot is de kleinste afstand tussen de twee bereiken in mg?",
+      "answer": 7,
+      "hints": [
+        "Neem het onderste ideale en het bovenste gemeten uiteinde."
+      ],
+      "solution": [
+        "De laagste voorspelling is $122\\ \\text{mg}$. De hoogste gemeten waarde is $115\\ \\text{mg}$. Hun verschil is $7\\ \\text{mg}$."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "numeric",
+      "unit": "mg",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Dit is het verschil tussen de centrale waarden. De kleinste afstand ligt tussen de dichtstbijzijnde grenzen."
+        }
+      ]
+    },
+    {
+      "id": "16-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een ideale galvanische cel draagt in de opgeschreven reactie twee mol elektronen per mol reactie over. Uit berekening volgt $\\Delta_\\mathrm{r}G=-96{,}485\\ \\text{kJ/mol}$ reactie. Neem $F=96\\,485\\ \\text{C/mol}$. Welke reversibele spanning in V volgt?",
+      "answer": 0.5,
+      "hints": [
+        "Bereken hoeveel coulomb door de kring gaan per mol van de gegeven reactie."
+      ],
+      "solution": [
+        "Er is $96\\,485\\ \\text{J/mol}$ reactie als elektrische arbeid beschikbaar. Deel door $2\\times96\\,485\\ \\text{C/mol}$ reactie. Dit geeft $0{,}500\\ \\text{V}$."
+      ],
+      "topics": [
+        "chemical-thermodynamics"
+      ],
+      "type": "decimal",
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 1.0,
+          "message": "De gebruikte energie geldt per mol van de totale reactie. Daarvoor gaat twee mol elektronen door de kring."
+        }
+      ],
+      "tolerance": 0.003
+    },
+    {
+      "id": "16-T15",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In een afzetproef geeft de lading volgens het ideale model 150 mg koper, terwijl op de kathode 130 mg wordt teruggevonden. Een onafhankelijke analyse van het verlies aan opgeloste koperionen voorspelt 149 mg, met een onzekerheid van 3 mg. Koperionen verlaten in dit model de oplossing alleen via afzetting. Welke verklaring past bij alle gegevens?",
+      "answer": "Een deel van het afgezette koper is bij het wegen gemist.",
+      "hints": [
+        "Vergelijk elk van beide metingen met de mogelijke massa op basis van lading."
+      ],
+      "solution": [
+        "De afname van opgeloste koperionen geeft een omzetting dicht bij wat volgens de lading mogelijk was. De teruggewogen massa is lager. Verlies of gemiste afzetting vóór de weging past bij dat verschil."
+      ],
+      "topics": [
+        "electrochemistry"
+      ],
+      "type": "choice",
+      "choices": [
+        "Bijna twintig milligram aan koperionen is ongereduceerd in de oplossing gebleven.",
+        "De lading was zo sterk overschat dat slechts 130 mg kon worden afgezet.",
+        "Een deel van het afgezette koper is bij het wegen gemist.",
+        "De twee meetwijzen vinden dezelfde kopermassa binnen de gegeven marge."
+      ],
+      "feedback": [
+        {
+          "answer": "Bijna twintig milligram aan koperionen is ongereduceerd in de oplossing gebleven.",
+          "message": "De gemeten afname van opgeloste koperionen ligt dicht bij de ideale omzetting van 150 mg."
+        },
+        {
+          "answer": "De lading was zo sterk overschat dat slechts 130 mg kon worden afgezet.",
+          "message": "De onafhankelijke koperanalyse ondersteunt juist afzetting rond 149 mg."
+        },
+        {
+          "answer": "De twee meetwijzen vinden dezelfde kopermassa binnen de gegeven marge.",
+          "message": "130 mg valt buiten het bereik van 146 tot 152 mg uit de koperanalyse."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "exercises": [
+    {
+      "id": "15-001",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een systeem levert netto $3{,}6\\ \\text{mmol}$ product in $12\\ \\text{s}$. Bereken de gemiddelde productie in mmol/s.",
+      "answer": 0.3,
+      "solution": [
+        "$3{,}6\\ \\text{mmol}/(12\\ \\text{s})=0{,}30\\ \\text{mmol/s}$."
+      ],
+      "topics": [
+        "reaction-rate"
+      ],
+      "unit": "mmol/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 43.2,
+          "message": "Vermenigvuldigen vergroot de hoeveelheid. Voor een hoeveelheid per seconde deel je door de tijd."
+        }
+      ]
+    },
+    {
+      "id": "15-002",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een oud laboratoriummonster bevat gesynthetiseerde ammoniak. Welk gegeven kun je uit het bestaan van het monster afleiden?",
+      "answer": "Dat er ammoniak is verzameld.",
+      "solution": [
+        "Het voorwerp documenteert de aanwezigheid van verzameld product."
+      ],
+      "topics": [
+        "reaction-rate",
+        "scientific-method"
+      ],
+      "choices": [
+        "Hoe snel de synthese verliep.",
+        "Dat er ammoniak is verzameld.",
+        "Hoeveel van de stikstof werd omgezet.",
+        "Bij welke samenstelling evenwicht bestond."
+      ],
+      "feedback": [
+        {
+          "answer": "Hoe snel de synthese verliep.",
+          "message": "Voor een snelheid heb je ook een meetduur of twee tijdstippen nodig."
+        },
+        {
+          "answer": "Hoeveel van de stikstof werd omgezet.",
+          "message": "Voor de omzettingsfractie moet je ook de oorspronkelijke hoeveelheid stikstof kennen."
+        },
+        {
+          "answer": "Bij welke samenstelling evenwicht bestond.",
+          "message": "Een bewaard monster geeft geen volledige informatie over de samenstelling van het reagerende mengsel."
+        }
+      ]
+    },
+    {
+      "id": "15-003",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een gesloten oplossing vlakt de productconcentratie af. Beschrijf twee chemisch verschillende verklaringen voor het plateau en geef voor elke verklaring een aanvullende observatie.",
+      "answer": "Uitputting van een benodigde reactant of evenwicht. Meet reactantconcentraties en benader de eindtoestand vanuit een andere startsamenstelling.",
+      "solution": [
+        "Bij uitputting verwacht je dat een vereiste reactant bijna geheel verdwenen is. Meet de concentratie ervan in het plateau.",
+        "Bij evenwicht verwacht je bij dezelfde temperatuur dat een mengsel met dezelfde totale hoeveelheid vanuit verschillende startsamenstellingen dezelfde eindverhouding bereikt."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "scientific-method"
+      ]
+    },
+    {
+      "id": "15-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De concentratie van een product neemt tussen $5{,}0\\ \\text{s}$ en $25{,}0\\ \\text{s}$ toe van $2{,}20$ naar $5{,}60\\ \\text{mmol/L}$. Bereken de gemiddelde vormingssnelheid in mmol/(L·s).",
+      "answer": 0.17,
+      "solution": [
+        "$\\Delta c=3{,}40\\ \\text{mmol/L}$ en $\\Delta t=20{,}0\\ \\text{s}$. De deling geeft $0{,}170\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.002,
+      "feedback": [
+        {
+          "answer": 0.28,
+          "message": "Gebruik de toename van de concentratie. De eindwaarde bevat ook de hoeveelheid product die aan het begin van het interval al aanwezig was."
+        }
+      ],
+      "hints": [
+        "Trek de beginwaarde af van de eindwaarde en doe dat ook voor de tijd."
+      ]
+    },
+    {
+      "id": "15-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een productconcentratie neemt toe met $8{,}4\\ \\text{mmol/L}$ in $1{,}0\\ \\text{min}$. Hoe groot is de gemiddelde vormingssnelheid in mol/(m³·s)?",
+      "answer": 0.14,
+      "solution": [
+        "$8{,}4\\ \\text{mmol/L}=8{,}4\\ \\text{mol/m}^3$ en $1{,}0\\ \\text{min}=60\\ \\text{s}$. De deling geeft $0{,}14\\ \\text{mol/(m}^3\\text{·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "unit-conversion"
+      ],
+      "unit": "mol/(m³·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 8.4,
+          "message": "De gevraagde snelheid is per seconde. In een minuut zitten 60 seconden."
+        }
+      ],
+      "hints": [
+        "Een millimol per liter is gelijk aan een mol per kubieke meter."
+      ]
+    },
+    {
+      "id": "15-006",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een vat van vast volume verloopt $3\\mathrm{A}\\to\\mathrm{B}$. De concentratie van A daalt $7{,}2\\ \\text{mmol/L}$ in $8{,}0\\ \\text{s}$. Bereken de gemiddelde reactiesnelheid volgens deze vergelijking in mmol/(L·s).",
+      "answer": 0.3,
+      "solution": [
+        "A verdwijnt met $7{,}2/(8{,}0)=0{,}90\\ \\text{mmol/(L·s)}$. Per omzetting verdwijnen drie eenheden A, dus $\\overline{v}=0{,}30\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "stoichiometry"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.9,
+          "message": "De waarde geeft de verdwijning van A per tijd en volume. Deel ook door de coëfficiënt van A om de snelheid van de geschreven reactie te krijgen."
+        }
+      ],
+      "hints": [
+        "Normaliseer de verdwijningssnelheid door de coëfficiënt van A."
+      ]
+    },
+    {
+      "id": "15-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een productgrafiek buigt geleidelijk af terwijl de concentratie blijft stijgen. Welke berekening schat de momentane vormingssnelheid bij 20 s het best?",
+      "answer": "Een helling schatten met meetpunten dicht bij 20 s.",
+      "solution": [
+        "De momentane snelheid is de helling van de raaklijn aan een concentratiegrafiek. Met voldoende betrouwbare punten in een kort tijdvenster kun je die benaderen."
+      ],
+      "topics": [
+        "reaction-rate",
+        "graphs"
+      ],
+      "choices": [
+        "De concentratie op 20 s delen door 20 s.",
+        "De helling tussen de eerste en laatste meting nemen.",
+        "Een helling schatten met meetpunten dicht bij 20 s.",
+        "De concentratie op 20 s aflezen."
+      ],
+      "feedback": [
+        {
+          "answer": "De concentratie op 20 s delen door 20 s.",
+          "message": "Deze deling neemt de oorsprong als referentie. Dat kan een andere helling geven dan die rond 20 s."
+        },
+        {
+          "answer": "De helling tussen de eerste en laatste meting nemen.",
+          "message": "Zo bereken je de gemiddelde snelheid over de gehele reeks."
+        },
+        {
+          "answer": "De concentratie op 20 s aflezen.",
+          "message": "Een concentratie geeft de samenstelling op een tijdstip. Een snelheid vraagt een verandering per tijd."
+        }
+      ],
+      "hints": [
+        "Welke berekening gebruikt een verandering rond het gevraagde moment?"
+      ]
+    },
+    {
+      "id": "15-008",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee concentratieaflezingen op $6{,}0\\ \\text{s}$ afstand hebben elk een absolute foutgrens van $0{,}06\\ \\text{mmol/L}$. De tijdsfout is verwaarloosbaar. Bereken de conservatieve foutgrens voor de gemiddelde snelheid in mmol/(L·s).",
+      "answer": 0.02,
+      "solution": [
+        "De maximale fout in het verschil is $2\\cdot 0{,}06\\ \\text{mmol/L}=0{,}12\\ \\text{mmol/L}$. Deel dit door $6{,}0\\ \\text{s}$ voor $0{,}020\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "uncertainty"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 0.01,
+          "message": "Tegengestelde afleesfouten tellen in het concentratieverschil op. Gebruik in de conservatieve schatting beide foutgrenzen."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst de grootste mogelijke fout op het concentratieverschil."
+      ]
+    },
+    {
+      "id": "15-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De temperatuur stijgt terwijl de concentraties direct na verwarming gelijk zijn. Welke verandering verklaart in het botsingsmodel dat een reactie sneller kan verlopen?",
+      "answer": "Een groter deel van de botsingen heeft genoeg energie.",
+      "solution": [
+        "Een hogere temperatuur verandert de energieverdeling. Daardoor kan een groter aandeel botsingen de benodigde energie voor omzetting leveren."
+      ],
+      "topics": [
+        "reaction-rate",
+        "temperature"
+      ],
+      "choices": [
+        "De stoichiometrische coëfficiënten worden kleiner.",
+        "Alle reagerende deeltjes krijgen dezelfde energie.",
+        "Het mengsel bevat per liter meer reactanten.",
+        "Een groter deel van de botsingen heeft genoeg energie."
+      ],
+      "feedback": [
+        {
+          "answer": "De stoichiometrische coëfficiënten worden kleiner.",
+          "message": "De coëfficiënten volgen uit de stoffenbalans van de gegeven reactie."
+        },
+        {
+          "answer": "Alle reagerende deeltjes krijgen dezelfde energie.",
+          "message": "De energieën blijven verdeeld over verschillende waarden."
+        },
+        {
+          "answer": "Het mengsel bevat per liter meer reactanten.",
+          "message": "De gegeven concentraties blijven direct na verwarming gelijk."
+        }
+      ],
+      "hints": [
+        "Denk aan de verdeling van de energieën."
+      ]
+    },
+    {
+      "id": "15-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij gelijkblijvende overige omstandigheden verdubbel je de beginconcentratie van A. De beginsnelheid neemt toe van $0{,}15$ naar $0{,}60\\ \\text{mmol/(L·s)}$. Welke gehele exponent heeft $[\\mathrm{A}]$ in een snelheidswet van het machtstype?",
+      "answer": 2,
+      "solution": [
+        "De snelheidsfactor is $0{,}60/0{,}15=4$. Voor de exponent $m$ geldt $2^m=4$, dus $m=2$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "rate-law"
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier is de factor waarmee de snelheid toeneemt. Zoek welke macht van twee die factor oplevert."
+        }
+      ],
+      "hints": [
+        "De verhouding van de concentraties is de basis van de macht."
+      ]
+    },
+    {
+      "id": "15-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een beginsnelheid van $0{,}27\\ \\text{mmol/(L·s)}$ volgt de snelheidswet $v_0=k[\\mathrm{A}]_0[\\mathrm{B}]_0^2$. Wat wordt de beginsnelheid in mmol/(L·s) als A halveert en B verdubbelt bij gelijk $k$?",
+      "answer": 0.54,
+      "solution": [
+        "De factoren voor A en B zijn $0{,}5$ en $2^2=4$. Samen geven ze $2$, zodat $v_0=0{,}54\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "rate-law"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.27,
+          "message": "De invloed van B is kwadratisch. Een verdubbeling van B levert een factor vier in de snelheidswet op."
+        }
+      ],
+      "hints": [
+        "Behandel de twee concentratieveranderingen als afzonderlijke factoren."
+      ]
+    },
+    {
+      "id": "15-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Voor $v_0=k[\\mathrm{A}]_0^2$ meet je $v_0=0{,}80\\ \\text{mmol/(L·s)}$ bij $[\\mathrm{A}]_0=4{,}0\\ \\text{mmol/L}$. Bereken $k$ in L/(mmol·s).",
+      "answer": 0.05,
+      "solution": [
+        "$k=0{,}80\\ \\text{mmol/(L·s)}/(4{,}0\\ \\text{mmol/L})^2=0{,}050\\ \\text{L/(mmol·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "rate-law"
+      ],
+      "unit": "L/(mmol·s)",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 0.2,
+          "message": "Kwadrateer de concentratie. De tweede macht verklaart ook waarom er slechts één factor liter in de teller van de eenheid van k staat."
+        }
+      ],
+      "hints": [
+        "Isoleer de evenredigheidsconstante en controleer de eenheden."
+      ]
+    },
+    {
+      "id": "15-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Wat verandert een katalysator die zelf aan het einde van een reactiecyclus teruggevormd wordt?",
+      "answer": "Het reactiepad.",
+      "solution": [
+        "Katalyse biedt een alternatief mechanisme. Dit kan de snelheid verhogen door drempels op het reactiepad te verlagen."
+      ],
+      "topics": [
+        "catalysis"
+      ],
+      "choices": [
+        "Het reactiepad.",
+        "De begin- en eindenergie.",
+        "De stoffenbalans van de netto-omzetting.",
+        "De evenwichtsconstante bij dezelfde temperatuur."
+      ],
+      "feedback": [
+        {
+          "answer": "De begin- en eindenergie.",
+          "message": "Het energieniveau van de tussenstappen en barrières kan veranderen. De energie van de begintoestand en die van de eindtoestand blijven gelijk."
+        },
+        {
+          "answer": "De stoffenbalans van de netto-omzetting.",
+          "message": "Tel de stappen van de cyclus op. De katalysator valt uit de nettovergelijking weg."
+        },
+        {
+          "answer": "De evenwichtsconstante bij dezelfde temperatuur.",
+          "message": "Een andere route kan het evenwicht sneller bereikbaar maken. De waarde van K hangt af van de gekozen reactie en de temperatuur."
+        }
+      ],
+      "hints": [
+        "Kijk naar het verschil tussen de manier waarop de reactie verloopt en de samenstelling na afloop."
+      ]
+    },
+    {
+      "id": "15-014",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een gesloten model met $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ is $k_\\leftarrow=0{,}20\\ \\text{s}^{-1}$ voor de eerste-orde terugreactie. In evenwicht is $[\\mathrm{B}]=3{,}0\\ \\text{mmol/L}$. Bereken de heengaande snelheid in mmol/(L·s).",
+      "answer": 0.6,
+      "solution": [
+        "De teruggaande snelheid is $(0{,}20\\ \\text{s}^{-1})(3{,}0\\ \\text{mmol/L})=0{,}60\\ \\text{mmol/(L·s)}$. In evenwicht heeft de heengaande snelheid dezelfde waarde."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "reaction-rate"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "De netto snelheid is nul, omdat de twee afzonderlijke snelheden aan elkaar gelijk zijn."
+        }
+      ]
+    },
+    {
+      "id": "15-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een gesloten vloeistofmengsel is bij vaste temperatuur in dynamisch evenwicht voor A ⇌ B. Welke gelijkheid hoort bij dat evenwicht?",
+      "answer": "De bruto snelheden in beide richtingen zijn gelijk.",
+      "solution": [
+        "Iedere nettoverandering wordt opgeheven doordat per tijdseenheid evenveel stof heen als terug wordt omgezet."
+      ],
+      "topics": [
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "De concentraties van A en B zijn gelijk.",
+        "De bruto snelheden in beide richtingen zijn gelijk.",
+        "De activeringsenergieën voor beide richtingen zijn gelijk.",
+        "De beginhoeveelheden van A en B waren gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De concentraties van A en B zijn gelijk.",
+          "message": "Een evenwicht kan ontstaan bij een ongelijke verhouding van A en B."
+        },
+        {
+          "answer": "De activeringsenergieën voor beide richtingen zijn gelijk.",
+          "message": "Heen- en terugweg kunnen verschillende barrières hebben en toch even snel verlopen bij hun eigen concentraties."
+        },
+        {
+          "answer": "De beginhoeveelheden van A en B waren gelijk.",
+          "message": "Evenwicht kan worden bereikt vanuit uiteenlopende beginverhoudingen."
+        }
+      ]
+    },
+    {
+      "id": "15-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor $2\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ zijn in een verdunde oplossing de relatieve concentraties $x_\\mathrm{A}=0{,}020$ en $x_\\mathrm{B}=0{,}010$. Bereken het dimensieloze reactiequotiënt $Q$ voor de geschreven richting.",
+      "answer": 25,
+      "solution": [
+        "$Q=x_\\mathrm{B}/x_\\mathrm{A}^2=0{,}010/(0{,}020)^2=25$."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "equilibrium-constant"
+      ],
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "De coëfficiënt van A is twee. In het reactiequotiënt staat daarom het kwadraat van de relatieve concentratie van A."
+        }
+      ]
+    },
+    {
+      "id": "15-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij vaste temperatuur heeft de reactie $\\mathrm{P}\\rightleftharpoons\\mathrm{Q}$ een evenwichtsconstante van $0{,}40$. Bereken de dimensieloze evenwichtsconstante voor $\\mathrm{Q}\\rightleftharpoons\\mathrm{P}$.",
+      "answer": 2.5,
+      "solution": [
+        "De nieuwe teller en noemer zijn verwisseld. Daarom is de gevraagde waarde $1/0{,}40=2{,}5$."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "equilibrium-constant"
+      ],
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "De waarde hoort bij de oorspronkelijke schrijfwijze. In de omgekeerde schrijfwijze bereken je het omgekeerde quotiënt."
+        }
+      ]
+    },
+    {
+      "id": "15-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor $2\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ meet je $Q=6$ bij een temperatuur waarvoor $K=8$ geldt. Wat gebeurt er netto als temperatuur en volume vanaf dat moment gelijk blijven?",
+      "answer": "Er wordt B gevormd.",
+      "solution": [
+        "B staat in de teller. B vormen helpt het tekort in het quotiënt ten opzichte van K te verkleinen."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "equilibrium-constant"
+      ],
+      "choices": [
+        "Het mengsel houdt dezelfde samenstelling.",
+        "De omzetting verloopt in tegengestelde richting.",
+        "Er wordt B gevormd.",
+        "De evenwichtsconstante daalt naar zes."
+      ],
+      "feedback": [
+        {
+          "answer": "Het mengsel houdt dezelfde samenstelling.",
+          "message": "In evenwicht zijn Q en K gelijk."
+        },
+        {
+          "answer": "De omzetting verloopt in tegengestelde richting.",
+          "message": "Bij een omzetting naar meer A zou het quotiënt verder dalen."
+        },
+        {
+          "answer": "De evenwichtsconstante daalt naar zes.",
+          "message": "De evenwichtsconstante blijft bij gelijkblijvende temperatuur gelijk voor de geschreven reactie."
+        }
+      ]
+    },
+    {
+      "id": "15-019",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een verdunde oplossing is voor $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ bij de gekozen temperatuur $K=2{,}0$. De totale concentratie van A en B blijft $12{,}0\\ \\text{mmol/L}$. Bereken de evenwichtsconcentratie van B in mmol/L.",
+      "answer": 8,
+      "solution": [
+        "In evenwicht bevat B twee delen en A één deel. Eén deel is $12{,}0\\ \\text{mmol/L}/3=4{,}0\\ \\text{mmol/L}$. B bedraagt dan $8{,}0\\ \\text{mmol/L}$."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "stoichiometry"
+      ],
+      "unit": "mmol/L",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De berekende waarde hoort bij A. De concentratie van B is dubbel zo groot."
+        }
+      ]
+    },
+    {
+      "id": "15-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een verdund mengsel met $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ heeft $K=4{,}0$. Oorspronkelijk bevat het $1{,}0\\ \\text{mmol/L}$ A en $4{,}0\\ \\text{mmol/L}$ B. Je verdubbelt meteen de concentratie van A door toevoeging bij gelijk volume. Bereken de dimensieloze waarde van $Q$ direct na toevoeging, vóór omzetting.",
+      "answer": 2,
+      "solution": [
+        "Direct na de toevoeging is $[\\mathrm{A}]=2{,}0\\ \\text{mmol/L}$ en $[\\mathrm{B}]=4{,}0\\ \\text{mmol/L}$. Dan is $Q=4{,}0/2{,}0=2{,}0$."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier is de evenwichtsconstante. Bereken het quotiënt uit de actuele concentraties, die door de toevoeging zijn veranderd."
+        }
+      ]
+    },
+    {
+      "id": "15-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een mengsel met $\\mathrm{A}\\rightleftharpoons\\mathrm{B}$ wordt verstoord door B weg te nemen bij vaste temperatuur en volume. Wat volgt bij de nadering van de nieuwe evenwichtstoestand?",
+      "answer": "Een deel van A gaat over in B.",
+      "solution": [
+        "Product verwijderen verlaagt het reactiequotiënt. Bij gelijk K leidt dat tot netto omzetting in de richting van nieuw product."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "De evenwichtsconstante neemt af.",
+        "De hoeveelheid A neemt toe.",
+        "De hoeveelheid B keert terug naar exact de oude waarde.",
+        "Een deel van A gaat over in B."
+      ],
+      "feedback": [
+        {
+          "answer": "De evenwichtsconstante neemt af.",
+          "message": "De temperatuur is gelijk gebleven, dus behoudt K zijn waarde."
+        },
+        {
+          "answer": "De hoeveelheid A neemt toe.",
+          "message": "A staat als reactant in de noemer. Een toename van A zou het quotiënt verder verlagen."
+        },
+        {
+          "answer": "De hoeveelheid B keert terug naar exact de oude waarde.",
+          "message": "De totale hoeveelheid A en B is door de afname veranderd. Bij dezelfde evenwichtsverhouding zijn beide eindhoeveelheden kleiner dan vóór de ingreep."
+        }
+      ]
+    },
+    {
+      "id": "15-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideaal modelgas bevat X en Y met $2\\mathrm{X}(g)\\rightleftharpoons\\mathrm{Y}(g)$. Vóór compressie zijn $p_\\mathrm{X}=0{,}25\\ \\text{bar}$ en $p_\\mathrm{Y}=0{,}50\\ \\text{bar}$. Je halveert bij vaste temperatuur snel het volume. Bereken het dimensieloze $Q$ meteen daarna, met $p^\\circ=1\\ \\text{bar}$.",
+      "answer": 4,
+      "solution": [
+        "De partiële drukken worden $0{,}50\\ \\text{bar}$ en $1{,}00\\ \\text{bar}$. Deel beide door $p^\\circ$. Dan is $Q=1{,}00/(0{,}50)^2=4{,}0$."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Acht is het quotiënt van de oorspronkelijke toestand. Verdubbel eerst de partiële drukken en kwadrateer de nieuwe relatieve druk van X."
+        }
+      ]
+    },
+    {
+      "id": "15-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je brengt bij constante temperatuur een inert ideaal gas in een vat met vast volume en een reagerend ideaal gasmengsel. Wat gebeurt direct met het reactiequotiënt van de reagerende gassen?",
+      "answer": "Het reactiequotiënt blijft gelijk.",
+      "solution": [
+        "De partiële drukken van de reagerende stoffen volgen uit hun eigen hoeveelheden, het volume en de temperatuur. Alle drie blijven bij de ingreep gelijk."
+      ],
+      "topics": [
+        "le-chatelier",
+        "gas-laws"
+      ],
+      "choices": [
+        "Het reactiequotiënt blijft gelijk.",
+        "Het verschuift naar de kant met minder gasdeeltjes.",
+        "Het neemt toe in dezelfde verhouding als de totale druk.",
+        "Het wordt door de temperatuurstijging meteen kleiner."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verschuift naar de kant met minder gasdeeltjes.",
+          "message": "Deze redenering geldt bij een volumeverkleining indien het aantal gasdeeltjes afneemt in de productrichting. Dit vat heeft een vast volume."
+        },
+        {
+          "answer": "Het neemt toe in dezelfde verhouding als de totale druk.",
+          "message": "De partiële drukken tellen in het quotiënt. De toegevoegde druk komt geheel van het inerte gas."
+        },
+        {
+          "answer": "Het wordt door de temperatuurstijging meteen kleiner.",
+          "message": "De temperatuur is constant."
+        }
+      ]
+    },
+    {
+      "id": "15-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een reactie is exotherm in de geschreven richting. Welke verandering verwacht je voor de evenwichtsconstante van diezelfde vergelijking als de temperatuur stijgt?",
+      "answer": "K daalt.",
+      "solution": [
+        "Bij een hogere temperatuur wordt de vorming van product voor de geschreven exotherme richting minder gunstig. De evenwichtsconstante neemt af."
+      ],
+      "topics": [
+        "le-chatelier",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "K stijgt.",
+        "K daalt.",
+        "De reciproke van de oorspronkelijke K is de nieuwe K.",
+        "K blijft gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "K stijgt.",
+          "message": "Voor een endotherme reactie stijgt de evenwichtsconstante bij hogere temperatuur."
+        },
+        {
+          "answer": "De reciproke van de oorspronkelijke K is de nieuwe K.",
+          "message": "De reciproke hoort bij omkering van de reactievergelijking bij dezelfde temperatuur."
+        },
+        {
+          "answer": "K blijft gelijk.",
+          "message": "Het gelijkblijven van K geldt bij veranderingen in concentratie of druk op vaste temperatuur."
+        }
+      ]
+    },
+    {
+      "id": "15-025",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Leg uit waarom een lage temperatuur voor ammoniakvorming gunstig kan zijn volgens het evenwichtsmodel, terwijl een fabriek ook rekening houdt met een voldoende hoge reactiesnelheid. Betrek de rol van katalyse en van terugvoer van ongereageerd gas.",
+      "answer": "Lagere temperatuur vergroot de evenwichtsconstante van de exotherme reactie en kan de omzetting per seconde vertragen. Katalyse verkort de tijd naar evenwicht. Terugvoer laat meer gas over meerdere passages reageren.",
+      "solution": [
+        "De exotherme vormingsrichting geeft bij lagere temperatuur een ander evenwicht met een gunstiger productverhouding. Een industriële productstroom hangt ook af van hoeveel omzetting in beschikbare tijd kan plaatsvinden.",
+        "Een katalysator vergroot de snelheid van benadering van evenwicht. Scheiding en terugvoer maken het mogelijk over meerdere passages grondstoffen te benutten."
+      ],
+      "topics": [
+        "reaction-rate",
+        "catalysis",
+        "le-chatelier"
+      ]
+    },
+    {
+      "id": "15-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de publicaties en gebeurtenissen in chronologische volgorde, met de oudste eerst.",
+      "answer": [
+        "Eerste studie van Guldberg en Waage over massawerking",
+        "Publicatie van Le Châteliers principe",
+        "Demonstratie van ammoniaksynthese aan BASF in Karlsruhe",
+        "Start van industriële ammoniakproductie in Oppau"
+      ],
+      "solution": [
+        "De eerste studie dateert uit 1864, het principe uit 1884, de demonstratie uit 1909 en de start in Oppau uit 1913."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "le-chatelier"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Publicatie van Le Châteliers principe",
+            "Eerste studie van Guldberg en Waage over massawerking",
+            "Demonstratie van ammoniaksynthese aan BASF in Karlsruhe",
+            "Start van industriële ammoniakproductie in Oppau"
+          ],
+          "message": "De studie van Guldberg en Waage verscheen in 1864. Le Châteliers principe volgde twintig jaar later."
+        }
+      ]
+    },
+    {
+      "id": "15-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk type gegevens heb je nodig om te onderbouwen dat een historische ammoniakfabriek gedurende een maand product bleef leveren?",
+      "answer": "Gedateerde registraties van hoeveelheid product per dag.",
+      "solution": [
+        "Met producthoeveelheden en bijbehorende datums kun je een uitspraak over leveringen gedurende de maand toetsen."
+      ],
+      "topics": [
+        "scientific-method",
+        "reaction-rate"
+      ],
+      "choices": [
+        "Een objectbeschrijving van een bewaard laboratoriummonster.",
+        "De octrooiaanvraag voor het laboratoriumproces.",
+        "Gedateerde registraties van hoeveelheid product per dag.",
+        "Een plattegrond met de positie van de productiehal."
+      ],
+      "feedback": [
+        {
+          "answer": "Een objectbeschrijving van een bewaard laboratoriummonster.",
+          "message": "Een enkel monster bevestigt dat product werd verzameld. Het documenteert geen doorlopende opbrengst."
+        },
+        {
+          "answer": "De octrooiaanvraag voor het laboratoriumproces.",
+          "message": "Een octrooibeschrijving documenteert de voorgestelde methode en kan losstaan van de werkelijke productie."
+        },
+        {
+          "answer": "Een plattegrond met de positie van de productiehal.",
+          "message": "Een plattegrond beschrijft de ligging. Voor een uitvoer in de tijd zijn productiegegevens nodig."
+        }
+      ]
+    },
+    {
+      "id": "15-028",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de procedure voor een historische proef met twee verschillende beginsamenstellingen. Zet ontwerp vóór uitvoering en interpretatie.",
+      "answer": [
+        "Leg gelijke temperatuur en totale stofhoeveelheid vast.",
+        "Kies twee verschillende beginverhoudingen.",
+        "Meet de concentraties gedurende beide proeven.",
+        "Toets of de stabiele eindverhoudingen overeenkomen."
+      ],
+      "solution": [
+        "Om eindverhoudingen te vergelijken kies je eerst vergelijkbare condities en verschillende starts. Vervolgens meet je de concentraties en beoordeel je de uitkomst."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies twee verschillende beginverhoudingen.",
+            "Leg gelijke temperatuur en totale stofhoeveelheid vast.",
+            "Meet de concentraties gedurende beide proeven.",
+            "Toets of de stabiele eindverhoudingen overeenkomen."
+          ],
+          "message": "De vaste proefcondities bepalen welke verschillende beginverhoudingen je zinvol kunt vergelijken."
+        }
+      ]
+    },
+    {
+      "id": "15-029",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In $10\\ \\text{s}$ stijgt de productconcentratie in reeks A met $3{,}8\\ \\text{mmol/L}$ en in reeks B met $2{,}4\\ \\text{mmol/L}$. Hoeveel groter is de gemiddelde vormingssnelheid in reeks A? Geef het verschil in mmol/(L·s).",
+      "answer": 0.14,
+      "solution": [
+        "Het verschil in toename is $3{,}8-2{,}4=1{,}4\\ \\text{mmol/L}$. Deel dat door $10\\ \\text{s}$ om $0{,}14\\ \\text{mmol/(L·s)}$ te vinden."
+      ],
+      "topics": [
+        "reaction-rate",
+        "scientific-method"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.4,
+          "message": "De waarde in mmol/L geeft het verschil in productconcentratie. Deel door de tijd voor het snelheidsverschil."
+        }
+      ]
+    },
+    {
+      "id": "15-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In twee parallelle reeksen zijn de snelheden in hetzelfde venster $0{,}38$ en $0{,}24\\ \\text{mmol/(L·s)}$. Beide hebben een absolute foutgrens van $0{,}02\\ \\text{mmol/(L·s)}$. Hoe groot is het kleinste verschil tussen de hogere en de lagere snelheid in mmol/(L·s) dat bij deze foutgrenzen past?",
+      "answer": 0.1,
+      "solution": [
+        "Neem de ondergrens van de hogere schatting en de bovengrens van de lagere. Het kleinste verschil is $0{,}36-0{,}26=0{,}10\\ \\text{mmol/(L·s)}$."
+      ],
+      "topics": [
+        "reaction-rate",
+        "uncertainty"
+      ],
+      "unit": "mmol/(L·s)",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.14,
+          "message": "Dit is het verschil van de centrale waarden. De twee werkelijke snelheden kunnen elk naar elkaar toe opschuiven binnen hun foutgrenzen."
+        }
+      ]
+    },
+    {
+      "id": "15-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een productconcentratie stijgt tussen $60$ en $80\\ \\text{s}$ van $5{,}9$ naar $6{,}0\\ \\text{mmol/L}$. Per aflezing is de absolute foutgrens $0{,}1\\ \\text{mmol/L}$. Welke uitspraak volgt met een conservatieve foutgrens?",
+      "answer": "Een werkelijke verandering van nul past bij de twee metingen.",
+      "solution": [
+        "De mogelijke intervallen voor de twee concentraties overlappen. Een constante werkelijke concentratie is met beide metingen te verenigen."
+      ],
+      "topics": [
+        "uncertainty",
+        "chemical-equilibrium"
+      ],
+      "choices": [
+        "Een werkelijke verandering van nul past bij de twee metingen.",
+        "De productconcentratie stijgt minstens met 0,1 mmol/L.",
+        "De reactie ligt op het tweede tijdstip noodzakelijk volledig stil.",
+        "De tussenliggende vormingssnelheid is precies 0,005 mmol/(L·s)."
+      ],
+      "feedback": [
+        {
+          "answer": "De productconcentratie stijgt minstens met 0,1 mmol/L.",
+          "message": "De twee afleesfouten kunnen het waargenomen verschil geheel verklaren."
+        },
+        {
+          "answer": "De reactie ligt op het tweede tijdstip noodzakelijk volledig stil.",
+          "message": "Een vlak niveau binnen de meetresolutie geeft geen rechtstreekse informatie over bruto omzettingen."
+        },
+        {
+          "answer": "De tussenliggende vormingssnelheid is precies 0,005 mmol/(L·s).",
+          "message": "De deling van het gemeten verschil door de tijd levert een schatting met onzekerheid."
+        }
+      ]
+    },
+    {
+      "id": "15-032",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Voor een gesloten model met A en B telt $[\\mathrm{A}]+[\\mathrm{B}]$ exact op tot $8{,}0\\ \\text{mmol/L}$. Je meet $[\\mathrm{B}]=(6{,}0\\pm0{,}1)\\ \\text{mmol/L}$. Bereken de hoogst mogelijke dimensieloze waarde van $[\\mathrm{B}]/[\\mathrm{A}]$ binnen de foutgrens op twee decimalen.",
+      "answer": 3.21,
+      "solution": [
+        "De grootste B-concentratie is $6{,}1\\ \\text{mmol/L}$. Dan is $[\\mathrm{A}]=1{,}9\\ \\text{mmol/L}$ en $6{,}1/1{,}9\\approx3{,}21$."
+      ],
+      "topics": [
+        "uncertainty",
+        "chemical-equilibrium"
+      ],
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 3.05,
+          "message": "Als B toeneemt moet A met dezelfde concentratie afnemen om de totale concentratie te behouden."
+        }
+      ]
+    },
+    {
+      "id": "15-033",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen om met concentratiemetingen te testen welke van twee omkeerbare reacties aanvankelijk sneller product vormt. Begin bij de voorbereiding en eindig met de conclusie.",
+      "answer": [
+        "Kies gelijke beginconcentraties en een gelijk tijdsvenster.",
+        "Meet in beide proeven aan het begin en einde van het venster.",
+        "Bereken beide gemiddelde snelheden en de foutgrenzen.",
+        "Vergelijk de intervallen van de snelheden."
+      ],
+      "solution": [
+        "De proefcondities gaan aan de meting vooraf. Bereken daarna per reeks een snelheidsinterval en vergelijk de uitkomsten."
+      ],
+      "topics": [
+        "reaction-rate",
+        "uncertainty",
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Meet in beide proeven aan het begin en einde van het venster.",
+            "Kies gelijke beginconcentraties en een gelijk tijdsvenster.",
+            "Bereken beide gemiddelde snelheden en de foutgrenzen.",
+            "Vergelijk de intervallen van de snelheden."
+          ],
+          "message": "Leg eerst de vergelijkbare begincondities en het tijdsvenster vast voordat je de metingen verzamelt."
+        }
+      ]
+    },
+    {
+      "id": "15-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een dataproef waarmee je kunt onderzoeken of twee experimentele plateaus hetzelfde chemische evenwicht weergeven. Kies twee startsamenstellingen en geef een beslisregel waarin meetonzekerheid een rol speelt.",
+      "answer": "Start met hetzelfde totaal en dezelfde temperatuur, afwisselend A-rijk en B-rijk. Volg beide concentraties en vergelijk de intervallen van de berekende eindverhoudingen.",
+      "solution": [
+        "Kies bijvoorbeeld dezelfde totale concentratie, met eenmaal vooral A en eenmaal vooral B. Houd temperatuur en volume constant. Meet bij meerdere late tijdstippen, tot de verandering klein is ten opzichte van de afleesfout.",
+        "Bepaal de mogelijke waarden van elke eindverhouding uit de concentratie-intervallen en de stoffenbalans. Als die intervallen uiteenliggen, past één gemeenschappelijk evenwicht niet bij de gekozen foutgrenzen of proefvoorwaarden."
+      ],
+      "topics": [
+        "chemical-equilibrium",
+        "uncertainty",
+        "scientific-method"
+      ]
+    }
+  ]
+}

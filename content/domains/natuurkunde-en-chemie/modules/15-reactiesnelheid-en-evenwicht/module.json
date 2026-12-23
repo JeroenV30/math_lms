@@ -3,20 +3,179 @@
   "slug": "reactiesnelheid-en-evenwicht",
   "title": "Reactiesnelheid en evenwicht",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende en twintigste eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 230,
   "prerequisites": [
+    13,
     14
   ],
   "topics": [
     "reaction-rate",
+    "rate-law",
     "catalysis",
     "chemical-equilibrium",
+    "equilibrium-constant",
     "le-chatelier"
   ],
   "core_question": "Waarom lopen sommige reacties nooit helemaal af, en hoe snel verlopen ze?",
-  "summary": "Botsingstheorie, snelheidswetten, katalysatoren, de evenwichtsconstante en het principe van Le Chatelier, met het Haber-Boschproces als casus.",
-  "lessons": []
+  "summary": "Van concentratiemetingen en botsingen naar snelheidswetten, katalysatoren en dynamisch evenwicht. Met het Haber-Boschproces als historische toepassing en een datapracticum over meetonzekerheid.",
+  "learning_goals": [
+    "Je berekent en vergelijkt gemiddelde en stoichiometrisch genormaliseerde reactiesnelheden met een passende meetonzekerheid.",
+    "Je leidt een eenvoudige snelheidswet af uit beginmetingen en verklaart snelheidseffecten met botsingen, temperatuur en katalyse.",
+    "Je verklaart dynamisch evenwicht als een gelijke snelheid van de heen- en terugreactie.",
+    "Je gebruikt een reactiequotiënt, de evenwichtsconstante en een stoffenbalans om de richting of samenstelling te voorspellen.",
+    "Je voorspelt hoe een evenwicht reageert op wijzigingen in concentratie, gasdruk en temperatuur.",
+    "Je onderscheidt in de geschiedenis van ammoniaksynthese bewijs voor productvorming, snelheid en productie op grotere schaal.",
+    "Je gebruikt beginmetingen en plateaus met meetgrenzen om snelheid en evenwicht experimenteel te onderscheiden."
+  ],
+  "glossary": [
+    {
+      "term": "Reactiesnelheid",
+      "definition": "Netto omzetting per tijdseenheid, desgewenst per volume en genormaliseerd met een reactievergelijking."
+    },
+    {
+      "term": "Beginsnelheid",
+      "definition": "Momentane snelheid van een reactie op het gekozen starttijdstip, geschat uit vroege metingen."
+    },
+    {
+      "term": "Botsingsmodel",
+      "definition": "Verklaring van reactiesnelheid uit ontmoetingen tussen deeltjes met een passende oriëntatie en voldoende energie."
+    },
+    {
+      "term": "Activeringsenergie",
+      "definition": "Energiebarrière per mol die het effect van temperatuur op een snelheidsconstante kan beschrijven."
+    },
+    {
+      "term": "Snelheidswet",
+      "definition": "Model dat de snelheid bij gegeven omstandigheden aan de concentraties van betrokken stoffen koppelt."
+    },
+    {
+      "term": "Reactieorde",
+      "definition": "Exponent van de concentratie van een stof in een snelheidswet of, bij de totale orde, de som van dergelijke exponenten."
+    },
+    {
+      "term": "Katalysator",
+      "definition": "Een stof die omzetting via een ander mechanisme versnelt en daarbij wordt teruggevormd."
+    },
+    {
+      "term": "Dynamisch evenwicht",
+      "definition": "Toestand waarin twee tegengestelde reacties even snel verlopen en de samenstelling netto constant blijft."
+    },
+    {
+      "term": "Reactiequotiënt",
+      "definition": "Dimensieloze verhouding van activiteiten waarmee je de actuele samenstelling voor een gegeven reactievergelijking beschrijft."
+    },
+    {
+      "term": "Evenwichtsconstante",
+      "definition": "Waarde van het reactiequotiënt in evenwicht voor een gegeven reactie bij een bepaalde temperatuur."
+    },
+    {
+      "term": "Principe van Le Châtelier",
+      "definition": "Regel die de richting voorspelt waarin een systeem in evenwicht reageert op een opgelegde verstoring."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gemiddelde vormingssnelheid",
+      "latex": "\\overline{v}_B = \\frac{\\Delta [\\mathrm{B}]}{\\Delta t}",
+      "usage": "Verbind twee concentratiemetingen met de verstreken tijd.",
+      "origin": "Concentratieverandering per tijd"
+    },
+    {
+      "name": "Stoichiometrisch genormaliseerde snelheid",
+      "latex": "\\overline{v}=-\\frac{\\Delta [\\mathrm{A}]}{a\\Delta t}=\\frac{\\Delta [\\mathrm{B}]}{b\\Delta t}",
+      "usage": "Voor $a\\mathrm{A}\\to b\\mathrm{B}$ bij vast volume.",
+      "origin": "Stoffenbalans per tijd"
+    },
+    {
+      "name": "Snelheidswet",
+      "latex": "v_0 = k[\\mathrm{A}]_0^m[\\mathrm{B}]_0^n",
+      "usage": "Bepaal de exponenten met vergelijkbare beginmetingen.",
+      "origin": "Experimentele reactiekinetiek"
+    },
+    {
+      "name": "Arrheniusvergelijking",
+      "latex": "k=F\\exp\\!\\left(-\\frac{E_\\mathrm{a}}{RT}\\right)",
+      "usage": "Temperatuurafhankelijkheid van een snelheidsconstante binnen het toepassingsgebied van het model.",
+      "origin": "Svante Arrhenius, 1889"
+    },
+    {
+      "name": "Reactiequotiënt",
+      "latex": "Q=\\frac{x_\\mathrm{C}^{c}x_\\mathrm{D}^{d}}{x_\\mathrm{A}^{a}x_\\mathrm{B}^{b}}",
+      "usage": "Voor $a\\mathrm{A}+b\\mathrm{B}\\rightleftharpoons c\\mathrm{C}+d\\mathrm{D}$ met dimensieloze activiteiten.",
+      "origin": "Wet van de massawerking"
+    },
+    {
+      "name": "Evenwichtsvoorwaarde",
+      "latex": "Q=K",
+      "usage": "De actuele samenstelling is in evenwicht bij de gekozen temperatuur.",
+      "origin": "Chemisch evenwicht"
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een ammoniakmonster uit 1909",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "reactiesnelheid-meten",
+      "title": "Reactiesnelheid meten",
+      "file": "02-reactiesnelheid-meten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "botsingen-en-snelheidswetten",
+      "title": "Botsingen, snelheidswetten en katalyse",
+      "file": "03-botsingen-en-snelheidswetten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "dynamisch-evenwicht",
+      "title": "Dynamisch evenwicht en de evenwichtsconstante",
+      "file": "04-dynamisch-evenwicht.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "evenwicht-verstoren",
+      "title": "Concentratie, druk en temperatuur veranderen",
+      "file": "05-evenwicht-verstoren.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-affiniteit-naar-ammoniak",
+      "title": "Van chemische affiniteit naar ammoniaksynthese",
+      "file": "06-van-affiniteit-naar-ammoniak.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum",
+      "title": "Datapracticum over snelheid en eindtoestand",
+      "file": "07-datapracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "guldberg-waage-massawerking",
+    "le-chatelier-evenwichtsprincipe",
+    "haber-ammoniak-demonstratie",
+    "bosch-ammoniak-oppau"
+  ],
+  "people": [
+    "cato-guldberg",
+    "peter-waage",
+    "henri-le-chatelier",
+    "fritz-haber",
+    "robert-le-rossignol",
+    "carl-bosch"
+  ]
 }
