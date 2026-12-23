@@ -56,7 +56,7 @@ $$
 P(\text{minstens één dubbel zes})=1-\left(\frac{35}{36}\right)^{24}\approx1-0{,}5086=0{,}4914.
 $$
 
-Dit is *kleiner* dan een half. De Méré redeneerde, zo wordt het vaak verteld, op grond van een evenredigheid: bij één dobbelsteen zijn er 6 uitkomsten en volstaan 4 worpen; bij twee dobbelstenen zijn er 36 uitkomsten, zes keer zoveel, dus $6	imes4=24$ worpen. Die evenredigheid klopt niet, omdat kansen zich niet lineair opstapelen: er zit een complement en een product in. Zijn ervaring zei dat het niet werkte; Pascal liet zien waarom.
+Dit is *kleiner* dan een half. De Méré redeneerde, zo wordt het vaak verteld, op grond van een evenredigheid: bij één dobbelsteen zijn er 6 uitkomsten en volstaan 4 worpen; bij twee dobbelstenen zijn er 36 uitkomsten, zes keer zoveel, dus $6\times4=24$ worpen. Die evenredigheid klopt niet, omdat kansen zich niet lineair opstapelen: er zit een complement en een product in. Zijn ervaring zei dat het niet werkte; Pascal liet zien waarom.
 
 {{ exercises: 23-043, 23-044 }}
 
