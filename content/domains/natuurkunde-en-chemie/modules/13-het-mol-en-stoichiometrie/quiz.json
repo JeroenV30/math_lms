@@ -1,0 +1,414 @@
+{
+  "title": "Hoofdstuktoets – De mol en stoichiometrie",
+  "intro": "Vijftien vragen over hoeveelheid stof, reactieverhoudingen en het toetsen van een voorspelling aan een meting.",
+  "questions": [
+    {
+      "id": "13-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een gesloten ampul bevat $0{,}400\\ \\mathrm{mol}$ distikstofmoleculen, $\\mathrm{N_2}$. Welke beschrijving van de hoeveelheid stikstofatomen in dat monster klopt?",
+      "answer": "$0{,}800\\ \\mathrm{mol}$ stikstofatomen.",
+      "solution": [
+        "Voor elke mol distikstofmoleculen tel je twee mol stikstofatomen in de moleculen."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "$0{,}400\\ \\mathrm{mol}$ stikstofatomen.",
+        "$0{,}200\\ \\mathrm{mol}$ stikstofatomen.",
+        "$0{,}800\\ \\mathrm{mol}$ stikstofatomen.",
+        "$1{,}200\\ \\mathrm{mol}$ stikstofatomen."
+      ],
+      "feedback": [
+        {
+          "answer": "$0{,}400\\ \\mathrm{mol}$ stikstofatomen.",
+          "message": "Dat is de hoeveelheid gasmoleculen. Elk molecuul bevat twee stikstofatomen."
+        },
+        {
+          "answer": "$0{,}200\\ \\mathrm{mol}$ stikstofatomen.",
+          "message": "De hoeveelheid atomen is groter dan de hoeveelheid moleculen in dit geval."
+        },
+        {
+          "answer": "$1{,}200\\ \\mathrm{mol}$ stikstofatomen.",
+          "message": "Die optelling behandelt het molecuul zelf als derde atoom."
+        }
+      ]
+    },
+    {
+      "id": "13-T02",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een monster bevat $9{,}03321\\times10^{20}$ watermoleculen. Gebruik $N_\\mathrm{A}=6{,}02214\\times10^{23}\\ \\mathrm{mol^{-1}}$. Geef de hoeveelheid watermoleculen in millimol op twee decimalen.",
+      "answer": 1.5,
+      "solution": [
+        "Delen door $N_\\mathrm{A}$ geeft $0{,}00150\\ \\mathrm{mol}$ en dus $1{,}50\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.0015,
+          "message": "Dit antwoord staat in mol. Eén mol is duizend millimol."
+        }
+      ]
+    },
+    {
+      "id": "13-T03",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bereken de molaire massa van $\\mathrm{Mg(OH)_2}$ in gram per mol. Gebruik $24{,}31\\ \\mathrm{g/mol}$ voor Mg, $16{,}00\\ \\mathrm{g/mol}$ voor O en $1{,}008\\ \\mathrm{g/mol}$ voor H. Rond af op twee decimalen.",
+      "answer": 58.33,
+      "solution": [
+        "$M=(24{,}31+2\\times16{,}00+2\\times1{,}008)\\ \\mathrm{g/mol}=58{,}326\\ \\mathrm{g/mol}\\approx58{,}33\\ \\mathrm{g/mol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 41.32,
+          "message": "De index buiten de haakjes vermenigvuldigt zowel de bijdrage van zuurstof als die van waterstof."
+        }
+      ]
+    },
+    {
+      "id": "13-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke uitspraak verbindt de definitie van de mol uit 1971 met de huidige definitie?",
+      "answer": "In 1971 lag de massa van één mol koolstof-12 exact vast. Nu ligt het aantal entiteiten per mol exact vast.",
+      "solution": [
+        "De CGPM definieerde de mol in 1971 via 0,012 kilogram koolstof-12. De huidige definitie legt de constante van Avogadro exact vast."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "In 1971 lag de massa van één mol koolstof-12 exact vast. Nu ligt het aantal entiteiten per mol exact vast.",
+        "In 1971 lag het aantal entiteiten per mol exact vast. Nu is de massa van één mol koolstof-12 exact.",
+        "In beide definities is de mol exact gekoppeld aan dezelfde massa koolstof-12.",
+        "In beide definities geeft Avogadro's gaswet het exacte aantal moleculen per mol."
+      ],
+      "feedback": [
+        {
+          "answer": "In 1971 lag het aantal entiteiten per mol exact vast. Nu is de massa van één mol koolstof-12 exact.",
+          "message": "De oudere definitie koos een referentiemassa. De huidige kiest een exact aantal per mol."
+        },
+        {
+          "answer": "In beide definities is de mol exact gekoppeld aan dezelfde massa koolstof-12.",
+          "message": "De huidige definitie schrijft rechtstreeks een vast aantal entiteiten voor."
+        },
+        {
+          "answer": "In beide definities geeft Avogadro's gaswet het exacte aantal moleculen per mol.",
+          "message": "De gaswet geeft een verband tussen volumes en aantallen bij dezelfde druk en temperatuur. De definitie van het SI geeft het exacte aantal per mol."
+        }
+      ]
+    },
+    {
+      "id": "13-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke coëfficiënten balanceren achtereenvolgens $\\mathrm{Fe}$, $\\mathrm{O_2}$ en $\\mathrm{Fe_3O_4}$ in het model $\\mathrm{Fe}+\\mathrm{O_2}\\rightarrow\\mathrm{Fe_3O_4}$? Geef de kleinste positieve gehele waarden.",
+      "answer": "3, 2, 1",
+      "solution": [
+        "Met drie Fe en twee zuurstofmoleculen krijg je drie ijzeratomen en vier zuurstofatomen voor één formule-eenheid product."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "choices": [
+        "3, 4, 1",
+        "1, 2, 1",
+        "6, 4, 2",
+        "3, 2, 1"
+      ],
+      "feedback": [
+        {
+          "answer": "3, 4, 1",
+          "message": "Vier moleculen zuurstof leveren acht zuurstofatomen. Rechts staan er bij één formule-eenheid vier."
+        },
+        {
+          "answer": "1, 2, 1",
+          "message": "Het zuurstofsaldo klopt, maar rechts staan drie ijzeratomen voor één ijzeratoom links."
+        },
+        {
+          "answer": "6, 4, 2",
+          "message": "De vergelijking is gebalanceerd. Alle getallen kunnen nog door twee worden gedeeld."
+        }
+      ]
+    },
+    {
+      "id": "13-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een portie bevat $0{,}3653\\ \\mathrm{g}$ magnesium. Dat reageert volgens $2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$. Gebruik $M(\\mathrm{Mg})=24{,}31\\ \\mathrm{g/mol}$. Hoeveel millimol zuurstofmoleculen reageert als al het magnesium wordt omgezet? Rond af op twee decimalen.",
+      "answer": 7.51,
+      "solution": [
+        "De portie is ongeveer $15{,}027\\ \\mathrm{mmol}$ magnesium. De helft daarvan reageert als hoeveelheid zuurstofmoleculen. Dat is afgerond $7{,}51\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 15.03,
+          "message": "Dat is de hoeveelheid magnesium. De vergelijking geeft één mol zuurstofmoleculen per twee mol magnesium."
+        }
+      ]
+    },
+    {
+      "id": "13-T07",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de werkwijze om uit beginmassa's van twee reactanten de theoretische massa van één product te vinden. Begin met het reactiemodel, eindig met de productmassa.",
+      "answer": [
+        "Schrijf en balanceer de reactievergelijking.",
+        "Reken beide beginmassa's om naar mol.",
+        "Vergelijk de hoeveelheden per verbruikscoëfficiënt.",
+        "Reken vanuit het kleinste quotiënt naar mol product.",
+        "Vermenigvuldig mol product met de molaire massa van het product."
+      ],
+      "solution": [
+        "Uit mol en verbruikscoëfficiënt volgt per beginstof een bovengrens. De kleinste waarde en de productcoëfficiënt bepalen samen de maximale hoeveelheid product."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schrijf en balanceer de reactievergelijking.",
+            "Reken beide beginmassa's om naar mol.",
+            "Reken vanuit het kleinste quotiënt naar mol product.",
+            "Vergelijk de hoeveelheden per verbruikscoëfficiënt.",
+            "Vermenigvuldig mol product met de molaire massa van het product."
+          ],
+          "message": "Vergelijk eerst de quotiënten. Daarna kun je bepalen vanuit welke waarde je naar het product omrekent."
+        }
+      ]
+    },
+    {
+      "id": "13-T08",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij $4\\,\\mathrm{Fe}+3\\,\\mathrm{O_2}\\rightarrow2\\,\\mathrm{Fe_2O_3}$ zijn $12{,}0\\ \\mathrm{mmol}$ ijzer en $7{,}50\\ \\mathrm{mmol}$ zuurstofmoleculen beschikbaar. Hoeveel millimol $\\mathrm{Fe_2O_3}$ kan maximaal ontstaan? Rond af op twee decimalen.",
+      "answer": 5,
+      "solution": [
+        "IJzer kan maximaal $(12{,}0/4)\\times2=6{,}00$ millimol product leveren. Zuurstof kan $(7{,}50/3)\\times2=5{,}00$ millimol leveren. Zuurstof is beperkend."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 2.5,
+          "message": "Het kleinste quotiënt geeft de maximale reactiehoeveelheid. Er ontstaan twee mol product per mol reactiehoeveelheid."
+        }
+      ]
+    },
+    {
+      "id": "13-T09",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een zuivere portie magnesiumoxide heeft een theoretische productmassa van $2{,}480\\ \\mathrm{g}$. Na verzamelen is $2{,}108\\ \\mathrm{g}$ droog product over. Geef het rendement in procent op één decimaal.",
+      "answer": 85,
+      "solution": [
+        "De verhouding is $2{,}108\\ \\mathrm{g}/(2{,}480\\ \\mathrm{g})=0{,}8500$. Dit is $85{,}0\\%$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "%",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "Dat is de ontbrekende fractie als percentage. Het rendement vraagt om de verzamelde fractie."
+        }
+      ]
+    },
+    {
+      "id": "13-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de vier resultaten voor proefporties zuivere stof van weinig naar veel hoeveelheid stof. Gebruik $M(\\mathrm{NaCl})=58{,}44\\ \\mathrm{g/mol}$ en $M(\\mathrm{H_2O})=18{,}02\\ \\mathrm{g/mol}$.",
+      "answer": [
+        "$0{,}234\\ \\mathrm{g}$ natriumchloride",
+        "$5{,}00\\ \\mathrm{mmol}$ glucose",
+        "$0{,}126\\ \\mathrm{g}$ water",
+        "$0{,}00900\\ \\mathrm{mol}$ kaliumchloride"
+      ],
+      "solution": [
+        "De stofhoeveelheden zijn achtereenvolgens ongeveer $4{,}00$, $5{,}00$, $6{,}99$ en $9{,}00\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "$5{,}00\\ \\mathrm{mmol}$ glucose",
+            "$0{,}126\\ \\mathrm{g}$ water",
+            "$0{,}234\\ \\mathrm{g}$ natriumchloride",
+            "$0{,}00900\\ \\mathrm{mol}$ kaliumchloride"
+          ],
+          "message": "Zet ook de twee massa's om naar mol. De grootste massa in gram kan tot de kleinste hoeveelheid in mol behoren."
+        }
+      ]
+    },
+    {
+      "id": "13-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De modelvoorspelling voor een gasopbrengst is $(0{,}58\\pm0{,}02)\\ \\mathrm{g}$. Een gecorrigeerde open weging levert $(0{,}54\\pm0{,}03)\\ \\mathrm{g}$. Wat is de beste conclusie op basis van deze absolute marges?",
+      "answer": "Het nettoverlies is verenigbaar met de modelvoorspelling.",
+      "solution": [
+        "Het gemeten interval loopt van $0{,}51$ tot $0{,}57\\ \\mathrm{g}$, en de voorspelling van $0{,}56$ tot $0{,}60\\ \\mathrm{g}$. De intervallen overlappen."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "De weging bewijst dat alle gevormde gas is ontsnapt.",
+        "Het nettoverlies is verenigbaar met de modelvoorspelling.",
+        "Het model is verworpen omdat 0,54 gram lager is dan 0,58 gram.",
+        "De weging is preciezer dan het model, want de centrale waarde is kleiner."
+      ],
+      "feedback": [
+        {
+          "answer": "De weging bewijst dat alle gevormde gas is ontsnapt.",
+          "message": "Een passende massa kan ook voorkomen als meerdere invloeden elkaar gedeeltelijk opheffen."
+        },
+        {
+          "answer": "Het model is verworpen omdat 0,54 gram lager is dan 0,58 gram.",
+          "message": "De meetmarge en de marge van het model overlappen tussen 0,56 en 0,57 gram."
+        },
+        {
+          "answer": "De weging is preciezer dan het model, want de centrale waarde is kleiner.",
+          "message": "Vergelijk de opgegeven marges voor precisie. De grootte van de centrale waarde bepaalt dit niet."
+        }
+      ]
+    },
+    {
+      "id": "13-T12",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een krijtmonster van $3{,}20\\ \\mathrm{g}$ bevat $75{,}0\\%$ calciumcarbonaat naar massa. Het calciumcarbonaat wordt volledig omgezet en geeft één mol koolstofdioxide per mol $\\mathrm{CaCO_3}$. Bereken de theoretische massa koolstofdioxide in gram, met $M(\\mathrm{CaCO_3})=100{,}09\\ \\mathrm{g/mol}$ en $M(\\mathrm{CO_2})=44{,}00\\ \\mathrm{g/mol}$. Rond af op drie decimalen.",
+      "answer": 1.055,
+      "solution": [
+        "$3{,}20\\ \\mathrm{g}\\times0{,}750=2{,}40\\ \\mathrm{g}$ calciumcarbonaat. Dat is ongeveer $0{,}023978\\ \\mathrm{mol}$, wat bij één op één ongeveer $1{,}055\\ \\mathrm{g}$ koolstofdioxide oplevert."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 1.407,
+          "message": "Deze uitkomst behandelt het volledige krijtmonster als calciumcarbonaat. Reken eerst de massa van het werkzame bestanddeel uit."
+        }
+      ]
+    },
+    {
+      "id": "13-T13",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een schoolmodel meng je $7{,}20\\ \\mathrm{mmol}$ calciumionen met $5{,}20\\ \\mathrm{mmol}$ fosfaationen. Neem alleen de reactie $3\\,\\mathrm{Ca^{2+}}+2\\,\\mathrm{PO_4^{3-}}\\rightarrow\\mathrm{Ca_3(PO_4)_2}$ aan. Je wint $92{,}0\\%$ van de theoretische productmassa terug. Hoeveel gram product is dat bij $M=310{,}18\\ \\mathrm{g/mol}$? Rond af op drie decimalen.",
+      "answer": 0.685,
+      "solution": [
+        "Calcium geeft maximaal $2{,}40\\ \\mathrm{mmol}$ product, fosfaat $2{,}60\\ \\mathrm{mmol}$. De teruggewonnen massa is $0{,}920\\times0{,}00240\\ \\mathrm{mol}\\times310{,}18\\ \\mathrm{g/mol}$, dus afgerond $0{,}685\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 0.742,
+          "message": "Dat is wat je met fosfaat als beperkende reactant zou vinden bij dit rendement. Calcium stelt hier de lagere theoretische bovengrens."
+        }
+      ]
+    },
+    {
+      "id": "13-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een oplossing bevat $(12{,}0\\pm0{,}2)\\ \\mathrm{mmol}$ azijnzuur. Er zijn twee open gasproeven met respectievelijk $(12{,}1\\pm0{,}3)$ en $(15{,}0\\pm0{,}3)\\ \\mathrm{mmol}$ natriumwaterstofcarbonaat, dat in een verhouding één op één reageert met het zuur. In welke proef is zuur met zekerheid beperkend binnen de opgegeven marges?",
+      "answer": "Alleen in de proef met 15,0 millimol natriumwaterstofcarbonaat.",
+      "solution": [
+        "Bij de eerste proef overlappen de twee beginintervallen. Bij de tweede proef is er minstens $14{,}7\\ \\mathrm{mmol}$ natriumwaterstofcarbonaat tegenover maximaal $12{,}2\\ \\mathrm{mmol}$ zuur."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "Alleen in de proef met 15,0 millimol natriumwaterstofcarbonaat.",
+        "In beide proeven, omdat beide toegevoegde hoeveelheden nominaal groter zijn dan 12,0 millimol.",
+        "In geen van beide proeven, want alle genoemde hoeveelheden hebben een onzekerheid.",
+        "Alleen in de proef met 12,1 millimol natriumwaterstofcarbonaat."
+      ],
+      "feedback": [
+        {
+          "answer": "In beide proeven, omdat beide toegevoegde hoeveelheden nominaal groter zijn dan 12,0 millimol.",
+          "message": "In de eerste proef kan de werkelijke hoeveelheid natriumwaterstofcarbonaat lager zijn dan de werkelijke hoeveelheid zuur."
+        },
+        {
+          "answer": "In geen van beide proeven, want alle genoemde hoeveelheden hebben een onzekerheid.",
+          "message": "Het minimum aan natriumwaterstofcarbonaat in de tweede proef is hoger dan het maximum aan zuur."
+        },
+        {
+          "answer": "Alleen in de proef met 12,1 millimol natriumwaterstofcarbonaat.",
+          "message": "Juist bij de grotere dosis blijft de toegevoegde hoeveelheid in het hele interval hoger dan de hoeveelheid zuur."
+        }
+      ]
+    },
+    {
+      "id": "13-T15",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Je herhaalt een open gasproef met dezelfde beginvoorraad. De nettoverliezen zijn $(0{,}50\\pm0{,}02)\\ \\mathrm{g}$ en $(0{,}58\\pm0{,}02)\\ \\mathrm{g}$. Hoeveel gram zit er minimaal tussen de twee werkelijke nettoverliezen als beide binnen hun opgegeven grenzen vallen? Rond af op twee decimalen.",
+      "answer": 0.04,
+      "solution": [
+        "De intervallen zijn $[0{,}48,0{,}52]$ en $[0{,}56,0{,}60]$ in gram. Het kleinste mogelijke verschil is $0{,}56\\ \\mathrm{g}-0{,}52\\ \\mathrm{g}=0{,}04\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.08,
+          "message": "Dat is het verschil tussen de centrale meetwaarden. Voor het kleinste verschil neem je de hoogste mogelijke lagere waarde en de laagste mogelijke hogere waarde."
+        }
+      ]
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 {
   "id": 13,
   "slug": "het-mol-en-stoichiometrie",
-  "title": "Het mol en stoichiometrie",
+  "title": "De mol en stoichiometrie",
   "part": 5,
-  "status": "planned",
-  "historical_period": "Negentiende eeuw",
+  "status": "available",
+  "historical_period": "Negentiende tot eenentwintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     9,
     12
@@ -17,6 +17,136 @@
     "chemical-equations"
   ],
   "core_question": "Hoe tel je deeltjes die je nooit afzonderlijk kunt zien?",
-  "summary": "De hoeveelheid stof, molaire massa, de constante van Avogadro en rekenen aan reactievergelijkingen, met beperkende reactanten en rendement.",
-  "lessons": []
+  "summary": "Reken met de mol van deeltjes naar massa en omgekeerd. Voorspel de opbrengst van een reactie en toets die voorspelling aan een meetreeks.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Gelijke aantallen in gelijke gasvolumes",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "hoeveelheid-stof",
+      "title": "Entiteiten tellen met de mol",
+      "file": "02-hoeveelheid-stof.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "molaire-massa",
+      "title": "Van wegen naar mol",
+      "file": "03-molaire-massa.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "reactievergelijkingen",
+      "title": "Reactievergelijkingen als atoomboekhouding",
+      "file": "04-reactievergelijkingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "beperking-en-rendement",
+      "title": "Beperkende reactanten en rendement",
+      "file": "05-beperking-en-rendement.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van Avogadro's hypothese naar het SI",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Een plateau in de gasopbrengst",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van massa naar een toetsbare voorspelling",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt aangeven welke entiteit wordt geteld en het verband tussen aantal en hoeveelheid stof gebruiken.",
+    "Je kunt uit een formule een molaire massa bepalen en een zuivere of gemengde massa omrekenen naar hoeveelheid stof.",
+    "Je kunt reactievergelijkingen balanceren en met hun coëfficiënten verbruikte en gevormde hoeveelheden berekenen.",
+    "Je kunt de beperkende reactant, de overmaat, de theoretische opbrengst en het rendement bepalen.",
+    "Je kunt een voorspelling vergelijken met meetgegevens en hun onzekerheid, en een aanvullende meting ontwerpen.",
+    "Je kunt Avogadro's volumehypothese en de verandering in de SI-definitie van de mol verklaren."
+  ],
+  "glossary": [
+    {
+      "term": "Entiteit",
+      "definition": "De gekozen eenheid die je telt, bijvoorbeeld een atoom, molecuul, ion of formule-eenheid."
+    },
+    {
+      "term": "Mol",
+      "definition": "SI-eenheid voor hoeveelheid stof. Eén mol komt overeen met precies $6{,}022\\,140\\,76\\times10^{23}$ gespecificeerde entiteiten."
+    },
+    {
+      "term": "Constante van Avogadro",
+      "definition": "Exact vastgelegd aantal gespecificeerde entiteiten per mol."
+    },
+    {
+      "term": "Formule-eenheid",
+      "definition": "Eenheid waarmee je de samenstellingsverhouding in bijvoorbeeld een ionrooster beschrijft."
+    },
+    {
+      "term": "Molaire massa",
+      "definition": "Massa per mol van gespecificeerde entiteiten."
+    },
+    {
+      "term": "Stoichiometrie",
+      "definition": "De kwantitatieve relaties tussen stoffen in een verbinding of reactievergelijking."
+    },
+    {
+      "term": "Beperkende reactant",
+      "definition": "Beginstof waarvan de voorraad de theoretische maximale reactiehoeveelheid bepaalt."
+    },
+    {
+      "term": "Rendement",
+      "definition": "De gemeten opbrengst gedeeld door de theoretische opbrengst, uitgedrukt als percentage."
+    },
+    {
+      "term": "Blanco",
+      "definition": "Controlemeting waarmee je de achtergrond van een proef bepaalt, bijvoorbeeld massaverlies zonder gasvormende reactant."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Aantal en hoeveelheid stof",
+      "latex": "N=nN_\\mathrm{A}",
+      "usage": "Omrekenen tussen entiteiten en mol.",
+      "origin": "De SI-definitie van de mol."
+    },
+    {
+      "name": "Massa en molaire massa",
+      "latex": "m=nM",
+      "usage": "Een hoeveelheid stof uit een massa afleiden of omgekeerd.",
+      "origin": "De molaire massa is massa per hoeveelheid stof."
+    },
+    {
+      "name": "Theoretische reactiehoeveelheid",
+      "latex": "\\xi_{\\max}=\\min_i\\frac{n_{i,0}}{\\nu_i}",
+      "usage": "Vergelijk voor alle beginstoffen de beginhoeveelheid gedeeld door de positieve verbruikscoëfficiënt.",
+      "origin": "Een reactie verbruikt alle beginstoffen volgens de verhouding van de coëfficiënten."
+    },
+    {
+      "name": "Rendement",
+      "latex": "\\eta=\\frac{m_\\mathrm{gemeten}}{m_\\mathrm{theoretisch}}\\times100\\%",
+      "usage": "Vergelijk de opbrengsten van hetzelfde product.",
+      "origin": "De definitie van procentueel rendement."
+    }
+  ],
+  "timeline": [
+    "avogadro-essay-1811",
+    "mol-si-basiseenheid-1971",
+    "herdefinitie-si-2019"
+  ],
+  "people": [
+    "amedeo-avogadro",
+    "john-dalton"
+  ]
 }

@@ -1,0 +1,921 @@
+{
+  "exercises": [
+    {
+      "id": "13-001",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een reservoir bevat $0{,}125\\ \\mathrm{mol}$ aan $\\mathrm{O_2}$-moleculen. Hoeveel mol zuurstofatomen maken daarvan deel uit? Rond af op drie decimalen.",
+      "answer": 0.25,
+      "solution": [
+        "Elk molecuul bevat twee zuurstofatomen. De hoeveelheid zuurstofatomen is $2\\times0{,}125\\ \\mathrm{mol}=0{,}250\\ \\mathrm{mol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "mol",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 0.125,
+          "message": "Bij één mol moleculen zuurstof horen twee mol zuurstofatomen."
+        }
+      ],
+      "hints": [
+        "Lees af hoeveel zuurstofatomen de formule van één molecuul aangeeft."
+      ]
+    },
+    {
+      "id": "13-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je hebt $0{,}300\\ \\mathrm{mol}$ watermoleculen en $0{,}300\\ \\mathrm{mol}$ koolstofdioxidemoleculen. Welke aantallen zijn gelijk?",
+      "answer": "Het aantal moleculen en het totale aantal atomen.",
+      "solution": [
+        "Beide monsters hebben evenveel moleculen. Zowel $\\mathrm{CO_2}$ als $\\mathrm{H_2O}$ heeft drie atomen per molecuul."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "Het aantal zuurstofatomen in beide monsters.",
+        "Het aantal moleculen en het totale aantal atomen.",
+        "Zowel het aantal moleculen als het aantal verschillende atoomsoorten kan verschillen.",
+        "Alleen het aantal moleculen."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal zuurstofatomen in beide monsters.",
+          "message": "Een molecuul $\\mathrm{CO_2}$ bevat twee zuurstofatomen en een molecuul water één."
+        },
+        {
+          "answer": "Zowel het aantal moleculen als het aantal verschillende atoomsoorten kan verschillen.",
+          "message": "Het aantal moleculen volgt rechtstreeks uit de gelijke hoeveelheid stof. Elk molecuul bevat twee atoomsoorten."
+        },
+        {
+          "answer": "Alleen het aantal moleculen.",
+          "message": "In beide molecuultypen zitten drie atomen per molecuul. Ook het totale aantal atomen is gelijk."
+        }
+      ],
+      "hints": [
+        "Tel de atomen per molecuul in de twee formules."
+      ]
+    },
+    {
+      "id": "13-003",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een druppel bevat $2{,}50\\times10^{-5}\\ \\mathrm{mol}$ opgeloste glucosemoleculen. Hoeveel micromol glucose is dat? Rond af op één decimaal.",
+      "answer": 25,
+      "solution": [
+        "Deel door $10^{-6}\\ \\mathrm{mol/\\mu mol}$. Het resultaat is $25{,}0\\ \\mathrm{\\mu mol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "µmol",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.025,
+          "message": "Je hebt de hoeveelheid in millimol gegeven. Een millimol bevat duizend micromol."
+        }
+      ],
+      "hints": [
+        "Eén micromol is een miljoenste mol."
+      ]
+    },
+    {
+      "id": "13-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een model schat het aantal opgeloste glucosemoleculen op $3{,}01107\\times10^{18}$. Neem $N_\\mathrm{A}=6{,}02214\\times10^{23}\\ \\mathrm{mol^{-1}}$. Hoeveel micromol glucose komt daarmee overeen? Rond af op twee decimalen.",
+      "answer": 5,
+      "solution": [
+        "$n=(3{,}01107\\times10^{18})/(6{,}02214\\times10^{23}\\ \\mathrm{mol^{-1}})=5{,}00\\times10^{-6}\\ \\mathrm{mol}=5{,}00\\ \\mathrm{\\mu mol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "µmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.005,
+          "message": "Dit is de hoeveelheid in millimol. De eenheid micromol is duizendmaal zo klein."
+        }
+      ],
+      "hints": [
+        "Bereken eerst in mol en schrijf die hoeveelheid vervolgens in micromol."
+      ]
+    },
+    {
+      "id": "13-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Je onderzoekt vast calciumchloride met de formule $\\mathrm{CaCl_2}$. Welke beschrijving past bij één mol formule-eenheden?",
+      "answer": "Er zijn één mol calciumionen en twee mol chloride-ionen.",
+      "solution": [
+        "De verhouding uit de formule-eenheid $\\mathrm{CaCl_2}$ blijft gelden voor hoeveelheden in mol."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "Er zijn twee mol calciumionen en één mol chloride-ionen.",
+        "Er is in totaal één mol ionen in het zout.",
+        "Er is één mol van beide ionensoorten.",
+        "Er zijn één mol calciumionen en twee mol chloride-ionen."
+      ],
+      "feedback": [
+        {
+          "answer": "Er zijn twee mol calciumionen en één mol chloride-ionen.",
+          "message": "Lees de index bij chloor en de weggelaten index één bij calcium."
+        },
+        {
+          "answer": "Er is in totaal één mol ionen in het zout.",
+          "message": "Per formule-eenheid zijn er in totaal drie ionen."
+        },
+        {
+          "answer": "Er is één mol van beide ionensoorten.",
+          "message": "De verhouding tussen calcium en chloride volgt uit de formule en is één op twee."
+        }
+      ],
+      "hints": [
+        "De formule-eenheid geeft een verhouding van aantallen ionen in het rooster."
+      ]
+    },
+    {
+      "id": "13-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een zuiver monster bevat $8\\ \\mathrm{mmol}$ formule-eenheden $\\mathrm{MgCl_2}$. Hoeveel millimol aan ionen bevat het rooster in totaal?",
+      "answer": 24,
+      "solution": [
+        "Een formule-eenheid geeft één magnesiumion en twee chloride-ionen aan. Met drie ionen per formule-eenheid is de totale hoeveelheid $3\\times8\\ \\mathrm{mmol}=24\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "mmol",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Je hebt de hoeveelheid chloride-ionen gevonden. Tel ook de hoeveelheid magnesiumionen mee."
+        }
+      ],
+      "hints": [
+        "Tel alle ionensoorten die in één formule-eenheid van $\\mathrm{MgCl_2}$ vertegenwoordigd zijn."
+      ]
+    },
+    {
+      "id": "13-007",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bereken de molaire massa van glucose, $\\mathrm{C_6H_{12}O_6}$, in gram per mol met $M(\\mathrm{C})=12{,}01\\ \\mathrm{g/mol}$, $M(\\mathrm{H})=1{,}008\\ \\mathrm{g/mol}$ en $M(\\mathrm{O})=16{,}00\\ \\mathrm{g/mol}$. Rond af op twee decimalen.",
+      "answer": 180.16,
+      "solution": [
+        "Zes C, twaalf H en zes O geven $(6\\times12{,}01+12\\times1{,}008+6\\times16{,}00)\\ \\mathrm{g/mol}=180{,}156\\ \\mathrm{g/mol}$, afgerond $180{,}16\\ \\mathrm{g/mol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "g/mol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 29.02,
+          "message": "Je telt één atoom van elk element. Vermenigvuldig de bijdrage per element met de index in de formule."
+        }
+      ],
+      "hints": [
+        "Groepeer de atomen per element."
+      ]
+    },
+    {
+      "id": "13-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je vergelijkt $20{,}0\\ \\mathrm{g}$ water met $20{,}0\\ \\mathrm{g}$ glucose. Glucose heeft een tienmaal zo grote molaire massa. Welke uitspraak geldt bij benadering?",
+      "answer": "De hoeveelheid watermoleculen is tienmaal zo groot.",
+      "solution": [
+        "In dezelfde massa past ongeveer tienmaal zoveel van de lichtere watermoleculen."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "De hoeveelheid watermoleculen is tienmaal zo groot.",
+        "De hoeveelheden in mol zijn gelijk.",
+        "De hoeveelheid glucosemoleculen is tienmaal zo groot.",
+        "De massa van water per mol is tienmaal zo groot."
+      ],
+      "feedback": [
+        {
+          "answer": "De hoeveelheden in mol zijn gelijk.",
+          "message": "Gelijke massa's geven gelijke hoeveelheden als de molaire massa's ook gelijk zijn."
+        },
+        {
+          "answer": "De hoeveelheid glucosemoleculen is tienmaal zo groot.",
+          "message": "Bij gelijke massa levert een grotere molaire massa een kleinere hoeveelheid stof."
+        },
+        {
+          "answer": "De massa van water per mol is tienmaal zo groot.",
+          "message": "De opgegeven molaire massa van glucose is juist tienmaal zo groot."
+        }
+      ],
+      "hints": [
+        "Kijk hoe je aantal verandert als elk geteld voorwerp zwaarder is en de totale massa vaststaat."
+      ]
+    },
+    {
+      "id": "13-009",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke massa heeft $0{,}250\\ \\mathrm{mol}$ zuiver kaliumchloride met $M=74{,}55\\ \\mathrm{g/mol}$? Geef de massa in gram op twee decimalen.",
+      "answer": 18.64,
+      "solution": [
+        "$m=(0{,}250\\ \\mathrm{mol})(74{,}55\\ \\mathrm{g/mol})=18{,}6375\\ \\mathrm{g}$, afgerond $18{,}64\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "g",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 298.2,
+          "message": "Delen door 0,250 geeft het omgekeerde schaaleffect. Een kwart mol heeft een kwart van de massa van één mol."
+        }
+      ],
+      "hints": [
+        "Zoek een product waarin mol wegvalt en gram overblijft."
+      ]
+    },
+    {
+      "id": "13-010",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen om uit de massa van een zuiver zoutmonster de hoeveelheid zout in mol te bepalen. Ga van de chemische formule tot het gecontroleerde antwoord.",
+      "answer": [
+        "Lees de aantallen atomen per element uit de formule.",
+        "Sommeer de atomaire massabijdragen per mol van het zout.",
+        "Schrijf de weging in dezelfde massa-eenheid als de molaire massa.",
+        "Deel de massa door de molaire massa.",
+        "Controleer dat mol als eenheid overblijft."
+      ],
+      "solution": [
+        "De formule levert de molaire massa. Na het gelijkmaken van de massa-eenheden kun je de deling uitvoeren en de overblijvende eenheid mol controleren."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lees de aantallen atomen per element uit de formule.",
+            "Sommeer de atomaire massabijdragen per mol van het zout.",
+            "Deel de massa door de molaire massa.",
+            "Schrijf de weging in dezelfde massa-eenheid als de molaire massa.",
+            "Controleer dat mol als eenheid overblijft."
+          ],
+          "message": "Maak gram of kilogram eerst gelijk in teller en noemer, zodat deze eenheden tegen elkaar wegvallen."
+        }
+      ],
+      "hints": [
+        "De formule levert de eigenschap die je nodig hebt om de massa in mol om te rekenen."
+      ]
+    },
+    {
+      "id": "13-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een zoutoplossing heeft een massa van $75{,}0\\ \\mathrm{g}$ en bevat $8{,}00\\%$ natriumchloride op massabasis. Neem $M(\\mathrm{NaCl})=58{,}44\\ \\mathrm{g/mol}$. Hoeveel millimol natriumchloride is opgelost? Rond af op één decimaal.",
+      "answer": 102.7,
+      "solution": [
+        "De zoutmassa is $0{,}0800\\times75{,}0\\ \\mathrm{g}=6{,}00\\ \\mathrm{g}$. Delen door $58{,}44\\ \\mathrm{g/mol}$ geeft ongeveer $0{,}10267\\ \\mathrm{mol}$, afgerond $102{,}7\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1283.4,
+          "message": "Je hebt de totale massa van het mengsel behandeld als zout. Gebruik eerst de massafractie om de zoutmassa te vinden."
+        }
+      ],
+      "hints": [
+        "De balans weegt zowel het water als het zout."
+      ]
+    },
+    {
+      "id": "13-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Van een zuiver glucosemonster is $m=(7{,}20\\pm0{,}09)\\ \\mathrm{g}$. Gebruik $M=180{,}16\\ \\mathrm{g/mol}$ zonder extra onzekerheidsbijdrage. Wat is de absolute onzekerheid van de hoeveelheid glucose in millimol, afgerond op twee decimalen?",
+      "answer": 0.5,
+      "solution": [
+        "$\\Delta n=0{,}09\\ \\mathrm{g}/(180{,}16\\ \\mathrm{g/mol})\\approx0{,}0004996\\ \\mathrm{mol}=0{,}50\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 39.96,
+          "message": "Dit is bij benadering de centrale waarde van de hoeveelheid. Gevraagd is de marge die hoort bij de onzekerheid in de massa."
+        }
+      ],
+      "hints": [
+        "Bereken hoeveel de stofhoeveelheid verandert wanneer de massa 0,09 gram verandert."
+      ]
+    },
+    {
+      "id": "13-013",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke vergelijking beschrijft de omzetting van magnesium en zuurstof in magnesiumoxide met de juiste formules en gebalanceerde coëfficiënten?",
+      "answer": "$2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$",
+      "solution": [
+        "Met coëfficiënten twee, één en twee staan aan iedere kant twee magnesiumatomen en twee zuurstofatomen."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "choices": [
+        "$\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow\\mathrm{MgO}$",
+        "$\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow\\mathrm{MgO_2}$",
+        "$2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$",
+        "$2\\,\\mathrm{Mg}+2\\,\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$"
+      ],
+      "feedback": [
+        {
+          "answer": "$\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow\\mathrm{MgO}$",
+          "message": "Er staan links twee zuurstofatomen en rechts één."
+        },
+        {
+          "answer": "$\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow\\mathrm{MgO_2}$",
+          "message": "De formule van magnesiumoxide is MgO. Een andere index verandert de aangegeven stof."
+        },
+        {
+          "answer": "$2\\,\\mathrm{Mg}+2\\,\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$",
+          "message": "Er staan links vier en rechts twee zuurstofatomen."
+        }
+      ]
+    },
+    {
+      "id": "13-014",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De vergelijking voor de modelreactie luidt $4\\,\\mathrm{Al}+3\\,\\mathrm{O_2}\\rightarrow2\\,\\mathrm{Al_2O_3}$. Hoeveel mol zuurstofatomen zijn opgenomen in $2\\ \\mathrm{mol}$ van dit oxide?",
+      "answer": 6,
+      "solution": [
+        "Elke formule-eenheid $\\mathrm{Al_2O_3}$ bevat drie zuurstofatomen. Bij $2\\ \\mathrm{mol}$ formule-eenheden gaat het om $2\\times3\\ \\mathrm{mol}=6\\ \\mathrm{mol}$ zuurstofatomen."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "unit": "mol",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie mol is de hoeveelheid zuurstofmoleculen die reageert. Per zuurstofmolecuul zitten er twee zuurstofatomen in."
+        }
+      ]
+    },
+    {
+      "id": "13-015",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij $2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$ reageert $0{,}120\\ \\mathrm{mol}$ magnesium volledig. Bereken in millimol hoeveel zuurstofmoleculen worden verbruikt. Rond af op één decimaal.",
+      "answer": 60,
+      "solution": [
+        "Per twee mol magnesium gaat één mol zuurstof op. Dat geeft $0{,}120/2=0{,}0600\\ \\mathrm{mol}=60{,}0\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Je hebt de verhouding omgedraaid. De zuurstofcoëfficiënt is de helft van de magnesiumcoëfficiënt."
+        }
+      ]
+    },
+    {
+      "id": "13-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Stel dat $2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$ verloopt in een opstelling waarin zuurstof uit de omgevingslucht wordt opgenomen. Welke massa vergelijk je met de massa van het gevormde zuivere magnesiumoxide?",
+      "answer": "De massa van het verbruikte magnesium plus die van de verbruikte zuurstof.",
+      "solution": [
+        "Het vaste product neemt massa over van beide reagerende stoffen. Onverbruikte lucht hoort niet bij die massaboekhouding."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "choices": [
+        "Alleen de massa van het verbruikte magnesium.",
+        "De massa van het verbruikte magnesium plus die van de verbruikte zuurstof.",
+        "De massa van het magnesium plus die van alle omgevingslucht.",
+        "De massa van het magnesium maal twee vanwege zijn coëfficiënt."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen de massa van het verbruikte magnesium.",
+          "message": "De zuurstof die in het gevormde magnesiumoxide terechtkomt draagt ook massa bij."
+        },
+        {
+          "answer": "De massa van het magnesium plus die van alle omgevingslucht.",
+          "message": "Neem alleen de zuurstof mee die werkelijk reageerde."
+        },
+        {
+          "answer": "De massa van het magnesium maal twee vanwege zijn coëfficiënt.",
+          "message": "De aangegeven massa van verbruikt magnesium omvat de volledige hoeveelheid die in het product belandt."
+        }
+      ]
+    },
+    {
+      "id": "13-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Volgens $4\\,\\mathrm{Al}+3\\,\\mathrm{O_2}\\rightarrow2\\,\\mathrm{Al_2O_3}$ reageert $2{,}698\\ \\mathrm{g}$ aluminium volledig. Gebruik $M(\\mathrm{Al})=26{,}98\\ \\mathrm{g/mol}$ en $M(\\mathrm{O_2})=32{,}00\\ \\mathrm{g/mol}$. Hoeveel gram zuurstof reageert? Rond af op twee decimalen.",
+      "answer": 2.4,
+      "solution": [
+        "Er reageert $2{,}698/26{,}98=0{,}1000\\ \\mathrm{mol}$ aluminium. Het zuurstofverbruik is $0{,}1000\\times3/4=0{,}07500\\ \\mathrm{mol}$. Dat komt overeen met $2{,}40\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "unit": "g",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 2.02,
+          "message": "De verhouding drie op vier geldt tussen hoeveelheden in mol. Zet de aluminiumgrammen eerst om."
+        }
+      ]
+    },
+    {
+      "id": "13-018",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de berekening van de theoretische productmassa uit de bekende massa van één reagerende beginstof. De andere beginstof is in overmaat. Ga van het chemische model naar het antwoord in gram.",
+      "answer": [
+        "Balanceer de reactievergelijking.",
+        "Zet de gegeven massa beginstof om in mol.",
+        "Bereken mol product via de coëfficiënten.",
+        "Zet de hoeveelheid product om in gram."
+      ],
+      "solution": [
+        "Je vertaalt eerst massa naar mol van de beginstof. De vergelijking geeft de verhouding in mol met het product. Daarna hoort de molaire massa van het product bij de laatste stap."
+      ],
+      "topics": [
+        "chemical-equations"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Balanceer de reactievergelijking.",
+            "Bereken mol product via de coëfficiënten.",
+            "Zet de gegeven massa beginstof om in mol.",
+            "Zet de hoeveelheid product om in gram."
+          ],
+          "message": "De coëfficiënten geven een verhouding tussen hoeveelheden in mol. Bereken eerst mol beginstof."
+        }
+      ]
+    },
+    {
+      "id": "13-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij $2\\,\\mathrm{Mg}+\\mathrm{O_2}\\rightarrow2\\,\\mathrm{MgO}$ zijn aanvankelijk $7\\ \\mathrm{mmol}$ magnesium en $5\\ \\mathrm{mmol}$ zuurstofmoleculen aanwezig. Welke stof beperkt de maximale omzetting?",
+      "answer": "Magnesium, omdat zeven millimol minder is dan de tien die voor alle zuurstof nodig is.",
+      "solution": [
+        "Voor alle $5\\ \\mathrm{mmol}$ zuurstof zou $10\\ \\mathrm{mmol}$ magnesium nodig zijn. De $7\\ \\mathrm{mmol}$ magnesium begrenst de reactie."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "Zuurstof, omdat daarvan minder millimol aanwezig is.",
+        "Beide stoffen, omdat beide tijdens de reactie worden verbruikt.",
+        "Dat hangt af van de molaire massa's.",
+        "Magnesium, omdat zeven millimol minder is dan de tien die voor alle zuurstof nodig is."
+      ],
+      "feedback": [
+        {
+          "answer": "Zuurstof, omdat daarvan minder millimol aanwezig is.",
+          "message": "Vergelijk de beginhoeveelheden gedeeld door de coëfficiënten, omdat per pakket twee Mg en één zuurstofmolecuul nodig zijn."
+        },
+        {
+          "answer": "Beide stoffen, omdat beide tijdens de reactie worden verbruikt.",
+          "message": "Beide worden verbruikt, maar er blijft zuurstof over zodra het beschikbare magnesium verbruikt is."
+        },
+        {
+          "answer": "Dat hangt af van de molaire massa's.",
+          "message": "De vergelijking en beginhoeveelheden in mol volstaan om het reagerende pakket te vergelijken."
+        }
+      ]
+    },
+    {
+      "id": "13-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Van $3\\,\\mathrm{Ca^{2+}}+2\\,\\mathrm{PO_4^{3-}}\\rightarrow\\mathrm{Ca_3(PO_4)_2}$ starten de reactanten met $9{,}00\\ \\mathrm{mmol}$ calcium en $5{,}00\\ \\mathrm{mmol}$ fosfaat. Hoeveel millimol calciumfosfaat kan maximaal ontstaan? Rond af op twee decimalen.",
+      "answer": 2.5,
+      "solution": [
+        "Uit calcium volgt $9{,}00/3=3{,}00\\ \\mathrm{mmol}$ en uit fosfaat $5{,}00/2=2{,}50\\ \\mathrm{mmol}$ product. De hoeveelheid fosfaat begrenst de productvorming tot $2{,}50\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Calcium kan die hoeveelheid dragen, maar daar is zes millimol fosfaat voor nodig. Er is maar vijf millimol fosfaat aanwezig."
+        }
+      ]
+    },
+    {
+      "id": "13-021",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je mengt $8{,}00\\ \\mathrm{mmol}$ calciumionen en $4{,}00\\ \\mathrm{mmol}$ fosfaationen. Veronderstel volledige omzetting van de beperkende reactant volgens $3\\,\\mathrm{Ca^{2+}}+2\\,\\mathrm{PO_4^{3-}}\\rightarrow\\mathrm{Ca_3(PO_4)_2}$. Hoeveel millimol calciumionen blijft er over? Rond af op twee decimalen.",
+      "answer": 2,
+      "solution": [
+        "Vier millimol fosfaat vereist zes millimol calcium. Dat is haalbaar met acht millimol calcium. Over blijft $8{,}00-6{,}00=2{,}00\\ \\mathrm{mmol}$ calciumionen."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "mmol",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes millimol is het verbruik van calcium. Trek het af van de beginhoeveelheid."
+        }
+      ]
+    },
+    {
+      "id": "13-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Volgens de modelreactie $\\mathrm{A}+2\\,\\mathrm{B}\\rightarrow\\mathrm{C}$ zijn er $(10{,}0\\pm0{,}2)\\ \\mathrm{mmol}$ A en $(19{,}9\\pm0{,}4)\\ \\mathrm{mmol}$ B. Wat kun je met deze marges zeggen?",
+      "answer": "Binnen de opgegeven marges kan elk van de twee beginstoffen beperkend zijn.",
+      "solution": [
+        "De hoeveelheid B gedeeld door zijn coëfficiënt loopt van $9{,}75$ tot $10{,}15\\ \\mathrm{mmol}$. Dat interval overlapt dat van A, $9{,}8$ tot $10{,}2\\ \\mathrm{mmol}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "Binnen de opgegeven marges kan elk van de twee beginstoffen beperkend zijn.",
+        "B is zeker beperkend, omdat de nominale reactiehoeveelheid uit B kleiner is.",
+        "A is zeker beperkend, omdat zijn hoeveelheid in mol het kleinst is.",
+        "De twee beginstoffen zijn precies in verhouding omdat hun marges overlappen."
+      ],
+      "feedback": [
+        {
+          "answer": "B is zeker beperkend, omdat de nominale reactiehoeveelheid uit B kleiner is.",
+          "message": "De nominale waarden geven één uitkomst. De marges kunnen de volgorde van de reactiehoeveelheden omkeren."
+        },
+        {
+          "answer": "A is zeker beperkend, omdat zijn hoeveelheid in mol het kleinst is.",
+          "message": "De grens volgt uit hoeveelheid gedeeld door coëfficiënt, met meenemen van de onzekerheid."
+        },
+        {
+          "answer": "De twee beginstoffen zijn precies in verhouding omdat hun marges overlappen.",
+          "message": "Overlap staat gelijke waarden toe. Ze garandeert geen exacte gelijkheid."
+        }
+      ]
+    },
+    {
+      "id": "13-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De theoretische opbrengst van een gedroogd zout is $0{,}720\\ \\mathrm{g}$. Je verzamelt $0{,}612\\ \\mathrm{g}$ van datzelfde zout. Hoe groot is het rendement in procent, afgerond op één decimaal?",
+      "answer": 85,
+      "solution": [
+        "$0{,}612/0{,}720\\times100\\%=85{,}0\\%$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "%",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 117.6,
+          "message": "Dat volgt uit de theoretische massa gedeeld door de gemeten massa. Gebruik de gemeten massa als teller."
+        }
+      ]
+    },
+    {
+      "id": "13-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op basis van een betrouwbare beginweging is de theoretische hoeveelheid van een neerslag berekend. De gewogen opbrengst geeft een rendement van 108 procent. Welke verklaring is rechtstreeks in overeenstemming met een te hoge eindmassa?",
+      "answer": "Het gewogen neerslag bevatte nog water.",
+      "solution": [
+        "De balans weegt het droge product en het achtergebleven water samen. De totale massa kan daardoor het theoretische maximum voor droog product overschrijden."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "De reactie was onvolledig.",
+        "Tijdens het overbrengen ging wat neerslag verloren.",
+        "Het gewogen neerslag bevatte nog water.",
+        "Een deel van het neerslag bleef opgelost achter."
+      ],
+      "feedback": [
+        {
+          "answer": "De reactie was onvolledig.",
+          "message": "Een onvolledige omzetting zou de massa gevormd product verlagen."
+        },
+        {
+          "answer": "Tijdens het overbrengen ging wat neerslag verloren.",
+          "message": "Verlies tijdens het overbrengen verlaagt de gewogen massa."
+        },
+        {
+          "answer": "Een deel van het neerslag bleef opgelost achter.",
+          "message": "Opgelost product dat je achterlaat draagt geen massa bij aan de verzamelde portie."
+        }
+      ]
+    },
+    {
+      "id": "13-025",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Bij twee afzonderlijke proeven krijg je een rendement van 78 procent voor hetzelfde neerslag. Bedenk één meting om verlies door achtergebleven opgelost product te onderscheiden van verlies tijdens het overbrengen van de vaste stof.",
+      "answer": "Onderzoek afzonderlijk de vloeistof en het gebruikte materiaal, met een verwachte uitkomst per verklaring.",
+      "solution": [
+        "Je kunt het achtergebleven filtraat op opgelost product of op kenmerkende ionen onderzoeken. Meet tegelijk of zich vaste stof op het achtergebleven glaswerk bevindt. Vondsten in het filtraat en vondsten op het glaswerk wijzen op verschillende manieren waarop je product verliest. Een blanco bepaalt de achtergrond van de gebruikte bepaling."
+      ],
+      "topics": [
+        "stoichiometry"
+      ]
+    },
+    {
+      "id": "13-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de ontwikkeling van de mol chronologisch, met de oudste stap eerst.",
+      "answer": [
+        "Avogadro verbindt bij gelijke omstandigheden gelijke gasvolumes aan gelijke aantallen moleculen.",
+        "De CGPM neemt de mol aan op basis van de referentiemassa van koolstof-12.",
+        "De CGPM neemt de definitie met een vaste Avogadroconstante aan.",
+        "De huidige definitie van de mol treedt in werking."
+      ],
+      "solution": [
+        "De volgorde is het essay van 1811, de beslissing over koolstof-12 in 1971, de herdefinitie in 2018 en de inwerkingtreding in 2019."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Avogadro verbindt bij gelijke omstandigheden gelijke gasvolumes aan gelijke aantallen moleculen.",
+            "De CGPM neemt de mol aan op basis van de referentiemassa van koolstof-12.",
+            "De huidige definitie van de mol treedt in werking.",
+            "De CGPM neemt de definitie met een vaste Avogadroconstante aan."
+          ],
+          "message": "De CGPM nam de nieuwe definitie in 2018 aan. Zij werd in 2019 van kracht."
+        }
+      ]
+    },
+    {
+      "id": "13-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom hielp Avogadro's hypothese bij het vergelijken van de molecuulmassa's van gassen?",
+      "answer": "Ze liet toe om dichtheden bij gelijke druk en temperatuur te vergelijken als molecuulmassa's per gelijk aantal.",
+      "solution": [
+        "Als gelijke volumes evenveel moleculen bevatten, zijn de gemeten massa's van gelijke volumes evenredig met de massa per molecuul."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "Ze maakte van de verhouding tussen de gasvolumes een verhouding tussen absolute atoommassa's.",
+        "Ze gaf de temperatuur waarbij alle gassen dezelfde dichtheid hebben.",
+        "Ze gaf onmiddellijk het aantal moleculen in één liter lucht.",
+        "Ze liet toe om dichtheden bij gelijke druk en temperatuur te vergelijken als molecuulmassa's per gelijk aantal."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze maakte van de verhouding tussen de gasvolumes een verhouding tussen absolute atoommassa's.",
+          "message": "Onder gelijke omstandigheden geeft een volumeverhouding de verhouding tussen aantallen moleculen. Een absolute molecuulmassa volgt daar niet rechtstreeks uit."
+        },
+        {
+          "answer": "Ze gaf de temperatuur waarbij alle gassen dezelfde dichtheid hebben.",
+          "message": "Gelijke aantallen moleculen per volume betekenen alleen gelijke dichtheden voor gelijke molecuulmassa's."
+        },
+        {
+          "answer": "Ze gaf onmiddellijk het aantal moleculen in één liter lucht.",
+          "message": "De hypothese vergelijkt aantallen bij gelijke omstandigheden, zonder een absoluut aantal te geven."
+        }
+      ]
+    },
+    {
+      "id": "13-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke grootheid heeft onder de huidige definitie van de mol een exact vastgelegde waarde?",
+      "answer": "De constante van Avogadro.",
+      "solution": [
+        "Het huidige SI legt het aantal gespecificeerde entiteiten per mol exact vast als de numerieke waarde van de constante van Avogadro."
+      ],
+      "topics": [
+        "mole"
+      ],
+      "choices": [
+        "De molaire massa van koolstof-12.",
+        "De constante van Avogadro.",
+        "De relatieve atoommassa van elk natuurlijk koolstofmonster.",
+        "De massa per mol van een chemisch zuiver zout."
+      ],
+      "feedback": [
+        {
+          "answer": "De molaire massa van koolstof-12.",
+          "message": "Dat gold rechtstreeks onder de definitie van 1971. De nieuwe definitie legt een aantal per mol vast."
+        },
+        {
+          "answer": "De relatieve atoommassa van elk natuurlijk koolstofmonster.",
+          "message": "De samenstelling van natuurlijke monsters kan variëren door verschillen in isotopenverhouding."
+        },
+        {
+          "answer": "De massa per mol van een chemisch zuiver zout.",
+          "message": "Die hangt af van de massa's van de bestanddelen, met mogelijk variatie door hun isotopensamenstelling."
+        }
+      ]
+    },
+    {
+      "id": "13-029",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een open opstelling weegt aanvankelijk $72{,}18\\ \\mathrm{g}$ en aan het einde $71{,}68\\ \\mathrm{g}$. De blanco verliest $0{,}03\\ \\mathrm{g}$. Wat is het nettoverlies in gram, afgerond op twee decimalen?",
+      "answer": 0.47,
+      "solution": [
+        "Het bruto massaverschil is $72{,}18-71{,}68=0{,}50\\ \\mathrm{g}$. Na aftrek van de blanco blijft $0{,}50-0{,}03=0{,}47\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.53,
+          "message": "De blanco schat massa die ook zonder de onderzochte reactie verloren gaat. Trek die massa af."
+        }
+      ]
+    },
+    {
+      "id": "13-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor een schatting van het nettoverlies neem je twee aflezingen met elk een absolute marge van $0{,}02\\ \\mathrm{g}$ en trek je een blanco met een absolute marge van $0{,}03\\ \\mathrm{g}$ af. Bereken de conservatieve bovengrens voor de absolute afwijking in gram, op twee decimalen.",
+      "answer": 0.07,
+      "solution": [
+        "De mogelijke afwijkingen kunnen allemaal dezelfde kant op bijdragen aan het verschil. Tel de grenzen op: $0{,}02+0{,}02+0{,}03=0{,}07\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.03,
+          "message": "Door het aftrekken van aflezingen verdwijnen de onzekerheden niet. Neem in het ongunstigste geval een bijdrage van elke aflezing en van de blanco mee."
+        }
+      ]
+    },
+    {
+      "id": "13-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een model voorspelt bij drie hoeveelheden beginstof respectievelijk $0{,}20$, $0{,}40$ en $0{,}40\\ \\mathrm{g}$ ontsnappend gas. Elke meting van het gecorrigeerde verlies heeft een marge van $0{,}03\\ \\mathrm{g}$. Welke beoordeling volgt uit de tabel?",
+      "answer": "De drie metingen zijn verenigbaar met het voorspelde verloop.",
+      "solution": [
+        "De meetintervallen omvatten stuk voor stuk de voorspelde waarde. De waarden bij de tweede en derde hoeveelheid verschillen maar $0{,}02\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "choices": [
+        "De drie metingen zijn verenigbaar met het voorspelde verloop.",
+        "Het plateau is uitgesloten omdat het derde getal hoger is dan het tweede.",
+        "De gemeten gasmassa moet evenredig blijven toenemen.",
+        "Het model voorspelt de meetwaarden exact."
+      ],
+      "feedback": [
+        {
+          "answer": "Het plateau is uitgesloten omdat het derde getal hoger is dan het tweede.",
+          "message": "De twee marges overlappen. Het verschil is te klein om hiermee een stijging vast te stellen."
+        },
+        {
+          "answer": "De gemeten gasmassa moet evenredig blijven toenemen.",
+          "message": "Als de andere beginstof opraakt, is een plateau juist mogelijk."
+        },
+        {
+          "answer": "Het model voorspelt de meetwaarden exact.",
+          "message": "Binnen de marges passen de waarden bij de voorspelling. De centrale meetwaarden wijken er iets van af."
+        }
+      ],
+      "context": "| Toegevoegde beginstof (mmol) | Gecorrigeerd verlies (g) |\n|---:|---:|\n| 5 | 0,19 |\n| 10 | 0,38 |\n| 15 | 0,40 |"
+    },
+    {
+      "id": "13-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een controle voor een open gasproef waarin je wilt weten hoeveel massa een azijnoplossing in de gekozen meettijd verliest door verdamping. Geef de systeemgrens, de meetgrootheid en de omstandigheden die gelijk moeten blijven.",
+      "answer": "Weeg een beker met dezelfde azijn, zonder gasvormende reactant, gedurende dezelfde meettijd.",
+      "solution": [
+        "Neem een beker van hetzelfde type met dezelfde portie azijn en laat de gasvormende reactant weg. Weeg de hele beker met inhoud vóór en na dezelfde tijd. Houd de temperatuur en luchtstroming zo gelijk mogelijk. Het massaverschil van deze opstelling schat achtergrondverlies in de gasproef."
+      ],
+      "topics": [
+        "stoichiometry"
+      ]
+    },
+    {
+      "id": "13-033",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een waterstofcarbonaat vormt bij reactie met voldoende zuur één mol koolstofdioxide per mol zout. Bij een proef wordt maximaal $18{,}0\\ \\mathrm{mmol}$ gas gevormd. Neem $M(\\mathrm{CO_2})=44{,}00\\ \\mathrm{g/mol}$. Wat is de theoretische gasmassa in gram op drie decimalen?",
+      "answer": 0.792,
+      "solution": [
+        "$m=(0{,}0180\\ \\mathrm{mol})(44{,}00\\ \\mathrm{g/mol})=0{,}792\\ \\mathrm{g}$."
+      ],
+      "topics": [
+        "stoichiometry"
+      ],
+      "unit": "g",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 792,
+          "message": "Achttien millimol is 0,0180 mol. Reken millimol eerst om zodat de eenheid past bij gram per mol."
+        }
+      ]
+    },
+    {
+      "id": "13-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een bekerglas verliest na blancocorrectie $(0{,}37\\pm0{,}02)\\ \\mathrm{g}$, terwijl het model $(0{,}44\\pm0{,}01)\\ \\mathrm{g}$ koolstofdioxide voorspelt. Formuleer een conclusie en noem een meting die kan toetsen of achterblijvend opgelost gas een deel van het verschil verklaart.",
+      "answer": "De intervallen overlappen niet. Meet of extra uitgassen na extra correctie voor verdamping tot meer verlies leidt.",
+      "solution": [
+        "De bovenkant van het meetinterval is $0{,}39\\ \\mathrm{g}$. De onderkant van de voorspelling is $0{,}43\\ \\mathrm{g}$. De gekozen marges verklaren het verschil dus niet. Vergelijk twee gelijk uitgevoerde proeven met verschillende uitgastijden en gebruik voor elke meettijd een eigen blanco. Een hoger nettoverlies na langer uitgassen ondersteunt de verwachting dat er aanvankelijk nog gas in de oplossing zat."
+      ],
+      "topics": [
+        "stoichiometry"
+      ]
+    }
+  ]
+}

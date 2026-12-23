@@ -3,10 +3,10 @@
   "slug": "oplossingen-zuren-en-basen",
   "title": "Oplossingen, zuren en basen",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende en twintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     13
   ],
@@ -16,6 +16,168 @@
     "ph"
   ],
   "core_question": "Wat gebeurt er op deeltjesniveau als iets oplost, en wat maakt een stof zuur?",
-  "summary": "Molariteit, oplosbaarheid, de zuurbegrippen van Arrhenius en Brønsted, pH en bufferoplossingen.",
-  "lessons": []
+  "summary": "Je beschrijft oplossingen met oplosbaarheid en molariteit, verklaart zuur-basegedrag met protonoverdracht en rekent met pH, neutralisatie en buffers.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een schaal voor zuurgraad",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "oplossen-en-verdunnen",
+      "title": "Oplossen, molariteit en verdunnen",
+      "file": "02-oplossen-en-verdunnen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "protonoverdracht",
+      "title": "Zuren, basen en protonoverdracht",
+      "file": "03-protonoverdracht.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "ph-en-metingen",
+      "title": "pH en meten van zuurgraad",
+      "file": "04-ph-en-metingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "neutralisatie-en-buffers",
+      "title": "Neutralisatie, titratie en buffers",
+      "file": "05-neutralisatie-en-buffers.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis-van-zuurgraad",
+      "title": "Van enzymstudie tot pH-meter",
+      "file": "06-geschiedenis-van-zuurgraad.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum-buffervermogen",
+      "title": "Datapracticum over buffervermogen",
+      "file": "07-datapracticum-buffervermogen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt oplosbaarheid uitleggen en met molariteit, oplossingsvolume en verdunning rekenen.",
+    "Je kunt de modellen van Arrhenius en Brønsted en Lowry gebruiken om protonoverdracht, geconjugeerde paren en zuursterkte te verklaren.",
+    "Je kunt rekenen met pH, pOH en de verhouding van hydroniumactiviteiten, en de geldigheidsgrens van het verdunde rekenmodel aangeven.",
+    "Je kunt met stoichiometrie een concentratie uit titratiegegevens berekenen en eindpunt en equivalentiepunt onderscheiden.",
+    "Je kunt het gedrag van twee buffers vergelijken op basis van hun samenstelling en de hoeveelheid toegevoegd zuur of base.",
+    "Je kunt pH-metingen met onzekerheid interpreteren en de ontwikkeling van zuurgraadmeting van concentratieschaal tot gekalibreerde meter beschrijven."
+  ],
+  "glossary": [
+    {
+      "term": "Oplosmiddel",
+      "definition": "De component waarin de opgeloste stof is verdeeld."
+    },
+    {
+      "term": "Verzadigde oplossing",
+      "definition": "Een oplossing met de evenwichtsconcentratie van een opgeloste stof bij de gegeven omstandigheden."
+    },
+    {
+      "term": "Oplosbaarheid",
+      "definition": "De hoeveelheid van een stof die bij gegeven omstandigheden in een opgegeven hoeveelheid oplosmiddel of oplossing aanwezig kan zijn bij verzadiging."
+    },
+    {
+      "term": "Molariteit",
+      "definition": "Stofhoeveelheidsconcentratie, vaak uitgedrukt in mol per liter oplossing."
+    },
+    {
+      "term": "Verdunning",
+      "definition": "Verlaging van de concentratie door toevoeging van oplosmiddel."
+    },
+    {
+      "term": "Brønsted-zuur",
+      "definition": "Een deeltje dat in een reactie een proton afstaat."
+    },
+    {
+      "term": "Brønsted-base",
+      "definition": "Een deeltje dat in een reactie een proton opneemt."
+    },
+    {
+      "term": "Geconjugeerd zuur-basepaar",
+      "definition": "Twee vormen die precies één proton verschillen."
+    },
+    {
+      "term": "Amfiprotisch",
+      "definition": "In staat om, afhankelijk van de reactiepartner, een proton af te staan of op te nemen."
+    },
+    {
+      "term": "Hydroniumion",
+      "definition": "Het ion $\\mathrm{H_3O^+}$, een eenvoudig model voor een door water omringd proton."
+    },
+    {
+      "term": "Activiteit",
+      "definition": "Dimensieloze grootheid die bij concentratievergelijkingen rekening houdt met de invloed van de omgeving op het chemische gedrag."
+    },
+    {
+      "term": "pH",
+      "definition": "De negatieve logaritme met grondtal tien van de activiteit van waterstofionen in oplossing."
+    },
+    {
+      "term": "Titratie",
+      "definition": "Bepaling van een hoeveelheid of concentratie door reactie met een toegevoegde oplossing van bekende concentratie."
+    },
+    {
+      "term": "Equivalentiepunt",
+      "definition": "Het punt waarbij de hoeveelheden analyserende en geanalyseerde stof volgens de reactievergelijking overeenkomen."
+    },
+    {
+      "term": "Eindpunt",
+      "definition": "Een waargenomen signaal waarmee het equivalentiepunt wordt geschat."
+    },
+    {
+      "term": "Buffer",
+      "definition": "Een mengsel dat een beperkte toevoeging van zuur of base met relatief kleine pH-verandering kan opnemen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Molariteit",
+      "latex": "c=\\frac{n}{V}",
+      "usage": "De hoeveelheid stof per eindvolume van de oplossing."
+    },
+    {
+      "name": "Verdunning",
+      "latex": "c_1V_1=c_2V_2",
+      "usage": "Behoud van de opgeloste hoeveelheid bij toevoeging van oplosmiddel zonder reactie of stofverlies."
+    },
+    {
+      "name": "pH",
+      "latex": "\\mathrm{pH}=-\\log_{10}a(\\mathrm{H^+})",
+      "usage": "De logaritmische definitie op basis van activiteit."
+    },
+    {
+      "name": "pH in het verdunde model",
+      "latex": "\\mathrm{pH}\\approx-\\log_{10}\\!\\left(\\frac{[\\mathrm{H_3O^+}]}{c^\\circ}\\right)",
+      "usage": "Gebruik in dit model een standaardconcentratie van 1 mol/L."
+    },
+    {
+      "name": "Water bij 25 °C",
+      "latex": "\\mathrm{pH}+\\mathrm{pOH}\\approx14{,}00",
+      "usage": "Omrekening tussen pH en pOH in het verdunde model bij deze temperatuur."
+    },
+    {
+      "name": "Bufferverhouding",
+      "latex": "\\mathrm{pH}\\approx\\mathrm{p}K_\\mathrm{a}+\\log_{10}\\!\\frac{[\\mathrm{A^-}]}{[\\mathrm{HA}]}",
+      "usage": "Benadering voor een verdund mengsel waarin beide buffervormen duidelijk aanwezig zijn."
+    }
+  ],
+  "timeline": [
+    "sorensen-enzymstudien-1909",
+    "sorensen-linderstrom-lang-activiteit-1924"
+  ],
+  "people": [
+    "s-p-l-sorensen"
+  ]
 }

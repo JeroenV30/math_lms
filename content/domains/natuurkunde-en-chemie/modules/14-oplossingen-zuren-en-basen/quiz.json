@@ -1,0 +1,430 @@
+{
+  "title": "Hoofdstuktoets – Oplossingen, zuren en basen",
+  "intro": "15 vragen over oplossingen, protonoverdracht, pH en buffervermogen. Bij rekenvragen staat de gevraagde eenheid vermeld.",
+  "questions": [
+    {
+      "id": "14-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Wat is de noemer van de molariteit van een homogeen mengsel van glucose en water?",
+      "answer": "Het totale volume van de oplossing.",
+      "solution": [
+        "Molariteit is hoeveelheid opgeloste stof per volume oplossing."
+      ],
+      "topics": [
+        "solutions"
+      ],
+      "choices": [
+        "Het volume van het water vóór het oplossen.",
+        "De massa van het hele mengsel.",
+        "Het totale volume van de oplossing.",
+        "Het volume dat de glucose in vaste vorm innam."
+      ],
+      "feedback": [
+        {
+          "answer": "Het volume van het water vóór het oplossen.",
+          "message": "Het gebruikte volume wordt na oplossen aan het hele mengsel toegekend."
+        },
+        {
+          "answer": "De massa van het hele mengsel.",
+          "message": "Een concentratie per massaeenheid is een andere grootheid."
+        },
+        {
+          "answer": "Het volume dat de glucose in vaste vorm innam.",
+          "message": "De hoeveelheid glucose vormt de teller en het oplossingsvolume vormt de noemer."
+        }
+      ]
+    },
+    {
+      "id": "14-T02",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een portie oplossing van 0,250 L bevat 0,0375 mol opgeloste glucose. Bereken de molariteit in mol/L.",
+      "answer": 0.15,
+      "solution": [
+        "$0{,}0375\\ \\mathrm{mol}/0{,}250\\ \\mathrm{L}=0{,}150\\ \\mathrm{mol/L}$."
+      ],
+      "topics": [
+        "solutions"
+      ],
+      "unit": "mol/L",
+      "feedback": [
+        {
+          "answer": 0.009375,
+          "message": "Je hebt de hoeveelheid met het volume vermenigvuldigd. Delen geeft de gevraagde hoeveelheid per liter."
+        }
+      ],
+      "tolerance": 0.0005
+    },
+    {
+      "id": "14-T03",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gegevensblad vermeldt 32 g als oplosbaarheid per 100 g water bij een vaste temperatuur. In een monster met 75 g water is 27 g vaste X ingebracht en evenwicht is bereikt. Hoeveel gram X is in oplossing?",
+      "answer": 24,
+      "solution": [
+        "$32\\ \\mathrm{g}\\times (75/100)=24\\ \\mathrm{g}$ is de grens.",
+        "Van de 27 g blijft daardoor 3 g vast."
+      ],
+      "topics": [
+        "solutions"
+      ],
+      "unit": "g",
+      "feedback": [
+        {
+          "answer": 27,
+          "message": "Bij deze watermassa ligt de oplosbaarheidsgrens lager dan de toegevoegde massa."
+        }
+      ]
+    },
+    {
+      "id": "14-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bekijk de reactie $\\mathrm{HCO_3^-}+\\mathrm{HA}\\rightarrow\\mathrm{H_2CO_3}+\\mathrm{A^-}$. Welke rol heeft $\\mathrm{HCO_3^-}$ bij deze protonoverdracht?",
+      "answer": "Base, want het neemt een proton op.",
+      "solution": [
+        "Na opname van één proton verandert waterstofcarbonaat in het geconjugeerde zuur koolzuur."
+      ],
+      "topics": [
+        "acids-bases"
+      ],
+      "choices": [
+        "Base, want het neemt een proton op.",
+        "Zuur, want het vormt een neutraal zuur.",
+        "Base, want het verliest een proton.",
+        "Zuur, want elk negatief ion kan protonen afstaan."
+      ],
+      "feedback": [
+        {
+          "answer": "Zuur, want het vormt een neutraal zuur.",
+          "message": "Het gevormde koolzuur heeft een waterstofatoom meer, dus het begindeeltje nam een proton op."
+        },
+        {
+          "answer": "Base, want het verliest een proton.",
+          "message": "Protonverlies is de rol van een zuur."
+        },
+        {
+          "answer": "Zuur, want elk negatief ion kan protonen afstaan.",
+          "message": "Voor de rol moet je nagaan hoeveel waterstoffen werkelijk overgaan."
+        }
+      ]
+    },
+    {
+      "id": "14-T05",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een verdund waterig monster heeft in het concentratiemodel 0,50 mmol hydronium per liter. Bereken de dimensieloze pH op twee decimalen.",
+      "answer": 3.3,
+      "solution": [
+        "$0{,}50\\ \\mathrm{mmol/L}=5{,}0\\times10^{-4}\\ \\mathrm{mol/L}$.",
+        "$-\\log_{10}(5{,}0\\times10^{-4})\\approx3{,}30$."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "unit": "pH",
+      "feedback": [
+        {
+          "answer": 0.3,
+          "message": "Voor de logaritme moet de concentratie in mol/L worden genormaliseerd met 1 mol/L."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "14-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een portie verdunde pekel van 25,0 mL en 0,200 mol/L wordt zonder zoutverlies verdund tot 80,0 mL. Geef de eindconcentratie in mol/L.",
+      "answer": 0.0625,
+      "solution": [
+        "Gebruik $0{,}200\\ \\mathrm{mol/L}\\times(25{,}0/80{,}0)=0{,}0625\\ \\mathrm{mol/L}$.",
+        "Het eindvolume is ruim driemaal groter, dus de concentratie ligt onder een derde van de beginwaarde."
+      ],
+      "topics": [
+        "solutions"
+      ],
+      "unit": "mol/L",
+      "feedback": [
+        {
+          "answer": 0.64,
+          "message": "De volumetoename verlaagt de concentratie. Draai de verhouding van de volumes om."
+        }
+      ],
+      "tolerance": 0.0001
+    },
+    {
+      "id": "14-T07",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet vier mijlpalen in de geschiedenis van zuurmetingen in chronologische volgorde, de vroegste eerst.",
+      "answer": [
+        "Publicatie van Enzymstudien II.",
+        "Beschrijving van zuren en basen als protondonor en protonacceptor door Brønsted en Lowry.",
+        "Publicatie van Sørensen en Linderstrøm-Lang over de activiteit en concentratie.",
+        "Introductie van Beckmans elektronische pH-meter in de jaren dertig."
+      ],
+      "solution": [
+        "De publicatie van Enzymstudien II dateert uit 1909, protonoverdracht uit 1923 en de publicatie over activiteit uit 1924. Beckmans meter volgt in de jaren dertig."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Publicatie van Enzymstudien II.",
+            "Publicatie van Sørensen en Linderstrøm-Lang over de activiteit en concentratie.",
+            "Beschrijving van zuren en basen als protondonor en protonacceptor door Brønsted en Lowry.",
+            "Introductie van Beckmans elektronische pH-meter in de jaren dertig."
+          ],
+          "message": "De publicatie van Enzymstudien II dateert uit 1909, protonoverdracht uit 1923 en de publicatie over activiteit uit 1924. Beckmans meter volgt in de jaren dertig."
+        }
+      ]
+    },
+    {
+      "id": "14-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee verdunde monsters hebben pH 5,10 en 5,40. Welk verschil tussen hun hydroniumactiviteiten is het meest aannemelijk?",
+      "answer": "Het monster met pH 5,10 heeft ongeveer tweemaal zoveel activiteit.",
+      "solution": [
+        "Het pH-verschil van $0{,}30$ komt overeen met een activiteitsverhouding van $10^{0{,}30}\\approx2$."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "choices": [
+        "Het monster met pH 5,40 heeft ongeveer tweemaal zoveel activiteit.",
+        "Het monster met pH 5,10 heeft 0,30 maal zoveel activiteit.",
+        "Het monster met pH 5,40 heeft ongeveer driemaal zoveel activiteit.",
+        "Het monster met pH 5,10 heeft ongeveer tweemaal zoveel activiteit."
+      ],
+      "feedback": [
+        {
+          "answer": "Het monster met pH 5,40 heeft ongeveer tweemaal zoveel activiteit.",
+          "message": "De richting is omgekeerd. Voor sterkere activiteit is het pH-getal lager."
+        },
+        {
+          "answer": "Het monster met pH 5,10 heeft 0,30 maal zoveel activiteit.",
+          "message": "Trekken geeft een logaritme van een verhouding, geen verhouding."
+        },
+        {
+          "answer": "Het monster met pH 5,40 heeft ongeveer driemaal zoveel activiteit.",
+          "message": "Gebruik de negatieve richting van de schaal en bereken tien tot de macht 0,30."
+        }
+      ]
+    },
+    {
+      "id": "14-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een referentiemeter geeft pH 6,40 voor monster A en 6,50 voor monster B. Elke waarde heeft een begrenzende onzekerheid van 0,06. Welke conclusie past bij deze gegevens?",
+      "answer": "De waarden overlappen binnen hun grenzen en bepalen de volgorde onvoldoende.",
+      "solution": [
+        "De opgegeven pH-gebieden zijn 6,34–6,46 en 6,44–6,56. Het overlappende deel voorkomt een vaste rangorde op basis van alleen deze grenzen."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "choices": [
+        "De activiteit in A is zeker groter omdat het verschil boven 0,06 ligt.",
+        "De waarden overlappen binnen hun grenzen en bepalen de volgorde onvoldoende.",
+        "A en B hebben dezelfde activiteit omdat de meetintervallen overlappen.",
+        "De volgorde volgt rechtstreeks uit de uitlezing met twee cijfers na de komma."
+      ],
+      "feedback": [
+        {
+          "answer": "De activiteit in A is zeker groter omdat het verschil boven 0,06 ligt.",
+          "message": "Bij de onzekerheidsgrenzen kunnen beide aflezingen in tegengestelde richting verschuiven."
+        },
+        {
+          "answer": "A en B hebben dezelfde activiteit omdat de meetintervallen overlappen.",
+          "message": "De intervallen laten eenzelfde pH toe en laten ook verschillende pH-waarden toe."
+        },
+        {
+          "answer": "De volgorde volgt rechtstreeks uit de uitlezing met twee cijfers na de komma.",
+          "message": "Resolutie en onzekerheid zijn aparte kenmerken van deze meting."
+        }
+      ]
+    },
+    {
+      "id": "14-T10",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor 40,00 mL van een eenwaardig zwak zuur is bij een 1 op 1 titratie in meetgegevens equivalentie gevonden met 25,00 mL titrant van 0,0640 mol/L. Bereken de analytische zuurconcentratie in mol/L.",
+      "answer": 0.04,
+      "solution": [
+        "$0{,}02500\\ \\mathrm{L}\\times0{,}0640\\ \\mathrm{mol/L}=0{,}00160\\ \\mathrm{mol}$ titrant en dus zuur.",
+        "$0{,}00160\\ \\mathrm{mol}/0{,}04000\\ \\mathrm{L}=0{,}0400\\ \\mathrm{mol/L}$."
+      ],
+      "topics": [
+        "acids-bases"
+      ],
+      "unit": "mol/L",
+      "feedback": [
+        {
+          "answer": 0.064,
+          "message": "De hoeveelheden in mol zijn gelijk. Om concentraties te krijgen deel je door de afzonderlijke volumes."
+        }
+      ],
+      "tolerance": 0.0001
+    },
+    {
+      "id": "14-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee even grote monsters hebben een gelijke analytische concentratie aan eenwaardig zuur. Bij X draagt vrijwel al het zuur een proton over, bij Y slechts een deel. Waarom kunnen de pH-waarden verschillen terwijl voor formele volledige omzetting evenveel mmol hydroxide nodig is?",
+      "answer": "De pH volgt activiteit, de omzetting de zuurvoorraad.",
+      "solution": [
+        "De zuursterkte beïnvloedt de begin-pH. Voor omzetting telt elk beschikbaar proton eenmaal mee bij gelijke stoichiometrie."
+      ],
+      "topics": [
+        "acids-bases"
+      ],
+      "choices": [
+        "Het zwakke zuur bevat meer gedeeltes oplossing per mol.",
+        "Alleen hydronium kan tijdens titratie met hydroxide reageren.",
+        "De pH volgt activiteit, de omzetting de zuurvoorraad.",
+        "Een equivalentiepunt ligt per definitie bij dezelfde pH als bij aanvang."
+      ],
+      "feedback": [
+        {
+          "answer": "Het zwakke zuur bevat meer gedeeltes oplossing per mol.",
+          "message": "De porties bevatten evenveel mol totaal zuur per liter."
+        },
+        {
+          "answer": "Alleen hydronium kan tijdens titratie met hydroxide reageren.",
+          "message": "Zwak zuur kan in netto-opzicht zijn proton aan hydroxide overdragen."
+        },
+        {
+          "answer": "Een equivalentiepunt ligt per definitie bij dezelfde pH als bij aanvang.",
+          "message": "Door toevoeging van base verandert de verhouding van zuur en base en daarmee de pH."
+        }
+      ]
+    },
+    {
+      "id": "14-T12",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden een rekenroute voor een modelmengsel van een sterk eenwaardig zuur en een sterke hydroxidebase. De beginconcentraties en volumes zijn bekend. Begin bij de omzetting van de gegevens en eindig bij de pH.",
+      "answer": [
+        "Bereken uit de beginvolumes en concentraties de hoeveelheden in mol.",
+        "Vergelijk de hoeveelheden en bepaal het resterende hydronium of hydroxide.",
+        "Deel het berekende overschot door het totale oplossingsvolume.",
+        "Reken de berekende ionconcentratie om naar pH."
+      ],
+      "solution": [
+        "Eerst voer je de stoichiometrische vergelijking uit. Daaruit volgt het overschot dat je via het eindvolume naar concentratie en pH omzet."
+      ],
+      "topics": [
+        "acids-bases"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken uit de beginvolumes en concentraties de hoeveelheden in mol.",
+            "Deel het berekende overschot door het totale oplossingsvolume.",
+            "Vergelijk de hoeveelheden en bepaal het resterende hydronium of hydroxide.",
+            "Reken de berekende ionconcentratie om naar pH."
+          ],
+          "message": "Eerst voer je de stoichiometrische vergelijking uit. Daaruit volgt het overschot dat je via het eindvolume naar concentratie en pH omzet."
+        }
+      ]
+    },
+    {
+      "id": "14-T13",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In een verdund waterig mengmodel bij 25 °C reageert 0,90 mmol sterk eenwaardig zuur met 1,20 mmol hydroxide. Het eindvolume is 150 mL en de tegenionen beïnvloeden de pH nauwelijks. Bereken de dimensieloze pH op twee decimalen.",
+      "answer": 11.3,
+      "solution": [
+        "$1{,}20-0{,}90=0{,}30\\ \\mathrm{mmol}$ hydroxide blijft over.",
+        "$0{,}30\\ \\mathrm{mmol}/0{,}150\\ \\mathrm{L}=2{,}0\\ \\mathrm{mmol/L}=2{,}0\\times10^{-3}\\ \\mathrm{mol/L}$.",
+        "$\\mathrm{pH}\\approx14{,}00-2{,}70=11{,}30$."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "unit": "pH",
+      "feedback": [
+        {
+          "answer": 2.7,
+          "message": "Dit is de berekende pOH van het hydroxideoverschot. Zet die nog om naar pH."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "14-T14",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een modelbuffer met $\\mathrm{p}K_\\mathrm{a}=4{,}90$ bevat 2,00 mmol HA en 1,00 mmol $\\mathrm{A^-}$. Een toevoeging zet 0,50 mmol HA om in evenveel $\\mathrm{A^-}$. Geef de dimensieloze pH op twee decimalen.",
+      "answer": 4.9,
+      "solution": [
+        "$n(\\mathrm{HA})=1{,}50\\ \\mathrm{mmol}$ en $n(\\mathrm{A^-})=1{,}50\\ \\mathrm{mmol}$.",
+        "$\\log_{10}(1{,}50/1{,}50)=0$, zodat $\\mathrm{pH}\\approx4{,}90$."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "unit": "pH",
+      "feedback": [
+        {
+          "answer": 4.6,
+          "message": "Dit is de schatting voor de beginverhouding 1 op 2. Na omzetting zijn de hoeveelheden gelijk."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "14-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Van twee even grote porties van hetzelfde bufferpaar is de beginverhouding zuurvorm tot basevorm gelijk. In X zijn beide beginhoeveelheden driemaal zo groot als in Y. Wat verwacht je bij dezelfde kleine toevoeging van zuur en dezelfde temperatuur?",
+      "answer": "De pH van X daalt minder. Een kleiner aandeel basevorm reageert.",
+      "solution": [
+        "Dezelfde dosis zet relatief minder van het grotere reservoir om. Daardoor verschuift de verhouding in X minder en blijft de pH dichter bij de beginwaarde."
+      ],
+      "topics": [
+        "ph"
+      ],
+      "choices": [
+        "De pH van X daalt minder. Een kleiner aandeel basevorm reageert.",
+        "De pH van X daalt meer doordat er meer basevorm aanwezig is om te reageren.",
+        "De pH-daling is gelijk doordat de beginverhoudingen gelijk zijn.",
+        "De pH van Y stijgt doordat de zuurvorm toeneemt."
+      ],
+      "feedback": [
+        {
+          "answer": "De pH van X daalt meer doordat er meer basevorm aanwezig is om te reageren.",
+          "message": "Het aantal toegevoegde protonen is gelijk. In X betreft dit een kleinere fractie van de voorraad."
+        },
+        {
+          "answer": "De pH-daling is gelijk doordat de beginverhoudingen gelijk zijn.",
+          "message": "Door de verschillende voorraden ontstaan verschillende eindverhoudingen."
+        },
+        {
+          "answer": "De pH van Y stijgt doordat de zuurvorm toeneemt.",
+          "message": "Extra zuur zet basevorm om en verschuift de pH omlaag."
+        }
+      ]
+    }
+  ]
+}

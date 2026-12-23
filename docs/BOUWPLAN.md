@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 124 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 122 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 46 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 44 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **124** |
+| | **Totaal** | **122** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 13–14, het begin van *Chemische reacties*.
+De volgende batch is Natuurkunde & chemie 15–16, het vervolg van *Chemische reacties*.
+
+## Afgerond · Rekenen aan reacties en oplossingen
+
+Natuurkunde & chemie 13–14 tellen samen 16 lessen, 68 oefeningen, 30 toetsvragen en drie diagrammen.
+
+- 13 · [De mol en stoichiometrie](../content/domains/natuurkunde-en-chemie/modules/13-het-mol-en-stoichiometrie/module.json). Je rekent van massa naar aantallen deeltjes en balanceert reactievergelijkingen. Met een gesimuleerde weegreeks onderzoek je waarom de gasopbrengst bij een reactie met azijn een maximum bereikt.
+- 14 · [Oplossingen, zuren en basen](../content/domains/natuurkunde-en-chemie/modules/14-oplossingen-zuren-en-basen/module.json). Je berekent concentraties, vergelijkt twee pH-waarden op een interactieve schaal en gebruikt meetreeksen om het buffervermogen van twee oplossingen te vergelijken.
 
 ## Afgerond · Het periodiek systeem en chemische bindingen
 

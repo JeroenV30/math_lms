@@ -18,6 +18,7 @@ import { rateComparison } from './visualisations/rate-comparison';
 import { positionControl } from './visualisations/position-control';
 import { cartCollision } from './visualisations/cart-collision';
 import { ionisation } from './visualisations/ionisation';
+import { phComparison } from './visualisations/ph-comparison';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -56,6 +57,7 @@ Alpine.data('rateComparison', rateComparison);
 Alpine.data('positionControl', positionControl);
 Alpine.data('cartCollision', cartCollision);
 Alpine.data('ionisation', ionisation);
+Alpine.data('phComparison', phComparison);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
