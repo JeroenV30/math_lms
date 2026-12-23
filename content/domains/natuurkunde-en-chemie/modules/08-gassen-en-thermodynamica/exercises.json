@@ -1,0 +1,903 @@
+{
+  "exercises": [
+    {
+      "id": "08-001",
+      "difficulty": 1,
+      "question": "Een sensor meldt 42 kPa overdruk. De atmosferische druk is 97 kPa. Geef de absolute gasdruk in kPa.",
+      "feedback": [
+        {
+          "answer": 42,
+          "message": "42 kPa is de extra druk boven de buitenluchtdruk."
+        }
+      ],
+      "type": "numeric",
+      "answer": 139,
+      "unit": "kPa",
+      "solution": [
+        "Tel buitenluchtdruk en overdruk op. Dat geeft $97+42=139$ kPa."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Waar ligt het nulpunt van de sensor?"
+      ]
+    },
+    {
+      "id": "08-002",
+      "difficulty": 2,
+      "question": "Er zitten evenveel gasdeeltjes in twee even grote starre vaten. De ene absolute druksensor toont een hogere druk. Welke verklaring past bij het idealegasmodel?",
+      "type": "choice",
+      "answer": "Het gas met de hogere druk is warmer.",
+      "choices": [
+        "In het vat met de hogere druk zijn de gasdeeltjes zwaarder.",
+        "Het gas met de lagere druk heeft de hoogste temperatuur.",
+        "Het gas met de hogere druk is warmer.",
+        "Het gas met de hogere druk heeft minder deeltjes per liter."
+      ],
+      "feedback": [
+        {
+          "answer": "In het vat met de hogere druk zijn de gasdeeltjes zwaarder.",
+          "message": "De gaswet bevat bij gegeven deeltjesaantal geen molecuulmassa."
+        },
+        {
+          "answer": "Het gas met de lagere druk heeft de hoogste temperatuur.",
+          "message": "Bij gelijk volume geeft een hogere temperatuur juist een hogere druk."
+        },
+        {
+          "answer": "Het gas met de hogere druk heeft minder deeltjes per liter.",
+          "message": "Het volume en het deeltjesaantal zijn in beide vaten gelijk."
+        }
+      ],
+      "solution": [
+        "Bij dezelfde hoeveelheid stof en hetzelfde volume is de absolute druk recht evenredig met de temperatuur in kelvin."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Stel vast welke grootheden in de vergelijking vastliggen."
+      ]
+    },
+    {
+      "id": "08-003",
+      "difficulty": 1,
+      "question": "Lucht in een afgesloten spuit heeft bij constant gehouden temperatuur aanvankelijk een absolute druk van 105 kPa en een volume van 18,0 mL. Het volume wordt 14,0 mL. Bereken de einddruk in kPa.",
+      "feedback": [
+        {
+          "answer": 82,
+          "message": "Het volume neemt af. De einddruk moet daarom hoger uitvallen dan 105 kPa."
+        }
+      ],
+      "type": "numeric",
+      "answer": 135,
+      "unit": "kPa",
+      "solution": [
+        "Het product van absolute druk en volume blijft gelijk. Dus $p_2=(105\\ \\text{kPa})(18{,}0/14{,}0)=135\\ \\text{kPa}$."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Gebruik de verhouding van de volumes."
+      ]
+    },
+    {
+      "id": "08-004",
+      "difficulty": 2,
+      "question": "Een ideaal gas met vaste hoeveelheid stof gaat in een stijf vat van 10 °C naar 20 °C. Waarom verdubbelt de absolute druk niet?",
+      "type": "choice",
+      "answer": "De drukverhouding volgt uit de temperaturen in kelvin.",
+      "choices": [
+        "De drukverhouding volgt uit de temperaturen in kelvin.",
+        "Alleen bij een drukmeter voor overdruk zou de druk verdubbelen.",
+        "Bij een stijf vat kan de druk niet toenemen.",
+        "Bij vaste hoeveelheid stof moet de druk gelijk blijven."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen bij een drukmeter voor overdruk zou de druk verdubbelen.",
+          "message": "Overdruk is een verschil ten opzichte van een referentie, geen algemene schaal voor temperatuurverhoudingen."
+        },
+        {
+          "answer": "Bij een stijf vat kan de druk niet toenemen.",
+          "message": "Een stijf vat houdt het volume vast. De druk kan wel veranderen."
+        },
+        {
+          "answer": "Bij vaste hoeveelheid stof moet de druk gelijk blijven.",
+          "message": "De druk hangt ook af van volume en absolute temperatuur."
+        }
+      ],
+      "solution": [
+        "Bij dit vaste volume is de druk evenredig met kelvin. De verhouding is ongeveer $293/283=1{,}035$."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Vergelijk absolute temperaturen in plaats van de aflezingen in graden Celsius."
+      ]
+    },
+    {
+      "id": "08-005",
+      "difficulty": 2,
+      "question": "Droog gas vult een vat van 3,60 L bij 95,0 kPa absolute druk en 285 K. Bereken de hoeveelheid stof in mol. Gebruik $R=8{,}314\\ \\text{J/(mol·K)}$ en rond af op drie significante cijfers.",
+      "feedback": [
+        {
+          "answer": 144,
+          "message": "Controleer de omzetting van liter naar kubieke meter en druk naar pascal."
+        }
+      ],
+      "type": "decimal",
+      "answer": 0.144,
+      "unit": "mol",
+      "tolerance": 0.0005,
+      "solution": [
+        "Reken 3,60 L om naar 0,00360 m³ en 95,0 kPa naar 95 000 Pa. Het product is 342 J. Delen door $(8{,}314\\ \\text{J/(mol·K)})(285\\ \\text{K})$ geeft 0,144 mol."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Bereken eerst $pV$ in joule."
+      ]
+    },
+    {
+      "id": "08-006",
+      "difficulty": 2,
+      "question": "Een beweegbare zuiger houdt de absolute druk van een opgesloten ideaal gas constant. Bij 275 K is het volume 660 mL. Bereken het volume in mL bij 325 K.",
+      "feedback": [
+        {
+          "answer": 558,
+          "message": "Het gas wordt warmer en zet bij gelijke druk uit. Vermenigvuldig met de eindtemperatuur gedeeld door de begintemperatuur."
+        }
+      ],
+      "type": "numeric",
+      "answer": 780,
+      "unit": "mL",
+      "solution": [
+        "Bij vaste druk en hoeveelheid gas is $V/T$ constant. Het eindvolume is $(660\\ \\text{mL})(325/275)=780\\ \\text{mL}$."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Welk volume hoort bij één kelvin in de begintoestand?"
+      ]
+    },
+    {
+      "id": "08-007",
+      "difficulty": 3,
+      "question": "Een onderzoeker vindt voor een gas $pV/(nRT)=0{,}980$ met een geschatte onzekerheid van 0,030. Welke uitspraak wordt door dit resultaat gedragen?",
+      "type": "choice",
+      "answer": "Met deze meetonzekerheid kun je de ideale waarde niet uitsluiten.",
+      "choices": [
+        "Het gas is aantoonbaar ideaal, want de afwijking bedraagt slechts twee procent.",
+        "De idealegaswet faalt aantoonbaar voor dit gas bij de gemeten druk.",
+        "Het verschil bewijst dat de drukmeter boven zijn bereik zit.",
+        "Met deze meetonzekerheid kun je de ideale waarde niet uitsluiten."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gas is aantoonbaar ideaal, want de afwijking bedraagt slechts twee procent.",
+          "message": "Overeenkomst binnen onzekerheid begrenst de uitspraak tot verenigbaarheid met het model."
+        },
+        {
+          "answer": "De idealegaswet faalt aantoonbaar voor dit gas bij de gemeten druk.",
+          "message": "De ideale voorspelling valt binnen de onzekerheidsmarge."
+        },
+        {
+          "answer": "Het verschil bewijst dat de drukmeter boven zijn bereik zit.",
+          "message": "Met één waarde kun je geen oorzaak voor de kleine afwijking vaststellen."
+        }
+      ],
+      "solution": [
+        "Het interval van 0,950 tot 1,010 bevat de ideale voorspelling 1,000. De meting is daarmee verenigbaar."
+      ],
+      "topics": [
+        "gas-laws"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Bereken de boven- en ondergrens van het opgegeven interval."
+      ]
+    },
+    {
+      "id": "08-008",
+      "difficulty": 2,
+      "question": "Een molecuul raakt een vlakke, vaste wand schuin. Welke verandering draagt bij aan de druk volgens een botsingsmodel zonder wrijving?",
+      "type": "choice",
+      "answer": "De impulscomponent loodrecht op de wand wisselt van richting.",
+      "choices": [
+        "De snelheidscomponent evenwijdig aan het oppervlak keert om.",
+        "De impulscomponent loodrecht op de wand wisselt van richting.",
+        "De volledige kinetische energie gaat naar de wand.",
+        "Alle snelheidscomponenten worden tweemaal zo groot."
+      ],
+      "feedback": [
+        {
+          "answer": "De snelheidscomponent evenwijdig aan het oppervlak keert om.",
+          "message": "De impuls voor druk komt uit de beweging loodrecht op het oppervlak."
+        },
+        {
+          "answer": "De volledige kinetische energie gaat naar de wand.",
+          "message": "In het elastische model blijft de kinetische energie van het molecuul behouden."
+        },
+        {
+          "answer": "Alle snelheidscomponenten worden tweemaal zo groot.",
+          "message": "De verandering van loodrechte impuls heeft grootte tweemaal de oorspronkelijke component, doordat haar teken wisselt."
+        }
+      ],
+      "solution": [
+        "De verandering van de normale impuls geeft het oppervlak een tegengestelde impuls. De tangentiële component blijft in dit model gelijk."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Volg de beweging loodrecht op de wand."
+      ]
+    },
+    {
+      "id": "08-009",
+      "difficulty": 2,
+      "question": "Een fictief deeltje met massa 0,40 kg beweegt loodrecht op een wand met 3,0 m/s en stuitert volkomen elastisch terug. Bereken de grootte van de impulsverandering in kg·m/s.",
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "De waarde 1,2 kg·m/s is de grootte van de impuls in één richting. Neem het verschil tussen de eind- en beginimpuls."
+        }
+      ],
+      "type": "decimal",
+      "answer": 2.4,
+      "unit": "kg·m/s",
+      "tolerance": 0.05,
+      "solution": [
+        "De impuls gaat van $+1{,}2\\ \\text{kg·m/s}$ naar $-1{,}2\\ \\text{kg·m/s}$. De verandering heeft grootte 2,4 kg·m/s."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Schrijf voor beide richtingen het teken van de impuls op."
+      ]
+    },
+    {
+      "id": "08-010",
+      "difficulty": 3,
+      "question": "Rangschik de stappen van een schatting in het model van één deeltje. Begin bij de impuls van één botsing en eindig met de tijdgemiddelde druk op één wand.",
+      "type": "order",
+      "answer": [
+        "Bereken de impulsoverdracht per botsing.",
+        "Bepaal de tijd tussen twee treffers op diezelfde wand.",
+        "Bereken de gemiddelde kracht uit impuls en tijd.",
+        "Deel de kracht door de oppervlakte van de wand."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken de impulsoverdracht per botsing.",
+            "Bereken de gemiddelde kracht uit impuls en tijd.",
+            "Bepaal de tijd tussen twee treffers op diezelfde wand.",
+            "Deel de kracht door de oppervlakte van de wand."
+          ],
+          "message": "De berekening van gemiddelde kracht heeft de tijd tussen twee botsingen nodig."
+        }
+      ],
+      "solution": [
+        "Bepaal eerst wat één botsing overdraagt. Met de terugkeertijd kun je de gemiddelde kracht bepalen en daarna deze kracht per wandoppervlakte uitdrukken."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Welke grootheid moet je kennen vóór je de kracht berekent?"
+      ]
+    },
+    {
+      "id": "08-011",
+      "difficulty": 2,
+      "question": "De gemiddelde snelheid als vector van alle deeltjes in een gas is nul. Wat kun je daaruit afleiden?",
+      "type": "choice",
+      "answer": "Het gas heeft als geheel geen gemiddelde beweging.",
+      "choices": [
+        "Alle gasdeeltjes staan op dat moment stil.",
+        "De druk tegen elke wand is nul.",
+        "De gemiddelde kinetische energie is eveneens nul.",
+        "Het gas heeft als geheel geen gemiddelde beweging."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle gasdeeltjes staan op dat moment stil.",
+          "message": "Een gemiddelde vector kan nul zijn als niet-nulle vectoren elkaar opheffen."
+        },
+        {
+          "answer": "De druk tegen elke wand is nul.",
+          "message": "Botsingen leveren druk, ook als het gas in zijn geheel stilstaat."
+        },
+        {
+          "answer": "De gemiddelde kinetische energie is eveneens nul.",
+          "message": "Bij de energieberekening middel je snelheidskwadraten met positieve bijdragen."
+        }
+      ],
+      "solution": [
+        "Willekeurige richtingen kunnen elkaar opheffen in het vectorgemiddelde. Het gemiddelde van het kwadraat van de snelheid kan ondertussen aanzienlijk zijn."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Een positief getal en zijn tegengestelde hebben samen gemiddelde nul."
+      ]
+    },
+    {
+      "id": "08-012",
+      "difficulty": 2,
+      "question": "Een ideaal eenatomig gas bevat 0,200 mol en warmt op van 280 K naar 310 K. Bereken de toename van de interne energie in joule. Gebruik $R=8{,}314\\ \\text{J/(mol·K)}$ en rond af op één decimaal.",
+      "feedback": [
+        {
+          "answer": 49.9,
+          "message": "49,9 J komt uit $nR\\Delta T$. Voor een eenatomig ideaal gas hoort de factor $3/2$ erbij."
+        }
+      ],
+      "type": "decimal",
+      "answer": 74.8,
+      "unit": "J",
+      "tolerance": 0.05,
+      "solution": [
+        "Gebruik $\\Delta U=(3/2)nR\\Delta T$. Invullen geeft $(3/2)(0{,}200\\ \\text{mol})(8{,}314\\ \\text{J/(mol·K)})(30\\ \\text{K})=74{,}8\\ \\text{J}$."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Bereken het temperatuurverschil en gebruik de eenatomige warmtecapaciteit."
+      ]
+    },
+    {
+      "id": "08-013",
+      "difficulty": 3,
+      "question": "De deeltjes van modelgas A zijn viermaal zo zwaar als die van modelgas B. Beide gassen hebben dezelfde temperatuur. In B is de kwadratisch gemiddelde snelheid 760 m/s. Bereken de kwadratisch gemiddelde snelheid in A in m/s.",
+      "feedback": [
+        {
+          "answer": 190,
+          "message": "Gelijke energie vraagt een vergelijking van snelheidskwadraten. Neem daarom de wortel van de massaverhouding."
+        }
+      ],
+      "type": "numeric",
+      "answer": 380,
+      "unit": "m/s",
+      "solution": [
+        "Gelijke temperatuur geeft gelijk $m v_{\\text{rms}}^2$. De massa in A is viermaal groter, dus de snelheid is tweemaal zo klein, 380 m/s."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Het product van massa en snelheidskwadraat is in beide gassen gelijk."
+      ]
+    },
+    {
+      "id": "08-014",
+      "difficulty": 3,
+      "question": "Je verwarmt een ideaal eenatomig gas met 0,400 mol bij vast volume. De interne energie neemt toe met 199,5 J. Bereken de temperatuurstijging in kelvin. Gebruik $R=8{,}314\\ \\text{J/(mol·K)}$ en rond af op hele kelvin.",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Gebruik de warmtecapaciteit van het hele gas, inclusief de factor $3/2$."
+        }
+      ],
+      "type": "numeric",
+      "answer": 40,
+      "unit": "K",
+      "solution": [
+        "De interne energie stijgt per kelvin met $(3/2)(0{,}400\\ \\text{mol})(8{,}314\\ \\text{J/(mol·K)})=4{,}9884\\ \\text{J/K}$. De stijging is 199,5 J gedeeld door deze waarde, afgerond 40 K."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Bepaal hoeveel joule interne energie erbij komt voor één kelvin."
+      ]
+    },
+    {
+      "id": "08-015",
+      "difficulty": 2,
+      "question": "Bij uitzetting neemt een gas 215 J warmte op en verricht het 90 J arbeid op zijn omgeving. Bereken de verandering van zijn interne energie in joule.",
+      "feedback": [
+        {
+          "answer": 305,
+          "message": "De arbeid gaat naar de omgeving. Trek deze 90 J daarom af van de warmtetoevoer."
+        }
+      ],
+      "type": "numeric",
+      "answer": 125,
+      "unit": "J",
+      "solution": [
+        "Van de 215 J warmte naar binnen gaat 90 J als arbeid naar buiten. De interne energie neemt toe met 125 J."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-016",
+      "difficulty": 2,
+      "question": "Een ideaal gas zet langzaam en isotherm uit tegen een zuiger. Er vindt uitsluitend drukarbeid plaats. Wat volgt uit de energiebalans?",
+      "type": "choice",
+      "answer": "Het gas neemt warmte op terwijl het arbeid levert.",
+      "choices": [
+        "Het gas neemt warmte op terwijl het arbeid levert.",
+        "Het gas geeft warmte af terwijl het arbeid levert.",
+        "Omdat de temperatuur gelijk blijft, wordt er geen energie overgedragen.",
+        "De interne energie daalt door de arbeid terwijl de temperatuur gelijk blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gas geeft warmte af terwijl het arbeid levert.",
+          "message": "Bij warmteafgifte én geleverde arbeid zou de interne energie afnemen."
+        },
+        {
+          "answer": "Omdat de temperatuur gelijk blijft, wordt er geen energie overgedragen.",
+          "message": "Een verandering van volume bij gegeven druk kan arbeid leveren, ook bij gelijke temperatuur."
+        },
+        {
+          "answer": "De interne energie daalt door de arbeid terwijl de temperatuur gelijk blijft.",
+          "message": "De interne energie van een ideaal gas met vaste samenstelling en hoeveelheid hangt alleen af van de temperatuur."
+        }
+      ],
+      "solution": [
+        "Tijdens isotherme uitzetting is de verandering van interne energie nul. De opgenomen warmte is gelijk aan de arbeid die het gas verricht."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-017",
+      "difficulty": 2,
+      "question": "Een gas wordt bij constante absolute druk van 175 kPa langzaam van 1,30 L naar 0,90 L samengedrukt. Bereken de arbeid door het gas in joule. Gebruik een negatief getal voor arbeid op het gas.",
+      "feedback": [
+        {
+          "answer": 70,
+          "message": "Bij een kleiner wordend volume verricht de omgeving positieve arbeid op het gas. Met het gevraagde teken is de arbeid door het gas negatief."
+        }
+      ],
+      "type": "numeric",
+      "answer": -70,
+      "unit": "J",
+      "solution": [
+        "Neem eindvolume min beginvolume. Dan is $W=(175\\ \\text{kPa})(-0{,}40\\ \\text{L})=-70\\ \\text{J}$."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-018",
+      "difficulty": 3,
+      "question": "Tijdens een adiabatische uitzetting verricht een ideaal gas 85 J arbeid op zijn omgeving. Bereken de verandering van de interne energie in joule.",
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "Adiabatisch betekent dat er geen warmte door de grens gaat. Er kan wel energie via arbeid uit het gas verdwijnen."
+        }
+      ],
+      "type": "numeric",
+      "answer": -85,
+      "unit": "J",
+      "solution": [
+        "Adiabatisch geeft $Q=0$. De 85 J die de omgeving als arbeid ontvangt gaat van de interne energie af: $\\Delta U=-85\\ \\text{J}$."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-019",
+      "difficulty": 3,
+      "question": "In een stijf geïsoleerd vat met ideaal gas wordt een tussenwand weggehaald. Het gas vult voortaan ook het voorheen lege vak. Er is geen arbeid aan de buitenwereld. Wat volgt?",
+      "type": "choice",
+      "answer": "De uiteindelijke temperatuur van het gas blijft gelijk.",
+      "choices": [
+        "De interne energie daalt omdat elke uitzetting arbeid vereist.",
+        "De interne energie stijgt vanwege de grotere beschikbare ruimte.",
+        "De uiteindelijke temperatuur van het gas blijft gelijk.",
+        "De temperatuur en het volume nemen recht evenredig toe."
+      ],
+      "feedback": [
+        {
+          "answer": "De interne energie daalt omdat elke uitzetting arbeid vereist.",
+          "message": "Hier is de grens van het complete vat stijf en is het andere vak leeg."
+        },
+        {
+          "answer": "De interne energie stijgt vanwege de grotere beschikbare ruimte.",
+          "message": "Zonder warmte of arbeid over de grens kan de interne energie niet stijgen."
+        },
+        {
+          "answer": "De temperatuur en het volume nemen recht evenredig toe.",
+          "message": "Zo'n relatie volgt voor een ideaal gas bij een vaste absolute druk. De druk daalt tijdens deze uitzetting."
+        }
+      ],
+      "solution": [
+        "Er gaat geen energie over de systeemgrens. Het ideale gas heeft dezelfde interne energie en dus dezelfde uiteindelijke temperatuur."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-020",
+      "difficulty": 3,
+      "question": "Zet een energieberekening voor een gas in een zuiger in werkvolgorde. Begin met de systeemkeuze en eindig met een fysische controle.",
+      "type": "order",
+      "answer": [
+        "Kies het gas als systeem en teken zijn grens.",
+        "Bepaal richting en teken van warmte en arbeid.",
+        "Bereken de verandering van de interne energie.",
+        "Controleer of de voorspelde temperatuurrichting plausibel is."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies het gas als systeem en teken zijn grens.",
+            "Bereken de verandering van de interne energie.",
+            "Bepaal richting en teken van warmte en arbeid.",
+            "Controleer of de voorspelde temperatuurrichting plausibel is."
+          ],
+          "message": "Voor het invullen van de balans heb je eerst de tekens van beide overdrachten nodig."
+        }
+      ],
+      "solution": [
+        "De systeemgrens bepaalt welke overdrachten je boekt. Geef ze een teken, reken de verandering uit en leg daarna het resultaat langs de verwachte temperatuurrichting."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-021",
+      "difficulty": 4,
+      "question": "Een gas zet langs route A langzaam 0,75 L uit bij constante druk van 220 kPa. Langs route B zet het evenveel uit bij 140 kPa. Verticale stappen in het druk-volumediagram zorgen voor dezelfde volledige begin- en eindtoestand. Bereken in joule hoeveel meer warmte bij A binnenkomt.",
+      "feedback": [
+        {
+          "answer": 165,
+          "message": "165 J is de arbeid langs A alleen. Voor het warmteverschil vergelijk je de arbeid langs beide routes."
+        }
+      ],
+      "type": "numeric",
+      "answer": 60,
+      "unit": "J",
+      "solution": [
+        "De verticale stappen verrichten geen drukarbeid. De interne-energieverandering is voor beide routes gelijk. Het warmteverschil is daarmee het verschil in arbeid: $(220-140)\\ \\text{kPa}\\times0{,}75\\ \\text{L}=60\\ \\text{J}$."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "challenge"
+    },
+    {
+      "id": "08-022",
+      "difficulty": 2,
+      "question": "Een reservoir op 360 K neemt 180 J warmte op. Bereken zijn entropieverandering in J/K.",
+      "feedback": [
+        {
+          "answer": -0.5,
+          "message": "Warmte komt het reservoir binnen en de temperatuur is positief. De entropieverandering van het reservoir is positief."
+        }
+      ],
+      "type": "decimal",
+      "answer": 0.5,
+      "unit": "J/K",
+      "tolerance": 0.005,
+      "solution": [
+        "Het reservoir blijft op 360 K. Zijn entropie neemt toe met $(180\\ \\text{J})/(360\\ \\text{K})=0{,}50\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "entropy"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-023",
+      "difficulty": 3,
+      "question": "Een warm reservoir draagt een bepaalde hoeveelheid warmte over aan een kouder reservoir. Welke uitspraak over de entropie van de twee reservoirs samen klopt?",
+      "type": "choice",
+      "answer": "De toename aan de koude kant is groter dan de afname aan de warme kant.",
+      "choices": [
+        "De som is nul omdat beide reservoirs evenveel energie uitwisselen.",
+        "De toename aan de koude kant is groter dan de afname aan de warme kant.",
+        "De warme kant verliest meer entropie dan de koude kant wint.",
+        "Beide reservoirs krijgen er evenveel entropie bij."
+      ],
+      "feedback": [
+        {
+          "answer": "De som is nul omdat beide reservoirs evenveel energie uitwisselen.",
+          "message": "Entropieverandering omvat ook de temperatuur waarbij de energie wordt overgedragen."
+        },
+        {
+          "answer": "De warme kant verliest meer entropie dan de koude kant wint.",
+          "message": "De absolute verandering wordt groter bij een kleinere temperatuur."
+        },
+        {
+          "answer": "Beide reservoirs krijgen er evenveel entropie bij.",
+          "message": "Het warme reservoir staat warmte af en zijn entropie daalt."
+        }
+      ],
+      "solution": [
+        "Bij dezelfde hoeveelheid warmte leidt delen door de kleinere temperatuur tot een grotere entropieverandering in absolute waarde. De som is positief."
+      ],
+      "topics": [
+        "entropy"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-024",
+      "difficulty": 4,
+      "question": "Leg uit waarom een geïsoleerd ideaal gas na vrije uitzetting dezelfde temperatuur kan hebben, terwijl de entropie toeneemt. Beschrijf de verschillen tussen de twee grootheden.",
+      "answer": "Geen warmte of arbeid door de systeemgrens. Interne energie en temperatuur blijven gelijk. Het grotere toegankelijke volume verhoogt het aantal microtoestanden en daarmee de entropie.",
+      "type": "text",
+      "solution": [
+        "Tijdens vrije uitzetting in een stijf, geïsoleerd vat levert het gas geen arbeid aan de omgeving en wisselt het geen warmte uit. De interne energie blijft gelijk, dus ook de eindtemperatuur van dit ideale gas. De toegankelijke ruimte is groter, zodat er meer mogelijke plaatsverdelingen passen bij de macroscopische toestand. Daarmee neemt de gasentropie toe."
+      ],
+      "topics": [
+        "entropy"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-025",
+      "difficulty": 2,
+      "question": "Tijdens een volledige machinecyclus wordt 800 J warmte toegevoerd en 560 J afgegeven aan het koude reservoir. Bereken het rendement als percentage.",
+      "feedback": [
+        {
+          "answer": 70,
+          "message": "70% is het aandeel van de warmte dat de machine afgeeft. Gebruik in de teller de netto arbeid."
+        }
+      ],
+      "type": "numeric",
+      "answer": 30,
+      "unit": "%",
+      "solution": [
+        "De netto arbeid is $800-560=240$ joule. De fractie $240/800$ is 0,30, dus het rendement is 30%."
+      ],
+      "topics": [
+        "heat-engines"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-026",
+      "difficulty": 3,
+      "question": "Een warmtemachine werkt tussen reservoirs van 600 K en 360 K en ontvangt per cyclus 750 J warmte. Bereken in joule de maximaal haalbare netto arbeid.",
+      "feedback": [
+        {
+          "answer": 450,
+          "message": "Met 0,60 vermenigvuldig je met de minimale afgegeven fractie. De maximale arbeidsfractie is het complement."
+        }
+      ],
+      "type": "numeric",
+      "answer": 300,
+      "unit": "J",
+      "solution": [
+        "De Carnotgrens is $1-360/600=0{,}40$. Hoogstens 40% van de 750 J wordt arbeid, dus $300\\ \\text{J}$."
+      ],
+      "topics": [
+        "heat-engines"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-027",
+      "difficulty": 4,
+      "question": "Een cyclische machine voert naar verluidt 500 J warmte toe uit een reservoir op 500 K en levert 250 J arbeid. Ze geeft 250 J af aan een reservoir op 320 K. Welke beoordeling klopt voor dit tweereservoirmodel?",
+      "type": "choice",
+      "answer": "De energiebalans sluit, maar het gemelde rendement overschrijdt de bovengrens.",
+      "choices": [
+        "De machine voldoet aan beide hoofdwetten.",
+        "De machine schendt het energiebehoud al.",
+        "Bij gelijke warmteafgifte en arbeid vervalt de toets aan de temperaturen.",
+        "De energiebalans sluit, maar het gemelde rendement overschrijdt de bovengrens."
+      ],
+      "feedback": [
+        {
+          "answer": "De machine voldoet aan beide hoofdwetten.",
+          "message": "De energiebalans sluit, maar 50% overschrijdt de Carnotgrens."
+        },
+        {
+          "answer": "De machine schendt het energiebehoud al.",
+          "message": "250 J arbeid en 250 J warmteafgifte tellen op tot de opgenomen 500 J."
+        },
+        {
+          "answer": "Bij gelijke warmteafgifte en arbeid vervalt de toets aan de temperaturen.",
+          "message": "Het maximale rendement hangt van de absolute reservoirtemperaturen af."
+        }
+      ],
+      "solution": [
+        "De warmte naar binnen is gelijk aan warmte en arbeid naar buiten. Het rendement van 50% is wel hoger dan de Carnotgrens van 36%."
+      ],
+      "topics": [
+        "heat-engines"
+      ],
+      "mode": "challenge"
+    },
+    {
+      "id": "08-028",
+      "difficulty": 2,
+      "question": "Zet de publicaties en de bouw van de pomp in historische volgorde. Begin bij de vroegste.",
+      "type": "order",
+      "answer": [
+        "Hooke bouwt de luchtpomp voor Boyle.",
+        "Boyle publiceert de proeven met de luchtpomp.",
+        "Boyle publiceert de compressietabel in zijn verdediging.",
+        "Carnot publiceert zijn boek over warmtemachines.",
+        "Joules artikel over het mechanische equivalent van warmte verschijnt."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Hooke bouwt de luchtpomp voor Boyle.",
+            "Boyle publiceert de compressietabel in zijn verdediging.",
+            "Boyle publiceert de proeven met de luchtpomp.",
+            "Carnot publiceert zijn boek over warmtemachines.",
+            "Joules artikel over het mechanische equivalent van warmte verschijnt."
+          ],
+          "message": "De eerste publicatie over de luchtpomp verscheen in 1660. De compressietabel verscheen in 1662."
+        }
+      ],
+      "solution": [
+        "De door Hooke voor Boyle gebouwde pomp dateert uit 1659. De bijbehorende proeven verschenen in 1660 en Boyles compressietabel in 1662. Carnots boek volgde in 1824 en Joules artikel in 1850."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-029",
+      "difficulty": 2,
+      "question": "Wat liet Joule met vallende gewichten en een schoepenrad in vloeistof rechtstreeks onderzoeken?",
+      "type": "choice",
+      "answer": "Het verband tussen aan vloeistof geleverde arbeid en opwarming.",
+      "choices": [
+        "De invloed van de temperatuur van stoom op een maximaal motorrendement.",
+        "De verandering van gasdruk bij een vast aantal moleculen.",
+        "Het verband tussen aan vloeistof geleverde arbeid en opwarming.",
+        "De afname van de massa van een vloeistof bij verwarming."
+      ],
+      "feedback": [
+        {
+          "answer": "De invloed van de temperatuur van stoom op een maximaal motorrendement.",
+          "message": "Dat is een vraag naar een grens van warmtemachines. De opstelling van Joule vergelijkt energieën bij opwarming."
+        },
+        {
+          "answer": "De verandering van gasdruk bij een vast aantal moleculen.",
+          "message": "In de schoepenradproef is de vloeistof met het rad de onderzochte stof."
+        },
+        {
+          "answer": "De afname van de massa van een vloeistof bij verwarming.",
+          "message": "Het gemeten effect is hier temperatuurstijging en de vergelijking met mechanische arbeid."
+        }
+      ],
+      "solution": [
+        "De arbeid van de vallende gewichten is af te leiden uit hun verplaatsing. De temperatuurstijging in de vloeistof maakt de toename in interne energie onderzoekbaar."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-030",
+      "difficulty": 2,
+      "question": "Een spuit toont 12,0 mL. Het aansluitvolume is 1,2 mL en de absolute gasdruk is 150 kPa. Bereken het product van druk en totaal gasvolume in joule.",
+      "feedback": [
+        {
+          "answer": 1.8,
+          "message": "Bij 1,8 J is alleen het spuitvolume meegerekend. De aansluiting bevat ook een deel van het gas."
+        }
+      ],
+      "type": "decimal",
+      "answer": 1.98,
+      "unit": "J",
+      "tolerance": 0.005,
+      "solution": [
+        "Het totale gasvolume is $13{,}2\\ \\text{mL}=13{,}2\\times10^{-6}\\ \\text{m}^3$. Vermenigvuldig met $150\\,000\\ \\text{Pa}$ en krijg $1{,}98\\ \\text{J}$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-031",
+      "difficulty": 3,
+      "question": "Een absolute druk is $(160\\pm2)\\ \\text{kPa}$ en een gasvolume is $(16{,}0\\pm0{,}4)\\ \\text{mL}$. Gebruik de opgegeven marges als grenzen. Bereken de bovengrens van het product $pV$ in joule en rond af op twee decimalen.",
+      "feedback": [
+        {
+          "answer": 2.56,
+          "message": "2,56 J is het product van de centrale waarden. De bovengrens gebruikt twee bovengrenzen."
+        }
+      ],
+      "type": "decimal",
+      "answer": 2.66,
+      "unit": "J",
+      "tolerance": 0.005,
+      "solution": [
+        "Neem de grootste druk en het grootste volume. Dan volgt $(162\\ \\text{kPa})(16{,}4\\ \\text{mL})=2{,}6568\\ \\text{J}$, afgerond 2,66 J."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "08-032",
+      "difficulty": 4,
+      "question": "Bij snelle compressie stijgt de druk in een spuit tijdelijk sterker dan in de trage proef. De standen worden op dezelfde eindvolumes vastgezet. Wat ondersteunt opwarming als verklaring het sterkst?",
+      "type": "choice",
+      "answer": "De temperatuur wordt direct hoger gemeten en druk en temperatuur stabiliseren beide op de waarden van de trage proef.",
+      "choices": [
+        "Het drukoverschot houdt bij gelijke kamertemperatuur en vast volume uren aan.",
+        "De temperatuur wordt direct hoger gemeten en druk en temperatuur stabiliseren beide op de waarden van de trage proef.",
+        "De aanwijzing van de drukmeter springt ook omhoog als de sensor open staat naar dezelfde rustige kamer.",
+        "Na elke proef komt het gas na wachten op een lagere begindruk terug."
+      ],
+      "feedback": [
+        {
+          "answer": "Het drukoverschot houdt bij gelijke kamertemperatuur en vast volume uren aan.",
+          "message": "Een blijvend drukverschil vraagt om een andere of aanvullende verklaring."
+        },
+        {
+          "answer": "De aanwijzing van de drukmeter springt ook omhoog als de sensor open staat naar dezelfde rustige kamer.",
+          "message": "Dit wijst op een meeteffect. Er is bij de open sensor geen opgesloten gas dat wordt samengedrukt."
+        },
+        {
+          "answer": "Na elke proef komt het gas na wachten op een lagere begindruk terug.",
+          "message": "Een teruglopende uitgangsdruk kan wijzen op verlies van gas of drift van de meter."
+        }
+      ],
+      "solution": [
+        "Bij gelijk volume kan het drukoverschot door een hogere temperatuur verdwijnen. Een tijdelijke temperatuurstijging met gelijktijdige afname van beide overschotten helpt de verklaring toetsen."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "mode": "challenge"
+    },
+    {
+      "id": "08-033",
+      "difficulty": 4,
+      "question": "Ontwerp een controle op lekkage in een afgesloten spuit met druksensor. Hoe houd je het effect van afkoeling van eerder samengedrukte lucht apart?",
+      "answer": "Begin met een gas op kamertemperatuur. Houd volume en temperatuur vast, volg de druk in de tijd en vergelijk met de resolutie van de meter en een referentiemeting.",
+      "type": "text",
+      "solution": [
+        "Verplaats de zuiger langzaam en zet hem vast. Wacht op thermisch evenwicht met een stabiele kamer. Registreer vervolgens druk, tijd en temperatuur bij constant volume. Een dalende druk die groter is dan de meetmarge terwijl de temperatuur constant blijft, kan door lekkage of sensordrift komen. Controleer de sensor bij omgevingsdruk en kijk of de begindruk terugkeert bij hetzelfde beginvolume en dezelfde temperatuur."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "mode": "independent"
+    }
+  ]
+}

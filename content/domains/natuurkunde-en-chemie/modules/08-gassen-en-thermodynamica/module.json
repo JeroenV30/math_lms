@@ -3,11 +3,12 @@
   "slug": "gassen-en-thermodynamica",
   "title": "Gassen en thermodynamica",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 235,
   "prerequisites": [
+    6,
     7
   ],
   "topics": [
@@ -19,5 +20,43 @@
   ],
   "core_question": "Waarom stroomt warmte vanzelf alleen van warm naar koud, en wat is het maximale rendement van een machine?",
   "summary": "Gaswetten, kinetische gastheorie, de hoofdwetten van de thermodynamica, de warmtemachine van Carnot en entropie als maat voor onomkeerbaarheid.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt absolute druk, volume, temperatuur en hoeveelheid stof in de idealegaswet verbinden en de modelaannamen benoemen.",
+    "Je kunt gasdruk verklaren uit botsingen en de absolute temperatuur verbinden met de gemiddelde translatie-energie.",
+    "Je kunt drukarbeid uit een proces afleiden en voor een gesloten gas de eerste hoofdwet toepassen.",
+    "Je kunt de richting van spontane warmteoverdracht verklaren met een entropiebalans en uit de reservoirtemperaturen het maximale machinerendement berekenen.",
+    "Je kunt gasmetingen met een model vergelijken door meetmarges en mogelijke systematische effecten mee te nemen.",
+    "Je kunt uitleggen welke bijdragen Boyle en Hooke, Carnot en Joule aan de ontwikkeling van de thermodynamica leverden."
+  ],
+  "glossary": [
+    {"term": "Absolute druk", "definition": "Normale kracht per oppervlakte uitgedrukt ten opzichte van vacuüm."},
+    {"term": "Overdruk", "definition": "Verschil tussen de gemeten druk en de druk van de omgeving."},
+    {"term": "Ideaal gas", "definition": "Modelgas waarvan de deeltjes tussen onderlinge botsingen vrij bewegen en waarvan het eigen deeltjesvolume verwaarloosbaar is."},
+    {"term": "Isotherm", "definition": "Verlopend bij constante temperatuur."},
+    {"term": "Adiabatisch", "definition": "Verlopend zonder warmteoverdracht over de systeemgrens."},
+    {"term": "Interne energie", "definition": "Energie van microscopische beweging en interactie binnen een systeem."},
+    {"term": "Entropie", "definition": "Toestandsgrootheid die bij een geïsoleerd geheel toeneemt bij spontane onomkeerbare processen en constant blijft in de omkeerbare grens."},
+    {"term": "Warmtemachine", "definition": "Machine die tijdens een cyclus warmte opneemt en afstaat en netto arbeid levert."},
+    {"term": "Carnotrendement", "definition": "Theoretisch maximaal rendement van een warmtemachine tussen twee reservoirs op gegeven absolute temperaturen."}
+  ],
+  "formulas": [
+    {"name": "Idealegaswet", "latex": "pV=nRT", "usage": "Gebruik absolute druk en een temperatuur in kelvin.", "origin": "Verbinding tussen de metingen aan verdunde gassen."},
+    {"name": "Gemiddelde translatie-energie", "latex": "\\langle E_{\\mathrm{kin,trans}}\\rangle=\\tfrac{3}{2}k_{\\mathrm B}T", "usage": "Geeft de bewegingsenergie per deeltje, gemiddeld over het gas.", "origin": "De druk in het deeltjesmodel vergeleken met de idealegaswet."},
+    {"name": "Drukarbeid bij constante druk", "latex": "W=p(V_2-V_1)", "usage": "Positief bij uitzetting tegen een druk.", "origin": "Arbeid van een kracht op een bewegende zuiger."},
+    {"name": "Eerste hoofdwet", "latex": "\\Delta U=Q-W", "usage": "Warmte naar het gas en arbeid door het gas hebben een positief teken.", "origin": "Energiebehoud voor een gesloten systeem waarvan de macroscopische kinetische en potentiële energie gelijk blijven."},
+    {"name": "Entropie van een reservoir", "latex": "\\Delta S=Q_{\\mathrm{res}}/T", "usage": "Gebruik de warmte die het reservoir opneemt en een constante temperatuur in kelvin.", "origin": "Entropiebalans via een omkeerbaar referentiepad."},
+    {"name": "Carnotgrens", "latex": "\\eta_{\\mathrm{Carnot}}=1-T_{\\mathrm k}/T_{\\mathrm h}", "usage": "Geeft de bovengrens van het rendement tussen twee reservoirs.", "origin": "Energiebehoud en de tweede hoofdwet toegepast op een volledige cyclus."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Een luchtkolom in glas", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "gaswetten", "title": "Druk, volume en temperatuur", "file": "02-gaswetten.md", "kind": "theory"},
+    {"slug": "deeltjesmodel", "title": "Gasdruk uit deeltjesbotsingen", "file": "03-deeltjesmodel.md", "kind": "theory"},
+    {"slug": "eerste-hoofdwet", "title": "Warmte, arbeid en de eerste hoofdwet", "file": "04-eerste-hoofdwet.md", "kind": "theory"},
+    {"slug": "entropie-en-carnot", "title": "Entropie en de grens van Carnot", "file": "05-entropie-en-carnot.md", "kind": "theory"},
+    {"slug": "geschiedenis", "title": "Van J-buis tot warmtemachine", "file": "06-geschiedenis.md", "kind": "history"},
+    {"slug": "practicum", "title": "Boyles gaswet toetsen", "file": "07-practicum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["boyle-j-buis-1662", "carnot-reflexions-1824", "joule-mechanisch-warmte-equivalent-1850"],
+  "people": ["robert-boyle", "robert-hooke", "sadi-carnot", "james-prescott-joule"]
 }

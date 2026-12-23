@@ -1,0 +1,404 @@
+{
+  "title": "Hoofdstuktoets – Gassen en thermodynamica",
+  "intro": "15 vragen over gaswetten, energieoverdracht en de grens aan het rendement van een warmtemachine.",
+  "questions": [
+    {
+      "id": "08-T01",
+      "difficulty": 1,
+      "question": "Welke druk vul je in de idealegaswet in voor een opgepompte fietsband?",
+      "type": "choice",
+      "answer": "De totale druk ten opzichte van vacuüm.",
+      "choices": [
+        "Alleen de gemeten overdruk.",
+        "De totale druk ten opzichte van vacuüm.",
+        "Uitsluitend de buitenluchtdruk.",
+        "De buitenluchtdruk min de gemeten overdruk."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen de gemeten overdruk.",
+          "message": "Bij overdruk ligt de nul op de lokale buitenluchtdruk."
+        },
+        {
+          "answer": "Uitsluitend de buitenluchtdruk.",
+          "message": "Ook de verhoging ten opzichte van de buitenlucht telt mee."
+        },
+        {
+          "answer": "De buitenluchtdruk min de gemeten overdruk.",
+          "message": "Een positieve overdruk verhoogt de totale druk ten opzichte van de buitenlucht."
+        }
+      ],
+      "solution": [
+        "De idealegaswet gebruikt absolute druk. Bij een overdrukmeting tel je de plaatselijke buitenluchtdruk erbij."
+      ],
+      "topics": [
+        "gas-laws"
+      ]
+    },
+    {
+      "id": "08-T02",
+      "difficulty": 1,
+      "question": "Een zuurstofsensor geeft 65 kPa overdruk aan op een dag dat de buitenluchtdruk 102 kPa bedraagt. Geef de absolute druk in kPa.",
+      "feedback": [
+        {
+          "answer": 37,
+          "message": "65 kPa komt boven op de druk van de buitenlucht. Gebruik een som, geen verschil."
+        }
+      ],
+      "type": "numeric",
+      "answer": 167,
+      "unit": "kPa",
+      "solution": [
+        "Tel de twee drukbijdragen op: $65+102=167$ kPa."
+      ],
+      "topics": [
+        "gas-laws"
+      ]
+    },
+    {
+      "id": "08-T03",
+      "difficulty": 2,
+      "question": "Een gesloten starre fles bevat een ideaal gas met 96,0 kPa absolute druk bij 280 K. Bereken de absolute druk in kPa bij 350 K.",
+      "feedback": [
+        {
+          "answer": 77,
+          "message": "De temperatuur neemt toe. Gebruik daarom voor de vermenigvuldigingsfactor eindtemperatuur gedeeld door begintemperatuur."
+        }
+      ],
+      "type": "numeric",
+      "answer": 120,
+      "unit": "kPa",
+      "solution": [
+        "Vast volume en hoeveelheid stof geven $p_2=p_1 T_2/T_1$. Zo volgt $(96{,}0\\ \\text{kPa})(350/280)=120\\ \\text{kPa}$."
+      ],
+      "topics": [
+        "gas-laws"
+      ]
+    },
+    {
+      "id": "08-T04",
+      "difficulty": 2,
+      "question": "Een stilstaand ideaal gas bestaat uit snel bewegende moleculen met uiteenlopende snelheden. Welke grootheid volgt rechtstreeks uit de absolute temperatuur?",
+      "type": "choice",
+      "answer": "De gemiddelde kinetische translatie-energie per molecuul.",
+      "choices": [
+        "De druk zonder te weten hoeveel moleculen er per volume zijn.",
+        "De ogenblikkelijke snelheid van ieder afzonderlijk molecuul.",
+        "De gemiddelde kinetische translatie-energie per molecuul.",
+        "De netto snelheid waarmee het gas als geheel door het vat stroomt."
+      ],
+      "feedback": [
+        {
+          "answer": "De druk zonder te weten hoeveel moleculen er per volume zijn.",
+          "message": "Druk hangt bij gegeven temperatuur ook af van het aantal deeltjes per volume."
+        },
+        {
+          "answer": "De ogenblikkelijke snelheid van ieder afzonderlijk molecuul.",
+          "message": "Temperatuur geeft informatie over een gemiddelde over de deeltjes."
+        },
+        {
+          "answer": "De netto snelheid waarmee het gas als geheel door het vat stroomt.",
+          "message": "De thermische energie volgt uit de beweging ten opzichte van het gasgemiddelde."
+        }
+      ],
+      "solution": [
+        "De gemiddelde kinetische energie van translatie per molecuul is $(3/2)k_{\\text B}T$. Een afzonderlijk molecuul kan een hogere of een lagere energie hebben."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "id": "08-T05",
+      "difficulty": 2,
+      "question": "Een gas raakt 35 J warmte kwijt terwijl het zelf 65 J arbeid aan de omgeving levert. Bereken de verandering van de interne energie in joule.",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Zowel afkoeling door warmteverlies als uitgaande arbeid onttrekt energie aan het gas."
+        }
+      ],
+      "type": "numeric",
+      "answer": -100,
+      "unit": "J",
+      "solution": [
+        "Beide overdrachten brengen energie naar buiten. In het tekengebruik van de module geldt $Q=-35\\ \\text{J}$ en $W=+65\\ \\text{J}$. Daarom is $\\Delta U=-100\\ \\text{J}$."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "08-T06",
+      "difficulty": 2,
+      "question": "Orden de stappen om de arbeid te berekenen bij een langzame uitzetting langs een rechte, schuine lijn in een druk-volumediagram. Begin met het aflezen van de assen.",
+      "type": "order",
+      "answer": [
+        "Lees druk en volume in de twee eindpunten af.",
+        "Zet de drukken en volumes om naar pascal en kubieke meter.",
+        "Neem het rekenkundig gemiddelde van de twee drukken.",
+        "Vermenigvuldig de gemiddelde druk met de toeneming van het volume."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Neem het rekenkundig gemiddelde van de twee drukken.",
+            "Lees druk en volume in de twee eindpunten af.",
+            "Zet de drukken en volumes om naar pascal en kubieke meter.",
+            "Vermenigvuldig de gemiddelde druk met de toeneming van het volume."
+          ],
+          "message": "Het gemiddelde vraagt eerst om aflezing van de twee uiterste drukken."
+        }
+      ],
+      "solution": [
+        "Lees eerst de twee drukken en de twee volumes. Reken naar SI, bepaal de gemiddelde druk van de rechte lijn en vermenigvuldig die met de volumetoename om de oppervlakte onder de lijn te vinden."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "08-T07",
+      "difficulty": 3,
+      "question": "Voor een afgesloten gas meet je absolute druk bij verschillende volumes en dezelfde temperatuur. Welke grafiek is volgens het ideale model recht en gaat bij extrapolatie door de oorsprong?",
+      "type": "choice",
+      "answer": "Absolute druk tegen het omgekeerde van het volume.",
+      "choices": [
+        "Absolute druk tegen het omgekeerde van het volume.",
+        "Absolute druk tegen het volume.",
+        "Overdruk tegen het omgekeerde van het volume.",
+        "Het product van druk en volume tegen het volume."
+      ],
+      "feedback": [
+        {
+          "answer": "Absolute druk tegen het volume.",
+          "message": "Bij $pV$ constant is die grafiek een dalende kromme."
+        },
+        {
+          "answer": "Overdruk tegen het omgekeerde van het volume.",
+          "message": "De overdruk verschilt van de absolute druk met de buitenluchtdruk. Dat verschuift het snijpunt."
+        },
+        {
+          "answer": "Het product van druk en volume tegen het volume.",
+          "message": "Het product is constant en geeft een horizontale lijn op een positieve hoogte."
+        }
+      ],
+      "solution": [
+        "Bij vaste temperatuur en hoeveelheid stof geldt $p=(nRT)(1/V)$. De factor tussen haakjes is de constante helling."
+      ],
+      "topics": [
+        "gas-laws"
+      ]
+    },
+    {
+      "id": "08-T08",
+      "difficulty": 3,
+      "question": "Een ideaal eenatomig gasmonster bevat 0,250 mol. Het koelt af van 332 K naar 308 K. Bereken de verandering van de interne energie in joule, afgerond op één decimaal. Gebruik $R=8{,}314\\ \\text{J/(mol·K)}$.",
+      "feedback": [
+        {
+          "answer": 74.8,
+          "message": "Bij afkoeling neemt de interne energie van een ideaal gas af. Gebruik eindtemperatuur min begintemperatuur."
+        }
+      ],
+      "type": "decimal",
+      "answer": -74.8,
+      "unit": "J",
+      "tolerance": 0.05,
+      "solution": [
+        "De temperatuurverandering is $-24\\ \\text{K}$. Vermenigvuldigen met $(3/2)(0{,}250\\ \\text{mol})(8{,}314\\ \\text{J/(mol·K)})$ geeft $-74{,}8\\ \\text{J}$."
+      ],
+      "topics": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "id": "08-T09",
+      "difficulty": 3,
+      "question": "Twee gesloten monsters van hetzelfde ideale gas bevatten evenveel deeltjes. Ze beginnen en eindigen op dezelfde temperaturen en volumes. Monster A verricht onderweg meer arbeid op de omgeving dan monster B. Welke gevolgtrekking klopt?",
+      "type": "choice",
+      "answer": "A ontvangt over de route netto meer warmte.",
+      "choices": [
+        "A eindigt met een grotere interne energie, omdat het meer arbeid verricht.",
+        "B moet meer warmte opnemen ter compensatie van zijn lagere arbeid.",
+        "Beide ontvangen evenveel warmte doordat beide temperatuurveranderingen gelijk zijn.",
+        "A ontvangt over de route netto meer warmte."
+      ],
+      "feedback": [
+        {
+          "answer": "A eindigt met een grotere interne energie, omdat het meer arbeid verricht.",
+          "message": "De gegeven eindtemperatuur en hoeveelheid stof bepalen voor het ideale gas zijn interne energie."
+        },
+        {
+          "answer": "B moet meer warmte opnemen ter compensatie van zijn lagere arbeid.",
+          "message": "Een grotere bijdrage van de arbeid vraagt bij gelijkblijvende energieverandering een grotere warmtetoevoer."
+        },
+        {
+          "answer": "Beide ontvangen evenveel warmte doordat beide temperatuurveranderingen gelijk zijn.",
+          "message": "Bij veranderend volume kan langs verschillende routes verschillende arbeid worden geleverd."
+        }
+      ],
+      "solution": [
+        "De verandering in interne energie is voor beide gelijk. In $Q=\\Delta U+W$ gaat de grotere positieve arbeid dus samen met meer netto warmtetoevoer."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "08-T10",
+      "difficulty": 3,
+      "question": "Zonder andere energieoverdracht gaat 240 J warmte van een reservoir op 480 K naar een reservoir op 300 K. Bereken de verandering van de totale entropie in J/K.",
+      "feedback": [
+        {
+          "answer": 1.3,
+          "message": "Trek de entropieafname van het warme reservoir af van de toename van het koude."
+        }
+      ],
+      "type": "decimal",
+      "answer": 0.3,
+      "unit": "J/K",
+      "tolerance": 0.005,
+      "solution": [
+        "Aan de warme kant daalt de entropie met $240/480=0{,}50\\ \\text{J/K}$. Aan de koude kant stijgt zij met $240/300=0{,}80\\ \\text{J/K}$. Samen is de verandering $+0{,}30\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "entropy"
+      ]
+    },
+    {
+      "id": "08-T11",
+      "difficulty": 4,
+      "question": "Bij een isotherme compressie levert één productmeting $(2{,}30\\pm0{,}06)\\ \\text{J}$, een tweede $(2{,}39\\pm0{,}07)\\ \\text{J}$. Gebruik de marges als grenzen. Welke gevolgtrekking past bij deze twee metingen?",
+      "type": "choice",
+      "answer": "De intervallen laten een gemeenschappelijke productwaarde toe.",
+      "choices": [
+        "De verschillende middelste waarden tonen het falen van de gaswet aan.",
+        "De intervallen laten een gemeenschappelijke productwaarde toe.",
+        "De intervallen sluiten lekkage in de hele proef uit.",
+        "Het grotere interval kan geheel genegeerd worden ten gunste van de preciesste meting."
+      ],
+      "feedback": [
+        {
+          "answer": "De verschillende middelste waarden tonen het falen van de gaswet aan.",
+          "message": "Zelfs bij één constant product kunnen metingen binnen hun marges verschillende centrale waarden geven."
+        },
+        {
+          "answer": "De intervallen sluiten lekkage in de hele proef uit.",
+          "message": "Overlappende intervallen bewijzen geen volledige lekdichtheid."
+        },
+        {
+          "answer": "Het grotere interval kan geheel genegeerd worden ten gunste van de preciesste meting.",
+          "message": "Voor de vergelijking tellen de meting én onzekerheid van beide standen mee."
+        }
+      ],
+      "solution": [
+        "Het eerste interval loopt van 2,24 tot 2,36 J en het tweede van 2,32 tot 2,46 J. Een gemeenschappelijke waarde tussen 2,32 en 2,36 J is mogelijk."
+      ],
+      "topics": [
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "08-T12",
+      "difficulty": 4,
+      "question": "Zet deze publicaties in chronologische volgorde, met de oudste eerst.",
+      "type": "order",
+      "answer": [
+        "Boyles eerste boek over zijn luchtpompproeven.",
+        "Boyles antwoord op Linus met de J-buistabel.",
+        "Carnots boek over het arbeidsvermogen van warmte.",
+        "Joules artikel over het mechanische equivalent van warmte."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Boyles antwoord op Linus met de J-buistabel.",
+            "Boyles eerste boek over zijn luchtpompproeven.",
+            "Carnots boek over het arbeidsvermogen van warmte.",
+            "Joules artikel over het mechanische equivalent van warmte."
+          ],
+          "message": "De tabel in het antwoord op Linus verscheen na het eerste boek over de pomp."
+        }
+      ],
+      "solution": [
+        "Boyles proeven met de pomp werden in 1660 gepubliceerd, zijn antwoord op Linus met de compressietabel in 1662, Carnots boek in 1824 en Joules artikel in 1850."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "08-T13",
+      "difficulty": 4,
+      "question": "Een cyclische motor ontvangt 960 J per omloop uit een reservoir op 640 K en staat warmte af aan een reservoir op 380 K. Bereken de minimale warmteafgifte in joule.",
+      "feedback": [
+        {
+          "answer": 390,
+          "message": "390 J is het maximale werk. De gevraagde warmte is de rest van de 960 J."
+        }
+      ],
+      "type": "numeric",
+      "answer": 570,
+      "unit": "J",
+      "solution": [
+        "In de omkeerbare grens is $Q_{\\text k}/Q_{\\text h}=T_{\\text k}/T_{\\text h}$. Daardoor is de kleinste afgifte $(960\\ \\text{J})(380/640)=570\\ \\text{J}$."
+      ],
+      "topics": [
+        "heat-engines"
+      ]
+    },
+    {
+      "id": "08-T14",
+      "difficulty": 4,
+      "question": "Een gas doorloopt langzaam een rechthoekige cyclus in een druk-volumediagram. Het zet uit van 1,50 L tot 2,30 L bij 250 kPa en wordt bij 100 kPa samengedrukt tot het beginvolume. De drukveranderingen verlopen bij vast volume. Bereken de netto arbeid door het gas per cyclus in joule.",
+      "feedback": [
+        {
+          "answer": 280,
+          "message": "De samenpersing levert negatieve arbeid door het gas. Trek de grootte ervan af van de uitzettingsarbeid."
+        }
+      ],
+      "type": "numeric",
+      "answer": 120,
+      "unit": "J",
+      "solution": [
+        "De netto arbeid is het rechthoekige oppervlak tussen beide drukken. Die is $(250-100)\\ \\text{kPa}\\times(2{,}30-1{,}50)\\ \\text{L}=120\\ \\text{J}$."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "08-T15",
+      "difficulty": 5,
+      "question": "Een prototype neemt per cyclus 1,00 kJ warmte op bij 540 K. Het zou 0,46 kJ arbeid leveren. De enige koelbron is 300 K. Welke beoordeling volgt wanneer je beide hoofdwetten toepast?",
+      "type": "choice",
+      "answer": "Energiebehoud vraagt 0,54 kJ warmteafgifte, te weinig voor de tweede hoofdwet.",
+      "choices": [
+        "De energiebalans verbiedt het voorstel direct, omdat de arbeid groter dan nul is.",
+        "De koelbron ontvangt 0,46 kJ en dit bewijst dat de machine omkeerbaar is.",
+        "Het rendement van 46% wordt door dit temperatuurbereik toegestaan.",
+        "Energiebehoud vraagt 0,54 kJ warmteafgifte, te weinig voor de tweede hoofdwet."
+      ],
+      "feedback": [
+        {
+          "answer": "De energiebalans verbiedt het voorstel direct, omdat de arbeid groter dan nul is.",
+          "message": "Zolang de rest als warmte wegstroomt, kan de energiebalans sluiten."
+        },
+        {
+          "answer": "De koelbron ontvangt 0,46 kJ en dit bewijst dat de machine omkeerbaar is.",
+          "message": "De afgifte volgt uit warmtetoevoer min arbeid. Voor omkeerbaarheid moet ook de entropiebalans sluiten."
+        },
+        {
+          "answer": "Het rendement van 46% wordt door dit temperatuurbereik toegestaan.",
+          "message": "De Carnotgrens is $1-300/540$, ongeveer 44,4%."
+        }
+      ],
+      "solution": [
+        "Energiebehoud vraagt 0,54 kJ afgifte. Die afgifte is lager dan $(1{,}00\\ \\text{kJ})(300/540)=0{,}555\\ldots\\ \\text{kJ}$. Daarmee zou de totale entropie van de reservoirs dalen."
+      ],
+      "topics": [
+        "heat-engines"
+      ]
+    }
+  ]
+}

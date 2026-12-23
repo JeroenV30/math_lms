@@ -1,0 +1,958 @@
+{
+  "exercises": [
+    {
+      "id": "07-001",
+      "difficulty": 1,
+      "question": "Een massa van 4 kg drijft bij een val van 2 m een roerder aan. Neem $g=10\\ \\text{N/kg}$. Hoe groot is de afname van de zwaarte-energie in J?",
+      "solution": [
+        "$4\\ \\text{kg}\\cdot10\\ \\text{N/kg}\\cdot2\\ \\text{m}=80\\ \\text{N·m}=80\\ \\text{J}$."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "guided",
+      "type": "numeric",
+      "unit": "J",
+      "answer": 80,
+      "hints": [
+        "Massa maal hoogte geeft nog geen energie. Neem ook de zwaarteveldsterkte op."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Massa maal hoogte geeft nog geen energie. Neem ook de zwaarteveldsterkte op."
+        }
+      ]
+    },
+    {
+      "id": "07-002",
+      "difficulty": 1,
+      "question": "Een motor draait via een as een roerder in een geïsoleerd vat met water. Via welke overdracht ontvangt het water energie?",
+      "solution": [
+        "De draaiende schoep oefent krachten uit op het water en verricht zo arbeid."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "Warmte vanuit de lucht",
+        "Arbeid van de schoep",
+        "Warmtestraling van het vat",
+        "Arbeid van de zwaartekracht"
+      ],
+      "answer": "Arbeid van de schoep",
+      "feedback": [
+        {
+          "answer": "Warmte vanuit de lucht",
+          "message": "De isolatie beperkt uitwisseling met de lucht. Volg de energie via de roerder."
+        },
+        {
+          "answer": "Warmtestraling van het vat",
+          "message": "Een draaiende as draagt energie mechanisch over."
+        },
+        {
+          "answer": "Arbeid van de zwaartekracht",
+          "message": "Het water ontvangt energie door de beweging van de schoep."
+        }
+      ]
+    },
+    {
+      "id": "07-003",
+      "difficulty": 2,
+      "question": "Een roerder warmt water in een vat heel langzaam op. Leg uit hoe je met een tweede meetreeks kunt schatten hoeveel de kamer zelf aan de temperatuurstijging bijdraagt.",
+      "solution": [
+        "Gebruik hetzelfde vat, dezelfde watertemperatuur en dezelfde meetduur met de roerder uit. Het temperatuurverloop geeft een schatting van de bijdrage van de kamer onder die condities. Het verschil tussen de reeksen helpt de invloed van het roeren schatten."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "guided",
+      "type": "text",
+      "answer": "Vergelijk twee reeksen met dezelfde startcondities, één met en één zonder roeren. Volg de temperatuur in beide reeksen."
+    },
+    {
+      "id": "07-004",
+      "difficulty": 1,
+      "question": "Een sleutel en een stuk kurk liggen een nacht naast elkaar. Een contactthermometer geeft bij beide dezelfde temperatuur. Waarom kan de sleutel kouder aanvoelen?",
+      "solution": [
+        "De huid reageert mede op de snelheid waarmee zij energie afgeeft. Metaal geleidt energie beter dan kurk."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "De sleutel heeft meer oppervlak per kilogram.",
+        "De kurk voert energie sneller langs zijn oppervlak.",
+        "De huid meet direct de inwendige energie.",
+        "De sleutel voert energie sneller weg van de huid."
+      ],
+      "answer": "De sleutel voert energie sneller weg van de huid.",
+      "feedback": [
+        {
+          "answer": "De sleutel heeft meer oppervlak per kilogram.",
+          "message": "Voor het gevoel telt vooral de lokale warmteoverdracht bij de contactplek."
+        },
+        {
+          "answer": "De kurk voert energie sneller langs zijn oppervlak.",
+          "message": "Kurk geleidt doorgaans slechter dan metaal."
+        },
+        {
+          "answer": "De huid meet direct de inwendige energie.",
+          "message": "De huid reageert op haar lokale temperatuur en energiestroom."
+        }
+      ]
+    },
+    {
+      "id": "07-005",
+      "difficulty": 1,
+      "question": "Je wilt met een contactsonde de temperatuur van gemengd water bepalen. Zet de meetstappen in uitvoeringsvolgorde, vanaf het voorbereiden van het water.",
+      "solution": [
+        "Homogeniseer eerst het monster, maak contact, wacht op evenwicht en noteer de uitkomst."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "guided",
+      "type": "order",
+      "answer": [
+        "Meng het water rustig",
+        "Plaats de sonde vrij in het water",
+        "Wacht tot de aflezing stabiel blijft",
+        "Noteer waarde en eenheid"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Plaats de sonde vrij in het water",
+            "Meng het water rustig",
+            "Wacht tot de aflezing stabiel blijft",
+            "Noteer waarde en eenheid"
+          ],
+          "message": "Maak de vloeistof eerst homogeen voor een representatieve aflezing."
+        }
+      ]
+    },
+    {
+      "id": "07-006",
+      "difficulty": 1,
+      "question": "Zet een temperatuur van 15,0 °C om naar kelvin (K). Rond af op één decimaal.",
+      "solution": [
+        "Tel de schaalverschuiving op. $(15{,}0+273{,}15)\\ \\text{K}=288{,}15\\ \\text{K}$, afgerond $288{,}2\\ \\text{K}$."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "guided",
+      "type": "decimal",
+      "unit": "K",
+      "answer": 288.2,
+      "hints": [
+        "Bij één temperatuur hoort de verschuiving van 273,15. Die valt alleen weg als je een verschil neemt."
+      ],
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "Bij één temperatuur hoort de verschuiving van 273,15. Die valt alleen weg als je een verschil neemt."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-007",
+      "difficulty": 2,
+      "question": "Een vloeistof gaat van 8,0 °C naar −5,5 °C. Bereken eindtemperatuur min begintemperatuur in K.",
+      "solution": [
+        "$(-5{,}5-8{,}0)\\ \\text{K}=-13{,}5\\ \\text{K}$."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "guided",
+      "type": "decimal",
+      "unit": "K",
+      "answer": -13.5,
+      "hints": [
+        "Neem eindwaarde min beginwaarde. Bij afkoelen krijgt de verandering een minteken."
+      ],
+      "feedback": [
+        {
+          "answer": 13.5,
+          "message": "Neem eindwaarde min beginwaarde. Bij afkoelen krijgt de verandering een minteken."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-008",
+      "difficulty": 1,
+      "question": "De aarde ontvangt energie van de zon via grotendeels lege ruimte. Welk mechanisme draagt die energie over?",
+      "solution": [
+        "Elektromagnetische golven kunnen energie door bijna lege ruimte transporteren."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "Elektromagnetische straling",
+        "Geleiding door stationaire lucht",
+        "Convectie door warme lucht",
+        "Arbeid door een drukverschil"
+      ],
+      "answer": "Elektromagnetische straling",
+      "feedback": [
+        {
+          "answer": "Geleiding door stationaire lucht",
+          "message": "Voor geleiding zou een doorlopend materiaal tussen bron en ontvanger nodig zijn."
+        },
+        {
+          "answer": "Convectie door warme lucht",
+          "message": "Convectie vereist transport van een vloeistof of gas."
+        },
+        {
+          "answer": "Arbeid door een drukverschil",
+          "message": "Een drukverschil van een medium is voor deze overdracht niet nodig."
+        }
+      ]
+    },
+    {
+      "id": "07-009",
+      "difficulty": 2,
+      "question": "Een sonde meet de temperatuur van water om de 10 s. Welke uitspraak wordt het best ondersteund door de vier aflezingen in de tabel?",
+      "solution": [
+        "De laatste aflezingen zijn gelijk binnen de stapgrootte van het scherm. Dat ondersteunt stabilisatie. Voor een uitspraak over ijking is een vergelijking met een referentie nodig."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "Het water is precies 23,1 °C warm.",
+        "De ijkafwijking is kleiner dan 0,1 K.",
+        "De sensor nadert een stabiele waarde.",
+        "Het water begon op precies 18,0 °C."
+      ],
+      "answer": "De sensor nadert een stabiele waarde.",
+      "feedback": [
+        {
+          "answer": "Het water is precies 23,1 °C warm.",
+          "message": "De aflezing zegt nog weinig over een mogelijke systematische afwijking."
+        },
+        {
+          "answer": "De ijkafwijking is kleiner dan 0,1 K.",
+          "message": "Een stabiele sensor kan een vaste ijkafwijking hebben."
+        },
+        {
+          "answer": "Het water begon op precies 18,0 °C.",
+          "message": "De sensor moet eerst de temperatuur van het water benaderen."
+        }
+      ],
+      "context": "| Tijd (s) | Aflezing (°C) |\n|---:|---:|\n| 0 | 18,0 |\n| 10 | 22,8 |\n| 20 | 23,1 |\n| 30 | 23,1 |"
+    },
+    {
+      "id": "07-010",
+      "difficulty": 1,
+      "question": "Een blok aluminium van 0,500 kg wordt 8,0 K warmer. Neem $c=0{,}900\\ \\text{kJ/(kg·K)}$. Hoeveel energie neemt het blok op in kJ?",
+      "solution": [
+        "$Q=0{,}500\\ \\text{kg}\\cdot0{,}900\\ \\text{kJ/(kg·K)}\\cdot8{,}0\\ \\text{K}=3{,}6\\ \\text{kJ}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "decimal",
+      "unit": "kJ",
+      "answer": 3.6,
+      "hints": [
+        "De tabelwaarde is per kilogram. Houd ook rekening met de werkelijke massa van het blok."
+      ],
+      "feedback": [
+        {
+          "answer": 7.2,
+          "message": "De tabelwaarde is per kilogram. Houd ook rekening met de werkelijke massa van het blok."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-011",
+      "difficulty": 1,
+      "question": "Bereken de warmtecapaciteit in J/K van 200 g vloeibaar water. Gebruik $c=4180\\ \\text{J/(kg·K)}$.",
+      "solution": [
+        "$C=0{,}200\\ \\text{kg}\\cdot4180\\ \\text{J/(kg·K)}=836\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "numeric",
+      "unit": "J/K",
+      "answer": 836,
+      "hints": [
+        "Zet gram eerst om naar kilogram om met de tabelwaarde per kilogram te kunnen rekenen."
+      ],
+      "feedback": [
+        {
+          "answer": 836000,
+          "message": "Zet gram eerst om naar kilogram om met de tabelwaarde per kilogram te kunnen rekenen."
+        }
+      ]
+    },
+    {
+      "id": "07-012",
+      "difficulty": 2,
+      "question": "Een blok krijgt netto 2,4 kJ toegevoerd. De temperatuur stijgt van 21,0 °C naar 27,0 °C. Wat is de helling in K/kJ van temperatuur tegen toegevoerde energie?",
+      "solution": [
+        "De verandering op de verticale as is $(27{,}0-21{,}0)\\ \\text{K}=6{,}0\\ \\text{K}$. De helling is $6{,}0\\ \\text{K}/(2{,}4\\ \\text{kJ})=2{,}5\\ \\text{K/kJ}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "decimal",
+      "unit": "K/kJ",
+      "answer": 2.5,
+      "hints": [
+        "Lees de assen in de vraag. Deel hier het temperatuurverschil door de energietoevoer."
+      ],
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Lees de assen in de vraag. Deel hier het temperatuurverschil door de energietoevoer."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-013",
+      "difficulty": 2,
+      "question": "Twee blokken van dezelfde stof ontvangen evenveel energie. Blok B heeft tweemaal de massa van A. Hoe verhoudt de temperatuurstijging van B zich tot die van A bij constante soortelijke warmtecapaciteit?",
+      "solution": [
+        "De warmtecapaciteit $C=mc$ verdubbelt. Dezelfde energie over tweemaal de warmtecapaciteit geeft de halve stijging."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "Tweemaal zo groot",
+        "Half zo groot",
+        "Even groot",
+        "Viermaal zo groot"
+      ],
+      "answer": "Half zo groot",
+      "feedback": [
+        {
+          "answer": "Tweemaal zo groot",
+          "message": "Een grotere totale warmtecapaciteit vraagt meer energie per kelvin."
+        },
+        {
+          "answer": "Even groot",
+          "message": "Bij gelijke toevoer is de stijging kleiner als er meer materiaal opwarmt."
+        },
+        {
+          "answer": "Viermaal zo groot",
+          "message": "Verdeel dezelfde energie over tweemaal zoveel massa."
+        }
+      ]
+    },
+    {
+      "id": "07-014",
+      "difficulty": 2,
+      "question": "Een element levert netto 50 W aan het water. Het water moet 3,50 kJ opnemen. Hoe lang duurt dat in s als het vermogen constant blijft?",
+      "solution": [
+        "$3{,}50\\ \\text{kJ}=3500\\ \\text{J}$. Deel door $50\\ \\text{J/s}$ om $70\\ \\text{s}$ te vinden."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "numeric",
+      "unit": "s",
+      "answer": 70,
+      "hints": [
+        "Breng kJ en J op dezelfde schaal voordat je deelt."
+      ],
+      "feedback": [
+        {
+          "answer": 0.07,
+          "message": "Breng kJ en J op dezelfde schaal voordat je deelt."
+        }
+      ]
+    },
+    {
+      "id": "07-015",
+      "difficulty": 2,
+      "question": "Een afgesloten stukje metaal staat door afkoelen 250 J af aan de lucht. Kies warmte naar het metaal positief. Wat geldt voor de bijdrage in zijn balans?",
+      "solution": [
+        "Volg de energie ten opzichte van de grens om het metaal. Naar buiten betekent $Q<0$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "guided",
+      "type": "choice",
+      "choices": [
+        "$Q=+250\\ \\text{J}$ door de kou van de lucht",
+        "$Q=+250\\ \\text{J}$ doordat de lucht opwarmt",
+        "$Q=0\\ \\text{J}$ omdat er geen massa ontsnapt",
+        "$Q=-250\\ \\text{J}$ doordat energie naar de lucht gaat"
+      ],
+      "answer": "$Q=-250\\ \\text{J}$ doordat energie naar de lucht gaat",
+      "feedback": [
+        {
+          "answer": "$Q=+250\\ \\text{J}$ door de kou van de lucht",
+          "message": "Een lage luchttemperatuur bevordert juist afgifte door het warme metaal."
+        },
+        {
+          "answer": "$Q=+250\\ \\text{J}$ doordat de lucht opwarmt",
+          "message": "De opwarmende lucht ontvangt energie. Voor het metaal loopt de stroom naar buiten."
+        },
+        {
+          "answer": "$Q=0\\ \\text{J}$ omdat er geen massa ontsnapt",
+          "message": "Warmte kan een systeemgrens passeren terwijl er geen materie doorheen gaat."
+        }
+      ]
+    },
+    {
+      "id": "07-016",
+      "difficulty": 2,
+      "question": "Meng in een ideale calorimeter 300 g water van 18 °C met 100 g water van 50 °C. Verwaarloos de beker en verliezen. Wat is de eindtemperatuur in °C?",
+      "solution": [
+        "De warme portie vormt een kwart van de totale massa. De koude kant stijgt $(50-18)\\ \\text{K}/4=8\\ \\text{K}$ en bereikt $26\\ ^\\circ\\text{C}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "numeric",
+      "unit": "°C",
+      "answer": 26,
+      "hints": [
+        "Weeg elke begintemperatuur met haar massa. Een gewoon gemiddelde past alleen bij gelijke warmtecapaciteiten."
+      ],
+      "feedback": [
+        {
+          "answer": 34,
+          "message": "Weeg elke begintemperatuur met haar massa. Een gewoon gemiddelde past alleen bij gelijke warmtecapaciteiten."
+        }
+      ]
+    },
+    {
+      "id": "07-017",
+      "difficulty": 2,
+      "question": "Een metalen blok en water staan bij verschillende begintemperaturen in warmtecontact. Welke eigenschap bepaalt hun gewichten in het ideale gemiddelde voor de eindtemperatuur?",
+      "solution": [
+        "De verhouding van positieve warmtecapaciteiten bepaalt hoeveel elk deel meeweegt."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "choice",
+      "choices": [
+        "Volume van elk deel",
+        "Dichtheid van elk deel",
+        "Warmtecapaciteit van elk deel",
+        "Begintemperatuur van elk deel"
+      ],
+      "answer": "Warmtecapaciteit van elk deel",
+      "feedback": [
+        {
+          "answer": "Volume van elk deel",
+          "message": "Eenzelfde volume kan een andere massa en een ander materiaal betekenen."
+        },
+        {
+          "answer": "Dichtheid van elk deel",
+          "message": "Dichtheid geeft massa per volume. Voor dit gemiddelde gaat het om energie per kelvin."
+        },
+        {
+          "answer": "Begintemperatuur van elk deel",
+          "message": "De temperaturen zijn de waarden die je weegt. Het gewicht is de warmtecapaciteit."
+        }
+      ]
+    },
+    {
+      "id": "07-018",
+      "difficulty": 3,
+      "question": "Een calorimeterbeker op de begintemperatuur van het koude water stijgt 8,0 K. Het warme water staat 5000 J af en het koude water neemt 4680 J op. Verwaarloos uitwisseling met de omgeving. Wat is de warmtecapaciteit van de beker in J/K?",
+      "solution": [
+        "Het vat neemt $(5000-4680)\\ \\text{J}=320\\ \\text{J}$ op. Deel door $8{,}0\\ \\text{K}$ voor $40\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "numeric",
+      "unit": "J/K",
+      "answer": 40,
+      "hints": [
+        "Het verschil in joule is de energie voor de beker. Deel daarna door de stijging in kelvin."
+      ],
+      "feedback": [
+        {
+          "answer": 320,
+          "message": "Het verschil in joule is de energie voor de beker. Deel daarna door de stijging in kelvin."
+        }
+      ]
+    },
+    {
+      "id": "07-019",
+      "difficulty": 3,
+      "question": "Bij het kalibreren van een mengbeker gaat een deel van de energie naar de kamer. Alle energie die het water verliest, wordt in de berekening aan de beker toegerekend. Hoe wijkt de geschatte warmtecapaciteit van de beker door die energielek af?",
+      "solution": [
+        "De teller bevat behalve de energie die de beker opneemt ook een bijdrage voor verlies naar de kamer. De capaciteit lijkt daardoor te groot."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "choice",
+      "choices": [
+        "De schatting is te groot.",
+        "De schatting is te klein.",
+        "De schatting houdt dezelfde waarde.",
+        "Alleen de eenheid van de schatting verandert."
+      ],
+      "answer": "De schatting is te groot.",
+      "feedback": [
+        {
+          "answer": "De schatting is te klein.",
+          "message": "Het model telt het warmteverlies als extra opname door de beker."
+        },
+        {
+          "answer": "De schatting houdt dezelfde waarde.",
+          "message": "De gemeten temperatuur blijft bruikbaar, maar de toerekening van de energie verandert."
+        },
+        {
+          "answer": "Alleen de eenheid van de schatting verandert.",
+          "message": "Voor energie gedeeld door temperatuurstijging blijft de eenheid J/K."
+        }
+      ]
+    },
+    {
+      "id": "07-020",
+      "difficulty": 4,
+      "question": "Een metaalmonster van 0,250 kg koelt 40,0 K af in een geïsoleerde calorimeter. Het water met warmtecapaciteit 420 J/K en de beker met 30 J/K warmen elk 5,0 K op. Bereken de soortelijke warmtecapaciteit van het metaal in J/(kg·K).",
+      "solution": [
+        "Water en beker winnen samen $450\\ \\text{J/K}\\cdot5{,}0\\ \\text{K}=2250\\ \\text{J}$. Per $0{,}250\\ \\text{kg}$ en $40{,}0\\ \\text{K}$ is dit $225\\ \\text{J/(kg·K)}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "challenge",
+      "type": "numeric",
+      "unit": "J/(kg·K)",
+      "answer": 225,
+      "hints": [
+        "Neem naast het water ook de opwarmende beker mee in de balans."
+      ],
+      "feedback": [
+        {
+          "answer": 210,
+          "message": "Neem naast het water ook de opwarmende beker mee in de balans."
+        }
+      ]
+    },
+    {
+      "id": "07-021",
+      "difficulty": 3,
+      "question": "Warm water van 58 °C en koud water van 19 °C worden buiten elke externe warmtebron gemengd in een beker die ook op 19 °C begint. Je meet kort na het schenken 61 °C. Welke eerste actie helpt het meest bij het toetsen van die aflezing?",
+      "solution": [
+        "De uitkomst ligt buiten alle opgegeven begintemperaturen. Controleer eerst of de meetwaarden de bedoelde toestanden vertegenwoordigen."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "choice",
+      "choices": [
+        "Reken het verschil van 3 °C om naar kelvin.",
+        "Gebruik een grotere tabelwaarde voor water.",
+        "Neem voor beide porties het gewone gemiddelde.",
+        "Controleer sonde, meetplek en begintemperaturen."
+      ],
+      "answer": "Controleer sonde, meetplek en begintemperaturen.",
+      "feedback": [
+        {
+          "answer": "Reken het verschil van 3 °C om naar kelvin.",
+          "message": "Temperatuurverschillen hebben in beide schalen dezelfde getalswaarde."
+        },
+        {
+          "answer": "Gebruik een grotere tabelwaarde voor water.",
+          "message": "Ook met een andere positieve warmtecapaciteit blijft een gewogen gemiddelde binnen de grenzen."
+        },
+        {
+          "answer": "Neem voor beide porties het gewone gemiddelde.",
+          "message": "Een ander gemiddelde verklaart geen meting boven de warmste beginwaarde."
+        }
+      ]
+    },
+    {
+      "id": "07-022",
+      "difficulty": 1,
+      "question": "Je smelt 35,0 g ijs dat al op het smeltpunt is. Gebruik $L_{\\mathrm s}=334\\ \\text{kJ/kg}$. Hoeveel energie in kJ vraagt volledig smelten?",
+      "solution": [
+        "$0{,}0350\\ \\text{kg}\\cdot334\\ \\text{kJ/kg}=11{,}69\\ \\text{kJ}\\approx11{,}7\\ \\text{kJ}$."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "independent",
+      "type": "decimal",
+      "unit": "kJ",
+      "answer": 11.69,
+      "hints": [
+        "De tabelwaarde geldt per kilogram. Zet 35,0 g om naar kilogram."
+      ],
+      "feedback": [
+        {
+          "answer": 11690,
+          "message": "De tabelwaarde geldt per kilogram. Zet 35,0 g om naar kilogram."
+        }
+      ],
+      "tolerance": 0.055
+    },
+    {
+      "id": "07-023",
+      "difficulty": 2,
+      "question": "Vloeibaar zuiver water bevriest bij zijn evenwichtstemperatuur onder constante druk. Hoe beschrijf je de energiestroom vanuit het perspectief van het water?",
+      "solution": [
+        "Bij bevriezing geeft het water latente warmte af, ook als de temperatuur tijdens de overgang gelijk blijft."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "independent",
+      "type": "choice",
+      "choices": [
+        "Het water neemt energie op.",
+        "Het water staat energie af.",
+        "De energie-uitwisseling is nul.",
+        "De afgifte begint pas bij afkoeling van het ijs."
+      ],
+      "answer": "Het water staat energie af.",
+      "feedback": [
+        {
+          "answer": "Het water neemt energie op.",
+          "message": "Bij smelten gaat energie naar het water. Bevriezen keert die overdracht om."
+        },
+        {
+          "answer": "De energie-uitwisseling is nul.",
+          "message": "Een constante temperatuur laat ruimte voor verandering van fase."
+        },
+        {
+          "answer": "De afgifte begint pas bij afkoeling van het ijs.",
+          "message": "Tijdens de faseovergang wordt al energie afgegeven aan de omgeving."
+        }
+      ]
+    },
+    {
+      "id": "07-024",
+      "difficulty": 3,
+      "question": "Een ijsmonster van 0,200 kg begint 10 K onder zijn smelttemperatuur. Gebruik voor ijs $c=2{,}10\\ \\text{kJ/(kg·K)}$ en $L_{\\mathrm s}=334\\ \\text{kJ/kg}$. Hoeveel kJ zijn nodig om het ijs helemaal te laten smelten?",
+      "solution": [
+        "Verwarm het ijs met $0{,}200\\ \\text{kg}\\cdot2{,}10\\ \\text{kJ/(kg·K)}\\cdot10\\ \\text{K}=4{,}20\\ \\text{kJ}$. Volledig smelten vraagt vervolgens $66{,}8\\ \\text{kJ}$. Samen is dit $71{,}0\\ \\text{kJ}$."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "independent",
+      "type": "numeric",
+      "unit": "kJ",
+      "answer": 71,
+      "hints": [
+        "Voeg de energie toe voor de stijging van de ijstemperatuur tot het smeltpunt."
+      ],
+      "feedback": [
+        {
+          "answer": 67,
+          "message": "Voeg de energie toe voor de stijging van de ijstemperatuur tot het smeltpunt."
+        }
+      ]
+    },
+    {
+      "id": "07-025",
+      "difficulty": 2,
+      "question": "De opwarmgrafiek van een zuiver ijsmonster bij normale luchtdruk heeft een plateau van 6,3 kJ tot 23,0 kJ opgenomen energie. Hoeveel gram ijs smelt in dat interval? Neem $L_{\\mathrm s}=334\\ \\text{kJ/kg}$.",
+      "solution": [
+        "Het smelten vraagt $(23{,}0-6{,}3)\\ \\text{kJ}=16{,}7\\ \\text{kJ}$. Delen door $334\\ \\text{kJ/kg}$ geeft $0{,}0500\\ \\text{kg}=50{,}0\\ \\text{g}$."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "independent",
+      "type": "numeric",
+      "unit": "g",
+      "answer": 50,
+      "hints": [
+        "Het quotiënt met een tabelwaarde per kilogram geeft kilogram. Rapporteer daarna in gram."
+      ],
+      "feedback": [
+        {
+          "answer": 0.05,
+          "message": "Het quotiënt met een tabelwaarde per kilogram geeft kilogram. Rapporteer daarna in gram."
+        }
+      ]
+    },
+    {
+      "id": "07-026",
+      "difficulty": 4,
+      "question": "Een ideale mengbeker bevat 100 g water bij 16,0 °C. Voeg 30,0 g ijs op het smeltpunt toe. Neem $c_{\\mathrm w}=4{,}18\\ \\text{kJ/(kg·K)}$, $L_{\\mathrm s}=334\\ \\text{kJ/kg}$ en geen verlies. Hoeveel gram ijs blijft over? Rond af op één decimaal.",
+      "solution": [
+        "Het water kan $0{,}100\\ \\text{kg}\\cdot4{,}18\\ \\text{kJ/(kg·K)}\\cdot16{,}0\\ \\text{K}=6{,}688\\ \\text{kJ}$ afstaan. Dat smelt $6{,}688\\ \\text{kJ}/(334\\ \\text{kJ/kg})\\approx0{,}0200\\ \\text{kg}=20{,}0\\ \\text{g}$. Er blijft $10{,}0\\ \\text{g}$ over."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "challenge",
+      "type": "decimal",
+      "unit": "g",
+      "answer": 10.0,
+      "hints": [
+        "Verwar de gesmolten massa niet met wat overblijft. Trek de gesmolten massa van 30,0 g af."
+      ],
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Verwar de gesmolten massa niet met wat overblijft. Trek de gesmolten massa van 30,0 g af."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-027",
+      "difficulty": 3,
+      "question": "Een verwarmer levert energie aan een vat. Een thermometer blijft enige tijd op dezelfde waarde staan. Welke aanvullende waarneming ondersteunt de verklaring dat een zuiver monster op zijn smeltpunt zit?",
+      "solution": [
+        "De combinatie van een stabiele temperatuur en een afnemende hoeveelheid vaste stof ondersteunt smelten."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "mode": "independent",
+      "type": "choice",
+      "choices": [
+        "De toevoer is in het interval constant.",
+        "De aflezing heeft twee decimalen.",
+        "Het vermogen is uitgedrukt in watt.",
+        "De vaste fase neemt zichtbaar af."
+      ],
+      "answer": "De vaste fase neemt zichtbaar af.",
+      "feedback": [
+        {
+          "answer": "De toevoer is in het interval constant.",
+          "message": "Ook een constant vermogen kan door constant verlies worden gecompenseerd."
+        },
+        {
+          "answer": "De aflezing heeft twee decimalen.",
+          "message": "De weergave zegt weinig over de aanwezigheid van twee fasen."
+        },
+        {
+          "answer": "Het vermogen is uitgedrukt in watt.",
+          "message": "De vermogenseenheid alleen vertelt niet wat de toegevoerde energie met het monster doet."
+        }
+      ]
+    },
+    {
+      "id": "07-028",
+      "difficulty": 2,
+      "question": "Orden de gebeurtenissen in de ontwikkeling van het begrip warmte, van oud naar recent.",
+      "solution": [
+        "Blacks Glasgow-onderzoek dateert van rond 1761. De collegedruk kwam in 1803. De vroege vloeistofproeven dateren van 1845 en de uitgebreide publicatie van 1850."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "independent",
+      "type": "order",
+      "answer": [
+        "Black onderzoekt smeltend ijs in Glasgow",
+        "Robison publiceert Blacks colleges",
+        "Joule beschrijft vroege proeven met vloeistofwrijving in 1845",
+        "Joule publiceert zijn uitgebreide roerproeven in 1850"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Robison publiceert Blacks colleges",
+            "Black onderzoekt smeltend ijs in Glasgow",
+            "Joule beschrijft vroege proeven met vloeistofwrijving in 1845",
+            "Joule publiceert zijn uitgebreide roerproeven in 1850"
+          ],
+          "message": "Blacks colleges werden na zijn overlijden uitgegeven. Het experimentele werk in Glasgow ging aan de uitgave vooraf."
+        }
+      ]
+    },
+    {
+      "id": "07-029",
+      "difficulty": 2,
+      "question": "In een moderne nabootsing van een roerproef neemt een calorimeter 480 J op. Zijn temperatuur stijgt 0,80 K. Wat is zijn effectieve warmtecapaciteit in J/K?",
+      "solution": [
+        "De energie per kelvin is $480\\ \\text{J}/(0{,}80\\ \\text{K})=600\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "mode": "independent",
+      "type": "numeric",
+      "unit": "J/K",
+      "answer": 600,
+      "hints": [
+        "Voor energie per kelvin deel je door de temperatuurstijging."
+      ],
+      "feedback": [
+        {
+          "answer": 384,
+          "message": "Voor energie per kelvin deel je door de temperatuurstijging."
+        }
+      ]
+    },
+    {
+      "id": "07-030",
+      "difficulty": 1,
+      "question": "Een calorimeter geeft in drie herhalingen 28,8 °C, 29,0 °C en 28,9 °C. Hoe groot is het bereik tussen hoogste en laagste aflezing in K?",
+      "solution": [
+        "Het gevraagde bereik is $(29{,}0-28{,}8)\\ \\text{K}=0{,}2\\ \\text{K}$."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "independent",
+      "type": "decimal",
+      "unit": "K",
+      "answer": 0.2,
+      "hints": [
+        "Gebruik het hele bereik van de laagste tot de hoogste aflezing."
+      ],
+      "feedback": [
+        {
+          "answer": 0.1,
+          "message": "Gebruik het hele bereik van de laagste tot de hoogste aflezing."
+        }
+      ],
+      "tolerance": 0.011
+    },
+    {
+      "id": "07-031",
+      "difficulty": 3,
+      "question": "Een lichte beker neemt als enige correctie op het ideale mengmodel $6{,}00\\ \\text{J/K}$ mee aan de koude kant. Twee gelijke porties water hebben elk een warmtecapaciteit van $400\\ \\text{J/K}$ en beginnen op 20,0 en 40,0 °C. Bereken de voorspelde eindtemperatuur in °C op één decimaal.",
+      "solution": [
+        "Ten opzichte van de koude begintemperatuur is er $400\\ \\text{J/K}\\cdot20{,}0\\ \\text{K}=8000\\ \\text{J}$ beschikbaar. Dit leidt tot $8000\\ \\text{J}/(806\\ \\text{J/K})\\approx9{,}93\\ \\text{K}$ stijging. De eindtemperatuur is ongeveer $29{,}9\\ ^\\circ\\text{C}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "decimal",
+      "unit": "°C",
+      "answer": 29.9,
+      "hints": [
+        "De beker warmt mee op. Neem zijn capaciteit op bij het totaal."
+      ],
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "De beker warmt mee op. Neem zijn capaciteit op bij het totaal."
+        }
+      ],
+      "tolerance": 0.049
+    },
+    {
+      "id": "07-032",
+      "difficulty": 2,
+      "question": "Twee sensoren hebben elk een maximale leesafwijking van 0,15 K. Je kent hun onderlinge foutverband niet. Welke bovengrens geldt dan voor de afleesfout in het verschil, in K?",
+      "solution": [
+        "De fouten kunnen tegengesteld zijn. Het verschil kan dan maximaal $0{,}15\\ \\text{K}+0{,}15\\ \\text{K}=0{,}30\\ \\text{K}$ afwijken."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "mode": "independent",
+      "type": "decimal",
+      "unit": "K",
+      "answer": 0.3,
+      "hints": [
+        "De fout in elk van beide metingen kan in het minst gunstige geval aan de afwijking bijdragen."
+      ],
+      "feedback": [
+        {
+          "answer": 0.15,
+          "message": "De fout in elk van beide metingen kan in het minst gunstige geval aan de afwijking bijdragen."
+        }
+      ],
+      "tolerance": 0.006
+    },
+    {
+      "id": "07-033",
+      "difficulty": 2,
+      "question": "Je meet een mengtemperatuur met een beker die aanvankelijk bij het koude water in evenwicht moet zijn. Zet de handelingen in volgorde, vanaf de voorbereiding tot de registratie van de eindtemperatuur.",
+      "solution": [
+        "Bereid eerst de koude kant voor, meet dan de warme begintemperatuur, meng vervolgens en registreer de uitkomst."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "independent",
+      "type": "order",
+      "answer": [
+        "Laat beker en koude portie in evenwicht komen",
+        "Meet de warme portie vlak voor het schenken",
+        "Voeg de warme portie toe en meng kort",
+        "Registreer de eindtemperatuur"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Meet de warme portie vlak voor het schenken",
+            "Laat beker en koude portie in evenwicht komen",
+            "Voeg de warme portie toe en meng kort",
+            "Registreer de eindtemperatuur"
+          ],
+          "message": "Meet de warme portie zo laat mogelijk vóór het schenken, zodra de koude kant klaar is."
+        }
+      ]
+    },
+    {
+      "id": "07-034",
+      "difficulty": 4,
+      "question": "Een mengcalorimeter eindigt steeds lager dan het model met alleen water voorspelt. Je wilt testen of verlies naar de kamer een rol speelt. Welke herhaling brengt die verklaring het directst in beeld?",
+      "solution": [
+        "Met hetzelfde vat en dezelfde porties varieer je hoofdzakelijk de warmte-uitwisseling met de kamer. Een verschil in het gemeten verloop helpt de invloed daarvan bepalen."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "mode": "challenge",
+      "type": "choice",
+      "choices": [
+        "Gebruik zwaardere bekers met onbekende warmtecapaciteit.",
+        "Verander de watertemperaturen en houd het deksel af.",
+        "Verander de isolatie bij dezelfde beker en porties.",
+        "Lees met extra decimalen af bij één soort beker."
+      ],
+      "answer": "Verander de isolatie bij dezelfde beker en porties.",
+      "feedback": [
+        {
+          "answer": "Gebruik zwaardere bekers met onbekende warmtecapaciteit.",
+          "message": "Met andere bekers kan ook de warmtecapaciteit veranderen."
+        },
+        {
+          "answer": "Verander de watertemperaturen en houd het deksel af.",
+          "message": "Een andere temperatuur beïnvloedt zowel de mengvoorspelling als de uitwisseling."
+        },
+        {
+          "answer": "Lees met extra decimalen af bij één soort beker.",
+          "message": "Extra cijfers onderzoeken de invloed van de omgeving nog niet."
+        }
+      ]
+    }
+  ]
+}

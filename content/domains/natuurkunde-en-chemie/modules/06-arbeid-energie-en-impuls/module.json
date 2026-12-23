@@ -3,21 +3,172 @@
   "slug": "arbeid-energie-en-impuls",
   "title": "Arbeid, energie en impuls",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende tot negentiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 220,
   "prerequisites": [
-    4
+    3,
+    4,
+    5
   ],
   "topics": [
     "work",
     "energy",
     "energy-conservation",
     "power",
-    "momentum"
+    "momentum",
+    "mechanics-history",
+    "uncertainty"
   ],
-  "core_question": "Waarom zijn energie en impuls bruikbaarder dan kracht, en wat blijft er bij een proces gelijk?",
-  "summary": "Arbeid, kinetische en potentiële energie, energiebehoud, vermogen en impulsbehoud bij botsingen; hoe het begrip energie in de negentiende eeuw tot stand kwam.",
-  "lessons": []
+  "core_question": "Wat kun je uit arbeid, energie en impuls afleiden als je een beweging vóór en na een proces vergelijkt?",
+  "summary": "Bereken arbeid, mechanische energie en vermogen. Gebruik energie- en impulsbalansen om een model voor botsingen te toetsen aan metingen.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een botsing in twee gezichtspunten",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "arbeid",
+      "title": "Arbeid langs de baan",
+      "file": "02-arbeid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "mechanische-energie",
+      "title": "Kinetische en potentiële energie",
+      "file": "03-mechanische-energie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "energiebehoud-en-vermogen",
+      "title": "Energiebehoud en vermogen",
+      "file": "04-energiebehoud-en-vermogen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "impuls-en-botsingen",
+      "title": "Impuls, krachtstoot en botsingen",
+      "file": "05-impuls-en-botsingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van slingerkogels naar energiebehoud",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Botsingsgegevens, modellen en meetgrenzen",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt arbeid met een teken uit een krachtcomponent en verplaatsing of een kracht-plaatsgrafiek bepalen.",
+    "Je kunt kinetische energie en potentiële energie berekenen en de werkingsvoorwaarden van een mechanische energiebalans benoemen.",
+    "Je kunt gemiddeld vermogen en rendement berekenen en energie in kilowattuur relateren aan vermogen en tijd.",
+    "Je kunt impuls en krachtstoot berekenen en impulsbehoud bij botsingen met een verwaarloosbare uitwendige krachtstoot toepassen.",
+    "Je kunt met meetgrenzen beoordelen of impulsbehoud en een afname van kinetische energie verenigbaar zijn met gemeten botsingsgegevens.",
+    "Je kunt het verschil uitleggen tussen de historische maten voor beweging en de huidige impuls- en energiebalans."
+  ],
+  "glossary": [
+    {
+      "term": "Arbeid",
+      "definition": "Overdracht van energie door de werking van een kracht langs een verplaatsing, uitgedrukt in joule."
+    },
+    {
+      "term": "Kinetische energie",
+      "definition": "Energie die in een gekozen referentiestelsel samenhangt met de beweging van een voorwerp."
+    },
+    {
+      "term": "Potentiële energie",
+      "definition": "Energie die hoort bij de configuratie van een systeem, zoals de hoogte van een massa ten opzichte van de aarde of de vervorming van een veer."
+    },
+    {
+      "term": "Mechanische energie",
+      "definition": "Som van de kinetische en potentiële energiebijdragen in het gebruikte mechanische model."
+    },
+    {
+      "term": "Totaal energiebehoud",
+      "definition": "De totale energie van een geïsoleerd systeem blijft constant als je alle energievormen meetelt."
+    },
+    {
+      "term": "Vermogen",
+      "definition": "Overgedragen energie per tijdseenheid, uitgedrukt in watt."
+    },
+    {
+      "term": "Rendement",
+      "definition": "Verhouding van de nuttig geleverde tot de toegevoerde energie over hetzelfde interval."
+    },
+    {
+      "term": "Impuls",
+      "definition": "Gerichte grootheid die gelijk is aan massa maal snelheid."
+    },
+    {
+      "term": "Krachtstoot",
+      "definition": "Opgetelde werking van een kracht over een tijdsinterval. Die van de nettokracht geeft de impulsverandering."
+    },
+    {
+      "term": "Elastische botsing",
+      "definition": "Botsing waarbij de totale kinetische energie van de lichamen vóór en na het contact gelijk is."
+    },
+    {
+      "term": "Inelastische botsing",
+      "definition": "Botsing waarbij de totale kinetische energie van de lichamen afneemt. In het volledig inelastische geval hebben de lichamen na contact een gemeenschappelijke snelheid."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Arbeid door een constante kracht",
+      "latex": "W = Fs\\cos\\theta",
+      "usage": "Gebruik de hoek tussen kracht en verplaatsing."
+    },
+    {
+      "name": "Arbeid-energierelatie",
+      "latex": "W_{\\mathrm{net}} = \\Delta E_{\\mathrm{k}},\\qquad E_{\\mathrm{k}}=\\tfrac12 mv^2",
+      "usage": "Vergelijk twee toestanden van een puntmassa."
+    },
+    {
+      "name": "Verandering van zwaarte-energie",
+      "latex": "\\Delta E_{\\mathrm{z}} = mg\\Delta h",
+      "usage": "Neem de lokale zwaarteveldsterkte als constant."
+    },
+    {
+      "name": "Energie van een lineaire veer",
+      "latex": "E_{\\mathrm{veer}}=\\tfrac12 kx^2",
+      "usage": "Meet de vervorming vanaf de ontspannen toestand."
+    },
+    {
+      "name": "Gemiddeld vermogen en rendement",
+      "latex": "P_{\\mathrm{gem}}=W/\\Delta t,\\qquad \\eta=E_{\\mathrm{nuttig}}/E_{\\mathrm{in}}",
+      "usage": "Vergelijk voor rendement de energiesommen over hetzelfde tijdsinterval."
+    },
+    {
+      "name": "Impuls en krachtstoot",
+      "latex": "\\vec p=m\\vec v,\\qquad\\Delta\\vec p=\\vec J_{\\mathrm{net}}",
+      "usage": "Gebruik tekens of vectorcomponenten langs een gekozen as."
+    }
+  ],
+  "timeline": [
+    "huygens-botsingen-1669",
+    "leibniz-vis-viva-1686",
+    "du-chatelet-institutions-1740",
+    "helmholtz-energiebehoud-1847"
+  ],
+  "people": [
+    "christiaan-huygens",
+    "leibniz",
+    "emilie-du-chatelet",
+    "hermann-von-helmholtz"
+  ]
 }

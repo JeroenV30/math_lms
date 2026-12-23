@@ -6,6 +6,7 @@ Dit script voegt die samen en verwijdert daarna de additions.json.
 
     python scripts/merge_additions.py geschiedenis            # samenvoegen
     python scripts/merge_additions.py geschiedenis --dry-run  # alleen tonen
+    python scripts/merge_additions.py geschiedenis --modules 02 03  # alleen deze batch
 
 Bestaande id's worden niet overschreven: een dubbel id wordt gemeld en overgeslagen,
 behalve dat de lijst `modules` van een bestaand item wordt aangevuld.
@@ -14,6 +15,7 @@ Daarna krijgt elke gebeurtenis en persoon waarnaar een module.json verwijst (tim
 people) die module in haar lijst `modules`, ook als er geen additions.json was.
 """
 
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -49,12 +51,11 @@ def merge_items(existing: list, new: list, kind: str, source: str) -> int:
     return added
 
 
-def link_modules(course_dir: Path, items: list, field: str, kind: str) -> bool:
+def link_modules(modules: list, items: list, field: str, kind: str) -> bool:
     """Zet elke module die naar een item verwijst in de lijst `modules` van dat item."""
     by_id = {item['id']: item for item in items}
     changed = False
-    for path in sorted(course_dir.glob('modules/*/module.json')):
-        module = load(path, {})
+    for module in modules:
         for item_id in module.get(field, []):
             item = by_id.get(item_id)
             if item is not None and module['id'] not in item.setdefault('modules', []):
@@ -64,12 +65,14 @@ def link_modules(course_dir: Path, items: list, field: str, kind: str) -> bool:
     return changed
 
 
-def main() -> int:
-    if len(sys.argv) < 2:
-        print(__doc__)
-        return 1
-
-    domain, dry_run = sys.argv[1], '--dry-run' in sys.argv
+def main(argv=None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument('domain', metavar='domein')
+    parser.add_argument('--dry-run', action='store_true', help='Toon de wijzigingen zonder op te slaan.')
+    parser.add_argument('--modules', nargs='+', type=int, metavar='nummer',
+                        help='Verwerk alleen de toevoegingen en verwijzingen van deze modules.')
+    args = parser.parse_args(argv)
+    domain = args.domain
     course_dir = ROOT / domain
     if not (course_dir / 'course.json').exists():
         print(f'Onbekend domein: {domain}')
@@ -83,6 +86,15 @@ def main() -> int:
     timeline = load(timeline_path, {'events': []})
     people = load(people_path, {people_key: []})
     files = sorted(course_dir.glob('modules/*/additions.json'))
+    modules = {p.parent: load(p, {}) for p in sorted(course_dir.glob('modules/*/module.json'))}
+    if args.modules:
+        selected = set(args.modules)
+        modules = {folder: m for folder, m in modules.items() if m.get('id') in selected}
+        missing = selected - {m['id'] for m in modules.values()}
+        if missing:
+            print(f'Onbekende modules in {domain}: {sorted(missing)}')
+            return 1
+        files = [p for p in files if p.parent in modules]
 
     for path in files:
         source = path.parent.name
@@ -96,14 +108,15 @@ def main() -> int:
                 topics += 1
         print(f'{source}: {events} gebeurtenissen, {persons} personen, {topics} onderwerpen')
 
-    linked = link_modules(course_dir, timeline['events'], 'timeline', 'gebeurtenis')
-    linked = link_modules(course_dir, people[people_key], 'people', 'persoon') or linked
+    batch = list(modules.values())
+    linked = link_modules(batch, timeline['events'], 'timeline', 'gebeurtenis')
+    linked = link_modules(batch, people[people_key], 'people', 'persoon') or linked
 
     if not files and not linked:
         print('Geen additions.json gevonden, en alle verwijzingen kloppen al.')
         return 0
 
-    if dry_run:
+    if args.dry_run:
         print('(dry run: niets opgeslagen)')
         return 0
 

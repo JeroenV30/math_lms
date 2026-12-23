@@ -3,10 +3,10 @@
   "slug": "warmte-en-temperatuur",
   "title": "Warmte en temperatuur",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Achttiende en negentiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     6
   ],
@@ -14,9 +14,51 @@
     "temperature",
     "heat",
     "heat-capacity",
-    "phase-transitions"
+    "phase-transitions",
+    "uncertainty",
+    "energy-conservation"
   ],
-  "core_question": "Is warmte een stof, een beweging of een vorm van energie?",
+  "core_question": "Hoe kun je uit temperatuur, massa en fase afleiden hoeveel energie wordt overgedragen?",
   "summary": "Temperatuurschalen, warmtecapaciteit, calorimetrie en faseovergangen, met de proeven van Black en Joule als historische lijn.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt warmte, temperatuur, arbeid en inwendige energie onderscheiden en geleiding, convectie en straling herkennen.",
+    "Je kunt temperaturen omrekenen tussen Celsius en kelvin en een temperatuurverschil met afleesgrenzen beoordelen.",
+    "Je kunt met warmtecapaciteit, temperatuurverandering en vermogen voorspellen hoeveel energie of tijd opwarming vraagt.",
+    "Je kunt voor een calorimetrische mengproef de eindtemperatuur of een onbekende warmtecapaciteit berekenen en de aannames toetsen.",
+    "Je kunt een opwarmcurve met een faseovergang lezen en met latente warmte bepalen hoeveel stof van fase verandert.",
+    "Je kunt uitleggen welke waarnemingen Black en Joule gebruikten om temperatuur en energieoverdracht met elkaar in verband te brengen."
+  ],
+  "glossary": [
+    {"term": "Temperatuur", "definition": "Toestandsgrootheid die bij thermisch contact de richting van de netto warmteoverdracht helpt bepalen."},
+    {"term": "Thermisch evenwicht", "definition": "Toestand waarin twee thermisch gekoppelde systemen geen netto warmte uitwisselen."},
+    {"term": "Kelvin", "definition": "SI-eenheid van thermodynamische temperatuur met symbool K."},
+    {"term": "Warmte", "definition": "Energieoverdracht door een temperatuurverschil, uitgedrukt in joule."},
+    {"term": "Inwendige energie", "definition": "Energie van de microscopische bewegingen en interacties binnen een systeem."},
+    {"term": "Geleiding", "definition": "Energieoverdracht door materie zonder netto verplaatsing van die materie langs het overdrachtspad."},
+    {"term": "Convectie", "definition": "Transport van energie door de verplaatsing van vloeistof of gas."},
+    {"term": "Warmtestraling", "definition": "Energieoverdracht via elektromagnetische straling die een voorwerp door zijn temperatuur kan uitzenden."},
+    {"term": "Warmtecapaciteit", "definition": "Energie die een lichaam per kelvin temperatuurstijging opneemt onder vastgelegde omstandigheden."},
+    {"term": "Soortelijke warmtecapaciteit", "definition": "Warmtecapaciteit per kilogram van een materiaal."},
+    {"term": "Calorimetrie", "definition": "Methode om energieoverdracht of warmtecapaciteit uit onder meer temperatuurmetingen te bepalen."},
+    {"term": "Faseovergang", "definition": "Verandering waarbij stof overgaat van de ene fase naar een andere."},
+    {"term": "Soortelijke latente warmte", "definition": "Grootte van de warmteoverdracht per kilogram bij een faseovergang onder de gekozen omstandigheden."}
+  ],
+  "formulas": [
+    {"name": "Celsius naar kelvin", "latex": "T = (t_{\\mathrm C}+273{,}15)\\ \\text{K}", "usage": "Gebruik de Celsiusgetalswaarde van de absolute toestand en tel de schaalverschuiving op.", "origin": "De kelvin en de graad Celsius hebben per definitie dezelfde stapgrootte."},
+    {"name": "Energie door warmteoverdracht in één fase", "latex": "Q = C\\,\\Delta T = m c\\,\\Delta T", "usage": "Gebruik een bij benadering constante warmtecapaciteit in het gekozen temperatuurtraject.", "origin": "De warmtecapaciteit geeft aan hoeveel energie nodig is per kelvin."},
+    {"name": "Mengbalans", "latex": "\\sum_i C_i(T_{\\mathrm f}-T_i)=0", "usage": "Gebruik dit als de opstelling thermisch geïsoleerd is en er geen faseovergang plaatsvindt.", "origin": "Energiebehoud voor alle onderdelen samen."},
+    {"name": "Faseovergang", "latex": "|Q|=mL", "usage": "Bereken de grootte van de uitwisseling voor de massa die van fase verandert.", "origin": "De soortelijke latente warmte geeft de energie per kilogram voor de overgang."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Een vat met roerschoepen", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "temperatuur-meten", "title": "Temperatuur meten", "file": "02-temperatuur-meten.md", "kind": "theory"},
+    {"slug": "warmtecapaciteit", "title": "Warmtecapaciteit", "file": "03-warmtecapaciteit.md", "kind": "theory"},
+    {"slug": "calorimetrie", "title": "Energieboekhouding bij mengen", "file": "04-calorimetrie.md", "kind": "theory"},
+    {"slug": "faseovergangen", "title": "Faseovergangen", "file": "05-faseovergangen.md", "kind": "theory"},
+    {"slug": "geschiedenis", "title": "Black en Joule", "file": "06-geschiedenis.md", "kind": "history"},
+    {"slug": "practicum", "title": "Een mengproef met twee bekers", "file": "07-practicum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["black-latente-warmte-1761", "joule-mechanisch-warmte-equivalent-1850"],
+  "people": ["joseph-black", "james-prescott-joule"]
 }

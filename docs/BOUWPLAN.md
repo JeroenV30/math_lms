@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 131 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 128 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 53 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 50 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **131** |
+| | **Totaal** | **128** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 06–08, *Energie en warmte*.
+De volgende batch is Natuurkunde & chemie 09–10, het begin van *Materie, atomen en het periodiek systeem*.
+
+## Afgerond · Energie en warmte
+
+Natuurkunde & chemie 06–08 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen en zes diagrammen.
+
+- 06 · [Arbeid, energie en impuls](../content/domains/natuurkunde-en-chemie/modules/06-arbeid-energie-en-impuls/module.json). In een interactieve botsingsproef verander je de massa van een kar. Je vergelijkt de impuls en de kinetische energie vóór en na een elastische of volledig inelastische botsing.
+- 07 · [Warmte en temperatuur](../content/domains/natuurkunde-en-chemie/modules/07-warmte-en-temperatuur/module.json). Vanuit de roerproef van Joule onderzoek je hoe arbeid en opwarming samenhangen. Je toetst met mengproeven of je de warmtecapaciteit van de beker kunt verwaarlozen.
+- 08 · [Gassen en thermodynamica](../content/domains/natuurkunde-en-chemie/modules/08-gassen-en-thermodynamica/module.json). Je onderzoekt het verband tussen gasdruk en volume, volgt energie tijdens verschillende processen en berekent de rendementsgrens van een warmtemachine.
 
 ## Afgerond · Beweging en krachten
 

@@ -1,0 +1,961 @@
+{
+  "exercises": [
+    {
+      "id": "06-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een constante horizontale kracht van $15\\ \\text{N}$ werkt naar rechts terwijl een kist $4\\ \\text{m}$ naar rechts schuift. Bereken de arbeid van deze kracht in J.",
+      "answer": 60,
+      "solution": [
+        "De kracht staat langs de verplaatsing en wijst dezelfde kant op.",
+        "$(15\\ \\text{N})(4\\ \\text{m})=60\\ \\text{J}$."
+      ],
+      "topics": [
+        "work"
+      ],
+      "unit": "J",
+      "hints": [
+        "Gebruik de krachtcomponent langs de verplaatsing."
+      ],
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "De waarde 15 is de kracht in N. Vermenigvuldig haar met de afstand in m."
+        }
+      ]
+    },
+    {
+      "id": "06-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een constante kracht wordt bij een rechte verplaatsing eerst evenwijdig aan en daarna loodrecht op de verplaatsing gezet. De krachtgrootte en afstand blijven gelijk. Wat doet de arbeid van de kracht?",
+      "answer": "Ze gaat van positief naar nul.",
+      "solution": [
+        "Bij een hoek van 0° werkt de volledige kracht langs de baan. Bij 90° is de projectie nul."
+      ],
+      "topics": [
+        "work"
+      ],
+      "choices": [
+        "Ze blijft gelijk en positief.",
+        "Ze gaat van positief naar negatief.",
+        "Ze gaat van positief naar nul.",
+        "Ze gaat van nul naar positief."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze blijft gelijk en positief.",
+          "message": "De component langs de verplaatsing verandert door de hoek."
+        },
+        {
+          "answer": "Ze gaat van positief naar negatief.",
+          "message": "Bij een rechte hoek is de parallelle component nul."
+        },
+        {
+          "answer": "Ze gaat van nul naar positief.",
+          "message": "In de eerste stand is de krachtcomponent maximaal."
+        }
+      ]
+    },
+    {
+      "id": "06-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kar rolt horizontaal naar rechts met constante snelheid. Je duwt naar rechts en de weerstand is even groot en wijst naar links. Welke bewering over de arbeiden klopt?",
+      "answer": "De duwkracht positief, de weerstand negatief.",
+      "solution": [
+        "Over een verplaatsing naar rechts hebben de twee krachten gelijke bijdragen met tegengesteld teken."
+      ],
+      "topics": [
+        "work"
+      ],
+      "choices": [
+        "Beide krachten verrichten nul arbeid.",
+        "De duwkracht positief, de weerstand negatief.",
+        "Beide krachten verrichten positieve arbeid.",
+        "De duwkracht positief, de weerstand verricht nul arbeid."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide krachten verrichten nul arbeid.",
+          "message": "Alleen de som van de arbeiden is nul."
+        },
+        {
+          "answer": "Beide krachten verrichten positieve arbeid.",
+          "message": "De weerstand wijst in de tegengestelde richting."
+        },
+        {
+          "answer": "De duwkracht positief, de weerstand verricht nul arbeid.",
+          "message": "Een tegengestelde component levert een negatieve bijdrage."
+        }
+      ]
+    },
+    {
+      "id": "06-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een blok schuift $3\\ \\text{m}$ naar links terwijl de constante wrijvingskracht van $18\\ \\text{N}$ naar rechts wijst. Wat is de arbeid door deze kracht, met teken, in J?",
+      "answer": -54,
+      "solution": [
+        "De kracht en verplaatsing zijn tegengesteld.",
+        "$W=(-18\\ \\text{N})(3\\ \\text{m})=-54\\ \\text{J}$."
+      ],
+      "topics": [
+        "work"
+      ],
+      "unit": "J",
+      "hints": [
+        "Projecteer de kracht op de richting waarin het blok schuift."
+      ],
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "De grootte klopt. De kracht wijst tegen de verplaatsing in en haar arbeid is negatief."
+        }
+      ]
+    },
+    {
+      "id": "06-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kar gaat van $x=0\\ \\text{m}$ naar $x=2\\ \\text{m}$. De getekende krachtcomponent in de $x$-richting loopt rechtlijnig op van $4\\ \\text{N}$ naar $12\\ \\text{N}$. Bereken de arbeid in J.",
+      "answer": 16,
+      "solution": [
+        "De gemiddelde component bij een lineair verband is $8\\ \\text{N}$.",
+        "$(8\\ \\text{N})(2\\ \\text{m})=16\\ \\text{J}$."
+      ],
+      "topics": [
+        "work"
+      ],
+      "unit": "J",
+      "hints": [
+        "Vind het oppervlak van het trapezium tussen de grafieklijn en de as."
+      ],
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "De waarde 12 N geldt alleen aan het eind. De gemiddelde kracht is 8 N."
+        }
+      ]
+    },
+    {
+      "id": "06-006",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen in volgorde van een grafiek van Fₓ tegen x naar één getal voor arbeid. Een voorwerp beweegt steeds in positieve x-richting.",
+      "answer": [
+        "Lees de positiegrenzen van het traject af.",
+        "Verdeel het begrensde gebied in eenvoudige vormen.",
+        "Bereken de vormoppervlakken met het teken van Fₓ.",
+        "Tel de bijdragen op en schrijf de uitkomst in J."
+      ],
+      "solution": [
+        "Baken eerst af welk gebied meetelt en ontleed en sommeert daarna de getekende oppervlakken."
+      ],
+      "topics": [
+        "work"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Verdeel het begrensde gebied in eenvoudige vormen.",
+            "Lees de positiegrenzen van het traject af.",
+            "Bereken de vormoppervlakken met het teken van Fₓ.",
+            "Tel de bijdragen op en schrijf de uitkomst in J."
+          ],
+          "message": "De positiegrenzen bepalen welke delen van de grafiek je moet verdelen."
+        }
+      ]
+    },
+    {
+      "id": "06-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een puntmassa van $4\\ \\text{kg}$ beweegt met $3\\ \\text{m/s}$. Bereken haar kinetische energie in J.",
+      "answer": 18,
+      "solution": [
+        "$E_{\\mathrm{k}}=\\tfrac12(4\\ \\text{kg})(3\\ \\text{m/s})^2=18\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "unit": "J",
+      "hints": [
+        "Kwadrateer de snelheid en vermenigvuldig met de halve massa."
+      ],
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "De factor een half hoort bij de kinetische energie."
+        }
+      ]
+    },
+    {
+      "id": "06-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee identieke karren bewegen langs één as. De ene gaat met 3 m/s naar links en de andere met 3 m/s naar rechts. Welke vergelijking van hun kinetische energieën klopt?",
+      "answer": "De twee energieën zijn gelijk.",
+      "solution": [
+        "De grootte van de snelheid en de massa zijn bij beide gelijk. In de formule valt de bewegingsrichting weg."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "choices": [
+        "De twee energieën zijn gelijk.",
+        "De linkerkar heeft negatieve energie.",
+        "Hun twee energieën tellen op tot nul.",
+        "De rechterkar heeft tweemaal zoveel energie."
+      ],
+      "feedback": [
+        {
+          "answer": "De linkerkar heeft negatieve energie.",
+          "message": "De getekende snelheid wordt gekwadrateerd."
+        },
+        {
+          "answer": "Hun twee energieën tellen op tot nul.",
+          "message": "Elke energiebijdrage is positief."
+        },
+        {
+          "answer": "De rechterkar heeft tweemaal zoveel energie.",
+          "message": "Hun massa en snelheidsgrootte zijn gelijk."
+        }
+      ]
+    },
+    {
+      "id": "06-009",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een werktuig van $2{,}0\\ \\text{kg}$ wordt $1{,}5\\ \\text{m}$ opgetild. Gebruik $g=9{,}81\\ \\text{m/s}^2$. Geef de toename van de zwaarte-energie in J, afgerond op één decimaal.",
+      "answer": 29.4,
+      "solution": [
+        "$\\Delta E_{\\mathrm{z}}=(2{,}0\\ \\text{kg})(9{,}81\\ \\text{m/s}^2)(1{,}5\\ \\text{m})=29{,}43\\ \\text{J}$.",
+        "Afgerond is dit $29{,}4\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "unit": "J",
+      "hints": [
+        "Gebruik het hoogteverschil in het product met de grootte van de zwaartekracht."
+      ],
+      "feedback": [
+        {
+          "answer": -29.4,
+          "message": "Bij stijgen neemt de zwaarte-energie toe. De arbeid van de zwaartekracht heeft juist het negatieve teken."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "06-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee puntmassa’s glijden vanuit stilstand over twee verschillende wrijvingsloze banen met gelijk hoogteverlies. De zwaartekracht is overal gelijk. Wat volgt voor de snelheidsgrootte aan het eind?",
+      "answer": "De twee snelheidsgroottes aan het eind zijn gelijk.",
+      "solution": [
+        "Per kilogram wordt dezelfde hoeveelheid zwaarte-energie omgezet in kinetische energie."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "choices": [
+        "Het voorwerp op de langste baan gaat aan het eind sneller.",
+        "Het voorwerp op de steilste baan gaat aan het eind sneller.",
+        "De zwaarste puntmassa gaat aan het eind sneller.",
+        "De twee snelheidsgroottes aan het eind zijn gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Het voorwerp op de langste baan gaat aan het eind sneller.",
+          "message": "Voor arbeid van de zwaartekracht telt het hoogteverschil."
+        },
+        {
+          "answer": "Het voorwerp op de steilste baan gaat aan het eind sneller.",
+          "message": "De grotere krachtcomponent kan over een kortere baan werken."
+        },
+        {
+          "answer": "De zwaarste puntmassa gaat aan het eind sneller.",
+          "message": "De massa valt weg uit de ideale energievergelijking."
+        }
+      ]
+    },
+    {
+      "id": "06-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale veer heeft $k=400\\ \\text{N/m}$ en is $5{,}0\\ \\text{cm}$ uitgerekt. Hoeveel energie in J is er ten opzichte van de ontspannen toestand opgeslagen? Rond af op twee decimalen.",
+      "answer": 0.5,
+      "solution": [
+        "De uitrekking is $0{,}050\\ \\text{m}$.",
+        "$E_{\\mathrm{veer}}=\\tfrac12(400\\ \\text{N/m})(0{,}050\\ \\text{m})^2=0{,}50\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "unit": "J",
+      "hints": [
+        "Zet de uitrekking om in meter en gebruik de driehoek onder de veerkrachtgrafiek."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "De kracht groeit vanaf nul. Gebruik de helft van de eindkracht voor de gemiddelde kracht."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "06-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ontspannen veer duwt na indrukken een blok weg. Het systeem omvat blok en veer. Wrijving en energieoverdracht van buitenaf zijn verwaarloosbaar. Hoe boek je de overgang?",
+      "answer": "Veerenergie daalt en kinetische energie stijgt.",
+      "solution": [
+        "De interne werking van de veer verplaatst energie tussen twee posten binnen hetzelfde systeem."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "choices": [
+        "Kinetische energie stijgt door arbeid over de systeemgrens.",
+        "Veerenergie daalt en kinetische energie stijgt.",
+        "Veerenergie en kinetische energie stijgen tegelijk.",
+        "Veerenergie blijft behouden en kinetische energie blijft nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Kinetische energie stijgt door arbeid over de systeemgrens.",
+          "message": "De veer ligt binnen de gekozen systeemgrens."
+        },
+        {
+          "answer": "Veerenergie en kinetische energie stijgen tegelijk.",
+          "message": "Als de veer ontspant, neemt de opgeslagen veerenergie af."
+        },
+        {
+          "answer": "Veerenergie blijft behouden en kinetische energie blijft nul.",
+          "message": "De interne omzetting kan de snelheid van het blok laten stijgen."
+        }
+      ]
+    },
+    {
+      "id": "06-013",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een blok van $2{,}0\\ \\text{kg}$ start vanuit stilstand, daalt $2{,}0\\ \\text{m}$ en bereikt $4{,}0\\ \\text{m/s}$. Neem $g=10\\ \\text{m/s}^2$. Hoeveel mechanische energie is afgenomen in J?",
+      "answer": 24,
+      "solution": [
+        "Het hoogteverlies geeft een afname van $40\\ \\text{J}$.",
+        "De kinetische energie neemt met $\\tfrac12(2{,}0\\ \\text{kg})(4{,}0\\ \\text{m/s})^2=16\\ \\text{J}$ toe.",
+        "Het mechanische totaal daalt $40\\ \\text{J}-16\\ \\text{J}=24\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "unit": "J",
+      "hints": [
+        "Trek van de afname in zwaarte-energie af wat het blok als kinetische energie terugkrijgt."
+      ],
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Je berekende de afname in zwaarte-energie. Een deel daarvan is zichtbaar als beweging."
+        }
+      ]
+    },
+    {
+      "id": "06-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een glijblok komt onderaan een helling langzamer aan dan het wrijvingsloze puntmassamodel voorspelt. Je meet massa, hoogteverlies en begin- en eindsnelheid. Wat volgt rechtstreeks uit deze metingen?",
+      "answer": "Je kunt de verandering van de mechanische energie berekenen.",
+      "solution": [
+        "De gemeten massa, snelheden en hoogtes bepalen de gebruikte kinetische en potentiële termen."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "choices": [
+        "Je kunt de temperatuurstijging van de helling afleiden.",
+        "Je kunt de weerstand op elk punt van de baan berekenen.",
+        "Je kunt de verandering van de mechanische energie berekenen.",
+        "Je kunt vaststellen dat het totale systeem energie heeft verloren."
+      ],
+      "feedback": [
+        {
+          "answer": "Je kunt de temperatuurstijging van de helling afleiden.",
+          "message": "Je hebt afzonderlijke temperatuurgegevens of een aanvullend warmtemodel nodig."
+        },
+        {
+          "answer": "Je kunt de weerstand op elk punt van de baan berekenen.",
+          "message": "Begin- en eindtoestanden leveren geen volledig plaatsafhankelijk krachtverloop."
+        },
+        {
+          "answer": "Je kunt vaststellen dat het totale systeem energie heeft verloren.",
+          "message": "De gemeten posten vormen slechts een deel van de totale energiebalans."
+        }
+      ]
+    },
+    {
+      "id": "06-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lier verricht in $25\\ \\text{s}$ precies $3500\\ \\text{J}$ nuttige arbeid. Bereken het gemiddelde nuttige vermogen in W.",
+      "answer": 140,
+      "solution": [
+        "$P_{\\mathrm{gem}}=(3500\\ \\text{J})/(25\\ \\text{s})=140\\ \\text{W}$."
+      ],
+      "topics": [
+        "power"
+      ],
+      "unit": "W",
+      "hints": [
+        "Bereken hoeveel joule gemiddeld per seconde wordt overgedragen."
+      ],
+      "feedback": [
+        {
+          "answer": 3500,
+          "message": "3500 J is de arbeid over de volledige proef. Verdeel die over 25 s."
+        }
+      ]
+    },
+    {
+      "id": "06-016",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een aandrijving neemt constant $1{,}50\\ \\text{kW}$ op gedurende $20{,}0\\ \\text{min}$. Hoeveel energie neemt ze in kWh op? Rond af op twee decimalen.",
+      "answer": 0.5,
+      "solution": [
+        "De duur is $20{,}0/60\\ \\text{h}=1/3\\ \\text{h}$.",
+        "$(1{,}50\\ \\text{kW})(1/3\\ \\text{h})=0{,}50\\ \\text{kWh}$."
+      ],
+      "topics": [
+        "power"
+      ],
+      "unit": "kWh",
+      "hints": [
+        "Zet minuten om in uren en vermenigvuldig met het vermogen in kilowatt."
+      ],
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Je vermenigvuldigde kilowatt met een tijd in minuten. Voor kWh is de tijd in uren nodig."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "06-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een hijssysteem neemt tijdens één hijsbeweging $5{,}0\\ \\text{kJ}$ op en levert $3{,}6\\ \\text{kJ}$ nuttig aan de last. Geef het rendement in procent.",
+      "answer": 72,
+      "solution": [
+        "$E_{\\mathrm{nuttig}}/E_{\\mathrm{in}}=(3{,}6\\ \\text{kJ})/(5{,}0\\ \\text{kJ})=0{,}72$.",
+        "Dit komt overeen met 72%."
+      ],
+      "topics": [
+        "power"
+      ],
+      "unit": "%",
+      "hints": [
+        "Zet het nuttige deel boven de toegevoerde hoeveelheid in de breuk."
+      ],
+      "feedback": [
+        {
+          "answer": 28,
+          "message": "Je berekende welk percentage niet in de nuttige output terechtkwam."
+        }
+      ]
+    },
+    {
+      "id": "06-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee lieren brengen dezelfde last van rust naar rust over hetzelfde hoogteverschil. Lier A doet dat in de helft van de tijd. Hoe verhouden hun gemiddelde nuttige vermogens voor het verhogen van de last zich?",
+      "answer": "Lier A levert tweemaal het nuttige vermogen van B.",
+      "solution": [
+        "De toename in zwaarte-energie is gelijk. De halvering van de benodigde tijd verdubbelt het gemiddelde vermogen."
+      ],
+      "topics": [
+        "power"
+      ],
+      "choices": [
+        "Beide lieren leveren hetzelfde gemiddelde nuttige vermogen.",
+        "Lier A levert de helft van het gemiddelde vermogen van B.",
+        "De verhouding volgt uit de massa die beide lieren optillen.",
+        "Lier A levert tweemaal het nuttige vermogen van B."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide lieren leveren hetzelfde gemiddelde nuttige vermogen.",
+          "message": "Ze leveren dezelfde nuttige energie over verschillende tijden."
+        },
+        {
+          "answer": "Lier A levert de helft van het gemiddelde vermogen van B.",
+          "message": "Delen door een korter tijdsinterval verhoogt het gemiddelde."
+        },
+        {
+          "answer": "De verhouding volgt uit de massa die beide lieren optillen.",
+          "message": "De nuttige energie is gelijk en de verhouding volgt uit de tijden."
+        }
+      ]
+    },
+    {
+      "id": "06-019",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kar van $0{,}50\\ \\text{kg}$ verandert van $-2{,}0\\ \\text{m/s}$ naar $+1{,}0\\ \\text{m/s}$. Bereken haar getekende impulsverandering in kg·m/s op één decimaal.",
+      "answer": 1.5,
+      "solution": [
+        "$p_{\\mathrm{i}}=-1{,}0\\ \\text{kg·m/s}$ en $p_{\\mathrm{f}}=+0{,}50\\ \\text{kg·m/s}$.",
+        "$\\Delta p=p_{\\mathrm{f}}-p_{\\mathrm{i}}=+1{,}5\\ \\text{kg·m/s}$."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "unit": "kg·m/s",
+      "hints": [
+        "Trek de getekende beginimpuls van de getekende eindimpuls af."
+      ],
+      "feedback": [
+        {
+          "answer": -0.5,
+          "message": "Als je het minteken van de beginsnelheid vergeet, onderschat je de verandering bij omkeren."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "06-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op de verticale as van een grafiek staat de resulterende horizontale kracht op een kar in N. De horizontale as toont de tijd in s. Wat is het getekende oppervlak tussen de grafiek en de tijdas?",
+      "answer": "De horizontale verandering van impuls.",
+      "solution": [
+        "Kracht maal tijd bevat de eenheid N·s. Het oppervlak geeft de horizontale krachtstoot."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "choices": [
+        "De netto arbeid in horizontale richting.",
+        "De horizontale verandering van impuls.",
+        "De gemiddelde horizontale kracht.",
+        "De eindsnelheid van de kar."
+      ],
+      "feedback": [
+        {
+          "answer": "De netto arbeid in horizontale richting.",
+          "message": "Arbeid vraagt optellen langs plaats, met een as in meter."
+        },
+        {
+          "answer": "De gemiddelde horizontale kracht.",
+          "message": "De gemiddelde kracht is het oppervlak gedeeld door de duur."
+        },
+        {
+          "answer": "De eindsnelheid van de kar.",
+          "message": "Voor snelheid heb je ook de massa en de beginsnelheid nodig."
+        }
+      ]
+    },
+    {
+      "id": "06-021",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar van $0{,}60\\ \\text{kg}$ rijdt met $+1{,}0\\ \\text{m/s}$ tegen een stilstaande kar van $0{,}90\\ \\text{kg}$. Ze koppelen. De uitwendige krachtstoot langs de as is verwaarloosbaar. Bereken hun eindsnelheid in m/s op één decimaal.",
+      "answer": 0.4,
+      "solution": [
+        "De totale beginimpuls is $+0{,}60\\ \\text{kg·m/s}$.",
+        "De gezamenlijke massa is $1{,}50\\ \\text{kg}$ en $v_{\\mathrm{f}}=(+0{,}60\\ \\text{kg·m/s})/(1{,}50\\ \\text{kg})=+0{,}4\\ \\text{m/s}$."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "unit": "m/s",
+      "hints": [
+        "Tel de beginimpulsen op en deel door de totale massa die na contact beweegt."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Dat is de snelheid van de eerste kar vóór contact. Ná contact rijdt de grotere gezamenlijke massa."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "06-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee karren botsen op een bijna wrijvingsloze horizontale rail. Waarom kan de totale horizontale impuls van beide karren constant blijven terwijl de afzonderlijke impulsen veranderen?",
+      "answer": "De interne krachtstoten heffen elkaar op.",
+      "solution": [
+        "Newtons derde wet laat de interne krachtbijdragen in elk tijdsdeel wegvallen in de som."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "choices": [
+        "De interne krachtstoten heffen elkaar op.",
+        "Beide karren krijgen door contact even grote versnellingen.",
+        "De contactkrachten werken alleen bij het loskomen van de karren.",
+        "De positieve asrichting maakt van beide impulsen gelijke getallen."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide karren krijgen door contact even grote versnellingen.",
+          "message": "Gelijke krachtgroottes hebben bij ongelijke massa’s niet noodzakelijk gelijke versnelling."
+        },
+        {
+          "answer": "De contactkrachten werken alleen bij het loskomen van de karren.",
+          "message": "Tijdens de hele contactduur kunnen beide impulsen veranderen."
+        },
+        {
+          "answer": "De positieve asrichting maakt van beide impulsen gelijke getallen.",
+          "message": "Een wisseling van richtingconventie verandert tekens en laat de balans zelf intact."
+        }
+      ]
+    },
+    {
+      "id": "06-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar van $1\\ \\text{kg}$ rijdt met $6\\ \\text{m/s}$ tegen een stilstaande kar van $2\\ \\text{kg}$. Ze bewegen daarna samen met $2\\ \\text{m/s}$. Bereken hoeveel kinetische energie in J is afgenomen.",
+      "answer": 12,
+      "solution": [
+        "Vóór contact is $E_{\\mathrm{k,v}}=\\tfrac12(1\\ \\text{kg})(6\\ \\text{m/s})^2=18\\ \\text{J}$.",
+        "Ná contact is $E_{\\mathrm{k,n}}=\\tfrac12(3\\ \\text{kg})(2\\ \\text{m/s})^2=6\\ \\text{J}$.",
+        "De afname is $12\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "unit": "J",
+      "hints": [
+        "Na koppeling beweegt de som van de massa’s."
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Dan heb je in de eindtoestand alleen met de eerste massa gerekend."
+        }
+      ]
+    },
+    {
+      "id": "06-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee karren botsen frontaal op een horizontale rail. Hun massa’s en beide beginsnelheden zijn bekend. Ze komen van elkaar los en de uitwendige krachtstoot is verwaarloosbaar. Welke informatie kan naast impulsbehoud volstaan om beide eindsnelheden te vinden?",
+      "answer": "Een meting van de getekende eindsnelheid van één kar.",
+      "solution": [
+        "De impulsbalans is één vergelijking. Na invullen van één gemeten eindsnelheid heeft zij nog één onbekende."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "choices": [
+        "Een tweede meting van beide beginsnelheden.",
+        "De mededeling dat beide karren intern krachten uitoefenen.",
+        "Een meting van de getekende eindsnelheid van één kar.",
+        "De totale massa van het tweetal na de botsing."
+      ],
+      "feedback": [
+        {
+          "answer": "Een tweede meting van beide beginsnelheden.",
+          "message": "Die kan de invoer verbeteren, maar levert geen nieuwe voorwaarde over de eindtoestand."
+        },
+        {
+          "answer": "De mededeling dat beide karren intern krachten uitoefenen.",
+          "message": "De interne krachten vallen al weg in de impulsbalans."
+        },
+        {
+          "answer": "De totale massa van het tweetal na de botsing.",
+          "message": "Die volgt al uit de bekende individuele massa’s."
+        }
+      ]
+    },
+    {
+      "id": "06-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Leibniz vergelijkt een massa m die vanuit rust over hoogte 4h valt met een massa 4m die over hoogte h valt. Welke maat is aan het einde van beide ideale vallen gelijk en past bij gelijke benodigde hefarbeid?",
+      "answer": "Massa maal het kwadraat van de valsnelheid.",
+      "solution": [
+        "Voor ieder voorwerp is de snelheid in het kwadraat evenredig met de valhoogte. Daardoor is de verhouding van de producten één."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "choices": [
+        "Massa maal valsnelheid aan het eind van de val.",
+        "Massa maal het kwadraat van de valsnelheid.",
+        "Massa maal de plaatselijke zwaarteveldsterkte.",
+        "De tijd tussen loslaten en het bereiken van de laagste positie."
+      ],
+      "feedback": [
+        {
+          "answer": "Massa maal valsnelheid aan het eind van de val.",
+          "message": "De snelheid verdubbelt bij viermaal zoveel valhoogte. Het verschil in massa is een factor vier."
+        },
+        {
+          "answer": "Massa maal de plaatselijke zwaarteveldsterkte.",
+          "message": "De zwaartekracht is bij de zwaarste massa viermaal zo groot."
+        },
+        {
+          "answer": "De tijd tussen loslaten en het bereiken van de laagste positie.",
+          "message": "De grotere valhoogte vraagt bij gelijke versnelling meer tijd."
+        }
+      ]
+    },
+    {
+      "id": "06-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de publicaties over botsingen, levende kracht en energie in chronologische volgorde, oudste eerst.",
+      "answer": [
+        "Huygens’ samenvatting over botsingen",
+        "Leibniz’ kritiek op de cartesische maat",
+        "Du Châtelets Institutions de physique",
+        "Helmholtz’ Über die Erhaltung der Kraft"
+      ],
+      "solution": [
+        "De publicatiejaren zijn achtereenvolgens 1669, 1686, 1740 en 1847."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Leibniz’ kritiek op de cartesische maat",
+            "Huygens’ samenvatting over botsingen",
+            "Du Châtelets Institutions de physique",
+            "Helmholtz’ Über die Erhaltung der Kraft"
+          ],
+          "message": "De samenvatting van Huygens gaat aan het tegenargument van Leibniz vooraf."
+        }
+      ]
+    },
+    {
+      "id": "06-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke uitbreiding staat centraal bij Helmholtz’ verhandeling uit 1847 over het behoud van energie?",
+      "answer": "Ze brengt mechanica, warmte en elektriciteit in één energiebalans.",
+      "solution": [
+        "De verhandeling bespreekt hoe verschillende processen in een gezamenlijke behoudsboekhouding passen."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "choices": [
+        "Ze beperkt behoud tot processen waarbij twee lichamen dezelfde eindsnelheid krijgen.",
+        "Ze gebruikt het behoudsprincipe alleen voor processen met constante krachten.",
+        "Ze behandelt het behoud van de individuele hoeveelheid beweging van elk voorwerp.",
+        "Ze brengt mechanica, warmte en elektriciteit in één energiebalans."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze beperkt behoud tot processen waarbij twee lichamen dezelfde eindsnelheid krijgen.",
+          "message": "De verhandeling behandelt een ruimer beginsel dan een bepaald botsingsgeval."
+        },
+        {
+          "answer": "Ze gebruikt het behoudsprincipe alleen voor processen met constante krachten.",
+          "message": "Een behoudsvergelijking vraagt geen constante krachten."
+        },
+        {
+          "answer": "Ze behandelt het behoud van de individuele hoeveelheid beweging van elk voorwerp.",
+          "message": "Individuele impulsen kunnen veranderen door interacties."
+        }
+      ]
+    },
+    {
+      "id": "06-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar van $0{,}40\\ \\text{kg}$ en een kar van $0{,}60\\ \\text{kg}$ gaan na contact samen verder met $+0{,}31\\ \\text{m/s}$. Bereken hun totale impuls in kg·m/s op twee decimalen.",
+      "answer": 0.31,
+      "solution": [
+        "De totale massa is $1{,}00\\ \\text{kg}$.",
+        "$p=(1{,}00\\ \\text{kg})(+0{,}31\\ \\text{m/s})=+0{,}31\\ \\text{kg·m/s}$."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "unit": "kg·m/s",
+      "hints": [
+        "Gebruik de som van de massa’s omdat beide karren met deze snelheid bewegen."
+      ],
+      "feedback": [
+        {
+          "answer": 0.12,
+          "message": "Dan heb je alleen de eerste kar meegenomen."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "06-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij een botsing ligt de totale beginimpuls volgens de meetgrenzen tussen 0,28 en 0,32 kg·m/s. De eindimpuls ligt tussen 0,30 en 0,34 kg·m/s. Welke uitspraak is gerechtvaardigd?",
+      "answer": "Behoud ligt binnen de meetgrenzen.",
+      "solution": [
+        "De meetintervallen overlappen. Het experiment kan een kleine afwijking niet uitsluiten."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "choices": [
+        "Behoud ligt binnen de meetgrenzen.",
+        "De totale impuls is binnen de meetgrenzen aantoonbaar gestegen.",
+        "De totale impuls is binnen de meetgrenzen aantoonbaar precies constant.",
+        "De meetgrenzen van de beginimpuls tonen aan dat zijn onzekerheid nul is."
+      ],
+      "feedback": [
+        {
+          "answer": "De totale impuls is binnen de meetgrenzen aantoonbaar gestegen.",
+          "message": "Waarden van 0,30 tot 0,32 kg·m/s zijn mogelijk voor beide tijdstippen."
+        },
+        {
+          "answer": "De totale impuls is binnen de meetgrenzen aantoonbaar precies constant.",
+          "message": "Overlappende meetgrenzen sluiten een kleine verandering niet uit."
+        },
+        {
+          "answer": "De meetgrenzen van de beginimpuls tonen aan dat zijn onzekerheid nul is.",
+          "message": "Het interval omvat waarden aan beide kanten van het midden."
+        }
+      ]
+    },
+    {
+      "id": "06-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar heeft een massa binnen het interval van $0{,}48$ tot $0{,}52\\ \\text{kg}$. Haar snelheid ligt tussen $-0{,}40$ en $-0{,}30\\ \\text{m/s}$. Wat is de kleinste mogelijke impuls langs deze as in kg·m/s? Rond af op drie decimalen.",
+      "answer": -0.208,
+      "solution": [
+        "De kleinste getekende impuls ontstaat bij de grootste massa en de meest negatieve snelheid.",
+        "$(0{,}52\\ \\text{kg})(-0{,}40\\ \\text{m/s})=-0{,}208\\ \\text{kg·m/s}$."
+      ],
+      "topics": [
+        "momentum"
+      ],
+      "unit": "kg·m/s",
+      "hints": [
+        "Vergelijk de getekende waarden. De kleinste waarde ligt het verst onder nul."
+      ],
+      "feedback": [
+        {
+          "answer": -0.192,
+          "message": "Bij een negatieve snelheid maakt een grotere massa de impuls negatiever."
+        }
+      ],
+      "tolerance": 0.0005
+    },
+    {
+      "id": "06-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De kinetische energie ligt vóór een botsing tussen $0{,}24$ en $0{,}30\\ \\text{J}$ en erna tussen $0{,}09$ en $0{,}13\\ \\text{J}$. Welke kleinste afname in J is op basis van deze grenzen mogelijk? Rond af op twee decimalen.",
+      "answer": 0.11,
+      "solution": [
+        "Neem de laagste beginwaarde en de hoogste eindwaarde.",
+        "$0{,}24\\ \\text{J}-0{,}13\\ \\text{J}=0{,}11\\ \\text{J}$."
+      ],
+      "topics": [
+        "energy-conservation"
+      ],
+      "unit": "J",
+      "hints": [
+        "Neem de combinatie die de twee energiewaarden zo dicht mogelijk bij elkaar brengt."
+      ],
+      "feedback": [
+        {
+          "answer": 0.21,
+          "message": "Je berekende de grootste mogelijke afname."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "06-032",
+      "type": "order",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Zet de stappen van een videoanalyse in volgorde, van kalibratie vooraf tot een beslissing over impulsbehoud achteraf.",
+      "answer": [
+        "Kalibreer de lengteschaal en tijdschaal van de opname.",
+        "Bepaal getekende snelheden vlak voor en na contact.",
+        "Bereken de totale impulsen met hun meetgrenzen.",
+        "Vergelijk de impulsen om de behoudsvoorspelling te toetsen."
+      ],
+      "solution": [
+        "De tijd- en lengteschaal zijn nodig voor de snelheid. De snelheden zijn invoer van de impulsvergelijking."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal getekende snelheden vlak voor en na contact.",
+            "Kalibreer de lengteschaal en tijdschaal van de opname.",
+            "Bereken de totale impulsen met hun meetgrenzen.",
+            "Vergelijk de impulsen om de behoudsvoorspelling te toetsen."
+          ],
+          "message": "Gekalibreerde posities en tijden zijn nodig om in m/s te kunnen rekenen."
+        }
+      ]
+    },
+    {
+      "id": "06-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Ontwerp met een camera, vlakke rail, twee karren en verwisselbare bumpers een proef die terugveren vergelijkt met samen verder rijden. Leg uit hoe je een gebrek aan impulsbehoud door externe oorzaken kunt ontdekken en hoe je een werkelijk verschil in kinetische energie van meetruis onderscheidt.",
+      "answer": "Houd beginsituaties vergelijkbaar, kalibreer de video, voer een controle zonder contact uit en vergelijk getekende impuls- en energie-intervallen.",
+      "solution": [
+        "Meet nieuwe massa’s na wisselen van bumpers als die merkbaar veranderen. Gebruik vaste schaal, referentierichting en opnamestand.",
+        "Meet snelheden direct vóór en ná contact en herhaal beide proeven. Laat een kar apart over hetzelfde meettraject rijden om uitwendige vertraging te schatten.",
+        "Vergelijk totale impulsen om de aanname over uitwendige krachtstoot te toetsen. Vergelijk energie-intervallen om te onderzoeken of beide bumpers een aantoonbaar andere afname geven."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "min_length": 80
+    }
+  ]
+}

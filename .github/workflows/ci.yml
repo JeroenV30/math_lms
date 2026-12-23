@@ -66,5 +66,5 @@ jobs:
       - name: JavaScript-tests
         run: node --test tests/JavaScript/*.test.mjs
 
-      - name: Referentieanalyse eindonderzoek
-        run: python tests/Python/research_analysis_test.py
+      - name: Python-tests
+        run: python -m unittest discover -s tests/Python -p '*_test.py'

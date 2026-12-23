@@ -16,6 +16,7 @@ import { unitCircle } from './visualisations/unit-circle';
 import { moonPhases } from './visualisations/moon-phases';
 import { rateComparison } from './visualisations/rate-comparison';
 import { positionControl } from './visualisations/position-control';
+import { cartCollision } from './visualisations/cart-collision';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -52,6 +53,7 @@ Alpine.data('unitCircle', unitCircle);
 Alpine.data('moonPhases', moonPhases);
 Alpine.data('rateComparison', rateComparison);
 Alpine.data('positionControl', positionControl);
+Alpine.data('cartCollision', cartCollision);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

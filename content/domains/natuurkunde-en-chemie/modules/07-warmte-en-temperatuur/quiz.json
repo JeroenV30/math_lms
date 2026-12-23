@@ -1,0 +1,415 @@
+{
+  "title": "Hoofdstuktoets – Warmte en temperatuur",
+  "intro": "15 vragen over temperatuur, energiebalansen en faseovergangen.",
+  "questions": [
+    {
+      "id": "07-T01",
+      "difficulty": 1,
+      "question": "Tussen een warme pan en koud water stroomt energie. Wat betekent warmte in die beschrijving?",
+      "solution": [
+        "Warmte is een overdracht in joule die wordt aangedreven door een temperatuurverschil."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "type": "choice",
+      "choices": [
+        "De gezamenlijke temperatuur van pan en water",
+        "De totale microscopische energie van de pan",
+        "De energieoverdracht door het temperatuurverschil",
+        "De hoeveelheid materiaal die warmer wordt"
+      ],
+      "answer": "De energieoverdracht door het temperatuurverschil",
+      "feedback": [
+        {
+          "answer": "De gezamenlijke temperatuur van pan en water",
+          "message": "Temperatuur drukt een toestand uit en heeft een andere eenheid."
+        },
+        {
+          "answer": "De totale microscopische energie van de pan",
+          "message": "De totale microscopische energie valt onder inwendige energie."
+        },
+        {
+          "answer": "De hoeveelheid materiaal die warmer wordt",
+          "message": "Massa heeft een eenheid in kilogram en bepaalt mede de warmtecapaciteit."
+        }
+      ]
+    },
+    {
+      "id": "07-T02",
+      "difficulty": 1,
+      "question": "Een temperatuurbad staat op 300,15 K. Wat is de temperatuur in °C?",
+      "solution": [
+        "$(300{,}15-273{,}15)\\ ^\\circ\\text{C}=27\\ ^\\circ\\text{C}$."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "type": "numeric",
+      "unit": "°C",
+      "answer": 27,
+      "hints": [
+        "Trek de nulpuntsverschuiving af als je van kelvin naar graden Celsius gaat."
+      ],
+      "feedback": [
+        {
+          "answer": 573,
+          "message": "Trek de nulpuntsverschuiving af als je van kelvin naar graden Celsius gaat."
+        }
+      ]
+    },
+    {
+      "id": "07-T03",
+      "difficulty": 2,
+      "question": "Sorteer deze vier temperaturen op dezelfde schaal van laag naar hoog.",
+      "solution": [
+        "De waarden in kelvin zijn respectievelijk $265\\ \\text{K}$, $270{,}15\\ \\text{K}$, $276\\ \\text{K}$ en $285{,}15\\ \\text{K}$."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "type": "order",
+      "answer": [
+        "265 K",
+        "−3 °C",
+        "276 K",
+        "12 °C"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "−3 °C",
+            "265 K",
+            "276 K",
+            "12 °C"
+          ],
+          "message": "$-3\\ ^\\circ\\text{C}$ staat gelijk aan $270{,}15\\ \\text{K}$ en ligt dus boven $265\\ \\text{K}$."
+        }
+      ]
+    },
+    {
+      "id": "07-T04",
+      "difficulty": 2,
+      "question": "Een vloeistof van 250 g wordt 5,0 K warmer zonder van fase te veranderen. Gebruik $c=3{,}20\\ \\text{kJ/(kg·K)}$. Bereken de energie in kJ die de vloeistof ontvangt.",
+      "solution": [
+        "$0{,}250\\ \\text{kg}\\cdot3{,}20\\ \\text{kJ/(kg·K)}\\cdot5{,}0\\ \\text{K}=4{,}00\\ \\text{kJ}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "numeric",
+      "unit": "kJ",
+      "answer": 4,
+      "hints": [
+        "De soortelijke warmtecapaciteit geldt per kilogram. Zet 250 g om naar kilogram."
+      ],
+      "feedback": [
+        {
+          "answer": 4000,
+          "message": "De soortelijke warmtecapaciteit geldt per kilogram. Zet 250 g om naar kilogram."
+        }
+      ]
+    },
+    {
+      "id": "07-T05",
+      "difficulty": 2,
+      "question": "Welke waarneming verklaart waarom Black een afzonderlijke latente warmte invoerde?",
+      "solution": [
+        "Een afnemende ijsmassa bij gelijkblijvende temperatuur wijst op een energieterm voor smelten."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "type": "choice",
+      "choices": [
+        "IJs neemt energie op en smelt terwijl de temperatuur ongeveer gelijk blijft.",
+        "Vloeibaar water wordt warmer als het energie opneemt en blijft vloeibaar.",
+        "Stalen voorwerpen van dezelfde temperatuur geven dezelfde thermometerstand.",
+        "Een vat met warm water koelt sneller af als de omgevingslucht kouder wordt."
+      ],
+      "answer": "IJs neemt energie op en smelt terwijl de temperatuur ongeveer gelijk blijft.",
+      "feedback": [
+        {
+          "answer": "Vloeibaar water wordt warmer als het energie opneemt en blijft vloeibaar.",
+          "message": "Deze waarneming past bij de warmtecapaciteit van vloeibaar water."
+        },
+        {
+          "answer": "Stalen voorwerpen van dezelfde temperatuur geven dezelfde thermometerstand.",
+          "message": "Deze waarneming hoort bij thermisch evenwicht en zegt weinig over smelten."
+        },
+        {
+          "answer": "Een vat met warm water koelt sneller af als de omgevingslucht kouder wordt.",
+          "message": "Die verandering gaat over de snelheid van energieoverdracht naar de omgeving."
+        }
+      ]
+    },
+    {
+      "id": "07-T06",
+      "difficulty": 2,
+      "question": "Een blok met warmtecapaciteit 125 J/K koelt af van 30 °C naar 22 °C. Neem warmte naar het blok positief. Bereken de warmteterm in J.",
+      "solution": [
+        "$Q=125\\ \\text{J/K}\\cdot(22-30)\\ \\text{K}=-1000\\ \\text{J}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "numeric",
+      "unit": "J",
+      "answer": -1000,
+      "hints": [
+        "De afkoeling geeft een negatieve temperatuurverandering. Energie verlaat het blok."
+      ],
+      "feedback": [
+        {
+          "answer": 1000,
+          "message": "De afkoeling geeft een negatieve temperatuurverandering. Energie verlaat het blok."
+        }
+      ]
+    },
+    {
+      "id": "07-T07",
+      "difficulty": 2,
+      "question": "Een vloeistoflaag is aan de onderkant warmer dan boven. Je ziet een kleurstofpluim met de warme vloeistof opstijgen. Welk proces blijkt rechtstreeks uit het spoor?",
+      "solution": [
+        "Het spoor toont stroming van de vloeistof als geheel. Daardoor wordt energie door convectie getransporteerd."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "type": "choice",
+      "choices": [
+        "Warmtegeleiding in het vatmateriaal",
+        "Stralingsuitwisseling aan het oppervlak",
+        "Geleiding zonder bulkstroming",
+        "Convectie in de bewegende vloeistof"
+      ],
+      "answer": "Convectie in de bewegende vloeistof",
+      "feedback": [
+        {
+          "answer": "Warmtegeleiding in het vatmateriaal",
+          "message": "Geleiding in het vat kan tegelijk gebeuren, maar de pluim volgt bewegende vloeistof."
+        },
+        {
+          "answer": "Stralingsuitwisseling aan het oppervlak",
+          "message": "Een gekleurde pluim maakt de beweging van materie zichtbaar."
+        },
+        {
+          "answer": "Geleiding zonder bulkstroming",
+          "message": "De opstijgende pluim laat juist een bulkstroming zien."
+        }
+      ]
+    },
+    {
+      "id": "07-T08",
+      "difficulty": 3,
+      "question": "In een geïsoleerde beker met verwaarloosbare capaciteit meng je 150 g water van 50 °C met 450 g water van 18 °C. Bereken de voorspelde eindtemperatuur in °C.",
+      "solution": [
+        "Het warme aandeel is $150\\ \\text{g}/(600\\ \\text{g})=0{,}25$. De stijging vanaf de koude kant is $0{,}25\\cdot32\\ \\text{K}=8\\ \\text{K}$. De eindtemperatuur is $26\\ ^\\circ\\text{C}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "numeric",
+      "unit": "°C",
+      "answer": 26,
+      "hints": [
+        "De koudere portie is drie keer zo groot. Haar begintemperatuur krijgt drie keer het gewicht."
+      ],
+      "feedback": [
+        {
+          "answer": 34,
+          "message": "De koudere portie is drie keer zo groot. Haar begintemperatuur krijgt drie keer het gewicht."
+        }
+      ]
+    },
+    {
+      "id": "07-T09",
+      "difficulty": 3,
+      "question": "Er zijn temperatuur- en massametingen voor twee waterporties in een geïsoleerde calorimeter met een verwaarloosbare bekerbijdrage. Orden de redenering om de modeluitkomst te toetsen, van gegevens kiezen tot het oordeel.",
+      "solution": [
+        "Gebruik de beginwaarden in de geïsoleerde balans. Bereken de voorspelling uit de vergelijking en toets haar daarna met de gemeten eindwaarde."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "order",
+      "answer": [
+        "Leg massa en begintemperatuur per portie vast",
+        "Stel de som van de energietermen gelijk aan nul",
+        "Los de vergelijking op voor de eindtemperatuur",
+        "Vergelijk de voorspelde en gemeten temperatuur met hun onzekerheden"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Leg massa en begintemperatuur per portie vast",
+            "Los de vergelijking op voor de eindtemperatuur",
+            "Stel de som van de energietermen gelijk aan nul",
+            "Vergelijk de voorspelde en gemeten temperatuur met hun onzekerheden"
+          ],
+          "message": "Stel de energiebalans op voordat je die oplost voor de eindtemperatuur."
+        }
+      ]
+    },
+    {
+      "id": "07-T10",
+      "difficulty": 3,
+      "question": "Een opwarmcurve van 80,0 g zuiver ijs toont een plateau van 2,0 tot 28,7 kJ toegevoerde energie. Schat de soortelijke smeltwarmte in kJ/kg. Rond af op een geheel getal.",
+      "solution": [
+        "Het plateau vraagt $(28{,}7-2{,}0)\\ \\text{kJ}=26{,}7\\ \\text{kJ}$. Deel door $0{,}0800\\ \\text{kg}$ en rond $333{,}75\\ \\text{kJ/kg}$ af tot $334\\ \\text{kJ/kg}$."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "type": "numeric",
+      "unit": "kJ/kg",
+      "answer": 334,
+      "hints": [
+        "Gebruik de breedte van het plateau. Het eerste stuk van de curve warmt het vaste ijs op."
+      ],
+      "feedback": [
+        {
+          "answer": 359,
+          "message": "Gebruik de breedte van het plateau. Het eerste stuk van de curve warmt het vaste ijs op."
+        }
+      ]
+    },
+    {
+      "id": "07-T11",
+      "difficulty": 3,
+      "question": "Een mengmodel voorspelt 32,0 °C met een maximale afwijking van 0,2 K. De gemeten temperatuur is 31,6 °C met een maximale afwijking van 0,1 K. Wat volgt uit deze grenzen?",
+      "solution": [
+        "Het model ligt tussen $31{,}8$ en $32{,}2\\ ^\\circ\\text{C}$ en de meting tussen $31{,}5$ en $31{,}7\\ ^\\circ\\text{C}$. Er blijft afstand tussen de intervallen."
+      ],
+      "topics": [
+        "temperature"
+      ],
+      "type": "choice",
+      "choices": [
+        "De intervallen raken elkaar precies.",
+        "De intervallen blijven van elkaar gescheiden.",
+        "Het modelinterval valt geheel in het meetinterval.",
+        "Het meetinterval valt geheel in het modelinterval."
+      ],
+      "answer": "De intervallen blijven van elkaar gescheiden.",
+      "feedback": [
+        {
+          "answer": "De intervallen raken elkaar precies.",
+          "message": "De hoogste waarde van de meting is 31,7 °C. De laagste modelwaarde is 31,8 °C."
+        },
+        {
+          "answer": "Het modelinterval valt geheel in het meetinterval.",
+          "message": "De bovengrens van de meting blijft lager dan de ondergrens van het model."
+        },
+        {
+          "answer": "Het meetinterval valt geheel in het modelinterval.",
+          "message": "Het modelinterval begint pas boven de hoogste mogelijke meetwaarde."
+        }
+      ]
+    },
+    {
+      "id": "07-T12",
+      "difficulty": 3,
+      "question": "Een roerproef levert per val meer arbeid als de massa verder daalt, en daarbij een grotere temperatuurstijging. Welke extra controle maakt het verband tussen beide overtuigender?",
+      "solution": [
+        "Een controle zonder roerarbeid helpt inschatten welk temperatuurverloop al door de omgeving ontstaat."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "type": "choice",
+      "choices": [
+        "Meet een identieke opstelling gedurende dezelfde tijd zonder roerarbeid.",
+        "Vergelijk alleen de eindtemperaturen bij proeven van ongelijke duur.",
+        "Pas de tabelwaarde telkens aan tot ieder experiment precies klopt.",
+        "Vervang alle temperatuursensoren door sensoren met alleen een fijner scherm."
+      ],
+      "answer": "Meet een identieke opstelling gedurende dezelfde tijd zonder roerarbeid.",
+      "feedback": [
+        {
+          "answer": "Vergelijk alleen de eindtemperaturen bij proeven van ongelijke duur.",
+          "message": "Een verschillende proefduur verandert de tijd voor uitwisseling met de omgeving."
+        },
+        {
+          "answer": "Pas de tabelwaarde telkens aan tot ieder experiment precies klopt.",
+          "message": "Onafhankelijke gegevens over de opstelling houden de voorspelling toetsbaar."
+        },
+        {
+          "answer": "Vervang alle temperatuursensoren door sensoren met alleen een fijner scherm.",
+          "message": "Meer afleesstappen scheiden roerarbeid en warmteoverdracht nog niet."
+        }
+      ]
+    },
+    {
+      "id": "07-T13",
+      "difficulty": 4,
+      "question": "Een element levert 120 W. Door constante verliezen en opwarming van onderdelen komt precies 80% van het vermogen bij het water. Het water moet 11,52 kJ opnemen. Hoe lang duurt de toevoer in s?",
+      "solution": [
+        "Het water krijgt $0{,}80\\cdot120\\ \\text{J/s}=96\\ \\text{J/s}$. De tijd is $11\\,520\\ \\text{J}/(96\\ \\text{J/s})=120\\ \\text{s}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "numeric",
+      "unit": "s",
+      "answer": 120,
+      "hints": [
+        "Gebruik het netto opgenomen vermogen. Delen door het nominale vermogen geeft een kortere tijd."
+      ],
+      "feedback": [
+        {
+          "answer": 96,
+          "message": "Gebruik het netto opgenomen vermogen. Delen door het nominale vermogen geeft een kortere tijd."
+        }
+      ]
+    },
+    {
+      "id": "07-T14",
+      "difficulty": 4,
+      "question": "Een op 18,0 °C gebrachte beker bevat koud water met warmtecapaciteit 250 J/K. Een tweede portie met warmtecapaciteit 150 J/K begint bij 41,0 °C. Na mengen in een geïsoleerde opstelling vind je 26,0 °C. Wat is de warmtecapaciteit van de beker in J/K? Rond af op één decimaal.",
+      "solution": [
+        "De warme portie geeft $150\\ \\text{J/K}\\cdot15{,}0\\ \\text{K}=2250\\ \\text{J}$ af. De koude portie ontvangt $250\\ \\text{J/K}\\cdot8{,}0\\ \\text{K}=2000\\ \\text{J}$. De beker neemt dus $250\\ \\text{J}$ op. Deel door $8{,}0\\ \\text{K}$ voor $31{,}25\\ \\text{J/K}$, afgerond $31{,}3\\ \\text{J/K}$."
+      ],
+      "topics": [
+        "heat-capacity"
+      ],
+      "type": "decimal",
+      "unit": "J/K",
+      "answer": 31.3,
+      "hints": [
+        "Het verschil in energie gaat naar de beker. Deel dit verschil door zijn temperatuurstijging."
+      ],
+      "feedback": [
+        {
+          "answer": 250,
+          "message": "Het verschil in energie gaat naar de beker. Deel dit verschil door zijn temperatuurstijging."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "07-T15",
+      "difficulty": 5,
+      "question": "In een ideale calorimeter voeg je 20,0 g ijs van −10,0 °C toe aan 100,0 g water van 30,0 °C. De beker heeft verwaarloosbare capaciteit. Neem $c_{\\mathrm{ijs}}=2{,}10\\ \\text{kJ/(kg·K)}$, $c_{\\mathrm w}=4{,}18\\ \\text{kJ/(kg·K)}$ en $L_{\\mathrm s}=334\\ \\text{kJ/kg}$. Bereken de evenwichtstemperatuur in °C op één decimaal.",
+      "solution": [
+        "Het water kan tot zijn smeltpunt $0{,}1000\\ \\text{kg}\\cdot4{,}18\\ \\text{kJ/(kg·K)}\\cdot30{,}0\\ \\text{K}=12{,}54\\ \\text{kJ}$ afstaan. Opwarmen en smelten van het ijs vragen samen $0{,}420\\ \\text{kJ}+6{,}68\\ \\text{kJ}=7{,}10\\ \\text{kJ}$. Er blijft dus $5{,}44\\ \\text{kJ}$ over voor $0{,}1200\\ \\text{kg}$ vloeibaar water. De stijging boven het smeltpunt is $5{,}44\\ \\text{kJ}/(0{,}1200\\ \\text{kg}\\cdot4{,}18\\ \\text{kJ/(kg·K)})\\approx10{,}8\\ \\text{K}$. De eindtemperatuur is $10{,}8\\ ^\\circ\\text{C}$."
+      ],
+      "topics": [
+        "phase-transitions"
+      ],
+      "type": "decimal",
+      "unit": "°C",
+      "answer": 10.8,
+      "hints": [
+        "In de laatste stap warmt ook het gesmolten ijs mee. Gebruik de volledige vloeistofmassa."
+      ],
+      "feedback": [
+        {
+          "answer": 13.0,
+          "message": "In de laatste stap warmt ook het gesmolten ijs mee. Gebruik de volledige vloeistofmassa."
+        }
+      ],
+      "tolerance": 0.051
+    }
+  ]
+}
