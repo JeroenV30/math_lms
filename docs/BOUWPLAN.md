@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 52 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 50 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 52 |
-| | **Totaal** | **52** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 50 |
+| | **Totaal** | **50** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 16–17, het vervolg van *Talen van de wereld*.
+De volgende batch is Taal & communicatie 18–20, het deel *Informatie en media*.
+
+## Afgerond · Talen van de wereld
+
+Taal & communicatie 16–17 tellen samen 16 lessen, 68 oefeningen, 30 toetsvragen en 2 diagrammen.
+
+- 16 · [Taalvariatie en taalcontact](../content/domains/taal-en-communicatie/modules/16-taalvariatie-en-taalcontact/module.json). Je onderzoekt in welke omstandigheden een uitspraakvariant voorkomt en vergelijkt verklaringen voor taalcontact.
+- 17 · [Taalverwerving, gebarentalen en bedreigde talen](../content/domains/taal-en-communicatie/modules/17-taalverwerving-gebarentaal-en-taaldood/module.json). Je beoordeelt gegevens over taalverwerving en gebarentalen en onderzoekt hoe gemeenschappen de overdracht van hun taal kunnen versterken.
 
 ## Afgerond · Taalfamilies en de geschiedenis van het Nederlands
 

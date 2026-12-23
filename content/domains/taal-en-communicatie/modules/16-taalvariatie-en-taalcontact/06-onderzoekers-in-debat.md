@@ -1,0 +1,41 @@
+## Een atlas maakt plaatsen vergelijkbaar
+
+Vanaf 1923 werkte de Belgische taalkundige Edgard Blancquaert aan opvragingen voor wat de *Reeks Nederlandse Dialectatlassen* zou worden. In 1925 verscheen de atlas van Klein-Brabant, het eerste deel van de reeks. Het project breidde uit via onderzoekers die op uiteenlopende locaties vergelijkbare zinnen lieten weergeven en de antwoorden fonetisch noteerden. De serie werd in 1982 afgesloten. Audiomateriaal dat bij de reeks hoort, is opgenomen in de collectie van het Meertens Instituut. De beschrijvingen van de enquête noemen niet altijd hetzelfde aantal zinnen, onder meer doordat onderzoekers onderdelen verschillend afbakenen. Voor een vergelijking van twee plaatsen moet je weten welke opgaven en antwoorden uit het gebruikte materiaal komen.
+
+De methode heeft een duidelijk voordeel: een vooraf gekozen reeks woorden wordt op veel plaatsen in vergelijkbare omgeving uitgesproken, zodat je zowel klanken als vormleer en woordkeuze naast elkaar kunt leggen. De vraag hoe vaak mensen die zinnen uit zichzelf in een gesprek gebruiken, vraagt aanvullend materiaal. Een atlas maakt zichtbaar welke vormen in een meettaak beschikbaar waren. Een onderzoek met langere alledaagse gesprekken brengt in beeld wanneer mensen daarvoor daadwerkelijk kiezen. Als dezelfde regionale variant in de atlas en de gesprekken opduikt, geven die twee methoden samen meer steun aan een geografische verklaring.
+
+## De situatie wordt een onderzoeksvraag
+
+Labov zocht naar variatie in de uitspraak van de r na een klinker. Onder de omstandigheden van zijn onderzoek gaven medewerkers in het hoger geprijsde warenhuis vaker een antwoord met een r dan medewerkers in de lager geprijsde winkels. Sommige medewerkers lieten bij een nadrukkelijke herhaling vaker een r horen. De vergelijking per winkel maakt een relatie met de winkelomgeving zichtbaar, terwijl de vergelijking binnen dezelfde spreker betrekking heeft op verschillende manieren van antwoorden. Het zijn verschillende stappen in dezelfde studie. Het warenhuisonderzoek uit 1962 maakt deel uit van de beschrijving van New Yorks Engels die Labov in 1966 in boekvorm publiceerde. De digitale tekst van Stanford komt uit een uitgave van het hoofdstuk uit 1972.
+
+:::example Waarom herhaling twee kanten heeft
+Een medewerker zegt *floor* eenmaal bij een routevraag en daarna bij een verzoek om herhaling. Vergelijk je de uitspraak van *floor* tussen die twee momenten, dan blijven de spreker en het woord constant. Dat geeft je een scherper contrast dan een vergelijking met een willekeurige andere werknemer die een heel ander woord gebruikt. Op het tweede moment veranderen aandacht, hoorbaarheid en gespreksdoel tegelijk. Je kunt dus voorzichtig beschrijven dat de uitspraak bij herhaling verschilde. Om te bepalen of nadruk zelf verantwoordelijk was, kun je in een vervolgopzet soms al bij het eerste antwoord om extra duidelijkheid vragen en vervolgens de eerste antwoorden vergelijken.
+:::
+
+{{ exercise: 16-029 }}
+
+## Gemengde zinnen en historische gaten
+
+In 1980 beschreef Shana Poplack het wisselen tussen Spaans en Engels in New York. Door het gesprek in fragmenten te verdelen en de plaats van de wissel te noteren kon ze onderzoeken waar gebruikers overgingen naar materiaal uit de andere taal. De analyse maakt het mogelijk om toetsbare verwachtingen over grammaticale omgeving te formuleren. Als een bepaalde overgang ontbreekt, moet je eerst weten hoeveel kansen er waren om op die plaats te wisselen. Ook de vraag welke vormen je als Engelse ontlening behandelt en welke als eenmalige wissel, beïnvloedt wat je als overgang telt. Poplack wees in een terugblik in 2013 op het voortdurende debat over zulke onderscheidingen.
+
+Vroege bronnen over het Sranan geven aanleiding tot een soortgelijk probleem met afwezigheid. In Leeuwarden verscheen in 1718 de *Beschrijvinge van de volksplantinge Zuriname* van J. D. Herlein. Daarin staan enkele korte dialogen en losse vormen die onderzoekers als vroege getuigenissen van Sranan bestuderen. De tekst is geschreven door een koloniale waarnemer. Onderzoekers moeten bij een afwezig grammaticaal element rekening houden met de keuze van de auteur, de omvang van het materiaal en de schrijfwijze. Latere bronnen zijn uitgebreider, maar verschillen ook in genre. Een verandering tussen twee boeken kan een taalverandering zijn of een verandering in wat voor taal er überhaupt op papier verschijnt.
+
+Jacques Arends werkte de hypothese uit van geleidelijke grammaticale ontwikkeling van het Sranan. Daarbij gebruikte hij een vergelijking van constructies uit verschillende eeuwen. Eén manier om zo'n hypothese te beproeven is door oudere en jongere bronnen van vergelijkbare genres te zoeken. Ga ook na of er in elke bron voldoende zinnen staan waarin de verwachte vorm zou kunnen voorkomen. Als een vorm in nieuwe genres verschijnt maar in vergelijkbare oude en nieuwe genres even vaak aanwezig is, kan het verschil tussen de bronnen beter aan selectie dan aan taalverandering liggen.
+
+{{ exercise: 16-030 }}
+
+## Iedere methode maakt iets meetbaar
+
+In een kaart staan plaatsen centraal, in een herhaalde routevraag staan gesprekssituaties centraal en in een vergelijking van documenten staan bronnen en datering centraal. De vraag bepaalt welk contrast het meeste oplevert. Wie vandaag zou willen weten of jongere sprekers in Klein-Brabant nog dezelfde regionale varianten gebruiken als op oude kaarten, kan de oude vragen opnieuw afnemen bij meerdere generaties. Aanvullende gesprekken helpen dan om de rol van gesprekssituatie in kaart te brengen. Die combinatie heeft meer waarde als de onderzoeker bewaart welke vormen uit vertaling, welke uit spontane uitingen en welke uit herhaling komen.
+
+Ook de relatie tussen onderzoeker en deelnemer verschilt per methode. Bij veldwerk hangt wat mensen laten horen mede af van hetgeen zij denken dat de bezoeker verzamelt. Iemand die zichzelf als kenner van een regionaal dialect beschouwt kan doelbewust oudere woorden terughalen. Dat is waardevol materiaal voor onderzoek naar kennis en opvattingen. Het heeft een andere status dan een telling van spontaan gebruik. Labovs snelle ontmoeting met een onbekende medewerker beperkt de gelegenheid voor zulke bewuste selectie, terwijl het verzoek om herhaling juist de context laat veranderen. Je onderzoeksverslag krijgt meer betekenis als je de taak en de zichtbare reacties erbij noemt.
+
+## Bronnen
+
+- William Labov, *The Social Stratification of (r) in New York City Department Stores*. Verslag van de methode, het veldwerk in 1962 en de vergelijking van de winkels. [Herdruk van het hoofdstuk bij Stanford University](https://web.stanford.edu/class/linguist62n/labov001.pdf).
+- University of Pennsylvania, *William Labov, Linguistics*. Biografische gegevens en de eerste boekpublicatie van het New Yorkse onderzoek. [Penn Almanac, Volume 71, Number 20](https://almanac.upenn.edu/volume-71-number-20).
+- Universiteit Gent, *Reeks Nederlandse Dialectatlassen*. Datering van de eerste atlas en toelichting bij de afname. [Dialectloket](https://www.dialectloket.be/woord/reeks-nederlandse-dialectatlassen/). [Audiocollectie van het Meertens Instituut](https://meertens.knaw.nl/meertens-collectie/audiocollectie-behorende-bij-de-reeks-nederlandse-dialectatlassen-1962/).
+- Shana Poplack, artikel over codewisseling uit 1980 en terugblik uit 2013. [Oorspronkelijk artikel](https://doi.org/10.1515/ling.1980.18.7-8.581). [Terugblik met bijlage](https://doi.org/10.1515/ling-2013-0039).
+- *Atlas of Pidgin and Creole Language Structures*, grammaticale beschrijving en voorbeeld (12) uit de vijfde sectie. [Sranan](https://apics-online.info/surveys/2). [Vroeg Sranan en de bronnen, waaronder Herlein uit 1718](https://apics-online.info/surveys/1).
+- Jacques Arends, *Syntactic Developments in Sranan*, hoofdstuk over geleidelijke creolisering, inclusief de analyse van het Herlein-fragment. [Digitale Bibliotheek voor de Nederlandse Letteren](https://www.dbnl.org/tekst/aren012synt01_01/aren012synt01_01_0007.php).
+- Franse herkomst van *bureau* en keuze van de geschreven vorm. [Standaardnederlands.be](https://standaardnederlands.be/woord/b/bureau/). [Onze Taal](https://onzetaal.nl/taalloket/bureau-buro).
