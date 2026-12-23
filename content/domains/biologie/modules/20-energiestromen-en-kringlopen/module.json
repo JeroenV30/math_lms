@@ -3,10 +3,10 @@
   "slug": "energiestromen-en-kringlopen",
   "title": "Energiestromen en kringlopen",
   "part": 7,
-  "status": "planned",
+  "status": "available",
   "historical_period": "20e eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     13,
     19
@@ -14,9 +14,153 @@
   "topics": [
     "energy-flow",
     "nutrient-cycles",
-    "food-webs"
+    "food-webs",
+    "scientific-method"
   ],
   "core_question": "Waarom zijn er zo weinig toppredatoren en wat gebeurt er met een atoom koolstof?",
-  "summary": "Voedselketens en voedselwebben, trofische niveaus en rendement, koolstof- en stikstofkringloop; Lindemans energiebalans en menselijke verstoring.",
-  "lessons": []
+  "summary": "Volg energie door voedselwebben en koolstof en stikstof door ecosystemen. Vergelijk metingen, reken met balansen en onderzoek de gevolgen van menselijke ingrepen.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een tabel uit Minnesota",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "voedselwebben",
+      "title": "Van voedselketen naar voedselweb",
+      "file": "02-voedselwebben.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "productie-en-rendement",
+      "title": "Productie en rendement",
+      "file": "03-productie-en-rendement.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "koolstofkringloop",
+      "title": "Koolstof op verschillende tijdschalen",
+      "file": "04-koolstofkringloop.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "stikstof-van-lucht-naar-water",
+      "title": "Stikstof van lucht naar water",
+      "file": "05-stikstof-van-lucht-naar-water.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "verstoring-en-herstel",
+      "title": "Verstoring en herstel",
+      "file": "06-verstoring-en-herstel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "07-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt voedselpijlen lezen, trofische rollen langs verschillende routes bepalen en afbrekers in het voedselweb plaatsen.",
+    "Je kunt biomassa van productie onderscheiden en netto primaire productie en trofisch rendement berekenen.",
+    "Je kunt koolstof volgen door organismen, bodem en atmosfeer en voor een afgebakend systeem de netto voorraadverandering bepalen.",
+    "Je kunt stikstoffixatie, ammonificatie, nitrificatie en denitrificatie plaatsen in een stikstofroute en met concentratie en waterafvoer de belasting bepalen.",
+    "Je kunt uit veldwaarnemingen redeneren over eutrofiëring, zuurstofgebrek en de bewijskracht van een vergelijking."
+  ],
+  "glossary": [
+    {
+      "term": "Ecosysteem",
+      "definition": "Een afgebakend geheel van organismen en de fysische en chemische omgeving waarmee ze in wisselwerking staan."
+    },
+    {
+      "term": "Trofisch niveau",
+      "definition": "Een positie in een voedselketen, gerekend vanaf de producenten."
+    },
+    {
+      "term": "Detritus",
+      "definition": "Dood organisch materiaal dat onder meer voedsel kan vormen voor detritivoren en afbrekers."
+    },
+    {
+      "term": "Biomassa",
+      "definition": "De massa levend materiaal in een afgebakend systeem op een gekozen moment."
+    },
+    {
+      "term": "Netto primaire productie",
+      "definition": "Nieuwe organische stof of de bijbehorende energie per tijdseenheid die producenten vormen na aftrek van hun eigen ademhaling."
+    },
+    {
+      "term": "Trofisch rendement",
+      "definition": "Productie van het hogere niveau uitgedrukt als deel van de productie van het direct lagere niveau."
+    },
+    {
+      "term": "Reservoir",
+      "definition": "De plaats waar een stofvoorraad aanwezig is, bijvoorbeeld oceaan, atmosfeer of bodem."
+    },
+    {
+      "term": "Flux",
+      "definition": "De hoeveelheid materiaal of energie die per tijdseenheid wordt overgedragen."
+    },
+    {
+      "term": "Stikstoffixatie",
+      "definition": "Omzetting van stikstofgas in een reactieve vorm zoals ammoniak."
+    },
+    {
+      "term": "Ammonificatie",
+      "definition": "Vrijmaking van ammonium uit organisch gebonden stikstof."
+    },
+    {
+      "term": "Nitrificatie",
+      "definition": "Oxidatie van ammonium via nitriet tot nitraat."
+    },
+    {
+      "term": "Denitrificatie",
+      "definition": "Reductie van nitraat of nitriet tot gasvormige stikstofverbindingen, zoals stikstofgas."
+    },
+    {
+      "term": "Eutrofiëring",
+      "definition": "Verrijking van water met voedingsstoffen, doorgaans met gevolgen voor de productie van algen en andere producenten."
+    },
+    {
+      "term": "Hypoxie",
+      "definition": "Een toestand met weinig beschikbare zuurstof."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Netto primaire productie",
+      "latex": "P = B - R",
+      "usage": "Trek de ademhaling van de producenten af van hun bruto productie.",
+      "origin": "Een balans tussen vastlegging en eigen stofwisseling van producenten."
+    },
+    {
+      "name": "Trofisch rendement",
+      "latex": "\\eta = 100 \\cdot \\frac{P_\\text{hoog}}{P_\\text{laag}}",
+      "usage": "Druk de productieverhouding uit als percentage met gelijke periode en oppervlakte.",
+      "origin": "Een vergelijking van productie tussen aangrenzende trofische niveaus."
+    },
+    {
+      "name": "Voorraadverandering",
+      "latex": "\\Delta V = I - U",
+      "usage": "Vergelijk de totale instroom en uitstroom over dezelfde periode.",
+      "origin": "Het behoud van de getelde stof binnen een afgebakend systeem."
+    }
+  ],
+  "timeline": [
+    "tansley-ecosysteem-1935",
+    "lindeman-trofische-dynamiek-1942",
+    "hubbard-brook-nutrientenverlies-1968",
+    "schindler-lake-226-1974"
+  ],
+  "people": [
+    "raymond-lindeman"
+  ]
 }

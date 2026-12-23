@@ -3,10 +3,10 @@
   "slug": "populaties-en-populatiegroei",
   "title": "Populaties en populatiegroei",
   "part": 7,
-  "status": "planned",
-  "historical_period": "18e – 20e eeuw",
+  "status": "available",
+  "historical_period": "18e–21e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 205,
   "prerequisites": [
     1,
     7
@@ -14,9 +14,147 @@
   "topics": [
     "populations",
     "population-growth",
-    "interactions"
+    "interactions",
+    "scientific-method"
   ],
   "core_question": "Wat bepaalt hoeveel individuen van een soort in een gebied kunnen leven?",
-  "summary": "Malthus, exponentiële en logistische groei, draagkracht, predatie en competitie; schattingsmethoden zoals vangst-terugvangst.",
-  "lessons": []
+  "summary": "Schat de omvang van wilde populaties, volg hun aanwas en verlies en toets hoe groei verandert door dichtheid, weer en andere soorten.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Van telling tot verklaring",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "metingen-in-het-veld",
+      "title": "Populaties meten in het veld",
+      "file": "02-metingen-in-het-veld.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "populatiebalans",
+      "title": "Geboorte, sterfte en verplaatsing",
+      "file": "03-populatiebalans.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "exponentiele-groei",
+      "title": "Een vaste groeifactor",
+      "file": "04-exponentiele-groei.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "logistische-groei",
+      "title": "Draagkracht en logistische groei",
+      "file": "05-logistische-groei.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "regulatie-en-variatie",
+      "title": "Concurrentie, predatie en schommelingen",
+      "file": "06-regulatie-en-variatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "07-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van veldmeting naar groeimodel",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt een populatie afbakenen en omvang, dichtheid en verspreiding van elkaar onderscheiden.",
+    "Je kunt telgegevens en een eenvoudige schatting uit herwaarnemingen interpreteren met aandacht voor zichtbaarheid en steekproef.",
+    "Je kunt geboorte, sterfte, immigratie en emigratie in een balans verwerken en een groeifactor of procentuele verandering berekenen.",
+    "Je kunt exponentiële en logistische groei herkennen en het effect van een veranderende draagkracht voorspellen.",
+    "Je kunt onderzoeken hoe concurrentie, predatie en omgevingscondities via individuele kansen de populatie beïnvloeden.",
+    "Je kunt een toetsbare voorspelling formuleren en bepalen welke veldvergelijking alternatieve verklaringen helpt onderscheiden."
+  ],
+  "glossary": [
+    {
+      "term": "Populatie",
+      "definition": "Alle individuen van één soort binnen een afgebakend gebied en op een gekozen moment of in een afgesproken periode."
+    },
+    {
+      "term": "Populatiedichtheid",
+      "definition": "Het aantal individuen per eenheid oppervlakte of volume."
+    },
+    {
+      "term": "Detectiekans",
+      "definition": "De kans dat een aanwezig individu bij de gekozen methode wordt gevonden."
+    },
+    {
+      "term": "Vangst-terugvangst",
+      "definition": "Schattingsprincipe dat het aandeel herkende dieren in een tweede steekproef gebruikt om de populatieomvang te bepalen."
+    },
+    {
+      "term": "Immigratie en emigratie",
+      "definition": "Vestiging in of vertrek uit het afgebakende gebied, waardoor dieren aan de lokale populatie worden toegevoegd of eruit verdwijnen."
+    },
+    {
+      "term": "Groeifactor",
+      "definition": "De verhouding tussen het eindaantal en het beginaantal over een gekozen interval."
+    },
+    {
+      "term": "Exponentiële groei",
+      "definition": "Groei waarbij de populatie in gelijke tijdstappen met dezelfde factor groter wordt."
+    },
+    {
+      "term": "Logistische groei",
+      "definition": "Groei volgens een model waarin de nettogroei per individu afneemt als het aantal toeneemt en nul wordt bij de draagkracht."
+    },
+    {
+      "term": "Draagkracht",
+      "definition": "Het aantal waarbij het logistische model onder gegeven omstandigheden geen verdere netto toe- of afname voorspelt."
+    },
+    {
+      "term": "Negatieve terugkoppeling",
+      "definition": "Een proces waarbij een hoger aantal een verandering oproept die de verdere toename afremt."
+    },
+    {
+      "term": "Allee-effect",
+      "definition": "Afname van de prestatie per individu bij een lage populatiedichtheid, bijvoorbeeld doordat partners elkaar moeilijk vinden."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Populatiebalans",
+      "latex": "\\Delta N=B-D+I-E",
+      "usage": "Nettoverandering binnen één afgebakend gebied en interval."
+    },
+    {
+      "name": "Exponentieel model",
+      "latex": "N_t=N_0\\lambda^t",
+      "usage": "Verwachte omvang na t stappen met een vaste groeifactor."
+    },
+    {
+      "name": "Logistisch model",
+      "latex": "\\frac{dN}{dt}=rN\\left(1-\\frac{N}{K}\\right)",
+      "usage": "Ogenblikkelijke nettogroeisnelheid onder een lineaire afname van de groei per individu."
+    },
+    {
+      "name": "Schatting uit twee steekproeven",
+      "latex": "\\hat{N}=\\frac{MC}{R}",
+      "usage": "Schatting uit de aantallen in beide steekproeven en de overlap."
+    }
+  ],
+  "timeline": [
+    "malthus-essay-population-1798",
+    "verhulst-logistische-groei",
+    "darwin-origin-of-species-1859",
+    "dierpopulaties-nicholson-andrewartha-birch-1954",
+    "isle-royale-veldonderzoek-1958"
+  ],
+  "people": [
+    "thomas-robert-malthus",
+    "pierre-francois-verhulst",
+    "charles-darwin"
+  ]
 }

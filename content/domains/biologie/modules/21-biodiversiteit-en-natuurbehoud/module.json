@@ -3,10 +3,10 @@
   "slug": "biodiversiteit-en-natuurbehoud",
   "title": "Biodiversiteit en natuurbehoud",
   "part": 7,
-  "status": "planned",
+  "status": "available",
   "historical_period": "20e eeuw – heden",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 205,
   "prerequisites": [
     8,
     19,
@@ -19,5 +19,124 @@
   ],
   "core_question": "Hoe meet je biodiversiteit, en welke afweging maak je als niet alles behouden kan worden?",
   "summary": "Soortenrijkdom en diversiteitsindices, eilandbiogeografie, bedreigingen en klimaatverandering; beoordeling van beschermingsmaatregelen met data.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Wat vertelt een soortenlijst?",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "soorten-tellen",
+      "title": "Soortenrijkdom, verdeling en meten",
+      "file": "02-soorten-tellen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "eilanden",
+      "title": "Eilanden en dynamisch evenwicht",
+      "file": "03-eilanden.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "versnippering",
+      "title": "Versnippering en verbinding",
+      "file": "04-versnippering.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "verandering",
+      "title": "Bedreigingen en klimaatverandering",
+      "file": "05-verandering.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "beschermen-en-meten",
+      "title": "Natuur beschermen en effecten meten",
+      "file": "06-beschermen-en-meten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "07-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je onderscheidt genetische diversiteit, soortendiversiteit en ecosysteemdiversiteit en kiest een maat bij een veldvraag.",
+    "Je berekent en interpreteert soortenrijkdom, relatieve aandelen en de Gini-Simpsonindex en beoordeelt het effect van telinspanning.",
+    "Je legt met het eilandmodel uit hoe oppervlakte en afstand samenhangen met soortenrijkdom, terwijl soorten blijven wisselen.",
+    "Je voorspelt hoe versnippering, randeffecten, verbindingen en klimaatverandering kunnen doorwerken in plaatselijke populaties.",
+    "Je beoordeelt een beschermingskeuze aan de hand van doelsoorten, overlap, risico en de kwaliteit van een voor-na-vergelijking."
+  ],
+  "glossary": [
+    {
+      "term": "Soortenrijkdom",
+      "definition": "Aantal verschillende soorten in een afgebakende groep, gebied en periode."
+    },
+    {
+      "term": "Gelijkmatigheid",
+      "definition": "Mate waarin individuen gelijk over de aangetroffen soorten zijn verdeeld."
+    },
+    {
+      "term": "Gini-Simpsonindex",
+      "definition": "Kans op twee verschillende soorten bij twee onafhankelijke willekeurige trekkingen met teruglegging uit een verdeling."
+    },
+    {
+      "term": "Detectiekans",
+      "definition": "Kans dat je een aanwezige soort waarneemt met een bepaalde methode en meetinspanning."
+    },
+    {
+      "term": "Kolonisatie",
+      "definition": "Vestiging van een soort op een plek waarvan zij eerder afwezig was."
+    },
+    {
+      "term": "Dynamisch evenwicht",
+      "definition": "Toestand waarin de rijkdom rond een waarde kan schommelen doordat vestiging en lokaal verlies gemiddeld in balans zijn."
+    },
+    {
+      "term": "Randeffect",
+      "definition": "Invloed van de nabijheid van een habitatgrens op de omstandigheden of organismen in dat habitat."
+    },
+    {
+      "term": "Connectiviteit",
+      "definition": "Mate waarin organismen of hun nakomelingen zich tussen leefgebieden kunnen verplaatsen."
+    },
+    {
+      "term": "Fenologie",
+      "definition": "Onderzoek naar het tijdstip van terugkerende biologische gebeurtenissen zoals bloei, trek en broeden."
+    },
+    {
+      "term": "Complementariteit",
+      "definition": "De bijdrage van een terrein aan de dekking van soorten of habitattypen die een netwerk nog mist."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gini-Simpsonindex",
+      "latex": "D = 1 - \\sum_i p_i^2",
+      "usage": "Bereken de kans op verschillende soorten bij twee onafhankelijke trekkingen met teruglegging uit de verdeling. Hier is p_i het aandeel van soort i.",
+      "origin": "Complement van een concentratiemaat die E. H. Simpson in 1949 beschreef."
+    }
+  ],
+  "timeline": [
+    "simpson-measurement-of-diversity-1949",
+    "macarthur-wilson-eilandbiogeografie-1963",
+    "macarthur-wilson-theory-island-biogeography-1967",
+    "simberloff-wilson-mangrove-eilanden-1969",
+    "simberloff-abele-reservatendebat-1976",
+    "parmesan-yohe-klimaatpatronen-2003",
+    "damschen-corridors-plantenrijkdom-2019"
+  ],
+  "people": [
+    "robert-h-macarthur",
+    "edward-o-wilson"
+  ]
 }

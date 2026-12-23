@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 81 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 78 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 3 |
+| 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **81** |
+| | **Totaal** | **78** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 19–21, het deel *Ecosystemen en biodiversiteit*.
+De volgende batch is Mens & maatschappij 05–07, het deel *Sociologie*.
+
+## Afgerond · Biologie is compleet
+
+De laatste drie modules tellen 24 lessen, 98 oefeningen, 45 toetsvragen, vijf diagrammen en een interactieve vogeltelling. De cursus omvat nu 21 modules in zeven delen met 168 lessen, 693 oefeningen en 315 toetsvragen.
+
+- 19 · [Populaties en populatiegroei](../content/domains/biologie/modules/19-populaties-en-populatiegroei/module.json). Je vergelijkt tellingen van wilde dieren en onderzoekt waarom groei kan afvlakken wanneer een populatie de draagkracht nadert.
+- 20 · [Energiestromen en kringlopen](../content/domains/biologie/modules/20-energiestromen-en-kringlopen/module.json). Je onderscheidt biomassa en productie, rekent met energieoverdracht en volgt koolstof door een ecosysteem.
+- 21 · [Biodiversiteit en natuurbehoud](../content/domains/biologie/modules/21-biodiversiteit-en-natuurbehoud/module.json). Je vergelijkt vogeltellingen met een interactieve diversiteitsindex en weegt bewijs voor beschermingsmaatregelen.
 
 ## Afgerond · Micro-organismen
 

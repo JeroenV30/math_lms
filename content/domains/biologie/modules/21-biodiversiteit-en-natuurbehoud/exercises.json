@@ -1,0 +1,792 @@
+{
+  "exercises": [
+    {
+      "id": "21-001",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Welke telling heeft de grootste waargenomen soortenrijkdom?",
+      "answer": "Beide zijn even rijk",
+      "solution": [
+        "Elke telling bevat drie soorten."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "Telling A",
+        "Telling B",
+        "Beide zijn even rijk",
+        "Dat volgt pas na het berekenen van de aandelen"
+      ],
+      "feedback": [
+        {
+          "answer": "Telling A",
+          "message": "Een talrijke soort telt bij soortenrijkdom eenmaal."
+        }
+      ],
+      "context": "In twee tellingen worden dezelfde drie soorten aangetroffen. A telt 25, 4 en 1 individuen. B telt 6, 6 en 6 individuen."
+    },
+    {
+      "id": "21-002",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Welk percentage van de getelde vogels in plas C bestaat uit meerkoeten?",
+      "answer": 20,
+      "solution": [
+        "18 gedeeld door 90 is 0,20 of 20%."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Deel door het totale aantal getelde vogels."
+        }
+      ],
+      "context": "In plas C zijn 18 meerkoeten, 24 wilde eenden en 48 kokmeeuwen geteld."
+    },
+    {
+      "id": "21-003",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke conclusie is gerechtvaardigd na de plantentellingen?",
+      "answer": "Vergelijk de terreinen met gelijke zoekduur",
+      "solution": [
+        "Het verschil kan mede aan de zoekduur liggen. Een herhaling met gelijke inspanning helpt."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "choices": [
+        "Vergelijk de terreinen met gelijke zoekduur",
+        "De berm is aantoonbaar soortenrijker",
+        "De helling wint bij langere zoekduur",
+        "De soortenlijsten zijn nu volledig"
+      ],
+      "feedback": [
+        {
+          "answer": "De berm is aantoonbaar soortenrijker",
+          "message": "Een langere zoekduur kan meer soorten opleveren."
+        }
+      ],
+      "context": "Een ploeg ziet 14 soorten in een berm die zij een uur bekijkt en 11 soorten op een helling die zij twintig minuten bekijkt."
+    },
+    {
+      "id": "21-004",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Orden de stappen voor het vergelijken van soortenrijkdom in twee poelen, van vertrekpunt tot conclusie.",
+      "answer": [
+        "Bepaal welke diergroep meetelt",
+        "Kies voor beide poelen hetzelfde telprotocol",
+        "Voer de geplande bezoeken uit",
+        "Vergelijk de unieke soortnamen per poel"
+      ],
+      "solution": [
+        "Een afgebakende groep stuurt de keuze van het protocol. De bezoeken leveren de gegevens voor de vergelijking."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies voor beide poelen hetzelfde telprotocol",
+            "Bepaal welke diergroep meetelt",
+            "Voer de geplande bezoeken uit",
+            "Vergelijk de unieke soortnamen per poel"
+          ],
+          "message": "De eerste stap is: bepaal welke diergroep meetelt."
+        }
+      ]
+    },
+    {
+      "id": "21-005",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Waarom is de tweede waarneming nog geen bewijs voor lokaal verdwijnen?",
+      "answer": "De soort kon bij dit bezoek zijn gemist",
+      "solution": [
+        "Een enkele nul bij andere waarnemingsomstandigheden kan het gevolg zijn van lagere detectie."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "De soort is altijd aanwezig waar ze ooit is gezien",
+        "Waterpeil bepaalt alleen het aantal soorten",
+        "Een nul geldt alleen bij een jaarrond volledige telling",
+        "De soort kon bij dit bezoek zijn gemist"
+      ],
+      "feedback": [
+        {
+          "answer": "De soort is altijd aanwezig waar ze ooit is gezien",
+          "message": "Eerdere aanwezigheid garandeert geen blijvende aanwezigheid."
+        }
+      ],
+      "context": "Een rietvogel werd gehoord tijdens een windstille telling. Bij een volgend, winderig bezoek is hij niet gehoord."
+    },
+    {
+      "id": "21-006",
+      "type": "decimal",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Bereken de Gini-Simpsonindex voor deze vogelverdeling.",
+      "answer": 0.5,
+      "solution": [
+        "Elke soort heeft aandeel $0{,}5$. De som van de kwadraten is $0{,}5$, dus $D=0{,}5$."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "unit": "kans (0–1)",
+      "feedback": [
+        {
+          "answer": 0.25,
+          "message": "Een aandeel in het kwadraat geeft de kans op één bepaald gelijk paar. Tel beide gelijke paren op."
+        }
+      ],
+      "context": "Van 40 getelde vogels behoren 20 tot de ene soort en 20 tot de andere. Gebruik twee onafhankelijke trekkingen met teruglegging."
+    },
+    {
+      "id": "21-007",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Wat gebeurt er met de Gini-Simpsonindex van de strandtelling?",
+      "answer": "De index daalt doordat gelijke paren waarschijnlijker zijn",
+      "solution": [
+        "De sterkere concentratie vergroot de gezamenlijke kans op gelijke paren en verlaagt het complement."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "De index groeit door het grotere aandeel van de talrijkste soort",
+        "De index daalt doordat gelijke paren waarschijnlijker zijn",
+        "De index blijft constant zolang vier soorten meetellen",
+        "De index verdubbelt met het aandeel van de eerste soort"
+      ],
+      "feedback": [
+        {
+          "answer": "De index blijft constant zolang vier soorten meetellen",
+          "message": "Het getal gebruikt zowel de soorten als hun aandelen."
+        }
+      ],
+      "context": "De fictieve verdeling over vier vogelsoorten gaat van 25, 25, 25 en 25 naar 55, 15, 15 en 15."
+    },
+    {
+      "id": "21-008",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welk resultaat voldoet aan de velddefinitie van kolonisatie?",
+      "answer": "Er wordt een nieuw bezet nest vastgesteld",
+      "solution": [
+        "Een nieuw bezet nest voldoet aan de gekozen definitie."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "Een groep rust uit op het noordstrand",
+        "Een volwassen vogel vliegt over het eiland",
+        "Er wordt een nieuw bezet nest vastgesteld",
+        "De soort verschijnt op weg naar het vasteland"
+      ],
+      "feedback": [
+        {
+          "answer": "Een groep rust uit op het noordstrand",
+          "message": "Rustende vogels kunnen weer vertrekken voordat ze zich als broedvogel vestigen."
+        }
+      ],
+      "context": "Een eilandmonitor telt kolonisatie als een eerder afwezige vogelsoort op het eiland gaat broeden."
+    },
+    {
+      "id": "21-009",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Orden een mogelijke kolonisatie door een bosplant, van brongebied tot vastgestelde vestiging.",
+      "answer": [
+        "In het bronbos verspreiden planten hun zaden",
+        "Een zaad bereikt een geschikt eiland",
+        "Uit het zaad groeit een plant",
+        "De plant voldoet aan het vestigingscriterium"
+      ],
+      "solution": [
+        "Het zaad verlaat de bron, komt aan, kiemt en levert daarna de plant waarop je het criterium toepast."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Een zaad bereikt een geschikt eiland",
+            "In het bronbos verspreiden planten hun zaden",
+            "Uit het zaad groeit een plant",
+            "De plant voldoet aan het vestigingscriterium"
+          ],
+          "message": "De eerste stap is: in het bronbos verspreiden planten hun zaden."
+        }
+      ]
+    },
+    {
+      "id": "21-010",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Hoeveel soorten neemt de eilandrijkdom naar verwachting toe in één jaar bij deze tempo’s?",
+      "answer": 3,
+      "solution": [
+        "Zeven nieuwe soorten min vier verliezen geeft een netto toename van drie."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "unit": "soorten",
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "Lokale verliezen verkleinen de soortenlijst. Trek ze af van de vestigingen."
+        }
+      ],
+      "context": "Op een bepaald niveau van de soortenrijkdom verwacht een model 7 vestigingen en 4 lokale verliezen per jaar."
+    },
+    {
+      "id": "21-011",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke beschrijving past bij de twee geschatte tempo’s op het eiland?",
+      "answer": "De rijkdom kan gemiddeld gelijk blijven",
+      "solution": [
+        "Gelijke tempo’s geven netto nul, met mogelijke soortwisseling."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "De rijkdom kan gemiddeld gelijk blijven",
+        "Alle soorten blijven permanent aanwezig",
+        "De rijkdom stijgt met zes soorten",
+        "Geen nieuwe soort kan het eiland bereiken"
+      ],
+      "feedback": [
+        {
+          "answer": "Alle soorten blijven permanent aanwezig",
+          "message": "De tempo’s gaan over de grootte en verandering van de soortenlijst, niet over permanent aanwezige soorten."
+        }
+      ],
+      "context": "De geschatte vestiging en het geschatte lokale verlies bedragen elk gemiddeld drie soorten per jaar."
+    },
+    {
+      "id": "21-012",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welk mechanisme kan in het eilandmodel direct een lager tempo van lokaal verlies geven?",
+      "answer": "Populaties zijn groter bij dezelfde dichtheid",
+      "solution": [
+        "Grotere populaties kunnen minder snel geheel wegvallen."
+      ],
+      "topics": [
+        "biodiversity"
+      ],
+      "choices": [
+        "Meer soorten bereiken het eiland vanaf de kust",
+        "Waarnemers leggen meer afstanden per bezoek af",
+        "De bron herbergt extra soorten die kunnen aankomen",
+        "Populaties zijn groter bij dezelfde dichtheid"
+      ],
+      "feedback": [
+        {
+          "answer": "Meer soorten bereiken het eiland vanaf de kust",
+          "message": "Bereikbaarheid verklaart rechtstreeks een verschil in vestiging. De gevraagde vergelijking gaat over lokaal verlies."
+        }
+      ],
+      "context": "Vergelijk kleine en grote eilanden met dezelfde afstand tot de bron en een vergelijkbare habitatkwaliteit."
+    },
+    {
+      "id": "21-013",
+      "type": "text",
+      "difficulty": 3,
+      "mode": "guided",
+      "question": "Waarom is gelijke soortenrijkdom aan het begin en einde van een seizoen geen volledig beeld van soortwisseling?",
+      "answer": "Vergelijk de soortnamen en volg de lijst tussentijds.",
+      "solution": [
+        "Aankomst en verlies kunnen elkaar in het aantal compenseren. Vergelijk ook de namen. Een tussentijds verdwenen en teruggekeerde soort is alleen zichtbaar met extra bezoeken."
+      ],
+      "topics": [
+        "biodiversity"
+      ]
+    },
+    {
+      "id": "21-014",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Hoeveel vierkante meter kernhabitat houdt dit enkele perceel over volgens de aanname?",
+      "answer": 25600,
+      "solution": [
+        "Van elke zijde blijft 200 − 40 = 160 m over. Dat geeft 25.600 m² kern."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "unit": "m²",
+      "feedback": [
+        {
+          "answer": 32400,
+          "message": "De rand ligt aan beide zijden van elke afmeting."
+        }
+      ],
+      "context": "Een vierkant perceel is 200 m breed en 200 m lang. De eerste 20 m vanaf elke boszijde is rand."
+    },
+    {
+      "id": "21-015",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Wie ondervindt het beschreven randeffect direct?",
+      "answer": "Een schaduwplant dicht langs de bosrand",
+      "solution": [
+        "Dicht langs de rand verandert de hoeveelheid direct zonlicht rondom de schaduwplant."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "choices": [
+        "Een boom buiten het onderzoeksgebied",
+        "Een schaduwplant dicht langs de bosrand",
+        "Een trekvogel die boven het bos overvliegt",
+        "Een bosplant in een koel gebleven kern"
+      ],
+      "feedback": [
+        {
+          "answer": "Een bosplant in een koel gebleven kern",
+          "message": "De kern blijft in het beschreven geval koel. De verandering speelt aan de rand."
+        }
+      ],
+      "context": "Na omvorming van grasland tot lage open vegetatie komt langs een bosrand meer direct zonlicht op de onderste vegetatielaag terecht."
+    },
+    {
+      "id": "21-016",
+      "type": "order",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Orden het onderzoek naar een mogelijke corridor, van vraag tot interpretatie.",
+      "answer": [
+        "Formuleer een voorspelling over passage",
+        "Kies vergelijkbare locaties met en zonder verbinding",
+        "Meet beweging met hetzelfde protocol",
+        "Beoordeel het verschil tussen de locaties"
+      ],
+      "solution": [
+        "De verwachte passage bepaalt de benodigde vergelijking. Pas na de metingen kun je het verschil vaststellen."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies vergelijkbare locaties met en zonder verbinding",
+            "Formuleer een voorspelling over passage",
+            "Meet beweging met hetzelfde protocol",
+            "Beoordeel het verschil tussen de locaties"
+          ],
+          "message": "De eerste stap is: formuleer een voorspelling over passage."
+        }
+      ]
+    },
+    {
+      "id": "21-017",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke waarneming ondersteunt een functionele verbinding voor de onderzochte plant het meest direct?",
+      "answer": "Nieuwe planten vestigen zich na aantoonbare zaadaanvoer",
+      "solution": [
+        "Zaadaanvoer gevolgd door vestiging onderbouwt de voorspelde functie."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "choices": [
+        "Nieuwe planten vestigen zich na aantoonbare zaadaanvoer",
+        "De strook heeft op de kaart een vaste breedte",
+        "In de strook staan vooral volwassen struiken",
+        "Aan beide uiteinden loopt een vergelijkbaar pad"
+      ],
+      "feedback": [
+        {
+          "answer": "De strook heeft op de kaart een vaste breedte",
+          "message": "De kaart laat fysieke aansluiting zien. De vraag gaat over geslaagde verplaatsing en vestiging."
+        }
+      ]
+    },
+    {
+      "id": "21-018",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke beschrijving past bij het reddingseffect in een poel?",
+      "answer": "Immigratie voorkomt dat de kleine populatie verdwijnt",
+      "solution": [
+        "Hier houdt een bestaande populatie stand dankzij immigratie."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "choices": [
+        "Na lokaal verlies koloniseert een andere soort de poel",
+        "Een nieuwer meetprotocol levert meer getelde dieren op",
+        "Immigratie voorkomt dat de kleine populatie verdwijnt",
+        "Een andere poel wordt geschikt na langdurige regen"
+      ],
+      "feedback": [
+        {
+          "answer": "Na lokaal verlies koloniseert een andere soort de poel",
+          "message": "De oorspronkelijke populatie was al weg. Het reddingseffect werkt vóór lokaal verdwijnen."
+        }
+      ]
+    },
+    {
+      "id": "21-019",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Welke aanjager werkt volgens de beschrijving het meest direct in op het verlies van strandhabitat?",
+      "answer": "Verandering in landgebruik",
+      "solution": [
+        "De beschikbare ruimte om te broeden vermindert door bebouwing."
+      ],
+      "topics": [
+        "climate-change"
+      ],
+      "choices": [
+        "Directe exploitatie",
+        "Verontreiniging",
+        "Opkomst van een invasieve exoot",
+        "Verandering in landgebruik"
+      ],
+      "feedback": [
+        {
+          "answer": "Directe exploitatie",
+          "message": "Directe exploitatie zou neerkomen op onttrekking van organismen."
+        }
+      ],
+      "context": "Een nieuw gebouw neemt een deel van een open strand in waarop strandvogels voorheen konden broeden."
+    },
+    {
+      "id": "21-020",
+      "type": "order",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Orden het veronderstelde effect van lage zomerafvoer, van oorzaak tot uitkomst voor een vispopulatie.",
+      "answer": [
+        "De zomerafvoer daalt",
+        "Ondiepe delen van het traject vallen droog",
+        "Diepe delen raken van elkaar gescheiden",
+        "Vissen bereiken minder uitwijkplaatsen"
+      ],
+      "solution": [
+        "Minder afvoer kan ondiep water laten verdwijnen en zo de route naar uitwijkplaatsen onderbreken."
+      ],
+      "topics": [
+        "climate-change"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Ondiepe delen van het traject vallen droog",
+            "De zomerafvoer daalt",
+            "Diepe delen raken van elkaar gescheiden",
+            "Vissen bereiken minder uitwijkplaatsen"
+          ],
+          "message": "De eerste stap is: de zomerafvoer daalt."
+        }
+      ]
+    },
+    {
+      "id": "21-021",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Hoeveel meter bedraagt de stijging van de waargenomen ondergrens?",
+      "answer": 120,
+      "solution": [
+        "De gemeten stijging is 990 − 870 = 120 m."
+      ],
+      "topics": [
+        "climate-change"
+      ],
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Trek het oude niveau af van het nieuwe niveau."
+        }
+      ],
+      "context": "Een bergplant wordt in vergelijkbare inventarisaties aanvankelijk vanaf 870 m en later vanaf 990 m hoogte gezien."
+    },
+    {
+      "id": "21-022",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke verklaring past ook bij de nieuw gemeten bovengrens?",
+      "answer": "Hogere plekken zijn ditmaal wel onderzocht",
+      "solution": [
+        "Uitbreiding van het onderzochte gebied kan bezette hoogten zichtbaar maken die de vroegere studie miste."
+      ],
+      "topics": [
+        "climate-change"
+      ],
+      "choices": [
+        "De ondergrens zakte automatisch evenveel",
+        "Hogere plekken zijn ditmaal wel onderzocht",
+        "Elke plant maakte zelf dezelfde verplaatsing",
+        "Alle vroegere vindplaatsen zijn verdwenen"
+      ],
+      "feedback": [
+        {
+          "answer": "Elke plant maakte zelf dezelfde verplaatsing",
+          "message": "Een andere bovengrens lokaliseert waarnemingen. Het vertelt niet welke individuele planten zich hebben verplaatst."
+        }
+      ],
+      "context": "Een plant is bij de laatste telling op 1.700 m gezien. Het eerdere onderzoek liep maar tot 1.500 m hoogte."
+    },
+    {
+      "id": "21-023",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Hoeveel dagen liggen de twee pieken in het nieuwe tijdvak uit elkaar?",
+      "answer": 6,
+      "solution": [
+        "De twee piekdagen liggen 138 − 132 = 6 dagen uit elkaar."
+      ],
+      "topics": [
+        "climate-change"
+      ],
+      "unit": "dagen",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vergelijk de pieken binnen het nieuwe tijdvak."
+        }
+      ],
+      "context": "Oude pieken van voedsel en voeren: dag 139 en dag 143. Nieuwe pieken: dag 132 en dag 138."
+    },
+    {
+      "id": "21-024",
+      "type": "text",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Waarom is een verschil van negen dagen tussen de voedselpiek en de piek van voeren nog geen bewijs voor lagere overleving van jongen?",
+      "answer": "Er zijn gegevens nodig over de werkelijke overlap, alternatieve voedselbronnen en de overleving.",
+      "solution": [
+        "De pieken kunnen breed genoeg zijn om elkaar te overlappen. Meet voedsel, voerbezoeken en overleving in de volledige periode. Kijk ook naar beschikbaarheid van ander voedsel."
+      ],
+      "topics": [
+        "climate-change"
+      ]
+    },
+    {
+      "id": "21-025",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Voor welke keuze is de complementariteit met het beschermde terrein groter?",
+      "answer": "Voor uitbreidingsgebied Y",
+      "solution": [
+        "X voegt c toe. Y voegt c en d toe."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "choices": [
+        "Voor uitbreidingsgebied X",
+        "Voor uitbreidingsgebied Y",
+        "X en Y voegen evenveel soorten toe",
+        "De totale aantallen per soort beslissen hierover"
+      ],
+      "feedback": [
+        {
+          "answer": "X en Y voegen evenveel soorten toe",
+          "message": "Tel de soorten die nog niet op de bestaande lijst staan."
+        }
+      ],
+      "context": "Het beschermde terrein heeft soorten a en b. Gebied X heeft a en c. Gebied Y heeft c en d."
+    },
+    {
+      "id": "21-026",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke combinatie ondersteunt spreiding van het droogterisico het best?",
+      "answer": "Twee plekken met verschillende grondwatervoeding",
+      "solution": [
+        "Verschillen in waterbron kunnen de kans verlagen dat beide terreinen tegelijk droogvallen."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "choices": [
+        "Twee valleien aan dezelfde periodiek droogvallende beek",
+        "Twee terreinen met dezelfde kwetsbare aanvoerleiding",
+        "Twee plekken in één klein, ondiep duinmeertje",
+        "Twee plekken met verschillende grondwatervoeding"
+      ],
+      "feedback": [
+        {
+          "answer": "Twee valleien aan dezelfde periodiek droogvallende beek",
+          "message": "Bij dezelfde beek kan een droogte beide populaties gelijktijdig treffen."
+        }
+      ]
+    },
+    {
+      "id": "21-027",
+      "type": "order",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Orden de beoordeling van oeverherstel van eerste inventarisatie tot schatting van het effect.",
+      "answer": [
+        "Meet beide groepen vóór herstel",
+        "Herstel de oevers van de behandelde groep",
+        "Meet beide groepen opnieuw",
+        "Vergelijk de veranderingen per groep"
+      ],
+      "solution": [
+        "Een voormeting legt het vertrekpunt vast. Na de ingreep meet je de veranderingen in beide groepen."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Herstel de oevers van de behandelde groep",
+            "Meet beide groepen vóór herstel",
+            "Meet beide groepen opnieuw",
+            "Vergelijk de veranderingen per groep"
+          ],
+          "message": "De eerste stap is: meet beide groepen vóór herstel."
+        }
+      ]
+    },
+    {
+      "id": "21-028",
+      "type": "numeric",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Wat is de extra stijging in de herstelde groep ten opzichte van de controlegroep?",
+      "answer": 3,
+      "solution": [
+        "De extra stijging is (14 − 9) − (12 − 10) = 3 territoria per km."
+      ],
+      "topics": [
+        "conservation"
+      ],
+      "unit": "territoria per km",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Trek de verandering in de controlegroep af van de volledige verandering in de behandelde groep."
+        }
+      ],
+      "context": "Langs herstelde oevers stijgt het aantal territoria per km van 9 naar 14. In de controlegroep stijgt het van 10 naar 12."
+    },
+    {
+      "id": "21-029",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Wat beperkt de toeschrijving van de extra stijging aan het oeverherstel?",
+      "answer": "De extra maatregel valt samen met de ingreep",
+      "solution": [
+        "Beide maatregelen kunnen bijdragen. De opzet onderscheidt hun afzonderlijke effecten niet."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "choices": [
+        "De extra maatregel valt samen met de ingreep",
+        "De voormeting ligt vóór de definitieve inrichting",
+        "De controles zijn gedurende dezelfde periode gevolgd",
+        "De metingen hebben dezelfde eenheid"
+      ],
+      "feedback": [
+        {
+          "answer": "De controles zijn gedurende dezelfde periode gevolgd",
+          "message": "Dezelfde onderzoeksperiode helpt een gezamenlijke trend te herkennen."
+        }
+      ],
+      "context": "Bij alle herstelde oevers wordt tegelijk het wandelpad afgesloten. Bij de oevers zonder herstel blijft het pad open."
+    },
+    {
+      "id": "21-030",
+      "type": "text",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Welke vervolgmetingen helpen verklaren waarom een plant na herstel van het leefgebied uitblijft?",
+      "answer": "Meet aankomst van zaden, vestiging van jonge planten en bodemcondities.",
+      "solution": [
+        "Zoek zaden van de doelsoort en volg opkomst en overleving. Blijven zaden weg, onderzoek de aanvoer uit het brongebied. Komen zaden wel aan, vergelijk kiem- en vestigingscondities."
+      ],
+      "topics": [
+        "conservation"
+      ]
+    },
+    {
+      "id": "21-031",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke opzet onderzoekt een effect van aansluiting het zuiverst?",
+      "answer": "Geef beide groepen evenveel extra habitat",
+      "solution": [
+        "Gelijke extra oppervlakte maakt aansluiting de beoogde verklarende variabele."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "choices": [
+        "Tel alleen de planten op een aangesloten strook",
+        "Vergelijk aangesloten terreinen één keer met oude kaarten",
+        "Geef beide groepen evenveel extra habitat",
+        "Meet de aangesloten terreinen langer dan de controles"
+      ],
+      "feedback": [
+        {
+          "answer": "Meet de aangesloten terreinen langer dan de controles",
+          "message": "Ongelijke meetduur kan zelf een verschil in rijkdom opleveren."
+        }
+      ]
+    },
+    {
+      "id": "21-032",
+      "type": "text",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Waarom kunnen acht proefvlakken in één verbonden terrein acht onafhankelijke verbonden terreinen niet vervangen?",
+      "answer": "De ingreep vindt plaats per terrein. Vlakken delen dezelfde ingreep en terreinomstandigheden.",
+      "solution": [
+        "De acht vlakken meten samen één terrein beter. Onafhankelijke terreinen leveren herhaalde toepassingen van de behandeling met spreiding in plaatselijke omstandigheden."
+      ],
+      "topics": [
+        "scientific-method"
+      ]
+    }
+  ]
+}

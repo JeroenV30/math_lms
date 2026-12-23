@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Voedselweb van een meer</title>
+  <desc id="uitleg">Een pijl gaat van de algen naar slakken en een andere naar watervlooien. Beide groepen grazers zijn voedsel voor de vis.</desc>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <rect x="4" y="4" width="632" height="342" rx="20" fill="#f3f6fa"/>
+  <g stroke="#1f2933" stroke-width="2" fill="#ffffff">
+    <rect x="235" y="25" width="170" height="60" rx="11"/>
+    <rect x="48" y="144" width="230" height="60" rx="11"/>
+    <rect x="362" y="144" width="230" height="60" rx="11"/>
+    <rect x="235" y="263" width="170" height="60" rx="11"/>
+  </g>
+  <g stroke="#3b5bdb" stroke-width="4" fill="none" marker-end="url(#pijl)">
+    <path d="M 281 263 L 176 211"/>
+    <path d="M 359 263 L 464 211"/>
+    <path d="M 177 144 L 282 92"/>
+    <path d="M 463 144 L 358 92"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="24" font-weight="600" text-anchor="middle">
+    <text x="320" y="64">Vis</text>
+    <text x="163" y="183">Slakken</text>
+    <text x="477" y="183">Watervlooien</text>
+    <text x="320" y="302">Algen</text>
+  </g>
+</svg>

@@ -1,0 +1,901 @@
+{
+  "exercises": [
+    {
+      "id": "19-001",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Wat is de gemiddelde dichtheid aan reeën in dit bosgebied?",
+      "solution": [
+        "Deel 54 reeën door 6 km². Dat geeft $54/6=9$ reeën per km²."
+      ],
+      "topics": [
+        "populations"
+      ],
+      "context": "Een veldteam schat 54 reeën in een bosgebied van 6 km².",
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "numeric",
+      "answer": 9,
+      "unit": "reeën per km²",
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "54 is de geschatte totale omvang. Deel dat aantal door het oppervlak."
+        }
+      ]
+    },
+    {
+      "id": "19-002",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Hoe verklaar je dat bij de grotere vijver vaker veel watervogels tegelijk te zien zijn?",
+      "solution": [
+        "Concentratie op een klein deel van de grotere vijver kan plaatselijk een hoge dichtheid geven."
+      ],
+      "topics": [
+        "populations"
+      ],
+      "context": "Beide vijvers herbergen ongeveer evenveel vogels. De grotere vijver heeft een lagere gemiddelde dichtheid.",
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "choice",
+      "choices": [
+        "De dichtheid moet bij de grotere vijver hoger zijn.",
+        "Het aantal vogels wordt per vierkante meter gemeten.",
+        "De vogels kunnen zich rond dezelfde voedselplek verzamelen.",
+        "Per vijver telt maar één vogel per groep mee."
+      ],
+      "answer": "De vogels kunnen zich rond dezelfde voedselplek verzamelen.",
+      "feedback": [
+        {
+          "answer": "De dichtheid moet bij de grotere vijver hoger zijn.",
+          "message": "Een dichtheid op gebiedsniveau is een gemiddelde. Je kunt lokaal toch veel dieren zien."
+        }
+      ]
+    },
+    {
+      "id": "19-003",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke verwerking past bij deze steekproef van damherten?",
+      "solution": [
+        "Schat voor grasland en struweel afzonderlijk de totale omvang. Gebruik daarvoor de oppervlakte per terreintype."
+      ],
+      "topics": [
+        "scientific-method",
+        "populations"
+      ],
+      "context": "Een studiegebied bestaat voor driekwart uit struweel en voor een kwart uit grasland. De helft van de telvakken ligt in grasland.",
+      "hints": [
+        "Vraag welk deel van het verschil al direct is gemeten."
+      ],
+      "type": "choice",
+      "choices": [
+        "Schat het totaal per terreintype en tel de twee aantallen op.",
+        "Neem het gemiddelde aantal herten per telvak en gebruik dat voor het hele gebied.",
+        "Bereken alleen de dichtheid in struweel en gebruik die voor het volledige telgebied.",
+        "Neem het gemiddelde van de twee terreindichtheden en vermenigvuldig het met het hele gebied."
+      ],
+      "answer": "Schat het totaal per terreintype en tel de twee aantallen op.",
+      "feedback": [
+        {
+          "answer": "Neem het gemiddelde van de twee terreindichtheden en vermenigvuldig het met het hele gebied.",
+          "message": "Een ongewogen gemiddelde doet alsof beide terreintypen dezelfde totale oppervlakte hebben."
+        }
+      ]
+    },
+    {
+      "id": "19-004",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Zet de stappen in de volgorde waarmee je een schatting over twee terreintypen opbouwt.",
+      "solution": [
+        "Bepaal eerst waar elk type ligt. Dat bepaalt waar je telvakken kiest. Reken vervolgens van vakken naar aantallen per type en voeg die samen."
+      ],
+      "topics": [
+        "populations",
+        "scientific-method"
+      ],
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "order",
+      "answer": [
+        "Onderscheid de twee terreintypen op de kaart.",
+        "Selecteer telvakken in elk type.",
+        "Bereken de dichtheid per type.",
+        "Zet elke dichtheid om in een aantal voor dat type.",
+        "Tel de twee geschatte aantallen op."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Selecteer telvakken in elk type.",
+            "Onderscheid de twee terreintypen op de kaart.",
+            "Bereken de dichtheid per type.",
+            "Zet elke dichtheid om in een aantal voor dat type.",
+            "Tel de twee geschatte aantallen op."
+          ],
+          "message": "Bepaal eerst waar elk type ligt. Dat bepaalt waar je telvakken kiest. Reken vervolgens van vakken naar aantallen per type en voeg die samen."
+        }
+      ]
+    },
+    {
+      "id": "19-005",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Schat de omvang met het aandeel herkende dieren in de tweede fotoreeks.",
+      "solution": [
+        "$5/20=1/4$. De 15 bekende dieren zijn naar schatting een kwart. $15\\times 4=60$."
+      ],
+      "topics": [
+        "populations"
+      ],
+      "context": "Fotoreeks A toont 15 unieke lynxen. Reeks B toont 20 unieke lynxen, waarvan vijf ook in A zijn gezien. Neem aan dat beide reeksen de gesloten populatie representatief bemonsteren.",
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "numeric",
+      "answer": 60,
+      "unit": "dieren",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "20 is het aantal unieke dieren in de tweede reeks. De overlap geeft aan welk deel daarvan al bekend was."
+        }
+      ]
+    },
+    {
+      "id": "19-006",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "In welke richting werkt de detectievertekening op de eenvoudige schatting uit beide reeksen?",
+      "solution": [
+        "De reeks bevat een te grote fractie bekenden. Een gegeven aantal bekenden vertegenwoordigt dan volgens de schatting een te groot deel van het geheel."
+      ],
+      "topics": [
+        "populations",
+        "scientific-method"
+      ],
+      "context": "Veel lynxen uit reeks A liepen vaak langs dezelfde camera's. In reeks B zijn die camera's opnieuw gebruikt en die lynxen zijn relatief vaak herkend.",
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "choice",
+      "choices": [
+        "De schatting stijgt sterk.",
+        "De schatting daalt.",
+        "De schatting blijft gelijk.",
+        "De schatting wordt nul."
+      ],
+      "answer": "De schatting daalt.",
+      "feedback": [
+        {
+          "answer": "De schatting stijgt sterk.",
+          "message": "Een groter aantal herkenningen betekent dat de geschatte fractie bekenden groter wordt. Je deelt door die fractie."
+        }
+      ]
+    },
+    {
+      "id": "19-007",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Wat is de beste interpretatie bij nul herkenningen tussen twee waarnemingsrondes?",
+      "solution": [
+        "Bij nul herkenningen zou je door nul delen. Onderzoek onder meer of de rondes hetzelfde gebied effectief dekten."
+      ],
+      "topics": [
+        "populations",
+        "scientific-method"
+      ],
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "choice",
+      "choices": [
+        "Alle dieren uit de eerste ronde zijn vermoedelijk gestorven.",
+        "De eerste ronde bevatte geen dieren uit de populatie.",
+        "De populatie heeft precies de omvang van de twee reeksen samen.",
+        "De eenvoudige verhouding levert geen eindige schatting op."
+      ],
+      "answer": "De eenvoudige verhouding levert geen eindige schatting op.",
+      "feedback": [
+        {
+          "answer": "De populatie heeft precies de omvang van de twee reeksen samen.",
+          "message": "De opgetelde reeksen geven alleen het aantal unieke dieren dat je tot dusver hebt gezien."
+        }
+      ]
+    },
+    {
+      "id": "19-008",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Welke informatie helpt het meest om te bepalen of er vervanging van broedvogels plaatsvond?",
+      "solution": [
+        "Als je kunt vaststellen welke broeders terugkeren, kun je ook zien hoeveel van de huidige broeders nieuw zijn."
+      ],
+      "topics": [
+        "populations"
+      ],
+      "context": "In twee achtereenvolgende voorjaren zijn in een park telkens 36 broedparen vastgesteld.",
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "choice",
+      "choices": [
+        "Identiteit van de broeders in beide seizoenen.",
+        "Oppervlakte van het telgebied in het eerste seizoen.",
+        "Totaal aantal nesten tijdens de twee seizoenen.",
+        "De gemiddelde afstand tussen alle nesten."
+      ],
+      "answer": "Identiteit van de broeders in beide seizoenen.",
+      "feedback": [
+        {
+          "answer": "Totaal aantal nesten tijdens de twee seizoenen.",
+          "message": "Twee gelijke totalen kunnen dezelfde of verschillende individuen vertegenwoordigen."
+        }
+      ]
+    },
+    {
+      "id": "19-009",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Hoeveel konijnen telt het vak aan het einde van het jaar?",
+      "solution": [
+        "Natuurlijke aanwas: $72+25-8=89$ dieren.",
+        "Na emigratie: $89-5=84$."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Start: 72 konijnen. Geboren: 25. Gestorven: 8. Vertrokken: 5. Er komt geen dier het vak binnen.",
+      "hints": [
+        "Kies het interval en schrijf op welk aantal bij het begin hoort."
+      ],
+      "type": "numeric",
+      "answer": 84,
+      "unit": "konijnen",
+      "feedback": [
+        {
+          "answer": 97,
+          "message": "97 is de beginstand met de geboorten erbij. Verwerk ook sterfte en het vertrek uit het vak."
+        }
+      ]
+    },
+    {
+      "id": "19-010",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Bepaal in volgorde welke stappen je nodig hebt om een populatiebalans uit een lijst veldmeldingen te maken.",
+      "solution": [
+        "De grenzen bepalen welke meldingen je kunt gebruiken. Classificeer die meldingen vóór je het saldo en de eindstand uitrekent."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "hints": [
+        "Kies het interval en schrijf op welk aantal bij het begin hoort."
+      ],
+      "type": "order",
+      "answer": [
+        "Baken terrein en meetperiode af.",
+        "Selecteer de meldingen die binnen beide grenzen vallen.",
+        "Deel de meldingen in bij geboorte, sterfte, immigratie of emigratie.",
+        "Bereken het nettoresultaat met de juiste tekens.",
+        "Tel het nettoresultaat op bij het beginaantal."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Selecteer de meldingen die binnen beide grenzen vallen.",
+            "Baken terrein en meetperiode af.",
+            "Deel de meldingen in bij geboorte, sterfte, immigratie of emigratie.",
+            "Bereken het nettoresultaat met de juiste tekens.",
+            "Tel het nettoresultaat op bij het beginaantal."
+          ],
+          "message": "De grenzen bepalen welke meldingen je kunt gebruiken. Classificeer die meldingen vóór je het saldo en de eindstand uitrekent."
+        }
+      ]
+    },
+    {
+      "id": "19-011",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke bijdrage aan de balans van perceel A levert deze gebeurtenis?",
+      "solution": [
+        "De vos verdwijnt uit de afgebakende lokale populatie doordat hij de grens van perceel A overgaat."
+      ],
+      "topics": [
+        "population-growth",
+        "populations"
+      ],
+      "context": "Een vos verhuist van perceel A naar perceel B. Beide liggen binnen hetzelfde landgoed.",
+      "hints": [
+        "Kies het interval en schrijf op welk aantal bij het begin hoort."
+      ],
+      "type": "choice",
+      "choices": [
+        "Eén immigratie door het ontstaan van een nieuw verblijf.",
+        "Eén emigratie doordat de vos het perceel verlaat.",
+        "Eén sterfgeval doordat het dier niet meer zichtbaar is.",
+        "Geen verandering, want de vos blijft binnen het landgoed."
+      ],
+      "answer": "Eén emigratie doordat de vos het perceel verlaat.",
+      "feedback": [
+        {
+          "answer": "Geen verandering, want de vos blijft binnen het landgoed.",
+          "message": "De vraag gaat over perceel A. De grens van het landgoed is alleen relevant voor een balans over het hele landgoed."
+        }
+      ]
+    },
+    {
+      "id": "19-012",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Met hoeveel procent neemt het aantal broedparen toe?",
+      "solution": [
+        "Toename: $100-80=20$ paren.",
+        "Deel 20 door 80 en zet om naar een percentage: 25%."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Een kolonie groeit van 80 naar 100 broedparen tussen twee vergelijkbare tellingen.",
+      "hints": [
+        "Kies het interval en schrijf op welk aantal bij het begin hoort."
+      ],
+      "type": "numeric",
+      "answer": 25,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "20% krijg je door het verschil te delen door de eindstand. Voor de verandering is de beginstand de referentie."
+        }
+      ]
+    },
+    {
+      "id": "19-013",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke groeifactor hoort bij deze daling in één winter?",
+      "solution": [
+        "70% van de beginstand blijft over. De groeifactor is 0,70."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Aan het einde van de winter zijn er 30% minder konijnen in een telgebied dan aan het begin.",
+      "hints": [
+        "Kies het interval en schrijf op welk aantal bij het begin hoort."
+      ],
+      "type": "choice",
+      "choices": [
+        "Een factor van 0,30.",
+        "Een factor van 1,30.",
+        "Een factor van −0,30.",
+        "Een factor van 0,70."
+      ],
+      "answer": "Een factor van 0,70.",
+      "feedback": [
+        {
+          "answer": "Een factor van 0,30.",
+          "message": "0,30 is het verdwenen deel. De factor geeft het resterende aandeel weer."
+        }
+      ]
+    },
+    {
+      "id": "19-014",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke vergelijking helpt onderscheid te maken tussen weinig geboorten en geringe overleving van jongen?",
+      "solution": [
+        "Met een meting rond de geboorte en een latere meting volg je de overgang tussen beide stadia."
+      ],
+      "topics": [
+        "populations",
+        "population-growth"
+      ],
+      "hints": [
+        "Bepaal eerst wat één waarneming of één getal voorstelt."
+      ],
+      "type": "choice",
+      "choices": [
+        "Aantal volwassen dieren in beide winters.",
+        "Aantal jonge dieren op twee plekken in dezelfde winter.",
+        "Aantal pasgeboren en later overlevende jongen in dezelfde groep.",
+        "Totaal aantal dieren kort na de geboorte en gemiddelde dichtheid in de winter."
+      ],
+      "answer": "Aantal pasgeboren en later overlevende jongen in dezelfde groep.",
+      "feedback": [
+        {
+          "answer": "Aantal jonge dieren op twee plekken in dezelfde winter.",
+          "message": "Twee wintertellingen zeggen niet in welke eerdere fase jonge dieren uit de groep verdwenen."
+        }
+      ]
+    },
+    {
+      "id": "19-015",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Hoeveel broedparen verwacht het exponentiële model na drie jaren?",
+      "solution": [
+        "Jaar één: $40\\times 1{,}5=60$.",
+        "Jaar twee: $60\\times 1{,}5=90$.",
+        "Jaar drie: $90\\times 1{,}5=135$."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "De modelpopulatie start met 40 broedparen en groeit jaarlijks met factor 1,5.",
+      "type": "numeric",
+      "answer": 135,
+      "unit": "broedparen",
+      "feedback": [
+        {
+          "answer": 90,
+          "message": "90 is de verwachting na twee jaren. Pas de factor in elk van de drie jaren toe."
+        }
+      ]
+    },
+    {
+      "id": "19-016",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Welke beschrijving past precies bij een exponentiële afname met een vaste tijdstap?",
+      "solution": [
+        "Bij exponentiële afname bepaalt een vaste vermenigvuldigingsfactor hoeveel van de huidige stand overblijft."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "type": "choice",
+      "choices": [
+        "In elke volgende stap verdwijnt hetzelfde aandeel van de stand.",
+        "Elke stap verdwijnen evenveel dieren uit de populatie.",
+        "Aan het einde van elke stap is de stand met meer dieren gedaald.",
+        "In iedere stap halveert het totale aantal dieren dat al gestorven is."
+      ],
+      "answer": "In elke volgende stap verdwijnt hetzelfde aandeel van de stand.",
+      "feedback": [
+        {
+          "answer": "Elke stap verdwijnen evenveel dieren uit de populatie.",
+          "message": "Bij een even grote afname in aantallen verandert het aandeel dat verdwijnt zodra de beginstand lager is."
+        }
+      ]
+    },
+    {
+      "id": "19-017",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Zet de opeenvolgende rekenstappen in volgorde om bij een gegeven groeifactor de eerste jaarlijkse verdubbeling vast te stellen.",
+      "solution": [
+        "Definieer de drempel vanaf de beginstand. Gebruik de groeifactor daarna per jaar en lees bij de eerste overschrijding het jaarnummer af."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "type": "order",
+      "answer": [
+        "Leg de beginstand vast.",
+        "Bepaal het dubbele van de beginstand als drempel.",
+        "Bereken alle volgende jaarstanden tot de eerste overschrijding.",
+        "Noteer het jaar van de eerste overschrijding."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal het dubbele van de beginstand als drempel.",
+            "Leg de beginstand vast.",
+            "Bereken alle volgende jaarstanden tot de eerste overschrijding.",
+            "Noteer het jaar van de eerste overschrijding."
+          ],
+          "message": "Definieer de drempel vanaf de beginstand. Gebruik de groeifactor daarna per jaar en lees bij de eerste overschrijding het jaarnummer af."
+        }
+      ]
+    },
+    {
+      "id": "19-018",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Op welk jaareinde bereikt het model voor het eerst minstens het dubbele van de beginstand?",
+      "solution": [
+        "Na twee stappen: $1{,}30^2=1{,}69$.",
+        "Na drie: $1{,}30^3=2{,}197$."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Het verwachte aantal eenden stijgt volgens het model elk jaar met factor 1,30. De start ligt bij jaar nul.",
+      "type": "numeric",
+      "answer": 3,
+      "unit": "jaar na de start",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Na twee stappen is de groei nog kleiner dan een verdubbeling."
+        }
+      ]
+    },
+    {
+      "id": "19-019",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Waarom is één groeifactor geen sterke bevestiging van exponentiële groei?",
+      "solution": [
+        "Elke positieve beginstand en eindstand leveren een factor voor dat interval. Met meer vergelijkbare intervallen kun je de herhaling toetsen."
+      ],
+      "topics": [
+        "population-growth",
+        "scientific-method"
+      ],
+      "type": "choice",
+      "choices": [
+        "Een groeifactor werkt alleen voor afnemende aantallen.",
+        "Met twee tellingen kun je de richting van verandering niet bepalen.",
+        "De factor kan in volgende intervallen veranderen.",
+        "Bij exponentiële groei moet de jaarlijkse toename een vast aantal zijn."
+      ],
+      "answer": "De factor kan in volgende intervallen veranderen.",
+      "feedback": [
+        {
+          "answer": "Bij exponentiële groei moet de jaarlijkse toename een vast aantal zijn.",
+          "message": "Bij exponentiële groei blijft de factor gelijk. Het toegevoegde aantal kan dan juist veranderen."
+        }
+      ]
+    },
+    {
+      "id": "19-020",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Welke meting geeft het meest directe bewijs dat weinig nestholten de vestiging afremmen?",
+      "solution": [
+        "Deze meting legt een verband tussen de voorgestelde beperkende hulpbron en de vestiging van paren."
+      ],
+      "topics": [
+        "interactions",
+        "scientific-method"
+      ],
+      "type": "choice",
+      "choices": [
+        "Turf hoe vaak de aantallen broedparen afvlakken in volle bosvakken.",
+        "Vergelijk vestiging van paren met het aanbod van lege nestholten.",
+        "Tel hoeveel vogels je bij de ingang van het bos hoort op één vroege ochtend.",
+        "Bereken de som van het aantal oude bomen en de dichtheid van uitgevlogen jongen."
+      ],
+      "answer": "Vergelijk vestiging van paren met het aanbod van lege nestholten.",
+      "feedback": [
+        {
+          "answer": "Turf hoe vaak de aantallen broedparen afvlakken in volle bosvakken.",
+          "message": "Afvlakking is verenigbaar met meerdere oorzaken. Volg het gedrag van de aankomende broedparen."
+        }
+      ]
+    },
+    {
+      "id": "19-021",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welke ogenblikkelijke netto groeisnelheid voorspelt het logistische model?",
+      "solution": [
+        "$1-80/160=0{,}5$.",
+        "$0{,}6\\times 80\\times 0{,}5=24$ dieren per jaar."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Een model heeft $N=80$ dieren, $K=160$ dieren en $r=0{,}6$ per jaar.",
+      "type": "numeric",
+      "answer": 24,
+      "unit": "dieren per jaar",
+      "feedback": [
+        {
+          "answer": 48,
+          "message": "48 is de snelheid zonder correctie voor drukte. Vermenigvuldig ook met de factor voor draagkracht."
+        }
+      ]
+    },
+    {
+      "id": "19-022",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Orden de redenering waarmee het eenvoudige logistische model na habitatverlies afname voorspelt.",
+      "solution": [
+        "De omgevingsverandering verlaagt eerst K. Via de verhouding N/K verandert het teken van de correctie en daarmee dat van de netto groei."
+      ],
+      "topics": [
+        "population-growth",
+        "interactions"
+      ],
+      "type": "order",
+      "answer": [
+        "Geschikt leefgebied gaat verloren.",
+        "De draagkracht daalt tot onder de getelde omvang.",
+        "De verhouding N/K wordt groter dan één.",
+        "De correctie voor dichtheid wordt negatief.",
+        "Het model geeft een negatieve groeisnelheid."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De draagkracht daalt tot onder de getelde omvang.",
+            "Geschikt leefgebied gaat verloren.",
+            "De verhouding N/K wordt groter dan één.",
+            "De correctie voor dichtheid wordt negatief.",
+            "Het model geeft een negatieve groeisnelheid."
+          ],
+          "message": "De omgevingsverandering verlaagt eerst K. Via de verhouding N/K verandert het teken van de correctie en daarmee dat van de netto groei."
+        }
+      ]
+    },
+    {
+      "id": "19-023",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Bij welk aantal is de logistische aanwas op een moment het grootst?",
+      "solution": [
+        "Bij $K/2$ is het product $N(K-N)$ maximaal. De helft van 240 is 120."
+      ],
+      "topics": [
+        "population-growth"
+      ],
+      "context": "Een gesloten modelpopulatie heeft een draagkracht van 240 dieren. De groeiparameter is positief en constant.",
+      "type": "choice",
+      "choices": [
+        "Bij 120 dieren.",
+        "Bij 180 dieren.",
+        "Bij 240 dieren.",
+        "Bij 60 dieren."
+      ],
+      "answer": "Bij 120 dieren.",
+      "feedback": [
+        {
+          "answer": "Bij 240 dieren.",
+          "message": "240 is de draagkracht zelf. Daar is de netto groeisnelheid in dit model nul."
+        }
+      ]
+    },
+    {
+      "id": "19-024",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welk gedrag maakt een schatting van een vaste draagkracht uit deze reeks het minst aannemelijk?",
+      "solution": [
+        "Een verschuivend niveau onder gewijzigde condities wijst erop dat een enkele waarde van K mogelijk niet volstaat."
+      ],
+      "topics": [
+        "population-growth",
+        "interactions"
+      ],
+      "type": "choice",
+      "choices": [
+        "De totale aanwas is enkele jaren kleiner dan in de beginfase.",
+        "Jaarlijks zijn zowel geboorten als verliezen gemeld.",
+        "Bij lage aantallen ontwikkelt de populatie zich tijdelijk bijna exponentieel.",
+        "Na een milieuverandering schommelt de populatie rond een ander niveau."
+      ],
+      "answer": "Na een milieuverandering schommelt de populatie rond een ander niveau.",
+      "feedback": [
+        {
+          "answer": "Jaarlijks zijn zowel geboorten als verliezen gemeld.",
+          "message": "Een modelpopulatie kan rond haar draagkracht stabiel blijven terwijl er zowel aanwas als verlies optreedt."
+        }
+      ]
+    },
+    {
+      "id": "19-025",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Welke grootheid moet je kennen om het directe verlies aan prooidieren door predatie tussen gebieden te vergelijken?",
+      "solution": [
+        "Vergelijk het aantal gedode prooien met het totale prooiaantal per gebied en gebruik overeenkomstige perioden."
+      ],
+      "topics": [
+        "interactions",
+        "population-growth"
+      ],
+      "type": "choice",
+      "choices": [
+        "De verandering in het aantal roofdieren per maand.",
+        "De oppervlakte van de gebieden met prooi.",
+        "Het aandeel prooidieren dat door predatie sterft.",
+        "Het aantal roofdieren dat in beide gebieden is waargenomen."
+      ],
+      "answer": "Het aandeel prooidieren dat door predatie sterft.",
+      "feedback": [
+        {
+          "answer": "Het aantal roofdieren dat in beide gebieden is waargenomen.",
+          "message": "Het aantal roofdieren is niet gelijk aan het aandeel prooien dat daadwerkelijk door predatie sterft."
+        }
+      ]
+    },
+    {
+      "id": "19-026",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Welke interpretatie volgt het best uit deze percentages?",
+      "solution": [
+        "Vier van veertig en twaalf van honderdtwintig zijn beide 10%. Dat patroon past bij een dichtheidsonafhankelijk risico."
+      ],
+      "topics": [
+        "interactions",
+        "population-growth"
+      ],
+      "context": "In twee even grote vakken sterven na even zware hagel 4 van de 40 en 12 van de 120 vogels.",
+      "type": "choice",
+      "choices": [
+        "Een gelijk aandeel vogels stierf door hagel.",
+        "Het grootste vak kende het hoogste risico per vogel.",
+        "Het kleinste vak reguleerde de populatie sneller.",
+        "Sterfte daalde per vogel bij de hoogste dichtheid."
+      ],
+      "answer": "Een gelijk aandeel vogels stierf door hagel.",
+      "feedback": [
+        {
+          "answer": "Het grootste vak kende het hoogste risico per vogel.",
+          "message": "Meer sterfgevallen in aantallen geven pas een hoger individueel risico als ook het getroffen aandeel groter is."
+        }
+      ]
+    },
+    {
+      "id": "19-027",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Volg stapsgewijs hoe concurrentie om voedsel in de winter de aanvulling met jonge dieren kan afremmen.",
+      "solution": [
+        "Begin bij toegenomen dichtheid en volg hoe het effect via voedsel en individuele overleving het aantal latere broeders verandert."
+      ],
+      "topics": [
+        "interactions",
+        "population-growth"
+      ],
+      "type": "order",
+      "answer": [
+        "De lokale dichtheid van voedselzoekers stijgt.",
+        "Bij hetzelfde aanbod is er minder voedsel beschikbaar per dier.",
+        "Het aandeel jonge dieren dat de winter overleeft daalt.",
+        "Minder jonge dieren worden later aan de broedpopulatie toegevoegd."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bij hetzelfde aanbod is er minder voedsel beschikbaar per dier.",
+            "De lokale dichtheid van voedselzoekers stijgt.",
+            "Het aandeel jonge dieren dat de winter overleeft daalt.",
+            "Minder jonge dieren worden later aan de broedpopulatie toegevoegd."
+          ],
+          "message": "Begin bij toegenomen dichtheid en volg hoe het effect via voedsel en individuele overleving het aantal latere broeders verandert."
+        }
+      ]
+    },
+    {
+      "id": "19-028",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welk patroon past bij een vertraagde terugkoppeling door voedselgebrek bij herbivoren?",
+      "solution": [
+        "Het effect van hoge dichtheid op de volgende stand loopt via afname van voedsel en een latere afname van overleving."
+      ],
+      "topics": [
+        "interactions",
+        "population-growth"
+      ],
+      "type": "choice",
+      "choices": [
+        "Na ieder voedselarm seizoen stijgt het aandeel jonge dieren onmiddellijk.",
+        "Hoge dichtheid gaat vooraf aan voedselschaarste en daarna daalt de overleving.",
+        "Na dalende dichtheid neemt de vraag naar planten toe en daalt het voedselaanbod.",
+        "De dichtheid is elk jaar gelijk terwijl het voedselaanbod tijdens elk seizoen stabiel is."
+      ],
+      "answer": "Hoge dichtheid gaat vooraf aan voedselschaarste en daarna daalt de overleving.",
+      "feedback": [
+        {
+          "answer": "Na ieder voedselarm seizoen stijgt het aandeel jonge dieren onmiddellijk.",
+          "message": "Onmiddellijk méér jongen na voedselgebrek past niet bij de verwachte negatieve terugkoppeling door minder voedsel."
+        }
+      ]
+    },
+    {
+      "id": "19-029",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Welk percentage van de prooistand gaat in dit modelseizoen verloren aan predatie?",
+      "solution": [
+        "$6\\times 5=30$ gedode prooien.",
+        "$30/500=0{,}06$, dus 6%."
+      ],
+      "topics": [
+        "interactions",
+        "population-growth"
+      ],
+      "context": "Zes roofdieren doden in één seizoen elk vijf verschillende prooien. De prooistand is aan het begin 500 dieren.",
+      "type": "numeric",
+      "answer": 6,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "30 is het aantal gedode prooien. Deel dat aantal door de prooistand en zet het om naar een percentage."
+        }
+      ]
+    },
+    {
+      "id": "19-030",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Welk aanvullend resultaat past het best bij een Allee-effect?",
+      "solution": [
+        "Een afname van het aandeel dieren dat een partner vindt wijst op een lagere aanwas per dier bij lage dichtheid."
+      ],
+      "topics": [
+        "population-growth",
+        "interactions"
+      ],
+      "type": "choice",
+      "choices": [
+        "Bij hoge aantallen neemt het aantal beschikbare nestholten per paar af.",
+        "Het aantal geboorten en het aantal sterfgevallen blijken elk jaar ongeveer even groot.",
+        "De eerste waarnemingsronde vindt in dicht struweel minder dieren dan de tweede ronde.",
+        "Bij lage dichtheden blijven meer dieren ongepaard terwijl geschikte broedplekken vrij zijn."
+      ],
+      "answer": "Bij lage dichtheden blijven meer dieren ongepaard terwijl geschikte broedplekken vrij zijn.",
+      "feedback": [
+        {
+          "answer": "De eerste waarnemingsronde vindt in dicht struweel minder dieren dan de tweede ronde.",
+          "message": "Minder waarneembare dieren zijn geen aanwijzing voor een lager voortplantingssucces per aanwezig dier."
+        }
+      ]
+    },
+    {
+      "id": "19-031",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Zet de voorbereiding en uitvoering van een gerandomiseerde vergelijking van nestgelegenheid in parken in volgorde.",
+      "solution": [
+        "Leg de uitkomstmaat vooraf vast. Doe daarna de nulmeting vóór toewijzing en gebruik dezelfde methode bij de nameting."
+      ],
+      "topics": [
+        "scientific-method",
+        "populations"
+      ],
+      "type": "order",
+      "answer": [
+        "Formuleer vooraf een uitkomstmaat voor vestiging.",
+        "Tel volgens die maat in alle parken vóór de ingreep.",
+        "Wijs extra nestgelegenheid door loting toe.",
+        "Herhaal na uitvoering in beide groepen dezelfde telling.",
+        "Vergelijk de verandering tussen de twee groepen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Tel volgens die maat in alle parken vóór de ingreep.",
+            "Formuleer vooraf een uitkomstmaat voor vestiging.",
+            "Wijs extra nestgelegenheid door loting toe.",
+            "Herhaal na uitvoering in beide groepen dezelfde telling.",
+            "Vergelijk de verandering tussen de twee groepen."
+          ],
+          "message": "Leg de uitkomstmaat vooraf vast. Doe daarna de nulmeting vóór toewijzing en gebruik dezelfde methode bij de nameting."
+        }
+      ]
+    },
+    {
+      "id": "19-032",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Welke gegevens zou je vergelijken om voedselgebrek van veranderde zichtbaarheid te onderscheiden?",
+      "solution": [
+        "Meet in vakken met vergelijkbare dekking en telinspanning of minder voedsel samengaat met minder uitgevlogen jongen per bezet nest. Herhaal de territoriumwaarneming bij vergelijkbaar weer. Zo kun je nagaan of de aanvankelijk lagere telling blijft bestaan en of het voorgestelde mechanisme via broedsucces aannemelijk is."
+      ],
+      "topics": [
+        "scientific-method",
+        "interactions"
+      ],
+      "context": "Op een deel van een natuurterrein zijn in een voedselarm voorjaar minder zingende vogels geteld. De telling vond bij sterkere wind plaats.",
+      "type": "text",
+      "answer": "Vergelijk voedsel en broedsucces bij dezelfde meetinspanning. Herhaal de telling bij vergelijkbare omstandigheden.",
+      "min_length": 60
+    }
+  ]
+}
