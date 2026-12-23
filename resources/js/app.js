@@ -57,6 +57,7 @@ import { tapeSteps } from './visualisations/tape-steps';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 import { setupCodeExamples } from './code-examples';
+import { setupFigureViewer } from './figure-viewer';
 
 Alpine.data('exercise', exercise);
 
@@ -172,10 +173,12 @@ if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', () => {
         renderMath();
         setupCodeExamples();
+        setupFigureViewer();
     });
 } else {
     renderMath();
     setupCodeExamples();
+    setupFigureViewer();
 }
 
 Alpine.start();

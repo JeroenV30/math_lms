@@ -355,6 +355,57 @@
         @apply mt-3 text-center font-sans text-xs leading-relaxed text-muted;
     }
 
+    .figure-open {
+        @apply block w-full cursor-zoom-in rounded-lg;
+    }
+
+    .figure-open span {
+        @apply mt-2 inline-block font-sans text-xs font-medium text-accent underline underline-offset-2;
+    }
+
+    html:has(.figure-viewer[open]) {
+        overflow: hidden;
+    }
+
+    .figure-viewer[open] {
+        @apply m-auto grid rounded-xl bg-paper text-ink shadow-xl;
+        width: min(96vw, 100rem);
+        height: 96dvh;
+        grid-template-rows: auto minmax(0, 1fr) auto;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .figure-viewer::backdrop {
+        background: rgb(10 15 24 / 78%);
+    }
+
+    .figure-viewer header {
+        @apply flex justify-end gap-2 p-2;
+    }
+
+    .figure-viewer [aria-pressed=true] {
+        @apply border-accent bg-accent-soft text-accent;
+    }
+
+    .figure-viewport {
+        @apply flex overflow-auto overscroll-contain bg-mist;
+        container-type: size;
+        outline-offset: -2px;
+    }
+
+    .figure-viewport img {
+        @apply m-auto h-auto max-w-none flex-none;
+        width: min(100cqw, 100cqh * var(--aspect, 1));
+    }
+
+    .figure-viewport.is-zoomed img {
+        width: min(200cqw, 200cqh * var(--aspect, 1));
+    }
+
+    .figure-viewer p {
+        @apply max-h-[20dvh] overflow-auto px-4 py-3 text-center text-xs leading-relaxed text-muted;
+    }
+
     .prose-content p img {
         @apply max-w-full rounded-lg;
     }
