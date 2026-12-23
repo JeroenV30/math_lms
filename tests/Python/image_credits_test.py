@@ -34,5 +34,9 @@ class ImageCreditsTest(unittest.TestCase):
                 file = image["file"]
                 self.assertTrue(file.startswith("/images/"))
                 self.assertTrue((ROOT / "public" / file[1:]).is_file(), file)
+                if "original" in image:
+                    original = image["original"]
+                    self.assertTrue(original.startswith("/images/"))
+                    self.assertTrue((ROOT / "public" / original[1:]).is_file(), original)
                 files.add(file)
         return files

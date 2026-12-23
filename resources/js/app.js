@@ -46,6 +46,8 @@ import { inferenceTable } from './visualisations/inference-table';
 import { ruleTest } from './visualisations/rule-test';
 import { distribution } from './visualisations/distribution';
 import { causalRoutes } from './visualisations/causal-routes';
+import { heatEngine } from './visualisations/heat-engine';
+import { byteView } from './visualisations/byte-view';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -112,6 +114,8 @@ Alpine.data('inferenceTable', inferenceTable);
 Alpine.data('ruleTest', ruleTest);
 Alpine.data('distribution', distribution);
 Alpine.data('causalRoutes', causalRoutes);
+Alpine.data('heatEngine', heatEngine);
+Alpine.data('byteView', byteView);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

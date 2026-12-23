@@ -150,7 +150,9 @@ afbeelding ook in `credits.json` in de moduledirectory (of `history/credits.json
 ```
 
 Bestandsnamen krijgen een moduleprefix (`m01-...`) zodat modules elkaar niet
-overschrijven. Houd afbeeldingen klein (max. ~1200 px breed, < 400 kB).
+overschrijven. Houd afbeeldingen klein (max. ~1200 px breed, < 400 kB). Voor detailonderzoek
+kun je naast het kleine lesbeeld het origineel lokaal opslaan. Link ernaar vanuit de
+les en vermeld het pad als `original` naast `file` in dezelfde bronvermelding.
 
 ### Directieven (op een eigen regel)
 
@@ -358,6 +360,8 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `rule-test` | solution (uitleg van de regel na afloop) | Toets drietallen gehele getallen op strikt stijgende volgorde en vergelijk de uitkomsten met je voorspellingen. |
 | `distribution` | equal (beide scores in A), first en second (scores in B), elk geheel van 0 tot 12 | Vergelijk per verdeling het totaal en de laagste individuele score. |
 | `causal-routes` | Geen | Vergelijk een lamp met en zonder signaal bij gelijke instellingen van circuit en handschakelaar. |
+| `heat-engine` | Geen | Vergelijk bij 1.000 kJ warmtetoevoer de gevraagde arbeid met de grens van Carnot tussen twee reservoirs. |
+| `byte-view` | Geen | Schakel acht bits om en lees de waarde binair, decimaal, hexadecimaal en als ASCII-teken. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

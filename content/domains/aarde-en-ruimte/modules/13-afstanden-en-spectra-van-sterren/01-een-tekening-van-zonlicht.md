@@ -2,7 +2,7 @@
 
 Rond 1814 bracht Joseph von Fraunhofer bij het Optisch Instituut in Benediktbeuern een smalle bundel zonlicht door een prisma. Het licht viel uiteen in een geordende reeks kleuren. Hij tekende de gekleurde band en zette op bepaalde plaatsen donkere streepjes, precies waar het licht zwakker was dan vlak ernaast. Zijn ingekleurde tekening van het zonnespectrum wordt bewaard in het archief van het Deutsches Museum in München, onder signatuur NL 014/029/1 GF. Het museum toont een replica bij de spectraalopstelling. Op de tekening is de plaats van een streep van belang. De ene staat in het geel, een andere in het rood, en enkele staan dicht bij elkaar. Samen vormen ze een patroon dat je in een volgende meting zou kunnen terugzoeken.
 
-![Gekleurde strook van het zonnespectrum met donkere lijnen, letters en een kromme boven de strook](/images/aarde-en-ruimte/m13-fraunhofer.jpg "Ingekleurde prent van Joseph Fraunhofer uit 1815. Deutsches Museum, Archiv, BN 43952. CC BY-SA 4.0.")
+![Gekleurde strook van het zonnespectrum met donkere lijnen, letters en een kromme boven de strook](/images/aarde-en-ruimte/m13-fraunhofer-klein.jpg "Ingekleurde prent van Joseph Fraunhofer uit 1815. Deutsches Museum, Archiv, BN 43952. CC BY-SA 4.0.")
 
 Open de [prent op volledige grootte](/images/aarde-en-ruimte/m13-fraunhofer.jpg) en zoek twee donkere lijnen die je bij een tweede meting zou kunnen herkennen. Het [beeldbestand op Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fraunhofer_Spektrum_Medium.jpg) is ongewijzigd overgenomen onder [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 

@@ -1,6 +1,6 @@
 In november 1859 verscheen bij John Murray in Londen de eerste druk van Charles Darwins *On the Origin of Species*. Vóór bladzijde 117 zit een uitvouwbaar diagram, gelithografeerd door W. West in Hatton Garden. Vanuit denkbeeldige soorten lopen lijnen omhoog. Enkele vertakken, andere lopen dood. Je kunt de eerste druk met het diagram raadplegen bij [Darwin Online](https://darwin-online.org.uk/converted/published/1859_Origin_F373/1859_Origin_F373.html).
 
-![Uitvouwplaat met vertakkende stippellijnen boven een reeks letters en horizontale lijnen die de tijd indelen.](/images/biologie/m07-darwin.png "Charles Darwin, de uitvouwplaat uit On the Origin of Species (1859). Lithografie van W. West, publiek domein.")
+![Uitvouwplaat met vertakkende stippellijnen boven een reeks letters en horizontale lijnen die de tijd indelen.](/images/biologie/m07-darwin-klein.png "Charles Darwin, de uitvouwplaat uit On the Origin of Species (1859). Lithografie van W. West, publiek domein.")
 
 Open de [plaat op volledige grootte](/images/biologie/m07-darwin.png). Begin bij de letter A onderaan en volg de stippellijnen naar boven. Vergelijk dat patroon met de lijn vanaf F.
 
