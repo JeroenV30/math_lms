@@ -57,6 +57,7 @@
         'pulse-groups' => [],
         'voice-entries' => [],
         'swing-timing' => [],
+        'reading-order' => ['events' => 'Om acht uur stopt Inez het juryrapport in een blauwe map.|Om negen uur neemt Ravi de blauwe map mee naar de drukker.|Om tien uur zoekt de jury vergeefs naar het rapport.|Om elf uur belt de drukker over een vel dat niet bij de drukproeven hoort.', 'order' => '3;1;4;2'],
         'full-adder' => [],
         'threshold-table' => ['scores' => '92;83;76;64;55;42;35;12', 'labels' => '1;1;0;1;0;1;0;0'],
         'supply-gap' => ['demand' => 6, 'wind' => 4, 'hours' => 2, 'store' => '0;2.5;0', 'limits' => '0;2;3'],
