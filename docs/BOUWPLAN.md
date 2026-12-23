@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 54 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 52 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 54 |
-| | **Totaal** | **54** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 52 |
+| | **Totaal** | **52** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 14–15, het begin van *Talen van de wereld*.
+De volgende batch is Taal & communicatie 16–17, het vervolg van *Talen van de wereld*.
+
+## Afgerond · Taalfamilies en de geschiedenis van het Nederlands
+
+Taal & communicatie 14–15 tellen samen 16 lessen, 65 oefeningen, 30 toetsvragen, 2 diagrammen en twee afbeeldingen van het handschrift met *Hebban olla vogala*.
+
+- 14 · [Taalfamilies en de vergelijkende methode](../content/domains/taal-en-communicatie/modules/14-taalfamilies-en-vergelijkende-methode/module.json). Je vergelijkt woordreeksen uit verwante talen en toetst een klankpatroon aan nieuwe gegevens.
+- 15 · [De geschiedenis van het Nederlands](../content/domains/taal-en-communicatie/modules/15-geschiedenis-van-het-nederlands/module.json). Je vergelijkt lezingen van *Hebban olla vogala* en onderzoekt hoe taalgebruik, schrift en spellingafspraken veranderen.
 
 ## Afgerond · Argumenteren en retorica
 
