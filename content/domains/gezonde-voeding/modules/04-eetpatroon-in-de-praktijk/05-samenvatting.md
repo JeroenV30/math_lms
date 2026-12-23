@@ -14,7 +14,7 @@ Je kunt BMI en buikomvang berekenen en beoordelen en hun beperkingen noemen, een
 
 ## Bronnen
 
-- WHO (2000), Obesity: preventing and managing the global epidemic, Technical Report Series 894: https://www.who.int/publications/i/item/9241208945
+- WHO (2000), Obesity: preventing and managing the global epidemic, Technical Report Series 894: https://iris.who.int/handle/10665/42330
 - Voedingscentrum, gezond gewicht, buikomvang en Schijf van Vijf: https://www.voedingscentrum.nl
 - Gezondheidsraad, Richtlijnen goede voeding 2015 en voedingsnormen eiwitten: https://www.gezondheidsraad.nl
 - Gardner, C.D. e.a. (2018), Effect of low-fat vs low-carbohydrate diet on 12-month weight loss (DIETFITS), JAMA 319: 667-679.

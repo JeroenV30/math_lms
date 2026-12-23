@@ -34,7 +34,7 @@
       "type": "choice",
       "choices": [
         "De ventilator kan zonder aanpassing één uur draaien.",
-        "De ventilator krijgt 3 kW zolang er voorraad is.",
+        "De ventilator krijgt een uur lang 3 kW, omdat er 9 kWh in de accu zit.",
         "Het gevraagde vermogen overschrijdt de ontlaadlimiet.",
         "De energievoorraad is te klein voor één uur."
       ],
@@ -44,7 +44,7 @@
       ],
       "feedback": [
         {
-          "answer": "De ventilator krijgt 3 kW zolang er voorraad is.",
+          "answer": "De ventilator krijgt een uur lang 3 kW, omdat er 9 kWh in de accu zit.",
           "message": "De opgegeven uitgang levert maximaal 2 kW, ook met een volle accu."
         }
       ],
@@ -580,7 +580,7 @@
       "question": "Een zonnestroomoverschot dreigt te worden afgeregeld. Een aanwezige batterij kan een deel daarvan bewaren en bij ontladen op een later tijdstip de inzet van fossiele opwekking beperken. Welke vergelijking past bij de uitstoot van deze laadstrategie?",
       "type": "choice",
       "choices": [
-        "Gebruik voor beide uren de gemiddelde jaaruitstoot per MWh.",
+        "Gebruik voor het laaduur en het ontlaaduur dezelfde gemiddelde jaaruitstoot per MWh van het net.",
         "Tel alleen de verliezen van de batterij in MWh.",
         "Neem voor beide uren de netto productie van zonnepanelen.",
         "Vergelijk de extra laadopwekking met de verdrongen opwekking bij ontladen."
@@ -591,7 +591,7 @@
       ],
       "feedback": [
         {
-          "answer": "Gebruik voor beide uren de gemiddelde jaaruitstoot per MWh.",
+          "answer": "Gebruik voor het laaduur en het ontlaaduur dezelfde gemiddelde jaaruitstoot per MWh van het net.",
           "message": "Een jaargemiddelde vertelt niet welke generator door deze concrete laad- en ontlaadactie meer of minder draait."
         }
       ],
@@ -635,7 +635,7 @@
       "choices": [
         "De gemiddelde jaaropbrengst ligt boven 1 MWh.",
         "Water, turbinevermogen en regels laten extra afgifte toe.",
-        "De centrale heeft overdag voldoende stroom geleverd.",
+        "De centrale heeft overdag ruim voldoende stroom geleverd aan het net.",
         "Het geplande vermogen bedraagt overdag precies 1 MW."
       ],
       "answer": "Water, turbinevermogen en regels laten extra afgifte toe.",
@@ -744,7 +744,7 @@
       "question": "Een aanbieder biedt goedkope zonneproductie midden op de dag. Een ziekenhuis heeft vooral extra elektrisch vermogen nodig tussen 19.00 en 21.00 uur. Welke vergelijking past bij de inkoopvraag?",
       "type": "choice",
       "choices": [
-        "Vergelijk beide aanbieders uitsluitend op het dagtotaal.",
+        "Vergelijk beide aanbieders op de totale dagproductie en kies de goedkoopste per MWh.",
         "Vergelijk de kosten van een uitvoerbaar leveringsplan voor dat tijdvak.",
         "Vergelijk welke aanbieder op jaarbasis het hoogste vermogen heeft.",
         "Vergelijk de prijs per aangeboden MWh tijdens het zonnevenster."

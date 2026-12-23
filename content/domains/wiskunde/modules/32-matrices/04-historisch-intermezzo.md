@@ -86,6 +86,6 @@ Zo is de cirkel rond: de Chinese rekenaar die kolommen staafjes verschoof, en de
 - MAA Convergence, over Leibniz' notatie en zijn brief aan De l'Hôpital (1693): https://old.maa.org/node/915203
 - MacTutor, *James Joseph Sylvester*: https://mathshistory.st-andrews.ac.uk/Biographies/Sylvester/
 - MacTutor, *Arthur Cayley*: https://mathshistory.st-andrews.ac.uk/Biographies/Cayley/
-- University of Waterloo, *The origin of the term matrix* (citaat Sylvester 1850): https://math.uwaterloo.ca/~hwolkowi/henry/teaching/w08/235.w08/miscfiles/matrixorigin.html
+- University of Waterloo, *The origin of the term matrix* (citaat Sylvester 1850): https://web.archive.org/web/20221116144105/https://www.math.uwaterloo.ca/~hwolkowi/henry/teaching/w08/235.w08/miscfiles/matrixorigin.html
 - Wikipedia (EN), *Patrick Holt Leslie*: https://en.wikipedia.org/wiki/Patrick_Holt_Leslie
 - Afbeeldingen via Wikimedia Commons: *九章算術細草圖說.jpg* (publiek domein): https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E7%AB%A0%E7%AE%97%E8%A1%93%E7%B4%B0%E8%8D%89%E5%9C%96%E8%AA%AA.jpg; *Seki Kowa.jpg* (publiek domein): https://commons.wikimedia.org/wiki/File:Seki_Kowa.jpg; *Arthur Cayley.jpg* (Herbert Rose Barraud, publiek domein): https://commons.wikimedia.org/wiki/File:Arthur_Cayley.jpg; *James Joseph Sylvester. Stipple engraving by G. J. Stodart* (Wellcome Collection, CC BY 4.0): https://commons.wikimedia.org/wiki/File:James_Joseph_Sylvester._Stipple_engraving_by_G._J._Stodart,_Wellcome_V0005697.jpg

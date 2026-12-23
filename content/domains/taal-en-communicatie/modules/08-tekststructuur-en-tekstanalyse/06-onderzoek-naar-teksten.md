@@ -34,7 +34,7 @@ Je kunt die methoden combineren door vooraf te bepalen wat je wilt vergelijken. 
 - [De Beaugrande en Dressler, *Introduction to Text Linguistics* (1981), catalogus met inhoudsopgave](https://unilibrary.zetech.ac.ke/bib/4659)
 - [Robert de Beaugrande, overzichtsartikel over tekstlinguïstiek (1995)](https://www.benjamins.com/online/hop/articles/tex1)
 - [John Swales, *Genre Analysis* (1990), Cambridge University Press](https://shop.cambridge.org/english/product/2700033225)
-- [VN-mensenrechtenbureau, plaats en datum van de vaststelling van de verklaring](https://europe.ohchr.org/universal-declaration-of-human-rights)
+- [VN-mensenrechtenbureau, plaats en datum van de vaststelling van de verklaring](https://www.un.org/en/about-us/universal-declaration-of-human-rights)
 - [Verenigde Naties, artikel 1 in de Nederlandse vertaling](https://www.ohchr.org/en/UDHR/Documents/UDHR_Translations/dut.pdf#page=2)
 - [Verenigde Naties, artikel 1 in de Chinese versie](https://www.un.org/zh/about-us/universal-declaration-of-human-rights)
 - [Rijksoverheid, feestdagenoverzicht voor 2026 en 2027](https://www.rijksoverheid.nl/themas/werk/arbeidsovereenkomst-en-cao/vraag-en-antwoord/arbeidsovereenkomst-en-cao/officiele-feestdagen)

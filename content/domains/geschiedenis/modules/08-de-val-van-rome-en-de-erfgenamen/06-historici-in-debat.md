@@ -56,8 +56,8 @@ Vergelijkingen met 'de val van Rome' duiken in elke eeuw op, van de Renaissance 
 
 - Wikipedia, *Fall of the Western Roman Empire*: https://en.wikipedia.org/wiki/Fall_of_the_Western_Roman_Empire
 - Wikipedia, *Late antiquity*: https://en.wikipedia.org/wiki/Late_antiquity
-- Wikipedia, *The Fall of Rome and the End of Civilization*: https://en.wikipedia.org/wiki/The_Fall_of_Rome_and_the_End_of_Civilization
-- Wikipedia, *The Fall of the Roman Empire: A New History*: https://en.wikipedia.org/wiki/The_Fall_of_the_Roman_Empire:_A_New_History
+- Wikipedia over Bryan Ward-Perkins, auteur van *The Fall of Rome and the End of Civilization*: https://en.wikipedia.org/wiki/Bryan_Ward-Perkins
+- Wikipedia over Peter Heather, auteur van *The Fall of the Roman Empire: A New History*: https://en.wikipedia.org/wiki/Peter_Heather
 - Wikipedia, *Pirenne thesis*: https://en.wikipedia.org/wiki/Pirenne_thesis
 - Wikipedia, *Childeric I*: https://en.wikipedia.org/wiki/Childeric_I
 - Wikipedia, *Servatius of Tongeren*: https://en.wikipedia.org/wiki/Servatius_of_Tongeren

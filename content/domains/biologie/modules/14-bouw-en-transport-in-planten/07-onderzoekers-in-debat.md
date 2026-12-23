@@ -34,7 +34,7 @@ Onder gelijke temperatuur kan een vochtiger buitenlucht een kleiner verschil in 
 
 - Stephen Hales, [*Vegetable Staticks*, eerste uitgave, 1727](https://wellcomecollection.org/works/cebr4u2p), met tekst en platen in de Wellcome Collection.
 - Henry Horatio Dixon en John Joly, [*On the Ascent of Sap*, 1895](https://doi.org/10.1098/rstb.1895.0012), *Philosophical Transactions of the Royal Society B*.
-- Ernst Münch, [*Die Stoffbewegungen in der Pflanze*, 1930](https://agris.fao.org/search/en/providers/122535/records/65dde941b766d82b18fb0549), publicatierecord bij AGRIS.
+- Ernst Münch, [*Die Stoffbewegungen in der Pflanze*, 1930](https://doi.org/10.1038/127550a0), aankondiging van het boek in *Nature* (1931).
 - Michael Knoblauch en collega's, [*Testing the Münch hypothesis of long distance phloem transport in plants*, 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4946904/), *eLife*.
 - OpenStax, [*Transport of Water and Solutes in Plants*](https://openstax.org/books/biology/pages/30-5-transport-of-water-and-solutes-in-plants), leerboekhoofdstuk over waterpotentiaal, transpiratie en transport.
 - Georgia Institute of Technology, [*Water Transport in Plants: Xylem*](https://organismalbio.biosci.gatech.edu/nutrition-transport-and-homeostasis/plant-transport-processes-i/), uitleg van de route door bodem, plant en lucht.

@@ -38,7 +38,7 @@ Vraag bij elke interpretatie: (1) welke vraag stelt de historicus, (2) welke bro
 
 - Museumregistraties van ostraka met de naam Themistokles, Agora-opgravingen 1937: https://agathe.gr/id/agora/object/ao%2036
 - Kleroterion-fragmenten in het Agora-museum: https://ancient-greece.org/agora-archaeological-museum-31
-- Over Ober, *Mass and Elite in Democratic Athens* (1989): https://nationalhumanitiescenter.org/?p=55061
+- Over Ober, *Mass and Elite in Democratic Athens* (1989): https://web.archive.org/web/20250825110320/https://nationalhumanitiescenter.org/fellows-book/mass-and-elite-in-democratic-athens-rhetoric-ideology-and-the-power-of-the-people/
 - Bespreking van Finley, *Democracy Ancient and Modern*: https://athenaeumreview.org/wp-content/uploads/2018/12/pp-33-35-James-Kierstead-Athenian-Democracy.pdf
-- Overzicht van het debat Finley, Hansen en Ober: https://people.bu.edu/bobl/samons1.htm
+- Overzicht van het debat Finley, Hansen en Ober: https://web.archive.org/web/20240706194416/https://people.bu.edu/bobl/samons1.htm
 - Mogens Herman Hansen en Thomas Heine Nielsen, *An Inventory of Archaic and Classical Poleis* (Oxford, 2004).

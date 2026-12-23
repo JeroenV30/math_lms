@@ -38,7 +38,7 @@ Een belangrijke vraag was ook hoeveel een extra molecuul uitmaakt als bij sommig
 - [Arrhenius, *On the Influence of Carbonic Acid in the Air upon the Temperature of the Ground* (1896)](https://zenodo.org/records/1431217)
 - [Callendar, *The artificial production of carbon dioxide and its influence on temperature* (1938)](https://rmets.onlinelibrary.wiley.com/doi/10.1002/qj.49706427503)
 - [Scripps CO₂ Program, meetarchief van Mauna Loa](https://www.scrippsco2.ucsd.edu/data/atmospheric_co2/mlo.html)
-- [WMO, klimaatnormalen](https://community.wmo.int/en/wmo-climatological-normals)
+- [WMO, klimaatnormalen](https://wmo.int/wmo-climatological-normals)
 - [NASA GISS, GISTEMP v4 met temperatuurreeksen](https://data.giss.nasa.gov/gistemp/graphs_v4/)
 - [NASA Earth Observatory, stralingsbudget van de aarde](https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/)
 - [British Antarctic Survey, de publicatie over acht cycli in de Dome C-kern](https://www.bas.ac.uk/data/our-data/publication/eight-glacial-cycles-from-an-antarctic-ice-core/)

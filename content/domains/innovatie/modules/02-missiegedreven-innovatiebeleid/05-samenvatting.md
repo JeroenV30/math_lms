@@ -19,7 +19,7 @@ In module 3 vergelijk je de instrumenten waarmee projecten worden betaald.
 - RVO, Missiegedreven innovatie (stand 28 oktober 2026): https://www.rvo.nl/onderwerpen/missiegedreven-innovatiebeleid
 - RVO, MIT: R&D-samenwerkingsprojecten (beoordeling, 2026): https://www.rvo.nl/subsidies-financiering/mit/rd-samenwerkingsprojecten
 - Rijksoverheid, Kamerbrief Nationale Technologiestrategie, 19 januari 2024: https://www.rijksoverheid.nl/documenten/kamerstukken/2024/01/19/kamerbrief-nationale-technologiestrategie
-- Missies voor Nederland (agenda's, KIA's): https://www.missiesvoornederland.nl
+- Bedrijvenbeleid in beeld, missiegedreven innovatiebeleid (missies en KIA's): https://www.bedrijvenbeleidinbeeld.nl/strategische-doelen/bevorderen-van-innovatie-en-economische-vernieuwing-in-sectoren/uitvoeren-van-missiegedreven-innovatiebeleid
 - Europese Commissie, Horizon Europe: https://research-and-innovation.ec.europa.eu/funding/funding-opportunities/funding-programmes-and-open-calls/horizon-europe_en
 - Mazzucato, M. (2021), Mission Economy: A Moonshot Guide to Changing Capitalism
 

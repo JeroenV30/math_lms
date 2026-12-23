@@ -9,7 +9,7 @@
       "choices": [
         "De dienstnaamcontrole van de browser",
         "De rollencontrole in de bibliotheekapplicatie",
-        "De tijdscontrole van het TLS-certificaat",
+        "De controle van het tijdstempel in het certificaat van de catalogusserver",
         "De hashcontrole van de catalogus"
       ],
       "answer": "De rollencontrole in de bibliotheekapplicatie",
@@ -274,7 +274,7 @@
       "question": "Welke sleutel gebruikt een ontvanger om de digitale handtekening van een bekende uitgever te controleren?",
       "choices": [
         "De private tekensleutel van de uitgever",
-        "De publieke sleutel van de ontvanger",
+        "De publieke versleutelsleutel die bij de ontvanger zelf hoort",
         "De publieke tekensleutel van de uitgever",
         "De private sleutel van de ontvanger"
       ],
@@ -357,13 +357,13 @@
       "choices": [
         "De handtekening bevestigt de uitgever en intacte ondertekende inhoud",
         "De handtekening maakt het rooster vertrouwelijk voor lezers",
-        "De handtekening geeft het geldende rooster voor dit jaar aan",
+        "De handtekening bevestigt dat dit het geldende rooster voor het lopende jaar is",
         "De handtekening controleert de capaciteit van het planningssysteem"
       ],
       "answer": "De handtekening bevestigt de uitgever en intacte ondertekende inhoud",
       "feedback": [
         {
-          "answer": "De handtekening geeft het geldende rooster voor dit jaar aan",
+          "answer": "De handtekening bevestigt dat dit het geldende rooster voor het lopende jaar is",
           "message": "Ook een ouder rooster kan een geldige handtekening hebben. Controleer daarnaast welke uitgave van toepassing is."
         }
       ],
@@ -383,7 +383,7 @@
       "choices": [
         "Het lidnummer tegenover het personeelsrooster",
         "De verwachte dienstnaam tegenover de certificaatidentiteit",
-        "Het rapporttotaal tegenover de bestandsgrootte",
+        "Het totaal van het ontvangen rapport tegenover de opgegeven bestandsgrootte",
         "Het publieke bereik tegenover de openingstijden"
       ],
       "answer": "De verwachte dienstnaam tegenover de certificaatidentiteit",

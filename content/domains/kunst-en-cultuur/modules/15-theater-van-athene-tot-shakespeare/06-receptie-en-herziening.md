@@ -32,7 +32,7 @@ Een oude tekstuitgave is vaak makkelijker te citeren dan het werk van iedereen d
 
 - [Universiteitsbibliotheek Utrecht, *Adversaria* van Aernout van Buchell en de tekening van het Swan Theatre](https://www.uu.nl/bijzondere-collecties/collecties/handschriften/buchelius-booth/adversaria-van-aernout-van-buchell)
 - [Metropolitan Museum of Art, theater in het oude Griekenland](https://www.metmuseum.org/essays/theater-in-ancient-greece) en [Greek Theatre, chronologie van de Atheense toneelwerken](https://www.greektheatre.gr/theatre-th/timeline/)
-- [University of Wisconsin–Madison, *Teaching Antigone*](https://humanities.wisc.edu/wp-content/uploads/sites/1644/2023/06/Teaching-Antigone-Resource-Guide.pdf)
+- [University of Wisconsin–Madison, *Teaching Antigone*](https://web.archive.org/web/20241115031446/https://humanities.wisc.edu/wp-content/uploads/sites/1644/2023/06/Teaching-Antigone-Resource-Guide.pdf)
 - [Cambridge University Press, datering en festivalcontext van *De kikkers*](https://www.cambridge.org/core/books/abs/aristophanes-and-the-poetics-of-competition/dionysos-and-dionysia-in-frogs/C92ECA321739259861E9844F9E6B8E0F)
 - [University of York, de Yorkse Corpus Christi-spelen en Lucy Toulmin Smith](https://www.futurelearn.com/info/courses/discover-the-hidden-history-of-york/0/steps/317301) en [History of York, de opvoeringen vanaf 1951](https://www.historyofyork.org.uk/timeline/medieval/the-mystery-plays)
 - [Middle English Texts Series, *Crucifixio Christi* uit het Yorkse register](https://metseditions.org/read/Ak6yvZmTzg8YCe9arcaVDGU2vPA6xYlM)

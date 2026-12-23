@@ -21,6 +21,6 @@ Voor de dga uit module 2 geldt hetzelfde stelsel: het gebruikelijk loon dat de d
 - Belastingdienst, Tarieven, bedragen en percentages loonheffingen vanaf 1 januari 2026: https://www.belastingdienst.nl/wps/wcm/connect/nl/personeel-en-loon/content/hulpmiddel-loonbelastingtabellen-2017
 - Grant Thornton, Loonheffingen in 2026: de cijfers (overzicht van percentages): https://www.grantthornton.nl/insights/human-capital-services/loonheffingen-in-2026-de-cijfers/
 - Burgerlijk Wetboek boek 7, titel 10 (arbeidsovereenkomst): https://wetten.overheid.nl/BWBR0005290
-- Rijksoverheid, werkgever en werknemer: https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst
+- Rijksoverheid, werkgever en werknemer: https://www.rijksoverheid.nl/onderwerpen/arbeidsovereenkomst-en-cao
 
 {{ quiz }}

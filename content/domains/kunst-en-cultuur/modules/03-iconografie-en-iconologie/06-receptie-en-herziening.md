@@ -36,7 +36,7 @@ Digital Benin brengt gegevens uit collecties samen met mondelinge geschiedenis, 
 
 - [The Metropolitan Museum of Art, *Annunciation Triptych (Merode Altarpiece)*, met collectiegegevens en bespreking van de schilderfasen](https://www.metmuseum.org/art/collection/search/470304).
 - [Erwin Panofsky, *Studies in Iconology*, oorspronkelijk verschenen in 1939, heruitgave 1967](https://doi.org/10.4324/9780429497063).
-- [Erwin Panofsky, *Meaning in the Visual Arts*, hoofdstuk *Iconography and Iconology*](https://www.csus.edu/indiv/o/obriene/art192b/Panofsky_Erwin_Meaning_in_the_Visual_Arts.pdf#page=54).
+- [Erwin Panofsky, *Meaning in the Visual Arts*, hoofdstuk *Iconography and Iconology*](https://web.archive.org/web/20241222111558/https://www.csus.edu/indiv/o/obriene/art192b/Panofsky_Erwin_Meaning_in_the_Visual_Arts.pdf#page=54).
 - [The Metropolitan Museum of Art, Paolo Veronese, *Saint Catherine of Alexandria in Prison*](https://www.metmuseum.org/art/collection/search/438134).
 - [The Metropolitan Museum of Art, het kerkraam met Catharina in de reeks uit Boppard](https://www.metmuseum.org/art/collection/search/473007).
 - [National Gallery, *The Arnolfini Portrait*, collectiegegevens en beeldbeschrijving](https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait).

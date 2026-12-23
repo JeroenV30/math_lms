@@ -131,7 +131,7 @@ Waarom is het belangrijker om te begrijpen wanneer de regel van drieën werkt, d
 - MacTutor History of Mathematics, [Eudoxus van Knidos](https://mathshistory.st-andrews.ac.uk/Biographies/Eudoxus/)
 - MacTutor History of Mathematics, [The Golden Ratio](https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/)
 - G. Markowsky, "Misconceptions about the Golden Ratio", *The College Mathematics Journal* 23 (1992)
-- J. Høyrup, [Sanskrit-Prakrit interaction in elementary mathematics as reflected in Arabic and Italian formulations of the rule of three](https://www.mpiwg-berlin.mpg.de/Preprints/P435.PDF) (Max-Planck-Institut für Wissenschaftsgeschichte, preprint 435, 2012)
+- J. Høyrup, [Sanskrit-Prakrit interaction in elementary mathematics as reflected in Arabic and Italian formulations of the rule of three](https://doi.org/10.1007/978-3-030-19258-7_6) (Max-Planck-Institut für Wissenschaftsgeschichte, preprint 435, 2012; de link gaat naar de versie in *Selected Essays*, Springer, 2019)
 - Wikipedia, [Cross-multiplication (rule of three)](https://en.wikipedia.org/wiki/Cross-multiplication)
 - MacTutor History of Mathematics, [Brahmagupta](https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/) en [Fibonacci](https://mathshistory.st-andrews.ac.uk/Biographies/Fibonacci/)
 - Wikimedia Commons, [Gaffurio Pythagoras.png](https://commons.wikimedia.org/wiki/File:Gaffurio_Pythagoras.png) (houtsnede, publiek domein)

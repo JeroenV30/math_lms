@@ -165,13 +165,13 @@
       ],
       "choices": [
         "De bakcode moet bij een bakrij bestaan en mag in meerdere proeven voorkomen.",
-        "Een bakcode mag maar één keer in de proeftabel staan.",
+        "Een bakcode mag maar één keer in de proeftabel staan, zodat elke bak één proef krijgt.",
         "De proefrij moet dezelfde primaire sleutel hebben als de bakrij.",
         "De bakcode moet op de naam van de bak lijken."
       ],
       "feedback": [
         {
-          "answer": "Een bakcode mag maar één keer in de proeftabel staan.",
+          "answer": "Een bakcode mag maar één keer in de proeftabel staan, zodat elke bak één proef krijgt.",
           "message": "De code identificeert de bak. Verschillende proeven horen soms bij dezelfde bak."
         }
       ]
@@ -296,7 +296,7 @@
       "choices": [
         "GROUP BY peil_mm",
         "ORDER BY peil_mm ASC",
-        "WHERE peil_mm >= 0",
+        "WHERE peil_mm = MIN(peil_mm)",
         "COUNT(peil_mm)"
       ],
       "feedback": [

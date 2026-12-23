@@ -45,7 +45,7 @@ Van der Boom stelt dat gewone Nederlanders niet wisten wat er met de Joden gebeu
 ## Bronnen
 
 - NIOD, over cijfers van gedeporteerde Joden: https://www.niod.nl/veelgestelde-vragen/gedeporteerde-joden-cijfers
-- Herinneringscentrum Kamp Westerbork, over de Westerbork-film (*Captured in Images*): https://kampwesterbork.nl/component/zoo/item/captured-in-images
+- Herinneringscentrum Kamp Westerbork, over de Westerborkfilm: https://kampwesterbork.nl/en/history/second-world-war/durchgangslager/66-history/durchgangslager/267-the-westerborkfilm
 - Over de Westerbork-film en de toeschrijving aan Breslauer: https://en.wikipedia.org/wiki/Westerbork_film
 - Jewish Museum New York, over Settela Steinbach: https://mjhnyc.org/blog/settela-steinbach-the-girl-with-the-headscarf/
 - Het Wannsee-protocol, Duitse Historische Instituut Washington: https://germanhistorydocs.org/en/nazi-germany-1933-1945/the-wannsee-protocol-january-20-1942

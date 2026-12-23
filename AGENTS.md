@@ -1,10 +1,10 @@
 # Het Leerhuis
 
-Leeromgeving met kennisdomeinen (sectie *Kennis door de Eeuwen*) en toepassingen (`content/domains.json`); uitgewerkt is alleen het domein Wiskunde, de cursus *Rekenen & Wiskunde*.
+Leeromgeving met kennisdomeinen (sectie *Kennis door de Eeuwen*) en toepassingen (`content/domains.json`); alle tien kennisdomeinen (222 modules, zie `docs/BOUWPLAN.md`) en tien toepassingen zijn uitgewerkt.
 
 De startpagina (`/`) biedt twee ingangen, de secties in `domains.json`: de kaart van kennis (`/kaart`, sectie `kennis`)
 en de toepassingen (`/toepassingen`): korte praktische cursussen in de groepen SubCode (Economie, Bedrijven, WBSO, Innovatie)
-en Persoonlijk (Beleggen, Gezonde voeding, Filmhistorie, De Tweede Wereldoorlog, The Art of War; te verbergen in de instellingen).
+en Persoonlijk (Beleggen, Gezonde voeding, Filmhistorie, De Tweede Wereldoorlog, The Art of War, Kleur & kleding; te verbergen in de instellingen).
 Filmhistorie en WO2 zijn geschiedeniscursussen: wél tijdlijn en personen, met id's die gelijk zijn aan Geschiedenis.
 The Art of War (`art-of-war`) is een boekcursus: Sunzi's tekst hoofdstuk voor hoofdstuk, met tekstpractica en een beperkte tijdlijn. Een toepassing is technisch een gewoon domein
 (`section`/`group` in domains.json, cursus in `content/domains/<id>/`, pagina's onder `/kennis/<id>`).
@@ -24,6 +24,8 @@ Dit bestand is de enige bron met projectinstructies; `CLAUDE.md` importeert het.
   Toetsvragen moeten los leesbaar zijn (geen "Dezelfde …", "hierboven", "vorige vraag"; `Exercise::leansOnLesson`).
   Dezelfde controles (plus JS- en Python-tests) draaien in GitHub Actions bij elke push (`.github/workflows/ci.yml`).
 - Antwoordtypen: numeric, decimal, fraction, expression, coordinate, interval, multiple, text, choice, order (zie docs/CONTENT_GUIDE.md §4). Checkers in app/Services/AnswerCheckers, geregistreerd in AnswerCheckerFactory.
+- Keuzevragen: de app schudt de alternatieven (`Exercise::shuffledChoices`), dus verwijs in uitleg nooit naar "de eerste optie". Het goede
+  antwoord mag niet steeds het langste zijn: `python scripts/choice_balance.py report <domein>` (hooguit 40% per module; werkwijze in `docs/KEUZEVRAGEN_BRIEF.md`).
 - Een nieuwe databasemigratie wordt bij `start.bat` automatisch uitgevoerd; anders `php artisan migrate`.
 - Widgets: Alpine-componenten in `resources/js/visualisations/`, views in `resources/views/widgets/`. Binnen `<svg>` geen `<template x-for>` gebruiken (werkt niet); genereer de SVG-inhoud als string met `x-html`, en bind `viewBox` als `:view-box.camel`.
 - Regels voor beheersing, toetsdrempels en herhaling staan in `config/course.php`.

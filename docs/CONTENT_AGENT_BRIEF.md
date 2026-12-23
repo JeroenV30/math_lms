@@ -74,6 +74,8 @@ een voorbeeldalinea.
 - **Toetsvragen staan op zichzelf.** Herkansingen mengen toetsvragen en oefeningen, dus begin nooit met
   "Dezelfde …" en verwijs niet naar "hierboven" of "de vorige vraag": noem de gegevens opnieuw.
   Een oefening die dat wel doet, mag in de les, maar komt dan niet in herkansingen.
+- **Keuzevragen niet te raden.** Foute alternatieven zijn even lang en concreet als het goede antwoord; dat is bij hooguit 40% van de
+  keuzevragen het langste (`python scripts/choice_balance.py report <domein>`). De app schudt de volgorde: verwijs nooit naar "de eerste optie".
 - Gebruik `$` alleen voor formules (KaTeX), nooit voor geld of als teken in lopende tekst.
 - Schrijf bestanden direct weg, les voor les, zodat werk niet verloren gaat bij een onderbreking.
 - Werk alleen in je eigen moduledirectory en je eigen afbeeldingsbestanden (`mNN-*`).

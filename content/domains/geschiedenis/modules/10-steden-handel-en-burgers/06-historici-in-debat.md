@@ -52,4 +52,4 @@ Een andere benadering kijkt niet naar de economische oorzaken, maar naar wat een
 - Hoogheemraadschap van Rijnland (overzicht): https://en.wikipedia.org/wiki/Hoogheemraadschap_van_Rijnland
 - Adriaan Verhulst, *The Rise of Cities in North-West Europe* (Cambridge University Press, 1999): https://www.cambridge.org/core/product/identifier/CBO9780511612275A006/type/BOOK_PART
 - Henri Pirenne, *Medieval Cities* (Princeton, 1925) en Robert S. Lopez, *The Commercial Revolution of the Middle Ages, 950-1350* (Prentice-Hall, 1971) (standaardwerken).
-- Dordrecht, stadsrecht van 1220 (overzicht): https://www.archeologiedordrecht.nl/wijkensites.dordrecht/up/ZmrkrlhJoB_2014_WH_special-11_dordrecht.pdf
+- Dordrecht, stadsrecht van 1220 (overzicht): https://web.archive.org/web/20190523212805/https://www.archeologiedordrecht.nl/wijkensites.dordrecht/up/ZmrkrlhJoB_2014_WH_special-11_dordrecht.pdf

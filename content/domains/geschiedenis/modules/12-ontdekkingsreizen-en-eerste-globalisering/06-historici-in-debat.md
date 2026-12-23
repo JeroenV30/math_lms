@@ -41,7 +41,7 @@ Een kort vooruitblik op de Lage Landen: in 1596 verscheen in Amsterdam het *Itin
 - Library of Congress, persbericht over de aankoop van de Waldseemüller-kaart: https://www.loc.gov/item/prn-03-110/
 - Wikimedia Commons, bestand van de Waldseemüller-kaart, met verwijzing naar de LoC-collectie: https://commons.wikimedia.org/wiki/File:Waldseemuller_map_2.jpg
 - Encyclopaedia Britannica, "Fall of Tenochtitlan": https://www.britannica.com/event/Fall-of-Tenochtitlan
-- University of Utah Press, uitgavegegevens van Florentine Codex, Book 12: https://uofupress.lib.utah.edu/?p=62228
+- University of Utah Press, uitgavegegevens van Florentine Codex, Book 12: https://web.archive.org/web/20240719121746/https://uofupress.lib.utah.edu/florentine-codex-book-12/
 - Wikipedia, "Valladolid debate": https://en.wikipedia.org/wiki/Valladolid_debate
 - YaleGlobal, over de vloten van Zheng He en de Manila-galjoenen: https://archive-yaleglobal.yale.edu/content/first-contact
 - Literatuur: Alfred Crosby, *The Columbian Exchange* (1972); Matthew Restall, *Seven Myths of the Spanish Conquest* (2003); Dennis Flynn en Arturo Giráldez, "Born with a 'Silver Spoon': The Origin of World Trade in 1571", *Journal of World History* 6 (1995); Kevin O'Rourke en Jeffrey Williamson, "When did globalisation begin?", *European Review of Economic History* 6 (2002).
