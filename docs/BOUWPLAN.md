@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 9 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 6 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 9 |
-| | **Totaal** | **9** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 6 |
+| | **Totaal** | **6** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Kunst & cultuur 12–14, het deel *Literatuur*.
+De volgende batch is Kunst & cultuur 15–17, het deel *Theater en dans*.
+
+## Afgerond · Literatuur
+
+Kunst & cultuur 12–14 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, 3 diagrammen en drie historische afbeeldingen. In een leesproef wissel je tussen de volgorde waarin iets gebeurt en de volgorde waarin je erover leest.
+
+- 12 · [Verhaal en vertelperspectief](../content/domains/kunst-en-cultuur/modules/12-verhaal-en-vertelperspectief/module.json). Je vergelijkt de naam op de omslag van *Max Havelaar* met de stem die je in de eerste alinea hoort.
+- 13 · [Poëzie: vorm, klank en beeld](../content/domains/kunst-en-cultuur/modules/13-poezie-vorm-klank-en-beeld/module.json). Je leest de typografie van Paul van Ostaijen hardop en onderzoekt hoe een onderbreking in een kort gedicht van Bashō werkt.
+- 14 · [Literaire stromingen en literaire canon](../content/domains/kunst-en-cultuur/modules/14-literaire-stromingen/module.json). Je onderzoekt wie teksten kiest en doorgeeft, van een kalligrafisch blad uit *Het verhaal van Genji* tot de plaats van een roman in de literaire canon.
 
 ## Afgerond · Van de symfonie tot jazz, pop en gamelan
 
