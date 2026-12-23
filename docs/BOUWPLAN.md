@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 62 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 60 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 62 |
-| | **Totaal** | **62** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 60 |
+| | **Totaal** | **60** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 06–07, het vervolg van *Hoe taal werkt*.
+De volgende batch is Taal & communicatie 08–10, het deel *Lezen en schrijven*.
+
+## Afgerond · Hoe taal werkt
+
+Taal & communicatie 06–07 tellen samen 16 lessen, 65 oefeningen, 30 toetsvragen en 2 diagrammen.
+
+- 06 · [Zinnen en syntaxis](../content/domains/taal-en-communicatie/modules/06-zinnen-en-syntaxis/module.json). Je combineert verplaatsing, vervanging en weglating om te onderzoeken welke woorden een groep vormen. Je vergelijkt verklaringen voor de verwerving van zinsbouw.
+- 07 · [Betekenis en pragmatiek](../content/domains/taal-en-communicatie/modules/07-betekenis-en-pragmatiek/module.json). Je vergelijkt dezelfde woorden in verschillende situaties en onderbouwt wat de spreker er telkens mee doet.
 
 ## Afgerond · Klanken en woorden
 
