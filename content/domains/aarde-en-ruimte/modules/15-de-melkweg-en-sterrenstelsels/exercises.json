@@ -1,0 +1,731 @@
+{
+  "exercises": [
+    {
+      "id": "15-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een foto toont een heldere ster midden in het beeld van een nevel. Welke gevolgtrekking draagt de foto op zichzelf?",
+      "answer": "De ster en de nevel staan in ongeveer dezelfde richting.",
+      "solution": [
+        "Een beeld geeft richtingen. Om afstanden en lidmaatschap af te leiden heb je meer gegevens nodig."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "choices": [
+        "De ster staat op de afstand van de nevel.",
+        "De ster en de nevel staan in ongeveer dezelfde richting.",
+        "De ster is helder genoeg om bij de nevel te horen.",
+        "De ster ligt achter het helderste deel van de nevel."
+      ],
+      "feedback": [
+        {
+          "answer": "De ster staat op de afstand van de nevel.",
+          "message": "Kijk langs een zichtlijn. Op verschillende afstanden kan licht uit dezelfde richting komen."
+        }
+      ]
+    },
+    {
+      "id": "15-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Nevel P ligt 2.400.000 lichtjaar ver. Een oefenmodel hanteert voor de galactische hoofdschijf een diameter van 120.000 lichtjaar. Hoeveel keer past deze diameter in de afstand tot P? Geef een geheel getal.",
+      "answer": 20,
+      "solution": [
+        "Deel 2.400.000 door 120.000. De verhouding is twintig."
+      ],
+      "topics": [
+        "milky-way",
+        "galaxies"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Controleer het aantal nullen nadat je beide getallen door 10.000 hebt gedeeld."
+        }
+      ]
+    },
+    {
+      "id": "15-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee sterren staan op 30 en 400 lichtjaar afstand. Hoeveel jaar eerder vertrok het licht van de verre ster dan dat van de nabije ster, als beide lichtsignalen nu aankomen? Geef een geheel getal.",
+      "answer": 370,
+      "solution": [
+        "Licht legt in vacuüm per jaar één lichtjaar af. Het verschil is 400 − 30 = 370 jaar."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "jaar",
+      "feedback": [
+        {
+          "answer": 430,
+          "message": "Beide signalen komen nu aan. Trek de kortere reistijd af van de langere."
+        }
+      ]
+    },
+    {
+      "id": "15-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je telt 64 en 512 sterren in twee velden met gelijke openingshoek. Neem gelijke sterdichtheid en volledige zichtbaarheid aan. Hoeveel keer dieper reikt in dit model het veld met de meeste sterren? Geef een geheel getal.",
+      "answer": 2,
+      "solution": [
+        "De tellingen verhouden zich als 8. Omdat de volumes gelijkvormig zijn, is de verhouding tussen de diepten $\\sqrt[3]{8}=2$."
+      ],
+      "topics": [
+        "milky-way"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "De factor acht geldt voor het volume. De drie lengtematen nemen elk toe met een kleinere factor."
+        }
+      ],
+      "hints": [
+        "Vergelijk eerst de twee aantallen, neem dan de derdemachtswortel."
+      ]
+    },
+    {
+      "id": "15-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een tweede kijkkegel reikt bij gelijke openingshoek driemaal zo diep als de eerste. Een volledig zichtbare populatie is in beide kegels even dicht verdeeld. Hoeveel sterren verwacht je in de tweede kegel als de eerste er 19 telt? Geef een geheel getal.",
+      "answer": 513,
+      "solution": [
+        "Met factor drie in diepte groeit het volume met $3^3=27$. Bereken $19\\times27=513$."
+      ],
+      "topics": [
+        "milky-way"
+      ],
+      "unit": "sterren",
+      "feedback": [
+        {
+          "answer": 57,
+          "message": "Ook breedte en hoogte nemen toe. Vermenigvuldig de telling met de volumefactor."
+        }
+      ]
+    },
+    {
+      "id": "15-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Langs een kijkrichting verdwijnt voorbij een stofwolk een groot deel van de sterren uit een optische telling. Wat kan die afname veroorzaken in een kaart die van volledig zichtbare sterren uitgaat?",
+      "answer": "De sterrenverdeling lijkt te dicht bij ons te eindigen.",
+      "solution": [
+        "De kaart schrijft het wegvallen van detecties toe aan een geringere diepte van de sterrenverdeling."
+      ],
+      "topics": [
+        "milky-way"
+      ],
+      "choices": [
+        "De afgeleide schijf wordt langs die richting te breed.",
+        "De gemeten sterdichtheid achter de wolk stijgt.",
+        "De sterrenverdeling lijkt te dicht bij ons te eindigen.",
+        "Het aangenomen stof krijgt vanzelf de juiste afstand."
+      ],
+      "feedback": [
+        {
+          "answer": "De afgeleide schijf wordt langs die richting te breed.",
+          "message": "Door de stofwolk mist de telling juist sterren verderop. De reconstructie onderschat onder deze aanname de zichtdiepte."
+        }
+      ]
+    },
+    {
+      "id": "15-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een brede optische stofstrook zit voor een vermoedelijk dicht sterrengebied. Welke volgende waarneming helpt rechtstreeks om de sterren achter die strook in beeld te brengen?",
+      "answer": "Een infraroodopname van datzelfde veld.",
+      "solution": [
+        "Stof verzwakt veel zichtbaar licht sterker dan infrarood. Daardoor kunnen meer sterren achter de stofstrook zichtbaar worden."
+      ],
+      "topics": [
+        "milky-way"
+      ],
+      "choices": [
+        "Een infraroodopname van datzelfde veld.",
+        "Een blauwe opname van een veld zonder stof.",
+        "Een nieuwe keuze van het galactische coördinatenstelsel.",
+        "Een telling van de voorgrondsterren op de bestaande opname."
+      ],
+      "feedback": [
+        {
+          "answer": "Een blauwe opname van een veld zonder stof.",
+          "message": "Die opname toont het onderzochte veld achter het stof niet. Bovendien kan stof blauw licht sterk verzwakken."
+        }
+      ]
+    },
+    {
+      "id": "15-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De afstand tot het centrum van een modelstelsel is 28.000 lichtjaar. De hoofdschijf heeft een straal van 53.000 lichtjaar en de ster staat in het schijfvlak. Hoe ver ligt de rand vanaf de ster in de richting recht van het centrum af? Geef een geheel getal.",
+      "answer": 25000,
+      "solution": [
+        "In die richting vervolgt de zichtlijn dezelfde straal naar buiten. Bereken 53.000 − 28.000 = 25.000 lichtjaar."
+      ],
+      "topics": [
+        "milky-way"
+      ],
+      "unit": "lichtjaar",
+      "feedback": [
+        {
+          "answer": 81000,
+          "message": "Optellen zou passen bij kijken via het centrum naar de verre rand."
+        }
+      ]
+    },
+    {
+      "id": "15-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een cepheïde heeft gemeten maxima op dag 2, 11, 20 en 29. Tussen die dagen zijn geen maxima gemist. Wat is de gemiddelde periode in hele dagen?",
+      "answer": 9,
+      "solution": [
+        "De drie tussenpozen beslaan samen 29 − 2 = 27 dagen. Deel 27 door drie."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "dagen",
+      "feedback": [
+        {
+          "answer": 27,
+          "message": "De volledige tijdreeks omvat drie cycli. Deel de totale tijd door drie."
+        }
+      ]
+    },
+    {
+      "id": "15-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De helderheidsmaxima van een oefenster liggen op dag 1, 7 en 13. De periode is constant. Op welke dag valt volgens dit model het eerstvolgende maximum? Geef een geheel getal.",
+      "answer": 19,
+      "solution": [
+        "De maxima liggen zes dagen uit elkaar. Tel bij dag 13 nog zes dagen op."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "dagnummer",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Een stap van twaalf dagen gaat al twee perioden verder."
+        }
+      ]
+    },
+    {
+      "id": "15-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Wat maakte het vergelijken van variabele sterren binnen de Kleine Magelhaense Wolk geschikt om lichtkrachtverschillen te onderzoeken?",
+      "answer": "De sterren stonden op ongeveer dezelfde afstand.",
+      "solution": [
+        "De flux wordt ongeveer met dezelfde afstandsfactor verminderd, zodat haar verschillen grotendeels met lichtkracht samenhangen."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "choices": [
+        "De sterren kenden ongeveer dezelfde periode.",
+        "De sterren zonden allemaal ongeveer evenveel vermogen uit.",
+        "Hun licht werd tegengehouden door precies dezelfde stofwolk.",
+        "De sterren stonden op ongeveer dezelfde afstand."
+      ],
+      "feedback": [
+        {
+          "answer": "De sterren zonden allemaal ongeveer evenveel vermogen uit.",
+          "message": "De lichtkracht was juist de onbekende grootheid die Leavitt wilde vergelijken."
+        }
+      ]
+    },
+    {
+      "id": "15-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ijking geeft een klassieke cepheïde een lichtkracht van 180 eenheden. Voor een cepheïde van type II met dezelfde periode geeft een tweede ijking 45 eenheden. Hoeveel keer groter is de eerste aangenomen lichtkracht? Geef een geheel getal.",
+      "answer": 4,
+      "solution": [
+        "Neem de verhouding van de eerste lichtkracht tot de tweede. Dat is 180 gedeeld door 45."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De vraag gaat over de lichtkrachten. Pas bij een afstandsverhouding komt een wortel voor."
+        }
+      ]
+    },
+    {
+      "id": "15-013",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen van een cepheïdenafstand in de volgorde waarin de benodigde informatie beschikbaar komt. Begin met de waarneming van de doelster.",
+      "answer": [
+        "Lichtcurve meten",
+        "Periode uit de tijdreeks bepalen",
+        "Lichtkracht uit een bekende ijking afleiden",
+        "Afstand uit lichtkracht en flux berekenen"
+      ],
+      "solution": [
+        "De lichtcurve levert de periode. De periode bepaalt welke lichtkracht je gebruikt bij de flux."
+      ],
+      "topics": [
+        "stellar-distance"
+      ]
+    },
+    {
+      "id": "15-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee klassieke cepheïden met dezelfde periode worden in dezelfde band gemeten, met verwaarloosbare stofverzwakking. De flux van de verste ster bedraagt 1,2 eenheid. Voor de nabije is dit 10,8. Hoeveel keer verder staat de verste? Geef een geheel getal.",
+      "answer": 3,
+      "solution": [
+        "De lichtkracht is bij benadering gelijk. De fluxverhouding is negen. De afstandsverhouding is haar vierkantswortel."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Bij driemaal de afstand verdeelt het licht zich over negenmaal zoveel oppervlak."
+        }
+      ]
+    },
+    {
+      "id": "15-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een referentiester staat op 1200 lichtjaar. Zijn flux is 16 eenheden. Een even lichtkrachtige ster geeft 4 eenheden. Stof is verwaarloosbaar. Bepaal de afstand tot de tweede ster in hele lichtjaren.",
+      "answer": 2400,
+      "solution": [
+        "De afstandsfactor is $\\sqrt{16/4}=2$. De tweede ster staat op 2400 lichtjaar."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "lichtjaar",
+      "feedback": [
+        {
+          "answer": 4800,
+          "message": "De factor vier is de verhouding tussen fluxen. Neem de vierkantswortel om de afstandsfactor te krijgen."
+        }
+      ]
+    },
+    {
+      "id": "15-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De afstand tot een lamp wordt in een doorzichtige ruimte viermaal groter. Op de oorspronkelijke plek meet een sensor 80 microwatt per vierkante meter. Wat meet dezelfde sensor op de nieuwe plek? Geef een geheel getal.",
+      "answer": 5,
+      "solution": [
+        "Bij viermaal de afstand is het boloppervlak $4^2=16$ keer zo groot. De flux wordt $80/16=5$."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "µW/m²",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Ook de dwarsafmetingen groeien. Deel de flux door het kwadraat van de afstandsfactor."
+        }
+      ]
+    },
+    {
+      "id": "15-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een cepheïde op 2400 lichtjaar geeft 75 eenheden. Een doelster van gelijke lichtkracht geeft 12 eenheden. Bereken de afstand van de doelster bij verwaarloosbaar stof. Geef hele lichtjaren.",
+      "answer": 6000,
+      "solution": [
+        "De afstand is $2400\\sqrt{75/12}=2400\\times2{,}5=6000$ lichtjaar."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "lichtjaar",
+      "feedback": [
+        {
+          "answer": 15000,
+          "message": "De verhouding van 6,25 tussen de fluxen is het kwadraat van de afstandsverhouding."
+        }
+      ]
+    },
+    {
+      "id": "15-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor een ster vind je zonder stofcorrectie 90.000 lichtjaar. Een nieuwe meting geeft aan dat één negende van de flux overblijft. Wat wordt de gecorrigeerde afstand? Geef hele lichtjaren.",
+      "answer": 30000,
+      "solution": [
+        "De oorspronkelijke flux was negenmaal zo groot. Bij dezelfde lichtkracht wordt de afstand driemaal kleiner."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "lichtjaar",
+      "feedback": [
+        {
+          "answer": 270000,
+          "message": "Een hogere geschatte flux bij dezelfde lichtkracht betekent een kleinere afstand."
+        }
+      ]
+    },
+    {
+      "id": "15-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op een oude opname voegt een onopgeloste buur tweemaal zoveel flux toe als de doelster zelf. Er is aangenomen dat de hele gemeten flux van de doelster komt. Hoe is de eerste afstandsschatting daardoor vertekend?",
+      "answer": "De afstand valt te klein uit door de hogere gemeten flux.",
+      "solution": [
+        "Bij dezelfde lichtkracht levert een grotere ingevoerde flux een kleinere afstand op."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "choices": [
+        "De afstand valt te groot uit door de hogere gemeten flux.",
+        "De afstand blijft gelijk omdat de periode gelijk blijft.",
+        "De afstand valt te klein uit door de hogere gemeten flux.",
+        "De afstand valt te groot uit doordat de variatie relatief kleiner wordt."
+      ],
+      "feedback": [
+        {
+          "answer": "De afstand blijft gelijk omdat de periode gelijk blijft.",
+          "message": "De periode kan dezelfde lichtkracht geven. De berekening gebruikt bovendien de gemiddelde flux."
+        }
+      ]
+    },
+    {
+      "id": "15-020",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Vier cepheïden in één stelsel geven vrijwel gelijke schattingen. Alle zijn met dezelfde nog onzekere relatie tussen periode en lichtkracht geijkt. Leg uit waarom een vijfde cepheïde met dezelfde ijking een gezamenlijke fout kan laten voortbestaan.",
+      "answer": "Dezelfde fout in lichtkracht verschuift alle afstanden in dezelfde richting.",
+      "solution": [
+        "Meer sterren verminderen de invloed van individuele meetruis. Dezelfde onjuiste ijking verschuift alle afstanden, inclusief die van de vijfde ster. Geometrisch geijkte referenties of een tweede afstandsindicator kunnen de gedeelde schaal toetsen."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ]
+    },
+    {
+      "id": "15-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een vermoedelijk ronde, dunne schijf heeft in projectie assen van 18 en 9 boogminuten. In het schijfmodel is de asverhouding gelijk aan de cosinus van de helling vanuit bovenaanzicht. Welke helling volgt, afgerond op hele graden?",
+      "answer": 60,
+      "solution": [
+        "De korte as is de helft van de lange. Daar hoort $\\cos 60^\\circ=0{,}5$ bij."
+      ],
+      "topics": [
+        "galaxies"
+      ],
+      "unit": "graden",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "De gevraagde hoek wordt gemeten vanaf het bovenaanzicht. Bij 30 graden is de cosinus ongeveer 0,87."
+        }
+      ]
+    },
+    {
+      "id": "15-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ovaal sterrenstelsel kan een geprojecteerde schijf zijn. Welke waarneming geeft steun aan een roterende schijf die schuin wordt bekeken?",
+      "answer": "Tegenoverliggende kanten hebben systematisch tegengestelde zichtlijnbewegingen ten opzichte van het centrum.",
+      "solution": [
+        "Zo'n snelheidsverschil past bij een draaiende schijf waarvan aan de ene kant materiaal nadert en aan de andere kant materiaal weg beweegt."
+      ],
+      "topics": [
+        "galaxies"
+      ],
+      "choices": [
+        "De helderheid neemt naar alle kanten langzaam af.",
+        "Het centrum is helderder dan zijn omgeving.",
+        "Dezelfde ovale contour verschijnt op een gevoeligere opname.",
+        "Tegenoverliggende kanten hebben systematisch tegengestelde zichtlijnbewegingen ten opzichte van het centrum."
+      ],
+      "feedback": [
+        {
+          "answer": "Het centrum is helderder dan zijn omgeving.",
+          "message": "Een hogere centrale helderheid past ook bij een ovaal stelsel zonder dunne schijf."
+        }
+      ]
+    },
+    {
+      "id": "15-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een stelsel heeft een hoekdiameter van 0,025 rad en staat op 3.600.000 lichtjaar. Gebruik de kleinehoekbenadering om de echte diameter in hele lichtjaren te schatten.",
+      "answer": 90000,
+      "solution": [
+        "Vermenigvuldig de hoek in radialen met de afstand. $0{,}025\\times3\\,600\\,000=90\\,000$ lichtjaar."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "unit": "lichtjaar",
+      "feedback": [
+        {
+          "answer": 144000000,
+          "message": "De gezochte diameter is een klein deel van de afstand. Vermenigvuldig met de kleine hoek in radialen."
+        }
+      ]
+    },
+    {
+      "id": "15-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een stelsel met een diameter van 60.000 lichtjaar staat op 4 miljoen lichtjaar. Bereken de hoekdiameter volgens de kleinehoekbenadering. Rond af op drie decimalen.",
+      "answer": 0.015,
+      "solution": [
+        "De hoek in radialen is de diameter gedeeld door de afstand. $60\\,000/4\\,000\\,000=0{,}015$ rad."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "unit": "rad",
+      "tolerance": 0.0005000001,
+      "feedback": [
+        {
+          "answer": 0.03,
+          "message": "De invoer geeft al een diameter. Voor deze volledige hoek is verdubbelen overbodig."
+        }
+      ]
+    },
+    {
+      "id": "15-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een vervormde galactische schijf en een kleine nevel liggen dicht bij elkaar op een foto. Welke extra combinatie steunt een interactie door zwaartekracht?",
+      "answer": "Een gemeenschappelijke afstandsschaal en een sterstroom die beide structuren verbindt.",
+      "solution": [
+        "De overeenkomstige afstand maakt fysieke nabijheid mogelijk. De sterstroom levert aanvullende steun voor een interactie."
+      ],
+      "topics": [
+        "galaxies"
+      ],
+      "choices": [
+        "Een gelijke hoekgrootte en een verschil in afstand.",
+        "Een felle centrale kern en een zwakke achtergrond.",
+        "Een gemeenschappelijke afstandsschaal en een sterstroom die beide structuren verbindt.",
+        "Een soortgelijke kleur en vage randen langs beide nevels."
+      ],
+      "feedback": [
+        {
+          "answer": "Een soortgelijke kleur en vage randen langs beide nevels.",
+          "message": "Kleur en vaagheid kunnen overeenkomen bij bronnen die ver van elkaar liggen."
+        }
+      ]
+    },
+    {
+      "id": "15-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de gebeurtenissen van oud naar jong.",
+      "answer": [
+        "Herschels sterrentellingen in de jaren 1780",
+        "Leavitts artikel uit 1912",
+        "Voordrachten van Shapley en Curtis in 1920",
+        "Plaat H335H uit 1923"
+      ],
+      "solution": [
+        "Herschel telde eerst. Tussen Leavitts artikel en Hubbles plaat vond de bijeenkomst in Washington plaats."
+      ],
+      "topics": [
+        "milky-way",
+        "galaxies"
+      ]
+    },
+    {
+      "id": "15-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een spiraalstructuur heeft een kleine schijnbare hoekverplaatsing. Model A geeft een snelheid in het beeldvlak van 70 km/s. Model B gebruikt dezelfde hoekverplaatsing per jaar en een zevenmaal grotere afstand. Welke snelheid geeft B in hele kilometers per seconde?",
+      "answer": 490,
+      "solution": [
+        "Bij dezelfde hoeksnelheid groeit de snelheid in het beeldvlak evenredig met de afstand. $7\\times70=490$ km/s."
+      ],
+      "topics": [
+        "milky-way",
+        "galaxies"
+      ],
+      "unit": "km/s",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Op grotere afstand bestrijkt eenzelfde hoek een langere weg."
+        }
+      ]
+    },
+    {
+      "id": "15-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Waarom maakte Hubbles aanvankelijke schatting van ongeveer 900.000 lichtjaar al een sterk argument voor Andromeda als extern sterrenstelsel?",
+      "answer": "De schatting overtrof zelfs een ruime historische maat voor de Melkweg.",
+      "solution": [
+        "Shapley werkte met een diameter van omstreeks 300.000 lichtjaar. De door Hubble geschatte afstand ging daar ruim overheen."
+      ],
+      "topics": [
+        "milky-way",
+        "galaxies"
+      ],
+      "choices": [
+        "De schatting kwam overeen met de afstand tot het galactische centrum.",
+        "De schatting stond los van de ijking van cepheïden.",
+        "De schatting bewees dat alle spiraalnevels dezelfde afstand hebben.",
+        "De schatting overtrof zelfs een ruime historische maat voor de Melkweg."
+      ],
+      "feedback": [
+        {
+          "answer": "De schatting stond los van de ijking van cepheïden.",
+          "message": "De afstand hangt van de ijking af. De vergelijking met een ruime galactische schaal is ondanks die onzekerheid sterk."
+        }
+      ]
+    },
+    {
+      "id": "15-029",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een onderzoeker duidt zeer heldere en veel zwakkere uitbarstingen als één klasse met een vaste lichtkracht. Wat kan daardoor misgaan bij een afstandsargument? Geef aan in welke richting de schatting verschuift bij een uitbarsting met meer echt vermogen dan aangenomen.",
+      "answer": "Bij een te laag aangenomen vermogen krijg je bij dezelfde gemeten flux een te kleine afstand.",
+      "solution": [
+        "Met een vaste, te zwakke ijking wordt een werkelijk lichtkrachtige uitbarsting te nabij geplaatst. De combinatie van verschillende soorten uitbarstingen verstoort zo de vergelijking tussen hun omgevingen."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ]
+    },
+    {
+      "id": "15-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In een oefendossier staat referentie M op 6000 lichtjaar. Haar flux is 48.000 eenheden. Een cepheïde van hetzelfde type én dezelfde periode heeft een gemeten flux van 0,75 eenheid. Stof is verwaarloosbaar. Bereken de afstand in miljoenen lichtjaren en rond af op twee decimalen.",
+      "answer": 1.52,
+      "solution": [
+        "De fluxverhouding is $48\\,000/0{,}75=64\\,000$. Neem de wortel, vermenigvuldig met 6000 en deel door 1 miljoen. Dat geeft ongeveer 1,52 miljoen lichtjaar."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "unit": "miljoen lichtjaar",
+      "tolerance": 0.0050000001,
+      "feedback": [
+        {
+          "answer": 384,
+          "message": "Deel eerst de fluxen en neem daarna de vierkantswortel, voordat je met de referentieafstand vermenigvuldigt."
+        }
+      ]
+    },
+    {
+      "id": "15-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een cepheïde volgt 2,4 miljoen lichtjaar als je de gemeten flux van 0,20 eenheid zonder stofcorrectie gebruikt. Een extra meting leidt tot een stofgecorrigeerde flux van 0,45 eenheid. Wat is de nieuwe afstand? Rond af op twee decimalen.",
+      "answer": 1.6,
+      "solution": [
+        "De gecorrigeerde flux is $0{,}45/0{,}20=2{,}25$ keer groter. Dat verkleint de afstand met factor $\\sqrt{2{,}25}=1{,}5$. Bereken $2{,}4/1{,}5=1{,}60$."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "unit": "miljoen lichtjaar",
+      "tolerance": 0.0050000001,
+      "feedback": [
+        {
+          "answer": 3.6,
+          "message": "Een hogere geschatte flux bij gelijke lichtkracht geeft een kleinere afstand."
+        }
+      ]
+    },
+    {
+      "id": "15-032",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Een nevel komt op 1,8 miljoen lichtjaar uit. Een concurrerend schijfmodel vraagt dat zij binnen 300.000 lichtjaar staat. De gemeten fluxen zijn betrouwbaar. Met welke minimale factor moeten alle aangenomen lichtkrachten zijn overschat om de afstand tot die grens terug te brengen? Geef een geheel getal.",
+      "answer": 36,
+      "solution": [
+        "De afstand moet zesmaal kleiner worden. Bij dezelfde flux groeit de lichtkracht met het kwadraat van de gebruikte afstand. De factor in lichtkracht is 36."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Een afstandsfactor van zes komt overeen met zes in het kwadraat voor lichtkracht."
+        }
+      ]
+    },
+    {
+      "id": "15-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Drie cepheïden met vrijwel gelijke afstand liggen binnen de heldere contour van een nevel. Formuleer een waarneming die kan helpen kiezen tussen lidmaatschap en een toevallige projectie. Schrijf ook op welke uitkomst lidmaatschap steunt.",
+      "answer": "Zoek meer cepheïden en vergelijk hun afstanden en posities met de structuur van de nevel.",
+      "solution": [
+        "Als meer cepheïden op dezelfde afstand voorkomen en in het beeld duidelijk de armen en schijf van de nevel volgen, past dat beter bij lidmaatschap dan bij willekeurig geprojecteerde sterren. Een ruim veld geeft een vergelijking met het aantal sterren buiten de contour."
+      ],
+      "topics": [
+        "galaxies",
+        "stellar-distance"
+      ]
+    }
+  ]
+}

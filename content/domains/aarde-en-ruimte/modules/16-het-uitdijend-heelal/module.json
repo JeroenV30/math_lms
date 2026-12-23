@@ -3,8 +3,8 @@
   "slug": "het-uitdijend-heelal",
   "title": "Het uitdijend heelal",
   "part": 6,
-  "status": "planned",
-  "historical_period": "1912 – 1930",
+  "status": "available",
+  "historical_period": "1912 – heden",
   "estimated_difficulty": 5,
   "estimated_minutes": 180,
   "prerequisites": [
@@ -12,9 +12,52 @@
   ],
   "topics": [
     "redshift",
-    "expanding-universe"
+    "expanding-universe",
+    "observation",
+    "stellar-distance",
+    "scale",
+    "deep-time"
   ],
   "core_question": "Hoe volgt uit het licht van verre sterrenstelsels dat het heelal uitdijt?",
   "summary": "Roodverschuiving, Slipher, Lemaître en Hubble, de wet van Hubble en wat die zegt over de schaal en leeftijd van het heelal.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt een roodverschuiving bepalen uit golflengten en bij een kleine verschuiving een radiale snelheid schatten.",
+    "Je kunt uit onafhankelijke afstanden en spectraalsnelheden een helling schatten en afwijkingen van de wet van Hubble-Lemaître verklaren.",
+    "Je kunt met een schaalfactor uitleggen waarom grotere afstanden sterker toenemen en kosmologische golflengten meerekken.",
+    "Je kunt een Hubbletijd berekenen en haar onderscheiden van een ouderdom uit een evolutiemodel.",
+    "Je kunt uitleggen hoe de waarnemingen van Slipher, de afleiding van Lemaître en het diagram van Hubble aan elkaar bijdragen."
+  ],
+  "glossary": [
+    {"term": "Roodverschuiving", "definition": "De relatieve toename van de ontvangen golflengte ten opzichte van de rustgolflengte."},
+    {"term": "Radiale snelheid", "definition": "Snelheidscomponent langs de gezichtslijn, positief bij verwijdering."},
+    {"term": "Megaparsec", "definition": "Een miljoen parsec, ongeveer 3,26 miljoen lichtjaar."},
+    {"term": "Wet van Hubble-Lemaître", "definition": "Op kleine kosmologische roodverschuivingen is de uitdijingsbijdrage aan de verwijderingssnelheid bij benadering evenredig met afstand."},
+    {"term": "Peculiaire snelheid", "definition": "Snelheid van een object ten opzichte van de gemiddelde kosmische uitdijing ter plaatse."},
+    {"term": "Schaalfactor", "definition": "Relatieve grootte van de afstand tussen meebewegende merktekens op een gegeven kosmische tijd, met waarde 1 vandaag."},
+    {"term": "Hubbletijd", "definition": "De tijdschaal die gegeven wordt door één gedeeld door de huidige Hubbleconstante."},
+    {"term": "Hubblespanning", "definition": "Verschil tussen precieze schattingen van de huidige Hubbleconstante uit verschillende soorten waarnemingen."}
+  ],
+  "formulas": [
+    {"name": "Spectrale roodverschuiving", "latex": "z=\\frac{\\lambda_\\mathrm{obs}-\\lambda_0}{\\lambda_0}", "usage": "Vergelijk de ontvangen golflengte met de rustgolflengte."},
+    {"name": "Snelheidsbenadering", "latex": "v\\approx cz", "usage": "Schat de radiale snelheid bij kleine roodverschuiving."},
+    {"name": "Wet van Hubble-Lemaître", "latex": "v_\\mathrm{uitd}=H_0d", "usage": "Schat de bijdrage van de uitdijing aan de snelheid binnen het lokale lineaire bereik."},
+    {"name": "Kosmologische golflengteverhouding", "latex": "1+z=\\frac{a_\\mathrm{ontvangst}}{a_\\mathrm{uitzending}}", "usage": "Verbind een zuiver kosmologische verschuiving aan de schaalfactor bij uitzending."},
+    {"name": "Hubbletijd", "latex": "t_\\mathrm{H}=\\frac{1}{H_0}", "usage": "Bereken een karakteristieke tijd uit de huidige expansie."}
+  ],
+  "lessons": [
+    {"slug": "een-grafiek-uit-1929", "title": "Een grafiek uit 1929", "file": "01-een-grafiek-uit-1929.md", "kind": "intro"},
+    {"slug": "van-spectraallijn-naar-roodverschuiving", "title": "Van spectraallijn naar roodverschuiving", "file": "02-van-spectraallijn-naar-roodverschuiving.md", "kind": "theory"},
+    {"slug": "een-helling-met-eenheid", "title": "Een helling met eenheid", "file": "03-een-helling-met-eenheid.md", "kind": "theory"},
+    {"slug": "hoe-afstanden-en-licht-meegroeien", "title": "Hoe afstanden en licht meegroeien", "file": "04-hoe-afstanden-en-licht-meegroeien.md", "kind": "theory"},
+    {"slug": "van-helling-naar-tijdschaal", "title": "Van helling naar tijdschaal", "file": "05-van-helling-naar-tijdschaal.md", "kind": "theory"},
+    {"slug": "van-slipher-tot-hubble-en-lemaitre", "title": "Van Slipher tot Hubble en Lemaître", "file": "06-van-slipher-tot-hubble-en-lemaitre.md", "kind": "history"},
+    {"slug": "practicum-van-meetreeks-naar-model", "title": "Practicum: van meetreeks naar model", "file": "07-practicum-van-meetreeks-naar-model.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": [
+    "slipher-spectrum-andromeda-1912",
+    "lemaitre-uitdijing-1927",
+    "hubble-afstand-snelheid-1929"
+  ],
+  "people": ["vesto-slipher", "georges-lemaitre", "edwin-hubble"]
 }

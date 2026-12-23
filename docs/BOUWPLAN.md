@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 99 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 96 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 21 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 18 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **99** |
+| | **Totaal** | **96** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Aarde & ruimte 15–17, het slot van *Sterren en sterrenstelsels* en heel *Kosmologie*.
+De volgende batch is Biologie 04–06, het deel *Erfelijkheid en DNA*.
+
+## Afgerond · Aarde & ruimte is compleet
+
+De laatste drie modules tellen 24 lessen, 97 oefeningen, 45 toetsvragen, zeven diagrammen, een beeldmontage en een interactieve grafiek. De cursus omvat nu 17 modules in zes delen met 136 lessen, 566 oefeningen en 255 toetsvragen.
+
+- 15 · [De Melkweg en andere sterrenstelsels](../content/domains/aarde-en-ruimte/modules/15-de-melkweg-en-sterrenstelsels/module.json). Je bekijkt Hubbles glasplaat van Andromeda en gebruikt veranderlijke sterren om een afstand te schatten.
+- 16 · [Het uitdijend heelal](../content/domains/aarde-en-ruimte/modules/16-het-uitdijend-heelal/module.json). Je vergelijkt spectraallijnen en onderzoekt in een interactieve grafiek hoe de afstandsschaal de helling door Hubbles meetpunten beïnvloedt.
+- 17 · [De oerknal en donkere materie](../content/domains/aarde-en-ruimte/modules/17-oerknal-en-donkere-materie/module.json). Je onderzoekt achtergrondstraling, de hoeveelheden lichte kernen en de verdeling van massa in sterrenstelsels en clusters.
 
 ## Afgerond · Van de jonge zon tot de levensloop van sterren
 

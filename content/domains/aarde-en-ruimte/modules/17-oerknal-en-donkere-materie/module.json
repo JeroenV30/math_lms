@@ -3,10 +3,10 @@
   "slug": "oerknal-en-donkere-materie",
   "title": "De oerknal en donkere materie",
   "part": 6,
-  "status": "planned",
-  "historical_period": "1948 – heden",
+  "status": "available",
+  "historical_period": "1927 – heden",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     14,
     16
@@ -17,6 +17,139 @@
     "dark-matter"
   ],
   "core_question": "Welke waarnemingen maken de oerknal tot meer dan een hypothese, en wat blijft onverklaard?",
-  "summary": "De kosmische achtergrondstraling van Penzias en Wilson, de primordiale nucleosynthese, rotatiekrommen van sterrenstelsels en de open vragen rond donkere materie.",
-  "lessons": []
+  "summary": "Van microgolven en lichte kernen naar een heet vroeg heelal. Met rotatiekrommen en lenswerking toets je modellen voor gewone en donkere materie.",
+  "learning_goals": [
+    "Je kunt uitleggen hoe kosmische uitdijing en recombinatie het spectrum van de achtergrondstraling verklaren.",
+    "Je kunt uit het aantal protonen en neutronen een heliummassafractie schatten en uitleggen hoe deuterium de hoeveelheid gewone materie beperkt.",
+    "Je kunt uit een omloopsnelheid en een baanstraal met een bolmodel een relatieve massa afleiden en de modelaannames noemen.",
+    "Je kunt gasverdeling en lenswerking in een botsende cluster vergelijken en uitleggen wat die vergelijking over donkere materie zegt.",
+    "Je kunt gewone materie, donkere materie en donkere energie onderscheiden en het juiste totaal kiezen om hun aandelen te vergelijken.",
+    "Je kunt bij metingen de restterm, kalibratie en onzekerheid onderscheiden en aangeven welke uitspraken buiten het toetsbare bereik van het model liggen."
+  ],
+  "glossary": [
+    {
+      "term": "Schaalfactor",
+      "definition": "Grootheid die weergeeft hoe de afstanden tussen meebewegende punten op kosmische schaal met de tijd veranderen."
+    },
+    {
+      "term": "Primordiale nucleosynthese",
+      "definition": "Vorming van de eerste lichte atoomkernen toen het uitdijende heelal gedurende de eerste minuten afkoelde."
+    },
+    {
+      "term": "Recombinatie",
+      "definition": "Fase waarin steeds meer vrije elektronen zich aan kernen binden en neutrale atomen vormen."
+    },
+    {
+      "term": "Kosmische achtergrondstraling",
+      "definition": "Thermische microgolfstraling waarvan de fotonen voor het laatst veelvuldig werden verstrooid toen het vroege heelal doorzichtig werd."
+    },
+    {
+      "term": "Rotatiekromme",
+      "definition": "Grafiek van de omloopsnelheid in een sterrenstelsel als functie van de straal."
+    },
+    {
+      "term": "Zwaartekrachtlens",
+      "definition": "Massaconcentratie die lichtpaden afbuigt en daardoor de beelden van verder gelegen bronnen verplaatst of vervormt."
+    },
+    {
+      "term": "Donkere materie",
+      "definition": "Graviterende materie die in het standaardmodel de extra zwaartekracht helpt verklaren en nauwelijks met licht wisselwerkt."
+    },
+    {
+      "term": "Donkere energie",
+      "definition": "Component van de kosmologische energiebegroting die in het standaardmodel de late versnelde uitdijing beschrijft."
+    },
+    {
+      "term": "Massafractie",
+      "definition": "Massa van een bestanddeel gedeeld door de totale massa van het beschreven mengsel."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Schaalfactor en roodverschuiving",
+      "latex": "1+z=\\frac{a_{\\mathrm{nu}}}{a_{\\mathrm{toen}}}",
+      "usage": "Voor de uitrekking van licht tussen uitzending en ontvangst bij kosmische uitdijing.",
+      "origin": "Kosmologische roodverschuiving."
+    },
+    {
+      "name": "Afkoeling van vrij reizende straling",
+      "latex": "T_{\\mathrm{toen}}=T_{\\mathrm{nu}}(1+z)",
+      "usage": "Voor de thermische achtergrond zolang haar spectrum bij de uitdijing behouden blijft.",
+      "origin": "Het uitrekken van de golflengten van fotonen."
+    },
+    {
+      "name": "Massa binnen een cirkelbaan",
+      "latex": "M(<r)=\\frac{rv^2}{G}",
+      "usage": "Schat met straal en snelheid de ingesloten massa in het bolmodel.",
+      "origin": "Combineert Newtoniaanse zwaartekracht met de versnelling in een cirkelbaan."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een signaal dat overblijft",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "achtergrondstraling",
+      "title": "Licht uit een heet heelal",
+      "file": "02-achtergrondstraling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lichte-kernen",
+      "title": "De eerste lichte kernen",
+      "file": "03-lichte-kernen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "rotatiekrommen",
+      "title": "Van rotatiesnelheid naar massa",
+      "file": "04-rotatiekrommen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lenzen-en-massabegroting",
+      "title": "Van lenswerking naar een massakaart",
+      "file": "05-lenzen-en-massabegroting.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis-en-bronnen",
+      "title": "Een heet en een stationair verleden",
+      "file": "06-geschiedenis-en-bronnen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Practicum: restsignaal en rotatiekromme",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van kosmische sporen naar een verklaring",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "lemaitre-uitdijing-1927",
+    "zwicky-comacluster-1933",
+    "alpher-herman-achtergrond-1948",
+    "penzias-wilson-achtergrondstraling-1965",
+    "rubin-ford-andromeda-1970",
+    "bulletcluster-lenswerking-2006"
+  ],
+  "people": [
+    "georges-lemaitre",
+    "fritz-zwicky",
+    "ralph-alpher",
+    "robert-herman",
+    "arno-penzias",
+    "robert-woodrow-wilson",
+    "vera-rubin",
+    "kent-ford"
+  ]
 }

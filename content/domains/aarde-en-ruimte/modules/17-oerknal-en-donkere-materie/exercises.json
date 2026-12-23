@@ -1,0 +1,842 @@
+{
+  "exercises": [
+    {
+      "id": "17-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De ribben van een kubusvormig volume worden driemaal zo lang. Met welke gehele factor neemt het volume toe?",
+      "answer": 27,
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Denk aan de drie ruimterichtingen."
+      ],
+      "solution": [
+        "Vermenigvuldig de factoren voor lengte, breedte en hoogte: 3 × 3 × 3 = 27."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Driemaal geldt voor één ribbe."
+        }
+      ],
+      "unit": "keer"
+    },
+    {
+      "id": "17-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke waarneming onderscheidt een voorgeschiedenis met heet plasma het best van een model dat alleen een algemene uitdijing voorspelt?",
+      "answer": "Over de hemel ligt een vrijwel thermisch microgolfspectrum.",
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Zoek een voorspelling uit het vroege plasma."
+      ],
+      "solution": [
+        "De thermische achtergrond is een apart spoor van de hete fase."
+      ],
+      "feedback": [
+        {
+          "answer": "Verre sterrenstelsels vertonen vaker roodverschuiving.",
+          "message": "Roodverschuiving ondersteunt uitdijing, die beide modellen delen."
+        }
+      ],
+      "choices": [
+        "Verre sterrenstelsels vertonen vaker roodverschuiving.",
+        "Over de hemel ligt een vrijwel thermisch microgolfspectrum.",
+        "Een nabije begeleider beweegt naar de Melkweg toe.",
+        "Sterrenstelsels komen op verschillende afstanden voor."
+      ]
+    },
+    {
+      "id": "17-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een thermische stralingsachtergrond is vandaag 3 K. Haar golflengten zijn bij uitdijing met factor 900 uitgerekt. Hoeveel kelvin was de temperatuur voordien? Rond af op hele kelvin.",
+      "answer": 2700,
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Bepaal of de vroegere temperatuur hoger of lager was."
+      ],
+      "solution": [
+        "Temperatuur en golflengte schalen omgekeerd. Voor de vroegere temperatuur vermenigvuldig je 3 K met 900."
+      ],
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "De uitrekking is bijna duizendvoudig."
+        }
+      ],
+      "unit": "K"
+    },
+    {
+      "id": "17-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een achtergrondfoton heeft een golflengte van 1,4 mm. Door verdere uitdijing wordt zijn golflengte 1,5 maal zo lang. Hoe groot wordt zij in millimeter, afgerond op één decimaal?",
+      "answer": 2.1,
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "De uitrekking geeft een factor groter dan één."
+      ],
+      "solution": [
+        "Vermenigvuldig $1{,}4\\ \\mathrm{mm}$ met $1{,}5$. Dat geeft $2{,}1\\ \\mathrm{mm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.9,
+          "message": "Hier vermenigvuldig je met de uitrekkingsfactor."
+        }
+      ],
+      "unit": "mm",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-005",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Orden de stappen voor fotonen die we nu als microgolfachtergrond ontvangen, van vroeg naar laat.",
+      "answer": [
+        "Veel verstrooiing aan vrije elektronen",
+        "Vorming van neutrale atomen",
+        "Vrije reis met grotere golflengte",
+        "Registratie door een ontvanger"
+      ],
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Begin bij de toestand met de meeste vrije elektronen."
+      ],
+      "solution": [
+        "Een hogere temperatuur houdt meer elektronen vrij. Na recombinatie kunnen veel fotonen vrijwel vrij reizen en vandaag worden gemeten."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vorming van neutrale atomen",
+            "Veel verstrooiing aan vrije elektronen",
+            "Vrije reis met grotere golflengte",
+            "Registratie door een ontvanger"
+          ],
+          "message": "Controleer welke van de eerste twee stappen eerder plaatsvindt."
+        }
+      ]
+    },
+    {
+      "id": "17-006",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een ontvanger geeft 6,8 K aan. Een luchtmodel geeft 2,1 K en het model van de antenne geeft 1,0 K. Welk overschot blijft na beide correcties over, afgerond op één decimaal?",
+      "answer": 3.7,
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Trek twee afzonderlijke bijdragen af."
+      ],
+      "solution": [
+        "Trek 2,1 K af van 6,8 K. Trek daarna nog 1,0 K af, zodat 3,7 K overblijft."
+      ],
+      "feedback": [
+        {
+          "answer": 4.7,
+          "message": "Je hebt alleen de luchtbijdrage afgetrokken."
+        }
+      ],
+      "unit": "K",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke meting gaat het meest rechtstreeks na of een radio-overschot bij een zwarte straler past?",
+      "answer": "Het spectrum over veel frequenties vergelijken.",
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Vergelijk de vorm van een curve met één meetpunt."
+      ],
+      "solution": [
+        "Een zwarte straler voorspelt een hele curve. Over veel frequenties kan blijken of één temperatuur volstaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Dezelfde frequentie maandenlang blijven volgen.",
+          "message": "Zo leg je slechts één punt op het spectrum vast."
+        }
+      ],
+      "choices": [
+        "Dezelfde frequentie maandenlang blijven volgen.",
+        "De antenne sneller naar een tweede richting draaien.",
+        "Het spectrum over veel frequenties vergelijken.",
+        "Op één frequentie de polarisatie nauwkeuriger bepalen."
+      ]
+    },
+    {
+      "id": "17-008",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee radiotelescopen registreren dezelfde gemiddelde achtergrondtemperatuur. Leg uit welke extra informatie een kaart van de kleine temperatuurverschillen over de hemel geeft.",
+      "answer": "Het patroon van kleine temperatuurverschillen over de hemel beperkt de amplitude van de schommelingen op verschillende hoekschaaltjes en daarmee de eigenschappen van het vroege plasma.",
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Wat gaat bij het middelen van verschillende hemelrichtingen verloren?"
+      ],
+      "solution": [
+        "De kaart vertelt waar en op welke schalen fotonen uit iets warmere of koelere gebieden kwamen. Een plasmamodel verbindt de patronen met oscillaties in het vroege mengsel en eigenschappen zoals de hoeveelheid gewone en donkere materie."
+      ],
+      "min_length": 80
+    },
+    {
+      "id": "17-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom begint de opbouw van grotere lichte kernen pas nadat het vroege heelal is afgekoeld?",
+      "answer": "Deuterium houdt stand als minder fotonen het kunnen splijten.",
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Kijk naar het voortbestaan van de eerste gebonden kernen."
+      ],
+      "solution": [
+        "Eerst breken energierijke fotonen veel deuterium af. Na afkoeling kan het voldoende lang aanwezig blijven voor vervolgstappen."
+      ],
+      "feedback": [
+        {
+          "answer": "Elektronen binden aan helium en versnellen kernfusie.",
+          "message": "Elektronen binden pas veel later. De vraag gaat over de opbouw van kernen."
+        }
+      ],
+      "choices": [
+        "Deuterium houdt stand als minder fotonen het kunnen splijten.",
+        "Protonen krijgen hun elektrische lading bij recombinatie.",
+        "Elektronen binden aan helium en versnellen kernfusie.",
+        "Neutronen verschijnen als het plasma doorzichtig wordt."
+      ]
+    },
+    {
+      "id": "17-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een rekenmodel start met 20 protonen en 4 neutronen. Alle neutronen eindigen in helium-4 met twee protonen en twee neutronen per kern. Hoeveel losse protonen blijven over? Geef een geheel aantal.",
+      "answer": 16,
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Bepaal eerst hoeveel heliumkernen er ontstaan."
+      ],
+      "solution": [
+        "Vier neutronen worden verdeeld over twee heliumkernen, samen met vier protonen. Zestien van de twintig protonen blijven zelfstandig over."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Iedere heliumkern verbruikt twee protonen."
+        }
+      ],
+      "unit": "protonen"
+    },
+    {
+      "id": "17-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een gas zijn 4 helium-4-kernen en 64 losse protonen. Tel elk proton en neutron als dezelfde massa. Welk geheel percentage van de totale massa zit in helium?",
+      "answer": 20,
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Tel massadelen en vergelijk helium met het totaal."
+      ],
+      "solution": [
+        "Helium telt voor 16 massadelen, samen met 64 massadelen aan losse protonen. Zestien van de tachtig delen is 20%."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Iedere helium-4-kern bevat vier bouwstenen."
+        }
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een fictieve meting geeft 13 deuteriumkernen per 500.000 waterstofkernen. Hoeveel zijn dat er bij dezelfde verhouding per miljoen waterstofkernen? Geef een geheel getal.",
+      "answer": 26,
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Bereken de factor tussen 500.000 en één miljoen."
+      ],
+      "solution": [
+        "Eén miljoen is tweemaal zoveel als 500.000. Vermenigvuldig daarom ook 13 met twee."
+      ],
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "De teller groeit evenredig met de noemer."
+        }
+      ],
+      "unit": "per miljoen"
+    },
+    {
+      "id": "17-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke uitkomst verwacht het standaardmodel als de gewone-materiedichtheid bij gelijke overige omstandigheden hoger is tijdens de nucleosynthese?",
+      "answer": "Er blijft relatief minder deuterium over.",
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Denk eraan dat deuterium ook een tussenproduct kan zijn."
+      ],
+      "solution": [
+        "Bij hogere dichtheid worden tijdens de kernreacties meer deuteriumkernen opgebruikt."
+      ],
+      "feedback": [
+        {
+          "answer": "Deuterium wordt door minder kernreacties gespaard.",
+          "message": "Een hogere dichtheid geeft meer gelegenheid voor vervolgstappen."
+        }
+      ],
+      "choices": [
+        "Het gas komt veel eerder tot recombinatie.",
+        "Deuterium wordt door minder kernreacties gespaard.",
+        "De opbrengst blijft door verstrooiing gelijk.",
+        "Er blijft relatief minder deuterium over."
+      ]
+    },
+    {
+      "id": "17-014",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Schets hoe je een gemeten lithiumtekort in oude sterren kunt onderzoeken zonder een mogelijke stellaire verklaring meteen uit te sluiten.",
+      "answer": "Vergelijk sterpopulaties, toets oppervlaktedepletie en test de kernreacties ook tegen helium en deuterium.",
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Benoem een controle op de ster zelf en een op de voorspelling van het vroege heelal."
+      ],
+      "solution": [
+        "Controleer of modellen van sterren lithium aan het oppervlak kunnen verminderen en of het verschil met temperatuur, ouderdom of samenstelling samenhangt. Een kosmologische verandering die lithium beter verklaart maar een goede deuteriumvoorspelling sterk verslechtert, stelt het model elders op de proef."
+      ],
+      "min_length": 80
+    },
+    {
+      "id": "17-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Langs de lange as van een schijf is na correctie voor de beweging van het centrum de gezichtslijnsnelheid 72 km/s. De sinus van de hellingshoek is 0,6. Bereken de omloopsnelheid bij een cirkelbaan, afgerond op hele km/s.",
+      "answer": 120,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Schrijf de gemeten component als 0,6 maal de onbekende snelheid."
+      ],
+      "solution": [
+        "De projectie is $v\\sin i$. Deel 72 km/s door 0,6. Dat geeft 120 km/s."
+      ],
+      "feedback": [
+        {
+          "answer": 43,
+          "message": "De gemeten component is kleiner dan de omloopsnelheid."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "17-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat is het gevolg van een onderschatte hellingshoek tussen de schijfnormaal en kijkrichting bij het terugrekenen van een gezichtslijnsnelheid?",
+      "answer": "De afgeleide omloopsnelheid wordt te groot.",
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Houd de meting gelijk en verander alleen de noemer."
+      ],
+      "solution": [
+        "Een te kleine hoek geeft een kleinere sinus. Delen door die kleinere factor maakt de afgeleide snelheid te groot."
+      ],
+      "feedback": [
+        {
+          "answer": "De afgeleide omloopsnelheid wordt te klein.",
+          "message": "Je deelt door de sinus. Een kleinere noemer levert een grotere uitkomst op."
+        }
+      ],
+      "choices": [
+        "De snelheidscomponent in de meting neemt toe.",
+        "De afgeleide omloopsnelheid wordt te groot.",
+        "De projectiefactor wordt juist te groot.",
+        "De afgeleide omloopsnelheid wordt te klein."
+      ]
+    },
+    {
+      "id": "17-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een compacte massa geeft op 6 kpc een omloopsnelheid van 225 km/s. Welke snelheid verwacht je op 54 kpc als de ingesloten massa gelijk blijft? Rond af op hele km/s.",
+      "answer": 75,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Bereken de straalfactor."
+      ],
+      "solution": [
+        "De straal wordt negenmaal zo groot. Deel de snelheid door de wortel van negen, dus door drie."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "De straalfactor werkt via de vierkantswortel op de snelheid."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "17-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een rotatiekromme is vlak tussen 8 en 24 kpc. Hoeveel keer zo groot is de ingesloten massa op 24 kpc volgens een bolmodel? Geef een gehele factor.",
+      "answer": 3,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Welke van de twee factoren in het massamodel verandert?"
+      ],
+      "solution": [
+        "In het bolmodel is $M(<r)$ evenredig met $rv^2$. De snelheid blijft gelijk. De massafactor is dus $24/8=3$."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Een gelijke snelheid op grotere afstand vraagt meer massa in dit model."
+        }
+      ],
+      "unit": "keer"
+    },
+    {
+      "id": "17-019",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een massa-inventaris voorspelt op 18 kpc een snelheid van 150 km/s. Men meet 225 km/s. Hoeveel maal zo groot is de ingesloten massa bij de gemeten snelheid als bij de voorspelling volgens een bolmodel? Rond af op twee decimalen.",
+      "answer": 2.25,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Houd de straal vast en vergelijk de snelheden in het kwadraat."
+      ],
+      "solution": [
+        "De snelheidsverhouding is 225 gedeeld door 150, dus 1,5. Neem daarvan het kwadraat om de massaverhouding 2,25 te krijgen."
+      ],
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "De snelheid is 1,5 maal zo groot. De massa hangt bij gelijke straal af van het snelheidskwadraat."
+        }
+      ],
+      "unit": "keer",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom is alleen een optische helderheidskaart onvoldoende om de massa van een spiraalstelsel te bepalen?",
+      "answer": "Massa per eenheid licht hangt van de sterpopulatie af.",
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Vergelijk populaties met dezelfde massa maar andere leeftijden."
+      ],
+      "solution": [
+        "Jonge en oude populaties leveren een andere helderheid per kilogram en gas kan extra massa leveren."
+      ],
+      "feedback": [
+        {
+          "answer": "Zwakke sterren geven buiten de schijf geen zwaartekracht.",
+          "message": "Ook zwak lichtgevende objecten oefenen zwaartekracht uit."
+        }
+      ],
+      "choices": [
+        "Zwakke sterren geven buiten de schijf geen zwaartekracht.",
+        "Helderheid meet voornamelijk donkere materie.",
+        "Massa per eenheid licht hangt van de sterpopulatie af.",
+        "Alle objecten in de schijf hebben ongeveer gelijke massa."
+      ]
+    },
+    {
+      "id": "17-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een clusterbotsing liggen lenspieken bij de sterrenstelsels terwijl het meeste gewone materiaal in achtergebleven röntgengas zit. Wat ondersteunt dit binnen algemene relativiteit het meest direct?",
+      "answer": "Veel graviterende massa reist mee met de sterrenstelsels.",
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Vergelijk de locaties van beide typen contouren."
+      ],
+      "solution": [
+        "De afgeleide massa concentreert zich elders dan het grootste deel van de bekende gewone materie."
+      ],
+      "feedback": [
+        {
+          "answer": "De microscopische drager van de massa is rechtstreeks gemeten.",
+          "message": "Lenswerking meet een collectief zwaartekrachtseffect."
+        }
+      ],
+      "choices": [
+        "Veel graviterende massa reist mee met de sterrenstelsels.",
+        "Het achtergebleven gas volgt exact de pieken uit lenswerking.",
+        "De microscopische drager van de massa is rechtstreeks gemeten.",
+        "De beweging van de cluster staat loodrecht op de kijkrichting."
+      ]
+    },
+    {
+      "id": "17-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op een clusterkaart liggen twee pieken op 70 kpc en 250 kpc langs dezelfde as, gemeten ten opzichte van dezelfde oorsprong. Hoe ver liggen ze uit elkaar? Rond af op hele kpc.",
+      "answer": 180,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Neem het verschil tussen de coördinaten."
+      ],
+      "solution": [
+        "De scheiding langs de as is het verschil van beide coördinaten, dus 250 − 70 = 180 kpc."
+      ],
+      "feedback": [
+        {
+          "answer": 320,
+          "message": "Beide posities liggen aan dezelfde kant van het nulpunt."
+        }
+      ],
+      "unit": "kpc"
+    },
+    {
+      "id": "17-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model kent 30% van de totale massa-energiedichtheid aan materie toe en 4,5% aan gewone materie. Hoeveel procent van de totale massa-energiedichtheid is dan donkere materie als die samen met gewone materie alle materie vormt? Rond af op één decimaal.",
+      "answer": 25.5,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Trek twee percentages met dezelfde noemer van elkaar af."
+      ],
+      "solution": [
+        "Van elke honderd eenheden zijn er dertig materie. Trek daarvan 4,5 gewone eenheden af. Er blijven 25,5 eenheden over."
+      ],
+      "feedback": [
+        {
+          "answer": 85,
+          "message": "85% gebruikt alle materie als noemer."
+        }
+      ],
+      "unit": "%",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een model is 6% van de totale massa-energiedichtheid gewone materie en 24% donkere materie. Hoeveel procent van alle materie is donker? Rond af op hele procenten.",
+      "answer": 80,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Tel eerst gewone en donkere materie op voor de noemer."
+      ],
+      "solution": [
+        "Er is 30% materie in totaal. De fractie donkere materie binnen dat deel is 24/30 = 0,8."
+      ],
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Het gegeven aandeel 24% heeft de totale massa-energiedichtheid als noemer."
+        }
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-025",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom levert een halo uit uitsluitend zwak lichtgevende gewone objecten spanning op als twee kosmologische methoden weinig gewone materie afleiden?",
+      "answer": "Zwak lichtgevende sterren, planeten en gas tellen mee voor de gewone-materiebegroting die door kernverhoudingen en door de achtergrondstraling wordt begrensd.",
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Denk aan de gewone massa in een object dat weinig straalt."
+      ],
+      "solution": [
+        "Sterren en planeten tellen mee voor de gewone-materiedichtheid. Als ze kosmisch het volledige verschil zouden leveren, zou de benodigde dichtheid hoger zijn dan zowel uit de deuteriumverhouding als uit het achtergrondpatroon volgt."
+      ],
+      "min_length": 80
+    },
+    {
+      "id": "17-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de publicaties over kosmische straling in tijdsvolgorde, de oudste eerst.",
+      "answer": [
+        "Alpher en Hermans voorspelling",
+        "Meetbrief van Penzias en Wilson",
+        "Gegevens van COBE/FIRAS",
+        "Laatste Planck-analyse"
+      ],
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Begin met het theoretische voorstel voor een stralingsrelict."
+      ],
+      "solution": [
+        "De modelvoorspelling stamt uit 1948, de meetbrief uit 1965, de COBE-metingen uit de jaren negentig en de Planck-analyse uit de reeks Planck 2018."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Meetbrief van Penzias en Wilson",
+            "Alpher en Hermans voorspelling",
+            "Gegevens van COBE/FIRAS",
+            "Laatste Planck-analyse"
+          ],
+          "message": "Controleer welke van de eerste twee stappen eerder plaatsvindt."
+        }
+      ]
+    },
+    {
+      "id": "17-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom konden vroege metingen van een afstand-roodverschuivingsverband op zichzelf de steady state moeilijk van een heet verleden onderscheiden?",
+      "answer": "Beide modellen lieten het heelal uitdijen.",
+      "topics": [
+        "big-bang"
+      ],
+      "hints": [
+        "Kijk naar hun aannames over schaalverandering."
+      ],
+      "solution": [
+        "De modellen deelden de uitdijing. De hete voorgeschiedenis voegde een toetsbare voorspelling over straling toe."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide modellen voorspelden hetzelfde microgolfspectrum.",
+          "message": "Een overblijfsel van heet plasma volgt juist uit een verschil in voorgeschiedenis."
+        }
+      ],
+      "choices": [
+        "Beide modellen leidden een gelijke dichtheid in alle tijden af.",
+        "Beide modellen voorspelden hetzelfde microgolfspectrum.",
+        "De steady state voorspelde alleen bewegingen binnen sterrenstelsels.",
+        "Beide modellen lieten het heelal uitdijen."
+      ]
+    },
+    {
+      "id": "17-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een meetreeks geeft 6,4 K, 6,7 K en 6,5 K. De gezamenlijke bijdrage van antenne en lucht is in elke richting 3,1 K. Wat is het gemiddelde overschot? Rond pas op het eind af op één decimaal.",
+      "answer": 3.4,
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Trek overal dezelfde bijdrage af en bereken dan het gemiddelde."
+      ],
+      "solution": [
+        "De drie overschotten zijn 3,3 K, 3,6 K en 3,4 K. Hun gemiddelde van ongeveer 3,43 K rondt af op 3,4 K."
+      ],
+      "feedback": [
+        {
+          "answer": 6.5,
+          "message": "Dat is het gemiddelde zonder aftrek van de geschatte bijdrage."
+        }
+      ],
+      "unit": "K",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Drie richtingsmetingen delen een overschatting van 0,2 K door kalibratie. Welke waarde blijft gelijk als je die fout corrigeert?",
+      "answer": "Het verschil tussen noord en oost.",
+      "topics": [
+        "cosmic-background"
+      ],
+      "hints": [
+        "Schrijf het verschil uit met twee correctietermen."
+      ],
+      "solution": [
+        "Van beide richtingswaarden trek je 0,2 K af. In hun verschil valt de gemeenschappelijke verschuiving weg."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gemiddelde van alle resttemperaturen.",
+          "message": "Als alle waarden evenveel dalen, daalt het gemiddelde met dezelfde hoeveelheid."
+        }
+      ],
+      "choices": [
+        "De resttemperatuur naar het noorden.",
+        "Het verschil tussen noord en oost.",
+        "Het gemiddelde van alle resttemperaturen.",
+        "De resttemperatuur naar het zuiden."
+      ]
+    },
+    {
+      "id": "17-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een compact model wordt afgestemd op 180 km/s bij 4 kpc. Uit de meting volgt 184 km/s bij 16 kpc. Hoeveel km/s ligt de meting boven de voorspelling? Geef het gehele verschil.",
+      "answer": 94,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Bereken eerst de compacte voorspelling op 16 kpc."
+      ],
+      "solution": [
+        "De viermaal grotere straal halveert de compacte voorspelling tot 90 km/s. Het verschil is 184 − 90 = 94 km/s."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier km/s is het verschil met de waarde op 4 kpc, die voor een vlak model geldt."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "17-031",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Door een fout in de projectie moet je op elke straal de omloopsnelheid met 20% verhogen. Met welke factor verandert de ingesloten massa op een vaste straal in een bolmodel? Rond af op twee decimalen.",
+      "answer": 1.44,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Zet procenten om in een vermenigvuldigingsfactor."
+      ],
+      "solution": [
+        "De nieuwe snelheid is 1,2 maal de oude. De massa verandert met het kwadraat van die factor, dus 1,44."
+      ],
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "Dat is de snelheidsfactor. De ingesloten massa schaalt met het kwadraat van de snelheid."
+        }
+      ],
+      "unit": "keer",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-032",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "In een bolmodel is op 8 kpc de snelheid 150 km/s en op 32 kpc 180 km/s. Wat is de factor tussen de ingesloten massa op 32 kpc en die op 8 kpc? Rond af op twee decimalen.",
+      "answer": 5.76,
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Noem de straalfactor en de factor van het snelheidskwadraat afzonderlijk."
+      ],
+      "solution": [
+        "De straal verviervoudigt. De snelheid groeit met factor 1,2 en het snelheidskwadraat met factor 1,44. Vermenigvuldig 4 met 1,44 om 5,76 te krijgen."
+      ],
+      "feedback": [
+        {
+          "answer": 4.8,
+          "message": "Met 4 × 1,2 tel je de stijging van de snelheid lineair mee."
+        }
+      ],
+      "unit": "keer",
+      "tolerance": 0.000001
+    },
+    {
+      "id": "17-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een rotatiekromme blijft vlak bij drie stralen tussen 4 en 16 kpc. Formuleer een vervolgproef die helpt kiezen tussen ondergeschat gas in de buitenste schijf en een uitgestrekte donkere halo. Benoem een uitkomst en een onzekerheid.",
+      "answer": "Meet de gasmassa apart en vergelijk met het zwaartekrachtseffect van alle massa samen.",
+      "topics": [
+        "dark-matter"
+      ],
+      "hints": [
+        "Gebruik een waarneming die een andere grootheid meet dan omloopsnelheid."
+      ],
+      "solution": [
+        "Maak een radiokaart van waterstofgas met oog voor moeilijk waarneembare gasfasen. Als de geschatte gewone massa te laag blijft terwijl lenswerking op grote stralen voor extra totale massa pleit, ondersteunt dat een halo. Onzekerheden in de omzetting van intensiteit naar gasmassa en massa langs de gezichtslijn beperken de afleiding."
+      ],
+      "min_length": 80
+    }
+  ]
+}

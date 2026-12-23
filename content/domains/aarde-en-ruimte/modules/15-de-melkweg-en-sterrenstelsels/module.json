@@ -3,10 +3,10 @@
   "slug": "de-melkweg-en-sterrenstelsels",
   "title": "De Melkweg en andere sterrenstelsels",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1750 – 1930",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 235,
   "prerequisites": [
     13
   ],
@@ -16,6 +16,38 @@
     "stellar-distance"
   ],
   "core_question": "Hoe kwamen astronomen erachter dat de Melkweg slechts een van vele sterrenstelsels is?",
-  "summary": "Herschels sterrentellingen, de cepheïden van Leavitt, het Grote Debat en Hubbles metingen aan Andromeda.",
-  "lessons": []
+  "summary": "Van sterrentellingen in de Melkweg tot de cepheïden van Andromeda. Je gebruikt vorm, lichtkracht en afstand om te bepalen welke sterren samen een stelsel vormen.",
+  "learning_goals": [
+    "Je kunt uitleggen hoe sterrentellingen op een schijf wijzen en hoe stof een reconstructie beïnvloedt.",
+    "Je kunt uit een lichtcurve de periode afleiden en toelichten waarom een cepheïde van bekende klasse als afstandsmerker dient.",
+    "Je kunt een standaardkaarsafstand uit een fluxverhouding berekenen en de gevolgen van stof, onopgeloste buursterren en gedeelde ijking toelichten.",
+    "Je kunt schijfvorm, kijkrichting en hoekdiameter onderscheiden en een werkelijke grootte uit hoek en afstand schatten.",
+    "Je kunt met afstanden en onzekerheden uitleggen waarom Andromeda een zelfstandig sterrenstelsel bleek."
+  ],
+  "glossary": [
+    {"term": "Stellaire halo", "definition": "Uitgestrekte, ijle verdeling van sterren en bolhopen rondom de schijf van een sterrenstelsel."},
+    {"term": "Cepheïde", "definition": "Pulsator waarvan de lichtkracht regelmatig verandert en voor een bekende klasse samenhangt met de pulsatieperiode."},
+    {"term": "Lichtcurve", "definition": "Grafiek van de gemeten helderheid of flux tegen de tijd."},
+    {"term": "Lichtkracht", "definition": "Vermogen dat een bron als licht uitzendt, eventueel beperkt tot een gegeven golflengteband."},
+    {"term": "Flux", "definition": "Lichtvermogen dat per vierkante meter bij de waarnemer aankomt."},
+    {"term": "Standaardkaars", "definition": "Lichtbron waarvan je de lichtkracht kent of uit een meetbare eigenschap kunt afleiden."},
+    {"term": "Hoekdiameter", "definition": "Hoek die een object aan de hemel van rand tot rand beslaat."},
+    {"term": "Lokale Groep", "definition": "Groep met de Melkweg, Andromeda en andere nabije sterrenstelsels."}
+  ],
+  "formulas": [
+    {"name": "Flux van een puntbron", "latex": "F = \\frac{L}{4\\pi d^2}", "usage": "Geeft de flux bij afstand d voor een bron met lichtkracht L in doorzichtige ruimte.", "origin": "Verdeelt het uitgezonden vermogen over het oppervlak van een bol."},
+    {"name": "Kleinehoekbenadering", "latex": "D \\approx d\\theta", "usage": "Geeft de geprojecteerde diameter D op afstand d als hoek θ klein is en gemeten wordt in radialen.", "origin": "Voor een kleine hoek is de diameter vrijwel gelijk aan de bijbehorende booglengte."}
+  ],
+  "lessons": [
+    {"slug": "een-kruis-op-een-glasplaat", "title": "Een kruis op een glasplaat", "file": "01-een-kruis-op-een-glasplaat.md", "kind": "intro"},
+    {"slug": "de-melkweg-van-binnenuit", "title": "De Melkweg van binnenuit", "file": "02-de-melkweg-van-binnenuit.md", "kind": "theory"},
+    {"slug": "cepheiden-als-afstandsmerkers", "title": "Cepheïden als afstandsmerkers", "file": "03-cepheiden-als-afstandsmerkers.md", "kind": "theory"},
+    {"slug": "van-lichtkracht-naar-afstand", "title": "Van lichtkracht naar afstand", "file": "04-van-lichtkracht-naar-afstand.md", "kind": "theory"},
+    {"slug": "wat-het-beeld-van-een-stelsel-verraadt", "title": "Wat het beeld van een stelsel verraadt", "file": "05-wat-het-beeld-van-een-stelsel-verraadt.md", "kind": "theory"},
+    {"slug": "het-grote-debat", "title": "Het Grote Debat", "file": "06-het-grote-debat.md", "kind": "history"},
+    {"slug": "van-meetreeks-naar-bewijs", "title": "Van meetreeks naar bewijs", "file": "07-van-meetreeks-naar-bewijs.md", "kind": "practice"},
+    {"slug": "samenvatting-en-toets", "title": "Samenvatting en toets", "file": "08-samenvatting-en-toets.md", "kind": "summary"}
+  ],
+  "timeline": ["herschel-sterrentellingen-1785", "leavitt-periode-lichtkracht-1912", "shapley-curtis-grote-debat-1920", "hubble-cepheide-andromeda-1923", "hubble-afstand-snelheid-1929"],
+  "people": ["william-herschel", "henrietta-swan-leavitt", "heber-curtis", "harlow-shapley", "edwin-hubble"]
 }

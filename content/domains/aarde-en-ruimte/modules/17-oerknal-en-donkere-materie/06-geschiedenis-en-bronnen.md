@@ -1,0 +1,41 @@
+## Uitdijing had meer dan één verleden
+
+Georges Lemaître koppelde in 1927 een oplossing van Einsteins relativiteitstheorie aan het verband tussen afstand en snelheid van sterrenstelsels. In 1931 stelde hij een veel vroegere fase voor die uitging van wat hij later het oeratoom noemde. De details van die hypothese verschillen sterk van de moderne nucleosynthese. Het voorstel laat wel zien dat een kosmologisch model een vraag over veranderende materie kon stellen. Een heelal dat in het verleden dichter was, kon in zijn voorgeschiedenis heel andere fysische processen hebben doorgemaakt.
+
+In 1948 werkten Hermann Bondi en Thomas Gold, en afzonderlijk Fred Hoyle, een uitdijend heelal uit dat er op grote schaal gemiddeld altijd hetzelfde uitziet. Zo'n *steady state* vraagt voortdurende aanmaak van nieuwe materie: anders zou de dichtheid door uitdijing afnemen. De stelling dat een verre blik in het verleden gemiddeld hetzelfde soort heelal zou tonen was een sterke modelkeuze. Vergelijk je alleen de afstanden en roodverschuivingen van betrekkelijk nabije stelsels, dan heb je nog weinig onderscheidend vermogen. Zoek je daarentegen een overblijfsel van een hete fase, dan test je precies het voorgestelde verschil tussen de modellen.
+
+:::question Een beslissende waarneming
+Twee modellen geven beide grotere afstanden naarmate de tijd vordert. Het ene heeft een vroeger heet plasma, het andere blijft gemiddeld gelijk. Waar zou je naar zoeken om het verschil te meten in plaats van de uitdijing opnieuw te bevestigen?
+:::
+
+## Een voorspelling en een onverwachte meting
+
+Ralph Alpher en Robert Herman beschreven in 1948 hoe je de geschiedenis van het heelal zou kunnen reconstrueren aan chemische verhoudingen en een stralingsachtergrond. Hun schatting voor de huidige temperatuur van achtergebleven straling was ongeveer 5 K. De vroegste hypothesen gingen in sommige opzichten te ver. Men probeerde een veel groter deel van de elementen in de eerste fase te verklaren. Tegenwoordig schrijven we de primordiale vorming hoofdzakelijk toe aan lichte kernen. Veel zwaardere elementen zijn het resultaat van latere processen in sterren, explosies en andere astronomische omgevingen. Een voorspelling kan een goed spoor openen, ook als het totale model nog wezenlijk wordt herzien.
+
+In Princeton bereidden Robert Dicke, James Peebles, Peter Roll en David Wilkinson in de jaren zestig het zoeken naar zo'n achtergrond voor. Penzias en Wilson waren intussen bezig met radiometingen in Holmdel. In hun twee brieven in *The Astrophysical Journal* kwamen interpretatie en meting bij elkaar. De Princeton-groep beschreef hoe een hete vroege fase tot kosmische straling kon leiden. De Bell Labs-groep liet zien welke restterm zij gemeten had en wees voor een mogelijke verklaring naar de andere brief. Ze stelden ook vast dat het signaal binnen hun gevoeligheid weinig van richting en seizoen afhing. Dat maakte een duidelijk plaatselijke hemelbron minder aannemelijk, terwijl de precieze vorm van het spectrum nog gemeten moest worden.
+
+De schatting van 5 K, de historische antennerestterm van 3,5 K en de latere thermodynamische temperatuur van 2,725 K staan voor verschillende stappen in het onderzoek. De eerste is een getal uit een model met onzekerheden over de uitgangstoestand. De tweede is een meting van overtollig vermogen op één frequentie, omgerekend naar een ruistemperatuur. De derde komt uit de vorm van een breed gemeten spectrum. De gelijkenis in orde van grootte stimuleerde onderzoek. Het steeds scherper stellen van wat elk getal betekent gaf het model een veel preciezere toets.
+
+{{ exercises: 17-026, 17-027 }}
+
+## Van een moeilijke massabalans naar duidelijke proeven
+
+Al in 1933 bekeek Fritz Zwicky de snelheden van sterrenstelsels in de Comacluster. In een gebonden cluster kun je de bewegingen van leden gebruiken om de zwaartekracht te schatten die de verzameling bijeenhoudt. Met de toen geschatte lichtkracht en massa van sterrenstelsels was die zwaartekracht moeilijk te verklaren. De omvang van het historische tekort hing af van onzekere afstanden, snelheidsmetingen en de aanname dat de cluster als een gebonden, ongeveer evenwichtig systeem kon worden beschreven. De vraag bleef hoe je een tekort aan massa op meer dan één manier zichtbaar kon maken.
+
+In 1970 publiceerden Vera Rubin en Kent Ford een spectroscopische studie van Andromeda. Ze maten snelheden van gasgebieden op verschillende afstanden van het centrum. Later maakten Rubin, Ford en collega's metingen aan veel spiraalstelsels. Ook radioastronomen maten met de 21 cm-lijn het waterstofgas op grote stralen. De combinatie van verschillende stelsels en verschillende soorten tracers liet zien dat hoge buitensnelheden stelselmatig voorkomen. De halo werd een manier om tegelijk de vorm van de curve en de lage hoeveelheid zichtbaar materiaal in de buitenste gebieden te verklaren. Bij de Bulletcluster kwam er een andere soort proef bij, gebaseerd op de ruimtelijke scheiding van gas en lenssignaal.
+
+## De grens van de terugrekening
+
+Tegenwoordig past dezelfde grote kosmologische reconstructie onder meer bij de uitdijing, de lichte kernen, het microgolfspectrum en de verdeling van temperatuursverschillen op de hemel. De conventionele ouderdom van ongeveer 13,8 miljard jaar is een parameter die volgt uit de gemodelleerde uitdijingsgeschiedenis. Als je een waarde voor de huidige uitdijingssnelheid kent en de hele geschiedenis door simpel terugrekenen probeert te vinden, neem je stilzwijgend iets aan over het verloop van die snelheid. De geschatte ouderdom steunt op een model waarin straling, materie en donkere energie door de tijd heen verschillend meewegen.
+
+Wie de vergelijkingen nog verder terug extrapoleert kan op een wiskundige singulariteit uitkomen. Daar houden de gebruikte beschrijvingen op een betrouwbare natuurkundige reconstructie te geven. De kernverhoudingen stellen voorwaarden aan de eerste minuten, terwijl de microgolven en het patroon van structuren modellen van een eerdere fase indirect kunnen beperken. Ook inflatie, een voorgestelde zeer vroege periode van snelle uitdijing, moet aan zulke gevolgen worden getoetst. Verschillende vroege mechanismen kunnen vergelijkbare sporen achterlaten. Het succes van het hete model vanaf een toetsbare fase bepaalt daarom nog niet welke fysica op de vroegste grens geldt.
+
+## Bronnen
+
+- Lemaîtres uitdijing en vroege voorstellen. [Simon Mitton, *The expanding universe of Georges Lemaître*](https://academic.oup.com/astrogeo/article/58/2/2.28/3074085).
+- Primaire artikelen over twee verschillende kosmologische geschiedenissen uit 1948. [Alpher en Herman, *The Evolution of the Universe*](https://www.nature.com/articles/162680a0) en [Bondi en Gold, *The Steady-State Theory of the Expanding Universe*](https://academic.oup.com/mnras/article/108/3/252/2603423).
+- De twee afzonderlijke brieven uit juli 1965. [Penzias en Wilson, facsimile met annotaties](https://fermatslibrary.com/s/a-measurement-of-excess-antenna-temperature-at-4080-mc-s) en [Dicke, Peebles, Roll en Wilkinson, *Cosmic Black-Body Radiation*](https://adlibitum.oats.inaf.it/monaco/Lectures/Cosmology1/1965ApJ...142..414D.pdf).
+- Het microgolfspectrum en de kosmologische tijdschalen. [NASA, COBE/FIRAS](https://lambda.gsfc.nasa.gov/product/cobe/firas_overview.html) en [NASA, overzicht van de geschiedenis van het heelal](https://science.nasa.gov/universe/overview/).
+- Modellen van primordiale kernreacties en de status van het lithiumprobleem. [Particle Data Group, *Big Bang Nucleosynthesis*](https://pdg.lbl.gov/2024/reviews/rpp2024-rev-bbang-nucleosynthesis.pdf).
+- Clusterbewegingen, optische rotatie en lenswerking. [Zwicky, *Die Rotverschiebung von extragalaktischen Nebeln*](https://adsabs.harvard.edu/full/1933AcHPh...6..110Z), [Rubin en Ford, Andromeda](https://scixplorer.org/abs/1970ApJ...159..379R/abstract), [Rubin, Ford en Thonnard, 21 spiraalstelsels](https://ui.adsabs.harvard.edu/abs/1980ApJ...238..471R/abstract) en [Clowe e.a., Bulletcluster](https://doi.org/10.1086/508162).
+- Het driedelige beeld van de Bulletcluster en de kosmologische begroting. [Chandra X-ray Center, Bulletcluster](https://chandra.harvard.edu/photo/2006/1e0657/) en [Planck Collaboration, *Cosmological parameters*](https://arxiv.org/abs/1807.06209).

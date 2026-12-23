@@ -1,0 +1,745 @@
+{
+  "exercises": [
+    {
+      "id": "16-001",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Met welke afstandsschatting kun je het verband tussen roodverschuiving en afstand zelfstandig toetsen?",
+      "answer": "Een afstand uit de schijnbare helderheid van een geijkte standaardkaars.",
+      "solution": [
+        "De geijkte lichtkracht en de gemeten helderheid leveren afstandsinformatie uit een andere waarneming."
+      ],
+      "topics": [
+        "observation",
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Een afstand uit de aangenomen helling en de gemeten roodverschuiving.",
+          "message": "De gebruikte helling zit al in de afstand verwerkt. Dan vind je het verband bij voorbaat terug."
+        }
+      ],
+      "choices": [
+        "Een afstand uit de aangenomen helling en de gemeten roodverschuiving.",
+        "Een afstand uit de schijnbare helderheid van een geijkte standaardkaars.",
+        "Een afstand evenredig met de spectroscopische snelheid van het stelsel."
+      ]
+    },
+    {
+      "id": "16-002",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een bron heeft een spectroscopische snelheid van 480 km/s. De afstand in de catalogus wordt herzien van 4 Mpc naar 8 Mpc. Hoeveel km/s per Mpc levert de herziene verhouding op?",
+      "answer": 60,
+      "solution": [
+        "De snelheid blijft 480 km/s.",
+        "Deel 480 door de nieuwe afstand van 8 Mpc."
+      ],
+      "topics": [
+        "stellar-distance",
+        "expanding-universe"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "120 hoort bij 4 Mpc. Gebruik voor de herziene verhouding 8 Mpc."
+        }
+      ],
+      "unit": "km/s per Mpc",
+      "hints": [
+        "Gebruik de herziene afstand in de noemer."
+      ]
+    },
+    {
+      "id": "16-003",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Twee stelsels nemen volgens een model in dezelfde periode ieder 5 procent in afstand toe. Het verst gelegen stelsel staat viermaal zo ver weg. Hoe verhouden de toenames in Mpc zich?",
+      "answer": "De verste afstand neemt viermaal zoveel toe.",
+      "solution": [
+        "Vermenigvuldig beide beginwaarden met 0,05. De factor vier blijft in de toenames behouden."
+      ],
+      "topics": [
+        "expanding-universe",
+        "scale"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Ze zijn even groot door het gedeelde percentage.",
+          "message": "Een gelijk percentage geeft bij een grotere beginwaarde een grotere toename."
+        }
+      ],
+      "choices": [
+        "Ze zijn even groot door het gedeelde percentage.",
+        "De dichtste afstand neemt viermaal zoveel toe.",
+        "De verste afstand neemt viermaal zoveel toe."
+      ]
+    },
+    {
+      "id": "16-004",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Een lijn met rustgolflengte 480,0 nm wordt gevonden bij 482,4 nm. Bereken roodverschuiving z, afgerond op vier decimalen.",
+      "answer": 0.005,
+      "solution": [
+        "$482{,}4-480{,}0=2{,}4$ nm.",
+        "$2{,}4/480{,}0=0{,}0050$."
+      ],
+      "topics": [
+        "redshift"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 2.4,
+          "message": "2,4 nm is de absolute verschuiving. Deel door de rustgolflengte."
+        }
+      ],
+      "unit": "zonder eenheid",
+      "tolerance": 5e-05,
+      "hints": [
+        "Bepaal eerst het verschil in golflengte."
+      ]
+    },
+    {
+      "id": "16-005",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Twee lijnen hebben dezelfde roodverschuiving z = 0,01. De tweede lijn heeft een rustgolflengte van 700 nm. Op welke gehele golflengte in nm verschijnt zij?",
+      "answer": 707,
+      "solution": [
+        "Een procent van 700 nm is 7 nm.",
+        "Tel de toename bij 700 nm op."
+      ],
+      "topics": [
+        "redshift"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 700,
+          "message": "Dat is de rustgolflengte. Verhoog die waarde met 1 procent."
+        }
+      ],
+      "unit": "nm"
+    },
+    {
+      "id": "16-006",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Bij twee spectraallijnen van 400 en 600 nm in rust meet je respectievelijk 408 en 608 nm. Wat zegt dit over herkenning met één en dezelfde roodverschuiving?",
+      "answer": "De gelijke verschuiving in nm leidt tot verschillende fracties.",
+      "solution": [
+        "Deel 8 door 400 en door 600. De eerste verhouding is groter."
+      ],
+      "topics": [
+        "redshift",
+        "observation"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Beide lijnen hebben exact dezelfde roodverschuiving.",
+          "message": "Roodverschuiving is de verandering gedeeld door de oorspronkelijke golflengte."
+        }
+      ],
+      "choices": [
+        "Beide lijnen hebben exact dezelfde roodverschuiving.",
+        "De gelijke verschuiving in nm leidt tot verschillende fracties.",
+        "De tweede lijn heeft door haar langere rustgolflengte de grootste fractie."
+      ]
+    },
+    {
+      "id": "16-007",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een kleine roodverschuiving is −0,00080. Gebruik v ≈ cz met c = 300.000 km/s. Welke gehele radiale snelheid hoort er met teken bij?",
+      "answer": -240,
+      "solution": [
+        "Vermenigvuldig 300.000 km/s met −0,00080.",
+        "Het minteken duidt in het gekozen stelsel op toenadering."
+      ],
+      "topics": [
+        "redshift"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "De grootte klopt. Behoud het minteken uit de verschuiving."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "16-008",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Bereken voor een stelsel op 35 Mpc de uitdijingsbijdrage in km/s bij een helling van 70 km/s per Mpc.",
+      "answer": 2450,
+      "solution": [
+        "$35\\times70=2\\,450$ km/s."
+      ],
+      "topics": [
+        "expanding-universe"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Deel hier niet door de afstand. Een snelheid per Mpc maal afstand geeft km/s."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "16-009",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Voor een stelsel op 24 Mpc geeft de spectroscopische benadering 1.680 km/s. Welke helling levert dit punt op als je de snelheid aan uitdijing toeschrijft?",
+      "answer": 70,
+      "solution": [
+        "Deel 1.680 km/s door 24 Mpc."
+      ],
+      "topics": [
+        "expanding-universe"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Controleer je deling door het resultaat met 24 Mpc te vermenigvuldigen."
+        }
+      ],
+      "unit": "km/s per Mpc"
+    },
+    {
+      "id": "16-010",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een stelsel op 18 Mpc heeft een snelheid van 1.110 km/s. Hoe groot is gemeten min voorspeld in km/s bij een referentiehelling van 70 km/s per Mpc?",
+      "answer": -150,
+      "solution": [
+        "Het model geeft 1.260 km/s.",
+        "Trek 1.260 km/s af van 1.110 km/s."
+      ],
+      "topics": [
+        "expanding-universe",
+        "observation"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 150,
+          "message": "Je hebt de grootte gevonden. De meting ligt onder de gekozen lijn."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "16-011",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een typische eigenbeweging is in twee groepen ongeveer 200 km/s. Voor welke groep verstoort ze de verhouding v/d naar verwachting relatief het sterkst?",
+      "answer": "De groep op 5 Mpc, door de kleinere uitdijingsbijdrage.",
+      "solution": [
+        "De bijdrage van de uitdijing neemt toe met afstand. Een even groot lokaal verschil telt relatief zwaarder bij 5 Mpc."
+      ],
+      "topics": [
+        "expanding-universe"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Voor beide groepen even sterk, door de gelijke snelheid.",
+          "message": "Vergelijk 200 km/s met de uitdijingsbijdrage bij elk van de twee afstanden."
+        }
+      ],
+      "choices": [
+        "De groep op 50 Mpc, door de grotere lichtreistijd.",
+        "Voor beide groepen even sterk, door de gelijke snelheid.",
+        "De groep op 5 Mpc, door de kleinere uitdijingsbijdrage."
+      ]
+    },
+    {
+      "id": "16-012",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een afstand tussen twee meebewegende stelsels is nu 45 Mpc. Wat was de afstand in gehele Mpc bij een schaalfactor van 0,60 als de huidige factor 1 is?",
+      "answer": 27,
+      "solution": [
+        "Neem 60 procent van 45 Mpc."
+      ],
+      "topics": [
+        "expanding-universe",
+        "scale"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 75,
+          "message": "45 Mpc hoort bij schaalfactor 1. Voor een kleinere factor hoort een kleinere afstand."
+        }
+      ],
+      "unit": "Mpc"
+    },
+    {
+      "id": "16-013",
+      "type": "order",
+      "difficulty": 1,
+      "question": "Op welk tijdstip ligt de kleinste schaal het vroegst als de schaalfactor voortdurend groeit? Orden de schaalfactoren van vroeg naar laat.",
+      "answer": [
+        "Schaalfactor 0,25",
+        "Schaalfactor 0,55",
+        "Schaalfactor 0,85",
+        "Schaalfactor 1,00"
+      ],
+      "solution": [
+        "Bij voortdurende groei neemt de schaalfactor toe. 0,25 ligt het vroegst en 1,00 het laatst."
+      ],
+      "topics": [
+        "expanding-universe",
+        "scale"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Schaalfactor 1,00",
+            "Schaalfactor 0,85",
+            "Schaalfactor 0,55",
+            "Schaalfactor 0,25"
+          ],
+          "message": "Dit is terugrekenen vanuit het heden. Gevraagd wordt de volgorde van vroeg naar laat."
+        }
+      ]
+    },
+    {
+      "id": "16-014",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Voor een stelsel is de zuiver kosmologische roodverschuiving 1,50. Welke schaalfactor had het heelal bij uitzending als die bij ontvangst 1 is? Rond af op twee decimalen.",
+      "answer": 0.4,
+      "solution": [
+        "$1+z=2{,}50$.",
+        "$a_\\mathrm{uitzending}=1/2{,}50=0{,}40$."
+      ],
+      "topics": [
+        "redshift",
+        "expanding-universe"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 2.5,
+          "message": "Dit is de groeifactor tussen uitzending en ontvangst. Neem het omgekeerde voor de schaal bij uitzending."
+        }
+      ],
+      "unit": "zonder eenheid",
+      "tolerance": 0.005
+    },
+    {
+      "id": "16-015",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welk kenmerk laat in een model met uniforme kosmische uitdijing zien dat er geen voorkeurspositie voor de waarnemer nodig is?",
+      "answer": "De afstanden van ieder paar meebewegende punten groeien met dezelfde fractie.",
+      "solution": [
+        "Een gelijke relatieve groei geeft bij ieder standpunt dezelfde relatie tussen afstand en toename."
+      ],
+      "topics": [
+        "scale",
+        "expanding-universe"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Elk bewegend punt legt in één tijdstap dezelfde afstand af.",
+          "message": "Een gelijke afgelegde afstand zou bij grotere tussenafstanden een kleiner percentage geven."
+        }
+      ],
+      "choices": [
+        "De afstanden van ieder paar meebewegende punten groeien met dezelfde fractie.",
+        "Elk bewegend punt legt in één tijdstap dezelfde afstand af.",
+        "Alle punten liggen op gelijke afstand van de gekozen oorsprong."
+      ]
+    },
+    {
+      "id": "16-016",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Schat de Hubbletijd bij 80 km/s per Mpc met 1 Mpc ≈ 3,086 × 10¹⁹ km en 1 miljard jaar ≈ 3,156 × 10¹⁶ s. Rond af op één decimaal.",
+      "answer": 12.2,
+      "solution": [
+        "$3{,}086\\times10^{19}/80$ geeft ongeveer $3{,}86\\times10^{17}$ s.",
+        "Deel door $3{,}156\\times10^{16}$ s per miljard jaar."
+      ],
+      "topics": [
+        "expanding-universe",
+        "deep-time"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "14 miljard jaar hoort bij ongeveer 70 km/s per Mpc. Grotere helling betekent kortere Hubbletijd."
+        }
+      ],
+      "unit": "miljard jaar",
+      "tolerance": 0.05
+    },
+    {
+      "id": "16-017",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Bij 70 km/s per Mpc bedraagt de Hubbletijd 14,0 miljard jaar. Hoeveel miljard jaar krijg je voor een twee keer zo grote helling? Geef één decimaal.",
+      "answer": 7.0,
+      "solution": [
+        "De Hubbletijd is omgekeerd evenredig met de helling.",
+        "Halveer 14,0 miljard jaar."
+      ],
+      "topics": [
+        "expanding-universe",
+        "deep-time"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 28,
+          "message": "Een grotere helling slaat op een grotere huidige snelheid per Mpc. De reciproke tijd wordt korter."
+        }
+      ],
+      "unit": "miljard jaar",
+      "tolerance": 0.05
+    },
+    {
+      "id": "16-018",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een historische berekening gebruikt een helling van 500 km/s per Mpc. Gebruik 1 Mpc ≈ 3,086 × 10¹⁹ km en 1 miljard jaar ≈ 3,156 × 10¹⁶ s. Bereken de Hubbletijd en rond af op één decimaal in miljard jaar.",
+      "answer": 2.0,
+      "solution": [
+        "De afstand van 1 Mpc gedeeld door 500 km/s is ongeveer $6{,}17\\times10^{16}$ s.",
+        "Dat is na omrekening ongeveer 2,0 miljard jaar."
+      ],
+      "topics": [
+        "expanding-universe",
+        "deep-time"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Controleer de machten van tien. De tijd in seconden is iets minder dan tweemaal het aantal seconden per miljard jaar."
+        }
+      ],
+      "unit": "miljard jaar",
+      "tolerance": 0.05
+    },
+    {
+      "id": "16-019",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Waarom kan 1/H₀ afwijken van de werkelijke ouderdom van een uitdijend heelal?",
+      "answer": "De snelheid van meebewegende paren kan met de tijd veranderen.",
+      "solution": [
+        "De Hubbletijd gebruikt de huidige snelheid. Voor de ouderdom moet je het hele verloop van de schaal kennen."
+      ],
+      "topics": [
+        "expanding-universe",
+        "deep-time"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De schaalfactor van vandaag is per afspraak gelijk aan één.",
+          "message": "De keuze van de huidige schaalfactor verandert de relatieve groei niet."
+        }
+      ],
+      "choices": [
+        "De schaalfactor van vandaag is per afspraak gelijk aan één.",
+        "De snelheid van meebewegende paren kan met de tijd veranderen.",
+        "Grote afstanden worden meestal uitgedrukt in megaparsec."
+      ]
+    },
+    {
+      "id": "16-020",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Wat maakt een vergelijking van een afstandsladder met een bepaling uit Plancks achtergrondstraling informatief?",
+      "answer": "Ze gebruiken andere waarnemingen om de huidige uitdijing te bepalen.",
+      "solution": [
+        "De ladder leidt afstand uit nabije ankers en verder gelegen lichtbronnen af.",
+        "De analyse van de achtergrondstraling gebruikt een kosmologisch model."
+      ],
+      "topics": [
+        "expanding-universe",
+        "observation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Beide leiden hun waarde af uit dezelfde cepheïden.",
+          "message": "Alleen de afstandsladder in deze vergelijking steunt op geijkte lichtbronnen."
+        }
+      ],
+      "choices": [
+        "Beide leiden hun waarde af uit dezelfde cepheïden.",
+        "Beide volgen één stelsel op meerdere tijdstippen.",
+        "Ze gebruiken andere waarnemingen om de huidige uitdijing te bepalen."
+      ]
+    },
+    {
+      "id": "16-021",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Slipher zag in Andromeda verschoven absorptielijnen bij kortere golflengten dan verwacht. Welke conclusie kon hij uit die ene waarneming trekken?",
+      "answer": "De lijnen vertoonden blauwverschuiving.",
+      "solution": [
+        "Vergelijk de golflengten. De afstand en het patroon bij vele stelsels vereisen afzonderlijke gegevens."
+      ],
+      "topics": [
+        "redshift",
+        "observation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De afstanden tussen sterrenstelsels namen af.",
+          "message": "De meting gaat over één stelsel in de Lokale Groep."
+        }
+      ],
+      "choices": [
+        "De lijnen vertoonden blauwverschuiving.",
+        "De afstanden tussen sterrenstelsels namen af.",
+        "Andromeda lag zeker buiten de Melkweg."
+      ]
+    },
+    {
+      "id": "16-022",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een bronbespreking geeft voor een vroege steekproef gemiddeld 670 km/s en 1,16 Mpc. Bereken hun verhouding en rond af op een geheel aantal km/s per Mpc.",
+      "answer": 578,
+      "solution": [
+        "Deel 670 door 1,16. Dat is ongeveer 577,6.",
+        "Rond af tot 578."
+      ],
+      "topics": [
+        "expanding-universe",
+        "observation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 625,
+          "message": "625 is een historisch getal uit een andere weging. Gebruik de afgeronde gegevens van deze vraag."
+        }
+      ],
+      "unit": "km/s per Mpc"
+    },
+    {
+      "id": "16-023",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de publicaties op volgorde van jaar, oudste eerst.",
+      "answer": [
+        "Sliphers verslag van het spectrum van Andromeda",
+        "Lemaîtres model met toenemende schaal",
+        "Hubbles afstand-snelheidsdiagram",
+        "IAU-aanbeveling over de naam van de wet"
+      ],
+      "solution": [
+        "Slipher publiceerde in 1913. Daarna volgden Lemaître in 1927 en Hubble in 1929, en de IAU-aanbeveling in 2018."
+      ],
+      "topics": [
+        "expanding-universe",
+        "observation"
+      ],
+      "mode": "independent",
+      "context": "De vier jaartallen die bij de bronnen horen zijn 2018, 1927, 1913 en 1929."
+    },
+    {
+      "id": "16-024",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een oefenstelsel op 10 Mpc heeft z = 0,00270. Gebruik c = 300.000 km/s en bereken de radiale snelheid met de kleine-z-benadering.",
+      "answer": 810,
+      "solution": [
+        "$300\\,000\\times 0{,}00270=810$ km/s."
+      ],
+      "topics": [
+        "redshift"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 700,
+          "message": "Dat is wat een referentielijn van 70 voorspelt. Bereken hier de snelheid rechtstreeks uit z."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "16-025",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Voor een stelsel op 40 Mpc meet je 2.880 km/s. Wat is het residu gemeten min voorspeld bij 70 km/s per Mpc?",
+      "answer": 80,
+      "solution": [
+        "De verwachte bijdrage is 2.800 km/s.",
+        "De meting ligt daar 80 km/s boven."
+      ],
+      "topics": [
+        "expanding-universe"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": -80,
+          "message": "Het residu is positief omdat de gemeten waarde groter is dan de voorspelde waarde."
+        }
+      ],
+      "unit": "km/s"
+    },
+    {
+      "id": "16-026",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de drie stelsels van kleinste naar grootste verhouding v/d.",
+      "answer": [
+        "C",
+        "D",
+        "B"
+      ],
+      "solution": [
+        "C geeft 66, D geeft 72 en B geeft 81 km/s per Mpc."
+      ],
+      "topics": [
+        "expanding-universe",
+        "observation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "B",
+            "C",
+            "D"
+          ],
+          "message": "Dit is de volgorde in afstand. Deel voor elk stelsel eerst snelheid door afstand."
+        }
+      ],
+      "context": "B: 10 Mpc en 810 km/s. C: 20 Mpc en 1.320 km/s. D: 40 Mpc en 2.880 km/s."
+    },
+    {
+      "id": "16-027",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Twee stelsels meten (20 Mpc, 1.320 km/s) en (40 Mpc, 2.880 km/s). Bereken de som van de snelheden gedeeld door de som van de afstanden.",
+      "answer": 70,
+      "solution": [
+        "De snelheden tellen op tot 4.200 km/s.",
+        "De afstanden tellen op tot 60 Mpc.",
+        "Deel 4.200 door 60."
+      ],
+      "topics": [
+        "expanding-universe"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 69,
+          "message": "69 is het gemiddelde van de losse verhoudingen. Deel in deze vraag de twee sommen."
+        }
+      ],
+      "unit": "km/s per Mpc"
+    },
+    {
+      "id": "16-028",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Twee snelheden tellen op tot 4.200 km/s en hun oorspronkelijke afstanden tot 60 Mpc. Vergroot door herijking beide afstanden met 20 procent. Wat is de nieuwe verhouding tussen de twee totalen, afgerond op een geheel aantal km/s per Mpc?",
+      "answer": 58,
+      "solution": [
+        "De opgetelde afstanden groeien naar 72 Mpc.",
+        "Deel 4.200 door 72 en rond af."
+      ],
+      "topics": [
+        "expanding-universe",
+        "stellar-distance"
+      ],
+      "mode": "challenge",
+      "feedback": [
+        {
+          "answer": 84,
+          "message": "De afstandssom staat in de noemer. Een grotere afstand geeft een kleinere verhouding."
+        }
+      ],
+      "unit": "km/s per Mpc"
+    },
+    {
+      "id": "16-029",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een stelsel heeft een gemeten radiale snelheid van −60 km/s. Een model met positieve helling voorspelt voor de oorspronkelijke afstand +350 km/s. Wat kan een grotere afstandsschatting verklaren als het spectrum gelijk blijft?",
+      "answer": "De modelbijdrage wordt positiever en het snelheidsresidu daalt.",
+      "solution": [
+        "Een grotere afstand geeft bij positieve helling een grotere voorspelling. De meting blijft −60 km/s."
+      ],
+      "topics": [
+        "expanding-universe",
+        "redshift",
+        "stellar-distance"
+      ],
+      "mode": "challenge",
+      "feedback": [
+        {
+          "answer": "De gemeten snelheid krijgt een positief teken.",
+          "message": "De afstandsherijking verandert de gemeten golflengteverhouding niet."
+        }
+      ],
+      "choices": [
+        "De gemeten snelheid krijgt een positief teken.",
+        "De modelbijdrage wordt positiever en het snelheidsresidu daalt.",
+        "De gemeten snelheid en het snelheidsresidu nemen evenveel toe."
+      ]
+    },
+    {
+      "id": "16-030",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Eén stelsel ligt 300 km/s onder de referentielijn. Ontwerp een extra waarneming die een gedeelde groepsbeweging kan onderscheiden van een fout in de afstand van dit ene stelsel.",
+      "answer": "Vergelijk onafhankelijke afstanden en spectra van meerdere leden van dezelfde groep.",
+      "solution": [
+        "Komt een negatief residu terug bij meerdere groepsleden met zelfstandige afstandsschattingen, dan steunt dat een gedeelde beweging.",
+        "Wijkt alleen de afstand van dit stelsel af bij een tweede ijking, dan is een individuele afstandsfout waarschijnlijker."
+      ],
+      "topics": [
+        "expanding-universe",
+        "stellar-distance",
+        "observation"
+      ],
+      "mode": "challenge"
+    },
+    {
+      "id": "16-031",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Je kent de huidige verhouding tussen snelheid en afstand uit een gecontroleerde steekproef. Welke extra informatie heb je nodig om te onderzoeken hoe oud een uitdijend heelal is?",
+      "answer": "Je hebt informatie nodig over hoe de uitdijing in vroegere tijden verliep.",
+      "solution": [
+        "Een actuele helling bepaalt de Hubbletijd. Metingen op verschillende terugkijktijden en een model voor de ontwikkeling van de schaalfactor kunnen samen een ouderdom opleveren."
+      ],
+      "topics": [
+        "expanding-universe",
+        "deep-time",
+        "observation"
+      ],
+      "mode": "independent"
+    }
+  ]
+}
