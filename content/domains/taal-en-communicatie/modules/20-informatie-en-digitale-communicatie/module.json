@@ -3,10 +3,10 @@
   "slug": "informatie-en-digitale-communicatie",
   "title": "Informatie en digitale communicatie",
   "part": 6,
-  "status": "planned",
+  "status": "available",
   "historical_period": "20e eeuw – heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     10,
     19
@@ -16,7 +16,42 @@
     "digital-media",
     "misinformation"
   ],
-  "core_question": "Wat is informatie, en hoe herken je betrouwbare informatie online?",
-  "summary": "Shannons communicatiemodel, internet en sociale media, algoritmische selectie en desinformatie, met methoden voor bronbeoordeling.",
-  "lessons": []
+  "core_question": "Wat vertelt een digitaal bericht je over de gekozen uitkomst, zijn betekenis en de betrouwbaarheid van wat het beweert?",
+  "summary": "Je analyseert hoe signalen worden overgedragen, hoe Shannon informatie in bits meet en hoe de vorm en plaats van digitale berichten de interpretatie sturen. Je volgt claims terug naar hun bronnen en toetst welke conclusie het bewijs draagt.",
+  "learning_goals": [
+    "Je kunt bron, zender, kanaal, ruis, ontvanger en bestemming herkennen in een concrete berichtketen.",
+    "Je kunt de informatie van een uitkomst in bits bepalen bij eenvoudige kansen en uitleggen hoe de entropie van een verdeling ontstaat.",
+    "Je kunt onderzoeken hoe context, hyperlinks, uitsneden en rangschikking de betekenis en zichtbaarheid van berichten beïnvloeden.",
+    "Je kunt een bewering afbakenen, de herkomst en onafhankelijkheid van bronnen beoordelen en je conclusie aan het bewijs aanpassen.",
+    "Je kunt onjuistheid van een bericht onderscheiden van bewijs voor opzettelijke misleiding."
+  ],
+  "glossary": [
+    { "term": "Signaal", "definition": "Een fysiek of digitaal waarneembare weergave van een bericht die door een kanaal kan worden gedragen." },
+    { "term": "Kanaal", "definition": "De weg waarlangs een signaal van de zender naar de ontvanger gaat." },
+    { "term": "Ruis", "definition": "Verstoring die het signaal onderweg kan veranderen." },
+    { "term": "Bit", "definition": "Eenheid van informatie. De uitkomst van een keuze tussen twee gelijk waarschijnlijke mogelijkheden levert één bit op." },
+    { "term": "Entropie", "definition": "Gemiddelde informatie per uitkomst binnen een kansmodel, gewogen met de kansen van de uitkomsten." },
+    { "term": "Hyperlink", "definition": "Aanklikbare verwijzing naar een document, onderdeel of andere bron op het web." },
+    { "term": "Rangschikking", "definition": "Procedure die de volgorde bepaalt van stukken die voor weergave in aanmerking komen." },
+    { "term": "Misinformatie", "definition": "Onware informatie die in het behandelde onderscheid zonder de bedoeling schade toe te brengen wordt gedeeld." },
+    { "term": "Desinformatie", "definition": "In het behandelde onderscheid bewust verspreide onware informatie met een schadelijk doel." }
+  ],
+  "lessons": [
+    { "slug": "introductie", "title": "Wanneer komt een bericht goed aan?", "file": "01-introductie.md", "kind": "intro" },
+    { "slug": "bericht-en-signaal", "title": "Van bericht naar signaal en terug", "file": "02-bericht-en-signaal.md", "kind": "theory" },
+    { "slug": "informatie-in-bits", "title": "Informatie en onzekerheid in bits", "file": "03-informatie-in-bits.md", "kind": "theory" },
+    { "slug": "van-pagina-naar-feed", "title": "Van webpagina naar feed", "file": "04-van-pagina-naar-feed.md", "kind": "theory" },
+    { "slug": "bron-en-bewijs", "title": "Beweringen, bronnen en bewijs", "file": "05-bron-en-bewijs.md", "kind": "theory" },
+    { "slug": "onderzoek-en-geschiedenis", "title": "Hoe onderzoekers digitale communicatie afbakenen", "file": "06-onderzoek-en-geschiedenis.md", "kind": "history" },
+    { "slug": "praktijk", "title": "Practicum: een sluiting in vijf berichten", "file": "07-praktijk.md", "kind": "practice" },
+    { "slug": "samenvatting", "title": "Van overdracht naar onderbouwd oordeel", "file": "08-samenvatting.md", "kind": "summary" }
+  ],
+  "timeline": [
+    "shannon-mathematical-theory-communication-1948",
+    "berners-lee-information-management-proposal-1989"
+  ],
+  "people": [
+    "claude-shannon",
+    "tim-berners-lee"
+  ]
 }

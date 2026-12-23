@@ -1,0 +1,41 @@
+## Wat de schaal verklaart
+
+Elizabeth L. Eisenstein publiceerde in 1979 *The Printing Press as an Agent of Change*. Haar vraag is hoe de overgang naar drukwerk op langere termijn ingreep in de cultuur van Europa. Een schrijver kon al voor Gutenbergs tijd een onderzoek onder anderen bekendmaken. Voor Eisenstein komt er iets bij zodra veel werkplaatsen grote aantallen vergelijkbare bladen leveren. Lezers die ver uit elkaar wonen, kunnen hetzelfde diagram, dezelfde tabel of dezelfde passage voor zich krijgen. Een aantekening bij een probleem kan vervolgens weer in druk verschijnen. Bij voldoende bereik kunnen waarnemingen zich daardoor op grotere schaal ophopen en makkelijker met eerdere publicaties worden vergeleken.
+
+Neem een tabel waarin bij de tweede rij een getal verkeerd staat. Als tien geleerden elk een andere kopie bezitten waarin regels zijn verschoven, moeten ze eerst vaststellen welke rij ze bedoelen. Met exemplaren uit een gelijke drukvorm kan die coördinatie eenvoudiger worden. Bovendien kunnen veel lezers dezelfde oorspronkelijke fout zien en er naar verwijzen. Dat is een concreet mechanisme voor Eisensteins these. De hoge frequentie van dezelfde fout bewijst dat de vorm effectief werd vermenigvuldigd. Of iemand die fout corrigeert of de tabel vertrouwt, hangt ook af van wat lezers kunnen controleren. Een model dat de schaal beschrijft, kan dus tegelijk laten zien waar verder onderzoek nodig is.
+
+{{ exercises: 18-025 }}
+
+## Hoe betrouwbaarheid gemaakt wordt
+
+Adrian Johns onderzocht in *The Nature of the Book* uit 1998 hoe de reputatie van gedrukte tekst tot stand kwam, vooral in vroegmodern Engeland. Hij beschrijft onder meer auteurs, drukkers en boekverkopers die verschillend belang konden hebben bij een tekst, en lezers die moesten bepalen welke uitgave gezag verdiende. Een titelblad met een bekende naam kan een goed signaal zijn, zolang de naam bij de juiste persoon hoort en de drukker de tekst zorgvuldig heeft behandeld. Een ongevraagde nadruk kan precies het signaal overnemen waarmee de eerste uitgave vertrouwen heeft verworven. In een boekenmarkt zijn vindbaarheid en herkenbaarheid daardoor tegelijk bruikbaar en kwetsbaar.
+
+Stel dat een geleerde een eigen tekst bij drukker A laat verschijnen. De zetter bij drukker B werkt later van een exemplaar af waarin iemand met pen een getal heeft veranderd. Van het aangepaste getal komen veel exemplaren in omloop. Voor een lezer die beide edities kent, is de keuze lastig. Het verschil kan een verbeterde waarneming zijn, een fout van een lezer uit de eerste kring of een nieuwe zetfout. Een lijst met correcties, een bericht met toestemming van de auteur of een brief waarin de verandering wordt verklaard kan helpen. Zulke hulpmiddelen komen van mensen en instellingen die de drukvorm inzetten. Ze zijn een onderdeel van de geschiedenis van betrouwbaarheid.
+
+{{ exercises: 18-026 }}
+
+## Van theorie naar bewijs
+
+:::example Eén vondst, twee gevolgtrekkingen
+Een onderzoeker vindt drie exemplaren van een zelfgemaakte zeekaart. Ze dragen hetzelfde jaar en dezelfde titel. In exemplaren A en B staat *12 voet* bij een zandbank, in C *21 voet*. Kijk eerst naar het drukbeeld rond het cijferverschil. Is C uit ander zetsel ontstaan of is één cijfergroep veranderd? Kijk vervolgens naar het gebruik. Schrijft een eigenaar dat hij na controle door meting *21 voet* heeft nagerekend, of heeft hij alleen de verklaring van de uitgever genoteerd?
+
+De twee exemplaren met *12 voet* geven een klein voorbeeld van hoe dezelfde voorstelling op verschillende plaatsen beschikbaar kon zijn. Dat spreekt tot de vraag van Eisenstein. De onzekerheid over de verhouding van C tot A en B, en de middelen waarmee lezers over de gegevens konden oordelen, raken de vraag van Johns. Een grotere steekproef zou laten zien hoe vaak de twee lezingen werden verspreid. Een notariële akte, correctielijst of brief zou helpen om het verschil te duiden. Je kunt beide onderzoeken uitvoeren zonder de vraag naar oplage te verwarren met de vraag welke diepte waarschijnlijk klopte.
+:::
+
+Onderzoek dat oorzaak en gevolg aan elkaar verbindt, gebruikt vaak verschillende afstanden tot het voorwerp. Je kunt één werkplaats lang volgen en kijken hoeveel edities een auteur ervan accepteerde. Je kunt ook patronen tussen steden vergelijken. Als tekstvergelijking in een plaats wijd verbreid raakt bij veel drukken en over andere plaatsen weinig gegevens bewaard zijn, dan blijft de vergelijking beperkt. Inventarissen geven bijvoorbeeld wel bezit aan, maar merken zelden iedere mondelinge of gedeelde lectuur op. Een klein archief kan uitstekend antwoord geven op een precieze vraag over een type lezers. Voor een stelling over heel Europa heb je bredere aanwijzingen nodig.
+
+{{ exercises: 18-027 }}
+
+## Chronologie en oorzaak
+
+Een datering kan zeker genoeg zijn om twee gevallen in volgorde te plaatsen, terwijl het moeilijk blijft om van volgorde naar invloed te springen. Het gedateerde colofon van de *Diamantsoetra*, het metalen drukwerk in Cheongju en de Latijnse Bijbel uit Mainz dragen driemaal ander materiaal aan. De bekendheid van een object in een hedendaagse collectie weerspiegelt daarbij ook wat bewaard is, waar het wordt tentoongesteld en welke geschiedenissen erover zijn geschreven. Vergelijk je technieken, leg dan voor elk object vast welk oppervlak tekens draagt en welk deel men opnieuw kan rangschikken. Onderzoek je invloed, zoek dan bovendien naar tussenliggende contacten, reisteksten, omschrijvingen van gereedschap of mensen die kennis konden overdragen. Chronologie is één stap in zo'n onderzoek.
+
+Voor de krant kan eenzelfde vraag anders uitpakken. Dat handgeschreven nieuws voorafging aan Carolus' gedrukte reeks is van belang omdat zijn onderneming al een publiek en een aanvoer van berichten had. Tijdvolgorde en een concreet verband komen hier samen. De onderneming gebruikte de pers om een bestaand soort werk op grotere schaal af te leveren. Door terugkerende uitgaven kreeg de nieuwe productie tegelijk een ritme en herkenbare vorm. Welke schakel je als oorzaak aanwijst hangt af van wat je wilt verklaren: het ontstaan van vraag naar regelmatig nieuws, de keuze voor druk of het volhouden van een periodieke reeks.
+
+## Bronnen
+
+- De datering, voorstelling en context van de houtsnede bij de Österreichische Nationalbibliothek en Universitätsbibliothek Heidelberg. [Der Buchdrucker](https://onb.digital/result/BAG_11292781) en [Papier & Buchdruck](https://www.ub.uni-heidelberg.de/ausstellungen/buchkunst2014/sektion3/III_01.html).
+- Vindplaatsen en onderscheid tussen Chinese blokdruk, losse tekens van aardewerk en de metalen druktekens van *Jikji*. [The History of Printing in Asia, Library of Congress](https://blogs.loc.gov/international-collections/2021/06/the-history-of-printing-in-asia-according-to-library-of-congress-asian-collections-part-1/), [From Jikji to Gutenberg, Library of Congress](https://blogs.loc.gov/preservation/2023/05/jikji-gutenberg/) en [Jikji, Bibliothèque nationale de France](https://www.bnf.fr/en/jikji-treasure-world-printing).
+- Beschrijvingen van de Latijnse Bijbel uit Mainz en haar afwerking. [Library of Congress](https://wwws.loc.gov/exhibits/bibles/the-gutenberg-bible.html), [The Morgan Library & Museum](https://www.themorgan.org/exhibitions/online/imperial-splendor/gutenberg-bible) en [Keio University Libraries](https://dcollections.lib.keio.ac.jp/en/incunabula/036).
+- Over de vroege gedrukte nieuwsreeks van Carolus en de jaargang van 1609. [Perspektive Bibliothek, Universitätsbibliothek Heidelberg](https://journals.ub.uni-heidelberg.de/index.php/bibliothek/article/download/10348/4205/0) en [The Online Books Page, University of Pennsylvania Libraries](https://onlinebooks.library.upenn.edu/webbin/serial?id=relation1605).
+- De boeken en een vergelijking van hun methoden. [Elizabeth L. Eisenstein, The Printing Press as an Agent of Change](https://assets.cambridge.org/97805212/99558/frontmatter/9780521299558_frontmatter.pdf), [Adrian Johns, The Nature of the Book](https://press.uchicago.edu/ucp/books/book/chicago/N/bo3645773.html) en [Authorship, Book History, and the Effects of Artifacts](https://www.cambridge.org/core/books/early-modern-herbals-and-the-book-trade/authorship-book-history-and-the-effects-of-artifacts/092889DBCC6D79FBB5CD643707F16B5D).

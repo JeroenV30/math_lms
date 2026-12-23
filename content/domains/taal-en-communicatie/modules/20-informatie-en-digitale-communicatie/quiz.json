@@ -1,0 +1,455 @@
+{
+  "title": "Hoofdstuktoets – Informatie en digitale communicatie",
+  "intro": "Beoordeel berichten op overdracht, informatiehoeveelheid, betekenis en betrouwbaarheid.",
+  "questions": [
+    {
+      "id": "20-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke rol vervult het apparaat bij deze omzetting?",
+      "context": "Een omroepapparaat ontvangt het signaal en zet het terug om in een hoorbare mededeling.",
+      "answer": "Ontvanger.",
+      "solution": [
+        "De ontvanger reconstrueert het overgedragen bericht uit het ontvangen signaal."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "choices": [
+        "Informatiebron.",
+        "Ontvanger.",
+        "Bestemming.",
+        "Ruisbron."
+      ],
+      "hints": [
+        "De bestemming krijgt het gereconstrueerde bericht aangeboden."
+      ],
+      "feedback": [
+        {
+          "answer": "Bestemming.",
+          "message": "De bestemming krijgt het gereconstrueerde bericht aangeboden."
+        }
+      ]
+    },
+    {
+      "id": "20-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welk aspect blijft ondanks de intacte overdracht onzeker?",
+      "context": "De bezorger hoort de volledige zin *Zet het naast de deur*. Het terrein heeft aan die kant twee deuren.",
+      "answer": "Welke deur in dit geval wordt bedoeld.",
+      "solution": [
+        "Het verwijzende element *de deur* heeft in deze situatie twee aannemelijke referenten."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "choices": [
+        "Of het woord *deur* verstaanbaar was.",
+        "Wie het signaal technisch heeft verzonden.",
+        "Of het woord *naast* een plaatsbetekenis heeft.",
+        "Welke deur in dit geval wordt bedoeld."
+      ],
+      "hints": [
+        "De volledige zin is gehoord. Het resterende probleem ontstaat bij toepassing op het terrein."
+      ],
+      "feedback": [
+        {
+          "answer": "Of het woord *deur* verstaanbaar was.",
+          "message": "De volledige zin is gehoord. Het resterende probleem ontstaat bij toepassing op het terrein."
+        }
+      ]
+    },
+    {
+      "id": "20-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welk element vereist bij herplaatsing vooral informatie over de oorspronkelijke plaats?",
+      "context": "Een helder radiobericht luidt *De lezing start hier om acht uur*. Het is later op de website van een andere organisatie geplaatst.",
+      "answer": "*Hier*.",
+      "solution": [
+        "Een plaatswoord als *hier* wordt ingevuld vanuit de situatie waarin het werd uitgesproken."
+      ],
+      "topics": [
+        "digital-media"
+      ],
+      "choices": [
+        "*Hier*.",
+        "*Lezing*.",
+        "*Start*.",
+        "*Acht uur*."
+      ],
+      "hints": [
+        "Het tijdstip helpt bij het plannen. Zoek welk woord zonder oorsprongscontext van plaats kan veranderen."
+      ],
+      "feedback": [
+        {
+          "answer": "*Acht uur*.",
+          "message": "Het tijdstip helpt bij het plannen. Zoek welk woord zonder oorsprongscontext van plaats kan veranderen."
+        }
+      ]
+    },
+    {
+      "id": "20-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Hoeveel bits informatie levert het zien van één getrokken melding op?",
+      "context": "Een oefenscherm toont bij een trekking één van vier verschillende meldingen, elk met dezelfde kans.",
+      "answer": 2,
+      "solution": [
+        "Bij twee geschikte halveringen blijft uit vier mogelijkheden één mogelijkheid over."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier is het aantal mogelijke uitkomsten. De hoeveelheid informatie is de logaritme van vier met grondtal twee."
+        }
+      ],
+      "unit": "bit"
+    },
+    {
+      "id": "20-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de stappen in het model in volgorde, vanaf de keuze tot de afgeleverde tekst.",
+      "context": "De tekst *Zuidpoort open* reist als spraak van een centralist naar een bezoeker via een omroepsysteem.",
+      "answer": [
+        "Centralist kiest de mededeling",
+        "Microfoon zet spraak om",
+        "Kanaal draagt het signaal",
+        "Ontvangstapparaat reconstrueert spraak",
+        "Bezoeker hoort de mededeling"
+      ],
+      "solution": [
+        "De gekozen tekst reist als signaal nadat de microfoon de spraak heeft omgezet."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Microfoon zet spraak om",
+            "Centralist kiest de mededeling",
+            "Kanaal draagt het signaal",
+            "Ontvangstapparaat reconstrueert spraak",
+            "Bezoeker hoort de mededeling"
+          ],
+          "message": "De eerste stap is de keuze van het bericht dat daarna in een signaal wordt omgezet."
+        }
+      ]
+    },
+    {
+      "id": "20-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk waargenomen label levert de meeste informatie volgens dit model?",
+      "context": "Een bron kiest elke ochtend één label. *Voorraad* heeft kans 7/8. *Uitverkocht* heeft kans 1/8.",
+      "answer": "*Uitverkocht*, want dit label is zeldzamer.",
+      "solution": [
+        "Bij een waargenomen uitkomst neemt de informatie toe als haar kans kleiner is."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "choices": [
+        "*Voorraad*, omdat die melding in de meeste gevallen te zien is.",
+        "Beide evenveel, omdat het bekende woorden zijn.",
+        "*Uitverkocht*, want dit label is zeldzamer.",
+        "*Voorraad*, omdat er vaker bewijs voor is."
+      ],
+      "hints": [
+        "Het gemiddelde over alle ochtenden en de informatie van één label zijn verschillende grootheden."
+      ],
+      "feedback": [
+        {
+          "answer": "*Voorraad*, omdat die melding in de meeste gevallen te zien is.",
+          "message": "Het gemiddelde over alle ochtenden en de informatie van één label zijn verschillende grootheden."
+        }
+      ]
+    },
+    {
+      "id": "20-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat verklaart het verschil met de huidige webpagina het best?",
+      "context": "Een linkpreview toont *Expositie gesloten*. De organisatie heeft de doelpagina inmiddels gewijzigd in *Expositie heropend*. De verzender heeft de titel in het linkvoorbeeld niet zelf ingevuld.",
+      "answer": "De linkpreview kan informatie van een oudere versie tonen.",
+      "solution": [
+        "Een bewaard voorbeeld kan bij een gewijzigde doelpagina eerdere gegevens blijven tonen."
+      ],
+      "topics": [
+        "digital-media"
+      ],
+      "choices": [
+        "De linkpreview kan informatie van een oudere versie tonen.",
+        "Een hyperlink voert noodzakelijk naar de tekst van het voorbeeld.",
+        "De huidige kop zag de verzender als enige voordat die de link plaatste.",
+        "Het web neemt de actuele woorden van elk document over in ieder chatbericht."
+      ],
+      "hints": [
+        "De link leidt naar een bestemming. De overgenomen woorden naast de link zijn een aparte tekst."
+      ],
+      "feedback": [
+        {
+          "answer": "Een hyperlink voert noodzakelijk naar de tekst van het voorbeeld.",
+          "message": "De link leidt naar een bestemming. De overgenomen woorden naast de link zijn een aparte tekst."
+        }
+      ]
+    },
+    {
+      "id": "20-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat heeft de blog met de zekerheid van de bewering gedaan?",
+      "context": "De organisatie zegt *mogelijk vervalt de middagvoorstelling*. Een blog vermeldt *middagvoorstelling vervalt*.",
+      "answer": "De blog meldt het vervallen als vaststaand.",
+      "solution": [
+        "Het signaalwoord *mogelijk* markeert onzekerheid over het vervallen. Die beperking verdwijnt in de blogtekst."
+      ],
+      "topics": [
+        "misinformation"
+      ],
+      "choices": [
+        "De blog brengt de claim terug tot een mogelijkheid.",
+        "De blog maakt de formulering dwingender door een bevel toe te voegen.",
+        "De blog beschrijft een uitgebreidere reeks voorstellingen.",
+        "De blog meldt het vervallen als vaststaand."
+      ],
+      "hints": [
+        "De voorstelling blijft dezelfde. Vergelijk de zekerheid waarmee het vervallen wordt gepresenteerd."
+      ],
+      "feedback": [
+        {
+          "answer": "De blog beschrijft een uitgebreidere reeks voorstellingen.",
+          "message": "De voorstelling blijft dezelfde. Vergelijk de zekerheid waarmee het vervallen wordt gepresenteerd."
+        }
+      ]
+    },
+    {
+      "id": "20-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke combinatie is volgens de informatietheorie juist?",
+      "context": "Scherm X toont bij iedere beurt twee even waarschijnlijke labels. Scherm Y heeft twee labels met kansen 3/4 en 1/4. Bij Y verschijnt het zeldzame label.",
+      "answer": "Y heeft een lagere entropie en geeft bij deze waarneming meer informatie.",
+      "solution": [
+        "Y is gemiddeld voorspelbaarder, maar de zeldzame uitkomst geeft 2 bits tegen 1 bit per uitkomst van X."
+      ],
+      "topics": [
+        "information-theory"
+      ],
+      "choices": [
+        "Y heeft een hogere entropie en geeft bij deze waarneming minder informatie.",
+        "Y heeft een lagere entropie en geeft bij deze waarneming meer informatie.",
+        "Y heeft dezelfde entropie en geeft bij deze waarneming meer informatie.",
+        "Y heeft een lagere entropie en geeft bij deze waarneming minder informatie."
+      ],
+      "hints": [
+        "Het aantal opties is gelijk. De verschillende kansverdelingen maken de entropie verschillend."
+      ],
+      "feedback": [
+        {
+          "answer": "Y heeft dezelfde entropie en geeft bij deze waarneming meer informatie.",
+          "message": "Het aantal opties is gelijk. De verschillende kansverdelingen maken de entropie verschillend."
+        }
+      ]
+    },
+    {
+      "id": "20-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat volgt voor de volgende uitkomst in dit model?",
+      "context": "Een scherm toont om het uur afwisselend *Les 1* en *Les 2*. Een onderzoeker weet dat om 09.00 uur *Les 1* verscheen en dat het systeem steeds stipt wisselt.",
+      "answer": "Het label om 10.00 uur staat vast.",
+      "solution": [
+        "Gegeven de voorafgaande uitkomst en de regel staat *Les 2* vast."
+      ],
+      "topics": [
+        "information-theory",
+        "digital-media"
+      ],
+      "choices": [
+        "De volgende uitkomst bevat 2 bits omdat twee uren bekend zijn.",
+        "Het scherm toont hetzelfde label totdat iemand iets wijzigt.",
+        "Het label om 10.00 uur staat vast.",
+        "Een gelijke verhouding maakt de volgende uitkomst onzeker."
+      ],
+      "hints": [
+        "Over veel uren zijn de labels even talrijk. De vraag geeft extra voorkennis over de specifieke volgende beurt."
+      ],
+      "feedback": [
+        {
+          "answer": "Een gelijke verhouding maakt de volgende uitkomst onzeker.",
+          "message": "Over veel uren zijn de labels even talrijk. De vraag geeft extra voorkennis over de specifieke volgende beurt."
+        }
+      ]
+    },
+    {
+      "id": "20-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke handeling is hier een voorbeeld van aanbeveling buiten de gevolgde accounts?",
+      "context": "Een platform toont eerst drie berichten van gevolgde accounts. Het sorteert die op verwachte reacties en suggereert daarna een bericht van een ongevolgd account.",
+      "answer": "Het ongevolgde bericht voorstellen.",
+      "solution": [
+        "De voorgestelde publicatie komt uit een andere verzameling dan de drie gevolgde accounts."
+      ],
+      "topics": [
+        "digital-media"
+      ],
+      "choices": [
+        "Het ongevolgde bericht voorstellen.",
+        "De drie gevolgde berichten onderling sorteren.",
+        "Een reactie onder een gevolgd bericht tellen.",
+        "Een account door de gebruiker laten volgen."
+      ],
+      "hints": [
+        "De onderlinge volgorde betreft rangschikking. Kijk naar welke extra publicatie in de lijst komt."
+      ],
+      "feedback": [
+        {
+          "answer": "De drie gevolgde berichten onderling sorteren.",
+          "message": "De onderlinge volgorde betreft rangschikking. Kijk naar welke extra publicatie in de lijst komt."
+        }
+      ]
+    },
+    {
+      "id": "20-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoeveel zelfstandige herkomsten beschrijft het dossier voor deze gebeurtenis?",
+      "context": "Twee nieuwssites verwijzen naar hetzelfde politiebericht. Een ooggetuige meldt de gebeurtenis ook uit eigen waarneming.",
+      "answer": "Twee, het politiebericht en de ooggetuige.",
+      "solution": [
+        "De nieuwssites delen een herkomst. De eigen waarneming voegt een aparte herkomst toe."
+      ],
+      "topics": [
+        "misinformation"
+      ],
+      "choices": [
+        "Eén, omdat de twee sites hetzelfde bericht aanhalen.",
+        "Twee, namelijk de twee nieuwssites.",
+        "Drie, namelijk de twee nieuwssites en de verklaring van de ooggetuige.",
+        "Twee, het politiebericht en de ooggetuige."
+      ],
+      "hints": [
+        "Aparte publicaties kunnen afhankelijk zijn van dezelfde oorspronkelijke informatie."
+      ],
+      "feedback": [
+        {
+          "answer": "Drie, namelijk de twee nieuwssites en de verklaring van de ooggetuige.",
+          "message": "Aparte publicaties kunnen afhankelijk zijn van dezelfde oorspronkelijke informatie."
+        }
+      ]
+    },
+    {
+      "id": "20-T13",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Orden de beoordelingsstappen van de te toetsen tekst naar onderbouwd oordeel.",
+      "context": "De te toetsen kop luidt: *Geen avondmarkt meer in de stad*. Een voetnoot verwijst naar één verplaatsingsbesluit. Dat besluit is beschikbaar en de analyse moet aantonen wie door het besluit wordt getroffen.",
+      "answer": [
+        "Schrijf de volledige kop over",
+        "Haal het genoemde besluit op",
+        "Vergelijk plaats en periode",
+        "Formuleer wat het besluit dekt"
+      ],
+      "solution": [
+        "De vergelijking vraagt eerst een vaste referentie voor de claim en inzage in het besluit."
+      ],
+      "topics": [
+        "misinformation"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Haal het genoemde besluit op",
+            "Schrijf de volledige kop over",
+            "Vergelijk plaats en periode",
+            "Formuleer wat het besluit dekt"
+          ],
+          "message": "De kop bepaalt welke stadsbrede bewering je bij lezing van het besluit moet onderzoeken."
+        }
+      ]
+    },
+    {
+      "id": "20-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Welke conclusie heeft de juiste reikwijdte?",
+      "context": "Een account deelt een oude foto van een overstroomde tunnel met *Vandaag opnieuw overstroomd*. Het archief laat zien dat de foto vorig jaar is gemaakt. Het dossier bevat geen actuele waarneming van de tunnel.",
+      "answer": "De foto biedt geen actuele staving voor de bewering.",
+      "solution": [
+        "De herkomst van de foto weerlegt haar gebruik als actuele waarneming. De huidige tunneltoestand en bedoeling blijven open."
+      ],
+      "topics": [
+        "misinformation"
+      ],
+      "choices": [
+        "De tunnel kan vandaag niet zijn overstroomd.",
+        "De foto biedt geen actuele staving voor de bewering.",
+        "De maker van de afbeelding heeft haar expres oud gemaakt.",
+        "Het account heeft het onderschrift aantoonbaar met schadelijke opzet gekozen."
+      ],
+      "hints": [
+        "Een oude foto ondersteunt de nieuwe bewering niet. De actuele toestand moet afzonderlijk onderzocht worden."
+      ],
+      "feedback": [
+        {
+          "answer": "De tunnel kan vandaag niet zijn overstroomd.",
+          "message": "Een oude foto ondersteunt de nieuwe bewering niet. De actuele toestand moet afzonderlijk onderzocht worden."
+        }
+      ]
+    },
+    {
+      "id": "20-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Welke analyse onderscheidt de overdracht, de betekenis en het bewijs het best?",
+      "context": "Een melding *Woensdag buiten gebruik* is letter voor letter aangekomen. Later zet een populair account dezelfde tekst onder een foto van een andere brug. Een directe bron noemt in de oorspronkelijke kop alleen brug A. Het aantal reacties op het hergebruik is hoog.",
+      "answer": "De woorden kwamen intact aan. De andere foto stuurt de verwijzing. De bron staaft alleen een mededeling over brug A.",
+      "solution": [
+        "Correcte reconstructie en andere plaatsreferentie kunnen samengaan. Het oorspronkelijke bewijs blijft aan brug A gebonden."
+      ],
+      "topics": [
+        "information-theory",
+        "digital-media",
+        "misinformation"
+      ],
+      "choices": [
+        "Het signaal raakte bij aankomst verstoord. De vele reacties tonen van welke brug het bewijs spreekt.",
+        "De transportfout veranderde de betekenis. De foto bewijst dat de afgebeelde brug dichtging.",
+        "De woorden kwamen intact aan. De andere foto stuurt de verwijzing. De bron staaft alleen een mededeling over brug A.",
+        "De intacte woorden verzekeren dat de afgebeelde brug dicht is. Hoge betrokkenheid bevestigt die sluiting."
+      ],
+      "hints": [
+        "Behoud van letters en aantal reacties zijn geen toets voor de plaats waarop een claim terecht wordt toegepast."
+      ],
+      "feedback": [
+        {
+          "answer": "De intacte woorden verzekeren dat de afgebeelde brug dicht is. Hoge betrokkenheid bevestigt die sluiting.",
+          "message": "Behoud van letters en aantal reacties zijn geen toets voor de plaats waarop een claim terecht wordt toegepast."
+        }
+      ]
+    }
+  ]
+}

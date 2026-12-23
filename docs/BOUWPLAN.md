@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 50 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 47 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 50 |
-| | **Totaal** | **50** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 47 |
+| | **Totaal** | **47** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 18–20, het deel *Informatie en media*.
+De volgende batch is Filosofie 04–05, het deel *Logica en argumentatie*.
+
+## Afgerond · Taal & communicatie is compleet
+
+Taal & communicatie 18–20 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen, 3 diagrammen en een interactieve grafiek van de entropie van twee mogelijke berichten.
+
+- 18 · [Van handschrift tot drukpers](../content/domains/taal-en-communicatie/modules/18-van-handschrift-tot-drukpers/module.json). Je leest een houtsnede van een drukkerij als historische bron en onderzoekt hoe kopij, drukvorm en proefdruk samenhangen.
+- 19 · [Massamedia en publieke opinie](../content/domains/taal-en-communicatie/modules/19-massamedia-en-publieke-opinie/module.json). Je vergelijkt rechtstreekse en indirecte verspreiding van nieuws en onderscheidt media-aandacht voor een onderwerp van een verandering van mening.
+- 20 · [Informatie en digitale communicatie](../content/domains/taal-en-communicatie/modules/20-informatie-en-digitale-communicatie/module.json). Je onderzoekt de onzekerheid van een bericht met Shannons model en controleert de herkomst en onderbouwing van online beweringen.
 
 ## Afgerond · Talen van de wereld
 

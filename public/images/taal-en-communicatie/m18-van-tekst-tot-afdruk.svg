@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 612" role="img" aria-labelledby="title description">
+  <title id="title">Van kopij tot afdruk</title>
+  <desc id="description">Een zetter bouwt een drukvorm uit losse tekens. Na een proef kan de zetter de drukvorm aanpassen. Met de gebruikte vorm maakt de drukker meerdere afdrukken.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L7 4L1 7Z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="correction" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L7 4L1 7Z" fill="#9c6b30"/>
+    </marker>
+  </defs>
+  <rect x="2" y="2" width="636" height="608" rx="20" fill="#fffdf8" stroke="#1f2933" stroke-width="2"/>
+  <g stroke-width="2" font-family="system-ui, sans-serif">
+    <rect x="43" y="30" width="350" height="89" rx="12" fill="#f8f2e7" stroke="#9c6b30"/>
+    <rect x="43" y="174" width="350" height="89" rx="12" fill="#edf1ff" stroke="#3b5bdb"/>
+    <rect x="43" y="318" width="350" height="89" rx="12" fill="#edf1ff" stroke="#3b5bdb"/>
+    <rect x="43" y="462" width="350" height="105" rx="12" fill="#edf1ff" stroke="#3b5bdb"/>
+    <g fill="#1f2933" font-size="25" font-weight="700">
+      <text x="66" y="64">Kopij</text>
+      <text x="66" y="208">Drukvorm</text>
+      <text x="66" y="352">Drukproef</text>
+      <text x="66" y="496">Oplage</text>
+    </g>
+    <g fill="#1f2933" font-size="20">
+      <text x="66" y="96">Tekst als leesmodel</text>
+      <text x="66" y="240">Gerangschikte losse tekens</text>
+      <text x="66" y="384">Afdruk om na te lezen</text>
+      <text x="66" y="525">Meerdere afdrukken</text>
+      <text x="66" y="553">van de gebruikte vorm</text>
+    </g>
+    <g fill="none" stroke="#3b5bdb" stroke-width="2.5" marker-end="url(#arrow)">
+      <path d="M218 123V161"/>
+      <path d="M218 267V305"/>
+      <path d="M218 411V449"/>
+    </g>
+    <path d="M398 362H595V218H406" fill="none" stroke="#9c6b30" stroke-width="2.5" marker-end="url(#correction)"/>
+    <text x="415" y="273" font-size="20" fill="#1f2933">
+      <tspan x="415">Zo nodig de</tspan>
+      <tspan x="415" dy="27">vorm aanpassen</tspan>
+    </text>
+  </g>
+</svg>
