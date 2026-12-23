@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 42 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 39 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 42 |
-| | **Totaal** | **42** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 39 |
+| | **Totaal** | **39** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 09–11, het deel *Ethiek*.
+De volgende batch is Filosofie 12–13, het deel *Metafysica*.
+
+## Afgerond · Ethiek
+
+Filosofie 09–11 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, 3 diagrammen en een interactieve vergelijking van welzijnsverdelingen.
+
+- 09 · [Deugdethiek: een goed leven](../content/domains/filosofie/modules/09-deugdethiek/module.json). Je vergelijkt het praktische oordeel bij Aristoteles met de rol van rituelen en relaties bij Confucius.
+- 10 · [Plichtethiek en utilisme](../content/domains/filosofie/modules/10-plichtethiek-en-utilisme/module.json). Je onderzoekt wat intenties, beginselen en gevolgen bijdragen aan een moreel oordeel en vergelijkt twee verdelingen van welzijn.
+- 11 · [Meta-ethiek en toegepaste ethiek](../content/domains/filosofie/modules/11-metaethiek-en-toegepaste-ethiek/module.json). Je vraagt welke stap een feitelijke beschrijving met een morele conclusie verbindt en past dit toe op zorg en dierenwelzijn.
 
 ## Afgerond · Kennistheorie
 

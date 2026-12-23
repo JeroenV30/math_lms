@@ -44,6 +44,7 @@ import { revision } from './visualisations/revision';
 import { binaryEntropy } from './visualisations/binary-entropy';
 import { inferenceTable } from './visualisations/inference-table';
 import { ruleTest } from './visualisations/rule-test';
+import { distribution } from './visualisations/distribution';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -108,6 +109,7 @@ Alpine.data('revision', revision);
 Alpine.data('binaryEntropy', binaryEntropy);
 Alpine.data('inferenceTable', inferenceTable);
 Alpine.data('ruleTest', ruleTest);
+Alpine.data('distribution', distribution);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
