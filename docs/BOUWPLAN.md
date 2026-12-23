@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 13 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 11 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 13 |
-| | **Totaal** | **13** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 11 |
+| | **Totaal** | **11** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Kunst & cultuur 08–09, de eerste helft van *Muziek*.
+De volgende batch is Kunst & cultuur 10–11, de tweede helft van *Muziek*.
+
+## Afgerond · Muziek horen en analyseren, van gregoriaans tot barok
+
+Kunst & cultuur 08–09 tellen samen 16 lessen, 65 oefeningen, 30 toetsvragen, 2 diagrammen en twee interactieve luisterproeven. Je kunt ook een historische druk van Monteverdi’s openingsmuziek vergroten.
+
+- 08 · [Muziek horen en analyseren](../content/domains/kunst-en-cultuur/modules/08-muziek-horen-en-analyseren/module.json). Je volgt de veranderende klankkleur in Ravels *Boléro* en beluistert hoe accenten twaalf gelijke pulsen in groepen verdelen.
+- 09 · [Muziek van middeleeuwen tot barok](../content/domains/kunst-en-cultuur/modules/09-muziek-van-middeleeuwen-tot-barok/module.json). Je leest vijf partijen in Monteverdi’s *L’Orfeo*, vergelijkt de inzetten bij Bach en Händel en luistert naar een tweede stem die twee tellen later begint.
 
 ## Afgerond · Van de barok tot hedendaagse kunst
 
