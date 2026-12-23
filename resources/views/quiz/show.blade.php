@@ -49,7 +49,7 @@
                         @elseif ($question->isChoice())
                             <fieldset class="mt-4 space-y-2">
                                 <legend class="sr-only">Antwoord op vraag {{ $loop->iteration }}</legend>
-                                @foreach ($question->choices as $choice)
+                                @foreach ($question->shuffledChoices() as $choice)
                                     <label class="choice">
                                         <input type="radio" name="answers[{{ $question->id }}]" value="{{ $choice }}" class="choice-input"
                                                @checked(old('answers.'.$question->id) === $choice)>

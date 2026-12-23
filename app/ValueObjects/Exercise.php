@@ -2,6 +2,9 @@
 
 namespace App\ValueObjects;
 
+use Random\Engine\Mt19937;
+use Random\Randomizer;
+
 final readonly class Exercise
 {
     public function __construct(
@@ -128,16 +131,33 @@ final readonly class Exercise
             return [];
         }
 
-        $items = $this->answer;
-        mt_srand(crc32($this->id));
-        shuffle($items);
-        mt_srand();
+        $items = $this->shuffleById($this->answer);
 
         if ($items === $this->answer && count($items) > 1) {
             $items = [...array_slice($items, 1), $items[0]];
         }
 
         return $items;
+    }
+
+    /**
+     * Meerkeuze: de alternatieven in de volgorde waarin ze getoond worden. In de JSON staat het
+     * goede antwoord vaak vooraan; de getoonde volgorde is per vraag vast, maar verraadt dat niet.
+     *
+     * @return list<string>
+     */
+    public function shuffledChoices(): array
+    {
+        return $this->shuffleById($this->choices);
+    }
+
+    /**
+     * @param  list<string>  $items
+     * @return list<string>
+     */
+    private function shuffleById(array $items): array
+    {
+        return (new Randomizer(new Mt19937(crc32($this->id.'|'.$this->question))))->shuffleArray($items);
     }
 
     /**

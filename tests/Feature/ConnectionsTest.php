@@ -80,4 +80,17 @@ class ConnectionsTest extends TestCase
             ->assertOk()
             ->assertSee('href="'.route('history.index', ['domain' => 'taal-en-communicatie']).'#shang-orakelbotten"', false);
     }
+
+    public function test_large_pages_are_compressed_only_when_the_browser_accepts_it(): void
+    {
+        $plain = $this->get('/tijdlijn', ['Accept-Encoding' => ''])->assertOk()->assertHeaderMissing('Content-Encoding');
+        $this->assertStringContainsString('</html>', $plain->getContent());
+
+        $packed = $this->get('/tijdlijn', ['Accept-Encoding' => 'gzip'])->assertOk()->assertHeader('Content-Encoding', 'gzip');
+        $html = gzdecode($packed->getContent());
+
+        $this->assertStringContainsString('</html>', $html);
+        $this->assertLessThan(strlen($html) / 3, strlen($packed->getContent()));
+        $packed->assertHeader('Content-Length', (string) strlen($packed->getContent()));
+    }
 }

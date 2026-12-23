@@ -162,4 +162,23 @@ class AnswerCheckerTest extends TestCase
         $this->assertEqualsCanonicalizing(['a', 'b', 'c', 'd'], $shown);
         $this->assertSame($shown, $exercise->shuffledItems());
     }
+
+    public function test_choices_are_shown_in_a_stable_order_that_does_not_reveal_the_answer(): void
+    {
+        $choices = ['goed', 'fout 1', 'fout 2', 'fout 3'];
+        $positions = [];
+
+        foreach (range(1, 60) as $number) {
+            $exercise = \App\ValueObjects\Exercise::fromArray(1, [
+                'id' => '01-'.$number, 'type' => 'choice', 'question' => 'Welke?', 'answer' => 'goed', 'choices' => $choices,
+            ]);
+
+            $shown = $exercise->shuffledChoices();
+            $this->assertEqualsCanonicalizing($choices, $shown);
+            $this->assertSame($shown, $exercise->shuffledChoices());
+            $positions[] = array_search('goed', $shown, true);
+        }
+
+        $this->assertEqualsCanonicalizing([0, 1, 2, 3], array_values(array_unique($positions)));
+    }
 }

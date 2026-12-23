@@ -54,7 +54,7 @@
             @elseif ($exercise->isChoice())
                 <fieldset class="w-full space-y-2">
                     <legend class="sr-only">Kies een antwoord</legend>
-                    @foreach ($exercise->choices as $i => $choice)
+                    @foreach ($exercise->shuffledChoices() as $i => $choice)
                         <label class="choice" :class="{ 'choice-selected': answer === @js($choice), 'choice-correct': isCorrect && answer === @js($choice), 'choice-wrong': status === 'incorrect' && answer === @js($choice) }">
                             <input type="radio" name="{{ $uid }}-choice" value="{{ $choice }}" class="choice-input"
                                    x-model="answer" @focus="start()" @change="edited()" :disabled="isCorrect">
