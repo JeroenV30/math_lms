@@ -16,6 +16,8 @@ class LanguageCheckerTest extends TestCase
             'spatie voor komma' => ['Tel de schapen , daarna de stenen.', 'spatie voor leesteken'],
             'spatie voor punt' => ['Dat is het antwoord .', 'spatie voor leesteken'],
             'geen spatie na zin' => ['Dat klopt.Daarna tel je verder.', 'geen spatie na zin'],
+            'accent verloren' => ['Welke sc?nes zijn afgebeeld?', 'mogelijk beschadigde letter'],
+            'vervangingsteken' => ["Een fa\u{FFFD}ade.", 'mogelijk beschadigde letter'],
             'dubbele spatie' => ['Tel de  schapen.', 'dubbele spatie'],
             'oneven aanhalingstekens' => ['Hij zei "acht en liep weg.', 'oneven aantal aanhalingstekens'],
             'kapotte escape' => ["Dus \$3 / 7 \x07pprox 0{,}43\$.", 'onzichtbaar stuurteken'],
@@ -43,6 +45,7 @@ class LanguageCheckerTest extends TestCase
             'link' => ['Bron: [MacTutor](https://mathshistory.st-andrews.ac.uk/ "Titel met (haakjes)"), zie ook https://x.org/a ; klaar.'],
             'aanhalingstekens over regels' => ["Hij zei \"acht\nschapen\" en liep weg."],
             'tabel' => ['| a   | b |'],
+            'vraagtekens' => ['Welke scènes? Zie [het museum](https://example.org/werk?id=23) of https://example.org/a?lang=nl.'],
             'afkorting' => ['Dat is o.a. bekend uit de 17e eeuw, bijv. bij Stevin.'],
         ];
     }

@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 17 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 15 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 17 |
-| | **Totaal** | **17** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 15 |
+| | **Totaal** | **15** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Kunst & cultuur 04–05, de eerste helft van *Kunstgeschiedenis*.
+De volgende batch is Kunst & cultuur 06–07, de tweede helft van *Kunstgeschiedenis*.
+
+## Afgerond · Kunst van de oudheid tot de Renaissance
+
+Kunst & cultuur 04–05 tellen samen 16 lessen, 68 oefeningen, 30 toetsvragen, 3 diagrammen en drie collectiebeelden van The Met. Je kunt beide altaarstukken in het practicum vergroten.
+
+- 04 · [Kunst van de oudheid](../content/domains/kunst-en-cultuur/modules/04-kunst-van-de-oudheid/module.json). Je onderzoekt hoe een krater bij een graf en een marmeren fries aan een tempel elk een stoet in beeld brengen.
+- 05 · [Middeleeuwse kunst en de Renaissance](../content/domains/kunst-en-cultuur/modules/05-middeleeuwen-en-renaissance/module.json). Je vergelijkt het Colonna-altaarstuk van Rafaël met het Mérode-altaarstuk uit de werkplaats van Robert Campin en tekent hoe de panelen je blik sturen.
 
 ## Afgerond · Data en kunstmatige intelligentie
 

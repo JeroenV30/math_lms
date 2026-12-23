@@ -106,6 +106,7 @@ class LanguageChecker
             // Niet voor ":" (deelteken, "a : b") en niet direct na een weggefilterde formule, link of code (M, U, C).
             'spatie voor leesteken' => '/(?<![MUC])(?<=[\p{L}\d)\]*]) +[,;?!](?=\s|$)|(?<![MUC])(?<=[\p{L})*]) +\.(?=\s|$)/u',
             'geen spatie na zin' => '/\p{Ll}{3}[.!?]\p{Lu}\p{Ll}{2}/u',
+            'mogelijk beschadigde letter' => '/\x{FFFD}|\p{L}\?\p{Ll}/u',
             'dubbele spatie' => '/(?<=\S) {2,}(?=\S)/u',
         ];
     }
