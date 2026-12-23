@@ -56,6 +56,7 @@
         'search-steps' => [],
         'pulse-groups' => [],
         'voice-entries' => [],
+        'swing-timing' => [],
         'full-adder' => [],
         'threshold-table' => ['scores' => '92;83;76;64;55;42;35;12', 'labels' => '1;1;0;1;0;1;0;0'],
         'supply-gap' => ['demand' => 6, 'wind' => 4, 'hours' => 2, 'store' => '0;2.5;0', 'limits' => '0;2;3'],

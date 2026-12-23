@@ -1,3 +1,15 @@
+export function scheduleClick(context, at, peak) {
+    const sound = context.createOscillator();
+    const level = context.createGain();
+    sound.frequency.value = 440;
+    level.gain.setValueAtTime(0, at);
+    level.gain.linearRampToValueAtTime(peak, at + 0.005);
+    level.gain.exponentialRampToValueAtTime(0.0001, at + 0.14);
+    sound.connect(level).connect(context.destination);
+    sound.start(at);
+    sound.stop(at + 0.15);
+}
+
 export function audioPlayer(schedule) {
     // Audioknooppunten buiten de reactieve Alpine-proxy houden.
     let active = null;
