@@ -1,0 +1,951 @@
+{
+  "exercises": [
+    {
+      "id": "20-001",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Een markering op een strak touw veert omhoog en omlaag terwijl een golfje naar rechts reist. Welke beweging volg je om de golfsnelheid te meten?",
+      "answer": "De horizontale verplaatsing van de golftop.",
+      "solution": [
+        "Een herkenbaar punt van het golfpatroon volgt de voortplanting. De markering volgt de beweging van het materiaal."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "choices": [
+        "De verticale verplaatsing van de markering.",
+        "De horizontale verplaatsing van de golftop.",
+        "De horizontale verplaatsing van de markering op het touw.",
+        "De maximale verticale uitwijking van de top."
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "De verticale verplaatsing van de markering.",
+          "message": "Die beweging levert de snelheid van één stukje touw op."
+        },
+        {
+          "answer": "De horizontale verplaatsing van de markering op het touw.",
+          "message": "In het transversale model blijft de horizontale plaats van de markering gelijk."
+        },
+        {
+          "answer": "De maximale verticale uitwijking van de top.",
+          "message": "Die lengte beschrijft de amplitude. Voor snelheid heb je ook een tijd nodig."
+        }
+      ]
+    },
+    {
+      "id": "20-002",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "De afstand tussen opeenvolgende hoopjes bij uitwijkingsknopen in een stofbuis is $11{,}0\\ \\text{cm}$. Geef de golflengte in cm.",
+      "answer": 22,
+      "solution": [
+        "De knopen liggen een halve golflengte uit elkaar. Je krijgt $\\lambda=2\\cdot11{,}0\\ \\text{cm}=22{,}0\\ \\text{cm}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "cm",
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "De opgegeven afstand is een half ruimtelijk interval. Verdubbel haar voor een volledige golflengte."
+        }
+      ]
+    },
+    {
+      "id": "20-003",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Het midden van een puls schuift in $250\\ \\text{ms}$ over $1{,}50\\ \\text{m}$. Hoe groot is de gemiddelde golfsnelheid in m/s?",
+      "answer": 6,
+      "solution": [
+        "$250\\ \\text{ms}=0{,}250\\ \\text{s}$.",
+        "$v=1{,}50\\ \\text{m}/(0{,}250\\ \\text{s})=6{,}00\\ \\text{m/s}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "m/s",
+      "hints": [
+        "Weet je hoeveel milliseconden in één seconde passen?"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 6000,
+          "message": "In één seconde zitten vier intervallen van 250 ms. Vermenigvuldig de afgelegde afstand in meter met dat aantal."
+        }
+      ]
+    },
+    {
+      "id": "20-004",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een microfoon tekent bij een zuivere toon een sinus met de tijd op de horizontale as. Welke conclusie over de beweging van luchtdeeltjes past bij deze grafiek?",
+      "answer": "Het signaal meet een druktrilling en past bij een longitudinale golf.",
+      "solution": [
+        "Een sinus toont hier de lokale drukafwijking door de tijd. Gewoon geluid in lucht is longitudinaal."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "choices": [
+        "De luchtdeeltjes bewegen doordat het signaal omhoog loopt allemaal omhoog.",
+        "Een hoge drukpiek betekent dat de lucht zich op dat moment overal verdicht.",
+        "De luchtdeeltjes bewegen schuin door de lucht in de richting van de raaklijn.",
+        "Het signaal meet een druktrilling en past bij een longitudinale golf."
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "De luchtdeeltjes bewegen doordat het signaal omhoog loopt allemaal omhoog.",
+          "message": "Omhoog op de grafiek betekent dat de druk toeneemt."
+        },
+        {
+          "answer": "Een hoge drukpiek betekent dat de lucht zich op dat moment overal verdicht.",
+          "message": "Een microfoon volgt de druk op haar eigen plaats."
+        },
+        {
+          "answer": "De luchtdeeltjes bewegen schuin door de lucht in de richting van de raaklijn.",
+          "message": "De raaklijn beschrijft de verandering van de gemeten druk per tijd."
+        }
+      ]
+    },
+    {
+      "id": "20-005",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "De toppen in een tijdsignaal vallen op $3{,}0$, $7{,}0$, $11{,}0$ en $15{,}0\\ \\text{ms}$. Geef de frequentie in Hz.",
+      "answer": 250,
+      "solution": [
+        "Over drie tussenruimten meet je $12{,}0\\ \\text{ms}$. Eén periode is $4{,}0\\ \\text{ms}=0{,}0040\\ \\text{s}$.",
+        "$f=1/(0{,}0040\\ \\text{s})=250\\ \\text{Hz}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "Hz",
+      "tolerance": 0.5,
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 333.33,
+          "message": "Vier toppen leveren drie intervallen op. Tel de afstanden tussen toppen."
+        },
+        {
+          "answer": 0.25,
+          "message": "Zet een periode in milliseconden eerst om naar seconden."
+        }
+      ]
+    },
+    {
+      "id": "20-006",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Een sinus op een snaar loopt van $-2{,}40$ tot $+2{,}40\\ \\text{cm}$ ten opzichte van evenwicht. Wat is de amplitude in cm?",
+      "answer": 2.4,
+      "solution": [
+        "De grootste afstand tot evenwicht is $2{,}40\\ \\text{cm}$. Dat is de amplitude."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "cm",
+      "tolerance": 0.01,
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 4.8,
+          "message": "Dat is de hoogte van dal tot top. De amplitude begint bij evenwicht."
+        }
+      ]
+    },
+    {
+      "id": "20-007",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Tussen een top en het naastgelegen dal op een momentopname van een sinus ligt 15 cm. Welke afstand ligt tussen opeenvolgende toppen?",
+      "answer": "30 cm",
+      "solution": [
+        "Top en dal verschillen een halve ruimtelijke cyclus. Opeenvolgende toppen verschillen één hele cyclus."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "choices": [
+        "30 cm",
+        "15 cm",
+        "7,5 cm",
+        "60 cm"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "15 cm",
+          "message": "Volg het patroon voorbij het dal tot de volgende top."
+        },
+        {
+          "answer": "7,5 cm",
+          "message": "Dat is een kwart golflengte. Je zoekt de volledige periode in de ruimte."
+        },
+        {
+          "answer": "60 cm",
+          "message": "Het dal ligt na een halve cyclus. Eén verdubbeling is genoeg."
+        }
+      ]
+    },
+    {
+      "id": "20-008",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "De frequentie van een lopende snaargolf is $40{,}0\\ \\text{Hz}$. De afstand tussen twee opeenvolgende toppen is $18{,}0\\ \\text{cm}$. Geef de golfsnelheid in m/s.",
+      "answer": 7.2,
+      "solution": [
+        "$18{,}0\\ \\text{cm}=0{,}180\\ \\text{m}$.",
+        "$v=(40{,}0\\ \\text{s}^{-1})(0{,}180\\ \\text{m})=7{,}20\\ \\text{m/s}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "m/s",
+      "tolerance": 0.02,
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 720,
+          "message": "Reken de golflengte eerst om van centimeter naar meter."
+        }
+      ]
+    },
+    {
+      "id": "20-009",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een golf behoudt haar snelheid van $9{,}00\\ \\text{m/s}$ als de frequentie stijgt van $30{,}0$ naar $75{,}0\\ \\text{Hz}$. Geef de nieuwe golflengte in cm.",
+      "answer": 12,
+      "solution": [
+        "De nieuwe bronperiode is $1/(75{,}0\\ \\text{Hz})$.",
+        "De afgelegde afstand in die periode is $0{,}120\\ \\text{m}$, of $12{,}0\\ \\text{cm}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "cm",
+      "tolerance": 0.03,
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Dat is de oorspronkelijke golflengte. Vul de nieuwe frequentie in."
+        },
+        {
+          "answer": 0.12,
+          "message": "Je hebt de waarde in meter gevonden. Vermenigvuldig de getalswaarde met honderd voor centimeter."
+        }
+      ]
+    },
+    {
+      "id": "20-010",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Twee pulsen geven afzonderlijk op dezelfde plek en tijd $-0{,}9\\ \\text{cm}$ en $-1{,}6\\ \\text{cm}$. Welke gezamenlijke uitwijking voorspelt superpositie in cm?",
+      "answer": -2.5,
+      "solution": [
+        "Beide bijdragen zijn naar beneden. Optellen geeft $-2{,}5\\ \\text{cm}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": -0.7,
+          "message": "Je hebt groottes van elkaar afgetrokken. Tel de getekende uitwijkingen met hun teken op."
+        }
+      ]
+    },
+    {
+      "id": "20-011",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Twee kleine pulsen bewegen in tegengestelde richting over een lange, weinig dempende snaar. Bij volledige overlap is de som kort vlak. Wat verwacht je verder van het overlapgebied?",
+      "answer": "De pulsen blijven in hun eigen richting lopen.",
+      "solution": [
+        "In het lineaire model tel je de tijdelijke overlap op. Buiten die overlap is elke puls opnieuw afzonderlijk zichtbaar."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "choices": [
+        "De pulsen stoppen beide op de plaats waar ze elkaar volledig tegenwerken.",
+        "De pulsen kaatsen op elkaar terug en reizen in omgekeerde richting.",
+        "De pulsen blijven in hun eigen richting lopen.",
+        "De pulsen gaan na de overlap als één gezamenlijke puls verder."
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "De pulsen stoppen beide op de plaats waar ze elkaar volledig tegenwerken.",
+          "message": "Een vlak ogenblik zegt niets over de latere stand of de voortplanting."
+        },
+        {
+          "answer": "De pulsen kaatsen op elkaar terug en reizen in omgekeerde richting.",
+          "message": "De andere puls vormt in dit model geen vaste grens of uiteinde."
+        },
+        {
+          "answer": "De pulsen gaan na de overlap als één gezamenlijke puls verder.",
+          "message": "Ze bewegen in tegengestelde richtingen. De optelsom verandert als het overlapgebied wegvalt."
+        }
+      ]
+    },
+    {
+      "id": "20-012",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Twee synchrone bronnen leveren een golflengte van $0{,}36\\ \\text{m}$. Hoe groot is in cm het kleinste positieve padverschil dat tegenfase geeft?",
+      "answer": 18,
+      "solution": [
+        "Tegenfase vraagt een halve cyclus. Daarmee krijg je $0{,}18\\ \\text{m}$, oftewel $18\\ \\text{cm}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "cm",
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Een volle golflengte brengt de golven weer in dezelfde fase."
+        },
+        {
+          "answer": 0.18,
+          "message": "Dat getal hoort bij meter. Geef het antwoord in centimeter."
+        }
+      ]
+    },
+    {
+      "id": "20-013",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Gelijk ingestelde bronnen staan $2{,}30$ en $3{,}50\\ \\text{m}$ van een microfoon. De golflengte is $0{,}80\\ \\text{m}$. Welke conclusie volgt voor de directe bijdragen?",
+      "answer": "Ze zijn in tegenfase. Voor volledige uitdoving is meer informatie nodig.",
+      "solution": [
+        "Het padverschil van 1,20 m is anderhalve golflengte. Na één hele cyclus blijft een halve over."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "choices": [
+        "Ze zijn in fase. Hun drukamplitudes versterken elkaar.",
+        "Ze zijn in tegenfase. Voor volledige uitdoving is meer informatie nodig.",
+        "Ze doven volledig uit zodra hun fasen tegengesteld zijn, bij iedere combinatie van amplitudes.",
+        "Hun faseverschil kan alleen met een tweede microfoon worden bepaald."
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Ze zijn in fase. Hun drukamplitudes versterken elkaar.",
+          "message": "Een verschil van anderhalve golflengte geeft een halve cyclus extra."
+        },
+        {
+          "answer": "Ze doven volledig uit zodra hun fasen tegengesteld zijn, bij iedere combinatie van amplitudes.",
+          "message": "Tegengestelde bijdragen met verschillende grootte laten een restdruk over."
+        },
+        {
+          "answer": "Hun faseverschil kan alleen met een tweede microfoon worden bepaald.",
+          "message": "Met het padverschil en de golflengte kun je de fase voor de directe golven berekenen."
+        }
+      ]
+    },
+    {
+      "id": "20-014",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Zet de stappen in de volgorde waarin je vanuit twee uitwijkingsgrafieken een voorspelling van de som op één meetpunt maakt.",
+      "answer": [
+        "Kies het gemeenschappelijke tijdstip en meetpunt.",
+        "Lees de uitwijking van elke deelgolf af.",
+        "Tel de twee aflezingen met hun teken op.",
+        "Vergelijk de voorspelde som met de meting."
+      ],
+      "solution": [
+        "Maak de aflezingen bij gelijke plaats en tijd. Bereken vervolgens de voorspelling om die tegen de meting te kunnen houden."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Lees de uitwijking van elke deelgolf af.",
+            "Kies het gemeenschappelijke tijdstip en meetpunt.",
+            "Tel de twee aflezingen met hun teken op.",
+            "Vergelijk de voorspelde som met de meting."
+          ],
+          "message": "Zonder een gemeenschappelijke plaats en tijd weet je nog niet welke twee waarden je moet aflezen."
+        }
+      ]
+    },
+    {
+      "id": "20-015",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Een microfoon meet bij twee werkende luidsprekers een zwakke toon. Hoe toets je of de luidsprekers elk goed hoorbaar bijdragen en elkaar op het meetpunt tegenwerken?",
+      "answer": "Meet op de gekozen plek elke bron afzonderlijk met dezelfde instellingen. Vergelijk beide amplitudes met die van het gezamenlijke signaal.",
+      "solution": [
+        "Houd plaats, broninstellingen en microfoongevoeligheid gelijk. Twee afzonderlijk sterke signalen die samen een zwakke toon vormen ondersteunen destructieve interferentie. Meet eventueel ook de relatieve fase."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "mode": "guided"
+    },
+    {
+      "id": "20-016",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Op een gekozen buik zijn twee deelgolven bij $t=0$ tegelijk maximaal positief met ieder $0{,}75\\ \\text{cm}$ amplitude. Wat is de gezamenlijke uitwijking daarna bij $t=T/2$ in cm?",
+      "answer": -1.5,
+      "solution": [
+        "Een halve periode later zit elk van de deelgolven op haar minimum. De uitwijking is $-0{,}75\\ \\text{cm}-0{,}75\\ \\text{cm}=-1{,}50\\ \\text{cm}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "Dat is de beginstand. Na een halve periode keren beide tekens om."
+        },
+        {
+          "answer": 0,
+          "message": "Een buik bereikt de gelijke uitslagen aan de andere kant na een halve periode."
+        }
+      ]
+    },
+    {
+      "id": "20-017",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke aflezing bewijst in een ideale periodieke staande golf dat een vaste plaats een knoop is?",
+      "answer": "Het signaal blijft een hele periode op nul terwijl een ander punt trilt.",
+      "solution": [
+        "Bij een knoop is de uitwijking op elk moment nul. Met de tweede aflezing controleer je dat het systeem trilt."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "choices": [
+        "Het signaal is nul bij één kort meetmoment.",
+        "Het signaal heeft gemiddeld over een periode waarde nul.",
+        "Het signaal bereikt slechts eenmaal per cyclus een positief maximum.",
+        "Het signaal blijft een hele periode op nul terwijl een ander punt trilt."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Het signaal is nul bij één kort meetmoment.",
+          "message": "Ook een buik komt langs evenwicht."
+        },
+        {
+          "answer": "Het signaal heeft gemiddeld over een periode waarde nul.",
+          "message": "Dat geldt ook voor een symmetrische trilling bij een buik."
+        },
+        {
+          "answer": "Het signaal bereikt slechts eenmaal per cyclus een positief maximum.",
+          "message": "Een oscillerend punt heeft juist een maximum."
+        }
+      ]
+    },
+    {
+      "id": "20-018",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een staande golf heeft naburige knopen bij $0{,}20\\ \\text{m}$ en $0{,}35\\ \\text{m}$. Geef de positie van de buik ertussen in m.",
+      "answer": 0.275,
+      "solution": [
+        "De buik ligt halverwege, dus op $(0{,}20+0{,}35)/2\\ \\text{m}=0{,}275\\ \\text{m}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "m",
+      "tolerance": 0.005,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 0.15,
+          "message": "Dat is de afstand tussen de knopen. Je zoekt de plaats ten opzichte van het nulpunt."
+        }
+      ]
+    },
+    {
+      "id": "20-019",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Op een snaar van $1{,}20\\ \\text{m}$ met twee vaste uiteinden heeft een eigenmodus vier buiken. Hoe groot is de golflengte in cm?",
+      "answer": 60,
+      "solution": [
+        "Vier buiken beslaan vier halve golflengten. Eén halve golflengte is $0{,}300\\ \\text{m}$, dus de golflengte is $60{,}0\\ \\text{cm}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "cm",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Je hebt de lengte van één buik. Twee van die lengten vormen één volledige golflengte."
+        }
+      ]
+    },
+    {
+      "id": "20-020",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een snaar met vaste uiteinden is $0{,}750\\ \\text{m}$ lang. De golfsnelheid bedraagt $90{,}0\\ \\text{m/s}$. Bereken de vijfde harmonische in Hz.",
+      "answer": 300,
+      "solution": [
+        "De grondmodus heeft een golflengte van $1{,}50\\ \\text{m}$ en een frequentie van $60{,}0\\ \\text{Hz}$.",
+        "De vijfde harmonische ligt op $5\\cdot60{,}0\\ \\text{Hz}=300\\ \\text{Hz}$."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "unit": "Hz",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 360,
+          "message": "De vijfde harmonische betekent vijfmaal de grondfrequentie. Je hebt de zesde genomen."
+        }
+      ]
+    },
+    {
+      "id": "20-021",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Je zoekt de tweede harmonische op een aangedreven snaar met twee vaste uiteinden. Je meet alleen halverwege. Waarom kan deze meting de resonantie missen?",
+      "answer": "Die modus heeft een knoop bij het midden.",
+      "solution": [
+        "De tweede harmonische bevat twee halve golflengten. Hun grens is een uitwijkingsknoop op de halve snaarlengte."
+      ],
+      "topics": [
+        "superposition"
+      ],
+      "choices": [
+        "Die modus heeft een knoop bij het midden.",
+        "De tweede harmonische heeft alleen buiken op de vastgehouden uiteinden.",
+        "Het midden beweegt alleen op de grondfrequentie door nul.",
+        "Resonantie vereist dat de aandrijffrequentie tussen twee eigenfrequenties ligt."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De tweede harmonische heeft alleen buiken op de vastgehouden uiteinden.",
+          "message": "De vaste uiteinden zijn uitwijkingsknopen."
+        },
+        {
+          "answer": "Het midden beweegt alleen op de grondfrequentie door nul.",
+          "message": "Ook andere patronen kunnen in het midden door hun evenwicht gaan."
+        },
+        {
+          "answer": "Resonantie vereist dat de aandrijffrequentie tussen twee eigenfrequenties ligt.",
+          "message": "De grootste respons ligt in de buurt van een eigenfrequentie."
+        }
+      ]
+    },
+    {
+      "id": "20-022",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een korte geluidspuls legt $2{,}00\\ \\text{m}$ af in lucht met een geluidssnelheid van $343\\ \\text{m/s}$. Bereken de looptijd in ms.",
+      "answer": 5.83,
+      "solution": [
+        "$t=2{,}00\\ \\text{m}/(343\\ \\text{m/s})=0{,}00583\\ \\text{s}$.",
+        "Dat is $5{,}83\\ \\text{ms}$."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "unit": "ms",
+      "tolerance": 0.02,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 0.00583,
+          "message": "Die waarde hoort bij seconde. Vermenigvuldig met duizend voor milliseconde."
+        }
+      ]
+    },
+    {
+      "id": "20-023",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een zuivere toon wordt bij een verder gelijkblijvende opstelling twee keer zo luid ervaren. Welke conclusie kun je over de frequentie trekken uit alleen deze mededeling?",
+      "answer": "Daaruit volgt geen bepaalde verandering van frequentie.",
+      "solution": [
+        "Waargenomen luidheid hangt af van de geluidssterkte en het gehoor. Een frequentie bepaal je bijvoorbeeld uit de periode van het druksignaal."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "choices": [
+        "De frequentie is zeker verdubbeld.",
+        "De frequentie is zeker gehalveerd.",
+        "Daaruit volgt geen bepaalde verandering van frequentie.",
+        "De frequentie is zeker gelijk gebleven."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De frequentie is zeker verdubbeld.",
+          "message": "Een verdubbelde frequentie hoort bij een halve periode, onafhankelijk van deze melding over luidheid."
+        },
+        {
+          "answer": "De frequentie is zeker gehalveerd.",
+          "message": "Je kent de periode van het druksignaal niet."
+        },
+        {
+          "answer": "De frequentie is zeker gelijk gebleven.",
+          "message": "Een oordeel over luidheid stelt op zichzelf de frequentie niet vast."
+        }
+      ]
+    },
+    {
+      "id": "20-024",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke grootheid heeft in het eenvoudige model van een luchtkolom een knoop net bij een star gesloten uiteinde?",
+      "answer": "De axiale luchtverplaatsing.",
+      "solution": [
+        "Het gesloten einde houdt de lucht tegen. De druk kan op die plaats sterk veranderen."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "choices": [
+        "De drukafwijking van de lucht.",
+        "De axiale luchtverplaatsing.",
+        "De positie van de buiswand.",
+        "De frequentie van het geluid."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De drukafwijking van de lucht.",
+          "message": "Bij het gesloten einde kan de drukamplitude juist maximaal zijn."
+        },
+        {
+          "answer": "De positie van de buiswand.",
+          "message": "De rand ligt vast. De vraag zoekt een trillende grootheid in de lucht."
+        },
+        {
+          "answer": "De frequentie van het geluid.",
+          "message": "Het hele patroon in een enkelvoudige modus trilt met dezelfde frequentie."
+        }
+      ]
+    },
+    {
+      "id": "20-025",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een aan één zijde gesloten buis heeft effectieve lengte $0{,}700\\ \\text{m}$. Neem $343\\ \\text{m/s}$ voor de geluidssnelheid. Bereken de grondfrequentie in Hz.",
+      "answer": 122.5,
+      "solution": [
+        "Het grondpatroon vult een kwart golflengte. Daarmee is $\\lambda=2{,}80\\ \\text{m}$.",
+        "$f=343\\ \\text{m/s}/(2{,}80\\ \\text{m})=122{,}5\\ \\text{Hz}$."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "unit": "Hz",
+      "tolerance": 0.2,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 245,
+          "message": "Die uitkomst hoort bij een halve golflengte over de buislengte, zoals bij een buis met twee open uiteinden."
+        }
+      ]
+    },
+    {
+      "id": "20-026",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een buis met één gesloten en één open uiteinde heeft in het ideale model een grondfrequentie van 120 Hz. Wat is haar eerstvolgende eigenfrequentie?",
+      "answer": "360 Hz",
+      "solution": [
+        "De tweede toegelaten vorm bevat drie kwarten van de golflengte. De frequentie is drie keer de grondfrequentie."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "choices": [
+        "180 Hz",
+        "240 Hz",
+        "480 Hz",
+        "360 Hz"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "180 Hz",
+          "message": "Die verhouding volgt niet uit een patroon dat begint bij een knoop en eindigt bij een buik."
+        },
+        {
+          "answer": "240 Hz",
+          "message": "Bij tweemaal de grondfrequentie past een halve golf, met aan beide einden dezelfde soort rand."
+        },
+        {
+          "answer": "480 Hz",
+          "message": "De viervoudige frequentie levert een hele golf in de buis. De uiteinden vragen een knoop én een buik."
+        }
+      ]
+    },
+    {
+      "id": "20-027",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een bron van $600\\ \\text{Hz}$ rijdt met $14{,}4\\ \\text{km/h}$ recht naar een stilstaande ontvanger. De lucht is stil en de geluidssnelheid is $340\\ \\text{m/s}$. Geef de ontvangen frequentie in Hz.",
+      "answer": 607.14,
+      "solution": [
+        "$14{,}4\\ \\text{km/h}=4{,}00\\ \\text{m/s}$.",
+        "De golflengte vóór de bron is $(340-4{,}00)\\ \\text{m/s}/(600\\ \\text{Hz})=0{,}560\\ \\text{m}$.",
+        "$f_{\\mathrm{ont}}=340\\ \\text{m/s}/(0{,}560\\ \\text{m})\\approx 607{,}14\\ \\text{Hz}$."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "unit": "Hz",
+      "tolerance": 0.2,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 593.02,
+          "message": "Je hebt de bron laten verwijderen. Bij naderen komen de fronten dichter bij elkaar."
+        },
+        {
+          "answer": 626.54,
+          "message": "Je hebt de bronsnelheid in kilometer per uur gebruikt. Reken om naar meter per seconde."
+        }
+      ]
+    },
+    {
+      "id": "20-028",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een luidspreker rijdt in stilstaande lucht van een stationaire microfoon weg. Welke verandering verklaart dat een toon lager aankomt?",
+      "answer": "De afstand tussen opeenvolgende fronten achter de bron wordt groter.",
+      "solution": [
+        "De bron beweegt tussen twee uitzendingen weg van de achterste golf. De fronten passeren de microfoon daardoor met grotere tijdsintervallen."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "choices": [
+        "De afstand tussen opeenvolgende fronten achter de bron wordt groter.",
+        "Het geluid vertraagt achter de bron ten opzichte van de lucht.",
+        "De voorste fronten bereiken de microfoon sneller.",
+        "De bron schakelt door de beweging over op een lagere eigenfrequentie."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Het geluid vertraagt achter de bron ten opzichte van de lucht.",
+          "message": "De fronten bewegen bij benadering met dezelfde geluidssnelheid in rustige lucht."
+        },
+        {
+          "answer": "De voorste fronten bereiken de microfoon sneller.",
+          "message": "Een microfoon achter de bron ontvangt hier de achterwaartse fronten."
+        },
+        {
+          "answer": "De bron schakelt door de beweging over op een lagere eigenfrequentie.",
+          "message": "Het gegeven effect volgt ook bij een vaste zendfrequentie."
+        }
+      ]
+    },
+    {
+      "id": "20-029",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een ontvanger rijdt met $12{,}0\\ \\text{m/s}$ naar een stilstaande bron. De golflengte is $0{,}800\\ \\text{m}$ en de fronten reizen met $340\\ \\text{m/s}$ ten opzichte van de lucht. Wat meet de ontvanger in Hz?",
+      "answer": 440,
+      "solution": [
+        "De naderingssnelheid van de fronten ten opzichte van de ontvanger is $352\\ \\text{m/s}$.",
+        "$352\\ \\text{m/s}/(0{,}800\\ \\text{m})=440\\ \\text{Hz}$."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "unit": "Hz",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 410,
+          "message": "Je hebt de snelheid van de ontvanger afgetrokken. De ontvanger rijdt de fronten tegemoet."
+        },
+        {
+          "answer": 425,
+          "message": "Dat is de bronfrequentie in de stilstaande lucht. De bewegende ontvanger telt meer fronten per seconde."
+        }
+      ]
+    },
+    {
+      "id": "20-030",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de vier bijdragen aan de experimentele kennis van geluid in tijdsvolgorde, de oudste eerst.",
+      "answer": [
+        "Mersenne publiceert zijn onderzoek naar snaren.",
+        "Doppler presenteert zijn hypothese in Praag.",
+        "Buys Ballot organiseert zijn spoorproef.",
+        "Kundt publiceert over stofpatronen in een buis."
+      ],
+      "solution": [
+        "De delen van Mersennes werk verschenen in 1636 en 1637. Dopplers presentatie was in 1842, de spoorproef in 1845 en Kundts artikel verscheen in 1866."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Mersenne publiceert zijn onderzoek naar snaren.",
+            "Buys Ballot organiseert zijn spoorproef.",
+            "Doppler presenteert zijn hypothese in Praag.",
+            "Kundt publiceert over stofpatronen in een buis."
+          ],
+          "message": "De spoorproef onderzocht het effect dat Doppler eerder had voorgesteld."
+        }
+      ]
+    },
+    {
+      "id": "20-031",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Waarom kan meten tussen het eerste en vijfde stofhoopje in een buis een preciezere golflengte geven dan meten tussen het eerste en tweede? Welke fout blijft moeilijk op te lossen?",
+      "answer": "Over vier intervallen deel je de onzekerheid van twee gekozen aflezingen door vier per interval. Een foutieve schaalverdeling blijft alle intervallen met dezelfde factor vervormen.",
+      "solution": [
+        "Noem vier in plaats van vijf intervallen. Een vaste nulpuntsfout valt in beide verschillen weg. Een schaalfout blijft ook over een grotere meetafstand bestaan."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "20-032",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "De eerste en laatste drukknoop in een reeks van zes liggen $1{,}145\\ \\text{m}$ uit elkaar. De toon heeft een frequentie van $750{,}0\\ \\text{Hz}$. Geef de afgeleide golfsnelheid in m/s.",
+      "answer": 343.5,
+      "solution": [
+        "Zes knopen geven vijf intervallen. Eén golflengte bedraagt $2\\cdot1{,}145\\ \\text{m}/5=0{,}4580\\ \\text{m}$.",
+        "$v=(750{,}0\\ \\text{s}^{-1})(0{,}4580\\ \\text{m})=343{,}5\\ \\text{m/s}$."
+      ],
+      "topics": [
+        "waves"
+      ],
+      "unit": "m/s",
+      "tolerance": 0.2,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 171.75,
+          "message": "De lengte tussen knopen is een halve golflengte. Verdubbel de afstand per interval."
+        },
+        {
+          "answer": 286.25,
+          "message": "Tel de ruimten tussen de zes knopen. Je vindt er vijf."
+        }
+      ]
+    },
+    {
+      "id": "20-033",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Bij twee testfrequenties vind je snelheidsbereiken van 339 tot 344 m/s en 342 tot 347 m/s. Welke uitspraak volgt uit de aflezingen?",
+      "answer": "Eén snelheid voor beide frequenties past bij de meetmarges.",
+      "solution": [
+        "De intervallen overlappen van 342 tot 344 m/s. Het experiment kan een klein verschil tussen de echte waarden mogelijk niet onderscheiden."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "choices": [
+        "Eén snelheid voor beide frequenties past bij de meetmarges.",
+        "De ware snelheden zijn exact aan elkaar gelijk.",
+        "De hogere bovengrens bewijst dat de tweede snelheid groter is.",
+        "De bereiken moeten worden opgeteld om de vergelijking mogelijk te maken."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De ware snelheden zijn exact aan elkaar gelijk.",
+          "message": "Uit overlap volgt verenigbaarheid met een gelijke waarde. Er blijven ook combinaties met verschillende waarden mogelijk."
+        },
+        {
+          "answer": "De hogere bovengrens bewijst dat de tweede snelheid groter is.",
+          "message": "Vergelijk de volledige bereiken, ook hun ondergrenzen."
+        },
+        {
+          "answer": "De bereiken moeten worden opgeteld om de vergelijking mogelijk te maken.",
+          "message": "Het zijn twee schattingen van dezelfde soort grootheid. Vergelijk ze rechtstreeks."
+        }
+      ]
+    },
+    {
+      "id": "20-034",
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Je meet vijf opeenvolgende posities van drukgedeelten met minimale amplitude. De eerste is $12{,}1\\ \\text{cm}$, de laatste $109{,}9\\ \\text{cm}$. Voor elke positie neem je een grens van $\\pm0{,}6\\ \\text{cm}$. Bereken de hoogste toegelaten golflengte in cm.",
+      "answer": 49.5,
+      "solution": [
+        "De uitersten die het grootste verschil geven zijn $11{,}5\\ \\text{cm}$ en $110{,}5\\ \\text{cm}$.",
+        "$\\lambda=2(99{,}0\\ \\text{cm})/4=49{,}5\\ \\text{cm}$."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "unit": "cm",
+      "tolerance": 0.05,
+      "mode": "challenge",
+      "feedback": [
+        {
+          "answer": 48.9,
+          "message": "Dat is de centrale waarde. Combineer de beide foutgrenzen in de richting van de grootste afstand."
+        },
+        {
+          "answer": 49.2,
+          "message": "Beide posities hebben een foutgrens. Laat de beginpositie dalen en de eindpositie stijgen."
+        }
+      ]
+    },
+    {
+      "id": "20-035",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Twee drukmetingen in een buis geven verschillende golfsnelheden. Hoe ontwerp je met gesimuleerde meetdata een controle waarmee je een schaalfout van een willekeurige afleesfout onderscheidt?",
+      "answer": "Laat een afstandsreferentie van bekende lengte terugkomen en simuleer meer knoopintervallen. Een steeds gelijke procentuele afwijking van de referentie wijst op schaalfout. Herhaalde aflezingen kunnen losse afwijkingen tonen.",
+      "solution": [
+        "Vergelijk de schaal bij meerdere referentielengten, en herhaal posities met dezelfde werkelijke waarden. Beschrijf hoe de berekende snelheid bij groter meetbereik verandert. De invloed van losse afleesfouten kan afnemen, terwijl een schaalfout dezelfde relatieve invloed behoudt."
+      ],
+      "topics": [
+        "sound"
+      ],
+      "mode": "challenge"
+    }
+  ]
+}

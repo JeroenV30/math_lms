@@ -1,0 +1,442 @@
+{
+  "title": "Hoofdstuktoets – Het elektromagnetisch spectrum",
+  "intro": "Vijftien vragen over golven, lichtsnelheid, spectra en het interpreteren van metingen.",
+  "questions": [
+    {
+      "id": "22-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welk kenmerk hebben radiogolven en zichtbaar licht in vacuüm gemeen?",
+      "answer": "Ze planten zich met dezelfde snelheid voort.",
+      "solution": [
+        "Voor beide geldt in vacuüm dezelfde voortplantingssnelheid c."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze hebben bij elke bron dezelfde golflengte.",
+          "message": "De golflengte hangt in vacuüm af van de frequentie."
+        },
+        {
+          "answer": "Elk foton heeft dezelfde energie.",
+          "message": "De fotonenergie hangt af van de frequentie."
+        },
+        {
+          "answer": "Ze hebben lucht nodig voor voortplanting.",
+          "message": "Elektromagnetische golven kunnen door vacuüm reizen."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Ze hebben bij elke bron dezelfde golflengte.",
+        "Ze planten zich met dezelfde snelheid voort.",
+        "Elk foton heeft dezelfde energie.",
+        "Ze hebben lucht nodig voor voortplanting."
+      ]
+    },
+    {
+      "id": "22-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een signaal heeft in vacuüm $f=100\\ \\text{MHz}$. Neem $c=300$ miljoen m/s. Bereken de golflengte in meter.",
+      "answer": 3,
+      "solution": [
+        "De snelheid gedeeld door honderd miljoen per seconde is 3 m."
+      ],
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "Deel de snelheid door de volledige frequentie in perioden per seconde."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "m",
+      "hints": [
+        "Deel de snelheid door de frequentie."
+      ]
+    },
+    {
+      "id": "22-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke verandering hoort bij overstappen van een infraroodgolf naar zichtbaar blauw licht, beide in vacuüm?",
+      "answer": "De golflengte neemt af en de frequentie neemt toe.",
+      "solution": [
+        "Beide signalen hebben dezelfde vacuümsnelheid. In het blauwe gebied zijn per seconde meer perioden, en dus is de afstand per periode korter."
+      ],
+      "feedback": [
+        {
+          "answer": "De golflengte neemt toe en de frequentie neemt af.",
+          "message": "Blauw heeft een grotere frequentie dan infrarood."
+        },
+        {
+          "answer": "De golflengte en frequentie nemen beide af.",
+          "message": "Bij eenzelfde snelheid veranderen frequentie en golflengte in tegengestelde richting."
+        },
+        {
+          "answer": "De golflengte blijft gelijk en de snelheid neemt toe.",
+          "message": "De vacuümsnelheid is dezelfde."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "De golflengte neemt toe en de frequentie neemt af.",
+        "De golflengte en frequentie nemen beide af.",
+        "De golflengte blijft gelijk en de snelheid neemt toe.",
+        "De golflengte neemt af en de frequentie neemt toe."
+      ]
+    },
+    {
+      "id": "22-T04",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een puls maakt in $80{,}0\\ \\text{ns}$ de heen- en terugreis naar een spiegel in vacuüm. Gebruik $c=0{,}300\\ \\text{m/ns}$. Bereken de afstand van bron tot spiegel in meter.",
+      "answer": 12,
+      "solution": [
+        "De puls reist $80{,}0\\ \\text{ns}\\cdot 0{,}300\\ \\text{m/ns}=24{,}0\\ \\text{m}$ in twee richtingen. De enkele reis is $12{,}0\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Dit is de totale afgelegde afstand. De spiegel staat halverwege de reis."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "m",
+      "hints": [
+        "Bereken de baanlengte en deel door twee."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "22-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze vacuümgolven van kortste naar langste golflengte.",
+      "answer": [
+        "Een röntgengolf van 0,2 nm",
+        "Een blauwe golf van 450 nm",
+        "Een infrarode golf van 4 µm",
+        "Een radiogolf van 0,03 m"
+      ],
+      "solution": [
+        "In nm zijn de lengtes 0,2, 450, 4000 en 30 miljoen. Dat is ook hun oplopende volgorde."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Een röntgengolf van 0,2 nm",
+            "Een infrarode golf van 4 µm",
+            "Een blauwe golf van 450 nm",
+            "Een radiogolf van 0,03 m"
+          ],
+          "message": "Vier micrometer is 4000 nanometer en dus groter dan 450 nanometer."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ]
+    },
+    {
+      "id": "22-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een rood foton heeft $\\lambda_0=620\\ \\text{nm}$. Gebruik $hc=1240\\ \\text{eV}\\,\\text{nm}$. Bereken zijn fotonenergie in eV.",
+      "answer": 2,
+      "solution": [
+        "$E_\\mathrm{f}=1240\\ \\text{eV}\\,\\text{nm}/(620\\ \\text{nm})=2{,}00\\ \\text{eV}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "Het product hc is de teller en de golflengte is de noemer."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "eV",
+      "hints": [
+        "Gebruik de energie-golflengterelatie."
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "22-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideale ontvanger voor een lineair gepolariseerde vlakke golf meet bij evenwijdige assen 100 µW. Bij 60 graden meet hij 25 µW. Wat ondersteunt dat resultaat?",
+      "answer": "Het vermogen volgt het kwadraat van de veldprojectie.",
+      "solution": [
+        "Bij zestig graden is de veldprojectie 0,50. Het verwachte vermogensaandeel is dan het kwadraat daarvan, 0,25."
+      ],
+      "feedback": [
+        {
+          "answer": "Het vermogen neemt lineair met de hoek in graden af.",
+          "message": "De projectie hangt af van de cosinus van de hoek. Een enkel hoekpunt legt bovendien geen lineaire wet vast."
+        },
+        {
+          "answer": "De veldamplitude is bij zestig graden nog maar 25 procent.",
+          "message": "25 procent is de vermogensfractie. De amplitude is in dit model 50 procent."
+        },
+        {
+          "answer": "De golf trilt hoofdzakelijk in de voortplantingsrichting.",
+          "message": "Deze meting gebruikt een ontvanger die in het vlak dwars op de voortplanting draait."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Het vermogen volgt het kwadraat van de veldprojectie.",
+        "Het vermogen neemt lineair met de hoek in graden af.",
+        "De veldamplitude is bij zestig graden nog maar 25 procent.",
+        "De golf trilt hoofdzakelijk in de voortplantingsrichting."
+      ]
+    },
+    {
+      "id": "22-T08",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model van Fizeau gebruikt een traject van $4{,}00\\ \\text{km}$ naar de spiegel en een wiel met 750 tanden. Neem $v=300\\,000\\ \\text{km/s}$. Bij welke rotatiefrequentie in omwentelingen per seconde ligt het eerste minimum?",
+      "answer": 25,
+      "solution": [
+        "De reistijd is $8{,}00\\ \\text{km}/(300\\,000\\ \\text{km/s})$, ongeveer $26{,}7\\ \\mu\\text{s}$. In één zo'n interval gaat het wiel over één van de 1500 halve tandperioden. Dat geeft 25,0 volledige omwentelingen per seconde."
+      ],
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Je verwisselt één hele tandperiode met de halve tandperiode van opening naar tand."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "omw/s",
+      "hints": [
+        "Bereken de ronde reistijd en relateer die aan een halve tandperiode."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "22-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke beschrijving geeft de volgorde en wisselwerking tussen Maxwells veldtheorie en Hertz' proeven goed weer?",
+      "answer": "Uit Maxwells theorie volgde golfgedrag, dat Hertz met langere golven onderzocht.",
+      "solution": [
+        "Maxwells theorie gaf een meetbare richting voor onderzoek. Hertz toetste gevolgen aan gemaakte en gedetecteerde golven."
+      ],
+      "feedback": [
+        {
+          "answer": "Hertz gebruikte Maxwells metingen aan radiogolven om zijn optische theorie te schrijven.",
+          "message": "Maxwell publiceerde zijn elektromagnetische theorie voordat Hertz de experimentele golfproeven deed."
+        },
+        {
+          "answer": "Hertz mat toen al een exact gedefinieerde lichtsnelheid en Maxwell nam die over.",
+          "message": "De huidige SI-definitie kwam veel later. De metingen hadden onzekerheden."
+        },
+        {
+          "answer": "Hertz kon uit de aanwezigheid van één detectorsignaal meteen alle veldwetten afzonderlijk bevestigen.",
+          "message": "Daarvoor zijn specifieke waarnemingen zoals reflectie en polarisatie nodig."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "choices": [
+        "Hertz gebruikte Maxwells metingen aan radiogolven om zijn optische theorie te schrijven.",
+        "Hertz mat toen al een exact gedefinieerde lichtsnelheid en Maxwell nam die over.",
+        "Uit Maxwells theorie volgde golfgedrag, dat Hertz met langere golven onderzocht.",
+        "Hertz kon uit de aanwezigheid van één detectorsignaal meteen alle veldwetten afzonderlijk bevestigen."
+      ]
+    },
+    {
+      "id": "22-T10",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een proefopstelling in lucht is de afstand tussen opeenvolgende elektrische knopen $0{,}24\\ \\text{m}$ en de onafhankelijk gemeten frequentie $625\\ \\text{MHz}$. Bereken de golfsnelheid in miljoen m/s.",
+      "answer": 300,
+      "solution": [
+        "De golflengte is 0,48 m. Vermenigvuldigen met 625 miljoen per seconde geeft 300 miljoen m/s."
+      ],
+      "feedback": [
+        {
+          "answer": 150,
+          "message": "De meting geeft een halve golflengte tussen opeenvolgende knopen."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "miljoen m/s",
+      "hints": [
+        "Zet knoopafstand eerst om naar golflengte."
+      ]
+    },
+    {
+      "id": "22-T11",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een tralie met groefafstand $2400\\ \\text{nm}$ wordt loodrecht belicht. Bij een maximum van de tweede orde meet je $\\sin\\theta=0{,}500$. Bereken de golflengte in nm.",
+      "answer": 600,
+      "solution": [
+        "$d\\sin\\theta$ is $1200\\ \\text{nm}$. Dat is tweemaal de golflengte. Delen door twee geeft $600\\ \\text{nm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1200,
+          "message": "Dat zou de golflengte in de eerste orde zijn. In de tweede orde deel je door twee."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "hints": [
+        "Neem het ordegetal als deler op."
+      ]
+    },
+    {
+      "id": "22-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een spectrum toont één dip die in golflengte overeenkomt met een lijn van element X. Een tweede sterke, verwachte lijn voor X ligt buiten het instrumentbereik. Wat is een passende conclusie?",
+      "answer": "De dip past bij X. Zoek voor een sterkere toets een andere bereikbare lijn.",
+      "solution": [
+        "De tweede lijn is in deze opstelling niet waarneembaar. Onderzoek een onderscheidende voorspelling die je wel kunt meten."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerste dip bewijst het element, omdat de tweede nergens zichtbaar kan zijn.",
+          "message": "Een enkele passende lijn kan samenvallen met een lijn van een ander element."
+        },
+        {
+          "answer": "X is uitgesloten omdat de tweede lijn niet in de aflezing voorkomt.",
+          "message": "Een lijn buiten het bereik kan het toestel niet zien."
+        },
+        {
+          "answer": "De dip moet een emissielijn van X zijn.",
+          "message": "Een dip in een continuüm past bij verzwakking van de meetbundel."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "De eerste dip bewijst het element, omdat de tweede nergens zichtbaar kan zijn.",
+        "De dip past bij X. Zoek voor een sterkere toets een andere bereikbare lijn.",
+        "X is uitgesloten omdat de tweede lijn niet in de aflezing voorkomt.",
+        "De dip moet een emissielijn van X zijn."
+      ]
+    },
+    {
+      "id": "22-T13",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Orden de stappen voor het bepalen en vergelijken van een achtergrondgecorrigeerde transmissie, van gegevens verzamelen tot beoordeling.",
+      "answer": [
+        "Registreer filter, lege houder en donkere aflezing onder gelijke instellingen.",
+        "Trek bij beide ruwe signalen de donkere aflezing af.",
+        "Deel de gecorrigeerde filtertelling door de gecorrigeerde referentie.",
+        "Vergelijk het onzekerheidsinterval met dat van een andere golflengte."
+      ],
+      "solution": [
+        "De meting levert drie aflezingen. Verwerk de donkere aflezing voordat je de verhouding bepaalt. Vergelijk vervolgens de intervallen van transmissies."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Registreer filter, lege houder en donkere aflezing onder gelijke instellingen.",
+            "Deel de gecorrigeerde filtertelling door de gecorrigeerde referentie.",
+            "Trek bij beide ruwe signalen de donkere aflezing af.",
+            "Vergelijk het onzekerheidsinterval met dat van een andere golflengte."
+          ],
+          "message": "Deel pas nadat beide ruwe tellingen in gecorrigeerde signalen zijn omgezet."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "id": "22-T14",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij 590 nm liggen de gecorrigeerde filtertellingen tussen 410 en 430 en de gecorrigeerde referentietellingen tussen 790 en 810. Bereken de hoogste transmissie die binnen deze grenzen past, in procent afgerond op één decimaal.",
+      "answer": 54.4,
+      "solution": [
+        "Voor een maximale verhouding kies je de grootste teller en kleinste noemer. Neem 430 gedeeld door 790 en vermenigvuldig met 100. Dat geeft afgerond 54,4 procent."
+      ],
+      "feedback": [
+        {
+          "answer": 50.6,
+          "message": "Dit benadert de kleinste verhouding. Voor het maximum kies je tegengestelde uitersten."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "%",
+      "hints": [
+        "Maak de teller zo groot en de noemer zo klein mogelijk."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "22-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een laboratorium vindt transmissie-intervallen van 38 tot 45 procent bij 550 nm en 42 tot 50 procent bij 560 nm. Welke conclusie over de volgorde is gerechtvaardigd bij deze grenzen?",
+      "answer": "De volgorde blijft onzeker onder deze overlappende meetgrenzen.",
+      "solution": [
+        "Een waarde bij 550 nm kan binnen de grenzen boven een toegelaten waarde bij 560 nm liggen. De omgekeerde volgorde is ook mogelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De transmissie bij 550 nm is bewezen kleiner omdat haar centrale schatting lager is.",
+          "message": "Een lager midden laat ook overlappende mogelijke waarden toe."
+        },
+        {
+          "answer": "De transmissies zijn bewezen precies gelijk omdat de intervallen elkaar raken.",
+          "message": "Overlap laat gelijkheid toe, maar legt de werkelijke waarden niet vast."
+        },
+        {
+          "answer": "De transmissie bij 560 nm is bewezen kleiner, omdat dit een langere golflengte is.",
+          "message": "De golflengtevolgorde legt de materiaaltransmissies niet vast."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "De transmissie bij 550 nm is bewezen kleiner omdat haar centrale schatting lager is.",
+        "De transmissies zijn bewezen precies gelijk omdat de intervallen elkaar raken.",
+        "De volgorde blijft onzeker onder deze overlappende meetgrenzen.",
+        "De transmissie bij 560 nm is bewezen kleiner, omdat dit een langere golflengte is."
+      ]
+    }
+  ]
+}

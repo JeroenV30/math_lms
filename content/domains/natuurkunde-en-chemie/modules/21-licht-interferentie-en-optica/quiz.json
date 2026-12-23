@@ -1,0 +1,408 @@
+{
+  "title": "Hoofdstuktoets – Licht, interferentie en optica",
+  "intro": "Vijftien vragen over breking, beeldvorming, interferentie, buiging en meetgegevens. Je hebt 70% nodig om de module af te ronden en 85% voor ‘beheerst’.",
+  "questions": [
+    {
+      "id": "21-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een straal gaat schuin van een transparant materiaal met $n=1{,}30$ naar een materiaal met $n=1{,}60$. Wat voorspelt de wet van Snellius?",
+      "answer": "De gebroken straal maakt een kleinere hoek met de normaal.",
+      "solution": [
+        "Naar een hogere index neemt $\\sin\\theta$ af. Bij hoeken tussen nul en negentig graden neemt daardoor ook de hoek af."
+      ],
+      "topics": [
+        "refraction"
+      ],
+      "type": "choice",
+      "choices": [
+        "De gebroken straal draait van de normaal af.",
+        "De straal ondergaat altijd totale interne reflectie.",
+        "De gebroken straal maakt een kleinere hoek met de normaal.",
+        "De invalshoek is gelijk aan de brekingshoek."
+      ],
+      "feedback": [
+        {
+          "answer": "De gebroken straal draait van de normaal af.",
+          "message": "Die richting volgt bij een overgang naar een lagere index zolang er een gebroken straal is."
+        },
+        {
+          "answer": "De straal ondergaat altijd totale interne reflectie.",
+          "message": "Totale interne reflectie vraagt een overgang naar een lagere brekingsindex."
+        },
+        {
+          "answer": "De invalshoek is gelijk aan de brekingshoek.",
+          "message": "Bij schuine inval en verschillende indices veranderen de richtingen."
+        }
+      ]
+    },
+    {
+      "id": "21-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een transparant medium heeft index $1{,}25$. Gebruik $c=300\\ \\text{Mm/s}$ en bereken de lichtsnelheid in Mm/s.",
+      "answer": 240,
+      "solution": [
+        "$v=(300\\ \\text{Mm/s})/1{,}25=240\\ \\text{Mm/s}$."
+      ],
+      "topics": [
+        "refraction"
+      ],
+      "type": "numeric",
+      "unit": "Mm/s",
+      "feedback": [
+        {
+          "answer": 375,
+          "message": "Deel de vacuümsnelheid door de brekingsindex."
+        }
+      ]
+    },
+    {
+      "id": "21-T03",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Het faseverschil bij vertrek is nul. Welk padverschil in nm hoort bij het tweede positieve heldere interferentiemaximum voor $\\lambda=575\\ \\text{nm}$?",
+      "answer": 1150,
+      "solution": [
+        "Orde twee betekent $\\Delta\\ell=2(575\\ \\text{nm})=1150\\ \\text{nm}$."
+      ],
+      "topics": [
+        "interference"
+      ],
+      "type": "numeric",
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 575,
+          "message": "Eén golflengte padverschil geeft het eerste positieve maximum. Het centrale maximum heet orde nul."
+        }
+      ]
+    },
+    {
+      "id": "21-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een voorwerp staat op $40\\ \\text{cm}$ van een positieve dunne lens van $f=16\\ \\text{cm}$. Geef de beeldafstand in cm, afgerond op één decimaal.",
+      "answer": 26.7,
+      "solution": [
+        "$1/s'=1/(0{,}16\\ \\text{m})-1/(0{,}40\\ \\text{m})$.",
+        "$s'\\approx0{,}267\\ \\text{m}=26{,}7\\ \\text{cm}$."
+      ],
+      "topics": [
+        "optics"
+      ],
+      "type": "decimal",
+      "unit": "cm",
+      "tolerance": 0.06,
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Trek de omgekeerde afstanden van elkaar af. De beeldafstand is het omgekeerde van die uitkomst."
+        }
+      ]
+    },
+    {
+      "id": "21-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de bijdragen aan de historische ontwikkeling van de optica. Begin bij de oudste publicatie of presentatie, en eindig met de jongste bekroning.",
+      "answer": [
+        "Huygens beschrijft de constructie van nieuwe golffronten in druk",
+        "Newton brengt zijn proeven met prisma's bijeen in Opticks",
+        "Young bespreekt zijn ingreep bij de schaduw van een strook",
+        "Fresnel krijgt de prijs van de Académie des sciences voor buiging"
+      ],
+      "solution": [
+        "De betreffende jaren zijn 1690, 1704, 1803 en 1819."
+      ],
+      "topics": [
+        "models"
+      ],
+      "type": "order",
+      "feedback": [
+        {
+          "answer": [
+            "Newton brengt zijn proeven met prisma's bijeen in Opticks",
+            "Huygens beschrijft de constructie van nieuwe golffronten in druk",
+            "Young bespreekt zijn ingreep bij de schaduw van een strook",
+            "Fresnel krijgt de prijs van de Académie des sciences voor buiging"
+          ],
+          "message": "Het werk van Huygens verscheen in 1690 en dat van Newton in 1704."
+        }
+      ]
+    },
+    {
+      "id": "21-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij één uniform belichte spleet met breedte $0{,}20\\ \\text{mm}$ en golflengte $500\\ \\text{nm}$ staat een scherm op $1{,}6\\ \\text{m}$. Hoeveel mm ligt het eerste minimum aan één kant van de as? Gebruik kleine hoeken.",
+      "answer": 4,
+      "solution": [
+        "$y_1\\approx(1{,}6\\ \\text{m})(500\\cdot10^{-9}\\ \\text{m})/(0{,}20\\cdot10^{-3}\\ \\text{m})=4{,}0\\ \\text{mm}$."
+      ],
+      "topics": [
+        "diffraction"
+      ],
+      "type": "numeric",
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Bereken de afstand van de as tot één minimum. De volle centrale breedte is tweemaal zo groot."
+        }
+      ]
+    },
+    {
+      "id": "21-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee coherente golven bereiken een schermpunt precies in tegenfase. De ene golf heeft een grotere veldamplitude dan de andere. Wat gebeurt er met de intensiteit op dat punt?",
+      "answer": "Er blijft een intensiteit over, bepaald door het amplitudeverschil.",
+      "solution": [
+        "De elektrische velden trekken in tegenfase van elkaar af. Een blijvende amplitude geeft een intensiteit evenredig met haar kwadraat."
+      ],
+      "topics": [
+        "interference"
+      ],
+      "type": "choice",
+      "choices": [
+        "Er blijft een intensiteit over, bepaald door het amplitudeverschil.",
+        "De intensiteit is precies nul zolang de fasen tegengesteld zijn.",
+        "De twee afzonderlijke intensiteiten tellen gewoon op.",
+        "De intensiteit volgt uit het kwadraat van de som van beide amplitudes."
+      ],
+      "feedback": [
+        {
+          "answer": "De intensiteit is precies nul zolang de fasen tegengesteld zijn.",
+          "message": "Volledige uitdoving vereist ook gelijke amplitudes."
+        },
+        {
+          "answer": "De twee afzonderlijke intensiteiten tellen gewoon op.",
+          "message": "Door de vaste tegenfase treedt er een negatieve interferentiebijdrage op."
+        },
+        {
+          "answer": "De intensiteit volgt uit het kwadraat van de som van beide amplitudes.",
+          "message": "Dat is de uitkomst bij gelijke fase. In tegenfase neem je het verschil van de amplitudes."
+        }
+      ]
+    },
+    {
+      "id": "21-T08",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een dubbelspleet met $d=0{,}200\\ \\text{mm}$ geeft op $0{,}80\\ \\text{m}$ een franjeafstand van $2{,}2\\ \\text{mm}$ vlak bij het midden. Schat de golflengte in nm.",
+      "answer": 550,
+      "solution": [
+        "$b/L=(2{,}2\\cdot10^{-3}\\ \\text{m})/(0{,}80\\ \\text{m})=0{,}00275$.",
+        "$\\lambda\\approx d\\,b/L=5{,}50\\cdot10^{-7}\\ \\text{m}=550\\ \\text{nm}$."
+      ],
+      "topics": [
+        "interference"
+      ],
+      "type": "numeric",
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 275,
+          "message": "Een franjeafstand betekent hier een volledige stap tussen heldere maxima."
+        }
+      ]
+    },
+    {
+      "id": "21-T09",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je wilt met een dubbelspleet twee onbekende golflengten ordenen. Schik de stappen van voorbereiding naar besluit. Houd de geometrie gelijk en gebruik de onzekerheid van de afgelezen posities.",
+      "answer": [
+        "Leg de vaste geometrie en beeldschaal vast",
+        "Lees per kleur posities en orden af",
+        "Bereken franjeafstanden met hun marges",
+        "Vergelijk de intervallen van de franjeafstanden"
+      ],
+      "solution": [
+        "Je gebruikt $\\lambda\\propto\\Delta y$ voor gelijke geometrie. De intervallen van $\\Delta y$ maken duidelijk of de volgorde binnen de meetmarge vaststaat."
+      ],
+      "topics": [
+        "interference"
+      ],
+      "type": "order",
+      "feedback": [
+        {
+          "answer": [
+            "Lees per kleur posities en orden af",
+            "Leg de vaste geometrie en beeldschaal vast",
+            "Bereken franjeafstanden met hun marges",
+            "Vergelijk de intervallen van de franjeafstanden"
+          ],
+          "message": "Leg de geometrie en de schaal vast vóór het vastleggen en aflezen van de patronen."
+        }
+      ]
+    },
+    {
+      "id": "21-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij een positieve dunne lens met $f=12\\ \\text{cm}$ wordt een voorwerp van $s=18\\ \\text{cm}$ naar $s=10\\ \\text{cm}$ geschoven. Welk effect heeft het passeren van het brandpunt op het soort beeld?",
+      "answer": "Het beeld verandert van werkelijk in virtueel.",
+      "solution": [
+        "Bij $18\\ \\text{cm}$ is $1/f-1/s>0$. Bij $10\\ \\text{cm}$ is dit verschil negatief, waardoor $s'$ negatief wordt."
+      ],
+      "topics": [
+        "optics"
+      ],
+      "type": "choice",
+      "choices": [
+        "Het beeld blijft werkelijk en wordt rechtop.",
+        "Het beeld blijft virtueel en wordt omgekeerd.",
+        "Het beeld verandert van virtueel in werkelijk.",
+        "Het beeld verandert van werkelijk in virtueel."
+      ],
+      "feedback": [
+        {
+          "answer": "Het beeld blijft werkelijk en wordt rechtop.",
+          "message": "Bij het eindpunt komt de uittredende bundel niet werkelijk samen."
+        },
+        {
+          "answer": "Het beeld blijft virtueel en wordt omgekeerd.",
+          "message": "Bij het beginpunt is de voorwerpsafstand groter dan de brandpuntsafstand, waardoor het beeld werkelijk is."
+        },
+        {
+          "answer": "Het beeld verandert van virtueel in werkelijk.",
+          "message": "Dat hoort bij de omgekeerde beweging van het voorwerp."
+        }
+      ]
+    },
+    {
+      "id": "21-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je leest maxima van orden −4 en +4 in een gesimuleerd patroon af. Elke positie heeft een grens van 0,16 mm. Hoe groot is de conservatieve afleesgrens van de gemiddelde afstand per orde in mm? Tel de grenzen op bij het positieverschil.",
+      "answer": 0.04,
+      "solution": [
+        "De afleesgrenzen samen geven $0{,}32\\ \\text{mm}$ over acht tussenruimten. Per tussenruimte is dit $0{,}04\\ \\text{mm}$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "type": "decimal",
+      "unit": "mm",
+      "tolerance": 0.003,
+      "feedback": [
+        {
+          "answer": 0.02,
+          "message": "Neem beide posities mee in de onzekerheid van het verschil."
+        }
+      ]
+    },
+    {
+      "id": "21-T12",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee gelijke spleten hebben elk $25\\ \\text{µm}$ breedte bij een hartafstand van $125\\ \\text{µm}$. Geef de eerste positieve orde van het interferentiemodel die op een nul van de omhullende valt. De betrokken hoek is meetbaar.",
+      "answer": 5,
+      "solution": [
+        "Bij het eerste minimum van één spleet is $\\sin\\theta=\\lambda/a$. Het ideale maximum heeft die richting bij $m=d/a=5$, dus bij orde vijf."
+      ],
+      "topics": [
+        "diffraction"
+      ],
+      "type": "numeric",
+      "unit": "orde",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Nummer de maxima vanaf orde nul op de middenas. De verhoudingswaarde is direct de orde van het ontbrekende maximum."
+        }
+      ]
+    },
+    {
+      "id": "21-T13",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Twee plaatjes geven op hetzelfde scherm een kleinere franjeafstand voor plaatje B dan voor A. B heeft een onbekende hartafstand. De kleur van het licht kan per plaatje verschillen. Wat kun je uit deze metingen afleiden?",
+      "answer": "Voor B is de verhouding van golflengte tot hartafstand kleiner.",
+      "solution": [
+        "Voor gelijke schermafstand is $b\\approx L\\,\\lambda/d$. De gemeten franjeafstand vergelijkt dus de verhouding."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "type": "choice",
+      "choices": [
+        "Voor B is de verhouding van golflengte tot hartafstand kleiner.",
+        "De golflengte is voor B zeker kleiner.",
+        "De hartafstand is voor B zeker kleiner.",
+        "De golflengte is voor beide plaatjes gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De golflengte is voor B zeker kleiner.",
+          "message": "Ook een grotere hartafstand kan de kleinere franjeafstand veroorzaken."
+        },
+        {
+          "answer": "De hartafstand is voor B zeker kleiner.",
+          "message": "Bij gelijke golflengte zou een kleinere hartafstand juist grotere franjes geven."
+        },
+        {
+          "answer": "De golflengte is voor beide plaatjes gelijk.",
+          "message": "Uit de franjes alleen kun je de golflengte en hartafstand niet los vastleggen."
+        }
+      ]
+    },
+    {
+      "id": "21-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een ideaal beeldsysteem vervangt bij gelijkblijvende brandpuntsafstand zijn cirkelopening van $10\\ \\text{mm}$ door een opening van $5{,}0\\ \\text{mm}$. Bereken voor de nieuwe opening de Rayleigh-hoek in microradialen bij $500\\ \\text{nm}$. Rond af op hele microradialen.",
+      "answer": 122,
+      "solution": [
+        "$1{,}22(5{,}00\\cdot10^{-7}\\ \\text{m})/(5{,}0\\cdot10^{-3}\\ \\text{m})=1{,}22\\cdot10^{-4}\\ \\text{rad}=122\\ \\text{µrad}$."
+      ],
+      "topics": [
+        "diffraction"
+      ],
+      "type": "numeric",
+      "unit": "µrad",
+      "feedback": [
+        {
+          "answer": 61,
+          "message": "De waarde 61 microradialen hoort bij de oorspronkelijke opening. De halve diameter verdubbelt de hoek."
+        }
+      ]
+    },
+    {
+      "id": "21-T15",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Twee lichtmodellen leveren dezelfde brekingshoek voor rood licht bij een wateroppervlak. Model A voorspelt een lagere fasevoortplantingssnelheid in water dan in lucht, model B een hogere. Welke extra meting kan dit verschil toetsen?",
+      "answer": "Fasevoortplantingssnelheden in de twee media vergelijken.",
+      "solution": [
+        "Meet de onafhankelijke grootheid waarover de voorspellingen verschillen. De verhouding van de golflengten bij een gelijkblijvende frequentie kan die snelheidsvergelijking leveren."
+      ],
+      "topics": [
+        "models"
+      ],
+      "type": "choice",
+      "choices": [
+        "Een herhaling van de hoekmeting bij dezelfde lichtbron en opstelling.",
+        "De diameter van de invallende bundel meten.",
+        "Fasevoortplantingssnelheden in de twee media vergelijken.",
+        "De lichtsterkte van de lamp naast het water meten."
+      ],
+      "feedback": [
+        {
+          "answer": "Een herhaling van de hoekmeting bij dezelfde lichtbron en opstelling.",
+          "message": "De twee modellen geven bij die meting dezelfde voorspelling."
+        },
+        {
+          "answer": "De diameter van de invallende bundel meten.",
+          "message": "De diameter levert op zichzelf geen vergelijking van voortplantingssnelheden."
+        },
+        {
+          "answer": "De lichtsterkte van de lamp naast het water meten.",
+          "message": "De gemeten sterkte van de bron maakt geen onderscheid tussen de voorspelde snelheden."
+        }
+      ]
+    }
+  ]
+}

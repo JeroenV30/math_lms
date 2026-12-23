@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 117 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 114 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 39 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 36 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **117** |
+| | **Totaal** | **114** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 20–22, *Licht en golven*.
+De volgende batch is Natuurkunde & chemie 23–25, *Moderne natuurkunde*.
+
+## Afgerond · Licht en golven
+
+Natuurkunde & chemie 20–22 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen en twaalf diagrammen.
+
+- 20 · [Golven en geluid](../content/domains/natuurkunde-en-chemie/modules/20-golven-en-geluid/module.json). Je volgt met een verplaatsbaar meetpunt hoe twee golven samen een staande golf vormen. In het practicum vergelijk je de geluidssnelheid bij twee frequenties.
+- 21 · [Licht, interferentie en optica](../content/domains/natuurkunde-en-chemie/modules/21-licht-interferentie-en-optica/module.json). Je onderzoekt lichtbreking, beeldvorming en interferentie. Uit de afstand tussen lichte franjes achter een dubbelspleet bepaal je de golflengte.
+- 22 · [Het elektromagnetisch spectrum](../content/domains/natuurkunde-en-chemie/modules/22-het-elektromagnetisch-spectrum/module.json). Je verbindt frequentie en golflengte in het elektromagnetisch spectrum en onderzoekt met een virtuele spectrometer hoeveel licht een filter bij drie golflengten doorlaat.
 
 ## Afgerond · Elektriciteit en magnetisme
 

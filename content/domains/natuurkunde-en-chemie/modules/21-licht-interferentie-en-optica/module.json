@@ -3,10 +3,10 @@
   "slug": "licht-interferentie-en-optica",
   "title": "Licht, interferentie en optica",
   "part": 7,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende tot negentiende eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 195,
   "prerequisites": [
     20
   ],
@@ -16,7 +16,45 @@
     "interference",
     "diffraction"
   ],
-  "core_question": "Is licht een stroom deeltjes of een golf, en welk experiment beslist dat?",
-  "summary": "Breking en lenzen, de dubbelspleetproef van Young, buiging en de strijd tussen de deeltjes- en de golftheorie van het licht.",
-  "lessons": []
+  "core_question": "Welke verschijnselen kun je met lichtstralen verklaren en wanneer heeft je voorspelling de fase van een lichtgolf nodig?",
+  "summary": "Van Youngs franjes in een schaduw ga je naar breking, beeldvorming en buiging. Met gesimuleerde dubbelspleetgegevens toets je het verband tussen schermafstand en franjeafstand en bepaal je de golflengte.",
+  "learning_goals": [
+    "Je berekent brekingshoeken en grenshoeken met de normaal als referentie en verklaart hoe de golflengte bij een overgang verandert.",
+    "Je berekent de plaats, stand en vergroting van reële en virtuele beelden van een dunne lens.",
+    "Je verklaart maxima en minima door superpositie en berekent de franjeafstand van een dubbelspleet.",
+    "Je onderscheidt de spleetbreedte van de hartafstand en beoordeelt de invloed van buiging op de optische resolutie.",
+    "Je leidt een golflengte uit meetgegevens af en toetst een modelvoorspelling met meetonzekerheid.",
+    "Je legt uit welke waarnemingen van Young en Arago bijdroegen aan de toetsing van de golfbeschrijving van licht."
+  ],
+  "glossary": [
+    {"term": "Normaal", "definition": "Lijn loodrecht op het oppervlak bij het punt waar het licht invalt."},
+    {"term": "Brekingsindex", "definition": "Verhouding van de vacuümsnelheid van licht tot de fasevoortplantingssnelheid in een medium bij een gegeven frequentie."},
+    {"term": "Grenshoek", "definition": "Invalshoek waarbij de gebroken straal bij een overgang naar lagere index langs het grensvlak loopt."},
+    {"term": "Brandpuntsafstand", "definition": "Getekende afstand van het lensvlak tot het brandpunt in het model van de dunne lens."},
+    {"term": "Virtueel beeld", "definition": "Beeld waaruit uittredende stralen lijken te komen als je ze terugverlengt."},
+    {"term": "Coherentie", "definition": "Samenhang waarbij het relatieve faseverschil tijdens de meting voldoende stabiel blijft om interferentie zichtbaar te maken."},
+    {"term": "Padverschil", "definition": "Verschil tussen twee afgelegde weglengten. In hetzelfde uniforme medium bepaalt het samen met de golflengte het extra faseverschil."},
+    {"term": "Intensiteit", "definition": "Gemiddeld overgedragen energie per tijd en per oppervlakte loodrecht op de voortplantingsrichting."},
+    {"term": "Buiging", "definition": "Hoekspreiding van een golf bij een opening of obstakel door superpositie van bijdragen met verschillende fasen."},
+    {"term": "Rayleighcriterium", "definition": "Gebruikelijke resolutiegrens bij twee even heldere, onderling incoherente puntbronnen door een cirkelopening. Het maximum van het ene beeld ligt dan bij het eerste minimum van het andere."}
+  ],
+  "formulas": [
+    {"name": "Wet van Snellius", "latex": "n_1\\sin\\theta_1=n_2\\sin\\theta_2", "usage": "Hoeken gemeten ten opzichte van de normaal."},
+    {"name": "Dunne-lensformule", "latex": "\\frac{1}{f}=\\frac{1}{s}+\\frac{1}{s'}", "usage": "Gebruik getekende afstanden. Voor een virtueel beeld is de beeldafstand negatief."},
+    {"name": "Franjeafstand", "latex": "\\Delta y\\approx\\frac{\\lambda L}{d}", "usage": "Afstand tussen aangrenzende dubbelspleetmaxima dicht bij de middenas in het verre veld."},
+    {"name": "Minima van één spleet", "latex": "a\\sin\\theta=p\\lambda", "usage": "Voor een uniform belichte spleet in het verre veld en voor gehele orden ongelijk aan nul."},
+    {"name": "Rayleighcriterium", "latex": "\\theta\\approx1{,}22\\frac{\\lambda}{D}", "usage": "Hoekscheiding in radialen bij een ideale cirkelopening."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Franjes in de schaduw", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "breking", "title": "Reflectie en breking", "file": "02-breking.md", "kind": "theory"},
+    {"slug": "lenzen", "title": "Lenzen en beeldvorming", "file": "03-lenzen.md", "kind": "theory"},
+    {"slug": "interferentie", "title": "Van padverschil naar franjes", "file": "04-interferentie.md", "kind": "theory"},
+    {"slug": "buiging", "title": "Buiging en resolutie", "file": "05-buiging.md", "kind": "theory"},
+    {"slug": "geschiedenis", "title": "Hoe de golfbeschrijving werd getoetst", "file": "06-geschiedenis.md", "kind": "history"},
+    {"slug": "practicum", "title": "Een golflengte uit meetgegevens", "file": "07-practicum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Van lichtstraal naar golfpatroon", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["huygens-traite-lumiere-1690", "newton-opticks-1704", "young-bakerian-lichtinterferentie-1803", "fresnel-buiging-1819"],
+  "people": ["christiaan-huygens", "newton", "thomas-young", "augustin-jean-fresnel"]
 }

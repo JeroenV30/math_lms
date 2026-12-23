@@ -3,12 +3,13 @@
   "slug": "het-elektromagnetisch-spectrum",
   "title": "Het elektromagnetisch spectrum",
   "part": 7,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     19,
+    20,
     21
   ],
   "topics": [
@@ -17,6 +18,141 @@
     "spectroscopy"
   ],
   "core_question": "Hoe weet je dat radiogolven, licht en röntgenstraling dezelfde soort golf zijn?",
-  "summary": "Maxwells voorspelling, de proeven van Hertz, metingen van de lichtsnelheid en de spectrale ontleding van licht.",
-  "lessons": []
+  "summary": "Van de optische lichtsnelheidsmetingen en de proeven van Hertz naar één elektromagnetisch spectrum. Je rekent met fotonenergie en toetst een verschil in transmissie aan de hand van meetgegevens.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een antenne voor de Melkweg",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "velden-en-golven",
+      "title": "Voortplanting van elektrische en magnetische velden",
+      "file": "02-velden-en-golven.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lichtsnelheid",
+      "title": "De snelheid van licht meten",
+      "file": "03-lichtsnelheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "spectrum-en-fotonen",
+      "title": "Frequentie, golflengte en fotonenergie",
+      "file": "04-spectrum-en-fotonen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "spectroscopie",
+      "title": "Spectra meten en lezen",
+      "file": "05-spectroscopie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van lichtlooptijd tot radiogolf",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum",
+      "title": "Een filter toetsen met transmissiedata",
+      "file": "07-datapracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van veldgolf naar meetresultaat",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt uitleggen hoe veldrichting, polarisatie en voortplantingssnelheid het elektromagnetische golfmodel toetsbaar maken.",
+    "Je kunt golflengte, frequentie, looptijd en snelheid met consistente eenheden uit metingen afleiden.",
+    "Je kunt de spectrumbanden ordenen en golflengte of frequentie vertalen naar de energie per foton.",
+    "Je kunt beschrijven hoe onafhankelijke optische metingen, Maxwells veldmodel en Hertz' proeven met elkaar samenhangen.",
+    "Je kunt emissie, absorptie en een continuüm herkennen en verklaren waarom spectrometerijking en resolutie ertoe doen.",
+    "Je kunt achtergrondgecorrigeerde transmissie bepalen en onzekerheidsintervallen vergelijken om een meetconclusie te begrenzen."
+  ],
+  "glossary": [
+    {
+      "term": "Elektromagnetische golf",
+      "definition": "Lopend patroon van een veranderend elektrisch en magnetisch veld."
+    },
+    {
+      "term": "Polarisatie",
+      "definition": "Het patroon waarmee de elektrische veldvector dwars op de voortplantingsrichting in de tijd verandert."
+    },
+    {
+      "term": "Frequentie",
+      "definition": "Aantal perioden per seconde, gemeten in hertz."
+    },
+    {
+      "term": "Golflengte",
+      "definition": "Afstand tussen opeenvolgende punten met dezelfde fase in een periodiek golfpatroon."
+    },
+    {
+      "term": "Lichtsnelheid in vacuüm",
+      "definition": "Dezelfde voortplantingssnelheid voor alle elektromagnetische golven in vacuüm, in het SI exact 299 792 458 m/s."
+    },
+    {
+      "term": "Fotonenergie",
+      "definition": "Energie van één stralingskwant, evenredig met zijn frequentie."
+    },
+    {
+      "term": "Spectroscopie",
+      "definition": "Meten en interpreteren hoe een signaal verdeeld is over golflengte of frequentie."
+    },
+    {
+      "term": "Absorptielijn",
+      "definition": "Een smalle daling in een spectrum door absorptie op een bepaalde frequentie."
+    },
+    {
+      "term": "Transmissie",
+      "definition": "Fractie van een invallend signaal die bij de gekozen meetgeometrie wordt doorgelaten."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Golfsnelheid",
+      "latex": "v=f\\lambda",
+      "usage": "Vermenigvuldig de afstand per periode met het aantal perioden per seconde. In vacuüm is de snelheid c."
+    },
+    {
+      "name": "Rondreistijd",
+      "latex": "v=\\frac{2L}{\\Delta t}",
+      "usage": "Gebruik L als de enkele afstand naar een reflector op een symmetrische baan."
+    },
+    {
+      "name": "Fotonenergie",
+      "latex": "E_\\mathrm{f}=hf=\\frac{hc}{\\lambda_0}",
+      "usage": "Gebruik de vacuümgolflengte voor de tweede gelijkheid."
+    },
+    {
+      "name": "Traliemaxima",
+      "latex": "d\\sin\\theta=m\\lambda",
+      "usage": "Voor loodrechte inval en maxima in orde m."
+    },
+    {
+      "name": "Gecorrigeerde transmissie",
+      "latex": "T=\\frac{F-B}{R-B}",
+      "usage": "Trek de achtergrond B af bij filtertelling F en referentietelling R."
+    }
+  ],
+  "timeline": [
+    "romer-lichtsnelheid-1676",
+    "fizeau-lichtsnelheid-1849",
+    "maxwell-dynamische-veldtheorie-1865",
+    "hertz-elektromagnetische-golven-1886",
+    "meter-lichtsnelheid-1983"
+  ],
+  "people": [
+    "ole-romer",
+    "hippolyte-fizeau",
+    "james-clerk-maxwell",
+    "heinrich-hertz"
+  ]
 }

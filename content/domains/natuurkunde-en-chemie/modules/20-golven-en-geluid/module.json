@@ -3,7 +3,7 @@
   "slug": "golven-en-geluid",
   "title": "Golven en geluid",
   "part": 7,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende tot negentiende eeuw",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
@@ -18,5 +18,52 @@
   ],
   "core_question": "Wat plant zich voort als een golf, en wat wordt er eigenlijk verplaatst?",
   "summary": "Golfsnelheid, frequentie en golflengte, superpositie, staande golven en geluid, tot en met het Doppler-effect.",
-  "lessons": []
+  "learning_goals": [
+    "Je onderscheidt de voortplanting van een golf van de plaatselijke beweging van het medium.",
+    "Je leidt amplitude, frequentie, periode, golflengte en golfsnelheid af uit plaats- en tijdmetingen.",
+    "Je voorspelt de uitwijking en het faseverband als kleine golven samenkomen.",
+    "Je herkent knopen en buiken en berekent eigenfrequenties van ideale snaren en luchtkolommen.",
+    "Je verklaart en berekent de dopplerverschuiving voor een bewegende geluidsbron of ontvanger.",
+    "Je legt uit hoe metingen aan snaren, treinbeweging en stofpatronen het golfmodel toetsbaar maakten.",
+    "Je schat de geluidssnelheid uit drukmetingen en vergelijkt haar met een voorspelling binnen de meetmarge."
+  ],
+  "glossary": [
+    {"term": "Transversale golf", "definition": "Golf waarbij de lokale trilling loodrecht staat op de voortplantingsrichting."},
+    {"term": "Longitudinale golf", "definition": "Golf waarbij de lokale trilling langs de voortplantingsrichting loopt."},
+    {"term": "Uitwijking", "definition": "Momentane positie ten opzichte van de evenwichtsstand, met een teken voor de gekozen richting."},
+    {"term": "Amplitude", "definition": "Grootste grootte van de uitwijking vanaf de evenwichtsstand."},
+    {"term": "Periode", "definition": "Tijd waarin op een vaste plaats één volledige cyclus doorlopen wordt."},
+    {"term": "Frequentie", "definition": "Aantal cycli per seconde, gemeten in hertz."},
+    {"term": "Golflengte", "definition": "Afstand tussen de dichtst bij elkaar gelegen plaatsen met dezelfde fase in een periodiek golfpatroon."},
+    {"term": "Fase", "definition": "Stand binnen een cyclus. Eén hele cyclus brengt dezelfde fase terug."},
+    {"term": "Superpositie", "definition": "Optelling van bijdragen aan de uitwijking of drukafwijking op dezelfde plaats en tijd."},
+    {"term": "Interferentie", "definition": "Plaatselijke versterking of verzwakking van golven door hun faseverschil."},
+    {"term": "Staande golf", "definition": "Golfpatroon met vaste plaatsen waar de amplitude nul of lokaal maximaal is."},
+    {"term": "Knoop", "definition": "Plaats waar de beschouwde grootheid in een ideale staande golf voortdurend nul uitwijking heeft."},
+    {"term": "Buik", "definition": "Plaats waar de amplitude van de beschouwde grootheid lokaal maximaal is."},
+    {"term": "Resonantie", "definition": "Relatief sterke reactie wanneer een aandrijving dicht bij een eigenfrequentie ligt."},
+    {"term": "Harmonische", "definition": "Trillingsvorm met een frequentie die een geheel veelvoud is van de grondfrequentie."},
+    {"term": "Dopplereffect", "definition": "Verschuiving van de ontvangen frequentie wanneer bron of ontvanger langs de onderlinge verbindingsrichting beweegt."}
+  ],
+  "formulas": [
+    {"name": "Frequentie", "latex": "f=\\frac{1}{T}", "usage": "Bereken frequentie in hertz uit de periode in seconde."},
+    {"name": "Snelheid van een lopende golf", "latex": "v=f\\lambda", "usage": "Verbind de ruimtelijke en de temporele herhaling."},
+    {"name": "Superpositie", "latex": "y=y_1+y_2", "usage": "Tel op dezelfde plaats en tijd de bijdragen met hun teken op."},
+    {"name": "Snaar met vaste uiteinden", "latex": "f_n=\\frac{nv}{2L}", "usage": "Bereken de frequentie van een modus met n buiken bij constante golfsnelheid."},
+    {"name": "Open-gesloten buis", "latex": "f_n=\\frac{nv}{4L}", "usage": "De verschillende randvoorwaarden laten alleen oneven positieve gehele waarden voor n toe."},
+    {"name": "Naderende geluidsbron", "latex": "f_{\\mathrm{ont}}=f_s\\frac{v}{v-u_s}", "usage": "Bereken de verschuiving in stilstaande lucht voor een stilstaande ontvanger recht voor de bron."},
+    {"name": "Naderende ontvanger", "latex": "f_{\\mathrm{ont}}=f_s\\frac{v+u_o}{v}", "usage": "Bereken de verschuiving in stilstaande lucht als de bron stilstaat en de ontvanger haar nadert."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Kundts buis", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "lopende-golven", "title": "Lopende golven", "file": "02-lopende-golven.md", "kind": "theory"},
+    {"slug": "superpositie", "title": "Superpositie en fase", "file": "03-superpositie.md", "kind": "theory"},
+    {"slug": "staande-golven", "title": "Staande golven en resonantie", "file": "04-staande-golven.md", "kind": "theory"},
+    {"slug": "geluid-en-doppler", "title": "Geluid en het dopplereffect", "file": "05-geluid-en-doppler.md", "kind": "theory"},
+    {"slug": "geschiedenis", "title": "Snaren, treinen en stofpatronen", "file": "06-geschiedenis.md", "kind": "history"},
+    {"slug": "datapracticum", "title": "Datapracticum geluidssnelheid", "file": "07-datapracticum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["mersenne-harmonie-universelle", "doppler-principe-1842", "buys-ballot-spoorproef-1845", "kundt-stofpatronen-1866"],
+  "people": ["marin-mersenne", "christian-doppler", "christophorus-buys-ballot", "august-kundt"]
 }

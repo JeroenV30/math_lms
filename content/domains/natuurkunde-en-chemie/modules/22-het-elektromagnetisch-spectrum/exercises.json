@@ -1,0 +1,900 @@
+{
+  "exercises": [
+    {
+      "id": "22-001",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een bron bereikt volgens een sterrenmodel elke dag vier minuten eerder haar maximum. Hoeveel minuten vroeger komt het maximum na zes etmalen?",
+      "answer": 24,
+      "solution": [
+        "Tel zes verschuivingen van vier minuten op. Samen is dat 24 min."
+      ],
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Tussen het eerste moment en zes etmalen later liggen zes volledige etmalen."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "min",
+      "hints": [
+        "Tel het aantal verstreken etmalen."
+      ]
+    },
+    {
+      "id": "22-002",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een richtantenne vangt een radiosignaal op. Bij de ontvanger hoor je ruis. Welke beschrijving van het traject klopt?",
+      "answer": "De antenne zet een radiogolf om in een elektrisch signaal. De luidspreker maakt daar een geluidsgolf van.",
+      "solution": [
+        "Het laatste gedeelte van het traject is een geluidsgolf in lucht. Het aankomende signaal kan door vacuüm reizen."
+      ],
+      "feedback": [
+        {
+          "answer": "Er komt een drukgolf aan bij de antenne. De ontvanger zet die via zijn elektronica weer om in hoorbaar geluid.",
+          "message": "Een antenne ontvangt elektromagnetische straling."
+        },
+        {
+          "answer": "De luidspreker versterkt de radiogolf en je oor ontvangt die golf.",
+          "message": "Een luidspreker brengt lucht in trilling. Je oor reageert op drukverschillen."
+        },
+        {
+          "answer": "De lucht rond de antenne is noodzakelijk voor de voortplanting van de radiogolf.",
+          "message": "Voor radio is geen materieel medium vereist."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Er komt een drukgolf aan bij de antenne. De ontvanger zet die via zijn elektronica weer om in hoorbaar geluid.",
+        "De antenne zet een radiogolf om in een elektrisch signaal. De luidspreker maakt daar een geluidsgolf van.",
+        "De luidspreker versterkt de radiogolf en je oor ontvangt die golf.",
+        "De lucht rond de antenne is noodzakelijk voor de voortplanting van de radiogolf."
+      ]
+    },
+    {
+      "id": "22-003",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een vlakke golf legt in $8{,}0\\ \\text{ns}$ één golflengte af. De golflengte is $2{,}4\\ \\text{m}$. Bereken haar snelheid in meter per nanoseconde.",
+      "answer": 0.3,
+      "solution": [
+        "$2{,}4\\ \\text{m}/(8{,}0\\ \\text{ns}) = 0{,}30\\ \\text{m/ns}$."
+      ],
+      "feedback": [
+        {
+          "answer": 3.33,
+          "message": "Die waarde komt uit tijd gedeeld door afstand en heeft de eenheid ns/m."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "m/ns",
+      "hints": [
+        "Deel de afgelegde afstand door het tijdsinterval."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "22-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij een vlakke lineair gepolariseerde golf in vacuüm loopt de golf naar het oosten. Het elektrische veld trilt verticaal. Langs welke as trilt het magnetische veld?",
+      "answer": "Noord-zuid, loodrecht op de beide gegeven assen.",
+      "solution": [
+        "Een noord-zuidas staat loodrecht op zowel een verticale as als een oost-westas."
+      ],
+      "feedback": [
+        {
+          "answer": "Verticaal, langs dezelfde as als het elektrische veld.",
+          "message": "De elektrische en magnetische trillingsassen staan onderling loodrecht."
+        },
+        {
+          "answer": "Oost-west, langs de voortplantingsas.",
+          "message": "Het magnetische veld is ook transversaal."
+        },
+        {
+          "answer": "Dat kun je zonder de amplitude niet bepalen.",
+          "message": "De geometrie volgt uit de twee gegeven richtingen."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Verticaal, langs dezelfde as als het elektrische veld.",
+        "Oost-west, langs de voortplantingsas.",
+        "Dat kun je zonder de amplitude niet bepalen.",
+        "Noord-zuid, loodrecht op de beide gegeven assen."
+      ]
+    },
+    {
+      "id": "22-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale detector ontvangt $120\\ \\mu\\text{W}$ wanneer zijn as evenwijdig is aan het elektrische veld van een lineair gepolariseerde golf. Bereken het ontvangen vermogen in µW bij $60^\\circ$, met $\\cos 60^\\circ=0{,}50$ en de vermogensfractie $\\cos^2\\theta$.",
+      "answer": 30,
+      "solution": [
+        "De fractie is $0{,}50^2=0{,}25$. Het ontvangen vermogen is $0{,}25 \\cdot 120\\ \\mu\\text{W}=30\\ \\mu\\text{W}$."
+      ],
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Het vermogen volgt het kwadraat van de geprojecteerde veldamplitude."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "µW",
+      "hints": [
+        "Kwadrateer eerst de verhouding van de amplitudes."
+      ]
+    },
+    {
+      "id": "22-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een detector voor lineair gepolariseerde golven geeft bij $90^\\circ$ een klein restsignaal. Welke gevolgtrekking is het best onderbouwd?",
+      "answer": "Een achtergrondmeting kan helpen de restbijdrage te verklaren.",
+      "solution": [
+        "Een achtergrondmeting en een reeks hoeken helpen verklaringen voor het restsignaal van elkaar te onderscheiden."
+      ],
+      "feedback": [
+        {
+          "answer": "De golf heeft daardoor bewezen uitsluitend een magnetisch veld.",
+          "message": "Een elektrische restaflezing kan door reflecties of detectorrespons komen."
+        },
+        {
+          "answer": "Het resterende vermogen moet ontstaan door één specifieke reflectie.",
+          "message": "Een enkele hoekmeting kan die ene oorzaak niet aanwijzen."
+        },
+        {
+          "answer": "Het gemeten vermogen hoort altijd evenredig te zijn met de veldamplitude.",
+          "message": "De ideale voorspelling is evenredig met het kwadraat van de geprojecteerde amplitude."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Een achtergrondmeting kan helpen de restbijdrage te verklaren.",
+        "De golf heeft daardoor bewezen uitsluitend een magnetisch veld.",
+        "Het resterende vermogen moet ontstaan door één specifieke reflectie.",
+        "Het gemeten vermogen hoort altijd evenredig te zijn met de veldamplitude."
+      ]
+    },
+    {
+      "id": "22-007",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Drie opeenvolgende knopen in een staand elektrisch golfpatroon liggen op $0{,}20\\ \\text{m}$, $0{,}55\\ \\text{m}$ en $0{,}90\\ \\text{m}$. Hoe groot is de golflengte in meter?",
+      "answer": 0.7,
+      "solution": [
+        "De knoopafstand is $0{,}35\\ \\text{m}$. Dat is een halve golflengte, dus $\\lambda=0{,}70\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.35,
+          "message": "Je hebt de afstand tussen twee opeenvolgende knopen afgelezen. Voor de golflengte verdubbel je die."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "m",
+      "hints": [
+        "Tel hoeveel intervallen er tussen de eerste en laatste knoop liggen."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "22-008",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Orden de stappen op volgorde van waarneming naar snelheid als je een staand golfpatroon en een onafhankelijk gemeten frequentie hebt.",
+      "answer": [
+        "Lokaliseer opeenvolgende knopen.",
+        "Bepaal hun gemiddelde onderlinge afstand.",
+        "Verdubbel de knoopafstand tot een golflengte.",
+        "Vermenigvuldig de golflengte met de frequentie."
+      ],
+      "solution": [
+        "Meet eerst posities. Bereken daaruit de halve golflengte en vervolgens de golflengte. Pas met de golflengte levert vermenigvuldigen met de frequentie de voortplantingssnelheid."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lokaliseer opeenvolgende knopen.",
+            "Bepaal hun gemiddelde onderlinge afstand.",
+            "Vermenigvuldig de golflengte met de frequentie.",
+            "Verdubbel de knoopafstand tot een golflengte."
+          ],
+          "message": "Werk eerst van knoopafstand naar golflengte om de snelheid niet te halveren."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ]
+    },
+    {
+      "id": "22-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lichtpuls gaat in vacuüm heen en terug naar een spiegel op $4{,}5\\ \\text{m}$. Gebruik $c=0{,}30\\ \\text{m/ns}$. Hoe lang duurt de hele reis in ns?",
+      "answer": 30,
+      "solution": [
+        "De totale reis is $9{,}0\\ \\text{m}$. Deel door $0{,}30\\ \\text{m/ns}$ om $30\\ \\text{ns}$ te vinden."
+      ],
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "Dat is de tijd voor één richting."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "ns",
+      "hints": [
+        "Tel beide delen van de reis op."
+      ]
+    },
+    {
+      "id": "22-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een puls in vacuüm lijkt consequent te lang onderweg. Verbindingen in het instrument blijken een vaste extra tijd toe te voegen. Wat gebeurt er met de berekende snelheid bij gebruik van de ruwe tijd?",
+      "answer": "Ze wordt te klein doordat de gemeten tijd te groot is.",
+      "solution": [
+        "Bij vaste afstand verkleint een te grote noemer de uitkomst."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze wordt te groot doordat de gemeten reistijd in de teller staat.",
+          "message": "Tijd staat in de noemer van afstand gedeeld door tijd."
+        },
+        {
+          "answer": "Ze blijft gelijk omdat de afstand geen fout bevat.",
+          "message": "Een juiste afstand kan de tijdsfout niet wegnemen."
+        },
+        {
+          "answer": "De richting van de fout hangt af van de eenheid ns of s.",
+          "message": "De keuze van eenheid verandert de richting van de afwijking niet."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "choices": [
+        "Ze wordt te groot doordat de gemeten reistijd in de teller staat.",
+        "Ze blijft gelijk omdat de afstand geen fout bevat.",
+        "Ze wordt te klein doordat de gemeten tijd te groot is.",
+        "De richting van de fout hangt af van de eenheid ns of s."
+      ]
+    },
+    {
+      "id": "22-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een model van Fizeau heeft een spiegel op $6{,}00\\ \\text{km}$ en een wiel met 500 tanden en 500 openingen. Het eerste minimum is bij $25{,}0$ omwentelingen per seconde. Bereken de snelheid in duizend km/s.",
+      "answer": 300,
+      "solution": [
+        "De opening verschuift naar de volgende tand in $1/(1000 \\cdot 25{,}0\\ \\text{s}^{-1})=40{,}0\\ \\mu\\text{s}$. De ronde reis is $12{,}0\\ \\text{km}$. De snelheid is $300\\,000\\ \\text{km/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 150,
+          "message": "Er zijn 1000 halve tandperioden per omwenteling en het licht reist 12 km."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "duizend km/s",
+      "hints": [
+        "Bereken de tijd om een halve tandperiode verder te draaien."
+      ]
+    },
+    {
+      "id": "22-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Bij Fizeaus wiel staan na een opening telkens een tand en weer een opening. De rotatiefrequentie van het eerste minimum wordt verdubbeld. Wat verwacht je bij het ideale model voor de teruggaande bundel?",
+      "answer": "De bundel komt door de volgende opening. Er is weer een maximum.",
+      "solution": [
+        "Bij het eerste minimum schuift het wiel van opening naar tand. Bij dubbele frequentie schuift het over dezelfde reistijd over een volle tandperiode door."
+      ],
+      "feedback": [
+        {
+          "answer": "Het licht verdwijnt opnieuw omdat de eerstvolgende tand nog op dezelfde plek terugkomt.",
+          "message": "Het wiel beweegt in dezelfde reistijd twee keer zo ver door."
+        },
+        {
+          "answer": "Het licht stopt bij het reflecteren doordat de reistijd halveert.",
+          "message": "De afgelegde route van het licht blijft dezelfde."
+        },
+        {
+          "answer": "De stand wordt willekeurig omdat de fase bij elke puls verloren gaat.",
+          "message": "De doorgang van het uitgezonden licht bepaalt de fase van het wiel bij vertrek."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "choices": [
+        "Het licht verdwijnt opnieuw omdat de eerstvolgende tand nog op dezelfde plek terugkomt.",
+        "De bundel komt door de volgende opening. Er is weer een maximum.",
+        "Het licht stopt bij het reflecteren doordat de reistijd halveert.",
+        "De stand wordt willekeurig omdat de fase bij elke puls verloren gaat."
+      ]
+    },
+    {
+      "id": "22-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij een radio-onderzoek geven een kalibreerliniaal en een staand golfpatroon een afstand van $0{,}60\\ \\text{m}$ tussen opeenvolgende knopen. Een frequentiemeter leest $250\\ \\text{MHz}$. Bereken de snelheid in miljoen m/s.",
+      "answer": 300,
+      "solution": [
+        "$\\lambda=1{,}20\\ \\text{m}$. Vermenigvuldig $1{,}20\\ \\text{m}$ met $250$ miljoen per seconde om $300$ miljoen m/s te vinden."
+      ],
+      "feedback": [
+        {
+          "answer": 150,
+          "message": "De knoopafstand is de halve golflengte."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "miljoen m/s",
+      "hints": [
+        "Zet eerst de gemeten knoopafstand om in een golflengte."
+      ]
+    },
+    {
+      "id": "22-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een optische golf heeft in vacuüm $\\lambda_0=630\\ \\text{nm}$. Zij valt in een transparant materiaal met brekingsindex $1{,}50$ bij die frequentie. Bereken de golflengte in het materiaal in nm.",
+      "answer": 420,
+      "solution": [
+        "De frequentie blijft gelijk, terwijl de fasesnelheid afneemt met een factor $1{,}50$. De golflengte wordt $630\\ \\text{nm}/1{,}50=420\\ \\text{nm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 945,
+          "message": "Bij gelijkblijvende frequentie maakt een kleinere snelheid de golflengte korter."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "unit": "nm",
+      "hints": [
+        "Gebruik de verhouding van de fasesnelheden."
+      ]
+    },
+    {
+      "id": "22-015",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een signaal heeft in vacuüm een golflengte van $5{,}00\\ \\text{cm}$. Neem $c=3{,}00\\times10^8\\ \\text{m/s}$. Bereken de frequentie in GHz.",
+      "answer": 6,
+      "solution": [
+        "$5{,}00\\ \\text{cm}=0{,}0500\\ \\text{m}$. Delen van de snelheid door die afstand levert $6{,}00 \\times 10^9\\ \\text{Hz}$ of $6{,}00\\ \\text{GHz}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.06,
+          "message": "De golflengte moet van centimeter naar meter voordat je de snelheidswaarde gebruikt."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "GHz",
+      "hints": [
+        "Een gigahertz is een miljard perioden per seconde."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "22-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij een vaste brandtijd leveren twee monochromatische lampen evenveel energie. De ene lamp heeft een hogere frequentie. Welke bron zendt meer fotonen uit?",
+      "answer": "De bron met de lagere frequentie, vanwege de lagere fotonenergie.",
+      "solution": [
+        "Bij gelijk totaal is het aantal fotonen omgekeerd evenredig met de energie per foton."
+      ],
+      "feedback": [
+        {
+          "answer": "De bron met de hogere frequentie, want haar fotonen zijn energieker.",
+          "message": "Bij gelijkblijvende totale energie zijn er juist minder van de energiekere fotonen nodig."
+        },
+        {
+          "answer": "Beide evenveel omdat de totale energie gelijk is.",
+          "message": "De fotonenergie hangt af van de frequentie."
+        },
+        {
+          "answer": "Dat hangt uitsluitend af van de vacuümsnelheid van de twee bundels.",
+          "message": "De vacuümsnelheid is voor beide gelijk. Vergelijk de energie per foton."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "De bron met de hogere frequentie, want haar fotonen zijn energieker.",
+        "Beide evenveel omdat de totale energie gelijk is.",
+        "Dat hangt uitsluitend af van de vacuümsnelheid van de twee bundels.",
+        "De bron met de lagere frequentie, vanwege de lagere fotonenergie."
+      ]
+    },
+    {
+      "id": "22-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een foton heeft een vacuümgolflengte van $310\\ \\text{nm}$. Gebruik $hc \\approx 1240\\ \\text{eV}\\,\\text{nm}$. Bereken de energie in eV.",
+      "answer": 4,
+      "solution": [
+        "$1240\\ \\text{eV}\\,\\text{nm}/(310\\ \\text{nm})=4{,}00\\ \\text{eV}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.25,
+          "message": "Die getalswaarde komt overeen met de omgekeerde verhouding."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "eV",
+      "hints": [
+        "Deel de constante door de golflengte."
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "22-018",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een foton draagt $2{,}00\\ \\text{aJ}$, met $1\\ \\text{aJ}=10^{-18}\\ \\text{J}$. Neem $1\\ \\text{eV}=0{,}1602\\ \\text{aJ}$. Bereken de energie van dit foton in eV, afgerond op één decimaal.",
+      "answer": 12.5,
+      "solution": [
+        "Deel $2{,}00\\ \\text{aJ}$ door $0{,}1602\\ \\text{aJ}$ per eV. Dat geeft ongeveer $12{,}48\\ \\text{eV}$, afgerond $12{,}5\\ \\text{eV}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.32,
+          "message": "Vermenigvuldigen met 0,1602 helpt bij omrekenen van eV naar aJ. Hier ga je de andere kant op."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "unit": "eV",
+      "hints": [
+        "Bepaal hoeveel porties van 0,1602 aJ in 2,00 aJ passen."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "22-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee fotonen hebben dezelfde energie, terwijl één vrijkomt bij een overgang in een atoomkern en één bij een overgang van een binnenschilelektron. Welke classificatie is mogelijk?",
+      "answer": "De oorsprong kan verschillende labels gamma en röntgen opleveren.",
+      "solution": [
+        "De labels kunnen naar het emissieproces verwijzen. Een overlap van energiegebieden sluit verschillende labels niet uit."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide moeten röntgenfotonen zijn, omdat ze even snel voortplanten.",
+          "message": "De vacuümsnelheid onderscheidt geen spectrumbanden."
+        },
+        {
+          "answer": "De fotonen hebben verschillende frequenties doordat hun bron verschilt.",
+          "message": "Bij gelijke fotonenergie geeft Plancks verband gelijke frequenties."
+        },
+        {
+          "answer": "Bij gelijke energie kun je hun oorsprong uit de frequentie aflezen.",
+          "message": "Bij gelijke energie valt uit de frequentie geen verschil in oorsprong af te leiden."
+        }
+      ],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "choices": [
+        "Beide moeten röntgenfotonen zijn, omdat ze even snel voortplanten.",
+        "De fotonen hebben verschillende frequenties doordat hun bron verschilt.",
+        "De oorsprong kan verschillende labels gamma en röntgen opleveren.",
+        "Bij gelijke energie kun je hun oorsprong uit de frequentie aflezen."
+      ]
+    },
+    {
+      "id": "22-020",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een astronomisch instrument meet rond een verwachte infraroodband geen signaal. Bedenk twee toetsbare verklaringen die met de meting te maken hebben en geef voor elk een controle.",
+      "answer": "Onderzoek afzonderlijk de gevoeligheid van het instrument en de transmissie van de atmosfeer.",
+      "solution": [
+        "Gebruik een infraroodreferentie met een bekende band om te controleren of de instelling en detectorrespons kloppen. Vergelijk na aantoonbaar correcte ijking onder verschillende atmosferische omstandigheden of gebruik bestaande data van een instrument boven de atmosfeer. Zo kun je nagaan of de meetroute een bijdrage levert aan de afwezige aflezing."
+      ],
+      "feedback": [],
+      "topics": [
+        "electromagnetic-spectrum"
+      ],
+      "min_length": 55
+    },
+    {
+      "id": "22-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een tralie heeft een groefafstand van $1800\\ \\text{nm}$. Bij loodrechte inval en in de eerste orde meet je $\\sin\\theta=0{,}250$. Bereken de golflengte in nm.",
+      "answer": 450,
+      "solution": [
+        "In de eerste orde is $\\lambda=d\\sin\\theta$. Het product van $1800\\ \\text{nm}$ en 0,250 geeft $450\\ \\text{nm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 7200,
+          "message": "De sinus is de verhouding van golflengte tot groefafstand bij de eerste orde. Vermenigvuldig dus met de groefafstand."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "hints": [
+        "Gebruik het ordegetal één."
+      ]
+    },
+    {
+      "id": "22-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een spectrometer laat alleen een brede piek zien waar twee zeer nabije referentielijnen worden verwacht. Wat kun je uit die piek afleiden?",
+      "answer": "Bij onvoldoende resolutie kunnen twee lijnen één piek geven.",
+      "solution": [
+        "De geregistreerde vorm hangt af van de ware lijnstructuur en de respons. Uit één brede piek volgt zonder nadere informatie geen uniek aantal lijnen."
+      ],
+      "feedback": [
+        {
+          "answer": "De tweede lijn is afwezig omdat de grafiek één maximum laat zien.",
+          "message": "Een eindige instrumentbreedte kan twee maxima laten samenvloeien."
+        },
+        {
+          "answer": "De spectrometer heeft daar per se een foute golflengteschaal.",
+          "message": "Ook een correct geijkte spectrometer kan twee nabije lijnen onvoldoende scheiden."
+        },
+        {
+          "answer": "Door meer decimalen bij de positie te schrijven ontstaan twee opgeloste lijnen.",
+          "message": "Meer cijfers in de weergave verhogen het scheidend vermogen niet."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "Bij onvoldoende resolutie kunnen twee lijnen één piek geven.",
+        "De tweede lijn is afwezig omdat de grafiek één maximum laat zien.",
+        "De spectrometer heeft daar per se een foute golflengteschaal.",
+        "Door meer decimalen bij de positie te schrijven ontstaan twee opgeloste lijnen."
+      ]
+    },
+    {
+      "id": "22-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een spectrometer telt zonder monster 1010 en met monster 610. De achtergrond is bij beide metingen 10 tellingen. Bereken de gecorrigeerde transmissie in procent.",
+      "answer": 60,
+      "solution": [
+        "Het doorgelaten signaal is 600 tellingen en de referentie 1000 tellingen. De verhouding is 0,60. Vermenigvuldig met 100 procent."
+      ],
+      "feedback": [
+        {
+          "answer": 59.4,
+          "message": "Je hebt de filtertelling gecorrigeerd. Trek de achtergrond ook af van de referentietelling."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "%",
+      "hints": [
+        "Trek de achtergrond af vóór je de verhouding neemt."
+      ]
+    },
+    {
+      "id": "22-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij welke waarneming is de identificatie van een atoom in een gemeten zichtbaar lijnenspectrum het best onderbouwd?",
+      "answer": "Meerdere verwachte referentielijnen passen binnen de meetonzekerheid.",
+      "solution": [
+        "Een samenhangend lijnenpatroon en een controle van wat de opstelling zou moeten kunnen zien, verkleinen het aantal alternatieve verklaringen."
+      ],
+      "feedback": [
+        {
+          "answer": "Een heldere lijn ligt dichtbij één voorspelde lijn van het atoom.",
+          "message": "Een afzonderlijke overeenkomst kan toevallig zijn of door een andere stof komen."
+        },
+        {
+          "answer": "Het totale licht lijkt voor het oog dezelfde kleur te hebben als een referentielamp.",
+          "message": "Verschillende spectra kunnen dezelfde kleurindruk geven."
+        },
+        {
+          "answer": "Het spectrum heeft een vlak continuüm tussen twee lijnen.",
+          "message": "Dat is geen uniek patroon voor een bepaald atoom."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "Een heldere lijn ligt dichtbij één voorspelde lijn van het atoom.",
+        "Het totale licht lijkt voor het oog dezelfde kleur te hebben als een referentielamp.",
+        "Het spectrum heeft een vlak continuüm tussen twee lijnen.",
+        "Meerdere verwachte referentielijnen passen binnen de meetonzekerheid."
+      ]
+    },
+    {
+      "id": "22-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij een lokaal lineaire spectrometerschaal komt detectorpositie 100 overeen met 480 nm en positie 160 met 600 nm. Bereken in nm de golflengte bij positie 115.",
+      "answer": 510,
+      "solution": [
+        "Er liggen 60 positie-eenheden tussen de referenties en hun verschil in golflengte is 120 nm. Een toename van 15 posities is een kwart daarvan, dus 30 nm. Tel dat op bij 480 nm."
+      ],
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Dit is alleen de verschuiving gerekend vanaf positie 100. Tel de begingolflengte erbij."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "hints": [
+        "Bepaal welk deel van het interval tussen de referenties je hebt afgelegd."
+      ]
+    },
+    {
+      "id": "22-026",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een transmissiedip kan bij het monster horen of door de veranderende helderheid van de lamp worden veroorzaakt. Ontwerp een korte meetreeks die deze mogelijkheden helpt onderscheiden.",
+      "answer": "Wissel monster- en referentiemetingen af terwijl de spectrometerinstellingen gelijk blijven.",
+      "solution": [
+        "Meet de lege houder onmiddellijk voor en na het monster en neem ook een achtergrondmeting. Herhaal de reeks met dezelfde instellingen. Een dip die alleen met monster verschijnt en binnen de herhalingen stabiel is, ondersteunt een monstereffect. Een soortgelijke verandering in de referentiemetingen wijst op een verandering van de bron of de opstelling."
+      ],
+      "feedback": [],
+      "topics": [
+        "spectroscopy"
+      ],
+      "min_length": 55
+    },
+    {
+      "id": "22-027",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de ontwikkelingen in het onderzoek naar lichtvoortplanting chronologisch, met de oudste eerst.",
+      "answer": [
+        "Rømer onderzoekt de timing van Io-verduisteringen.",
+        "Fizeau gebruikt een draaiend tandwiel.",
+        "Maxwell publiceert zijn veldtheorie.",
+        "Hertz onderzoekt radiogolven in Karlsruhe."
+      ],
+      "solution": [
+        "De jaartallen zijn 1676 voor Rømer, 1849 voor Fizeau, 1865 voor Maxwells publicatie en 1886–1888 voor Hertz."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Rømer onderzoekt de timing van Io-verduisteringen.",
+            "Maxwell publiceert zijn veldtheorie.",
+            "Fizeau gebruikt een draaiend tandwiel.",
+            "Hertz onderzoekt radiogolven in Karlsruhe."
+          ],
+          "message": "Fizeaus aardse lichtmeting ging Maxwells veldpublicatie vooraf."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ]
+    },
+    {
+      "id": "22-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom was Maxwells snelheidsvergelijking tussen elektromagnetisme en de optica informatief?",
+      "answer": "De elektromagnetische uitkomst lag dicht bij onafhankelijk gemeten optische waarden.",
+      "solution": [
+        "Het verband bracht twee tot dan anders gemeten grootheden in één model bij elkaar en motiveerde verdere toetsen met langere golven."
+      ],
+      "feedback": [
+        {
+          "answer": "Maxwell gebruikte een en dezelfde optische meting om beide waarden vast te leggen.",
+          "message": "Een tweede berekening op dezelfde invoer levert geen onafhankelijke toets."
+        },
+        {
+          "answer": "Hij voorspelde dat lading in een lamp altijd met lichtsnelheid beweegt.",
+          "message": "De voorspelling gaat over voortplanting van velden."
+        },
+        {
+          "answer": "De theorie verklaarde waarom licht alleen in lucht kan voortplanten.",
+          "message": "Een elektromagnetische golf kan ook in vacuüm voortplanten."
+        }
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "choices": [
+        "Maxwell gebruikte een en dezelfde optische meting om beide waarden vast te leggen.",
+        "De elektromagnetische uitkomst lag dicht bij onafhankelijk gemeten optische waarden.",
+        "Hij voorspelde dat lading in een lamp altijd met lichtsnelheid beweegt.",
+        "De theorie verklaarde waarom licht alleen in lucht kan voortplanten."
+      ]
+    },
+    {
+      "id": "22-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een filtermeting levert 370 tellingen op. De referentie levert 870 tellingen en de achtergrond is 20 tellingen. Bereken het gecorrigeerde filtersignaal in tellingen.",
+      "answer": 350,
+      "solution": [
+        "Trek de achtergrond af van de filtertelling. Dan blijven 350 tellingen over."
+      ],
+      "feedback": [
+        {
+          "answer": 850,
+          "message": "Dat is de gecorrigeerde referentietelling. De vraag gaat over de filtermeting."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "tellingen",
+      "hints": [
+        "Gebruik het gemeten filtersignaal en de achtergrond."
+      ]
+    },
+    {
+      "id": "22-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij 510 nm telt een detector 920 zonder filter en 650 met filter. Bij afgesloten ingang telt hij 20. Bereken de transmissie in procent.",
+      "answer": 70,
+      "solution": [
+        "De netto referentie telt 900 en het netto filtersignaal telt 630. De transmissie is 630 gedeeld door 900, dus 70 procent."
+      ],
+      "feedback": [
+        {
+          "answer": 70.65,
+          "message": "Deze waarde benadert de verhouding van de ruwe tellingen. Trek eerst de achtergrond van beide getallen af."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bereken eerst beide gecorrigeerde signalen."
+      ]
+    },
+    {
+      "id": "22-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een conservatieve transmissieschatting kan het gecorrigeerde filtersignaal tussen 245 en 255 tellingen liggen en de gecorrigeerde referentie tussen 495 en 505. Bereken de laagste mogelijke transmissie volgens deze grenzen in procent, afgerond op één decimaal.",
+      "answer": 48.5,
+      "solution": [
+        "Het minimum komt uit de kleinste teller met de grootste noemer. Deel 245 tellingen door 505 tellingen en vermenigvuldig met 100. Dat geeft ongeveer 48,5 procent."
+      ],
+      "feedback": [
+        {
+          "answer": 49.5,
+          "message": "Je combineert de kleinste teller met de grootste noemer om de verhouding te minimaliseren."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bedenk welke richting de breuk bij een grotere noemer op gaat."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "22-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "De transmissie van een filter ligt tussen 38 en 42 procent bij 550 nm en tussen 76 en 82 procent bij 500 nm. Leg uit welke conclusie je hieruit trekt en welke aanvullende meting helpt om de breedte van de dip te bepalen.",
+      "answer": "De transmissie bij 550 nm is onder deze grenzen lager. Meet meer banden naast en rond 550 nm.",
+      "solution": [
+        "De bovengrens bij 550 nm ligt onder de ondergrens bij 500 nm, zodat het verschil binnen het gebruikte onzekerheidsmodel blijft staan. Er is geen informatie over het verloop tussen de meetbanden of aan de andere kant van de dip. Meet in kleinere golflengtestappen aan beide zijden en kies vooraf op welk transmissieniveau je de breedte definieert."
+      ],
+      "feedback": [],
+      "topics": [
+        "spectroscopy"
+      ],
+      "min_length": 55
+    },
+    {
+      "id": "22-033",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een meting met filter geeft in één smalle band 35 procent transmissie. Welke uitspraak blijft binnen wat die ene meting laat zien?",
+      "answer": "In die band bereikt 35 procent van de gecorrigeerde referentie de detector.",
+      "solution": [
+        "De conclusie volgt uit de gemeten verhouding en houdt de band en detectiegeometrie vast."
+      ],
+      "feedback": [
+        {
+          "answer": "Het filter heeft precies 65 procent van het licht geabsorbeerd.",
+          "message": "Ook reflectie en verstrooiing kunnen straling uit de meetrichting halen."
+        },
+        {
+          "answer": "Het instrument bewijst welk molecuul in het filter aanwezig is.",
+          "message": "Een waarde op één golflengte laat geen uniek lijnpatroon zien."
+        },
+        {
+          "answer": "Het totale doorgelaten vermogen over alle golflengten is 35 procent.",
+          "message": "De aflezing geldt voor de gekozen meetband."
+        }
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "Het filter heeft precies 65 procent van het licht geabsorbeerd.",
+        "Het instrument bewijst welk molecuul in het filter aanwezig is.",
+        "In die band bereikt 35 procent van de gecorrigeerde referentie de detector.",
+        "Het totale doorgelaten vermogen over alle golflengten is 35 procent."
+      ]
+    }
+  ]
+}
