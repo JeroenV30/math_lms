@@ -3,7 +3,7 @@
   "slug": "kunstmatige-intelligentie-en-samenleving",
   "title": "Kunstmatige intelligentie en samenleving",
   "part": 6,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1950 – heden",
   "estimated_difficulty": 5,
   "estimated_minutes": 180,
@@ -14,9 +14,122 @@
   "topics": [
     "artificial-intelligence",
     "ethics",
-    "bias"
+    "bias",
+    "privacy",
+    "design-process"
   ],
   "core_question": "Wie draagt de verantwoordelijkheid wanneer een systeem een beslissing neemt?",
-  "summary": "Van Turings test tot grote taalmodellen; vooringenomenheid in data, uitlegbaarheid, privacy, werk en regulering als ontwerpvragen.",
-  "lessons": []
+  "summary": "Van Turings imitatiespel tot taalmodellen. Onderzoek hoe bias, privacy, uitlegbaarheid, werk en regelgeving het ontwerp van een AI-dienst bepalen.",
+  "learning_goals": [
+    "Je kunt Turings imitatiespel uitleggen en een passende proef kiezen voor een andere eigenschap, zoals feitelijke juistheid.",
+    "Je kunt beschrijven hoe een taalmodel tekst voortzet en ontwerpen hoe je de uitvoer aan een actuele bron koppelt.",
+    "Je kunt foutaandelen per groep en over een hele proef berekenen en de rol van de steekproef verklaren.",
+    "Je kunt relevante gegevensstromen en een werkbare vorm van uitleg, controle en herstel ontwerpen.",
+    "Je kunt veranderingen in het werk kwantificeren en uitleggen hoe doel, rol en datum van belang zijn voor de Europese AI-regels.",
+    "Je kunt ontwerpen vergelijken met harde eisen, gewogen wensen en testgevallen met een vooraf vastgelegde uitkomst."
+  ],
+  "glossary": [
+    {
+      "term": "Imitatiespel",
+      "definition": "Turings voorstel om gedrag van afgeschermde gesprekspartners via tekst te vergelijken."
+    },
+    {
+      "term": "Taalmodel",
+      "definition": "Model dat patronen in taal weergeeft en bij sommige toepassingen tekst token voor token voortzet."
+    },
+    {
+      "term": "Token",
+      "definition": "Eenheid uit het vocabulaire waarin tekst voor een bepaald model wordt opgesplitst."
+    },
+    {
+      "term": "Contextvenster",
+      "definition": "De begrensde hoeveelheid tekst die een model in één verwerking kan meenemen, uitgedrukt in tokens."
+    },
+    {
+      "term": "Bias",
+      "definition": "Systematische scheefheid in gegevens of uitkomsten die bijvoorbeeld samenhangt met selectie, labels of gebruik."
+    },
+    {
+      "term": "Foutaandeel",
+      "definition": "Het aantal foute gevallen gedeeld door het aantal geteste gevallen uit de gekozen groep."
+    },
+    {
+      "term": "Gegevensminimalisatie",
+      "definition": "Persoonsgegevens beperken tot wat nodig is voor het beoogde doel van de verwerking."
+    },
+    {
+      "term": "Uitlegbaarheid",
+      "definition": "De mate waarin een gebruiker of controleur een uitkomst kan duiden en onderbouwen voor een bepaalde taak."
+    },
+    {
+      "term": "Menselijk toezicht",
+      "definition": "Ingerichte beoordeling door mensen met de informatie, tijd en bevoegdheid om in te grijpen."
+    },
+    {
+      "term": "Gewogen score",
+      "definition": "De som van de deelscores maal hun bijbehorende gewichten."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Turings imitatiespel",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "van-taalpatroon-naar-antwoord",
+      "title": "Van taalpatroon naar antwoord",
+      "file": "02-van-taalpatroon-naar-antwoord.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "bias-en-kwaliteit",
+      "title": "Bias en kwaliteit",
+      "file": "03-bias-en-kwaliteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "privacy-en-uitlegbaarheid",
+      "title": "Privacy en uitlegbaarheid",
+      "file": "04-privacy-en-uitlegbaarheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "werk-en-regulering",
+      "title": "Werk en regulering",
+      "file": "05-werk-en-regulering.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-imitatiespel-naar-taalmodellen",
+      "title": "Van imitatiespel naar taalmodellen",
+      "file": "06-van-imitatiespel-naar-taalmodellen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum voor een publieksdienst",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "turing-imitatiespel-1950",
+    "rosenblatt-perceptron-1957",
+    "fukushima-neocognitron-1980",
+    "rumelhart-hinton-williams-backpropagation-1986",
+    "krizhevsky-sutskever-hinton-imagenet-2012",
+    "vaswani-transformer-2017",
+    "masakhane-vertaling-2020"
+  ],
+  "people": [
+    "alan-turing"
+  ]
 }

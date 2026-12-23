@@ -1,0 +1,379 @@
+{
+  "title": "Hoofdstuktoets – Machine learning",
+  "intro": "15 vragen. Je rekent met modellen en beoordeelt ontwerpkeuzes voor sorteersystemen.",
+  "questions": [
+    {
+      "id": "17-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een kweker sorteert planten van minstens 12 cm op hoogte. De hoogte is direct meetbaar en de sorteernorm ligt vast. Welke systeemkeuze voert die norm uit?",
+      "answer": "Vergelijk de gemeten hoogte met de afgesproken grens.",
+      "solution": [
+        "Een vergelijking van de meting met 12 cm voert de eis uit, ook als het aanbod verandert."
+      ],
+      "feedback": [
+        {
+          "answer": "Kies een drempel waarvoor beide bakken even vol zijn.",
+          "message": "De norm bepaalt de bak. Een gelijk aantal exemplaren per bak kan die norm doorbreken."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Maak een klasse-indeling op basis van soortnaam.",
+        "Train een model om de fotoset van de kweker te herkennen.",
+        "Vergelijk de gemeten hoogte met de afgesproken grens.",
+        "Kies een drempel waarvoor beide bakken even vol zijn."
+      ]
+    },
+    {
+      "id": "17-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een perceptron berekent de score uit kenmerken 4 en 1, gewichten 2 en −3 scorepunten per kenmerkpunt en bias 2 scorepunten. Wat is zijn score?",
+      "answer": 7,
+      "solution": [
+        "De gewogen bijdragen zijn 8 en −3. Met de bias erbij is de score 7."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Vijf is de gewogen som zonder de bias van 2 scorepunten."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten"
+    },
+    {
+      "id": "17-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een ontwerper stapelt drie lagen. Elke laag rekent uitsluitend met gewogen sommen en constanten. Welke eigenschap heeft de gezamenlijke berekening?",
+      "answer": "De berekening is samen te voegen tot één laag met gewogen sommen en constanten.",
+      "solution": [
+        "Bij substitutie blijven alle termen van de eerste macht en alle vrijgekomen constanten optelbaar. Er is geen niet-lineaire activering."
+      ],
+      "feedback": [
+        {
+          "answer": "De berekening krijgt voor iedere laag een afzonderlijke knik in de beslisgrens.",
+          "message": "Een gewogen som heeft geen knik. De combinatie van zulke sommen voegt ook geen knik toe."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "De berekening is samen te voegen tot één laag met gewogen sommen en constanten.",
+        "De berekening krijgt voor iedere laag een afzonderlijke knik in de beslisgrens.",
+        "De gezamenlijke uitvoer neemt toe bij een hogere waarde voor ieder kenmerk.",
+        "De oorspronkelijke invoer telt na de tweede laag alleen nog als drempel."
+      ]
+    },
+    {
+      "id": "17-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een eenvoudig sorteermodel voorspelt 1 terwijl het label 0 luidt. Een kenmerk heeft waarde 3 en het oude gewicht is 4 scorepunten per kenmerkpunt. Gebruik de perceptronregel met leersnelheid 1. Wat is het nieuwe gewicht?",
+      "answer": 1,
+      "solution": [
+        "Het verschil tussen doel en voorspelling is −1. De gewichtsverandering is 1 × (−1) × 3 = −3, dus het nieuwe gewicht is 1."
+      ],
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Bij een fout-positief resultaat is het verschil tussen echt en voorspeld label negatief."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunt per kenmerkpunt"
+    },
+    {
+      "id": "17-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een getraind systeem is tijdens ontwikkeling geselecteerd op hoge validatieprestaties. Een aparte verzameling is tot nu toe ongebruikt. Welke rol heeft die verzameling bij de eindbeslissing?",
+      "answer": "De vastgelegde versie beoordelen op ongebruikte gevallen.",
+      "solution": [
+        "De onafhankelijke test meet wat de gekozen versie doet. De afstemming vond plaats vóór deze meting."
+      ],
+      "feedback": [
+        {
+          "answer": "De beste drempel en het beste model tegelijk zoeken.",
+          "message": "Het zoeken op deze voorbeelden zou ze alsnog validatiedata maken."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "choices": [
+        "De gewichten bijstellen na iedere verkeerde voorspelling.",
+        "De beste drempel en het beste model tegelijk zoeken.",
+        "De voorbeelden toevoegen aan de eerder gebruikte validatieset.",
+        "De vastgelegde versie beoordelen op ongebruikte gevallen."
+      ]
+    },
+    {
+      "id": "17-T06",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze stappen voor de invoering van een beeldmodel, vanaf het verzamelen van geannoteerde opnamen tot de onafhankelijke eindmeting.",
+      "answer": [
+        "Registreer het referentielabel en de partij van ieder object",
+        "Wijs complete partijen toe aan drie gescheiden sets",
+        "Train kandidaten en kies de instellingen via validatie",
+        "Beoordeel één bevroren systeem op de testpartijen"
+      ],
+      "solution": [
+        "Labels en partijcodes ondersteunen de splitsing. Training en selectie gaan vooraf aan de test met ongebruikte partijen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Registreer het referentielabel en de partij van ieder object",
+            "Train kandidaten en kies de instellingen via validatie",
+            "Wijs complete partijen toe aan drie gescheiden sets",
+            "Beoordeel één bevroren systeem op de testpartijen"
+          ],
+          "message": "Het splitsen gaat vooraf aan training. Zo kun je de te toetsen partijen uit alle ontwikkelstappen houden."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ]
+    },
+    {
+      "id": "17-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een proef met 60 schalen krijgen 14 beschadigde schalen terecht een melding. Verder zijn er 6 onterechte meldingen, 2 gemiste beschadigingen en 38 terecht afwezige meldingen. Hoe groot is de precisie?",
+      "answer": 70,
+      "solution": [
+        "Van de 20 meldingen zijn er 14 terecht. De precisie is 14/20 = 70 %."
+      ],
+      "feedback": [
+        {
+          "answer": 87.5,
+          "message": "Dat percentage hoort bij recall. De noemer voor precisie telt de meldingen."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een model wordt getraind op foto's van keukengerei van vijf leveranciers. De prestatie moet worden geschat bij introductie van merk F, dat weinig op die vijf lijkt. Welke proef sluit daar het best bij aan?",
+      "answer": "Houd een onafhankelijke partij van merk F apart voor evaluatie.",
+      "solution": [
+        "Een ongebruikte partij van het doelmerk biedt directe informatie over die gebruikssituatie."
+      ],
+      "feedback": [
+        {
+          "answer": "Kies de drempel op F en rapporteer de uitkomst op diezelfde foto's.",
+          "message": "Drempelkeuze op de testfoto's beïnvloedt de uitkomst. Gebruik een andere partij voor een eindmeting."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "choices": [
+        "Houd een onafhankelijke partij van merk F apart voor evaluatie.",
+        "Test met nieuwe hoeken van de al gefotografeerde artikelen.",
+        "Controleer alleen een gemengde set van de vijf oude leveranciers.",
+        "Kies de drempel op F en rapporteer de uitkomst op diezelfde foto's."
+      ]
+    },
+    {
+      "id": "17-T09",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een testpartij van 100 kommetjes zijn er vier gebarsten. Het model vindt drie van de vier gebarsten kommetjes. Welk percentage van de echte gebarsten kommetjes is gevonden?",
+      "answer": 75,
+      "solution": [
+        "Drie van de vier werkelijk gebarsten kommetjes zijn gevonden. Dat geeft 75 % recall."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "De noemer voor recall telt de gebarsten kommetjes."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een camera registreert zeven productafwijkingen in een partij. Het model voorspelt nergens een afwijking. Welk verslag geeft de evaluatie voor het positieve label precies weer?",
+      "answer": "De precisie is onbepaald en de recall is 0 %.",
+      "solution": [
+        "Zonder positieve voorspellingen deel je voor precisie door nul. De recall deelt nul treffers door zeven echte afwijkingen."
+      ],
+      "feedback": [
+        {
+          "answer": "De precisie is 0 % en de recall is 0 %.",
+          "message": "De ene maat gebruikt de verzameling voorspelde positieven en de andere gebruikt de verzameling echte positieven."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "De precisie is 0 % en de recall is 0 %.",
+        "De precisie is onbepaald en de recall is 0 %.",
+        "De precisie is 100 % en de recall is onbepaald.",
+        "De precisie is 0 % en de recall is onbepaald."
+      ]
+    },
+    {
+      "id": "17-T11",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een technicus wil voor nieuwe foto's een sorteerdrempel kiezen onder een vastgestelde controlecapaciteit. Orden de stappen voor het kiezen en meten van één drempel op twee gescheiden datasets.",
+      "answer": [
+        "Bepaal het vereiste bereik voor recall en controlelast",
+        "Bereken per kandidaatdrempel de aantallen op validatiedata",
+        "Leg de drempel vast die aan de eisen voldoet",
+        "Meet de prestaties van die drempel op ongebruikte testdata"
+      ],
+      "solution": [
+        "Leg eerst de eisen vast en vergelijk dan de kandidaten op validatiedata. De test beoordeelt de drempel nadat de keuze vaststaat."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal het vereiste bereik voor recall en controlelast",
+            "Bereken per kandidaatdrempel de aantallen op validatiedata",
+            "Meet de prestaties van die drempel op ongebruikte testdata",
+            "Leg de drempel vast die aan de eisen voldoet"
+          ],
+          "message": "De onafhankelijke test volgt op het vastleggen van de drempel."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "17-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op zes werkstukken is 1 het label voor schade. De scores en labels zijn 89→1, 81→0, 76→1, 70→0, 61→1 en 35→0. Het model voorspelt 1 vanaf de drempel, inclusief gelijkheid. Je verandert de drempel van 70 naar 76. Welke verandering treedt op?",
+      "answer": "Eén fout-positieve melding verdwijnt.",
+      "solution": [
+        "Alleen score 70 verliest het positieve label. Het bijbehorende werkstuk is gezond, zodat één onterechte melding verdwijnt."
+      ],
+      "feedback": [
+        {
+          "answer": "Eén terechte positieve melding verdwijnt.",
+          "message": "Het werkstuk met score 76 houdt bij gelijkheid zijn positieve voorspelling."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Eén terechte positieve melding verdwijnt.",
+        "De recall daalt en de precisie stijgt.",
+        "Eén fout-positieve melding verdwijnt.",
+        "De recall stijgt en de precisie daalt."
+      ]
+    },
+    {
+      "id": "17-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een test telt 200 kratten en bevat 20 beschadigde kratten. De machine leidt 32 kratten naar controle, waarvan 16 werkelijk beschadigd zijn. Ze moet minstens 85 % van de beschadigde kratten vinden. Hoeveel extra terecht positieve voorspellingen zijn minimaal nodig om de recall-eis te halen?",
+      "answer": 1,
+      "solution": [
+        "Vijfentachtig procent van de twintig beschadigde kratten is 17. Er zijn 16 treffers, dus één extra treffer is nodig."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier kratten missen nu. De eis van 85 % staat drie gemiste kratten toe."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "krat"
+    },
+    {
+      "id": "17-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een vastgelegd systeem haalt de recall-eis op een aparte eindtest niet. De ontwerper wil de drempel verlagen. Welke volgorde biedt een onafhankelijke beoordeling van de verbeterde versie?",
+      "answer": "Kies op ontwikkeldata, leg de drempel vast en test op een ongebruikte partij.",
+      "solution": [
+        "Het eerdere testresultaat gaf richting aan een ontwerpwijziging. Een eindmeting voor de nieuwe versie gebruikt daarom ongebruikte gevallen."
+      ],
+      "feedback": [
+        {
+          "answer": "Verlaag de drempel totdat de oorspronkelijke test slaagt en voer dezelfde test opnieuw uit.",
+          "message": "De oorspronkelijke partij stuurt nu de keuze. Een tweede meting op die partij is onderdeel van ontwikkeling."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "choices": [
+        "Verlaag de drempel totdat de oorspronkelijke test slaagt en voer dezelfde test opnieuw uit.",
+        "Neem de oorspronkelijke testuitkomst over als maat voor de nieuwe drempel.",
+        "Kies de drempel waarvoor de oude test de minste onterechte controles oplevert.",
+        "Kies op ontwikkeldata, leg de drempel vast en test op een ongebruikte partij."
+      ]
+    },
+    {
+      "id": "17-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een pottenbakker eist minstens 90 % recall en hooguit 22 controles per proefpartij. Vier varianten worden vergeleken op 20 werkelijk beschadigde potten. Welke variant voldoet aan beide eisen?",
+      "answer": "18 gevonden defecten en 4 onterechte controles.",
+      "solution": [
+        "Achttien op twintig sluit aan bij 90 % recall. De twee soorten controles tellen samen op tot 22."
+      ],
+      "feedback": [
+        {
+          "answer": "18 gevonden defecten en 5 onterechte controles.",
+          "message": "Achttien treffers voldoen aan de recall-eis. De 5 onterechte controles brengen de controlelast op 23."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "choices": [
+        "18 gevonden defecten en 5 onterechte controles.",
+        "18 gevonden defecten en 4 onterechte controles.",
+        "17 gevonden defecten en 3 onterechte controles.",
+        "19 gevonden defecten en 6 onterechte controles."
+      ]
+    }
+  ]
+}

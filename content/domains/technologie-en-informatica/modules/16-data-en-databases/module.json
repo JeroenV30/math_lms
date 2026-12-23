@@ -3,10 +3,10 @@
   "slug": "data-en-databases",
   "title": "Data en databases",
   "part": 6,
-  "status": "planned",
-  "historical_period": "1960 – heden",
+  "status": "available",
+  "historical_period": "1889 – heden",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     7,
     11
@@ -18,5 +18,118 @@
   ],
   "core_question": "Hoe zet je ruwe gegevens om in betrouwbare kennis?",
   "summary": "Van ponskaart tot relationele database (Codd); tabellen, zoekopdrachten, datakwaliteit, statistische valkuilen en de rol van metadata.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een plaat met vakjes",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "relationele-tabellen",
+      "title": "Tabellen, relaties en sleutels",
+      "file": "02-relationele-tabellen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "sql-opvragen",
+      "title": "Gegevens opvragen met SQL",
+      "file": "03-sql-opvragen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "metadata-en-kwaliteit",
+      "title": "Metadata en datakwaliteit",
+      "file": "04-metadata-en-kwaliteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "statistische-valkuilen",
+      "title": "Selectie, noemers en weging",
+      "file": "05-statistische-valkuilen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Ponskaarten, steekproeven en relaties",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerp een registratie voor tegelproeven",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van gegevens naar een controleerbaar antwoord",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt uitleggen hoe representatie en metadata de betekenis van een registratie bepalen.",
+    "Je kunt een relationeel model met passende primaire en vreemde sleutels ontwerpen.",
+    "Je kunt de uitvoer van SQL-selecties, koppelingen en aggregaties voorspellen.",
+    "Je kunt geldigheid, volledigheid en herkomst van gegevens controleren.",
+    "Je kunt de invloed van selectie, groepering en weging op een uitkomst beoordelen.",
+    "Je kunt toelichten welke problemen Hollerith, Mahalanobis en Codd aanpakten."
+  ],
+  "glossary": [
+    {
+      "term": "Detailniveau",
+      "definition": "Het type feit dat één rij in een tabel of resultaat voorstelt."
+    },
+    {
+      "term": "Metadata",
+      "definition": "Informatie die uitlegt hoe gegevens zijn verzameld, vastgelegd en bedoeld."
+    },
+    {
+      "term": "Primaire sleutel",
+      "definition": "De gekozen kolom of combinatie waarmee je iedere tabelrij uniek identificeert."
+    },
+    {
+      "term": "Vreemde sleutel",
+      "definition": "Een kolom of combinatie die naar een sleutel in een andere tabel of in dezelfde tabel verwijst."
+    },
+    {
+      "term": "SQL",
+      "definition": "Taal waarmee je onder meer gegevens in een relationele database opvraagt en bewerkt."
+    },
+    {
+      "term": "JOIN",
+      "definition": "Bewerking die rijen uit twee invoertabellen volgens een koppelregel combineert."
+    },
+    {
+      "term": "NULL",
+      "definition": "Markering in SQL voor een ontbrekende of onbekende waarde."
+    },
+    {
+      "term": "Gegevenswoordenboek",
+      "definition": "Beschrijving van tabellen, velden, toegestane waarden, eenheden en definities."
+    },
+    {
+      "term": "Doelpopulatie",
+      "definition": "De verzameling eenheden waarvoor een onderzoek een uitspraak wil doen."
+    },
+    {
+      "term": "Selectieve uitval",
+      "definition": "Ontbrekende gegevens die systematisch samenhangen met omstandigheden of uitkomsten."
+    },
+    {
+      "term": "Paradox van Simpson",
+      "definition": "Een omkering van een patroon bij het samenvoegen van groepen met verschillende gewichten."
+    }
+  ],
+  "timeline": [
+    "hollerith-volkstelling-1890",
+    "national-sample-survey-1950",
+    "codd-relationeel-model-1970"
+  ],
+  "people": [
+    "herman-hollerith",
+    "prasanta-chandra-mahalanobis",
+    "edgar-f-codd"
+  ]
 }

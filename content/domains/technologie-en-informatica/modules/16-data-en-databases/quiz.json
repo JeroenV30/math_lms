@@ -1,0 +1,390 @@
+{
+  "title": "Hoofdstuktoets – Data en databases",
+  "intro": "15 vragen over gegevensmodellen, zoekopdrachten, datakwaliteit en de interpretatie van cijfers.",
+  "questions": [
+    {
+      "id": "16-T01",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "independent",
+      "question": "Een laboratorium levert alleen een kolom 'dikte' met getallen. Welke extra informatie heb je eerst nodig om die getallen met een ander bestand te vergelijken?",
+      "answer": "De dikte-eenheid en meetmethode.",
+      "solution": [
+        "Eenheid en methode bepalen of de getallen dezelfde betekenis hebben."
+      ],
+      "topics": [
+        "data"
+      ],
+      "choices": [
+        "De dikte-eenheid en meetmethode.",
+        "De bestandsnaam en kolomvolgorde.",
+        "De software waarmee het bestand geopend is.",
+        "Het aantal keren dat elk getal voorkomt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal keren dat elk getal voorkomt.",
+          "message": "Frequenties maken een onbekende grootheid nog niet vergelijkbaar."
+        }
+      ]
+    },
+    {
+      "id": "16-T02",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "independent",
+      "question": "Een proefbak heeft acht verschillende meetpogingen. Welke sleutel is geschikt in de pogingentabel als elke poging een eigen volgnummer heeft dat binnen de hele tabel uniek is?",
+      "answer": "Het volgnummer van de poging.",
+      "solution": [
+        "Met het unieke volgnummer vind je precies één poging."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "De naam van de bak.",
+        "Het meest recente peil.",
+        "Het volgnummer van de poging.",
+        "De code van de bak."
+      ],
+      "feedback": [
+        {
+          "answer": "De code van de bak.",
+          "message": "Alle acht pogingen hebben dezelfde bakcode."
+        }
+      ]
+    },
+    {
+      "id": "16-T03",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "independent",
+      "question": "Een inspecteur zet 0,8 cm om naar millimeters. Wat is het getal in de nieuwe eenheid?",
+      "answer": 8,
+      "solution": [
+        "0,8 cm komt overeen met 0,8 × 10 mm = 8 mm."
+      ],
+      "topics": [
+        "data"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Er zijn tien millimeters per centimeter."
+        }
+      ]
+    },
+    {
+      "id": "16-T04",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Rangschik de historische stappen van oudste naar nieuwste. Gebruik het jaar waarin elke stap plaatsvond.",
+      "answer": [
+        "Hollerith krijgt zijn Amerikaanse octrooi voor tabulatie",
+        "Start van de National Sample Survey in India",
+        "Publicatie van Codds relationele model",
+        "Start van het IBM-project System R"
+      ],
+      "solution": [
+        "De volgorde is 1889, 1950, 1970 en 1973."
+      ],
+      "topics": [
+        "data"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Start van de National Sample Survey in India",
+            "Hollerith krijgt zijn Amerikaanse octrooi voor tabulatie",
+            "Publicatie van Codds relationele model",
+            "Start van het IBM-project System R"
+          ],
+          "message": "Het octrooi van Hollerith werd al vóór de Amerikaanse volkstelling van 1890 verleend."
+        }
+      ]
+    },
+    {
+      "id": "16-T05",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een veld bevat 18, 19, 20, 20, 28 en een onbekende waarde. Hoeveel waarden levert het SQLite-filter peil_mm >= 20 op?",
+      "answer": 3,
+      "solution": [
+        "Beide waarden van 20 en de waarde 28 voldoen. De onbekende waarde blijft buiten de selectie."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "waarden",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "De vergelijking neemt waarden op de grens ook mee."
+        }
+      ]
+    },
+    {
+      "id": "16-T06",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een registratie heeft wel de uitgevoerde proeven. De leiding vraagt hoeveel verwachte proeven buiten het logboek zijn gebleven. Welke toevoeging helpt?",
+      "answer": "Een tabel met iedere verwachte proef en haar herkenbare code.",
+      "solution": [
+        "Een onafhankelijk plan geeft de rijen die verwacht werden, ook wanneer geen uitvoering is vastgelegd."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Een rubriek voor het gemiddelde peil per week.",
+        "Een tabel met iedere verwachte proef en haar herkenbare code.",
+        "Een ranglijst van alle uitvoeringen.",
+        "Een veld voor de laatste correctiedatum."
+      ],
+      "feedback": [
+        {
+          "answer": "Een rubriek voor het gemiddelde peil per week.",
+          "message": "Een gemiddelde beschrijft de gevonden waarden. Het vertelt niet welke rijen verwacht werden."
+        }
+      ]
+    },
+    {
+      "id": "16-T07",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een proef heeft 40 geplande opnames, 36 geregistreerde opnames en 27 bekende peilen. Hoe groot is het aandeel bekende peilen onder geregistreerde opnames?",
+      "answer": 75,
+      "solution": [
+        "De vraag gebruikt 36 als noemer. 100 × 27/36 = 75%."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 67.5,
+          "message": "27 uit 40 is de relatieve dekking ten opzichte van de planning."
+        }
+      ]
+    },
+    {
+      "id": "16-T08",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Orden de vier stappen voor een vergelijkbaar rapport. Elke stap gebruikt het resultaat van de stap ervoor, van eerste invoerbeslissing naar gepubliceerde uitkomst.",
+      "answer": [
+        "Beschrijf de eenheden in de aanleveringen",
+        "Converteer waarden naar de afgesproken eenheid",
+        "Bereken per groep de sommen en aantallen",
+        "Publiceer gemiddelden met hun noemers"
+      ],
+      "solution": [
+        "De broneenheden bepalen de conversie. Daarna kun je groeperen en rapporteren."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Converteer waarden naar de afgesproken eenheid",
+            "Beschrijf de eenheden in de aanleveringen",
+            "Bereken per groep de sommen en aantallen",
+            "Publiceer gemiddelden met hun noemers"
+          ],
+          "message": "Zonder kennis van de broneenheden kun je de juiste conversiefactor niet bepalen."
+        }
+      ]
+    },
+    {
+      "id": "16-T09",
+      "type": "numeric",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Een schemarapport koppelt vijf bezoeken aan dezelfde bak aan de drie verschillende meetinstrumenten van die bak. De enige koppelregel is de bakcode. Hoeveel paren produceert de koppeling?",
+      "answer": 15,
+      "solution": [
+        "Elk bezoek wordt met elk van drie instrumenten gecombineerd. 5 × 3 = 15."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "paren",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "De koppeling levert combinaties van twee objecten per rij."
+        }
+      ]
+    },
+    {
+      "id": "16-T10",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Een draaiplan schrijft hoogstens één bezoek per punt per dag voor. Bij weerhinder mogen twee uitvoeringspogingen bij dat bezoek worden bewaard. Hoe ontwerp je de sleutels?",
+      "answer": "Geef pogingen eigen sleutels en laat beide naar hetzelfde geplande bezoek verwijzen.",
+      "solution": [
+        "Het bezoek en de twee pogingen hebben elk hun eigen identiteit. Een vreemde sleutel verbindt iedere poging met het bezoek."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "Gebruik de datum als primaire sleutel van iedere poging.",
+        "Geef elke poging de puntcode als primaire sleutel.",
+        "Sla de tweede poging op onder de code van een ander punt.",
+        "Geef pogingen eigen sleutels en laat beide naar hetzelfde geplande bezoek verwijzen."
+      ],
+      "feedback": [
+        {
+          "answer": "Gebruik de datum als primaire sleutel van iedere poging.",
+          "message": "Twee pogingen kunnen op dezelfde datum vallen."
+        }
+      ]
+    },
+    {
+      "id": "16-T11",
+      "type": "numeric",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "De eerste meetgroep heeft 5 waarnemingen met een exact gemiddelde van 16 mm. De tweede heeft 3 waarnemingen met een exact gemiddelde van 24 mm. Wat is het gemiddelde van alle acht waarnemingen?",
+      "answer": 19,
+      "solution": [
+        "De som is 5 × 16 + 3 × 24 = 152 mm. Deel door acht voor 19 mm."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Twintig ontstaat als je de twee groepsgemiddelden even zwaar laat meetellen."
+        }
+      ]
+    },
+    {
+      "id": "16-T12",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Lage peilen worden vaker uit een bron weggelaten omdat het aflezen in ondiep water moeilijk is. Welke uitkomst vraagt daardoor om extra voorzichtigheid?",
+      "answer": "Het gemiddelde als schatting voor alle geplande metingen.",
+      "solution": [
+        "De uitval hangt samen met de waarde die je wilt schatten. Het ontvangen bestand kan daardoor een te hoog gemiddelde geven."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Het gemiddelde als schatting voor alle geplande metingen.",
+        "De som van de bekende en als bekend geregistreerde waarden.",
+        "Het aantal rijen waarin een broncode is ingevuld.",
+        "De naam van het nulpunt in het gegevenswoordenboek."
+      ],
+      "feedback": [
+        {
+          "answer": "De som van de bekende en als bekend geregistreerde waarden.",
+          "message": "De bekende som beschrijft precies de waarden die binnengekomen zijn."
+        }
+      ]
+    },
+    {
+      "id": "16-T13",
+      "type": "numeric",
+      "difficulty": 4,
+      "mode": "independent",
+      "question": "Plan X haalt 9 van 10 bekende peilen bij droog weer en 4 van 10 bij nat weer. Plan Y haalt respectievelijk 8 van 10 en 2 van 10. Welk verschil in procentpunt krijg je als droog en nat voor beide plannen even zwaar meetellen?",
+      "answer": 15,
+      "solution": [
+        "Het gemiddelde aandeel is 65% voor X en 50% voor Y. Het verschil is 15 procentpunt."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "procentpunt",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "De verschillen per conditie zijn 10 en 20 procentpunt. Bij gelijke gewichten neem je het gemiddelde."
+        }
+      ]
+    },
+    {
+      "id": "16-T14",
+      "type": "choice",
+      "difficulty": 4,
+      "mode": "independent",
+      "question": "Een opvraging moet voorwaarden kunnen combineren zonder dat de gebruiker fysieke posities of een opslagpad hoeft te kennen. Welke historische bijdrage sluit hier het directst bij aan?",
+      "answer": "Codds beschrijving van gegevens als relaties.",
+      "solution": [
+        "Codd stelde een logisch model voor waarin gebruikers de fysieke opslagstructuur niet zelf hoeven te doorlopen."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "Een pantograaf om patronen in kaarten te ponsen.",
+        "Een steekproef waarmee je in een populatie kunt meten.",
+        "Codds beschrijving van gegevens als relaties.",
+        "Een foto van de bediening van een ponsmachine."
+      ],
+      "feedback": [
+        {
+          "answer": "Een pantograaf om patronen in kaarten te ponsen.",
+          "message": "De pantograaf schrijft vooraf afgesproken gaten op een positie in de kaart."
+        }
+      ]
+    },
+    {
+      "id": "16-T15",
+      "type": "numeric",
+      "difficulty": 4,
+      "mode": "independent",
+      "question": "Een rapport telt vier locaties met één geplande controle per locatie. A heeft één geregistreerde en bekende meting, B twee geregistreerde metingen waarvan één bekend, C één onleesbare meting en D geen registratie. Welk percentage van de geplande controles heeft minstens één bekende meting?",
+      "answer": 50,
+      "solution": [
+        "A en B hebben een bekende uitkomst. Ze zijn twee van vier plannen, dus 50%."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 75,
+          "message": "Drie van vier locaties hebben een registratie. Voor C ontbreekt een bekend resultaat."
+        }
+      ]
+    }
+  ]
+}

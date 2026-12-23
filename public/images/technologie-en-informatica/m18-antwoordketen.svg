@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 530" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Antwoordketen met broncontrole</title>
+  <desc id="uitleg">Een bezoekersvraag en een actuele bron gaan naar het taalmodel. De controleur vergelijkt het concept met de bron en geeft een antwoord vrij of verwijst door. Foutmeldingen gaan terug naar bronbeheer.</desc>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M1 1 L9 5 L1 9 Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="528" rx="18" fill="#f8fafc" stroke="#dbe2ea" stroke-width="2"/>
+  <g stroke-width="2">
+    <rect x="28" y="32" width="244" height="84" rx="12" fill="#fff" stroke="#1f2933"/>
+    <rect x="328" y="32" width="244" height="84" rx="12" fill="#fff8ec" stroke="#9c6b30"/>
+    <rect x="70" y="161" width="390" height="76" rx="12" fill="#eef2ff" stroke="#3b5bdb"/>
+    <rect x="70" y="287" width="390" height="82" rx="12" fill="#eef2ff" stroke="#3b5bdb"/>
+    <rect x="70" y="419" width="390" height="80" rx="12" fill="#fff" stroke="#1f2933"/>
+  </g>
+  <g fill="none" stroke="#1f2933" stroke-width="2.8" marker-end="url(#pijl)">
+    <path d="M150 116 V159"/>
+    <path d="M386 116 V159"/>
+    <path d="M265 237 V285"/>
+    <path d="M265 369 V417"/>
+    <path d="M460 329 H520 V118"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" text-anchor="middle">
+    <g font-size="24" font-weight="650">
+      <text x="150" y="67">Bezoekersvraag</text>
+      <text x="450" y="67">Actuele bron</text>
+      <text x="265" y="194">Taalmodel</text>
+      <text x="265" y="322">Controle</text>
+      <text x="265" y="453">Uitvoer</text>
+    </g>
+    <g font-size="20">
+      <text x="150" y="95">Vrije formulering</text>
+      <text x="450" y="95">Beheerd register</text>
+      <text x="265" y="222">Maakt een concept</text>
+      <text x="265" y="350">Vergelijkt concept en bron</text>
+      <text x="265" y="481">Antwoord of doorverwijzing</text>
+      <text x="548" y="221" transform="rotate(-90 548 221)">Foutmelding</text>
+    </g>
+  </g>
+</svg>

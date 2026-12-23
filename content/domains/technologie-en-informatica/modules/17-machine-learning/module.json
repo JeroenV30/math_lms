@@ -3,10 +3,10 @@
   "slug": "machine-learning",
   "title": "Machine learning",
   "part": 6,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1950 – heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     10,
     11,
@@ -15,9 +15,156 @@
   "topics": [
     "machine-learning",
     "neural-networks",
-    "training-data"
+    "training-data",
+    "design"
   ],
   "core_question": "Hoe kan een programma iets leren wat niemand het stap voor stap heeft voorgedaan?",
-  "summary": "Perceptron en neurale netwerken; training, overfitting en evaluatie met testdata, en het verschil tussen regels programmeren en patronen leren.",
-  "lessons": []
+  "summary": "Je rekent met een perceptron en neurale netwerken, onderzoekt hoe modellen uit voorbeelden leren en ontwerpt een onafhankelijke evaluatie voor een sorteersysteem.",
+  "learning_goals": [
+    "Je kunt uitleggen wanneer een vaste regel of een uit voorbeelden geleerd model bij een sorteerprobleem past.",
+    "Je kunt de score en een trainingsstap van een perceptron narekenen en uitleggen wat niet-lineaire lagen toevoegen.",
+    "Je kunt overfitting herkennen en trainings-, validatie- en testdata scheiden op een manier die bij het gebruik past.",
+    "Je kunt uit een verwarringsmatrix nauwkeurigheid, precisie, recall en controlelast afleiden.",
+    "Je kunt een drempel kiezen op basis van eisen en de gekozen versie met een onafhankelijke proef beoordelen."
+  ],
+  "glossary": [
+    {
+      "term": "Kenmerk",
+      "definition": "Een meetbare of gecodeerde eigenschap die als invoer voor het model dient."
+    },
+    {
+      "term": "Label",
+      "definition": "De gewenste of vastgestelde klasse van een voorbeeld."
+    },
+    {
+      "term": "Begeleid leren",
+      "definition": "Training waarbij het systeem bij de invoer ook het gewenste antwoord krijgt."
+    },
+    {
+      "term": "Perceptron",
+      "definition": "Een binaire classificator die een gewogen som met een constante berekent en daar een drempel op toepast."
+    },
+    {
+      "term": "Bias",
+      "definition": "Bij het perceptron de vaste term die de gehele score omhoog of omlaag schuift."
+    },
+    {
+      "term": "Activatiefunctie",
+      "definition": "De bewerking waarmee een rekeneenheid haar gewogen invoer omzet in een waarde voor de volgende laag."
+    },
+    {
+      "term": "Terugpropagatie",
+      "definition": "Een methode om vanuit het verlies terug door een netwerk de gevoeligheid voor parameterwijzigingen te berekenen."
+    },
+    {
+      "term": "Overfitting",
+      "definition": "Het afstemmen van een model op bijzonderheden in ontwikkeldata die onvoldoende terugkomen bij beoogd gebruik."
+    },
+    {
+      "term": "Validatieset",
+      "definition": "De voorbeelden waarmee je tussen modellen en instellingen kiest."
+    },
+    {
+      "term": "Testset",
+      "definition": "De apart gehouden voorbeelden waarmee je de vastgelegde versie onafhankelijk beoordeelt."
+    },
+    {
+      "term": "Nauwkeurigheid",
+      "definition": "Het aandeel juiste voorspellingen onder alle beoordeelde gevallen."
+    },
+    {
+      "term": "Precisie",
+      "definition": "Het aandeel terecht positieve voorspellingen onder alle positieve voorspellingen."
+    },
+    {
+      "term": "Recall",
+      "definition": "Het aandeel gevonden positieven onder alle werkelijk positieve gevallen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Perceptronscore",
+      "latex": "s=w_1x_1+w_2x_2+b",
+      "usage": "Bereken een score en vergelijk haar met nul.",
+      "origin": "Combinatie van gewogen metingen en een vaste term."
+    },
+    {
+      "name": "Gewichtscorrectie",
+      "latex": "\\Delta w_i=\\eta(y-\\hat y)x_i",
+      "usage": "Tel de correctie op bij het gewicht.",
+      "origin": "Het verschil tussen het label en de voorspelling bepaalt de richting."
+    },
+    {
+      "name": "Precisie",
+      "latex": "\\frac{TP}{TP+FP}",
+      "usage": "Bereken de zuiverheid van de controlebak.",
+      "origin": "De teller en noemer betreffen de voorspelde positieve klasse."
+    },
+    {
+      "name": "Recall",
+      "latex": "\\frac{TP}{TP+FN}",
+      "usage": "Bereken het deel van de echte positieven dat je opvangt.",
+      "origin": "De teller en noemer betreffen de werkelijke positieve klasse."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Van een technisch rapport naar een sorteermachine",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "perceptron",
+      "title": "Een perceptron trekt een grens",
+      "file": "02-perceptron.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "trainen-en-netwerken",
+      "title": "Trainen met gewichten en lagen",
+      "file": "03-trainen-en-netwerken.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "overfitting-en-datasplitsing",
+      "title": "Leren voor nieuwe gevallen",
+      "file": "04-overfitting-en-datasplitsing.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "evalueren-en-drempels",
+      "title": "De gevolgen van een drempel meten",
+      "file": "05-evalueren-en-drempels.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-perceptron-naar-beeldherkenning",
+      "title": "Van perceptron naar beeldherkenning",
+      "file": "06-van-perceptron-naar-beeldherkenning.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerp een sorteerproef",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "rosenblatt-perceptron-1957",
+    "fukushima-neocognitron-1980",
+    "rumelhart-hinton-williams-backpropagation-1986",
+    "krizhevsky-sutskever-hinton-imagenet-2012"
+  ],
+  "people": [
+    "frank-rosenblatt",
+    "kunihiko-fukushima"
+  ]
 }

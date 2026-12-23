@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 20 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 17 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 20 |
-| | **Totaal** | **20** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 17 |
+| | **Totaal** | **17** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Technologie & informatica 16–18, het deel *Data en kunstmatige intelligentie*.
+De volgende batch is Kunst & cultuur 04–05, de eerste helft van *Kunstgeschiedenis*.
+
+## Afgerond · Data en kunstmatige intelligentie
+
+Technologie & informatica 16–18 tellen samen 24 lessen, 102 oefeningen, 45 toetsvragen, 3 diagrammen en een historische foto van een ponsmachine. Met een interactieve beslisgrens vergelijk je precisie en recall. Daarmee zijn alle 18 modules van Technologie & informatica beschikbaar.
+
+- 16 · [Data en databases](../content/domains/technologie-en-informatica/modules/16-data-en-databases/module.json). Je bevraagt gekoppelde tabellen met SQL en ontwerpt een registratie die een ontbrekende meting onderscheidt van een overgeslagen proef.
+- 17 · [Machine learning](../content/domains/technologie-en-informatica/modules/17-machine-learning/module.json). Je onderzoekt hoe een neuraal netwerk tot een score komt en kiest een beslisgrens voor de controle van gebruikte houten latten.
+- 18 · [Kunstmatige intelligentie en samenleving](../content/domains/technologie-en-informatica/modules/18-kunstmatige-intelligentie-en-samenleving/module.json). Je ontwerpt een vraagdienst voor een bibliotheek en onderzoekt hoe je betrouwbaarheid, toegankelijkheid en menselijk toezicht kunt toetsen.
 
 ## Afgerond · Netwerken en internet
 

@@ -1,0 +1,814 @@
+{
+  "exercises": [
+    {
+      "id": "17-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een rek zet alle planken vanaf 40 cm bij de lange voorraad. De lengtemeter is betrouwbaar en de norm mag niet veranderen. Welke aanpak geeft rechtstreeks uitvoering aan de norm?",
+      "answer": "Vergelijk iedere gemeten lengte met 40 cm.",
+      "solution": [
+        "De gemeten lengte en de norm volstaan. Geef bij een lengte vanaf 40 cm het signaal voor de lange voorraad."
+      ],
+      "feedback": [
+        {
+          "answer": "Leid een drempel af uit de verdeling van gemeten lengten.",
+          "message": "De verdeling beschrijft het aanbod. De norm geeft al de grens waarop de vergelijking moet plaatsvinden."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Laat een model leren van foto's van beide bakken.",
+        "Vergelijk iedere gemeten lengte met 40 cm.",
+        "Voorspel de klasse uit het vorige partijnummer.",
+        "Leid een drempel af uit de verdeling van gemeten lengten."
+      ]
+    },
+    {
+      "id": "17-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een controleteam maakt van 20 ongebruikte tegels telkens twee opnamen met verschillende achtergronden. Bij 5 tegels wisselt de voorspelde klasse tussen de opnamen. Bij welk percentage van de tegels wisselt de voorspelling?",
+      "answer": 25,
+      "solution": [
+        "Er zijn 5 tegels met een wisseling uit 20 onderzochte tegels. Dat is 25 %."
+      ],
+      "feedback": [
+        {
+          "answer": 12.5,
+          "message": "Een wisseling kun je pas per paar opnamen vaststellen. Het aantal tegels is daarom de noemer."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De samentelling van een perceptron gebruikt kenmerken 3 en 2, gewichten 4 en −1 scorepunten per kenmerkpunt en een bias van −5 scorepunten. Wat is de eindscore?",
+      "answer": 5,
+      "solution": [
+        "Tel de twee bijdragen op bij de bias. De som is 12 − 2 − 5 = 5 scorepunten."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Het tweede gewicht is negatief. Het tweede kenmerk draagt −2 scorepunten bij."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten",
+      "hints": [
+        "Bereken eerst de twee producten. Voeg de bias één keer toe."
+      ]
+    },
+    {
+      "id": "17-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een perceptron voorspelt 1 zodra zijn score minstens 0 is. Welke uitvoer geeft het bij een score van precies 0?",
+      "answer": "Label 1 volgens de grensafspraak.",
+      "solution": [
+        "Minstens 0 omvat de waarde 0. Het perceptron geeft daarom label 1."
+      ],
+      "feedback": [
+        {
+          "answer": "Label 0 als standaardwaarde.",
+          "message": "De grensafspraak kent ook aan nul een positief label toe."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "Label 0 met een foutmelding.",
+        "Geen label totdat een meting herhaald is.",
+        "Label 1 volgens de grensafspraak.",
+        "Label 0 als standaardwaarde."
+      ]
+    },
+    {
+      "id": "17-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Op de grens van een sorteermodel geldt 2 maal de randschaalwaarde plus de lijnschaalwaarde gelijk aan 10. De randschaalwaarde is 4 punten. Welke lijnschaalwaarde ligt op de grens?",
+      "answer": 2,
+      "solution": [
+        "Het randkenmerk draagt 2 × 4 = 8 bij. Voor een som van 10 blijft 10 − 8 = 2 punten lijnwaarde over."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Vermenigvuldig de randwaarde eerst met het bijbehorende gewicht 2."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "punten",
+      "hints": [
+        "Vul de randwaarde in en bepaal de ontbrekende term."
+      ]
+    },
+    {
+      "id": "17-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een lineaire classificator heeft twee vaste gewichten, waarvan er minstens één ongelijk aan nul is. De ontwerper verhoogt alleen de bias. Wat gebeurt er met de scores in het vlak met de twee kenmerken?",
+      "answer": "Alle scores stijgen met dezelfde hoeveelheid.",
+      "solution": [
+        "De bias is een vaste term in iedere berekening. Ieder punt krijgt dezelfde verhoging."
+      ],
+      "feedback": [
+        {
+          "answer": "Punten vlak bij de grens stijgen het meest.",
+          "message": "De afstand tot de grens heeft geen invloed op de toename van de score."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "Alle scores stijgen met dezelfde hoeveelheid.",
+        "Alleen scores boven nul stijgen.",
+        "Punten vlak bij de grens stijgen het meest.",
+        "Per kenmerk verandert de bijdrage met een ander bedrag."
+      ]
+    },
+    {
+      "id": "17-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Op een raster zijn uitsluitend de hoekpunten (0,1) en (1,0) positief. De hoekpunten (0,0) en (1,1) zijn negatief. Wat maakt één rechte beslisgrens ongeschikt?",
+      "answer": "De lijnstukken tussen gelijke labels kruisen.",
+      "solution": [
+        "Aan weerszijden van één rechte grens zouden de lijnstukken van de twee klassen van elkaar gescheiden zijn. Hun gedeelde middenpunt maakt dat onmogelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Ieder hoekpunt heeft minstens één nulwaarde.",
+          "message": "Een nulwaarde kan een gewone invoer zijn. Het gaat om de ligging van de vier labels."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "Ieder hoekpunt heeft minstens één nulwaarde.",
+        "De grens moet een positief gewicht hebben.",
+        "De invoerwaarden liggen te dicht bij elkaar.",
+        "De lijnstukken tussen gelijke labels kruisen."
+      ]
+    },
+    {
+      "id": "17-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een meetcel moet afwijking melden wanneer twee binaire sensoren verschillen. Welk nieuw invoerkenmerk maakt deze taak direct oplosbaar met een drempel tussen 0 en 1?",
+      "answer": "Het absolute verschil van beide waarden.",
+      "solution": [
+        "Het absolute verschil is 1 bij verschillende waarden en 0 bij gelijke waarden."
+      ],
+      "feedback": [
+        {
+          "answer": "Het maximum van beide sensorwaarden.",
+          "message": "Het maximum is 1 bij één én bij twee actieve sensoren."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "Het aantal sensoren in de meetcel.",
+        "Het absolute verschil van beide waarden.",
+        "Het product van beide sensorwaarden.",
+        "Het maximum van beide sensorwaarden."
+      ]
+    },
+    {
+      "id": "17-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een perceptron gebruikt voor één kenmerk een gewicht van 1 scorepunt per kenmerkpunt. Het gewenste label is 1, de voorspelling is 0, de kenmerkwaarde is 4 en de leersnelheid is 0,5. Wat is het nieuwe gewicht?",
+      "answer": 3,
+      "solution": [
+        "Het verschil tussen doel en voorspelling is 1. De stap is 0,5 × 1 × 4 = 2, zodat het nieuwe gewicht 3 is."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De stap is 2. Tel de stap op bij het oude gewicht van 1."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten per kenmerkpunt"
+    },
+    {
+      "id": "17-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een perceptron voorspelt 1 terwijl het label 0 is. De oorspronkelijke bias is 2 scorepunten en de leersnelheid is 0,25. De bias verandert met de leersnelheid maal het verschil tussen label en voorspelling. Wat is de nieuwe bias?",
+      "answer": 1.75,
+      "solution": [
+        "Het label min de voorspelling is −1. De bias daalt daarom met 0,25 scorepunt naar 1,75 scorepunten."
+      ],
+      "feedback": [
+        {
+          "answer": 2.25,
+          "message": "De positieve voorspelling was onterecht. De bias moet hierdoor dalen."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten"
+    },
+    {
+      "id": "17-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een verborgen eenheid ontvangt een gewogen som van −3 scorepunten en gebruikt de activatiefunctie ReLU. Hoeveel scorepunten geeft de eenheid door?",
+      "answer": 0,
+      "solution": [
+        "ReLU neemt het maximum van nul en haar invoer. Bij −3 geeft ze nul door."
+      ],
+      "feedback": [
+        {
+          "answer": -3,
+          "message": "ReLU laat positieve waarden door en zet negatieve waarden op nul."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten"
+    },
+    {
+      "id": "17-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee verborgen eenheden leveren 4 en 1. De uitgang berekent de som met gewichten 2 en −2 scorepunten per invoereenheid en bias −1 scorepunt. Hoeveel scorepunten geeft de uitgang?",
+      "answer": 5,
+      "solution": [
+        "De gewogen bijdragen zijn 8 en −2. Na de bias volgt 8 − 2 − 1 = 5 scorepunten."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes is de som van de twee gewogen bijdragen. Verreken de bias ook."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "unit": "scorepunten"
+    },
+    {
+      "id": "17-013",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen van één trainingsronde voor een netwerk en één gelabeld voorbeeld, vanaf het aanbieden van invoer tot de wijziging van de gewichten.",
+      "answer": [
+        "Bereken de uitvoer door de lagen heen",
+        "Vergelijk de uitvoer met het label in de verliesfunctie",
+        "Bereken de gevoeligheden met terugpropagatie",
+        "Pas de gewichten aan met de optimalisatieregel"
+      ],
+      "solution": [
+        "Het verlies hangt af van de berekende uitvoer. De gevoeligheden van het verlies sturen de daaropvolgende aanpassing."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken de uitvoer door de lagen heen",
+            "Bereken de gevoeligheden met terugpropagatie",
+            "Vergelijk de uitvoer met het label in de verliesfunctie",
+            "Pas de gewichten aan met de optimalisatieregel"
+          ],
+          "message": "Terugpropagatie bepaalt de gevoeligheid van het verlies, nadat de uitvoer met het label is vergeleken."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ]
+    },
+    {
+      "id": "17-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een getraind model met vaste instellingen sorteert een nieuwe lat op basis van cameragegevens. Welke informatie heeft het model voor die voorspelling nodig?",
+      "answer": "De met dezelfde methode voorbereide invoerwaarden.",
+      "solution": [
+        "De kenmerken komen uit de nieuwe foto via de vastgelegde bewerking. Het referentielabel kan achteraf voor controle worden gebruikt."
+      ],
+      "feedback": [
+        {
+          "answer": "De correcte klasse van die lat volgens de controleur.",
+          "message": "Het label is wat je probeert te voorspellen. De camera levert de invoer voor het model."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "De correcte klasse van die lat volgens de controleur.",
+        "De referentielabels van de laatste testpartij.",
+        "De met dezelfde methode voorbereide invoerwaarden.",
+        "Een actuele meting van het verlies op trainingsfoto's."
+      ]
+    },
+    {
+      "id": "17-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Het trainen op foto's van drie leveringen verloopt goed. Bij latten van een vierde leverancier daalt de score sterk, ook bij een eenvoudige vaste regel. Welke verklaring verdient een gerichte proef?",
+      "answer": "De aanvoer verschilt in kenmerken waarop beide systemen beslissen.",
+      "solution": [
+        "Een andere leverancier kan materiaal leveren waarop dezelfde metingen anders uitvallen. Vergelijk bijvoorbeeld de oppervlaktes onder gelijk licht."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal gewichten is per systeem gelijk gebleven.",
+          "message": "Een gelijkblijvend aantal gewichten verklaart geen gelijktijdige daling voor beide benaderingen."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "choices": [
+        "De aanvoer verschilt in kenmerken waarop beide systemen beslissen.",
+        "De gebruikte fotoformaten hebben evenveel pixels.",
+        "Het voorraadlabel is beschikbaar vóór het sorteren.",
+        "Het aantal gewichten is per systeem gelijk gebleven."
+      ]
+    },
+    {
+      "id": "17-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je hebt 750 verschillende onderdelen en reserveert 20 % voor een eindtest. Ieder onderdeel telt precies één keer. Hoeveel onderdelen bevat die eindtest?",
+      "answer": 150,
+      "solution": [
+        "Twintig procent van 750 is 0,20 × 750 = 150 onderdelen."
+      ],
+      "feedback": [
+        {
+          "answer": 600,
+          "message": "600 onderdelen is het aantal dat na reservering voor andere doeleinden beschikbaar blijft."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "unit": "onderdelen"
+    },
+    {
+      "id": "17-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een team wil twee getrainde kandidaten vergelijken en uiteindelijk één bevroren systeem meten. Orden de stappen vanaf de verdeling van de gegevens.",
+      "answer": [
+        "Splits de gegevens in drie verzamelingen",
+        "Train de kandidaten met trainingsdata",
+        "Vergelijk en kies op validatiedata",
+        "Meet de vastgelegde versie op testdata"
+      ],
+      "solution": [
+        "Eerst maak je gescheiden verzamelingen. Training past gewichten aan, validatie kiest de kandidaat en de eindtest meet die versie."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Splits de gegevens in drie verzamelingen",
+            "Train de kandidaten met trainingsdata",
+            "Meet de vastgelegde versie op testdata",
+            "Vergelijk en kies op validatiedata"
+          ],
+          "message": "Een test ná de keuze kan de gekozen versie onafhankelijk beoordelen. Beide laatste rollen omwisselen zou die scheiding doorbreken."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ]
+    },
+    {
+      "id": "17-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een camera registreert vijf hoeken van elk houten meubelpaneel. Het systeem moet ongeziene panelen beoordelen. Welke verdeling past bij die proef?",
+      "answer": "Verdeel panelen, met al hun foto's, over de sets.",
+      "solution": [
+        "Het paneel vormt de te scheiden eenheid. Houd alle opnamen samen, zodat beelden van een testpaneel ontbreken tijdens de ontwikkeling."
+      ],
+      "feedback": [
+        {
+          "answer": "Gebruik dezelfde panelen met een andere uitsnede.",
+          "message": "Een andere uitsnede blijft afkomstig van een paneel dat het model al zag."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "choices": [
+        "Verdeel foto's in vijf gelijke groepen per hoek.",
+        "Verdeel panelen, met al hun foto's, over de sets.",
+        "Verdeel ieder paneel tussen training en test.",
+        "Gebruik dezelfde panelen met een andere uitsnede."
+      ]
+    },
+    {
+      "id": "17-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een sorteermodel gebruikt gecentreerde invoerwaarden. Het gemiddelde dat je aftrekt moet later op de band beschikbaar zijn. Met welke gegevens bepaal je dit gemiddelde tijdens ontwikkeling?",
+      "answer": "Met de trainingsset, vóór de evaluatie.",
+      "solution": [
+        "Behandel het gemiddelde als een parameter van de voorbewerking. Leer die op de trainingsset en gebruik haar ongewijzigd op latere gegevens."
+      ],
+      "feedback": [
+        {
+          "answer": "Met alle drie de verzamelingen samen.",
+          "message": "Het samenvoegen maakt de uitkomst van de bewerking mede afhankelijk van informatie uit de eindtest."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "choices": [
+        "Met de testset, die verwacht gebruik nabootst.",
+        "Met alle drie de verzamelingen samen.",
+        "Met de validatieset, nadat je de drempel kiest.",
+        "Met de trainingsset, vóór de evaluatie."
+      ]
+    },
+    {
+      "id": "17-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij ronde A is de nauwkeurigheid op een vaste validatieset 88 %. Bij ronde B is die 79 %. Hoe groot is de daling in procentpunten?",
+      "answer": 9,
+      "solution": [
+        "Het verschil is 88 − 79 = 9 procentpunten."
+      ],
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "Elf procentpunt is het verschil tussen 100 % en de eerste score. Vergelijk de twee gemeten percentages."
+        }
+      ],
+      "topics": [
+        "training-data"
+      ],
+      "unit": "procentpunten"
+    },
+    {
+      "id": "17-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Label 1 betekent dat een schaal een barst heeft. De sorteermachine geeft een gebarsten schaal label 0. In welk vak van de verwarringsmatrix komt dit geval?",
+      "answer": "Fout-negatief.",
+      "solution": [
+        "Het model voorspelde de negatieve klasse. Omdat de schaal wel gebarsten is, is dat een fout-negatief geval."
+      ],
+      "feedback": [
+        {
+          "answer": "Fout-positief.",
+          "message": "Positief en negatief volgen de voorspelling. De voorspelling is hier 0."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Terecht positief.",
+        "Fout-positief.",
+        "Fout-negatief.",
+        "Terecht negatief."
+      ]
+    },
+    {
+      "id": "17-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een sorteermachine voorspelt 20 producten als beschadigd. Daarvan zijn 15 werkelijk beschadigd. Hoe groot is de precisie?",
+      "answer": 75,
+      "solution": [
+        "Vijftien van de twintig voorspelde positieve gevallen zijn juist. Dat is 75 %."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Een kwart is het aandeel onterechte meldingen. Gevraagd wordt het aandeel terechte meldingen."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een partij bevat 16 werkelijk beschadigde bekers. De machine leidt 12 van de beschadigde bekers naar controle. Bereken de recall.",
+      "answer": 75,
+      "solution": [
+        "De recall gebruikt alle werkelijk beschadigde bekers als noemer. Twaalf op zestien is 75 %."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Een kwart betreft de beschadigde bekers die de machine heeft gemist."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "17-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een testpartij bevat drie defecte schalen. Het model voorspelt voor alle schalen label 0. Wat kun je voor de positieve klasse rapporteren?",
+      "answer": "Precisie is onbepaald en recall is 0 %.",
+      "solution": [
+        "Er zijn nul positieve voorspellingen. De precisie heeft daardoor noemer nul. De recall deelt nul treffers door drie echte positieven."
+      ],
+      "feedback": [
+        {
+          "answer": "Precisie is 0 % en recall is onbepaald.",
+          "message": "Voor recall bestaat een noemer van drie. Het is de noemer van de precisie die nul is."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Precisie is onbepaald en recall is 0 %.",
+        "Precisie is 0 % en recall is onbepaald.",
+        "Precisie is 100 % en recall is 0 %.",
+        "Precisie en recall zijn allebei onbepaald."
+      ]
+    },
+    {
+      "id": "17-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De scores voor zes producten zijn 90, 75, 70, 50, 26 en 11. Bij een score van minstens 70 kiest het systeem de controlebak. Hoeveel producten gaan daarheen?",
+      "answer": 3,
+      "solution": [
+        "De waarden 90, 75 en 70 voldoen aan de drempel. Dat zijn drie producten."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Een score gelijk aan de drempel geldt ook als positief."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "unit": "producten"
+    },
+    {
+      "id": "17-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model kent vier scores toe: 92 hoort bij een beschadigd product, 80 bij een gezond, 67 bij een beschadigd en 58 bij een gezond. Positief betekent score minstens drempel. De drempel stijgt van 67 naar 68. Wat gebeurt er?",
+      "answer": "Precisie en recall dalen beide.",
+      "solution": [
+        "Eerst zijn twee van drie meldingen terecht. Daarna is één van twee meldingen terecht. De recall daalt van twee treffers op twee defecten naar één treffer op twee."
+      ],
+      "feedback": [
+        {
+          "answer": "Precisie stijgt terwijl recall gelijk blijft.",
+          "message": "De score 67 hoort bij een beschadigd exemplaar. Het verhogen van de grens verwijdert juist een terechte melding."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Precisie en recall stijgen beide.",
+        "Precisie stijgt terwijl recall gelijk blijft.",
+        "Precisie daalt terwijl recall gelijk blijft.",
+        "Precisie en recall dalen beide."
+      ]
+    },
+    {
+      "id": "17-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op een validatiepartij gelden twee eisen: minstens 18 van de 20 beschadigde latten opvangen en hooguit 25 latten controleren. Bij drempel 60 meet men 19 TP en 11 FP, bij drempel 70 zijn er 18 TP en 7 FP, bij drempel 80 zijn er 17 TP en 4 FP. Alleen deze drempels zijn toegestaan. Welke drempel voldoet?",
+      "answer": 70,
+      "solution": [
+        "Bij drempel 70 zijn er 18 treffers en 25 controles. Bij 60 is de controlelast te hoog en bij 80 zijn er te weinig treffers."
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Bij deze drempel gaan te weinig latten naar controle om minstens 18 beschadigde latten op te vangen."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "scorepunten"
+    },
+    {
+      "id": "17-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een rekenvoorbeeld uit 1957 geeft een perceptron op zes geoefende patronen de verwachte reacties. Welke aanvullende proef ondersteunt een claim over herkenning?",
+      "answer": "Bied vooraf apart gehouden patronen met bekende labels aan.",
+      "solution": [
+        "Een proef met niet gebruikte patronen maakt zichtbaar of het systeem herkenning naar een nieuwe verzameling overdraagt."
+      ],
+      "feedback": [
+        {
+          "answer": "Laat de geoefende roosters in een andere volgorde zien.",
+          "message": "Een nieuwe volgorde laat de inhoud van de geoefende patronen ongewijzigd."
+        }
+      ],
+      "topics": [
+        "machine-learning"
+      ],
+      "choices": [
+        "Keer de koppeling voor de zes geoefende patronen nogmaals om.",
+        "Tel opnieuw de bijdragen voor precies dezelfde roosters.",
+        "Bied vooraf apart gehouden patronen met bekende labels aan.",
+        "Laat de geoefende roosters in een andere volgorde zien."
+      ]
+    },
+    {
+      "id": "17-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een beeldexperiment volgt Fukushima's vraag naar herkenning bij een verschuiving. Welke wijziging onderzoekt rechtstreeks of het antwoord bij gelijkblijvende vorm stabiel is?",
+      "answer": "Verplaats hetzelfde patroon binnen het raster.",
+      "solution": [
+        "Een verschuiving houdt de vorm gelijk en verandert haar positie. Daardoor kun je positie als factor onderzoeken."
+      ],
+      "feedback": [
+        {
+          "answer": "Vervang een streep door een cirkel op dezelfde plek.",
+          "message": "Een cirkel wijzigt de vorm. Daarmee toets je een andere eigenschap."
+        }
+      ],
+      "topics": [
+        "neural-networks"
+      ],
+      "choices": [
+        "Verplaats hetzelfde patroon binnen het raster.",
+        "Vervang een streep door een cirkel op dezelfde plek.",
+        "Voeg een tweede referentielabel aan één beeld toe.",
+        "Wissel de donkerste en lichtste delen van het patroon."
+      ]
+    },
+    {
+      "id": "17-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een sorteerproef telt 24 latten met echte schade. De eis is minstens 75 % recall. Hoeveel beschadigde latten moet het systeem minstens naar controle sturen?",
+      "answer": 18,
+      "solution": [
+        "Drie kwart van 24 is 18. Vanaf 18 terecht positieve voorspellingen haalt de proef de eis."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes is bij 75 % recall het maximumaantal gemiste latten."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "latten"
+    },
+    {
+      "id": "17-031",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een sorteerregel vindt 19 beschadigde latten en stuurt ook 14 gezonde latten naar controle. Hoeveel controles vraag je in totaal?",
+      "answer": 33,
+      "solution": [
+        "Terecht positieve en fout-positieve latten gaan allebei naar controle. Samen zijn dat 33 latten."
+      ],
+      "feedback": [
+        {
+          "answer": 19,
+          "message": "De taak van de controleur omvat ook alle onterechte meldingen."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "latten"
+    },
+    {
+      "id": "17-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een apart gehouden partij bevat 25 defecte latten. Een vastgelegd model vindt er 19, terwijl de acceptatie-eis minstens 80 % recall is. Het team wil één drempel aanpassen. Beschrijf hoe je een onafhankelijke eindbeoordeling van de aangepaste versie opzet.",
+      "answer": "Kies met ontwikkelgegevens een drempel, leg de installatie vast en beoordeel die op een nieuwe partij met vooraf afgesproken beoordeling en eisen.",
+      "solution": [
+        "De oorspronkelijke recall is 76 %. De testpartij heeft aanleiding gegeven om het ontwerp te heropenen. Vergelijk instellingen met ontwikkelgegevens, kies er één en bevries de versie. Leg daarna een ongebruikte partij apart, beoordeel werkelijke schade in beide bakken en bereken recall en controlelast."
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "17-033",
+      "type": "order",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een werkplaats wil na ingebruikname kunnen verklaren waarom een lat in de verkeerde bak komt. Orden de gebeurtenissen op de band en de latere verificatie van invoer naar terugkoppeling.",
+      "answer": [
+        "Neem de lat op met de camera",
+        "Bereken score en kies een bak",
+        "Registreer het werkelijk bereikte pad",
+        "Vergelijk een steekproef met de inspectie"
+      ],
+      "solution": [
+        "De camerawaarden gaan naar het model. Vervolgens beweegt de lat. De latere inspectie kan het geregistreerde pad met het gewenste pad vergelijken."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Neem de lat op met de camera",
+            "Bereken score en kies een bak",
+            "Vergelijk een steekproef met de inspectie",
+            "Registreer het werkelijk bereikte pad"
+          ],
+          "message": "Het werkelijk bereikte pad moet bekend zijn voordat je het bij de latere inspectie controleert."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "17-034",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een band vraagt in een proef 27 controles per 200 latten. Voor een uur verwacht je 400 vergelijkbare latten, met evenveel controles per aangeboden lat. De controleur kan er 50 in dat uur afhandelen. Hoeveel controles kom je naar verwachting tekort?",
+      "answer": 4,
+      "solution": [
+        "De verwachte vraag is 2 × 27 = 54 controles. Dat is vier meer dan de capaciteit van 50."
+      ],
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "54 is de volledige vraag. Alleen de vraag boven de capaciteit telt als tekort."
+        }
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "controles"
+    }
+  ]
+}

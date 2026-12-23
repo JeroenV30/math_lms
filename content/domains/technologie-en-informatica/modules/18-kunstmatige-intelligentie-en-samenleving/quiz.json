@@ -1,0 +1,288 @@
+{
+  "title": "Hoofdstuktoets – Kunstmatige intelligentie en samenleving",
+  "intro": "15 vragen over taalmodellen, beoordeling, gegevens, werk en ontwerp.",
+  "questions": [
+    {
+      "id": "18-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een panel probeert op basis van geschreven dialoog een verborgen menselijke schrijver te herkennen. Welke vraag past direct bij die opzet?",
+      "answer": "Of het panel het systeem voor een mens aanziet",
+      "solution": [
+        "De beoordelaars classificeren de gesprekspartner. Dat is een gedragscriterium in deze proef."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "ethics"
+      ],
+      "choices": [
+        "Of het panel het systeem voor een mens aanziet",
+        "Of alle genoemde data in de dialoog kloppen",
+        "Of de schrijver naar geldende bronnen verwijst",
+        "Of het systeem bij iedere vraag dezelfde tekst geeft"
+      ]
+    },
+    {
+      "id": "18-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een conceptdienst reserveert 90 tokens voor de vraag, 250 voor het fragment en 110 voor het antwoord. Hoeveel tokens reserveert de dienst in totaal?",
+      "answer": 450,
+      "solution": [
+        "Tel de drie reserveringen op. Samen zijn het 450 tokens."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "systems"
+      ],
+      "unit": "tokens"
+    },
+    {
+      "id": "18-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "In een taalmodel is het volgende token gekozen. Wat gebeurt er met dat token als de generatie doorgaat?",
+      "answer": "Het wordt context voor de volgende voorspelling",
+      "solution": [
+        "Het gekozen token komt achteraan de reeks en kan volgende voorspellingen beïnvloeden."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "machine-learning"
+      ],
+      "choices": [
+        "Het maakt de invoer honderd tokens langer",
+        "Het wordt context voor de volgende voorspelling",
+        "Het past rechtstreeks de getrainde gewichten aan",
+        "Het vervangt de instructie van de gebruiker"
+      ]
+    },
+    {
+      "id": "18-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een zaalzoeker verwijst 11 van de 55 aanvragen uit één vestiging verkeerd door. Wat is het foutpercentage in die vestiging?",
+      "answer": 20,
+      "solution": [
+        "Deel 11 fouten door 55 aanvragen. Omgerekend is dat 20 %."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "18-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze onderzoekspublicaties van de oudste naar de jongste.",
+      "answer": [
+        "Turing over het imitatiespel",
+        "Fukushima over het Neocognitron",
+        "Vaswani en collega's over de Transformer",
+        "Nekoto en collega's over Masakhane"
+      ],
+      "solution": [
+        "De publicaties verschenen in respectievelijk 1950, 1980, 2017 en 2020."
+      ],
+      "topics": [
+        "artificial-intelligence"
+      ]
+    },
+    {
+      "id": "18-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een werkgroep test alleen welke activiteiten vaak worden verward. Wat bewaart het team als het voor dit doel gegevens wil minimaliseren?",
+      "answer": "De paren met verwisselde activiteitcodes",
+      "solution": [
+        "De verwisselde activiteiten volstaan voor deze testvraag. Contactgegevens zijn daarvoor overbodig."
+      ],
+      "topics": [
+        "privacy",
+        "data-quality"
+      ],
+      "choices": [
+        "Alle aanmeldingen en contactgegevens",
+        "Een volledige opname van elke testsessie",
+        "De paren met verwisselde activiteitcodes",
+        "Deelnemersnamen en gekozen datum"
+      ]
+    },
+    {
+      "id": "18-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Handmatig verwerkt een team 24 aanvragen in 4 min per aanvraag. Een alternatief vergt 2 min per aanvraag en 20 min vaste controles. Hoeveel minuten bespaart het alternatief?",
+      "answer": 28,
+      "solution": [
+        "Handwerk vraagt 96 min. De andere route vraagt 68 min. Dat scheelt 28 min."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "unit": "min"
+    },
+    {
+      "id": "18-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een taalassistent voor een wandelroute gebruikt drie brochures. Een bezoeker wil het juiste startpunt voor dit weekend weten. Welke controle beantwoordt die vraag het directst?",
+      "answer": "Vergelijk de locatie met de aangewezen bron voor de juiste datum",
+      "solution": [
+        "De bewering moet overeenkomen met de aangewezen bron voor de gekozen datum. Stijl en herhaling lossen versieverschillen niet op."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "data-quality"
+      ],
+      "choices": [
+        "Kies het antwoord dat het best aansluit bij de schrijfstijl van de brochures",
+        "Gebruik de looptijd die in de meeste brochures wordt genoemd",
+        "Kies het eerste startpunt dat de tekstgenerator aanbiedt",
+        "Vergelijk de locatie met de aangewezen bron voor de juiste datum"
+      ]
+    },
+    {
+      "id": "18-T09",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Van 150 berichten via een website zijn er 6 verkeerd afgehandeld. Van 50 balievragen zijn er 9 verkeerd afgehandeld. Wat is het gezamenlijke foutpercentage?",
+      "answer": 7.5,
+      "solution": [
+        "Er gaan 15 van de 200 gevallen verkeerd. Dat is 7,5 %."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "18-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet vier stappen voor de proeffase van een nieuwe antwoorddienst in volgorde, vanaf het ontwerpcriterium tot de techniekkeuze voor invoering.",
+      "answer": [
+        "Eis voor juiste bron vastleggen",
+        "Testgevallen met juiste bronkeuze maken",
+        "Varianten op de testgevallen beoordelen",
+        "Een geschikte variant selecteren"
+      ],
+      "solution": [
+        "Een proef gebruikt vooraf opgestelde eisen en vergelijkingsgevallen. De uitkomsten helpen vervolgens de keuze te maken."
+      ],
+      "topics": [
+        "design-process",
+        "privacy"
+      ]
+    },
+    {
+      "id": "18-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een platform biedt een nieuwe AI-functie aan die sollicitaties rangschikt. Welke stap past bij het bepalen van de toepasselijke Europese AI-regels?",
+      "answer": "Lees de criteria en de geldende fasering voor het beschreven gebruik",
+      "solution": [
+        "Gebruik, rol en tijdstip zijn bepalend bij de beoordeling. Bekijk artikel 6, bijlage III en de toepassings- en overgangsbepalingen."
+      ],
+      "topics": [
+        "ethics",
+        "artificial-intelligence"
+      ],
+      "choices": [
+        "Lees de criteria en de geldende fasering voor het beschreven gebruik",
+        "Neem de regels van een vrijblijvende taalassistent over",
+        "Gebruik de startdatum van de organisatie als ingangsdatum",
+        "Pas alleen de basisregels toe omdat een taalmodel wordt gebruikt"
+      ]
+    },
+    {
+      "id": "18-T12",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een festival stelt als eis dat elk kanaal maximaal 6 % fouten heeft. In een proef van 50 gesproken vragen zijn er 5 fout. Hoeveel van die vijf fouten moeten minimaal zijn opgelost om bij een even grote proef op de grens uit te komen?",
+      "answer": 2,
+      "solution": [
+        "Bij vijftig gevallen ligt de grens op drie fouten. Vijf min drie is twee."
+      ],
+      "topics": [
+        "bias",
+        "design-process"
+      ],
+      "unit": "fouten"
+    },
+    {
+      "id": "18-T13",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een winkel wil dat een medewerker foutieve antwoordconcepten tegenhoudt. Welke pilot levert het meest directe bewijs dat dit werkt?",
+      "answer": "Zaai enkele zichtbare bronafwijkingen en meet het tegenhouden",
+      "solution": [
+        "Een vooraf bekend aantal afwijkingen maakt controleerbaar welke daarvan de medewerker vóór verzending opmerkt."
+      ],
+      "topics": [
+        "ethics",
+        "privacy"
+      ],
+      "choices": [
+        "Meet de tijd tot het model een concept toont",
+        "Zaai enkele zichtbare bronafwijkingen en meet het tegenhouden",
+        "Laat klanten alleen de beleefdheid van het antwoord waarderen",
+        "Vraag medewerkers welke indeling van de editor hun voorkeur heeft"
+      ]
+    },
+    {
+      "id": "18-T14",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Ontwerp A kost per ochtend 2 min per aanvraag en telkens 36 min voorbereiding. Ontwerp B kost 5 min per aanvraag zonder vaste tijd. Bij welk aantal aanvragen zijn de totale werktijden gelijk?",
+      "answer": 12,
+      "solution": [
+        "A bespaart per aanvraag 3 min aan variabele tijd. Er zijn 12 aanvragen nodig om 36 min voorbereiding precies te compenseren."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "unit": "aanvragen"
+    },
+    {
+      "id": "18-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Bij een proef voldoet een bronzoeker voor formulierberichten. Bij vrije vragen raakt hij vaak activiteiten met vergelijkbare namen kwijt. Wat is de best onderbouwde vervolgstap?",
+      "answer": "Onderzoek de fouten bij naamvarianten en test verbeterde bronselectie apart",
+      "solution": [
+        "De kanaalfout wijst op een specifiek probleem in de zoekstap. Een aparte proef laat zien of een aanpassing dat probleem verkleint."
+      ],
+      "topics": [
+        "bias",
+        "design-process"
+      ],
+      "choices": [
+        "Verzamel vooral nog meer tests met de al goed werkende formulieren",
+        "Verlaag de eis voor vrije vragen en voer de dienst meteen breed in",
+        "Onderzoek de fouten bij naamvarianten en test verbeterde bronselectie apart",
+        "Beoordeel alleen het totaalgemiddelde omdat alle antwoorden uit dezelfde bron komen"
+      ]
+    }
+  ]
+}

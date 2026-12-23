@@ -1,0 +1,814 @@
+{
+  "exercises": [
+    {
+      "id": "16-001",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Twee ploegen meten op dezelfde schaal met hetzelfde nulpunt. De eerste schrijft 12 cm, de tweede 145 mm. Hoeveel millimeter is het tweede peil hoger?",
+      "answer": 25,
+      "solution": [
+        "12 cm is 120 mm. Het verschil is 145 − 120 = 25 mm."
+      ],
+      "topics": [
+        "data"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 133,
+          "message": "Zet de twee waarden eerst om naar dezelfde eenheid."
+        }
+      ]
+    },
+    {
+      "id": "16-002",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Op een oude kaart zie je een gat op rij 3, kolom 7. Welke bron helpt de betekenis van dat gat bepalen?",
+      "answer": "De codelegenda van de registratie.",
+      "solution": [
+        "De legenda koppelt posities op de kaart aan geregistreerde categorieën."
+      ],
+      "topics": [
+        "data"
+      ],
+      "choices": [
+        "Een tweede kaart met een gat op dezelfde plaats.",
+        "Een foto op grotere schaal.",
+        "De codelegenda van de registratie.",
+        "De dikteklasse van het karton."
+      ],
+      "feedback": [
+        {
+          "answer": "Een tweede kaart met een gat op dezelfde plaats.",
+          "message": "Een herhaling van het symbool verklaart nog niet wat het voorstelde."
+        }
+      ]
+    },
+    {
+      "id": "16-003",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Een tabel registreert één rij voor elke uitgevoerde proef. Bij 6 bakken zijn elk 7 proeven gedaan. Hoeveel rijen met proeven verwacht je?",
+      "answer": 42,
+      "solution": [
+        "Er zijn 6 groepen van 7 proeven, in totaal 42."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "rijen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes telt de bakken. Een rij telt hier per proef."
+        }
+      ]
+    },
+    {
+      "id": "16-004",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Een logboek bevat twee peilen van 14 mm aan dezelfde bak. De metingen hebben verschillende bronnummers en zijn op verschillende dagen uitgevoerd. Wat hoort in de database?",
+      "answer": "Twee meetrijen met eigen identificatie.",
+      "solution": [
+        "Ieder meetmoment krijgt een herkenbare rij."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "Eén rij met de som van beide peilen.",
+        "Twee meetrijen met eigen identificatie.",
+        "Eén rij met de eerste dag.",
+        "Twee rijen met dezelfde primaire sleutel."
+      ],
+      "feedback": [
+        {
+          "answer": "Twee rijen met dezelfde primaire sleutel.",
+          "message": "Een primaire sleutel moet iedere meetrij uniek identificeren."
+        }
+      ]
+    },
+    {
+      "id": "16-005",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "In een vlak meetbestand staat de baknaam 9 keer, één keer per poging. In een gesplitst model staat die naam één keer. Hoeveel naamcellen minder wijzig je bij een naamscorrectie?",
+      "answer": 8,
+      "solution": [
+        "Het verschil tussen negen en één aanpassing is acht."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "cellen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Ook in de gesplitste opzet moet de naam één keer worden gewijzigd."
+        }
+      ]
+    },
+    {
+      "id": "16-006",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Twee meetbakken heten Oost. De codes K13 en K14 zijn elk uniek en blijven aan hun eigen bak verbonden. Wat kies je als primaire sleutel in de baktabel?",
+      "answer": "De bakcode.",
+      "solution": [
+        "De bakcode onderscheidt de twee bestaande bakken en houdt die functie ook bij nieuwe pogingen."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "De naam van de bak.",
+        "De hoogste gemeten stand.",
+        "Het nummer van de laatste poging.",
+        "De bakcode."
+      ],
+      "feedback": [
+        {
+          "answer": "De naam van de bak.",
+          "message": "De naam Oost verwijst hier naar twee bakken."
+        }
+      ]
+    },
+    {
+      "id": "16-007",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een proefrij hoort altijd bij precies één bak. De kolom bakcode in de proeftabel verwijst naar de tabel Bakken. Welke regel past?",
+      "answer": "De bakcode moet bij een bakrij bestaan en mag in meerdere proeven voorkomen.",
+      "solution": [
+        "Elke proef krijgt één verwijzing. Meerdere proeven kunnen die verwijzing delen."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "De bakcode moet bij een bakrij bestaan en mag in meerdere proeven voorkomen.",
+        "Een bakcode mag maar één keer in de proeftabel staan.",
+        "De proefrij moet dezelfde primaire sleutel hebben als de bakrij.",
+        "De bakcode moet op de naam van de bak lijken."
+      ],
+      "feedback": [
+        {
+          "answer": "Een bakcode mag maar één keer in de proeftabel staan.",
+          "message": "De code identificeert de bak. Verschillende proeven horen soms bij dezelfde bak."
+        }
+      ]
+    },
+    {
+      "id": "16-008",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Zet de stappen in ontwerpvolgorde. Iedere stap moet de informatie gebruiken die de voorgaande stap oplevert.",
+      "answer": [
+        "Bepaal de vraag voor het rapport",
+        "Kies het feit per tabelrij",
+        "Leg sleutels en koppelingen vast",
+        "Test het rapport met voorbeeldrijen"
+      ],
+      "solution": [
+        "De vraag bepaalt het detailniveau. Dat stuurt de sleutels en koppelingen. Vervolgens toets je of die inrichting de vraag beantwoordt."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies het feit per tabelrij",
+            "Bepaal de vraag voor het rapport",
+            "Leg sleutels en koppelingen vast",
+            "Test het rapport met voorbeeldrijen"
+          ],
+          "message": "Het gewenste rapport bepaalt welke feiten je moet kunnen onderscheiden."
+        }
+      ]
+    },
+    {
+      "id": "16-009",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een experiment heeft 4 rondes en 9 bakken. In een deelnametabel mag elk paar van ronde en bak één keer voorkomen. Hoeveel verschillende paren zijn maximaal mogelijk?",
+      "answer": 36,
+      "solution": [
+        "Bij elk van vier rondes zijn er negen bakken, dus 36 mogelijke paren."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "paren",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "Je telt combinaties van twee verzamelingen."
+        }
+      ]
+    },
+    {
+      "id": "16-010",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een peilkolom in millimeters bevat 4, 9, 15, 15, 18 en één NULL. Hoeveel rijen voldoen aan het SQLite-filter peil_mm <= 15?",
+      "answer": 4,
+      "solution": [
+        "De getallen 4, 9 en beide keren 15 voldoen. De vergelijking met NULL houdt die rij niet vast."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "rijen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De twee rijen op de grens tellen bij dit filter mee."
+        }
+      ]
+    },
+    {
+      "id": "16-011",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Welke SQLite-voorwaarde levert specifiek de rijen met een onbekend peil op?",
+      "answer": "peil_mm IS NULL",
+      "solution": [
+        "Met IS NULL test je of de waarde onbekend is."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "peil_mm = 0",
+        "peil_mm = NULL",
+        "peil_mm < 0",
+        "peil_mm IS NULL"
+      ],
+      "feedback": [
+        {
+          "answer": "peil_mm = NULL",
+          "message": "Een vergelijking met NULL levert geen waar resultaat op."
+        }
+      ]
+    },
+    {
+      "id": "16-012",
+      "type": "choice",
+      "difficulty": 1,
+      "mode": "guided",
+      "question": "Een zoekopdracht filtert meetpogingen op bakcode. Welke stap legt vast dat de laagste peilen eerst verschijnen?",
+      "answer": "ORDER BY peil_mm ASC",
+      "solution": [
+        "ORDER BY bepaalt de sorteervolgorde. ASC geeft een oplopende volgorde."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "GROUP BY peil_mm",
+        "ORDER BY peil_mm ASC",
+        "WHERE peil_mm >= 0",
+        "COUNT(peil_mm)"
+      ],
+      "feedback": [
+        {
+          "answer": "GROUP BY peil_mm",
+          "message": "Groeperen verzamelt waarden per groep."
+        }
+      ]
+    },
+    {
+      "id": "16-013",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Voor één bak zijn er 3 peilpogingen en 4 onderhoudsbeurten. Een zoekopdracht koppelt iedere peilpoging aan iedere onderhoudsbeurt van die bak. Hoeveel resultaatrijen krijg je?",
+      "answer": 12,
+      "solution": [
+        "Elk van drie peilen past bij vier beurten. Dat maakt twaalf paren."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "rijen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Iedere resultaatrij is een combinatie van een poging en een beurt."
+        }
+      ]
+    },
+    {
+      "id": "16-014",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een rapport moet alle bakken tonen, ook bakken zonder pogingen. Welke koppeling vanaf de tabel Bakken past?",
+      "answer": "Bakken LEFT JOIN Pogingen op bakcode.",
+      "solution": [
+        "De linker koppeling behoudt alle rijen van Bakken, ook zonder gevonden partner."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "choices": [
+        "Bakken LEFT JOIN Pogingen op bakcode.",
+        "Bakken JOIN Pogingen op bakcode.",
+        "Een filter op alleen geregistreerde pogingen.",
+        "Een groepering van alleen de bekende peilen."
+      ],
+      "feedback": [
+        {
+          "answer": "Bakken JOIN Pogingen op bakcode.",
+          "message": "Een gewone JOIN houdt alleen bij elkaar passende paren over."
+        }
+      ]
+    },
+    {
+      "id": "16-015",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een peilkolom bevat de waarden 8, 0, NULL en 16 in millimeters. Welk gemiddelde meldt SQLite met AVG(peil_mm)?",
+      "answer": 8,
+      "solution": [
+        "De som van de bekende waarden is 24 mm. Verdeel die over drie bekende peilen."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "SQLite laat NULL buiten de noemer van AVG."
+        }
+      ]
+    },
+    {
+      "id": "16-016",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "guided",
+      "question": "Een LEFT JOIN begint bij Bakken. Voor bak C toont de koppeling één rij met een onbekend pogingnummer omdat er geen poging is. Wat geeft COUNT(pogingen.id) voor de groep van bak C?",
+      "answer": 0,
+      "solution": [
+        "De rij houdt de bak zichtbaar. Het onbekende pogingnummer telt voor COUNT op die kolom niet mee."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "pogingen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "COUNT op een kolom telt uitsluitend bekende waarden."
+        }
+      ]
+    },
+    {
+      "id": "16-017",
+      "type": "numeric",
+      "difficulty": 1,
+      "mode": "independent",
+      "question": "Een bron registreert 6,5 cm op het juiste nulpunt. Hoe groot is dat peil in millimeters?",
+      "answer": 65,
+      "solution": [
+        "6,5 × 10 mm = 65 mm."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 650,
+          "message": "De omzetting van centimeter naar millimeter heeft factor tien."
+        }
+      ]
+    },
+    {
+      "id": "16-018",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een import slaat voor iedere meting zonder bekend tijdstip 00.00 uur op. Een rapport zoekt betrouwbare ochtendmetingen. Welke metadata lossen de verwarring het best op?",
+      "answer": "Per rij of het tijdstip gemeten of ingevuld is.",
+      "solution": [
+        "Een expliciete tijdstatus zorgt dat ingevoerde standaardtijden herkenbaar blijven."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "De volgorde waarin het bronbestand is ontvangen.",
+        "Het aantal cijfers in de bakcode.",
+        "Per rij of het tijdstip gemeten of ingevuld is.",
+        "De totale bestandsgrootte in bytes."
+      ],
+      "feedback": [
+        {
+          "answer": "De volgorde waarin het bronbestand is ontvangen.",
+          "message": "De importvolgorde zegt niets over het werkelijke meetmoment."
+        }
+      ]
+    },
+    {
+      "id": "16-019",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een kolom in millimeters bevat 64. De waarde voldoet aan het toegestane bereik van 0 tot 100 mm. Wat toont die bereikcontrole aan?",
+      "answer": "De waarde voldoet aan de bereikregel.",
+      "solution": [
+        "De regel beoordeelt het getal. Juistheid tegenover de werkelijkheid vergt aanvullende informatie."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Het peil was tijdens de poging werkelijk 64 mm.",
+        "De waarde voldoet aan de bereikregel.",
+        "De resterende geplande metingen zijn aanwezig.",
+        "De peilstok was correct gekalibreerd."
+      ],
+      "feedback": [
+        {
+          "answer": "Het peil was tijdens de poging werkelijk 64 mm.",
+          "message": "Ook een verkeerd overgeschreven peil kan binnen bereik liggen."
+        }
+      ]
+    },
+    {
+      "id": "16-020",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Er zijn 32 geplande controles en bij 24 controles is een peil bekend. Welk percentage van de geplande controles heeft een bekend peil?",
+      "answer": 75,
+      "solution": [
+        "Het percentage is 100 × 24/32 = 75%."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Dat percentage hoort bij de acht controles zonder peil."
+        }
+      ]
+    },
+    {
+      "id": "16-021",
+      "type": "numeric",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Een inspectie telt 25 geplande pogingen, 20 pogingrijen en 18 bekende peilen. Wat is het verschil tussen het aandeel met bekend peil bij geregistreerde pogingen en dat bij alle geplande pogingen?",
+      "answer": 18,
+      "solution": [
+        "Het verschil is 90% − 72% = 18 procentpunt."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "procentpunt",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Twee is het aantal geregistreerde pogingen zonder peil. Je vergelijkt twee percentages."
+        }
+      ]
+    },
+    {
+      "id": "16-022",
+      "type": "text",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Een import bevat twee rijen met peil 15 mm voor bak R. Leg uit welke informatie je zoekt voordat je één rij verwijdert.",
+      "answer": "Controleer broncodes, tijdstippen en informatie over herhaalde imports.",
+      "solution": [
+        "Ga na of de rijen op één echte poging teruggaan. Dezelfde herkenbare bronrij in twee imports kan een dubbeling zijn. Bewaar gelijke peilen van verschillende pogingen afzonderlijk."
+      ],
+      "topics": [
+        "data-quality"
+      ]
+    },
+    {
+      "id": "16-023",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een peilteam ontvangt vooral metingen uit gemakkelijk bereikbare bakken. Tijdens hevige regen vallen juist buitenmetingen vaak uit. Welke uitspraak blijft verdedigbaar met uitsluitend de binnengekomen waarden?",
+      "answer": "Het gemiddelde beschrijft de ontvangen waarden.",
+      "solution": [
+        "Het gemiddelde beschrijft de ontvangen metingen. Voor het hele net ontbreekt informatie over selectieve uitval."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Het gemiddelde beschrijft de ontvangen waarden.",
+        "De buitenbakken staan gewoonlijk droger.",
+        "Door veel ontvangen waarden is de uitval gecompenseerd.",
+        "De ontbrekende peilen zijn samen gemiddeld nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Door veel ontvangen waarden is de uitval gecompenseerd.",
+          "message": "Extra metingen via dezelfde selectie kunnen systematisch dezelfde situaties missen."
+        }
+      ]
+    },
+    {
+      "id": "16-024",
+      "type": "choice",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een proef vraagt naar het gemiddelde waterpeil van alle bakken op maandag. Voor welke eenheid wil je in de berekening in beginsel één bijdrage?",
+      "answer": "Elke bak uit de doelpopulatie op maandag.",
+      "solution": [
+        "De uitspraak is bedoeld voor alle bakken op één dag. De bak is daardoor de aangewezen eenheid."
+      ],
+      "topics": [
+        "data"
+      ],
+      "choices": [
+        "Elke in de proefruimte gemeten temperatuur.",
+        "Elk klokuur sinds de eerste meting.",
+        "Elke dinsdag met een compleet logboek.",
+        "Elke bak uit de doelpopulatie op maandag."
+      ],
+      "feedback": [
+        {
+          "answer": "Elke dinsdag met een compleet logboek.",
+          "message": "De dag is al vastgelegd. De peilen verschillen tussen bakken."
+        }
+      ]
+    },
+    {
+      "id": "16-025",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een overzicht heeft 3 peilen van gemiddeld 12 mm bij West en 2 peilen van gemiddeld 27 mm bij Oost. De gemiddelden zijn exact. Wat is het gemiddelde over alle vijf metingen?",
+      "answer": 18,
+      "solution": [
+        "De som is 3 × 12 + 2 × 27 = 90 mm. Deel door vijf voor 18 mm."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 27,
+          "message": "Dat is het gemiddelde van Oost. Ook de peilen van West tellen mee."
+        }
+      ]
+    },
+    {
+      "id": "16-026",
+      "type": "decimal",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Twee bakken hebben gemiddeld 14 mm en 25 mm per bak. Gemiddeldes zijn exact. Hoeveel krijg je als elke bak even zwaar meetelt, ongeacht het aantal peilpogingen?",
+      "answer": 19.5,
+      "solution": [
+        "Tel de twee gemiddelden op en deel door twee. Dat geeft 19,5 mm."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "mm",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 39,
+          "message": "De som moet nog door het aantal bakken worden gedeeld."
+        }
+      ]
+    },
+    {
+      "id": "16-027",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Plan R scoort bij droog en bij nat weer beter dan plan S. R is vooral getest bij nat weer met lage slaagkansen, S vooral bij droog weer. Hoe onderzoek je een lagere totaalscore voor R?",
+      "answer": "Bekijk de noemers per weertype en reken bij gelijke gewichten.",
+      "solution": [
+        "De gewichten in de oorspronkelijke totaalscores verschillen. Uitsplitsen en standaardiseren maakt dat effect zichtbaar."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Vergelijk uitsluitend het getal uit de totaalkolom.",
+        "Voeg de mislukte proeven van beide plannen samen.",
+        "Bekijk de noemers per weertype en reken bij gelijke gewichten.",
+        "Laat de droge proeven weg en vergelijk de totalen opnieuw."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk uitsluitend het getal uit de totaalkolom.",
+          "message": "Het totaalcijfer verbergt hier een verschil in samenstelling."
+        }
+      ]
+    },
+    {
+      "id": "16-028",
+      "type": "choice",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Op drukke regendagen draaien de proefpompen langer en zijn de aanvangspeilen hoger. Welke vervolgproef helpt het effect van pompen op het peil te onderzoeken?",
+      "answer": "Vergelijk bij gelijke toevoer en gelijke startpeilen een proef met en zonder pomp.",
+      "solution": [
+        "Met vergelijkbare proefomstandigheden kun je het verschil in peilverandering onderzoeken dat met de pomp samenhangt."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "choices": [
+        "Meet alleen de dagen met de zwaarste regen.",
+        "Vergelijk bij gelijke toevoer en gelijke startpeilen een proef met en zonder pomp.",
+        "Gebruik het aanvangspeil als uitkomst van het latere pompen.",
+        "Kies per pompdag de grootste peilwaarde."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet alleen de dagen met de zwaarste regen.",
+          "message": "Ook binnen regendagen kan toevoer verschillen tussen proefopstellingen."
+        }
+      ]
+    },
+    {
+      "id": "16-029",
+      "type": "order",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Orden de gebeurtenissen op eerste jaar, van vroeg naar laat.",
+      "answer": [
+        "Holleriths systeem wordt gebruikt bij de Amerikaanse volkstelling",
+        "Mahalanobis helpt het Indian Statistical Institute op te richten",
+        "De eerste National Sample Survey start in India",
+        "Codd publiceert zijn artikel over het relationele model"
+      ],
+      "solution": [
+        "De jaartallen zijn in volgorde 1890, 1931, 1950 en 1970."
+      ],
+      "topics": [
+        "data"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Mahalanobis helpt het Indian Statistical Institute op te richten",
+            "Holleriths systeem wordt gebruikt bij de Amerikaanse volkstelling",
+            "De eerste National Sample Survey start in India",
+            "Codd publiceert zijn artikel over het relationele model"
+          ],
+          "message": "Holleriths systeem is al in 1890 gebruikt, ruim vóór de oprichting van het Indian Statistical Institute."
+        }
+      ]
+    },
+    {
+      "id": "16-030",
+      "type": "numeric",
+      "difficulty": 2,
+      "mode": "independent",
+      "question": "Een proefplan heeft 12 planningen. Bij 9 is minstens één uitvoering geregistreerd, bij 6 een uitvoering met bruikbare waarden. Hoeveel procent van de planningen levert een bruikbare uitkomst?",
+      "answer": 50,
+      "solution": [
+        "De relevante noemer is 12. Zes bruikbare planningen uit twaalf geven 50%."
+      ],
+      "topics": [
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 75,
+          "message": "Dat is het aandeel planningen dat minimaal één uitvoering heeft."
+        }
+      ]
+    },
+    {
+      "id": "16-031",
+      "type": "text",
+      "difficulty": 3,
+      "mode": "independent",
+      "question": "Een tegel wordt na een proef vervangen door een tegel van hetzelfde type. Hoe houd je het resultaat per fysiek exemplaar én per type terugvindbaar?",
+      "answer": "Beide exemplaren krijgen eigen codes en verwijzen naar hetzelfde type.",
+      "solution": [
+        "Bewaar het type één keer, geef elk exemplaar een eigen primaire sleutel en laat een proef naar het gemeten exemplaar verwijzen. Voor een overzicht per type koppel je via het exemplaar aan het type."
+      ],
+      "topics": [
+        "databases"
+      ]
+    },
+    {
+      "id": "16-032",
+      "type": "numeric",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Planning P01 heeft twee bruikbare uitvoeringen, P02 één mislukte en één bruikbare uitvoering en P03 alleen een mislukte uitvoering. Hoeveel planningen hebben minstens één bruikbare uitvoering?",
+      "answer": 2,
+      "solution": [
+        "P01 en P02 hebben ieder een bruikbaar resultaat. Iedere planning telt hooguit eenmaal."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "planningen",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie is het aantal bruikbare uitvoeringen."
+        }
+      ]
+    },
+    {
+      "id": "16-033",
+      "type": "numeric",
+      "difficulty": 4,
+      "mode": "challenge",
+      "question": "Een beslismatrix weegt consistentie driemaal en invoergemak eenmaal. Opzet V krijgt scores 1 en 3. Opzet G krijgt scores 3 en 1. Hoeveel punten scoort G meer dan V?",
+      "answer": 4,
+      "solution": [
+        "G scoort 3 × 3 + 1 = 10. V scoort 3 × 1 + 3 = 6. Het verschil is 4 punten."
+      ],
+      "topics": [
+        "databases"
+      ],
+      "unit": "punten",
+      "hints": [
+        "Bepaal welke waarden bij de gevraagde grootheid horen."
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "De ongewogen sommen zijn gelijk. De gewichten geven consistentie voorrang."
+        }
+      ]
+    }
+  ]
+}

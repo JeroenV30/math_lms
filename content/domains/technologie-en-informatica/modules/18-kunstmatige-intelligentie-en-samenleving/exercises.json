@@ -1,0 +1,936 @@
+{
+  "exercises": [
+    {
+      "id": "18-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een museum laat de herkomst van twintig korte teksten raden. Welke uitkomst meet het rechtstreeks?",
+      "answer": "Hoeveel lezers de juiste schrijver aanwijzen",
+      "solution": [
+        "De opdracht aan de lezers bepaalt dat de uitkomst over herkenning gaat."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "ethics"
+      ],
+      "choices": [
+        "Hoeveel lezers de juiste schrijver aanwijzen",
+        "Hoeveel teksten historisch juist zijn",
+        "Hoeveel schrijvers hun bronnen controleren",
+        "Hoeveel namen correct gespeld zijn"
+      ],
+      "hints": [
+        "Kijk naar het werkwoord raden."
+      ],
+      "feedback": [
+        {
+          "answer": "Hoeveel teksten historisch juist zijn",
+          "message": "Voor historische juistheid heb je een andere beoordelingsopdracht nodig."
+        }
+      ]
+    },
+    {
+      "id": "18-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "In een stijlproef krijgen 24 van de 30 conceptantwoorden het label natuurlijk. Welk percentage van de concepten is natuurlijk geformuleerd?",
+      "answer": 80,
+      "solution": [
+        "Deel het aantal natuurlijke antwoorden door alle concepten. Dat geeft 24 / 30 × 100 % = 80 %."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "De teller is het aantal concepten dat het label kreeg."
+      ],
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "24 is de teller. De noemer is het aantal van 30 concepten."
+        }
+      ]
+    },
+    {
+      "id": "18-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een taalassistent kan 800 tokens gebruiken. De instructie, vraag en bron samen vragen 620 tokens. Hoeveel tokens blijven vrij voor uitvoer?",
+      "answer": 180,
+      "solution": [
+        "Trek de bezette ruimte af van de capaciteit. Er zijn 800 − 620 = 180 tokens vrij."
+      ],
+      "topics": [
+        "artificial-intelligence"
+      ],
+      "unit": "tokens",
+      "hints": [
+        "Trek de bezette ruimte af van het totale venster."
+      ],
+      "feedback": [
+        {
+          "answer": 620,
+          "message": "Dat is de ruimte die al bezet is."
+        }
+      ]
+    },
+    {
+      "id": "18-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat voegt een autoregressief taalmodel tijdens één gewone generatiestap toe aan de reeds opgebouwde reeks?",
+      "answer": "Eén gekozen uitvoertoken",
+      "solution": [
+        "Na het berekenen van kansen of scores wordt één volgend token toegevoegd."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "machine-learning"
+      ],
+      "choices": [
+        "Een tweede gebruikersvraag",
+        "Een nieuwe verzameling gewichten",
+        "Eén gekozen uitvoertoken",
+        "De hele brontekst"
+      ],
+      "hints": [
+        "Volg wat er tussen twee opeenvolgende voorspellingen gebeurt."
+      ],
+      "feedback": [
+        {
+          "answer": "Een nieuwe verzameling gewichten",
+          "message": "Gewichten worden tijdens training aangepast. Een gewone generatiestap gebruikt de getrainde gewichten."
+        }
+      ]
+    },
+    {
+      "id": "18-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een assistent heeft ruimte voor 1.000 tokens in totaal. Instructie en vraag vragen samen 120 tokens. Voor het antwoord is 180 tokens gereserveerd. Hoeveel tokens mag de bron maximaal gebruiken?",
+      "answer": 700,
+      "solution": [
+        "Trek beide reserveringen af. Voor de bron blijft 1.000 − 120 − 180 = 700 tokens."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "systems"
+      ],
+      "unit": "tokens",
+      "hints": [
+        "Trek zowel invoer als gereserveerde uitvoer af."
+      ],
+      "feedback": [
+        {
+          "answer": 880,
+          "message": "Daar moet ook de reservering voor uitvoer nog vanaf."
+        }
+      ]
+    },
+    {
+      "id": "18-006",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet vier stappen voor een publieksantwoord in procesvolgorde, vanaf het ontvangen van de vraag tot verzending.",
+      "answer": [
+        "Vraag ontvangen",
+        "Actuele bron ophalen",
+        "Concept opstellen met die bron",
+        "Goedgekeurd antwoord verzenden"
+      ],
+      "solution": [
+        "De bron moet er al zijn voordat het concept met die bron wordt opgesteld."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "systems"
+      ],
+      "hints": [
+        "Bepaal welke tekst de aanleiding is om de bron op te halen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Actuele bron ophalen",
+            "Vraag ontvangen",
+            "Concept opstellen met die bron",
+            "Goedgekeurd antwoord verzenden"
+          ],
+          "message": "Bepaal welke tekst de aanleiding is om de bron op te halen."
+        }
+      ]
+    },
+    {
+      "id": "18-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een assistent noemt een tijd en linkt naar de startpagina. Wat toetst de juistheid van zijn bewering het directst?",
+      "answer": "De specifieke roosterregel over de activiteit controleren",
+      "solution": [
+        "De concrete regel moet de bewering over de aanvangstijd ondersteunen."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "data-quality"
+      ],
+      "choices": [
+        "De verwijzing tellen als één bron",
+        "De tijd vergelijken met andere modeluitvoer",
+        "Het bijschrift van de startpagina lezen",
+        "De specifieke roosterregel over de activiteit controleren"
+      ],
+      "hints": [
+        "Zoek naar een bron op hetzelfde detailniveau."
+      ],
+      "feedback": [
+        {
+          "answer": "De verwijzing tellen als één bron",
+          "message": "De aanwezigheid van een link zegt nog niet welke bewering de bron ondersteunt."
+        }
+      ]
+    },
+    {
+      "id": "18-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een assistent geeft bij 36 van 60 vragen meteen antwoord. Bij de overige vragen volgt een doorverwijzing. Welk percentage krijgt direct antwoord?",
+      "answer": 60,
+      "solution": [
+        "Deel de 36 directe afhandelingen door alle 60 vragen. Dat is 60 %."
+      ],
+      "topics": [
+        "artificial-intelligence",
+        "systems"
+      ],
+      "unit": "%",
+      "hints": [
+        "Neem de directe antwoorden als teller en alle vragen als noemer."
+      ],
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "40 % is het aandeel van de 24 doorverwijzingen."
+        }
+      ]
+    },
+    {
+      "id": "18-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Bij 75 vragen via een formulier worden er 9 verkeerd doorgezet. Wat is het foutaandeel in dit kanaal?",
+      "answer": 12,
+      "solution": [
+        "De teller is 9 en de noemer is 75. Dat levert 12 % fouten op."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Gebruik alleen de formulieren als noemer."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Negen is het aantal fouten. Deel door de omvang van het kanaal."
+        }
+      ]
+    },
+    {
+      "id": "18-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In kanaal A gaat 8 % van de verzoeken verkeerd, tegenover 21 % in kanaal B. Hoeveel procentpunt ligt het foutaandeel van kanaal B hoger?",
+      "answer": 13,
+      "solution": [
+        "Trek de twee percentages af. Het verschil is 21 − 8 = 13 procentpunt."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "procentpunt",
+      "hints": [
+        "Het verschil tussen percentages krijg je door ze af te trekken."
+      ],
+      "feedback": [
+        {
+          "answer": 29,
+          "message": "De percentages horen bij andere kanalen. Voor een verschil trek je ze af."
+        }
+      ]
+    },
+    {
+      "id": "18-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een sportclub test bijna alleen vragen uit een standaardformulier. Wat onderzoekt de prestatie bij gesproken vragen het directst?",
+      "answer": "Een aparte reeks gesproken vragen laten afhandelen",
+      "solution": [
+        "De nieuwe invoer moet in de evaluatie voorkomen met een passende beoordeling."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "choices": [
+        "Het foutpercentage van het formulier opnieuw berekenen",
+        "Een aparte reeks gesproken vragen laten afhandelen",
+        "Vaker dezelfde formuliervragen aan het systeem geven",
+        "De antwoorden alleen op spelling vergelijken"
+      ],
+      "hints": [
+        "Welk kanaal ontbreekt in het bewijs?"
+      ],
+      "feedback": [
+        {
+          "answer": "Het foutpercentage van het formulier opnieuw berekenen",
+          "message": "Een nieuwe berekening met dezelfde gevallen laat het ontbrekende kanaal niet zien."
+        }
+      ]
+    },
+    {
+      "id": "18-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Van 20 verzoeken die geen vervolgactie vereisen krijgen er 3 een waarschuwing. Van 40 verzoeken die wel actie vereisen krijgen er 35 een waarschuwing. Wat is het percentage onterechte waarschuwingen onder verzoeken zonder benodigde vervolgactie?",
+      "answer": 15,
+      "solution": [
+        "Kies de groep waarvoor geen actie nodig is. Drie waarschuwingen op twintig geven 15 %."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Begin bij de groep waarvoor volgens de referentie geen actie nodig is."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Delen door alle zestig berichten beantwoordt een andere vraag."
+        }
+      ]
+    },
+    {
+      "id": "18-013",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een router sorteert 8 van 200 e-mails onjuist en ook 6 van 50 balienotities. Welk totaal foutpercentage krijgt de proef?",
+      "answer": 5.6,
+      "solution": [
+        "Er zijn 14 fouten bij 250 gevallen. Dat levert 5,6 % op."
+      ],
+      "topics": [
+        "bias",
+        "data-quality"
+      ],
+      "unit": "%",
+      "hints": [
+        "Tel eerst de fouten en aantallen van beide kanalen op."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "8 % is het ongewogen gemiddelde van 4 % en 12 %. De kanalen zijn ongelijk groot."
+        }
+      ]
+    },
+    {
+      "id": "18-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke proef laat het scherpst zien of de routekeuze afhangt van twee uitdrukkingen met dezelfde bedoeling?",
+      "answer": "Test gematchte vragen waarin alleen de uitdrukking wijzigt",
+      "solution": [
+        "Houd de bedoeling gelijk en wijzig de formulering om de invloed daarvan te isoleren."
+      ],
+      "topics": [
+        "bias",
+        "machine-learning"
+      ],
+      "choices": [
+        "Bekijk per week hoeveel berichten de afdelingen krijgen",
+        "Controleer een willekeurige reeks vragen uit één kanaal",
+        "Vergelijk door twee bezoekers gekozen verschillende onderwerpen",
+        "Test gematchte vragen waarin alleen de uitdrukking wijzigt"
+      ],
+      "hints": [
+        "Houd andere kenmerken van het bericht zoveel mogelijk constant."
+      ],
+      "feedback": [
+        {
+          "answer": "Controleer een willekeurige reeks vragen uit één kanaal",
+          "message": "Een willekeurige reeks helpt bij het meten van de frequentie. Ze is minder gericht op één formulering."
+        }
+      ]
+    },
+    {
+      "id": "18-015",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een afdeling krijgt steeds meer verkeerd doorgestuurde vragen. De eigen trainingsgegevens bevatten alleen gevallen die de afdeling zelf afhandelde. Beschrijf hoe de dienst de nieuwe testset kan aanvullen.",
+      "answer": "Neem afwijzingen en teruggestuurde gevallen uit verschillende kanalen op. Laat medewerkers de bedoelde afdeling onafhankelijk vastleggen.",
+      "solution": [
+        "Zo komen onjuiste routes als afzonderlijk controleerbare gevallen in beeld."
+      ],
+      "topics": [
+        "bias",
+        "feedback-systems"
+      ]
+    },
+    {
+      "id": "18-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een bibliotheek telt reacties per gekozen vestiging. Welk gegeven kun je bij de automatische telling direct weglaten?",
+      "answer": "De naam van de bezoeker",
+      "solution": [
+        "De vestiging komt uit een veld waarvoor geen bezoekersnaam nodig is."
+      ],
+      "topics": [
+        "privacy",
+        "ethics"
+      ],
+      "choices": [
+        "De naam van de bezoeker",
+        "De code van de vestiging",
+        "De aanduiding dat een reactie is ontvangen",
+        "De categorie waartoe de reactie behoort als die wordt meegeteld"
+      ],
+      "hints": [
+        "Welk veld beschrijft de persoon in plaats van de taak?"
+      ],
+      "feedback": [
+        {
+          "answer": "De code van de vestiging",
+          "message": "De vestigingscode maakt de gevraagde groepering mogelijk."
+        }
+      ]
+    },
+    {
+      "id": "18-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een logboek krijgt 18 regels per dag. Het bewaart steeds de laatste 7 voltooide dagen. Hoeveel regels bevat het logboek bij dit constante gebruik?",
+      "answer": 126,
+      "solution": [
+        "Vermenigvuldig 18 regels per dag met 7 dagen. Dat zijn 126 regels."
+      ],
+      "topics": [
+        "privacy",
+        "data-quality"
+      ],
+      "unit": "regels",
+      "hints": [
+        "Vermenigvuldig het aantal regels per dag met het aantal dagen."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Dagen en regels per dag kun je niet optellen."
+        }
+      ]
+    },
+    {
+      "id": "18-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een fictieve dienst met 45 logregels per dag verkort de rollende bewaring van 12 naar 8 dagen. Hoeveel minder regels staan er bij gelijk gebruik in het logboek?",
+      "answer": 180,
+      "solution": [
+        "Het verschil is vier dagen. Vier maal vijfenveertig levert 180 regels op."
+      ],
+      "topics": [
+        "privacy",
+        "data-quality"
+      ],
+      "unit": "regels",
+      "hints": [
+        "Reken eerst uit hoeveel dagen minder het systeem regels bewaart."
+      ],
+      "feedback": [
+        {
+          "answer": 360,
+          "message": "360 is de nieuwe logomvang. Trek die af van de oude omvang."
+        }
+      ]
+    },
+    {
+      "id": "18-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een route-assistent toont een voorgestelde categorie aan een bezoeker. Welke aanvulling maakt een verkeerde categorie rechtstreeks herstelbaar?",
+      "answer": "Een knop waarmee de bezoeker de categorie kan wijzigen",
+      "solution": [
+        "De bezoeker heeft een handeling nodig die de gekozen route kan veranderen."
+      ],
+      "topics": [
+        "privacy",
+        "ethics"
+      ],
+      "choices": [
+        "Een grafiek van de antwoorden van alle bezoekers",
+        "Een knop waarmee de bezoeker de categorie kan wijzigen",
+        "Een langer geschreven uitleg over neurale netwerken",
+        "Een extra versie van dezelfde categorie in de bevestiging"
+      ],
+      "hints": [
+        "Denk na over wat de bezoeker met de informatie kan doen."
+      ],
+      "feedback": [
+        {
+          "answer": "Een langer geschreven uitleg over neurale netwerken",
+          "message": "Meer toelichting kan nuttig zijn, maar geeft geen mogelijkheid tot herstel."
+        }
+      ]
+    },
+    {
+      "id": "18-020",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de stappen voor het maken van een beperkte dataset in volgorde, vanaf het formuleren van een meetdoel tot het toetsen van het resultaat.",
+      "answer": [
+        "Meetdoel vaststellen",
+        "Noodzakelijke velden kiezen",
+        "Beperkte tabel maken",
+        "Nagaan of de meting lukt"
+      ],
+      "solution": [
+        "Na het doel volgen eerst de velden en dan pas het bouwen en toetsen van de tabel."
+      ],
+      "topics": [
+        "privacy",
+        "ethics"
+      ],
+      "hints": [
+        "De veldkeuze hangt af van het doel van de meting."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Noodzakelijke velden kiezen",
+            "Meetdoel vaststellen",
+            "Beperkte tabel maken",
+            "Nagaan of de meting lukt"
+          ],
+          "message": "De veldkeuze hangt af van het doel van de meting."
+        }
+      ]
+    },
+    {
+      "id": "18-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een taaldienst geeft bij een voorstel als uitleg «groepsbezoek». Welke vergelijking test in een bepaald geval of die term de routering beïnvloedt?",
+      "answer": "Wijzig alleen die term en vergelijk de toegewezen routes",
+      "solution": [
+        "Een gerichte wijziging geeft een aanwijzing over de gevoeligheid voor die term in het geval."
+      ],
+      "topics": [
+        "privacy",
+        "ethics"
+      ],
+      "choices": [
+        "Laat een bezoeker het lettertype kiezen",
+        "Meet twee verschillende apparaten bij identieke invoer",
+        "Wijzig alleen die term en vergelijk de toegewezen routes",
+        "Vraag aan dezelfde dienst om een langere uitleg"
+      ],
+      "hints": [
+        "Gebruik een aanpassing waar de verklarende tekst een voorspelling over doet."
+      ],
+      "feedback": [
+        {
+          "answer": "Vraag aan dezelfde dienst om een langere uitleg",
+          "message": "Een langere uitleg kan even aannemelijk klinken zonder onafhankelijke controle."
+        }
+      ]
+    },
+    {
+      "id": "18-022",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een helpdeskmedewerker moet gegenereerde openingstijden kunnen corrigeren. Noem twee concrete eisen aan diens werkomgeving en leg per eis uit wat zij mogelijk maakt.",
+      "answer": "Toon de actuele roosterregel naast het concept, zodat vergelijking mogelijk is. Laat de medewerker vóór verzending een antwoord vervangen of blokkeren.",
+      "solution": [
+        "Het bewijs en de bevoegdheid moeten op het beslismoment samen beschikbaar zijn."
+      ],
+      "topics": [
+        "privacy",
+        "ethics"
+      ]
+    },
+    {
+      "id": "18-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een redactie controleert 20 concepten. Elke controle duurt 2 min en de groep heeft 18 min gezamenlijke voorbereiding. Hoeveel tijd kost de hele ronde?",
+      "answer": 58,
+      "solution": [
+        "Tel 40 min controle en 18 min voorbereiding bij elkaar op. De ronde kost 58 min."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "unit": "min",
+      "hints": [
+        "Bereken de tijd voor twintig controles en tel de gezamenlijke voorbereiding erbij."
+      ],
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "De vermenigvuldiging dekt alleen de variabele controletijd."
+        }
+      ]
+    },
+    {
+      "id": "18-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Handmatig kosten 40 brieven 6 min per stuk. Met concepten kosten ze 4 min per stuk plus in totaal 25 min voor uitzonderingen. Hoeveel minuten bespaart de tweede werkwijze?",
+      "answer": 55,
+      "solution": [
+        "Handmatig is het 240 min. De tweede werkwijze kost 185 min. Het verschil is 55 min."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "unit": "min",
+      "hints": [
+        "Bereken de tijd van beide werkwijzen afzonderlijk."
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "80 min is het verschil zonder het extra werk voor uitzonderingen."
+        }
+      ]
+    },
+    {
+      "id": "18-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een instelling wil beoordelen welke AI-regels voor een nieuwe dienst relevant zijn. Welke start legt de juiste basis voor die beoordeling?",
+      "answer": "Beschrijf de beoogde functie en de rollen van de betrokken partijen",
+      "solution": [
+        "Doel, rol en omstandigheden helpen vaststellen welke bepalingen relevant zijn."
+      ],
+      "topics": [
+        "ethics",
+        "artificial-intelligence"
+      ],
+      "choices": [
+        "Bepaal hoe veel tekst het model per minuut produceert",
+        "Neem over hoe een ander team een ander gebruik heeft ingedeeld",
+        "Tel alleen hoe veel medewerkers met de dienst werken",
+        "Beschrijf de beoogde functie en de rollen van de betrokken partijen"
+      ],
+      "hints": [
+        "Begin met de functie die het systeem in deze dienst vervult."
+      ],
+      "feedback": [
+        {
+          "answer": "Neem over hoe een ander team een ander gebruik heeft ingedeeld",
+          "message": "Bij een ander gebruik kunnen doel, context en partijen verschillen."
+        }
+      ]
+    },
+    {
+      "id": "18-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een zaalbeheerder schakelt over op automatische mailconcepten. Welk meetplan maakt zichtbaar waar het werk terechtkomt?",
+      "answer": "Meet schrijftijd, controletijd en uitzonderingen per rol",
+      "solution": [
+        "Zo blijven zowel de verschuiving in taken als het totale werk zichtbaar."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "choices": [
+        "Meet schrijftijd, controletijd en uitzonderingen per rol",
+        "Tel het aantal letters in honderd verstuurde mails",
+        "Vraag achteraf wie de interface er prettig vond uitzien",
+        "Meet alleen de tijd tussen het openen en sluiten van de editor"
+      ],
+      "hints": [
+        "Neem de taken rond de eigenlijke tekstbewerking in de meting op."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet alleen de tijd tussen het openen en sluiten van de editor",
+          "message": "Voorbereiding en uitzonderingen kunnen buiten de editor gebeuren."
+        }
+      ]
+    },
+    {
+      "id": "18-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een tekstassistent bespaart 3 min per behandeld verzoek. De wekelijkse voorbereiding kost 54 min. Bij hoeveel verzoeken zijn besparing en voorbereiding even groot?",
+      "answer": 18,
+      "solution": [
+        "Zoek het aantal waarvan drie maal het aantal 54 min oplevert. Dat zijn 18 verzoeken."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "unit": "verzoeken",
+      "hints": [
+        "Denk aan minuten per verzoek als omrekenfactor."
+      ],
+      "feedback": [
+        {
+          "answer": 51,
+          "message": "Je vraagt om een aantal verzoeken. Deel minuten door minuten per verzoek."
+        }
+      ]
+    },
+    {
+      "id": "18-028",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de stappen voor de invoering van een conceptassistent in volgorde, van beschrijving van het werk tot besluit over invoering.",
+      "answer": [
+        "Bestaande taken beschrijven",
+        "Eisen aan de proef vastleggen",
+        "Assistent in een afgebakende proef testen",
+        "Proefresultaten beoordelen en besluiten"
+      ],
+      "solution": [
+        "Beschrijf eerst de werksituatie. Leg vast wat de proef moet aantonen voor je beslist."
+      ],
+      "topics": [
+        "ethics",
+        "design-process"
+      ],
+      "hints": [
+        "Je hebt een criterium nodig om meetuitkomsten te kunnen beoordelen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Eisen aan de proef vastleggen",
+            "Bestaande taken beschrijven",
+            "Assistent in een afgebakende proef testen",
+            "Proefresultaten beoordelen en besluiten"
+          ],
+          "message": "Je hebt een criterium nodig om meetuitkomsten te kunnen beoordelen."
+        }
+      ]
+    },
+    {
+      "id": "18-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een leerplatform zegt dat de hele Europese AI-verordening vanaf één dag geldt. Waar zoek je de toepassingsdatum voor een specifieke bepaling?",
+      "answer": "In artikel 113 en de relevante overgangsbepalingen",
+      "solution": [
+        "Artikel 113 bevat verschillende toepassingsdata. Controleer daarnaast de overgangsbepalingen en tekstversie."
+      ],
+      "topics": [
+        "ethics",
+        "artificial-intelligence"
+      ],
+      "choices": [
+        "In de releasedatum van de interface",
+        "In artikel 113 en de relevante overgangsbepalingen",
+        "In de publicatiedatum van een willekeurige toelichting",
+        "In de laatste evaluatie van de taalassistent"
+      ],
+      "hints": [
+        "Kijk welke artikelen de inwerkingtreding, toepassing of overgang regelen."
+      ],
+      "feedback": [
+        {
+          "answer": "In de publicatiedatum van een willekeurige toelichting",
+          "message": "Een toelichting kan helpen bij het vinden van een regel. Gebruik de geldende tekst om de datum te controleren."
+        }
+      ]
+    },
+    {
+      "id": "18-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ontwerp krijgt score 4 voor duidelijke bronverwijzing met gewicht 3 en score 2 voor tijdige beantwoording met gewicht 2. Wat is de gewogen scoresom?",
+      "answer": 16,
+      "solution": [
+        "Vermenigvuldig beide scores met hun gewicht en tel op. Dat geeft 12 + 4 = 16 punten."
+      ],
+      "topics": [
+        "design-process",
+        "data-quality"
+      ],
+      "unit": "punten",
+      "hints": [
+        "Vermenigvuldig per wens de score met het gewicht."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Dat is de optelling zonder weging."
+        }
+      ]
+    },
+    {
+      "id": "18-031",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een proef telt in elk kanaal 50 gevallen. De foutgrens is maximaal 8 % per kanaal. Hoeveel fouten mogen in één kanaal hoogstens voorkomen?",
+      "answer": 4,
+      "solution": [
+        "Neem acht procent van vijftig. Hoogstens vier gevallen mogen verkeerd aflopen."
+      ],
+      "topics": [
+        "bias",
+        "design-process"
+      ],
+      "unit": "fouten",
+      "hints": [
+        "Bereken 8 % van de grootte van één kanaal."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "8 % betekent acht per honderd. Hier telt één kanaal vijftig gevallen."
+        }
+      ]
+    },
+    {
+      "id": "18-032",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee ontwerpen zijn even snel. Ontwerp P voldoet aan de harde bronvoorwaarde. Ontwerp Q heeft een hogere wensenwaardering maar kan de bronvoorwaarde niet halen. Welke keuze volgt uit de gestelde selectieprocedure?",
+      "answer": "P voorlopig kiezen op grond van de bronvoorwaarde",
+      "solution": [
+        "Een harde eis wordt toegepast voordat de toegestane varianten op wensen worden vergeleken."
+      ],
+      "topics": [
+        "design-process",
+        "ethics"
+      ],
+      "choices": [
+        "Q kiezen vanwege de wensenwaardering",
+        "Een gemiddelde wensenwaardering nemen",
+        "P voorlopig kiezen op grond van de bronvoorwaarde",
+        "De bronvoorwaarde na de beslissing toetsen"
+      ],
+      "hints": [
+        "Begin met de verzameling van toegestane ontwerpen."
+      ],
+      "feedback": [
+        {
+          "answer": "Q kiezen vanwege de wensenwaardering",
+          "message": "Een hoge waardering voor wensen compenseert geen ontbrekende harde eis."
+        }
+      ]
+    },
+    {
+      "id": "18-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een proef telt 25 berichten per kanaal. Het foutaandeel daalt na herontwerp van vier naar één fout in kanaal A. Kanaal B blijft op twee fouten. Met hoeveel procentpunt daalt het totale foutaandeel?",
+      "answer": 6,
+      "solution": [
+        "Er verdwijnen drie fouten in een proef met vijftig berichten. Dat is een daling van 6 procentpunt."
+      ],
+      "topics": [
+        "design-process",
+        "bias"
+      ],
+      "unit": "procentpunt",
+      "hints": [
+        "Gebruik de verandering in het aantal fouten en het totale aantal gevallen als noemer."
+      ],
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "12 procentpunt is de daling binnen kanaal A. De vraag gaat over de hele proef."
+        }
+      ]
+    },
+    {
+      "id": "18-034",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een team kan per dienst 70 min aan controle besteden. Vaste voorbereiding kost 22 min. Voor elk concept is 4 min controle nodig. Hoeveel concepten kan het team maximaal verwerken?",
+      "answer": 12,
+      "solution": [
+        "Er blijft 48 min over voor controle. Deel 48 door 4 min per concept. Dat levert 12 concepten op."
+      ],
+      "topics": [
+        "design-process",
+        "ethics"
+      ],
+      "unit": "concepten",
+      "hints": [
+        "Haal voorbereiding van de beschikbare tijd af voordat je door de tijd per concept deelt."
+      ],
+      "feedback": [
+        {
+          "answer": 17,
+          "message": "Voor elk concept zijn er vier minuten nodig uit de tijd die na voorbereiding beschikbaar blijft."
+        }
+      ]
+    },
+    {
+      "id": "18-035",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een buurtcentrum gebruikt een taalassistent voor wijzigingen in het dagprogramma. Ontwerp een falsifieerbare test waarbij een medewerker een bronconflict moet oplossen. Geef aan wanneer je de uitrol stopt.",
+      "answer": "Maak twee actieve regels over dezelfde activiteit met verschillende tijden. Laat de medewerker de beheerde bron corrigeren en controleer voor en na die correctie wat de assistent toont. Stop de uitrol als de dienst vóór correctie automatisch één tijd bevestigt.",
+      "solution": [
+        "Een geschikte test heeft een zichtbaar conflict, een bevoegde rol en een meetbare voorwaarde om te stoppen."
+      ],
+      "topics": [
+        "design-process",
+        "privacy",
+        "systems"
+      ]
+    }
+  ]
+}
