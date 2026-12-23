@@ -25,3 +25,13 @@ test('negatieve waarden, decimale kommas en lege invoer blijven bruikbaar', () =
     assert.deepEqual(chart.values, []);
     assert.equal(chart.svg, '');
 });
+
+test('De boxplot tekent vijf waarden zonder tekst die met de figuur zou krimpen', () => {
+    const chart = boxplot();
+    assert.doesNotMatch(chart.svg, /<text/);
+    assert.equal(chart.fmt(chart.stats.median), '4,5');
+    assert.equal(chart.svg.match(/<line /g).length, 6);
+    chart.input = '7;7;7;7';
+    assert.doesNotMatch(chart.svg, /NaN|Infinity/);
+    assert.equal(chart.stats.median, 7);
+});
