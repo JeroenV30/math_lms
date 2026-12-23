@@ -362,6 +362,8 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `causal-routes` | Geen | Vergelijk een lamp met en zonder signaal bij gelijke instellingen van circuit en handschakelaar. |
 | `heat-engine` | Geen | Vergelijk bij 1.000 kJ warmtetoevoer de gevraagde arbeid met de grens van Carnot tussen twee reservoirs. |
 | `byte-view` | Geen | Schakel acht bits om en lees de waarde binair, decimaal, hexadecimaal en als ASCII-teken. |
+| `search-steps` | Geen | Doorzoek een oplopende lijst lineair en binair en vergelijk per stap de bekeken getallen. |
+| `pulse-groups` | Geen | Beluister twaalf gelijke pulsen met een accent om de twee, drie of vier pulsen. Het tempo is instelbaar. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

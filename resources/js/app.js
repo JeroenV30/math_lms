@@ -48,6 +48,8 @@ import { distribution } from './visualisations/distribution';
 import { causalRoutes } from './visualisations/causal-routes';
 import { heatEngine } from './visualisations/heat-engine';
 import { byteView } from './visualisations/byte-view';
+import { searchSteps } from './visualisations/search-steps';
+import { pulseGroups } from './visualisations/pulse-groups';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -116,6 +118,8 @@ Alpine.data('distribution', distribution);
 Alpine.data('causalRoutes', causalRoutes);
 Alpine.data('heatEngine', heatEngine);
 Alpine.data('byteView', byteView);
+Alpine.data('searchSteps', searchSteps);
+Alpine.data('pulseGroups', pulseGroups);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
