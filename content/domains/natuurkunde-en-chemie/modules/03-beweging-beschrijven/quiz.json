@@ -1,0 +1,408 @@
+{
+  "title": "Hoofdstuktoets – Beweging beschrijven",
+  "intro": "Vijftien vragen over plaats, snelheid, versnelling, vrije val en beweging in het vlak.",
+  "questions": [
+    {
+      "id": "03-T01",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Een loopband heeft een lengtemarkering met tijdonafhankelijke oorsprong. Op het startbeeld is $x=+5\\ \\text{m}$. Wat kun je uit die ene waarde afleiden?",
+      "answer": "Het punt ligt 5 m aan de positieve kant van de oorsprong.",
+      "choices": [
+        "Het punt gaat met vijf meter per seconde naar de positieve kant.",
+        "Het punt gaat zeker naar de oorsprong toe.",
+        "Het punt ligt 5 m aan de positieve kant van de oorsprong.",
+        "Sinds het startbeeld is vijf meter afgelegd."
+      ],
+      "feedback": [
+        {
+          "answer": "Het punt gaat met vijf meter per seconde naar de positieve kant.",
+          "message": "Meter is de eenheid van plaats. Snelheid vraagt een tijdsinterval of een model met een raaklijn."
+        },
+        {
+          "answer": "Het punt gaat zeker naar de oorsprong toe.",
+          "message": "Een positieve plaats is mogelijk bij elke bewegingsrichting, ook tijdens stilstand."
+        },
+        {
+          "answer": "Sinds het startbeeld is vijf meter afgelegd.",
+          "message": "Op het startbeeld weet je nog niets over de later afgelegde weg."
+        }
+      ],
+      "solution": [
+        "De waarde $x$ geeft de ligging bij het tijdstip."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-T02",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een voertuigsensor meldt een tempo van exact $54\\ \\text{km/h}$. Bereken het tempo in m/s.",
+      "answer": 15,
+      "unit": "m/s",
+      "solution": [
+        "Deel $54\\,000\\ \\text{m}$ door $3600\\ \\text{s}$. De uitkomst is $15\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "De eenheid verandert. Zet zowel de afstand als de tijd om."
+        }
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-T03",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een bagagekar schuift op een as in $5\\ \\text{s}$ van $x=12\\ \\text{m}$ naar $x=-8\\ \\text{m}$. Wat is zijn gemiddelde snelheid in m/s, inclusief teken?",
+      "answer": -4,
+      "unit": "m/s",
+      "solution": [
+        "De verplaatsing is $(-8-12)\\ \\text{m}=-20\\ \\text{m}$. Delen door $5\\ \\text{s}$ geeft $-4\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De eindplaats ligt in de negatieve richting vanaf de beginplaats."
+        }
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-T04",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Op een horizontale baan heeft een wagentje $v=+3\\ \\text{m/s}$ en $a=-0{,}5\\ \\text{m/s}^2$. Wat gebeurt er met het tempo direct na dit moment als de versnelling gelijk blijft?",
+      "answer": "Het tempo daalt terwijl het wagentje aanvankelijk in de positieve richting beweegt.",
+      "choices": [
+        "Het tempo daalt terwijl het wagentje aanvankelijk in de positieve richting beweegt.",
+        "Het tempo stijgt terwijl het wagentje in de positieve richting beweegt.",
+        "Het tempo stijgt onmiddellijk in de negatieve richting.",
+        "Het tempo is constant omdat de versnelling constant is."
+      ],
+      "feedback": [
+        {
+          "answer": "Het tempo stijgt terwijl het wagentje in de positieve richting beweegt.",
+          "message": "Een negatieve versnelling verlaagt hier de positieve snelheid."
+        },
+        {
+          "answer": "Het tempo stijgt onmiddellijk in de negatieve richting.",
+          "message": "Het teken van de snelheid bepaalt de huidige richting. Bij constante versnelling duurt het even voordat het teken omslaat."
+        },
+        {
+          "answer": "Het tempo is constant omdat de versnelling constant is.",
+          "message": "Constante versnelling betekent een vaste verandering van snelheid per seconde."
+        }
+      ],
+      "solution": [
+        "De snelheid is positief en neemt af. Pas als de snelheid nul bereikt, kan de richting omkeren."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-T05",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Rangschik de historische gebeurtenissen van oud naar recent. Binnen 1971 telt de volgorde van de gebeurtenissen op de maan.",
+      "answer": [
+        "Galilei publiceert een model voor gelijkmatig versnelde beweging",
+        "In Palo Alto wordt de galop van Sallie Gardner vastgelegd",
+        "Apollo 15 landt bij Hadley-Apennine",
+        "Scott vergelijkt op de maan de val van een hamer met die van een veer"
+      ],
+      "solution": [
+        "De gebeurtenissen zijn respectievelijk van 1638, 1878, 30 juli 1971 en 2 augustus 1971."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "In Palo Alto wordt de galop van Sallie Gardner vastgelegd",
+            "Galilei publiceert een model voor gelijkmatig versnelde beweging",
+            "Apollo 15 landt bij Hadley-Apennine",
+            "Scott vergelijkt op de maan de val van een hamer met die van een veer"
+          ],
+          "message": "De tekst van Galilei verscheen ruim twee eeuwen vóór de fotoreeks."
+        }
+      ],
+      "topics": [
+        "free-fall"
+      ]
+    },
+    {
+      "id": "03-T06",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een trein begint met $2{,}0\\ \\text{m/s}$ en versnelt gedurende $3{,}0\\ \\text{s}$ constant met $0{,}60\\ \\text{m/s}^2$. Bereken de verplaatsing in m tot op één decimaal.",
+      "answer": 8.7,
+      "unit": "m",
+      "solution": [
+        "De beginsnelheid levert $(2{,}0\\ \\text{m/s})(3{,}0\\ \\text{s})=6{,}0\\ \\text{m}$. De versnelling draagt $\\tfrac12(0{,}60\\ \\text{m/s}^2)(3{,}0\\ \\text{s})^2=2{,}7\\ \\text{m}$ bij. Samen is dat $8{,}7\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 11.4,
+          "message": "Je lijkt de eindsnelheid voor elk moment te gebruiken. Het tempo neemt tijdens het interval nog toe."
+        }
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ],
+      "tolerance": 0.049
+    },
+    {
+      "id": "03-T07",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een gladde plaats-tijdgrafiek stijgt eerst en vlakt geleidelijk af tot een horizontale raaklijn. Welke beschrijving past vóór de horizontale raaklijn?",
+      "answer": "De plaats neemt toe en het tempo daalt.",
+      "choices": [
+        "De plaats neemt af en het tempo groeit.",
+        "De plaats neemt toe en het tempo groeit omdat de grafiek hoger wordt.",
+        "De plaats kan alleen toenemen bij positieve versnelling.",
+        "De plaats neemt toe en het tempo daalt."
+      ],
+      "feedback": [
+        {
+          "answer": "De plaats neemt af en het tempo groeit.",
+          "message": "De grafiek stijgt, dus de plaats neemt toe. Lees het tempo af aan de steilheid."
+        },
+        {
+          "answer": "De plaats neemt toe en het tempo groeit omdat de grafiek hoger wordt.",
+          "message": "De grafiekhoogte is plaats. Een steilere helling zou een groter tempo aangeven."
+        },
+        {
+          "answer": "De plaats kan alleen toenemen bij positieve versnelling.",
+          "message": "Ook een beweging met positieve snelheid en negatieve versnelling gaat vooruit."
+        }
+      ],
+      "solution": [
+        "De steeds minder steile positieve helling geeft een positieve snelheid waarvan de grootte daalt."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-T08",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een lift beweegt bij een omhoog gerichte as eerst met $-9\\ \\text{m/s}$ en drie seconden later met $-3\\ \\text{m/s}$. Bereken de gemiddelde versnelling met teken in m/s².",
+      "answer": 2,
+      "unit": "m/s²",
+      "solution": [
+        "Het snelheidsverschil bedraagt $+6\\ \\text{m/s}$. Delen door $3\\ \\text{s}$ geeft $+2\\ \\text{m/s}^2$."
+      ],
+      "feedback": [
+        {
+          "answer": -2,
+          "message": "De beweging blijft benedenwaarts, maar de snelheidsverandering wijst omhoog."
+        }
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-T09",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Bij Apollo 15 komen een hamer en een veer die van bijna dezelfde hoogte worden losgelaten tegelijk beneden binnen de resolutie van de waarneming. Wat volgt uit deze demonstratie?",
+      "answer": "De waarneming past bij een gelijke valversnelling.",
+      "choices": [
+        "De valversnelling is uit het samenvallen af te lezen.",
+        "De waarneming past bij een gelijke valversnelling.",
+        "Hamer en veer moeten ook in lucht exact tegelijkertijd landen.",
+        "Op de maan werkt geen zwaartekracht."
+      ],
+      "feedback": [
+        {
+          "answer": "De valversnelling is uit het samenvallen af te lezen.",
+          "message": "Het gegeven bevat geen nauwkeurig gemeten hoogte en verstreken tijd waaruit je $g$ kunt schatten."
+        },
+        {
+          "answer": "Hamer en veer moeten ook in lucht exact tegelijkertijd landen.",
+          "message": "Een veer kan in lucht meer door luchtweerstand worden beïnvloed."
+        },
+        {
+          "answer": "Op de maan werkt geen zwaartekracht.",
+          "message": "Beide voorwerpen versnellen naar het maanoppervlak. Verwaarloosbare luchtweerstand verandert daar niets aan."
+        }
+      ],
+      "solution": [
+        "Zonder merkbare luchtweerstand verwacht je voor gelijke beginvoorwaarden dezelfde valtijd. Het verslag begrenst de vergelijking door de resolutie van de proef."
+      ],
+      "topics": [
+        "free-fall"
+      ]
+    },
+    {
+      "id": "03-T10",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Een kar wordt op video gevolgd. Orden de onderzoekstappen van meetvoorbereiding naar getoetste conclusie over constante versnelling.",
+      "answer": [
+        "Kalibreer de plaatsas met een vaste lat en identificeer de tijdschaal",
+        "Lees plaatsen af op verschillende tijdstippen en bepaal de afleesgrenzen",
+        "Gebruik een deel van de meetpunten om een modelparameter te schatten",
+        "Bereken voorspellingen en residuen voor de overige meetpunten",
+        "Beoordeel of de residuen verenigbaar zijn met de meetgrenzen"
+      ],
+      "solution": [
+        "De kalibratie maakt de metingen interpreteerbaar. Een modelschatting gaat vooraf aan de vergelijking met de apart gehouden punten en hun meetgrenzen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kalibreer de plaatsas met een vaste lat en identificeer de tijdschaal",
+            "Lees plaatsen af op verschillende tijdstippen en bepaal de afleesgrenzen",
+            "Bereken voorspellingen en residuen voor de overige meetpunten",
+            "Gebruik een deel van de meetpunten om een modelparameter te schatten",
+            "Beoordeel of de residuen verenigbaar zijn met de meetgrenzen"
+          ],
+          "message": "Een voorspelling voor de apart gehouden punten vraagt eerst een ingevuld model."
+        }
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-T11",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een model geeft $v=+3{,}0\\ \\text{m/s}$ bij de start, $v=0$ na $2{,}0\\ \\text{s}$ en $v=-3{,}75\\ \\text{m/s}$ na $4{,}5\\ \\text{s}$. De snelheid verandert rechtlijnig. Bereken de afgelegde weg in m tot op twee decimalen.",
+      "answer": 7.69,
+      "unit": "m",
+      "solution": [
+        "De twee oppervlaktes hebben groottes $3{,}00\\ \\text{m}$ en $4{,}6875\\ \\text{m}$. De afgelegde weg is de som, afgerond $7{,}69\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": -1.69,
+          "message": "Dat is de verplaatsing met teken. Voor de weg tel je de groottes aan weerszijden van het keerpunt op."
+        }
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-T12",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een steentje vertrekt recht omlaag met een tempo van $1{,}0\\ \\text{m/s}$, $2{,}40\\ \\text{m}$ boven een laag opvangmateriaal. Neem $g=10{,}0\\ \\text{m/s}^2$ en verwaarloos luchtweerstand. Bereken de tijd tot het eerste contact met het materiaal in s. Rond af op twee decimalen.",
+      "answer": 0.6,
+      "unit": "s",
+      "solution": [
+        "Omlaag positief geeft $2{,}40\\ \\text{m}=(1{,}0\\ \\text{m/s})t+(5{,}00\\ \\text{m/s}^2)t^2$. De positieve oplossing $t=0{,}60\\ \\text{s}$ geeft $0{,}60\\ \\text{m}+1{,}80\\ \\text{m}=2{,}40\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.69,
+          "message": "Die tijd volgt ongeveer uit loslaten vanuit rust. De neerwaartse beginsnelheid verkort de vlucht."
+        }
+      ],
+      "topics": [
+        "free-fall"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-T13",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Voor een kar is de voorspelde plaats op een exact bekende tijd $2{,}20\\ \\text{m}$. Het meetresultaat is $(2{,}23\\pm0{,}05)\\ \\text{m}$. Welke conclusie klopt voor deze ene vergelijking?",
+      "answer": "De uitkomst is verenigbaar met het model binnen de opgegeven afleesgrens.",
+      "choices": [
+        "De meting bewijst dat de versnelling constant is.",
+        "Het model is verworpen omdat het verschil niet nul is.",
+        "De uitkomst is verenigbaar met het model binnen de opgegeven afleesgrens.",
+        "De afwijking wijst zeker op een systematische camerafout."
+      ],
+      "feedback": [
+        {
+          "answer": "De meting bewijst dat de versnelling constant is.",
+          "message": "Een passend meetpunt laat meerdere modellen toe. De vraag geeft ook geen onafhankelijke toets op andere tijdstippen."
+        },
+        {
+          "answer": "Het model is verworpen omdat het verschil niet nul is.",
+          "message": "Hier vergelijk je de afwijking met de meetgrens."
+        },
+        {
+          "answer": "De afwijking wijst zeker op een systematische camerafout.",
+          "message": "Een afwijking binnen de afleesgrens bij één punt bepaalt de oorzaak niet."
+        }
+      ],
+      "solution": [
+        "De afwijking is $+0{,}03\\ \\text{m}$ en valt binnen het opgegeven bereik."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-T14",
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Een bal vertrekt op $1{,}25\\ \\text{m}$ hoogte horizontaal naar het westen met $3{,}6\\ \\text{m/s}$. Kies oost positief, neem $g=10{,}0\\ \\text{m/s}^2$ en verwaarloos luchtweerstand. Geef de horizontale verplaatsing in m tot het eerste vloercontact, inclusief teken en tot op één decimaal.",
+      "answer": -1.8,
+      "unit": "m",
+      "solution": [
+        "De verticale val geeft $\\tfrac12(10{,}0\\ \\text{m/s}^2)t^2=1{,}25\\ \\text{m}$, dus $t=0{,}50\\ \\text{s}$. De horizontale verplaatsing is $(-3{,}6\\ \\text{m/s})(0{,}50\\ \\text{s})=-1{,}8\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.8,
+          "message": "Je berekende de afstand in plaats van de component langs de oost-west-as. De beweging gaat naar het westen."
+        }
+      ],
+      "topics": [
+        "vectors"
+      ],
+      "tolerance": 0.049
+    },
+    {
+      "id": "03-T15",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Een robot gaat in $1{,}0\\ \\text{s}$ van $(3,0)\\ \\text{m/s}$ naar $(0,3)\\ \\text{m/s}$. Een student zegt dat de gemiddelde versnelling nul is omdat begin- en eindtempo gelijk zijn. Welke controle weerlegt de redenering rechtstreeks?",
+      "answer": "Bereken beide componenten van de snelheidsverandering. Die zijn allebei ongelijk aan nul.",
+      "choices": [
+        "Bereken beide componenten van de snelheidsverandering. Die zijn allebei ongelijk aan nul.",
+        "Deel het tempo door de tijdsduur. Dat geeft altijd de gemiddelde versnelling.",
+        "Trek de groottes van beide snelheden van elkaar af en deel door 1,0 s.",
+        "Controleer of de robot vóór en na de bocht op verschillende plaatsen staat."
+      ],
+      "feedback": [
+        {
+          "answer": "Deel het tempo door de tijdsduur. Dat geeft altijd de gemiddelde versnelling.",
+          "message": "Versnelling volgt uit de verandering van de snelheidsvector tijdens het interval."
+        },
+        {
+          "answer": "Trek de groottes van beide snelheden van elkaar af en deel door 1,0 s.",
+          "message": "Daarmee bepaal je de verandering in tempo. De richting verdwijnt uit de berekening."
+        },
+        {
+          "answer": "Controleer of de robot vóór en na de bocht op verschillende plaatsen staat.",
+          "message": "Een groot plaatsverschil kan ook bij een beweging zonder versnelling optreden."
+        }
+      ],
+      "solution": [
+        "De snelheidsverandering is $(-3,+3)\\ \\text{m/s}$. Na delen door de intervalduur zijn beide componenten verschillend van nul."
+      ],
+      "topics": [
+        "vectors"
+      ]
+    }
+  ]
+}

@@ -3,10 +3,10 @@
   "slug": "krachten-en-de-wetten-van-newton",
   "title": "Krachten en de wetten van Newton",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     3
   ],
@@ -17,6 +17,130 @@
     "mechanics-history"
   ],
   "core_question": "Waarom blijft iets in beweging zonder dat iets het duwt, en wat is dan een kracht?",
-  "summary": "Van Aristoteles' bewegingsleer en Galilei's traagheid naar de drie wetten van Newton, met krachtendiagrammen, wrijving en evenwicht.",
-  "lessons": []
+  "summary": "Van Aristoteles' bewegingsleer en Galilei's experimenten naar de drie wetten van Newton, met krachtendiagrammen, wrijving en evenwicht.",
+  "learning_goals": [
+    "Je kunt bij rechtlijnige beweging onderscheid maken tussen snelheid, versnelling en resulterende kracht en de eerste wet toepassen.",
+    "Je kunt voor een gekozen systeem een krachtendiagram opstellen, krachten ontbinden en de krachtensom per as bepalen.",
+    "Je kunt met de tweede wet een kracht of versnelling berekenen en de rol van massa, zwaartekracht en steun onderscheiden.",
+    "Je kunt krachtparen herkennen en bepalen hoe de systeemgrens de berekening van een gezamenlijke versnelling beïnvloedt.",
+    "Je kunt statische en kinetische wrijving modelleren, ook voor een blok op een hellend vlak.",
+    "Je kunt een voorspelling met meetgegevens en hun onzekerheid vergelijken en een toetsbare vervolgmeting formuleren.",
+    "Je kunt beschrijven hoe Galilei beweging meetbaar maakte en hoe Newtons wetten in de Principia een nieuw kader voor de mechanica boden."
+  ],
+  "glossary": [
+    {
+      "term": "Inertiaalstelsel",
+      "definition": "Referentiestelsel waarin een voorwerp met nul uitwendige krachtensom een constante snelheidsvector behoudt."
+    },
+    {
+      "term": "Traagheid",
+      "definition": "Eigenschap van een voorwerp om bij nul uitwendige krachtensom zijn snelheid te behouden."
+    },
+    {
+      "term": "Krachtendiagram",
+      "definition": "Tekening van de uitwendige krachten op een afgebakend systeem."
+    },
+    {
+      "term": "Nettokracht",
+      "definition": "Vectorsom van alle uitwendige krachten op het gekozen systeem."
+    },
+    {
+      "term": "Normaalkracht",
+      "definition": "Component van de contactkracht loodrecht op het contactvlak."
+    },
+    {
+      "term": "Schijnbaar gewicht",
+      "definition": "Grootte van de contactkracht die een weegschaal bij rechtop staan registreert."
+    },
+    {
+      "term": "Krachtenpaar",
+      "definition": "De twee even grote, tegengestelde krachten van één wisselwerking, ieder op een ander voorwerp."
+    },
+    {
+      "term": "Statische wrijving",
+      "definition": "Tangentiële contactkracht die relatieve beweging kan verhinderen tot aan een grens."
+    },
+    {
+      "term": "Glijwrijving",
+      "definition": "Tangentiële contactkracht tegen de relatieve schuifbeweging aan het contactvlak."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Tweede wet",
+      "latex": "\\sum\\vec F_\\text{uitwendig}=m\\vec a",
+      "usage": "Verbindt in een inertiaalstelsel de nettokracht met de versnelling van een systeem met constante massa."
+    },
+    {
+      "name": "Derde wet",
+      "latex": "\\vec F_{A\\to B}=-\\vec F_{B\\to A}",
+      "usage": "Koppelt de krachten op twee voorwerpen die één wisselwerking vormen."
+    },
+    {
+      "name": "Statische wrijving en glijwrijving",
+      "latex": "0\\leq f_\\mathrm{s}\\leq\\mu_\\mathrm{s}N,\\qquad f_\\mathrm{k}\\approx\\mu_\\mathrm{k}N",
+      "usage": "Modelleert grenzen aan statische wrijving en de grootte van de glijwrijving op droge oppervlakken."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "een-boek-uit-londen",
+      "title": "Een boek uit Londen",
+      "file": "01-een-boek-uit-londen.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "traagheid-en-krachtendiagrammen",
+      "title": "Traagheid en krachtendiagrammen",
+      "file": "02-traagheid-en-krachtendiagrammen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-nettokracht-naar-versnelling",
+      "title": "Van nettokracht naar versnelling",
+      "file": "03-van-nettokracht-naar-versnelling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "krachten-in-paren",
+      "title": "Krachten in paren",
+      "file": "04-krachten-in-paren.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "wrijving-en-hellingen",
+      "title": "Wrijving en hellingen",
+      "file": "05-wrijving-en-hellingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-bewegingsleer-naar-mechanica",
+      "title": "Van bewegingsleer naar mechanica",
+      "file": "06-van-bewegingsleer-naar-mechanica.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-een-kar-op-de-baan",
+      "title": "Practicum: een kar op de baan",
+      "file": "07-practicum-een-kar-op-de-baan.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "discorsi-1638",
+    "halley-bezoekt-newton-1684",
+    "newton-principia",
+    "principia-tweede-druk-1713"
+  ],
+  "people": [
+    "aristoteles",
+    "galilei",
+    "newton"
+  ]
 }

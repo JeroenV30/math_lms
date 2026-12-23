@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import katex from 'katex';
+import { hasBrokenCommand } from './formula-check.mjs';
 
 const domainsRoot = path.resolve(import.meta.dirname, '..', 'content', 'domains');
 const only = process.argv[2];
@@ -29,9 +30,7 @@ function strings(value) {
 function check(where, text) {
     for (const [f, displayMode] of formulas(text)) {
         count++;
-        // Na onbedoeld unescapen wordt \text een tab en 'ext', of \cdot de
-        // letters c, d, o, t. KaTeX accepteert die als afzonderlijke variabelen.
-        if (/\t(?:ext\{|imes)|(?<![a-zA-Z\\])(?:Delta\b|cdot|frac\{|sqrt\{|mathrm\{)|\^circ\b/.test(f)) {
+        if (hasBrokenCommand(f)) {
             errors.push(`${where}: vermoedelijk ontbrekende backslash in ${JSON.stringify(f).slice(0, 120)}`);
         }
         try {

@@ -3,18 +3,158 @@
   "slug": "zwaartekracht-en-cirkelbeweging",
   "title": "Zwaartekracht en cirkelbeweging",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende en achttiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 190,
   "prerequisites": [
+    3,
     4
   ],
   "topics": [
     "gravitation",
-    "circular-motion"
+    "circular-motion",
+    "satellite-orbits"
   ],
   "core_question": "Hoe kan dezelfde kracht een vallende appel en de maan beschrijven?",
-  "summary": "Newtons gravitatiewet, de meting van de gravitatieconstante door Cavendish, middelpuntzoekende kracht en de banen van satellieten.",
-  "lessons": []
+  "summary": "Bereken zwaartekracht, radiale versnelling en satellietbanen. Vergelijk modelvoorspellingen met meetgegevens en ontdek hoe Cavendish de gemiddelde dichtheid van de aarde bepaalde.",
+  "lessons": [
+    {
+      "slug": "een-draad-die-de-aarde-weegt",
+      "title": "Een draad die de aarde weegt",
+      "file": "01-een-draad-die-de-aarde-weegt.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "de-gravitatiewet",
+      "title": "De gravitatiewet",
+      "file": "02-de-gravitatiewet.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "snelheid-in-een-cirkel",
+      "title": "Snelheid in een cirkel",
+      "file": "03-snelheid-in-een-cirkel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-kracht-naar-het-midden",
+      "title": "De kracht naar het midden",
+      "file": "04-de-kracht-naar-het-midden.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "vrij-vallen-in-een-baan",
+      "title": "Vrij vallen in een baan",
+      "file": "05-vrij-vallen-in-een-baan.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-keplers-banen-tot-cavendish",
+      "title": "Van Keplers banen tot Cavendish",
+      "file": "06-van-keplers-banen-tot-cavendish.md",
+      "kind": "history"
+    },
+    {
+      "slug": "een-draaischijf-meten",
+      "title": "Een draaischijf meten",
+      "file": "07-een-draaischijf-meten.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt met de gravitatiewet een kracht of lokale valversnelling berekenen en de rol van massa en middelpunt­afstand uitleggen.",
+    "Je kunt uit een omlooptijd een baansnelheid en radiale versnelling berekenen en hun richtingen tekenen.",
+    "Je kunt in een krachtendiagram bepalen welke werkelijke krachten samen de middelpuntzoekende resultante leveren.",
+    "Je kunt uit het model voor een ideale cirkelsatelliet een snelheid, omlooptijd, baanstraal of gravitatieparameter afleiden.",
+    "Je kunt beoordelen of een meting binnen opgegeven onzekerheidsgrenzen past bij een voorspelling en een onafhankelijke meting voorstellen.",
+    "Je kunt uitleggen hoe Keplers waarnemingen, Newtons gravitatiewet en Cavendish’ torsiebalans verschillende vragen over zwaartekracht beantwoorden."
+  ],
+  "glossary": [
+    {
+      "term": "Universele gravitatie",
+      "definition": "Onderlinge aantrekking tussen massa's. Voor puntmassa's verloopt de kracht evenredig met het product van de massa's en omgekeerd evenredig met het kwadraat van hun afstand."
+    },
+    {
+      "term": "Gravitatieconstante",
+      "definition": "Universele constante $G$ die de sterkte van de Newtonse gravitatie vastlegt, ongeveer $6{,}67430\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$."
+    },
+    {
+      "term": "Lokale valversnelling",
+      "definition": "Versnelling die zwaartekracht op een bepaalde plaats veroorzaakt. De grootte $g$ hangt af van de bronmassa en de afstand tot de bron."
+    },
+    {
+      "term": "Omlooptijd",
+      "definition": "Tijd $T$ voor één volledige omloop."
+    },
+    {
+      "term": "Baansnelheid",
+      "definition": "De grootte van de snelheid langs de baan. De snelheidsvector ligt op ieder moment langs de raaklijn."
+    },
+    {
+      "term": "Radiale versnelling",
+      "definition": "Component van de versnelling in de richting van het centrum van een cirkelbaan, met grootte $v^2/r$."
+    },
+    {
+      "term": "Middelpuntzoekende resultante",
+      "definition": "De naar binnen gerichte som van de radiale componenten van de werkelijke krachten op een voorwerp in cirkelbeweging."
+    },
+    {
+      "term": "Geostationaire baan",
+      "definition": "Cirkelbaan boven de evenaar in dezelfde draairichting als de aarde en met een omlooptijd van één sterrendag."
+    },
+    {
+      "term": "Torsiebalans",
+      "definition": "Instrument waarin een draaiing tegen de elasticiteit van een draad een kleine kracht op bekende afstand van de draaias meetbaar maakt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gravitatiewet",
+      "latex": "F_\\mathrm{g}=G\\frac{m_1m_2}{r^2}",
+      "usage": "Krachtgrootte tussen puntmassa's of gescheiden bolsymmetrische objecten.",
+      "origin": "De Newtonse wet voor twee massa's op afstand."
+    },
+    {
+      "name": "Zwaartekrachtsveld buiten een bol",
+      "latex": "g=\\frac{GM}{r^2}",
+      "usage": "Valversnelling op afstand vanaf het centrum van een bolsymmetrische bron.",
+      "origin": "Deel de gravitatiekracht door de massa van het aangetrokken voorwerp."
+    },
+    {
+      "name": "Baansnelheid en radiale versnelling",
+      "latex": "v=\\frac{2\\pi r}{T},\\qquad a_\\mathrm{c}=\\frac{v^2}{r}",
+      "usage": "Snelheid bij een uniforme omloop en versnelling naar het centrum op een cirkelbaan.",
+      "origin": "Omtrek per omlooptijd en gelijke hoeken in de positie- en snelheidspijlen."
+    },
+    {
+      "name": "Radiale krachtenbalans",
+      "latex": "\\sum F_\\mathrm{rad}=\\frac{mv^2}{r}",
+      "usage": "Sommeer de aanwezige krachtcomponenten naar het centrum van de cirkel.",
+      "origin": "Newtons tweede wet langs de lokale radiale richting."
+    },
+    {
+      "name": "Ideale cirkelsatelliet",
+      "latex": "v=\\sqrt{\\frac{GM}{r}},\\qquad T=2\\pi\\sqrt{\\frac{r^3}{GM}}",
+      "usage": "Voorspel snelheid en omlooptijd van een kleine satelliet rond een dominante bolsymmetrische bron.",
+      "origin": "Stel de gravitatiekracht gelijk aan de radiale resultante."
+    }
+  ],
+  "timeline": [
+    "kepler-astronomia-nova",
+    "kepler-harmonices-mundi",
+    "newton-principia",
+    "cavendish-aarde-wegen"
+  ],
+  "people": [
+    "kepler",
+    "newton",
+    "cavendish"
+  ]
 }

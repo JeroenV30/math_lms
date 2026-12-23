@@ -1,0 +1,862 @@
+{
+  "exercises": [
+    {
+      "id": "05-001",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee niet-overlappende bolsymmetrische objecten van $2{,}00\\ \\mathrm{kg}$ en $5{,}00\\ \\mathrm{kg}$ staan op $0{,}500\\ \\mathrm{m}$ van middelpunt tot middelpunt. Gebruik $G=6{,}67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$. Hoe groot is de kracht op elk object in nN? Rond af op twee decimalen.",
+      "answer": 2.67,
+      "solution": [
+        "$F=(6{,}67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2})(2{,}00\\ \\mathrm{kg})(5{,}00\\ \\mathrm{kg})/(0{,}500\\ \\mathrm{m})^2=2{,}668\\ \\mathrm{nN}$. Afgerond is dit $2{,}67\\ \\mathrm{nN}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "nN",
+      "tolerance": 0.005,
+      "hints": [
+        "Deel door het kwadraat van de afstand. Gebruik $1\\ \\mathrm{nN}=10^{-9}\\ \\mathrm{N}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.33,
+          "message": "De noemer is de afstand in het kwadraat. Een enkele factor afstand houdt bovendien een meter in de eenheid over."
+        }
+      ]
+    },
+    {
+      "id": "05-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee loden bollen hebben stralen van $4\\ \\mathrm{cm}$ en $8\\ \\mathrm{cm}$. Tussen hun dichtstbijzijnde oppervlakken zit $5\\ \\mathrm{cm}$. Welke middelpunt­afstand in cm hoort in de gravitatiewet?",
+      "answer": 17,
+      "solution": [
+        "$r=(4+5+8)\\ \\mathrm{cm}=17\\ \\mathrm{cm}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "cm",
+      "hints": [
+        "Teken op één lijn de middelpunten en de dichtstbijzijnde punten van de bollen."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Dit is de spleet tussen de oppervlakken. Je hebt ook de afstand van elk oppervlak tot zijn middelpunt nodig."
+        }
+      ]
+    },
+    {
+      "id": "05-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lichte en een zware bol trekken elkaar aan en zijn verder vrij. Wat vergelijkt hun onderlinge krachten en hun versnellingen correct?",
+      "answer": "Gelijke krachten en een grotere versnelling voor de lichte bol.",
+      "solution": [
+        "De krachten zijn volgens de derde wet even groot. Met $a=F/m$ versnelt de lichte bol het sterkst."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "choices": [
+        "Op de lichte bol werkt de sterkere kracht en hij versnelt sterker.",
+        "Gelijke krachten en gelijke versnellingen voor beide bollen.",
+        "Op de zware bol werkt de sterkere kracht, dus die versnelt sterker.",
+        "Gelijke krachten en een grotere versnelling voor de lichte bol."
+      ],
+      "hints": [
+        "Gebruik eerst Newtons derde wet en daarna Newtons tweede wet."
+      ],
+      "feedback": [
+        {
+          "answer": "Op de lichte bol werkt de sterkere kracht en hij versnelt sterker.",
+          "message": "Het verschil in versnelling volgt uit de verschillende massa's bij een gelijk krachtenpaar."
+        },
+        {
+          "answer": "Gelijke krachten en gelijke versnellingen voor beide bollen.",
+          "message": "Met dezelfde kracht volgt uit $F=ma$ dat de kleinste massa het sterkst versnelt."
+        },
+        {
+          "answer": "Op de zware bol werkt de sterkere kracht, dus die versnelt sterker.",
+          "message": "Beide krachten horen bij één interactie en hebben dezelfde grootte."
+        }
+      ]
+    },
+    {
+      "id": "05-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee bollen trekken elkaar aan met $64\\ \\mathrm{nN}$. Beide massa's blijven gelijk. Hoeveel nN blijft over als hun middelpunt­afstand vier keer zo groot wordt?",
+      "answer": 4,
+      "solution": [
+        "De kracht wordt $4^2=16$ keer zo klein. Dat geeft $64\\ \\mathrm{nN}/16=4\\ \\mathrm{nN}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "nN",
+      "hints": [
+        "De verandering in de noemer werkt kwadratisch door."
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Je hebt de afstandsfactor één keer gebruikt. De noemer groeit met het kwadraat van die factor."
+        }
+      ]
+    },
+    {
+      "id": "05-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De aantrekking tussen twee bollen is $36\\ \\mathrm{nN}$. Je verdrievoudigt één massa en verdubbelt de middelpunt­afstand. Welke aantrekkingskracht in nN ontstaat dan?",
+      "answer": 27,
+      "solution": [
+        "$F_\\mathrm{nieuw}=36\\ \\mathrm{nN}\\times 3/2^2=27\\ \\mathrm{nN}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "nN",
+      "hints": [
+        "Behandel de massafactor en de afstandsfactor afzonderlijk."
+      ],
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "Je hebt door twee gedeeld waar de verdubbelde afstand een factor vier in de noemer oplevert."
+        }
+      ]
+    },
+    {
+      "id": "05-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je meet bij twee vaste bollen telkens de kracht $F$ en middelpunt­afstand $r$. Welke horizontale as maakt een zuiver omgekeerd kwadratisch verband zichtbaar als een stijgende rechte door de oorsprong als $F$ verticaal staat?",
+      "answer": "$1/r^2$",
+      "solution": [
+        "Dan is $F=(Gm_1m_2)(1/r^2)$, met vaste helling $Gm_1m_2$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "choices": [
+        "$r^2$",
+        "$1/r$",
+        "$1/r^2$",
+        "$r$"
+      ],
+      "hints": [
+        "Zoek de volledige factor die van de afstand afhangt."
+      ],
+      "feedback": [
+        {
+          "answer": "$r^2$",
+          "message": "De kracht daalt wanneer het kwadraat van de afstand stijgt. De grafiek is dan krom."
+        },
+        {
+          "answer": "$1/r$",
+          "message": "De verticale grootheid is kwadratisch in $1/r$."
+        },
+        {
+          "answer": "$r$",
+          "message": "De afstand zelf levert een dalende kromme."
+        }
+      ]
+    },
+    {
+      "id": "05-007",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een planeet heeft $GM=4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2}$. Een meetpunt ligt op $8{,}00\\times10^6\\ \\mathrm{m}$ van het centrum, buiten de planeet. Bereken in m/s² de valversnelling op die plek. Rond af op twee decimalen.",
+      "answer": 6.25,
+      "solution": [
+        "$g=(4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2})/(8{,}00\\times10^6\\ \\mathrm{m})^2=6{,}25\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.005,
+      "hints": [
+        "In het gegeven product zit de bronmassa al."
+      ]
+    },
+    {
+      "id": "05-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Je neemt op een tweede planeet een andere vrije valversnelling waar. Welke uitspraak blijft geldig in Newtons model voor twee bolsymmetrische planeten?",
+      "answer": "$G$ heeft voor beide planeten dezelfde waarde, terwijl $g$ kan verschillen.",
+      "solution": [
+        "$g$ hangt af van de bronmassa en de afstand tot het centrum. $G$ is de universele factor in de krachtwet."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "choices": [
+        "$G$ heeft voor beide planeten dezelfde waarde, terwijl $g$ kan verschillen.",
+        "$G$ verandert met de afstand tot de planeet, zodat $g$ gelijk blijft.",
+        "$G$ en $g$ veranderen allebei met de massa van de bron.",
+        "$G$ en $g$ zijn allebei universeel, alleen de kracht kan verschillen."
+      ],
+      "hints": [
+        "Welke letter heeft de eenheid van versnelling?"
+      ],
+      "feedback": [
+        {
+          "answer": "$G$ verandert met de afstand tot de planeet, zodat $g$ gelijk blijft.",
+          "message": "Het afstandseffect staat expliciet in de noemer van het verband voor $g$."
+        },
+        {
+          "answer": "$G$ en $g$ veranderen allebei met de massa van de bron.",
+          "message": "Alleen $g$ bevat de bronmassa."
+        },
+        {
+          "answer": "$G$ en $g$ zijn allebei universeel, alleen de kracht kan verschillen.",
+          "message": "Ook de kracht per kilogram, dus $g$, kan veranderen met bronmassa en afstand."
+        }
+      ]
+    },
+    {
+      "id": "05-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Op het oppervlak van een bolvormige planeet is $g=12{,}0\\ \\mathrm{m/s^2}$. Hoe groot is $g$ in m/s² op een hoogte gelijk aan één planeetstraal boven dat oppervlak?",
+      "answer": 3,
+      "solution": [
+        "$r=R+R=2R$, dus $g=12{,}0\\ \\mathrm{m/s^2}/2^2=3{,}00\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "m/s²",
+      "hints": [
+        "Tel de hoogte bij de planeetstraal op."
+      ],
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Dat is de waarde op één straal vanaf het centrum. De hoogte is hier boven het oppervlak gemeten."
+        },
+        {
+          "answer": 6,
+          "message": "De afstand tot het centrum verdubbelt. De valversnelling krijgt een factor één vierde."
+        }
+      ]
+    },
+    {
+      "id": "05-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een marker op een gelijkmatig draaiende schijf maakt 15 ronden in $12{,}0\\ \\mathrm{s}$. Bepaal de omlooptijd in s, op twee decimalen.",
+      "answer": 0.8,
+      "solution": [
+        "$T=12{,}0\\ \\mathrm{s}/15=0{,}80\\ \\mathrm{s}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "s",
+      "tolerance": 0.005,
+      "hints": [
+        "Omlooptijd is tijd per ronde."
+      ],
+      "feedback": [
+        {
+          "answer": 1.25,
+          "message": "Dit is het aantal omwentelingen per seconde. Neem het omgekeerde voor de tijd per omwenteling."
+        }
+      ]
+    },
+    {
+      "id": "05-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een marker draait op straal $30{,}0\\ \\mathrm{cm}$ en heeft een omlooptijd van $1{,}50\\ \\mathrm{s}$. Bereken de baansnelheid in m/s, op twee decimalen.",
+      "answer": 1.26,
+      "solution": [
+        "$v=2\\pi(0{,}300\\ \\mathrm{m})/(1{,}50\\ \\mathrm{s})=1{,}2566\\ldots\\ \\mathrm{m/s}$, dus $1{,}26\\ \\mathrm{m/s}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "m/s",
+      "tolerance": 0.005,
+      "hints": [
+        "Begin met de omtrek van de baan in meter."
+      ],
+      "feedback": [
+        {
+          "answer": 0.63,
+          "message": "Gebruik de gegeven maat als straal. De omtrek is pi maal de diameter."
+        }
+      ]
+    },
+    {
+      "id": "05-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een punt beweegt in bovenaanzicht tegen de wijzers van de klok in. Het is op het meest rechtse punt van zijn cirkel. In welke richting wijst de snelheid op dat moment?",
+      "answer": "Verticaal omhoog in de tekening, langs de raaklijn.",
+      "solution": [
+        "De richting van de momentane snelheid is raaklijnig. Aan de rechterkant van een tegen de klok in doorlopen cirkel wijst de raaklijn omhoog in de tekening."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "choices": [
+        "Naar links, rechtstreeks naar het middelpunt.",
+        "Verticaal omhoog in de tekening, langs de raaklijn.",
+        "Rechts omhoog, naar buiten uit de cirkel.",
+        "Omlaag langs de raaklijn."
+      ],
+      "hints": [
+        "Volg vanuit het rechterpunt een heel klein stukje van de cirkel."
+      ],
+      "feedback": [
+        {
+          "answer": "Naar links, rechtstreeks naar het middelpunt.",
+          "message": "Dat is de richting van de radiale versnelling."
+        },
+        {
+          "answer": "Rechts omhoog, naar buiten uit de cirkel.",
+          "message": "De snelheid heeft op een cirkel geen radiale component."
+        },
+        {
+          "answer": "Omlaag langs de raaklijn.",
+          "message": "Die richting past op dat punt bij een beweging met de klok mee."
+        }
+      ]
+    },
+    {
+      "id": "05-013",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een wagentje volgt een cirkel van straal $6{,}0\\ \\mathrm{m}$ met constante snelheid $3{,}0\\ \\mathrm{m/s}$. Bereken de grootte van de versnelling in m/s² op één decimaal.",
+      "answer": 1.5,
+      "solution": [
+        "$a_\\mathrm{c}=(3{,}0\\ \\mathrm{m/s})^2/(6{,}0\\ \\mathrm{m})=1{,}5\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.05,
+      "hints": [
+        "De versnelling volgt uit de verandering van de richting van de snelheid."
+      ],
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "Het kwadraat van de snelheid is nodig om van snelheid en lengte op een versnelling uit te komen."
+        },
+        {
+          "answer": 0,
+          "message": "De snelheidspijl verandert van richting en geeft zo een versnelling, ook bij constante pijllengte."
+        }
+      ]
+    },
+    {
+      "id": "05-014",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een draaischijf maakt één ronde in $2{,}00\\ \\mathrm{s}$. Een punt ligt $20{,}0\\ \\mathrm{cm}$ buiten de as. Geef de radiale versnelling in m/s² op twee decimalen.",
+      "answer": 1.97,
+      "solution": [
+        "$a_\\mathrm{c}=4\\pi^2(0{,}200\\ \\mathrm{m})/(2{,}00\\ \\mathrm{s})^2=1{,}9739\\ldots\\ \\mathrm{m/s^2}$, dus $1{,}97\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.005,
+      "hints": [
+        "Bereken de hoeksnelheid of gebruik de omlooptijd in de radiale versnelling."
+      ],
+      "feedback": [
+        {
+          "answer": 0.63,
+          "message": "Dit getal is de baansnelheid in m/s. Voor de gevraagde versnelling moet je die snelheid kwadrateren en door de straal delen."
+        }
+      ]
+    },
+    {
+      "id": "05-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee markeringen op één stijve, gelijkmatig draaiende schijf hebben verschillende afstanden tot de as. Welke markering heeft de grootste radiale versnelling?",
+      "answer": "De buitenste, omdat die bij dezelfde hoeksnelheid een grotere baan beschrijft.",
+      "solution": [
+        "$a_\\mathrm{c}=\\omega^2r$. Op de schijf delen de punten $\\omega$, waardoor $a_\\mathrm{c}$ toeneemt met $r$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "choices": [
+        "De binnenste, doordat haar baan sterker gekromd is.",
+        "Beide, mits ze dezelfde ronde in dezelfde tijd maken.",
+        "De buitenste, omdat die bij dezelfde hoeksnelheid een grotere baan beschrijft.",
+        "De binnenste, omdat ieder punt dezelfde baansnelheid houdt."
+      ],
+      "hints": [
+        "Welke vorm van de versnelling bevat de grootheid die op de schijf gelijk blijft?"
+      ],
+      "feedback": [
+        {
+          "answer": "De binnenste, doordat haar baan sterker gekromd is.",
+          "message": "Dit zou bij gelijke baansnelheid gelden. Bij een vaste hoeksnelheid is de buitenste baansnelheid groter."
+        },
+        {
+          "answer": "Beide, mits ze dezelfde ronde in dezelfde tijd maken.",
+          "message": "Een gelijke omlooptijd geeft voor een grotere straal een grotere $a_\\mathrm{c}$."
+        },
+        {
+          "answer": "De binnenste, omdat ieder punt dezelfde baansnelheid houdt.",
+          "message": "De buitenste markering legt per ronde meer meters af in dezelfde tijd."
+        }
+      ]
+    },
+    {
+      "id": "05-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kar van $2{,}50\\ \\mathrm{kg}$ rijdt door een vlakke bocht met straal $2{,}00\\ \\mathrm{m}$ en snelheid $4{,}00\\ \\mathrm{m/s}$. Hoe groot is de benodigde radiale kracht in N?",
+      "answer": 20,
+      "solution": [
+        "$\\sum F_\\mathrm{rad}=(2{,}50\\ \\mathrm{kg})(4{,}00\\ \\mathrm{m/s})^2/(2{,}00\\ \\mathrm{m})=20{,}0\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Dit is het getal voor de radiale versnelling in m/s². Vermenigvuldig met de massa voor de kracht."
+        }
+      ]
+    },
+    {
+      "id": "05-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een wagen rijdt zonder verticale versnelling door een vlakke, horizontale bocht. Welke kracht van het wegdek levert de horizontale radiale resultante?",
+      "answer": "De zijwaartse wrijving tussen wegdek en wielen.",
+      "solution": [
+        "De wrijving past de richting van de snelheid aan. De verticaal werkende normaalkracht en zwaartekracht compenseren elkaar."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "choices": [
+        "De zijwaartse wrijving tussen wegdek en wielen.",
+        "De normaalkracht loodrecht op het wegdek.",
+        "De zwaartekracht in de richting van het aardcentrum.",
+        "Een afzonderlijke middelpuntzoekende kracht van de bocht."
+      ],
+      "feedback": [
+        {
+          "answer": "De normaalkracht loodrecht op het wegdek.",
+          "message": "Op een vlakke weg werkt die verticaal."
+        },
+        {
+          "answer": "De zwaartekracht in de richting van het aardcentrum.",
+          "message": "De zwaartekracht is hier verticaal en heeft geen horizontale component."
+        },
+        {
+          "answer": "Een afzonderlijke middelpuntzoekende kracht van de bocht.",
+          "message": "Middelpuntzoekend is de functie van de radiale resultante. Die ontstaat hier door wrijving."
+        }
+      ]
+    },
+    {
+      "id": "05-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een passagier van $50{,}0\\ \\mathrm{kg}$ heeft onderaan een verticale cirkel een versnelling van $2{,}00\\ \\mathrm{m/s^2}$ naar boven. Neem $g=9{,}80\\ \\mathrm{m/s^2}$. Alleen de zitting en zwaartekracht werken verticaal. Bereken de kracht van de zitting in N.",
+      "answer": 590,
+      "solution": [
+        "$F_\\mathrm{zitting}-mg=ma_\\mathrm{c}$, dus $F_\\mathrm{zitting}=(50{,}0\\ \\mathrm{kg})(9{,}80+2{,}00)\\ \\mathrm{m/s^2}=590\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 390,
+          "message": "Die tekenkeuze zou een neerwaartse resulterende kracht opleveren. Onderaan wijst het centrum boven de passagier."
+        },
+        {
+          "answer": 100,
+          "message": "Dat is de radiale resultante. De zitting moet daarbij ook de neerwaartse zwaartekracht compenseren."
+        }
+      ]
+    },
+    {
+      "id": "05-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar bevindt zich aan de binnenkant precies boven in een verticale lus. De rails kan alleen naar binnen duwen. De snelheid is zodanig dat $v^2/r=g$. Hoe groot is de normaalkracht van de rails daar?",
+      "answer": "Nul, de zwaartekracht levert hier de hele radiale resultante.",
+      "solution": [
+        "Boven in de lus wijzen beide krachten naar binnen. De vergelijking is $F_\\mathrm{N}+mg=mv^2/r=mg$. De normaalkracht is nul."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "choices": [
+        "Even groot als de zwaartekracht op de kar.",
+        "Nul, de zwaartekracht levert hier de hele radiale resultante.",
+        "Tweemaal de zwaartekracht, doordat de kar ondersteboven is.",
+        "Ongelijk aan nul, omdat de kar anders langs een raaklijn gaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Even groot als de zwaartekracht op de kar.",
+          "message": "Dan zou de radiale resultante tweemaal de zwaartekracht bedragen."
+        },
+        {
+          "answer": "Tweemaal de zwaartekracht, doordat de kar ondersteboven is.",
+          "message": "Bovenin tellen de naar binnen gerichte krachten op. Vergelijk hun som met de vereiste kracht."
+        },
+        {
+          "answer": "Ongelijk aan nul, omdat de kar anders langs een raaklijn gaat.",
+          "message": "Ook zonder normaalkracht is er zwaartekracht die de baan afbuigt."
+        }
+      ]
+    },
+    {
+      "id": "05-020",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een onbevestigd voorwerp ligt op een horizontale draaischijf waarvan de oppervlaktelaag plots wrijvingsloos wordt. Beschrijf de daaropvolgende beweging gezien vanuit een stilstaande camera van boven en leg je antwoord uit.",
+      "answer": "Het voorwerp heeft op dat moment een snelheid langs de raaklijn. Zodra de wrijving verdwijnt, is er geen horizontale resultante meer. Zolang verder geen horizontale kracht werkt, beweegt het in een rechte lijn met constante snelheid. De schijf draait eronder verder.",
+      "solution": [
+        "Het voorwerp heeft op dat moment een snelheid langs de raaklijn. Zodra de wrijving verdwijnt, is er geen horizontale resultante meer. Zolang verder geen horizontale kracht werkt, beweegt het in een rechte lijn met constante snelheid. De schijf draait eronder verder."
+      ],
+      "topics": [
+        "circular-motion"
+      ]
+    },
+    {
+      "id": "05-021",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden voor een kar op een bekende cirkelbaan de stappen van vrije-lichaamsanalyse naar krachtenvergelijking. Begin bij de afbakening van het systeem.",
+      "answer": [
+        "Kies het voorwerp voor één krachtendiagram.",
+        "Benoem de echte krachten op dat voorwerp.",
+        "Projecteer de krachten op de radiale as.",
+        "Stel de radiale som gelijk aan massa maal radiale versnelling."
+      ],
+      "solution": [
+        "Eerst kies je op welk voorwerp de pijlen werken. Uit de pijlen en gekozen as volgen de componenten die je gelijkstelt aan massa maal radiale versnelling."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Benoem de echte krachten op dat voorwerp.",
+            "Kies het voorwerp voor één krachtendiagram.",
+            "Projecteer de krachten op de radiale as.",
+            "Stel de radiale som gelijk aan massa maal radiale versnelling."
+          ],
+          "message": "Voor een lijst met krachten moet je weten op welk lichaam je het diagram richt."
+        }
+      ]
+    },
+    {
+      "id": "05-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een satelliet draait $500\\ \\mathrm{km}$ boven een planeet met straal $6\\,000\\ \\mathrm{km}$. De baan is een cirkel. Welke baanstraal in km gebruik je in het gravitatieve baanmodel?",
+      "answer": 6500,
+      "solution": [
+        "$r=R+h=(6\\,000+500)\\ \\mathrm{km}=6\\,500\\ \\mathrm{km}$."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 500,
+          "message": "De hoogte is gemeten vanaf het oppervlak. Voeg de straal van de planeet toe."
+        }
+      ]
+    },
+    {
+      "id": "05-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ideale cirkelsatelliet is op $1{,}00\\times10^7\\ \\mathrm{m}$ van het centrum van een planeet met $GM=4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2}$. Bereken zijn baansnelheid in km/s op twee decimalen.",
+      "answer": 6.32,
+      "solution": [
+        "$v=\\sqrt{(4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2})/(1{,}00\\times10^7\\ \\mathrm{m})}=6{,}3246\\ldots\\ \\mathrm{km/s}$, dus $6{,}32\\ \\mathrm{km/s}$."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "unit": "km/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 6324.56,
+          "message": "Dat getal hoort bij m/s. Deel door duizend voor km/s."
+        }
+      ]
+    },
+    {
+      "id": "05-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een astronaut laat in een ideale kleine cirkelsatelliet een pen los op korte afstand van zich, vrijwel zonder relatieve snelheid. Waarom blijft de pen aanvankelijk in de buurt?",
+      "answer": "Pen en satelliet hebben bijna dezelfde versnelling.",
+      "solution": [
+        "Op bijna dezelfde plaats veroorzaakt het zwaartekrachtsveld vrijwel gelijke versnellingen. Samen met de vrijwel gelijke beginsnelheden geeft dat aanvankelijk weinig onderlinge beweging."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "choices": [
+        "Hun zwaartekracht is door de omloop vrijwel verdwenen.",
+        "Pen en satelliet hebben bijna dezelfde versnelling.",
+        "De dynamiek van de baan geeft op beide dezelfde kracht.",
+        "De pen bezit na loslaten geen baansnelheid meer."
+      ],
+      "feedback": [
+        {
+          "answer": "Hun zwaartekracht is door de omloop vrijwel verdwenen.",
+          "message": "Zwaartekracht blijft de versnelling voor de satelliet en zijn inhoud leveren."
+        },
+        {
+          "answer": "De dynamiek van de baan geeft op beide dezelfde kracht.",
+          "message": "De krachten hangen af van de massa's. Het is de kracht per kilogram die bijna gelijk is."
+        },
+        {
+          "answer": "De pen bezit na loslaten geen baansnelheid meer.",
+          "message": "De pen heeft nog vrijwel dezelfde snelheid als voor het loslaten, gezien vanuit een ongeveer vast stelsel."
+        }
+      ]
+    },
+    {
+      "id": "05-025",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een ideale cirkelsatelliet om een planeet met $GM=4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2}$ heeft een periode van $4{,}00\\ \\mathrm{h}$. Schat de baanstraal in km, afgerond op de dichtstbijzijnde km.",
+      "answer": 12808,
+      "solution": [
+        "$T=14\\,400\\ \\mathrm{s}$, dus $r=\\sqrt[3]{(4{,}00\\times10^{14}\\ \\mathrm{m^3/s^2})(14\\,400\\ \\mathrm{s})^2/(4\\pi^2)}\\approx12\\,808\\ \\mathrm{km}$."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "unit": "km",
+      "hints": [
+        "Gebruik de derdemachtswortel en reken uren eerst om naar seconden."
+      ]
+    },
+    {
+      "id": "05-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een satelliet draait in een cirkel met een omlooptijd van één sterrendag. Zijn baan helt ten opzichte van de evenaar. Wat ziet een waarnemer aan het aardoppervlak?",
+      "answer": "De richting naar de satelliet varieert over de dag gezien.",
+      "solution": [
+        "De periode komt overeen met die van de aardrotatie, maar de satelliet passeert ten noorden en ten zuiden van de evenaar. Hij blijft dus niet in een vaste richting zichtbaar."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "choices": [
+        "De satelliet staat altijd stil boven één punt van de evenaar.",
+        "De satelliet staat stil boven een punt buiten de evenaar.",
+        "Het aardoppervlak draait niet langer onder de satelliet door.",
+        "De richting naar de satelliet varieert over de dag gezien."
+      ],
+      "feedback": [
+        {
+          "answer": "De satelliet staat altijd stil boven één punt van de evenaar.",
+          "message": "Daarvoor moet de cirkelbaan zelf in het vlak van de evenaar liggen."
+        },
+        {
+          "answer": "De satelliet staat stil boven een punt buiten de evenaar.",
+          "message": "Een schuine baan loopt aan beide kanten van de evenaar en blijft niet boven dezelfde breedte."
+        },
+        {
+          "answer": "Het aardoppervlak draait niet langer onder de satelliet door.",
+          "message": "De periode alleen bepaalt de richting ten opzichte van een waarnemer niet. Ook de ligging van de baan is van belang."
+        }
+      ]
+    },
+    {
+      "id": "05-027",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een meting toont dat een satelliet tijdens iedere rondgang sterk van hoogte wisselt. Leg uit of een snelheid die volgt uit de cirkelformule bij zijn grootste hoogte een geschikte voorspelling is voor zijn werkelijk gemeten snelheid op dat punt.",
+      "answer": "De cirkelformule koppelt de actuele afstand tot een constante baanstraal en een specifiek gebogen traject. De veranderende hoogte wijst op een baan die geen cirkel rond de bron is. Aan het hoogste punt staat de snelheid loodrecht op de aantrekkingsrichting, maar de kromtestraal hoeft daar niet gelijk te zijn aan de afstand tot de bron. De cirkelformule is dan geen betrouwbare snelheidsvoorspelling.",
+      "solution": [
+        "De cirkelformule koppelt de actuele afstand tot een constante baanstraal en een specifiek gebogen traject. De veranderende hoogte wijst op een baan die geen cirkel rond de bron is. Aan het hoogste punt staat de snelheid loodrecht op de aantrekkingsrichting, maar de kromtestraal hoeft daar niet gelijk te zijn aan de afstand tot de bron. De cirkelformule is dan geen betrouwbare snelheidsvoorspelling."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ]
+    },
+    {
+      "id": "05-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een krachtproef met een draaischijf gebruikt $m=0{,}200\\ \\mathrm{kg}$ en $r=0{,}250\\ \\mathrm{m}$. Vijf ronden duren $5{,}00\\ \\mathrm{s}$. Bereken de voorspelde radiale kracht in N op twee decimalen.",
+      "answer": 1.97,
+      "solution": [
+        "$T=5{,}00\\ \\mathrm{s}/5=1{,}00\\ \\mathrm{s}$, zodat $F=4\\pi^2(0{,}200\\ \\mathrm{kg})(0{,}250\\ \\mathrm{m})/(1{,}00\\ \\mathrm{s})^2=1{,}97\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "N",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.08,
+          "message": "Dat volgt ongeveer als je vijf seconden als één rondetijd neemt. De meettijd betreft vijf ronden."
+        }
+      ]
+    },
+    {
+      "id": "05-029",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de tijdmeting en modeltoets van een horizontale krachtproef in de logische volgorde, van het vastleggen van de meetopzet tot de conclusie.",
+      "answer": [
+        "Leg het aantal te meten ronden vast.",
+        "Meet de tijd bij dat aantal ronden.",
+        "Leid de tijd per omloop af.",
+        "Bereken de voorspelde radiale kracht uit die omlooptijd.",
+        "Vergelijk voorspelling en afgelezen kracht met hun meetgrenzen."
+      ],
+      "solution": [
+        "De rondetelling maakt de gemeten tijd interpreteerbaar. Uit tijd per ronde volgt de berekende kracht die je samen met de afgelezen kracht beoordeelt."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Leg het aantal te meten ronden vast.",
+            "Meet de tijd bij dat aantal ronden.",
+            "Bereken de voorspelde radiale kracht uit die omlooptijd.",
+            "Leid de tijd per omloop af.",
+            "Vergelijk voorspelling en afgelezen kracht met hun meetgrenzen."
+          ],
+          "message": "De kracht neemt af met het kwadraat van de tijd per omloop. Bepaal die tijd eerst."
+        }
+      ]
+    },
+    {
+      "id": "05-030",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Neem $r=(0{,}200\\pm0{,}010)\\ \\mathrm{m}$, $m=(0{,}250\\pm0{,}010)\\ \\mathrm{kg}$ en $T=(1{,}00\\pm0{,}05)\\ \\mathrm{s}$ in het model $F=4\\pi^2mr/T^2$. Wat is de kleinste modelkracht in N binnen alle opgegeven meetgrenzen? Rond af op twee decimalen.",
+      "answer": 1.63,
+      "solution": [
+        "De kleinste massa is $0{,}240\\ \\mathrm{kg}$, de kleinste straal $0{,}190\\ \\mathrm{m}$ en de grootste rondetijd $1{,}05\\ \\mathrm{s}$. Met die grenzen volgt $4\\pi^2(0{,}240\\ \\mathrm{kg})(0{,}190\\ \\mathrm{m})/(1{,}05\\ \\mathrm{s})^2=1{,}63\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "N",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.99,
+          "message": "Met een kleine rondetijd maak je de kracht juist groter. Neem de grootste rondetijd voor de kleinste voorspelling."
+        }
+      ]
+    },
+    {
+      "id": "05-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een proef is de voorspelde radiale kracht tussen $2{,}50$ en $2{,}70\\ \\mathrm{N}$. De opnemer meet $(2{,}45\\pm0{,}10)\\ \\mathrm{N}$. Wat kun je hieruit besluiten op basis van vaste onzekerheidsgrenzen?",
+      "answer": "De intervallen overlappen ondanks het lagere meetgemiddelde.",
+      "solution": [
+        "Het meetinterval loopt van $2{,}35$ tot $2{,}55\\ \\mathrm{N}$. De intervallen delen $2{,}50$ tot $2{,}55\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "choices": [
+        "De intervallen overlappen ondanks het lagere meetgemiddelde.",
+        "De intervallen zijn gescheiden doordat het meetgemiddelde lager is.",
+        "De meetonzekerheid moet kleiner zijn om enige overlap te vinden.",
+        "De overeenkomst bewijst dat alle gemaakte aannames juist zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "De intervallen zijn gescheiden doordat het meetgemiddelde lager is.",
+          "message": "Kijk ook naar de bovenste meetgrens. Die ligt in het voorspelde interval."
+        },
+        {
+          "answer": "De meetonzekerheid moet kleiner zijn om enige overlap te vinden.",
+          "message": "Een kleinere opgegeven onzekerheid zou het meetinterval vernauwen."
+        },
+        {
+          "answer": "De overeenkomst bewijst dat alle gemaakte aannames juist zijn.",
+          "message": "Verschillende modellen kunnen voorspellingen binnen hetzelfde overlappende bereik geven."
+        }
+      ]
+    },
+    {
+      "id": "05-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Een draaischijfproef geeft bij grote krachten duidelijk lagere meetwaarden dan voorspeld. Bij kleine krachten is de overeenkomst goed. Ontwerp een onafhankelijke controle om te onderzoeken of de opnemer rond $5\\ \\mathrm{N}$ te laag afleest.",
+      "answer": "Test de opnemer buiten de draaischijf in dezelfde meetrichting met meerdere bekende trekkrachten, onder en boven $5\\ \\mathrm{N}$. Gebruik bijvoorbeeld hangende massa's waarvan je de zwaartekracht kunt bepalen. Vergelijk telkens referentiekracht en aflezing inclusief onzekerheid. Een reproduceerbare onderlezing bij hoge stilstaande belasting ondersteunt een probleem met de aflezing. Een goede kalibratie maakt een effect van de geleiding of de draaiende opstelling aannemelijker.",
+      "solution": [
+        "Test de opnemer buiten de draaischijf in dezelfde meetrichting met meerdere bekende trekkrachten, onder en boven $5\\ \\mathrm{N}$. Gebruik bijvoorbeeld hangende massa's waarvan je de zwaartekracht kunt bepalen. Vergelijk telkens referentiekracht en aflezing inclusief onzekerheid. Een reproduceerbare onderlezing bij hoge stilstaande belasting ondersteunt een probleem met de aflezing. Een goede kalibratie maakt een effect van de geleiding of de draaiende opstelling aannemelijker."
+      ],
+      "topics": [
+        "uncertainty"
+      ]
+    }
+  ]
+}

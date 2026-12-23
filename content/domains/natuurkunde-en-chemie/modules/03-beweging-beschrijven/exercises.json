@@ -1,0 +1,934 @@
+{
+  "exercises": [
+    {
+      "id": "03-001",
+      "mode": "guided",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een kar gaat van $x=-7\\ \\text{m}$ naar $x=-2\\ \\text{m}$. Hoe groot is de verplaatsing met teken in m?",
+      "answer": 5,
+      "unit": "m",
+      "solution": [
+        "Trek beginplaats van eindplaats af. Dat geeft $(-2-(-7))\\ \\text{m}=+5\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": -5,
+          "message": "De eindplaats is groter dan de beginplaats. Trek de negatieve beginplaats af."
+        }
+      ],
+      "hints": [
+        "Bereken eindplaats min beginplaats."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-002",
+      "mode": "guided",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Een fietser passeert eerst de markering $x=-20\\ \\text{m}$ en later $x=-8\\ \\text{m}$ op een rechte as. Wat volgt over de netto verplaatsing?",
+      "answer": "Ze is positief.",
+      "choices": [
+        "Ze is negatief.",
+        "Ze is positief.",
+        "Ze is nul.",
+        "Ze is alleen positief als de fietser onderweg door de oorsprong rijdt."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze is negatief.",
+          "message": "De twee plaatsen zijn negatief. Voor de verplaatsing kijk je naar hun verschil."
+        },
+        {
+          "answer": "Ze is nul.",
+          "message": "De begin- en eindplaats verschillen."
+        },
+        {
+          "answer": "Ze is alleen positief als de fietser onderweg door de oorsprong rijdt.",
+          "message": "De plaats kan ook links van de oorsprong toenemen."
+        }
+      ],
+      "solution": [
+        "De plaats neemt netto toe, dus de verplaatsing is positief."
+      ],
+      "hints": [
+        "Ligt de tweede coördinaat op de getallenlijn links of rechts van de eerste?"
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-003",
+      "mode": "guided",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Een lopende monteur beweegt langs een vaste as van $x=6{,}0\\ \\text{m}$ naar $x=-3{,}0\\ \\text{m}$ in $6{,}0\\ \\text{s}$. Bereken de gemiddelde snelheid met teken in m/s.",
+      "answer": -1.5,
+      "unit": "m/s",
+      "solution": [
+        "De verplaatsing is $-9{,}0\\ \\text{m}$. Met $6{,}0\\ \\text{s}$ volgt $-9{,}0\\ \\text{m}/(6{,}0\\ \\text{s})=-1{,}5\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "Je hebt de grootte genomen. Het teken komt uit eindplaats min beginplaats."
+        }
+      ],
+      "hints": [
+        "Trek eerst de beginplaats af."
+      ],
+      "topics": [
+        "kinematics"
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "03-004",
+      "mode": "guided",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een sprinter loopt met een tempo van exact $28{,}8\\ \\text{km/h}$. Bereken zijn tempo in m/s.",
+      "answer": 8,
+      "unit": "m/s",
+      "solution": [
+        "Zet één kilometer om naar $1000\\ \\text{m}$ en één uur naar $3600\\ \\text{s}$. Deel $28\\,800\\ \\text{m}$ door $3600\\ \\text{s}$ en vind $8\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 104,
+          "message": "Je hebt ongeveer met 3,6 vermenigvuldigd. Van km/h naar m/s deel je door 3,6."
+        }
+      ],
+      "hints": [
+        "Hoeveel meter zou de sprinter bij dit tempo in één uur lopen?"
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-005",
+      "mode": "guided",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een trein gaat van $x=0\\ \\text{m}$ naar $x=80\\ \\text{m}$ en vervolgens terug naar $x=50\\ \\text{m}$. Welk paar hoort bij de netto verplaatsing en de afgelegde weg?",
+      "answer": "Verplaatsing +50 m, weg 110 m.",
+      "choices": [
+        "Verplaatsing +110 m, weg 50 m.",
+        "Verplaatsing +50 m, weg 50 m.",
+        "Verplaatsing +80 m, weg 110 m.",
+        "Verplaatsing +50 m, weg 110 m."
+      ],
+      "feedback": [
+        {
+          "answer": "Verplaatsing +110 m, weg 50 m.",
+          "message": "Bij verplaatsing tellen de eindpunten, bij weg de lengtes van de trajecten."
+        },
+        {
+          "answer": "Verplaatsing +50 m, weg 50 m.",
+          "message": "De weg bevat ook het terugrijden van 80 naar 50 meter."
+        },
+        {
+          "answer": "Verplaatsing +80 m, weg 110 m.",
+          "message": "De rit eindigt bij 50 meter."
+        }
+      ],
+      "solution": [
+        "De verplaatsing is $+50\\ \\text{m}$. De twee trajectlengten zijn $80$ en $30\\ \\text{m}$, samen $110\\ \\text{m}$."
+      ],
+      "hints": [
+        "Bereken het verschil van eindplaats en beginplaats los van de gereden trajectlengtes."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-006",
+      "mode": "guided",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de stappen in rekenvolgorde om de momentane snelheid uit een getekende plaatsgrafiek te schatten. Begin met het gezochte tijdstip.",
+      "answer": [
+        "Kies het tijdstip op de horizontale as",
+        "Leg de raaklijn aan de grafiek op dat tijdstip",
+        "Lees twee punten op die raaklijn af",
+        "Deel het plaatsverschil door het tijdsverschil"
+      ],
+      "solution": [
+        "De raaklijn bij het gekozen tijdstip geeft de plaatsverandering per tijdseenheid."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies het tijdstip op de horizontale as",
+            "Lees twee punten op die raaklijn af",
+            "Leg de raaklijn aan de grafiek op dat tijdstip",
+            "Deel het plaatsverschil door het tijdsverschil"
+          ],
+          "message": "Je kunt de punten pas aflezen wanneer de raaklijn ook getekend is."
+        }
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-007",
+      "mode": "guided",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Een winkelkar rijdt met $-1{,}2\\ \\text{m/s}$. Twee seconden later is de snelheid $-2{,}8\\ \\text{m/s}$. Bereken de gemiddelde versnelling met teken in m/s².",
+      "answer": -0.8,
+      "unit": "m/s²",
+      "solution": [
+        "De snelheidsverandering is $(-2{,}8-(-1{,}2))\\ \\text{m/s}=-1{,}6\\ \\text{m/s}$. Dat geeft $-0{,}8\\ \\text{m/s}^2$ in $2{,}0\\ \\text{s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.8,
+          "message": "De snelheid wordt meer negatief. De verandering heeft het minteken."
+        }
+      ],
+      "hints": [
+        "Bereken eerst eindsnelheid min beginsnelheid."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "03-008",
+      "mode": "guided",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een lift daalt tijdens een meetinterval terwijl zijn snelheid met omhoog positief verandert van $-2{,}5$ naar $-0{,}5\\ \\text{m/s}$. Wat geldt voor de gemiddelde versnelling en het verschil in tempo tussen begin en einde?",
+      "answer": "De gemiddelde versnelling is positief, het tempo is aan het einde kleiner.",
+      "choices": [
+        "De gemiddelde versnelling is positief, het tempo is aan het einde kleiner.",
+        "De gemiddelde versnelling is negatief, het tempo is aan het einde kleiner.",
+        "De gemiddelde versnelling is positief, het tempo is aan het einde groter.",
+        "De gemiddelde versnelling is nul, omdat de bewegingsrichting dezelfde blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "De gemiddelde versnelling is negatief, het tempo is aan het einde kleiner.",
+          "message": "Een kleiner tempo kan bij negatieve snelheid juist een positieve snelheidsverandering geven."
+        },
+        {
+          "answer": "De gemiddelde versnelling is positief, het tempo is aan het einde groter.",
+          "message": "Vergelijk de absolute waarden 2,5 en 0,5."
+        },
+        {
+          "answer": "De gemiddelde versnelling is nul, omdat de bewegingsrichting dezelfde blijft.",
+          "message": "Ook zonder verandering van richting kan de snelheid van grootte veranderen."
+        }
+      ],
+      "solution": [
+        "De snelheid neemt met $+2{,}0\\ \\text{m/s}$ toe, terwijl de grootte van de snelheid afneemt."
+      ],
+      "hints": [
+        "Vergelijk eerst de snelheden met teken en daarna hun grootten."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-009",
+      "mode": "guided",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Op een rechte baan geldt op een bepaald moment $v<0$ en $a<0$. Welke beschrijving past daarbij?",
+      "answer": "Het object beweegt in de negatieve richting en het tempo groeit.",
+      "choices": [
+        "Het object beweegt negatief en remt af.",
+        "Het object beweegt positief en remt af.",
+        "Het object beweegt in de negatieve richting en het tempo groeit.",
+        "Het object beweegt positief en het tempo groeit."
+      ],
+      "feedback": [
+        {
+          "answer": "Het object beweegt negatief en remt af.",
+          "message": "Bij een negatieve snelheid zou een positieve versnelling het tempo verminderen."
+        },
+        {
+          "answer": "Het object beweegt positief en remt af.",
+          "message": "De richting van beweging volgt uit het negatieve teken van $v$."
+        },
+        {
+          "answer": "Het object beweegt positief en het tempo groeit.",
+          "message": "Het teken van de snelheid legt de bewegingsrichting vast."
+        }
+      ],
+      "solution": [
+        "De snelheid verandert verder de negatieve kant op. De grootte $|v|$ wordt groter."
+      ],
+      "hints": [
+        "Bedenk waar $v$ terechtkomt als je een negatief getal bij een negatieve snelheid optelt."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-010",
+      "mode": "guided",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een lift heeft bij een omhoog gerichte as $v=+2{,}4\\ \\text{m/s}$ en $1{,}5\\ \\text{s}$ later $v=+0{,}6\\ \\text{m/s}$. Iemand kiest omlaag positief. Wat meet die persoon als gemiddelde versnelling in m/s² met teken?",
+      "answer": 1.2,
+      "unit": "m/s²",
+      "solution": [
+        "In de nieuwe as stijgt $v$ van $-2{,}4$ naar $-0{,}6\\ \\text{m/s}$. Dan is $\\bar a=(1{,}8\\ \\text{m/s})/(1{,}5\\ \\text{s})=+1{,}2\\ \\text{m/s}^2$."
+      ],
+      "feedback": [
+        {
+          "answer": -1.2,
+          "message": "Bij de omgekeerde as veranderen beide snelheden van teken. De versnelling verandert daarom ook van teken."
+        }
+      ],
+      "hints": [
+        "Schrijf de begin- en eindsnelheid in de omgedraaide as op."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "03-011",
+      "mode": "guided",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een snelheidsgrafiek daalt rechtlijnig van $0$ naar $-6\\ \\text{m/s}$ in $4\\ \\text{s}$. Bereken de verplaatsing in m, inclusief het teken.",
+      "answer": -12,
+      "unit": "m",
+      "solution": [
+        "De driehoek onder de tijdas geeft $\\tfrac12(4\\ \\text{s})(-6\\ \\text{m/s})=-12\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": -24,
+          "message": "De snelheid van zes meter per seconde geldt alleen op het einde. Gebruik de oppervlakte van een driehoek."
+        }
+      ],
+      "hints": [
+        "Welke vorm heeft het gebied tussen de grafiek en de tijdas?"
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-012",
+      "mode": "guided",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een bal rijdt langs een as. In de snelheidsgrafiek ontstaat eerst een gebied van $+4\\ \\text{m}$ en daarna een gebied van $-4\\ \\text{m}$. Wat weten we over het gehele interval?",
+      "answer": "De verplaatsing is nul en de afgelegde weg is 8 m.",
+      "choices": [
+        "Verplaatsing en afgelegde weg zijn beide nul.",
+        "De verplaatsing is 8 m en de afgelegde weg is nul.",
+        "De bal moet gedurende beide delen stilstaan.",
+        "De verplaatsing is nul en de afgelegde weg is 8 m."
+      ],
+      "feedback": [
+        {
+          "answer": "Verplaatsing en afgelegde weg zijn beide nul.",
+          "message": "Voor de weg tellen de twee trajectlengten beide mee."
+        },
+        {
+          "answer": "De verplaatsing is 8 m en de afgelegde weg is nul.",
+          "message": "Voor de verplaatsing laat je het gebied onder de tijdas negatief meetellen."
+        },
+        {
+          "answer": "De bal moet gedurende beide delen stilstaan.",
+          "message": "In een snelheidsgrafiek komt stilstand overeen met een lijn op de tijdas."
+        }
+      ],
+      "solution": [
+        "De getekende oppervlakten met teken heffen elkaar op. De groottes van beide bijdragen tellen op tot $8\\ \\text{m}$."
+      ],
+      "hints": [
+        "Bereken eerst de som van de getekende oppervlakten met teken."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-013",
+      "mode": "independent",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een trein vertrekt met $6\\ \\text{m/s}$ en blijft vier seconden lang een versnelling van $2\\ \\text{m/s}^2$ houden. Bereken de eindsnelheid in m/s.",
+      "answer": 14,
+      "unit": "m/s",
+      "solution": [
+        "De toename is $(2\\ \\text{m/s}^2)(4\\ \\text{s})=8\\ \\text{m/s}$. Bij de beginsnelheid opgeteld levert dit $14\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Je berekende de toename. Tel de beginsnelheid erbij."
+        }
+      ],
+      "hints": [
+        "Welke bijdrage was al aanwezig bij $t=0$?"
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-014",
+      "mode": "independent",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een kar staat op het startmoment stil bij $x_0=1{,}5\\ \\text{m}$ en versnelt daarna constant met $0{,}80\\ \\text{m/s}^2$. Wat is zijn plaats in m na $3{,}0\\ \\text{s}$?",
+      "answer": 5.1,
+      "unit": "m",
+      "solution": [
+        "De verplaatsing is $\\tfrac12(0{,}80\\ \\text{m/s}^2)(3{,}0\\ \\text{s})^2=3{,}6\\ \\text{m}$. Tel $1{,}5\\ \\text{m}$ op en vind $5{,}1\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 3.6,
+          "message": "Dat is de verplaatsing. De beginafstand op de as telt bij de plaats mee."
+        }
+      ],
+      "hints": [
+        "De snelheidsgrafiek is een driehoek boven de tijdas."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ],
+      "tolerance": 0.02
+    },
+    {
+      "id": "03-015",
+      "mode": "independent",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Een kar begint bij een bekende plaats met $v_0>0$ en een constante $a<0$. Zet de stappen in rekenvolgorde om de plaats van zijn keerpunt te vinden.",
+      "answer": [
+        "Schrijf de beginplaats en de getekende as op",
+        "Stel de snelheid op het keerpunt gelijk aan nul",
+        "Los de snelheidsvergelijking op voor de tijd",
+        "Vul die tijd in de plaatsvergelijking in"
+      ],
+      "solution": [
+        "De snelheid bereikt nul voordat het teken omslaat. Het bijbehorende tijdstip bepaalt de gezochte plaats."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schrijf de beginplaats en de getekende as op",
+            "Vul die tijd in de plaatsvergelijking in",
+            "Stel de snelheid op het keerpunt gelijk aan nul",
+            "Los de snelheidsvergelijking op voor de tijd"
+          ],
+          "message": "Je hebt het tijdstip van het keerpunt nodig voordat je het in de plaatsvergelijking kunt invullen."
+        }
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-016",
+      "mode": "independent",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een kar start langs de positieve asrichting op $x=3\\ \\text{m}$ met $v_0=6\\ \\text{m/s}$. Zijn constante versnelling is $-3\\ \\text{m/s}^2$. Op welke plaats in m bereikt de kar zijn keerpunt?",
+      "answer": 9,
+      "unit": "m",
+      "solution": [
+        "Na $2\\ \\text{s}$ is $v=0$. De verplaatsing tot dan is $\\tfrac12(6\\ \\text{m/s})(2\\ \\text{s})=6\\ \\text{m}$. Met de beginplaats volgt $9\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Dat is de verplaatsing vanuit de start. De beginplaats ligt drie meter verder dan de oorsprong."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst wanneer de snelheid nul wordt."
+      ],
+      "topics": [
+        "velocity-acceleration"
+      ]
+    },
+    {
+      "id": "03-017",
+      "mode": "independent",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een bal valt vanuit rust vanaf $1{,}8\\ \\text{m}$ boven de vloer. Verwaarloos luchtweerstand en neem $g=10{,}0\\ \\text{m/s}^2$. Bereken de tijd tot het eerste contact met de vloer in s, tot twee decimalen.",
+      "answer": 0.6,
+      "unit": "s",
+      "solution": [
+        "De daling is $\\tfrac12 gt^2$. Dus $t^2=1{,}8\\ \\text{m}/(5{,}0\\ \\text{m/s}^2)=0{,}36\\ \\text{s}^2$. De positieve wortel is $0{,}60\\ \\text{s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.36,
+          "message": "Je hebt het kwadraat van de tijd gevonden. Neem nog de positieve vierkantswortel."
+        }
+      ],
+      "hints": [
+        "Gebruik de verplaatsing vanaf de loslaathoogte als gegeven."
+      ],
+      "topics": [
+        "free-fall"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-018",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een bal is los en beweegt recht omhoog. Luchtweerstand is verwaarloosbaar en omhoog is positief. Wat geldt precies op het hoogste punt?",
+      "answer": "De snelheid is nul en de versnelling is negatief.",
+      "choices": [
+        "Snelheid en versnelling zijn beide nul.",
+        "De snelheid is nul en de versnelling is negatief.",
+        "De snelheid is positief en de versnelling is nul.",
+        "De snelheid is nul en de versnelling is positief."
+      ],
+      "feedback": [
+        {
+          "answer": "Snelheid en versnelling zijn beide nul.",
+          "message": "De snelheid is daar nul, terwijl de snelheid direct erna negatief wordt door de neerwaartse versnelling."
+        },
+        {
+          "answer": "De snelheid is positief en de versnelling is nul.",
+          "message": "Bovenaan stopt de bal een ogenblik met omhoog bewegen."
+        },
+        {
+          "answer": "De snelheid is nul en de versnelling is positief.",
+          "message": "De snelheidsverandering blijft naar beneden wijzen bij een omhoog gerichte as."
+        }
+      ],
+      "solution": [
+        "De richting wisselt op de top. De zwaartekracht blijft de bal een neerwaartse versnelling geven."
+      ],
+      "hints": [
+        "Bedenk wat er vlak na de top met de snelheid gebeurt."
+      ],
+      "topics": [
+        "free-fall"
+      ]
+    },
+    {
+      "id": "03-019",
+      "mode": "independent",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een magazijnwagen rijdt van $(7,5)\\ \\text{m}$ naar $(4,9)\\ \\text{m}$ op twee loodrechte assen. Bereken de grootte van de verplaatsing in m.",
+      "answer": 5,
+      "unit": "m",
+      "solution": [
+        "De componenten zijn $-3$ en $+4\\ \\text{m}$. De diagonaal heeft lengte $\\sqrt{(3\\ \\text{m})^2+(4\\ \\text{m})^2}=5\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Je telt de grootte van beide componenten op. Ze staan loodrecht op elkaar."
+        }
+      ],
+      "hints": [
+        "Schets de rechthoekige driehoek."
+      ],
+      "topics": [
+        "vectors"
+      ]
+    },
+    {
+      "id": "03-020",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Oost is de positieve $x$-richting en noord de positieve $y$-richting. Een punt verplaatst zich met componenten $(+2,-5)\\ \\text{m}$. Naar welk kwadrant wijst de verplaatsing?",
+      "answer": "Zuidoost.",
+      "choices": [
+        "Zuidoost.",
+        "Noordoost.",
+        "Zuidwest.",
+        "Noordwest."
+      ],
+      "feedback": [
+        {
+          "answer": "Noordoost.",
+          "message": "De $y$-component is negatief en wijst dus zuid."
+        },
+        {
+          "answer": "Zuidwest.",
+          "message": "De $x$-component is positief en wijst dus oost."
+        },
+        {
+          "answer": "Noordwest.",
+          "message": "Lees voor beide assen de gegeven positieve richting en het teken af."
+        }
+      ],
+      "solution": [
+        "De positieve $x$-component wijst oost en de negatieve $y$-component zuid."
+      ],
+      "hints": [
+        "Bepaal de windrichting van elke component afzonderlijk."
+      ],
+      "topics": [
+        "vectors"
+      ]
+    },
+    {
+      "id": "03-021",
+      "mode": "independent",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een robot rijdt in $8{,}0\\ \\text{s}$ eerst $5{,}0\\ \\text{m}$ naar het oosten en vervolgens $3{,}0\\ \\text{m}$ naar het westen. Oost is positief. Bereken de horizontale component van zijn gemiddelde snelheid in m/s, met teken.",
+      "answer": 0.25,
+      "unit": "m/s",
+      "solution": [
+        "De verplaatsing is $(5{,}0-3{,}0)\\ \\text{m}=+2{,}0\\ \\text{m}$. Delen door $8{,}0\\ \\text{s}$ geeft $+0{,}25\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Je hebt de afgelegde weg gedeeld door de tijd. Voor de gemiddelde snelheidscomponent gebruik je de verplaatsing."
+        }
+      ],
+      "hints": [
+        "Gebruik plus voor oost en min voor west."
+      ],
+      "topics": [
+        "vectors"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-022",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een robot rijdt precies eenmaal rond een vierkant en doet daar 40 seconden over. Wat is waar voor de rit als geheel?",
+      "answer": "De gemiddelde snelheidsvector is nul en het gemiddelde tempo is positief.",
+      "choices": [
+        "De gemiddelde snelheidsvector wijst langs het laatste baanstuk.",
+        "De gemiddelde snelheidsvector en het gemiddelde tempo zijn nul.",
+        "De gemiddelde snelheidsvector en het gemiddelde tempo hebben dezelfde positieve grootte.",
+        "De gemiddelde snelheidsvector is nul en het gemiddelde tempo is positief."
+      ],
+      "feedback": [
+        {
+          "answer": "De gemiddelde snelheidsvector wijst langs het laatste baanstuk.",
+          "message": "De laatste richting geeft een momentane snelheid. Het ritgemiddelde volgt uit de netto verplaatsing."
+        },
+        {
+          "answer": "De gemiddelde snelheidsvector en het gemiddelde tempo zijn nul.",
+          "message": "De gemiddelde snelheid gebruikt het plaatsverschil, terwijl het tempo de totale baanlengte gebruikt."
+        },
+        {
+          "answer": "De gemiddelde snelheidsvector en het gemiddelde tempo hebben dezelfde positieve grootte.",
+          "message": "De sluitende lus heeft wel lengte en geen netto verplaatsing."
+        }
+      ],
+      "solution": [
+        "De eindplaats valt samen met de beginplaats. De totale lengte van de rit is positief."
+      ],
+      "hints": [
+        "Welke plaats meet je aan beide uiteinden van het tijdsinterval?"
+      ],
+      "topics": [
+        "vectors"
+      ]
+    },
+    {
+      "id": "03-023",
+      "mode": "independent",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "De snelheid van een kar verandert in $3{,}0\\ \\text{s}$ van $(+4{,}5,0)\\ \\text{m/s}$ naar $(0,+4{,}5)\\ \\text{m/s}$. Geef de gemiddelde versnelling langs de $x$-as in m/s² met teken.",
+      "answer": -1.5,
+      "unit": "m/s²",
+      "solution": [
+        "De $x$-component verandert met $(0-4{,}5)\\ \\text{m/s}=-4{,}5\\ \\text{m/s}$. Delen door $3{,}0\\ \\text{s}$ geeft $-1{,}5\\ \\text{m/s}^2$."
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "De groottes van beide snelheden komen overeen. Kijk voor de versnelling langs $x$ naar de verandering in díe component."
+        }
+      ],
+      "hints": [
+        "Schrijf alleen de beide $x$-componenten op."
+      ],
+      "topics": [
+        "vectors"
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "03-024",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een fiets volgt een vloeiende rechterbocht met constant tempo. Welke verklaring maakt duidelijk waarom de fiets toch versnelt in de natuurkundige betekenis?",
+      "answer": "De richting van de snelheidsvector verandert.",
+      "choices": [
+        "Het tempo stijgt vanzelf in elke bocht.",
+        "De fiets legt een langere weg af dan in een rechte lijn.",
+        "De richting van de snelheidsvector verandert.",
+        "Versnelling is noodzakelijk nul wanneer het tempo gelijk blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "Het tempo stijgt vanzelf in elke bocht.",
+          "message": "In deze situatie is het tempo als constant gegeven."
+        },
+        {
+          "answer": "De fiets legt een langere weg af dan in een rechte lijn.",
+          "message": "Een bocht verandert de bewegingsrichting op verschillende momenten. Die verandering bepaalt de versnelling."
+        },
+        {
+          "answer": "Versnelling is noodzakelijk nul wanneer het tempo gelijk blijft.",
+          "message": "De richting kan veranderen terwijl de grootte van de snelheid gelijk blijft."
+        }
+      ],
+      "solution": [
+        "Versnelling meet een verandering van de snelheidsvector. De componenten veranderen wanneer de pijl draait."
+      ],
+      "hints": [
+        "Teken de snelheidspijl aan het begin en aan het einde van de bocht."
+      ],
+      "topics": [
+        "vectors"
+      ]
+    },
+    {
+      "id": "03-025",
+      "mode": "challenge",
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Een bal verlaat een platform horizontaal met $1{,}5\\ \\text{m/s}$ op $1{,}80\\ \\text{m}$ hoogte. Neem $g=10{,}0\\ \\text{m/s}^2$ en verwaarloos luchtweerstand. Bereken de horizontale afstand tot de eerste landing in m tot twee decimalen.",
+      "answer": 0.9,
+      "unit": "m",
+      "solution": [
+        "Uit de verticale daling volgt $t^2=1{,}80\\ \\text{m}/(5{,}00\\ \\text{m/s}^2)=0{,}360\\ \\text{s}^2$, dus $t=0{,}600\\ \\text{s}$. Horizontaal is $\\Delta x=(1{,}5\\ \\text{m/s})(0{,}600\\ \\text{s})=0{,}90\\ \\text{m}$."
+      ],
+      "feedback": [
+        {
+          "answer": 2.7,
+          "message": "De hoogte geeft via de verticale versnelling eerst een valtijd. Vermenigvuldig de horizontale snelheid met die tijd, uitgedrukt in seconden."
+        }
+      ],
+      "hints": [
+        "De beginsnelheid langs de verticale as is nul."
+      ],
+      "topics": [
+        "vectors"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-026",
+      "mode": "independent",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "In het model van gelijkmatige versnelling vanuit rust legt een kogel in één seconde $6\\ \\text{cm}$ af. Bereken de totale afgelegde afstand in cm na drie seconden.",
+      "answer": 54,
+      "unit": "cm",
+      "solution": [
+        "De afstand groeit als $t^2$. Na driemaal zoveel tijd is de totale afstand $3^2\\cdot6\\ \\text{cm}=54\\ \\text{cm}$."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Je hebt de tijd en afstand recht evenredig gemaakt. Dat hoort bij een constante snelheid."
+        }
+      ],
+      "hints": [
+        "Welke macht van de tijd hoort bij de plaats bij vertrek vanuit rust?"
+      ],
+      "topics": [
+        "free-fall"
+      ]
+    },
+    {
+      "id": "03-027",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een fotograaf laat langs een baan elke volgende camera afgaan wanneer een paard weer één meter is opgeschoven. Waarom kun je de tijdstippen van die opnamen niet reconstrueren uit de meterafstanden alleen?",
+      "answer": "De tijd tussen twee uitlossingen kan met het tempo van het paard veranderen.",
+      "choices": [
+        "De tijd tussen twee uitlossingen kan met het tempo van het paard veranderen.",
+        "De afstand tussen de camera’s wordt automatisch kleiner tijdens de galop.",
+        "Elke opname vanaf de baan heeft noodzakelijk hetzelfde tijdsinterval.",
+        "Het totale aantal foto’s bepaalt al hoeveel seconden de reeks duurt."
+      ],
+      "feedback": [
+        {
+          "answer": "De afstand tussen de camera’s wordt automatisch kleiner tijdens de galop.",
+          "message": "De opstelling bepaalt de posities. Het paard kan een volgend punt eerder of later bereiken."
+        },
+        {
+          "answer": "Elke opname vanaf de baan heeft noodzakelijk hetzelfde tijdsinterval.",
+          "message": "De camera wordt geactiveerd wanneer het paard een vaste plaats passeert. Dat kan na een verschillende tijdsduur zijn."
+        },
+        {
+          "answer": "Het totale aantal foto’s bepaalt al hoeveel seconden de reeks duurt.",
+          "message": "Het aantal beelden geeft het aantal intervallen. Een tijdsduur per interval ontbreekt."
+        }
+      ],
+      "solution": [
+        "De afstand tussen de uitlosposities blijft gelijk. Het tempo bepaalt hoeveel tijd het paard over die afstand doet."
+      ],
+      "hints": [
+        "Vergelijk dezelfde meter afgelegd tijdens aanzetten en bij een vast hoog tempo."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-028",
+      "mode": "independent",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden deze historische gebeurtenissen van vroeg naar laat.",
+      "answer": [
+        "Publicatie van Galilei’s bewegingsleer in de Discorsi",
+        "Muybridge fotografeert Sallie Gardner",
+        "Apollo 15 voert de maanlanding uit",
+        "Scott laat een hamer en een veer vallen"
+      ],
+      "solution": [
+        "De publicatie verscheen in 1638, de fotoreeks is van 1878, Apollo 15 landde op 30 juli 1971 en Scott demonstreerde de val op 2 augustus 1971."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Publicatie van Galilei’s bewegingsleer in de Discorsi",
+            "Muybridge fotografeert Sallie Gardner",
+            "Scott laat een hamer en een veer vallen",
+            "Apollo 15 voert de maanlanding uit"
+          ],
+          "message": "De demonstratie volgde aan het einde van de laatste maanwandeling, na de landing."
+        }
+      ],
+      "topics": [
+        "free-fall"
+      ]
+    },
+    {
+      "id": "03-029",
+      "mode": "independent",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Een kar staat bij $t=0{,}00\\ \\text{s}$ op $x=0{,}10\\ \\text{m}$ en bij $t=2{,}00\\ \\text{s}$ op $x=2{,}90\\ \\text{m}$. Hoe groot is de geschatte gemiddelde snelheid in m/s?",
+      "answer": 1.4,
+      "unit": "m/s",
+      "solution": [
+        "De verplaatsing is $2{,}80\\ \\text{m}$. Delen door $2{,}00\\ \\text{s}$ geeft $1{,}40\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.45,
+          "message": "Je hebt de eindplaats door de tijd gedeeld. Gebruik het verschil van beide plaatsen."
+        }
+      ],
+      "hints": [
+        "De beginplaats ligt een tiende meter van de oorsprong."
+      ],
+      "topics": [
+        "kinematics"
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "03-030",
+      "mode": "independent",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Op drie precies gelijke tijdsafstanden meet je achtereenvolgens $0{,}00$, $0{,}35$ en $1{,}20\\ \\text{m}$ voor een kar. Elke plaats heeft een afleesgrens van $0{,}03\\ \\text{m}$. Welke conclusie volgt?",
+      "answer": "Constante snelheid past niet binnen de opgegeven afleesgrenzen.",
+      "choices": [
+        "Constante snelheid past, want de meetplaatsen nemen alle toe.",
+        "Constante snelheid past niet binnen de opgegeven afleesgrenzen.",
+        "Constante versnelling is met deze meting vast komen te staan.",
+        "De meetgrens van 0,03 m is groter dan de afwijking van het middelste punt."
+      ],
+      "feedback": [
+        {
+          "answer": "Constante snelheid past, want de meetplaatsen nemen alle toe.",
+          "message": "Toenemende plaats toont positieve beweging over de meetintervallen. Een constante snelheid vraagt gelijke toenamen per gelijk interval."
+        },
+        {
+          "answer": "Constante versnelling is met deze meting vast komen te staan.",
+          "message": "Een duidelijke afwijking van constante snelheid bewijst geen specifiek alternatief."
+        },
+        {
+          "answer": "De meetgrens van 0,03 m is groter dan de afwijking van het middelste punt.",
+          "message": "De afwijking van het midden van de buitenste plaatsen is 0,25 m."
+        }
+      ],
+      "solution": [
+        "Bij constante snelheid valt de middelste plaats rond $0{,}60\\ \\text{m}$ met een grens van $0{,}03\\ \\text{m}$. Het middelste meetbereik bij $0{,}35\\ \\text{m}$ ligt daar ruim buiten."
+      ],
+      "hints": [
+        "Bereken welke middelste plaats constant tempo zonder omkeren vraagt."
+      ],
+      "topics": [
+        "kinematics"
+      ]
+    },
+    {
+      "id": "03-031",
+      "mode": "challenge",
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Een camera meet op twee exact bekende tijdstippen met $0{,}60\\ \\text{s}$ verschil de plaatsen $0{,}24$ en $0{,}96\\ \\text{m}$ van een kar. Elk plaatsmeetpunt heeft een afleesgrens van $0{,}03\\ \\text{m}$. Wat is de grootste gemiddelde snelheid in m/s die binnen beide grenzen past? Rond af op twee decimalen.",
+      "answer": 1.3,
+      "unit": "m/s",
+      "solution": [
+        "De grootste verplaatsing komt van $x_2=0{,}99\\ \\text{m}$ en $x_1=0{,}21\\ \\text{m}$. Delen geeft $0{,}78\\ \\text{m}/(0{,}60\\ \\text{s})=1{,}30\\ \\text{m/s}$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.25,
+          "message": "De beginplaats kan lager én de eindplaats hoger uitvallen dan gemeten."
+        }
+      ],
+      "hints": [
+        "Maak de netto verplaatsing zo groot mogelijk binnen beide plaatsbereiken."
+      ],
+      "topics": [
+        "kinematics"
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "03-032",
+      "mode": "challenge",
+      "type": "text",
+      "difficulty": 5,
+      "question": "Een onderzoeker meet bij een vaste videocamera systematisch te grote plaatsverschillen aan de rechterkant van het beeld. Ontwerp een controlemeting om vast te stellen of het perspectief daarin een rol speelt. Benoem ook hoe je de opstelling zou aanpassen.",
+      "answer": "Gebruik bekende afstanden links en rechts in hetzelfde vlak als het gevolgde punt. Vergelijk hun beeldschaal en zet de camera zo mogelijk verder weg, loodrecht op de baan en gericht op het midden.",
+      "solution": [
+        "Plaats een lat met bekende afstandsmarkeringen direct in het vlak waarin de markering op de kar beweegt. Neem haar met dezelfde camera-instellingen op en vergelijk de uit pixels afgeleide schaal tussen vaste afstanden links en rechts. Een positieafhankelijke beeldschaal ondersteunt een perspectief- of beeldvertekening. Richt de camera loodrecht op het baanvlak, houd genoeg afstand en herhaal de kalibratie. Een tweede rit met dezelfde verkeerde schaal neemt de systematische fout niet weg."
+      ],
+      "topics": [
+        "kinematics"
+      ],
+      "min_length": 80
+    }
+  ]
+}

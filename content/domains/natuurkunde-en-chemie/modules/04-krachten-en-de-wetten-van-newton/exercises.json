@@ -1,0 +1,841 @@
+{
+  "exercises": [
+    {
+      "id": "04-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een puck beweegt rechtuit met constante snelheid over een vlakke baan. Wat geldt voor de resulterende kracht op de puck?",
+      "answer": "De nettokracht op de puck is nul.",
+      "solution": [
+        "Een constante snelheidsvector betekent nul versnelling en dus nul nettokracht."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "Vooruit, constant van grootte.",
+        "De nettokracht op de puck is nul.",
+        "Achteruit door contact met de baan."
+      ],
+      "feedback": [
+        {
+          "answer": "Vooruit, constant van grootte.",
+          "message": "Die zou de puck in de rijrichting versnellen."
+        },
+        {
+          "answer": "Achteruit door contact met de baan.",
+          "message": "Een resulterende kracht naar achteren zou de snelheid doen afnemen."
+        }
+      ],
+      "hints": [
+        "Verandert de snelheid als vector?"
+      ]
+    },
+    {
+      "id": "04-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Op een horizontale tafel trekken twee touwen aan een ring. Ze leveren horizontaal 14 N naar rechts en 9 N naar links. Alle verticale krachten houden elkaar in evenwicht. Neem rechts positief. Geef de nettokracht langs de tafel in N.",
+      "answer": 5,
+      "solution": [
+        "De gesigneerde krachtensom is 14 N min 9 N, dus 5 N."
+      ],
+      "topics": [
+        "force"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 23,
+          "message": "De touwen trekken tegengesteld. Tel de componenten op met hun teken."
+        }
+      ],
+      "hints": [
+        "Geef de twee horizontale krachten eerst een teken."
+      ]
+    },
+    {
+      "id": "04-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een trein remt terwijl hij rechtuit rijdt. Een vrij blok op een horizontale tafel in de trein schuift met verwaarloosbare wrijving. Waar beweegt het blok heen ten opzichte van de tafel?",
+      "answer": "Naar voren ten opzichte van de bewegende tafel.",
+      "solution": [
+        "De tafel vertraagt ten opzichte van het spoor. Het blok houdt ongeveer zijn snelheid en loopt op de tafel vooruit."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "Naar voren ten opzichte van de bewegende tafel.",
+        "Naar achteren, in de remrichting.",
+        "Het blijft op dezelfde plek."
+      ],
+      "feedback": [
+        {
+          "answer": "Naar achteren, in de remrichting.",
+          "message": "De trein krijgt een versnelling naar achteren en het blok behoudt ongeveer zijn snelheid ten opzichte van het spoor."
+        },
+        {
+          "answer": "Het blijft op dezelfde plek.",
+          "message": "Die redenering geldt voor snelheid ten opzichte van het spoor. De tafel verandert zelf van snelheid."
+        }
+      ],
+      "hints": [
+        "Vergelijk de snelheid van het blok en de snelheid van de tafel ten opzichte van het spoor."
+      ]
+    },
+    {
+      "id": "04-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een doos ligt stil op een horizontale tafel. Welke kracht is de partner van de kracht van de tafel op de doos volgens de derde wet?",
+      "answer": "De contactkracht van de doos op de tafel.",
+      "solution": [
+        "Verwisseling van bron en ontvanger levert de partner: van tafel op doos naar doos op tafel."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "De zwaartekracht op de doos.",
+        "De contactkracht van de doos op de tafel.",
+        "De steun van de vloer op tafel."
+      ],
+      "feedback": [
+        {
+          "answer": "De zwaartekracht op de doos.",
+          "message": "De partner werkt op de tafel. Zwaartekracht en steun werken hier beide op de doos."
+        },
+        {
+          "answer": "De steun van de vloer op tafel.",
+          "message": "De vloer vormt een andere wisselwerking met de tafel."
+        }
+      ],
+      "hints": [
+        "Wissel de veroorzaker en de ontvanger van de contactkracht om."
+      ]
+    },
+    {
+      "id": "04-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een kabel trekt met 40 N onder 60° boven de horizontale richting. Geef de grootte van de horizontale component in N.",
+      "answer": 20,
+      "solution": [
+        "Vermenigvuldig 40 N met cosinus 60°, dus met 0,50. De component is 20 N."
+      ],
+      "topics": [
+        "vectors"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 35,
+          "message": "De sinus bij deze hoek hoort bij de verticale component."
+        }
+      ],
+      "hints": [
+        "Welke component is de aanliggende zijde bij deze hoek?"
+      ]
+    },
+    {
+      "id": "04-006",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Orden het maken van een krachtendiagram en de krachtensom. Begin bij de afbakening en eindig met de gesigneerde som per as.",
+      "answer": [
+        "Kies het voorwerp of systeem.",
+        "Inventariseer uitwendige wisselwerkingen.",
+        "Teken pijlen en kies assen.",
+        "Tel de componenten per as op."
+      ],
+      "solution": [
+        "Na de systeemgrens kun je uitwendige krachten onderscheiden, pijlen tekenen en pas daarna de componenten optellen."
+      ],
+      "topics": [
+        "force"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Inventariseer uitwendige wisselwerkingen.",
+            "Kies het voorwerp of systeem.",
+            "Teken pijlen en kies assen.",
+            "Tel de componenten per as op."
+          ],
+          "message": "Je kunt pas vaststellen welke wisselwerkingen uitwendig zijn nadat de grens vastligt."
+        }
+      ],
+      "hints": [
+        "Welke stap maakt het onderscheid tussen inwendige en uitwendige krachten mogelijk?"
+      ]
+    },
+    {
+      "id": "04-007",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kar van 600 g krijgt een horizontale nettokracht van 900 mN. Geef de grootte van haar versnelling in m/s².",
+      "answer": 1.5,
+      "solution": [
+        "900 mN is 0,900 N en 600 g is 0,600 kg. De deling geeft 1,50 m/s²."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 0.0015,
+          "message": "Controleer de omzetting van gram naar kilogram én van millinewton naar newton."
+        }
+      ],
+      "hints": [
+        "Zet eerst beide voorvoegsels om naar de SI-eenheden newton en kilogram."
+      ]
+    },
+    {
+      "id": "04-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bewegend blok heeft snelheid naar links en een nettokracht naar rechts. Wat gebeurt er onmiddellijk met de grootte van zijn snelheid?",
+      "answer": "Die neemt aanvankelijk af.",
+      "solution": [
+        "De versnelling wijst naar rechts. De naar links gerichte snelheid wordt daardoor eerst kleiner."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "Die neemt toe.",
+        "Die blijft eerst constant.",
+        "Die neemt aanvankelijk af."
+      ],
+      "feedback": [
+        {
+          "answer": "Die neemt toe.",
+          "message": "Een versnelling tegen de snelheid in maakt de snelheid aanvankelijk kleiner."
+        },
+        {
+          "answer": "Die blijft eerst constant.",
+          "message": "De versnelling verandert de snelheid juist al vóór de eventuele omkering."
+        }
+      ],
+      "hints": [
+        "Leg de pijl voor versnelling naast die voor snelheid."
+      ]
+    },
+    {
+      "id": "04-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een persoon van 70 kg staat in een lift die met 2,0 m/s² omhoog versnelt. Neem g = 10 m/s². Hoe groot is de normaalkracht op de persoon in N?",
+      "answer": 840,
+      "solution": [
+        "De zwaartekracht is 700 N. Er is 140 N netto omhoog nodig, dus de steun is 840 N."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 700,
+          "message": "Een steun van 700 N zou de zwaartekracht precies compenseren en nul versnelling opleveren."
+        }
+      ],
+      "hints": [
+        "Neem omhoog als positief en schrijf N − mg = ma."
+      ]
+    },
+    {
+      "id": "04-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kar van 1,5 kg wordt eerst licht en daarna sterker horizontaal getrokken. De tegenkracht blijft gelijk. Welke grootheid bepaalt de versnellingsverandering?",
+      "answer": "De verandering van de nettokracht op de kar.",
+      "solution": [
+        "Bij gelijke massa bepaalt de verandering van de nettokracht de verandering van versnelling."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "De verandering van de nettokracht op de kar.",
+        "De tweede trekkracht alleen.",
+        "De eerste tegenkracht alleen."
+      ],
+      "feedback": [
+        {
+          "answer": "De tweede trekkracht alleen.",
+          "message": "Beide trekkrachten zijn nodig om hun verschil te bepalen."
+        },
+        {
+          "answer": "De eerste tegenkracht alleen.",
+          "message": "De gelijke tegenkracht valt weg uit het verschil tussen de twee nettokrachten."
+        }
+      ],
+      "hints": [
+        "Schrijf voor beide ritten de horizontale krachtensom en vergelijk ze."
+      ]
+    },
+    {
+      "id": "04-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kar van 4 kg rijdt met 3,0 m/s naar rechts. Een nettokracht van 8 N werkt 1,0 s naar links. Neem rechts positief. Geef de eindsnelheid in m/s.",
+      "answer": 1,
+      "solution": [
+        "De versnelling is −2 m/s². De snelheid neemt in 1,0 s af met 2,0 m/s en eindigt op 1 m/s."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "m/s",
+      "feedback": [
+        {
+          "answer": -2,
+          "message": "−2 is de waarde van de versnelling in m/s². Bereken daarna de snelheidsverandering en tel haar bij de beginsnelheid op."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst de versnelling en bereken dan hoeveel de snelheid verandert."
+      ]
+    },
+    {
+      "id": "04-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een grafiek van nettokracht in N tegen versnelling in m/s² gaat door de oorsprong en door het punt 4,0 m/s² en 10 N. Schat de massa in kg uit de helling.",
+      "answer": 2.5,
+      "solution": [
+        "De helling is 10 N gedeeld door 4,0 m/s². Dat is 2,5 kg."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "kg",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Je hebt de asverhouding omgedraaid. Deel de verticale verandering door de horizontale."
+        }
+      ],
+      "hints": [
+        "Deel het verschil langs de verticale as door het verschil langs de horizontale as."
+      ]
+    },
+    {
+      "id": "04-013",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Tijdens een botsing werkt de linkerkar met 32 N naar rechts op de rechterkar. Hoe werkt de rechterkar op dat moment op de linkerkar?",
+      "answer": "32 N naar links.",
+      "solution": [
+        "Newtons derde wet geeft dezelfde grootte en tegengestelde richting."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "32 N naar rechts.",
+        "32 N naar links.",
+        "Afhankelijk van de massa van de rechterkar."
+      ],
+      "feedback": [
+        {
+          "answer": "32 N naar rechts.",
+          "message": "De partnerkracht wijst tegengesteld."
+        },
+        {
+          "answer": "Afhankelijk van de massa van de rechterkar.",
+          "message": "Massa bepaalt mee hoeveel een kar versnelt. De krachtgroottes in het paar zijn gelijk."
+        }
+      ]
+    },
+    {
+      "id": "04-014",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee karren van 2,0 kg en 6,0 kg stoten elkaar af. Op de lichte kar werkt 9,0 N door de zware. Overige horizontale krachten zijn verwaarloosbaar. Geef de grootte van de versnelling van de zware kar in m/s².",
+      "answer": 1.5,
+      "solution": [
+        "De contactkracht op de zware kar heeft ook grootte 9,0 N. Gedeeld door 6,0 kg geeft dat 1,5 m/s²."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 4.5,
+          "message": "Dit is de versnelling die bij 2,0 kg hoort. Gebruik de massa van de zware kar."
+        }
+      ]
+    },
+    {
+      "id": "04-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een horizontale kracht van 24 N duwt een kar van 5 kg tegen een tweede kar van 3 kg. Beide karren rollen met dezelfde versnelling en weerstand is verwaarloosbaar. Geef de contactkracht op de tweede kar in N.",
+      "answer": 9,
+      "solution": [
+        "De versnelling is 24 N gedeeld door 8 kg, dus 3 m/s². Voor de tweede kar leidt 3 kg maal 3 m/s² tot 9 N."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "De contactkracht versnelt alleen de tweede kar. De kracht van 24 N versnelt beide karren samen."
+        }
+      ]
+    },
+    {
+      "id": "04-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee vrij rollende karren op een horizontale baan duwen elkaar weg met een veer. Het systeem omvat de karren en de veer. Uitwendige horizontale krachten zijn verwaarloosbaar. Wat is horizontaal constant?",
+      "answer": "De snelheid van het massamiddelpunt.",
+      "solution": [
+        "De uitwendige krachtensom voor het volledige systeem is horizontaal nul."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "choices": [
+        "De snelheid van elke kar afzonderlijk.",
+        "De afstand tussen de karren.",
+        "De snelheid van het massamiddelpunt."
+      ],
+      "feedback": [
+        {
+          "answer": "De snelheid van elke kar afzonderlijk.",
+          "message": "De veer geeft elke afzonderlijke kar een uitwendige kracht en dus een versnelling."
+        },
+        {
+          "answer": "De afstand tussen de karren.",
+          "message": "De karren bewegen weg van elkaar. Hun onderlinge afstand verandert."
+        }
+      ]
+    },
+    {
+      "id": "04-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de afhankelijkheidsstappen voor het vinden van een onbekende contactkracht tussen twee karren. Beide karren blijven tegen elkaar aan terwijl een hand de achterste kar duwt en de baanweerstand verwaarloosbaar is. Begin met het systeem waarin de onbekende kracht intern is.",
+      "answer": [
+        "Neem beide karren samen als systeem.",
+        "Bereken hun gedeelde versnelling.",
+        "Kies alleen de voorste kar als systeem.",
+        "Bereken de contactkracht uit massa en versnelling."
+      ],
+      "solution": [
+        "De gedeelde versnelling volgt zonder contactkracht uit het gezamenlijke diagram. In het diagram van de voorste kar is die kracht weer uitwendig."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies alleen de voorste kar als systeem.",
+            "Neem beide karren samen als systeem.",
+            "Bereken hun gedeelde versnelling.",
+            "Bereken de contactkracht uit massa en versnelling."
+          ],
+          "message": "Begin bij de twee karren samen. Dan komt de onbekende contactkracht niet in de krachtensom voor."
+        }
+      ]
+    },
+    {
+      "id": "04-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee karren zijn met een licht strak touw verbonden en bewegen horizontaal. Een hand trekt de voorste kar van 5 kg met 35 N. Op de achterste kar van 2 kg werkt 7 N weerstand, op de voorste geen weerstand. Geef de spanning in het verbindingstouw in N.",
+      "answer": 15,
+      "solution": [
+        "De totale nettokracht van 28 N versnelt 7 kg met 4 m/s². Achteraan is naast de 7 N weerstand nog 8 N netto nodig, dus de spanning is 15 N."
+      ],
+      "topics": [
+        "newton-laws"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "De nettokracht op de achterste kar is 8 N. De spanning moet bovendien de weerstand van 7 N compenseren."
+        }
+      ]
+    },
+    {
+      "id": "04-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kist blijft stilstaan bij een horizontale duw van 16 N naar rechts. De maximaal mogelijke statische wrijving is 40 N. Wat doet de vloer horizontaal?",
+      "answer": "16 N naar links, zodat de kist in rust blijft.",
+      "solution": [
+        "De kist staat stil en de benodigde tegenkracht blijft onder de grens."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "choices": [
+        "40 N naar links.",
+        "16 N naar links, zodat de kist in rust blijft.",
+        "Geen horizontale kracht."
+      ],
+      "feedback": [
+        {
+          "answer": "40 N naar links.",
+          "message": "40 N is de bovengrens. De statische wrijving past zich aan tot de horizontale krachten in evenwicht zijn."
+        },
+        {
+          "answer": "Geen horizontale kracht.",
+          "message": "Ook bij stilstand kan het contact kracht uitoefenen om schuiven te voorkomen."
+        }
+      ]
+    },
+    {
+      "id": "04-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op een horizontale vloer moet een kist met 80 N normaalkracht net gaan glijden. De statische wrijvingscoëfficiënt is 0,25. Geef de minimale horizontale duwkracht bij de grens van het statische model in N.",
+      "answer": 20,
+      "solution": [
+        "De maximale statische wrijving is 0,25 maal 80 N, dus 20 N."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 320,
+          "message": "Je moet de normaalkracht vermenigvuldigen met de coëfficiënt. Een kwart van 80 N is 20 N."
+        }
+      ]
+    },
+    {
+      "id": "04-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een blok van 8 kg schuift over een vlakke vloer. De kinetische wrijvingscoëfficiënt is 0,15 en g = 10 m/s². Geef de grootte van de glijwrijvingskracht in N.",
+      "answer": 12,
+      "solution": [
+        "De normaalkracht is 8 kg maal 10 m/s², dus 80 N. De glijwrijving is 0,15 maal 80 N = 12 N."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "Vermenigvuldig eerst de massa met g om de normaalkracht in N te vinden."
+        }
+      ]
+    },
+    {
+      "id": "04-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een transportband schuift naar rechts onder een pakket dat bijna stilstaat ten opzichte van de vloer. Welke richting heeft de glijwrijving van de band op het pakket?",
+      "answer": "Naar rechts, met de transportband mee.",
+      "solution": [
+        "Het pakket blijft eerst achter bij de band en ondervindt daardoor glijwrijving naar rechts."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "choices": [
+        "Naar rechts, met de transportband mee.",
+        "Naar links, tegen de beweging van de band in.",
+        "Geen richting zolang het pakket stilstaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Naar links, tegen de beweging van de band in.",
+          "message": "Het pakket schuift ten opzichte van het bandoppervlak naar links. De kracht op het pakket werkt daartegenin."
+        },
+        {
+          "answer": "Geen richting zolang het pakket stilstaat.",
+          "message": "De band en het pakket bewegen wel ten opzichte van elkaar. Daarom is er glijwrijving."
+        }
+      ]
+    },
+    {
+      "id": "04-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een blok van 5,0 kg ligt op een vaste helling van 60°. Er trekt geen kabel aan en g = 10 m/s². Geef de normaalkracht in N.",
+      "answer": 25,
+      "solution": [
+        "De component loodrecht op het vlak heeft grootte 50 N maal cosinus 60°, dus 25 N."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Het vlak helt. Alleen de component loodrecht op het vlak telt in de normaalbalans."
+        }
+      ]
+    },
+    {
+      "id": "04-024",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een blok glijdt omlaag langs een helling van 30,0°. De glijwrijvingscoëfficiënt is 0,20 en g = 9,81 m/s². Geef de versnelling langs het vlak omlaag in m/s², op twee decimalen.",
+      "answer": 3.21,
+      "solution": [
+        "Langs de helling geeft 9,81 m/s² maal (sinus 30° min 0,20 maal cosinus 30°) afgerond 3,21 m/s²."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 4.91,
+          "message": "Dat is ongeveer de versnelling zonder wrijving. Trek de wrijvingsbijdrage af."
+        }
+      ]
+    },
+    {
+      "id": "04-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een blok van 4,0 kg ligt op een helling van 30°. Neem g = 10 m/s². Een touw trekt met 8,0 N langs de helling omhoog. De statische wrijving houdt het blok stil. Geef de grootte van die wrijving in N.",
+      "answer": 12,
+      "solution": [
+        "De zwaartekrachtcomponent langs het vlak is 20 N omlaag. De touwkracht compenseert al 8 N, dus 12 N wrijving omhoog volstaat."
+      ],
+      "topics": [
+        "friction"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Dit is de zwaartekrachtcomponent. De touwkracht neemt een deel van de benodigde tegenkracht voor haar rekening."
+        }
+      ]
+    },
+    {
+      "id": "04-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat maakt Galilei's hellende goot bruikbaar voor onderzoek naar de versnelling van een rollende kogel?",
+      "answer": "De tragere beweging is beter te timen.",
+      "solution": [
+        "De goot vertraagt de beweging ten opzichte van vrije val en maakt tijdsverhoudingen beter meetbaar."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "choices": [
+        "De goot neemt de zwaartekracht weg.",
+        "De tragere beweging is beter te timen.",
+        "De goot geeft een bekende constante snelheid."
+      ],
+      "feedback": [
+        {
+          "answer": "De goot neemt de zwaartekracht weg.",
+          "message": "De zwaartekracht heeft nog steeds een component langs de helling."
+        },
+        {
+          "answer": "De goot geeft een bekende constante snelheid.",
+          "message": "De snelheid neemt toe langs de goot. De proef vergelijkt afstanden over verschillende tijden."
+        }
+      ]
+    },
+    {
+      "id": "04-027",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden deze gebeurtenissen rond de zeventiende-eeuwse mechanica, de oudste eerst.",
+      "answer": [
+        "Galilei publiceert zijn Discorsi.",
+        "Halley bezoekt Newton met een vraag over planeetbanen.",
+        "De eerste Principia verschijnt in Londen.",
+        "De eerste herziene Principia verschijnt."
+      ],
+      "solution": [
+        "De volgorde volgt uit de jaartallen 1638, 1684, 1687 en 1713."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Galilei publiceert zijn Discorsi.",
+            "De eerste Principia verschijnt in Londen.",
+            "Halley bezoekt Newton met een vraag over planeetbanen.",
+            "De eerste herziene Principia verschijnt."
+          ],
+          "message": "Het bezoek in 1684 ging aan de uitwerking tot de druk van 1687 vooraf."
+        }
+      ]
+    },
+    {
+      "id": "04-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een meetkar van 0,80 kg rijdt over een bijna horizontale baan met versnelling 0,50 m/s² in de rijrichting. Het trektouw levert horizontaal 0,55 N in de rijrichting. Schat de kracht die in totaal tegenwerkt in N.",
+      "answer": 0.15,
+      "solution": [
+        "De gemeten versnelling vraagt 0,40 N netto. De tegenkracht is het verschil tussen 0,55 N en 0,40 N, dus 0,15 N."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "N",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "0,40 N is de nettokracht. Trek die van de gemeten trekkracht af."
+        }
+      ]
+    },
+    {
+      "id": "04-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model voorspelt 0,60 N trekkracht. Een sensor meet 0,68 N met een opgegeven marge van 0,10 N. Welke vergelijking is gerechtvaardigd?",
+      "answer": "De voorspelling valt binnen de meetmarge.",
+      "solution": [
+        "Het meetinterval loopt van 0,58 N tot 0,78 N en omvat 0,60 N."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "choices": [
+        "Het verschil verwerpt het model.",
+        "De meting bewijst alle aannames in het model.",
+        "De voorspelling valt binnen de meetmarge."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verschil verwerpt het model.",
+          "message": "Het verschil 0,08 N is kleiner dan de opgegeven marge."
+        },
+        {
+          "answer": "De meting bewijst alle aannames in het model.",
+          "message": "Binnen één marge overeenkomen laat ook andere mogelijke modellen toe."
+        }
+      ]
+    },
+    {
+      "id": "04-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een uitrolproef voorspelt een model 0,24 m/s² vertraging. De gemeten grootte is 0,19 m/s² met marge 0,06 m/s². Geef de bovenkant van het meetinterval in m/s².",
+      "answer": 0.25,
+      "solution": [
+        "Tel 0,06 m/s² bij 0,19 m/s² op. De bovenkant is 0,25 m/s². De voorspelde waarde van 0,24 m/s² valt dus binnen het interval van 0,13 tot 0,25 m/s²."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.13,
+          "message": "Dat is de onderkant. Voor de bovenkant tel je de marge bij de meting op."
+        }
+      ]
+    },
+    {
+      "id": "04-031",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kar trekt met constante trekkracht op een vrijwel horizontale baan. In de snelheidsregistratie neemt de helling merkbaar af bij hogere snelheid. Welke aanname over de tegenkracht zou je opnieuw onderzoeken en welke vervolgmeting helpt daarbij?",
+      "answer": "Bij constante massa en trekkracht wijst de afnemende versnelling op een veranderende totale tegenkracht. Laat de kar in dezelfde richting met verschillende beginsnelheden uitrollen. Vergelijk bij gelijke baaninstelling de vertragingen in afzonderlijke snelheidsintervallen en besteed aandacht aan het meetvenster en de resolutie.",
+      "solution": [
+        "Bij constante massa en trekkracht wijst de afnemende versnelling op een veranderende totale tegenkracht. Laat de kar in dezelfde richting met verschillende beginsnelheden uitrollen. Vergelijk bij gelijke baaninstelling de vertragingen in afzonderlijke snelheidsintervallen en besteed aandacht aan het meetvenster en de resolutie."
+      ],
+      "topics": [
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "04-032",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Op dezelfde baan is rechts positief. Bij gelijke snelheidsgrootte meet je bij uitrollen naar rechts −0,30 m/s² en bij uitrollen naar links +0,10 m/s². Veronderstel dat de rembijdrage alleen van teken wisselt, terwijl de baanhelling een vaste bijdrage geeft. Geef de gesigneerde versnelling door de helling in m/s².",
+      "answer": -0.1,
+      "solution": [
+        "Neem het gemiddelde van beide versnellingen. De remtermen vallen weg en de vaste bijdrage is −0,10 m/s²."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": -0.2,
+          "message": "Dat is de helft van het verschil en geeft de rembijdrage bij beweging naar rechts. Neem voor de vaste bijdrage het gemiddelde."
+        }
+      ]
+    },
+    {
+      "id": "04-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een proef om te beoordelen of het droge-wrijvingsmodel voor een schuivend blok over een plaat bij twee verschillende lasten bruikbaar blijft. Benoem wat je meet en wanneer de uitkomsten met hetzelfde model verenigbaar zijn.",
+      "answer": "Trek hetzelfde blok met ongeveer constante snelheid over dezelfde plaat en herhaal dit met een grotere bekende massa boven op het blok. Houd het touw horizontaal. Meet de gemiddelde trekkracht tijdens glijden. Bepaal de normaalkracht uit het totale gewicht. Bereken voor beide lasten de verhouding tussen trekkracht en normaalkracht, inclusief spreiding of meetmarge. Overlappende intervallen zijn verenigbaar met één glijcoëfficiënt voor deze lasten en snelheden.",
+      "solution": [
+        "Trek hetzelfde blok met ongeveer constante snelheid over dezelfde plaat en herhaal dit met een grotere bekende massa boven op het blok. Houd het touw horizontaal. Meet de gemiddelde trekkracht tijdens glijden. Bepaal de normaalkracht uit het totale gewicht. Bereken voor beide lasten de verhouding tussen trekkracht en normaalkracht, inclusief spreiding of meetmarge. Overlappende intervallen zijn verenigbaar met één glijcoëfficiënt voor deze lasten en snelheden."
+      ],
+      "topics": [
+        "friction"
+      ]
+    }
+  ]
+}

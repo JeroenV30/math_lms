@@ -3,8 +3,8 @@
   "slug": "beweging-beschrijven",
   "title": "Beweging beschrijven",
   "part": 2,
-  "status": "planned",
-  "historical_period": "Zeventiende eeuw",
+  "status": "available",
+  "historical_period": "Zeventiende eeuw tot twintigste eeuw",
   "estimated_difficulty": 2,
   "estimated_minutes": 180,
   "prerequisites": [
@@ -17,6 +17,144 @@
     "vectors"
   ],
   "core_question": "Hoe beschrijf je beweging precies, nog voordat je weet waarom iets beweegt?",
-  "summary": "Plaats, snelheid en versnelling, de valproeven van Galilei en het rekenen met vectoren, met x,t- en v,t-diagrammen als hulpmiddel.",
-  "lessons": []
+  "summary": "Je meet plaats, snelheid en versnelling met grafieken en vectoren. Aan de hand van foto's, vrije val en een videoproef onderzoek je wanneer een bewegingsmodel bij de metingen past.",
+  "learning_goals": [
+    "Je kiest een referentiestelsel en onderscheidt plaats, verplaatsing, afgelegde weg en tempo.",
+    "Je leidt snelheid en versnelling met teken af uit tabellen en grafieken en verklaart wanneer het tempo groeit of daalt.",
+    "Je berekent snelheid, verplaatsing en keerpunten bij constante versnelling en past het model met passende beginvoorwaarden toe op vrije val.",
+    "Je ontbindt verplaatsing, snelheid en versnelling in loodrechte componenten en combineert de uitkomsten op dezelfde tijdschaal.",
+    "Je vergelijkt voorspellingen met meetwaarden binnen hun onzekerheid en legt de mogelijkheden en grenzen van historische bewegingsmetingen uit."
+  ],
+  "glossary": [
+    {
+      "term": "Kinematica",
+      "definition": "Beschrijving van beweging aan de hand van plaats, snelheid en versnelling."
+    },
+    {
+      "term": "Referentiestelsel",
+      "definition": "Vastlegging van de oorsprong, positieve asrichtingen en tijdsreferentie waarop de bewegingsgegevens betrekking hebben."
+    },
+    {
+      "term": "Verplaatsing",
+      "definition": "Verschil van eindplaats en beginplaats, als getekende grootheid op een as of als vector."
+    },
+    {
+      "term": "Afgelegde weg",
+      "definition": "Totale lengte van de gevolgde baan over een interval."
+    },
+    {
+      "term": "Gemiddelde snelheid",
+      "definition": "Verplaatsing gedeeld door de bijbehorende verstreken tijd."
+    },
+    {
+      "term": "Tempo",
+      "definition": "Grootte van de momentane snelheid. Het gemiddelde tempo is de afgelegde weg gedeeld door de verstreken tijd."
+    },
+    {
+      "term": "Momentane snelheid",
+      "definition": "Verandering van de plaats per tijdseenheid op een tijdstip, afgelezen als raaklijnhelling van een glad plaatsmodel."
+    },
+    {
+      "term": "Versnelling",
+      "definition": "Verandering van de snelheidsvector per tijdseenheid. Op een as is het teken gekoppeld aan de positieve richting."
+    },
+    {
+      "term": "Vrije val",
+      "definition": "Beweging onder invloed van alleen zwaartekracht, binnen de nauwkeurigheid van het model."
+    },
+    {
+      "term": "Component",
+      "definition": "Getekende bijdrage van een vector aan één van de gekozen assen."
+    },
+    {
+      "term": "Residu",
+      "definition": "Gemeten waarde min de waarde die het model op dat punt voorspelt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gemiddelde snelheid",
+      "latex": "\\bar v=\\frac{\\Delta x}{\\Delta t}",
+      "usage": "Bepaal eerst de verplaatsing met het teken volgens de gekozen as."
+    },
+    {
+      "name": "Gemiddelde versnelling",
+      "latex": "\\bar a=\\frac{\\Delta v}{\\Delta t}",
+      "usage": "Gebruik de verandering van de snelheid met teken per tijdseenheid."
+    },
+    {
+      "name": "Snelheid bij constante versnelling",
+      "latex": "v=v_0+at",
+      "usage": "Gebruik de verstreken tijd sinds het vastleggen van de beginsnelheid."
+    },
+    {
+      "name": "Plaats bij constante versnelling",
+      "latex": "x=x_0+v_0t+\\tfrac12 at^2",
+      "usage": "Gebruik dezelfde tijdsreferentie voor de beginplaats en beginsnelheid."
+    },
+    {
+      "name": "Grootte van een verplaatsingsvector",
+      "latex": "|\\Delta\\vec r|=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}",
+      "usage": "Zet componenten op loodrechte assen in dezelfde lengte-eenheid."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "het-paard-in-beeld",
+      "title": "Het paard in beeld",
+      "file": "01-het-paard-in-beeld.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "plaats-en-snelheid",
+      "title": "Plaats en snelheid",
+      "file": "02-plaats-en-snelheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "versnelling-en-grafieken",
+      "title": "Versnelling en grafieken",
+      "file": "03-versnelling-en-grafieken.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "constante-versnelling-en-vrije-val",
+      "title": "Constante versnelling en vrije val",
+      "file": "04-constante-versnelling-en-vrije-val.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "beweging-in-het-vlak",
+      "title": "Beweging in het vlak",
+      "file": "05-beweging-in-het-vlak.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-valwet-tot-beeldenreeks",
+      "title": "Van valwet tot beeldenreeks",
+      "file": "06-van-valwet-tot-beeldenreeks.md",
+      "kind": "history"
+    },
+    {
+      "slug": "een-kar-op-video",
+      "title": "Een kar op video",
+      "file": "07-een-kar-op-video.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "discorsi-1638",
+    "muybridge-paard-in-beweging-1878",
+    "apollo-15-hamer-en-veer-1971"
+  ],
+  "people": [
+    "galilei",
+    "eadweard-muybridge"
+  ]
 }

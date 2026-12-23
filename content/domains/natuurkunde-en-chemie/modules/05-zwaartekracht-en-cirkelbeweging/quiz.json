@@ -1,0 +1,410 @@
+{
+  "title": "Hoofdstuktoets – Zwaartekracht en cirkelbeweging",
+  "intro": "15 vragen over zwaartekracht, cirkelbeweging en het beoordelen van metingen.",
+  "questions": [
+    {
+      "id": "05-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een voorwerp beweegt op een cirkel met constante snelheidsgrootte. Wat verandert in een heel klein tijdsinterval?",
+      "answer": "De richting van de snelheidsvector verandert.",
+      "solution": [
+        "De snelheid wijst steeds langs de raaklijn. Terwijl het voorwerp van plaats verandert, draait die richting mee."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "choices": [
+        "Alleen de grootte van de versnelling.",
+        "De lengte van de snelheidspijl maar niet zijn richting.",
+        "De richting van de snelheidsvector verandert.",
+        "Alleen de plaats, omdat de snelheid constant is."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen de grootte van de versnelling.",
+          "message": "Op een vaste cirkel met constante snelheidsgrootte blijft de versnellingsgrootte gelijk."
+        },
+        {
+          "answer": "De lengte van de snelheidspijl maar niet zijn richting.",
+          "message": "De lengte staat voor de constante snelheidsgrootte. De richting volgt de draaiende raaklijn."
+        },
+        {
+          "answer": "Alleen de plaats, omdat de snelheid constant is.",
+          "message": "Alleen de snelheidsgrootte blijft constant. De vector verandert wel."
+        }
+      ]
+    },
+    {
+      "id": "05-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een planeet trekt een andere massa op een vaste afstand aan met $900\\ \\mathrm{N}$. Wat wordt de kracht in N wanneer je uitsluitend de afstand tussen hun middelpunten verdrievoudigt?",
+      "answer": 100,
+      "solution": [
+        "$900\\ \\mathrm{N}/3^2=100\\ \\mathrm{N}$. De twee massa's blijven gelijk."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "De noemer van de gravitatiewet is het kwadraat van de afstand."
+        }
+      ]
+    },
+    {
+      "id": "05-T03",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een marker loopt op een cirkel van straal $0{,}600\\ \\mathrm{m}$ waarvan hij elke $2{,}40\\ \\mathrm{s}$ één ronde voltooit. Bereken in m/s zijn constante baansnelheid op twee decimalen.",
+      "answer": 1.57,
+      "solution": [
+        "$v=2\\pi(0{,}600\\ \\mathrm{m})/(2{,}40\\ \\mathrm{s})=1{,}5708\\ldots\\ \\mathrm{m/s}$, dus $1{,}57\\ \\mathrm{m/s}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "m/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.79,
+          "message": "Dat volgt uit pi maal de straal. Gebruik pi maal de diameter voor de omtrek."
+        }
+      ]
+    },
+    {
+      "id": "05-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Bij een kleine satelliet op een ideale cirkelbaan werkt uitsluitend de aantrekking van de veel zwaardere planeet. Wat teken je in het satellietdiagram als radiale kracht?",
+      "answer": "Alleen een zwaartekrachtpijl gericht naar het planeetcentrum.",
+      "solution": [
+        "De zwaartekracht is hier de hele radiale resultante. Zij zorgt voor de middelpuntzoekende versnelling."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "choices": [
+        "Alleen een zwaartekrachtpijl gericht naar het planeetcentrum.",
+        "Een zwaartekrachtpijl en een tweede pijl naar het middelpunt.",
+        "Een zwaartekrachtpijl die een centrifugale kracht compenseert.",
+        "Een raaklijnige krachtpijl in de richting van de snelheid."
+      ],
+      "feedback": [
+        {
+          "answer": "Een zwaartekrachtpijl en een tweede pijl naar het middelpunt.",
+          "message": "Een tweede pijl zou dezelfde radiale resultante dubbel tellen."
+        },
+        {
+          "answer": "Een zwaartekrachtpijl die een centrifugale kracht compenseert.",
+          "message": "In het gebruikte ongeveer stilstaande stelsel moet er een netto kracht naar binnen overblijven om een cirkel te volgen."
+        },
+        {
+          "answer": "Een raaklijnige krachtpijl in de richting van de snelheid.",
+          "message": "De kracht volgt de lijn tussen de satelliet en het planeetcentrum."
+        }
+      ]
+    },
+    {
+      "id": "05-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de publicaties over beweging en zwaartekracht met de vroegste eerst.",
+      "answer": [
+        "Kepler publiceert de eerste twee baanwetten.",
+        "Kepler publiceert zijn wet voor omlooptijd en baanmaat.",
+        "Newtons Principia verschijnt.",
+        "Cavendish publiceert zijn bepaling van de aarddichtheid."
+      ],
+      "solution": [
+        "De eerste twee baanwetten verschenen in 1609, de derde in 1619. De Principia volgde in 1687 en Cavendish' bepaling in 1798."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kepler publiceert zijn wet voor omlooptijd en baanmaat.",
+            "Kepler publiceert de eerste twee baanwetten.",
+            "Newtons Principia verschijnt.",
+            "Cavendish publiceert zijn bepaling van de aarddichtheid."
+          ],
+          "message": "Kepler publiceerde zijn ellips- en perkenwet in 1609 en zijn verband tussen meerdere banen in 1619."
+        }
+      ]
+    },
+    {
+      "id": "05-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bolvormige planeet heeft een straal van $4\\,000\\ \\mathrm{km}$ en een vrije valversnelling van $8{,}0\\ \\mathrm{m/s^2}$ aan haar oppervlak. Geef de modelwaarde van $g$ in m/s² op $4\\,000\\ \\mathrm{km}$ hoogte, op één decimaal.",
+      "answer": 2,
+      "solution": [
+        "De afstand tot het centrum is $8\\,000\\ \\mathrm{km}$, tweemaal de straal. Dan is $g=8{,}0\\ \\mathrm{m/s^2}/2^2=2{,}0\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Op deze hoogte is de afstand vanaf het centrum tweemaal de planeetstraal."
+        }
+      ]
+    },
+    {
+      "id": "05-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een cirkelbaan heeft straal $5{,}0\\ \\mathrm{m}$. Een kar van $4{,}0\\ \\mathrm{kg}$ rijdt er met $10{,}0\\ \\mathrm{m/s}$ over. Wat is de grootte van de radiale resultante in N?",
+      "answer": 80,
+      "solution": [
+        "$F=(4{,}0\\ \\mathrm{kg})(10{,}0\\ \\mathrm{m/s})^2/(5{,}0\\ \\mathrm{m})=80\\ \\mathrm{N}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Dat betreft de versnelling in m/s². Voor de kracht moet de massa nog worden meegeteld."
+        }
+      ]
+    },
+    {
+      "id": "05-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een torsiebalans registreer je een kleine constante nulafwijking. De aantrekkende bollen kunnen zo worden omgewisseld dat hun bijdrage aan de draaihoek even groot blijft en omkeert. Hoe vind je de grootte van die bijdrage uit de twee evenwichtshoeken?",
+      "answer": "Neem de helft van het absolute verschil tussen de hoeken.",
+      "solution": [
+        "De constante nulafwijking valt weg in het verschil. De gezochte hoek levert tweemaal zijn grootte aan het verschil."
+      ],
+      "topics": [
+        "mechanics-history"
+      ],
+      "choices": [
+        "Neem het gemiddelde van de twee hoeken met teken.",
+        "Neem het absolute verschil zonder verdere omzetting.",
+        "Neem de helft van het absolute verschil tussen de hoeken.",
+        "Kies de grootste hoek gemeten vanaf nul als de volledige bijdrage."
+      ],
+      "feedback": [
+        {
+          "answer": "Neem het gemiddelde van de twee hoeken met teken.",
+          "message": "Dat schat de constante nulstand, doordat de twee zwaartekrachtbijdragen elkaar opheffen."
+        },
+        {
+          "answer": "Neem het absolute verschil zonder verdere omzetting.",
+          "message": "Het verschil omvat de bijdrage in beide richtingen en is daardoor tweemaal de gezochte grootte."
+        },
+        {
+          "answer": "Kies de grootste hoek gemeten vanaf nul als de volledige bijdrage.",
+          "message": "Een losse aflezing bevat ook de constante nulafwijking."
+        }
+      ]
+    },
+    {
+      "id": "05-T09",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee niet-overlappende bolsymmetrische massa's van $10{,}0\\ \\mathrm{kg}$ en $40{,}0\\ \\mathrm{kg}$ hebben middelpunten op $25{,}0\\ \\mathrm{cm}$ van elkaar. Bepaal de aantrekking in µN, op twee decimalen. Neem $G=6{,}67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2}$.",
+      "answer": 0.43,
+      "solution": [
+        "$F=(6{,}67\\times10^{-11}\\ \\mathrm{N\\,m^2/kg^2})(10{,}0\\ \\mathrm{kg})(40{,}0\\ \\mathrm{kg})/(0{,}250\\ \\mathrm{m})^2=0{,}42688\\ \\mathrm{\\mu N}$, dus $0{,}43\\ \\mathrm{\\mu N}$."
+      ],
+      "topics": [
+        "gravitation"
+      ],
+      "unit": "µN",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 426.88,
+          "message": "Dat is de waarde in nN. Eén µN komt overeen met duizend nN."
+        }
+      ]
+    },
+    {
+      "id": "05-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Vier markers hebben dezelfde baanstraal. Iedere marker maakt één ronde in de vermelde tijd. Orden hun rondetijden naar de baansnelheid die erbij hoort, van grootste naar kleinste baansnelheid.",
+      "answer": [
+        "$0{,}7\\ \\mathrm{s}$",
+        "$900\\ \\mathrm{ms}$",
+        "$0{,}025\\ \\mathrm{min}$",
+        "$2{,}0\\ \\mathrm{s}$"
+      ],
+      "solution": [
+        "Dezelfde omtrek gedeeld door een kortere tijd geeft een hogere baansnelheid. De tijden bedragen omgerekend $0{,}7$, $0{,}9$, $1{,}5$ en $2{,}0\\ \\mathrm{s}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "$0{,}7\\ \\mathrm{s}$",
+            "$0{,}025\\ \\mathrm{min}$",
+            "$900\\ \\mathrm{ms}$",
+            "$2{,}0\\ \\mathrm{s}$"
+          ],
+          "message": "$0{,}025\\ \\mathrm{min}$ komt overeen met $1{,}5\\ \\mathrm{s}$ en is langer dan $900\\ \\mathrm{ms}$."
+        }
+      ]
+    },
+    {
+      "id": "05-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee kleine ideale satellieten draaien rond dezelfde planeet. B heeft een grotere cirkelbaan dan A. Welke vergelijking is juist?",
+      "answer": "B heeft een kleinere baansnelheid en een langere omlooptijd.",
+      "solution": [
+        "Bij grotere $r$ daalt $v=\\sqrt{GM/r}$ en groeit de omtrek $2\\pi r$. Beide effecten maken $T$ groter."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "choices": [
+        "B is sneller door zijn langere cirkel en doet langer over een ronde.",
+        "B heeft een kleinere baansnelheid en een langere omlooptijd.",
+        "B is langzamer en voltooit de grotere ronde in kortere tijd.",
+        "B heeft dezelfde baansnelheid maar een langere omlooptijd."
+      ],
+      "feedback": [
+        {
+          "answer": "B is sneller door zijn langere cirkel en doet langer over een ronde.",
+          "message": "Bij vrije cirkelbanen schrijft de zwaartekracht een kleinere baansnelheid voor op grotere afstand."
+        },
+        {
+          "answer": "B is langzamer en voltooit de grotere ronde in kortere tijd.",
+          "message": "Meer afstand afleggen met een lagere snelheid verlengt de rondetijd."
+        },
+        {
+          "answer": "B heeft dezelfde baansnelheid maar een langere omlooptijd.",
+          "message": "Bij dezelfde bron hangt ook de baansnelheid af van de baanstraal."
+        }
+      ]
+    },
+    {
+      "id": "05-T12",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een planeet heeft $GM=3{,}60\\times10^{14}\\ \\mathrm{m^3/s^2}$ en straal $5\\,000\\ \\mathrm{km}$. Een satelliet beschrijft een cirkel op $1\\,000\\ \\mathrm{km}$ hoogte. Bereken zijn omlooptijd in minuten, op één decimaal.",
+      "answer": 81.1,
+      "solution": [
+        "$r=(5\\,000+1\\,000)\\ \\mathrm{km}=6{,}00\\times10^6\\ \\mathrm{m}$. Met $T=2\\pi\\sqrt{r^3/(GM)}$ volgt $4\\,867\\ \\mathrm{s}$, ongeveer $81{,}1\\ \\mathrm{min}$."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "unit": "min",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 5.5,
+          "message": "Dit volgt ongeveer als je de hoogte als straal gebruikt. Meet de baanstraal vanaf het centrum."
+        }
+      ]
+    },
+    {
+      "id": "05-T13",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een wiel draait met constante hoeksnelheid. Twee markers hebben stralen $0{,}150\\ \\mathrm{m}$ en $0{,}240\\ \\mathrm{m}$. De binnenste heeft radiale versnelling $0{,}75\\ \\mathrm{m/s^2}$. Welke radiale versnelling in m/s² heeft de buitenste marker? Rond af op twee decimalen.",
+      "answer": 1.2,
+      "solution": [
+        "Omdat $\\omega$ voor beide punten gelijk is, is $a_\\mathrm{c}=\\omega^2r$ recht evenredig met $r$. Dat geeft $(0{,}75\\ \\mathrm{m/s^2})(0{,}240\\ \\mathrm{m})/(0{,}150\\ \\mathrm{m})=1{,}20\\ \\mathrm{m/s^2}$."
+      ],
+      "topics": [
+        "circular-motion"
+      ],
+      "unit": "m/s²",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.47,
+          "message": "Dit volgt uit een vergelijking bij gelijke baansnelheid. Een stijve schijf geeft beide punten dezelfde hoeksnelheid."
+        }
+      ]
+    },
+    {
+      "id": "05-T14",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een kleine satelliet in een ideale cirkelbaan heeft omlooptijd $6\\,000\\ \\mathrm{s}$ en baanstraal $7{,}00\\ \\mathrm{Mm}$. Bepaal $GM$ van de bron in Mm³/s² op vijf decimalen.",
+      "answer": 0.00038,
+      "solution": [
+        "Met $T^2=4\\pi^2r^3/(GM)$ volgt $GM=4\\pi^2(7{,}00\\ \\mathrm{Mm})^3/(6\\,000\\ \\mathrm{s})^2=0{,}000376\\ldots\\ \\mathrm{Mm^3/s^2}$, dus $0{,}00038\\ \\mathrm{Mm^3/s^2}$."
+      ],
+      "topics": [
+        "satellite-orbits"
+      ],
+      "unit": "Mm³/s²",
+      "tolerance": 5e-06,
+      "feedback": [
+        {
+          "answer": 5.4e-05,
+          "message": "De derde macht van de afstand volgt uit de tijdwet. Met een tweede macht kloppen de lengtedimensies ook niet."
+        }
+      ]
+    },
+    {
+      "id": "05-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij vier rotaties klopt een berekende trekkracht binnen de meetgrenzen. Bij de snelste stand is de voorspelling $4{,}85$ tot $5{,}05\\ \\mathrm{N}$, terwijl de meting $4{,}60$ tot $4{,}70\\ \\mathrm{N}$ oplevert. Wat volgt uit deze gegevens?",
+      "answer": "De hoogste stand vraagt om controle van model en opstelling.",
+      "solution": [
+        "De intervallen zijn daar gescheiden. Daarmee is één combinatie van gegevens, meetgrenzen en model niet consistent. Het verloop kan helpen kiezen welke meting of modelaanname je als eerste controleert."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "choices": [
+        "De krachtopnemer heeft aantoonbaar een constante nulafwijking.",
+        "De gravitatiewet is door deze rotatieproef weerlegd.",
+        "De afwijking mag wegvallen doordat vier standen wel passen.",
+        "De hoogste stand vraagt om controle van model en opstelling."
+      ],
+      "feedback": [
+        {
+          "answer": "De krachtopnemer heeft aantoonbaar een constante nulafwijking.",
+          "message": "Een afzonderlijke afwijking bij hoge belasting bewijst geen constante nulafwijking."
+        },
+        {
+          "answer": "De gravitatiewet is door deze rotatieproef weerlegd.",
+          "message": "Dit experiment vergelijkt gemeten trekspanning met de berekende radiale kracht. Het meet geen onderlinge gravitatiekracht."
+        },
+        {
+          "answer": "De afwijking mag wegvallen doordat vier standen wel passen.",
+          "message": "De vijfde stand stelt een afzonderlijke voorspelling op de proef."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="titel">
+  <title id="titel">Snelheid langs de raaklijn en versnelling naar het centrum</title>
+  <rect x="1" y="1" width="638" height="298" rx="14" fill="#ffffff" stroke="#dbe4ee"/>
+  <defs>
+    <marker id="pijl" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="pijl-donker" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#1f2933">
+
+    <circle cx="229" cy="160" r="96" fill="#f4f7ff" stroke="#3b5bdb" stroke-width="2.5"/>
+    <circle cx="229" cy="160" r="4" fill="#1f2933"/>
+    <path d="M325 47V253" stroke="#1f2933" stroke-width="1.3" stroke-dasharray="6 6"/>
+    <path d="M325 160V80" stroke="#1f2933" stroke-width="3" marker-end="url(#pijl-donker)"/>
+    <path d="M325 160H244" stroke="#3b5bdb" stroke-width="3" marker-end="url(#pijl)"/>
+    <circle cx="325" cy="160" r="6" fill="#1f2933"/>
+    <text x="350" y="88">Snelheid</text>
+    <text x="350" y="111">langs de raaklijn</text>
+    <text x="266" y="143" text-anchor="middle" fill="#3b5bdb">Versnelling</text>
+    <text x="229" y="188" text-anchor="end">Middelpunt</text>
+    <text x="79" y="264" fill="#3b5bdb">Cirkelbaan</text>
+    <text x="350" y="240">Raaklijn</text>
+  </g>
+</svg>

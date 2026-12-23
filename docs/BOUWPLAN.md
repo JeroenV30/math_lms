@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 134 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 131 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 56 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 53 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **134** |
+| | **Totaal** | **131** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 03–05, *Beweging en krachten*.
+De volgende batch is Natuurkunde & chemie 06–08, *Energie en warmte*.
+
+## Afgerond · Beweging en krachten
+
+Natuurkunde & chemie 03–05 tellen samen 24 lessen, 97 oefeningen, 45 toetsvragen en negen diagrammen.
+
+- 03 · [Beweging beschrijven](../content/domains/natuurkunde-en-chemie/modules/03-beweging-beschrijven/module.json). Je volgt een galopperend paard op de foto’s van Muybridge en bepaalt uit videometingen hoe de snelheid van een kar verandert.
+- 04 · [Krachten en de wetten van Newton](../content/domains/natuurkunde-en-chemie/modules/04-krachten-en-de-wetten-van-newton/module.json). Je tekent de krachten op een voorwerp, onderzoekt wrijving op een helling en toetst de tweede wet van Newton met een kar op een baan.
+- 05 · [Zwaartekracht en cirkelbeweging](../content/domains/natuurkunde-en-chemie/modules/05-zwaartekracht-en-cirkelbeweging/module.json). Van de torsiebalans van Cavendish ga je naar een satelliet in vrije val. Met meetgegevens van een draaischijf toets je de voorspelde middelpuntzoekende kracht.
 
 ## Afgerond · Kijken naar kunst
 

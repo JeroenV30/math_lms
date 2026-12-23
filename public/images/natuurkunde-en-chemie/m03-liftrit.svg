@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Snelheid van een lift gedurende zeven seconden</title>
+  <desc id="uitleg">De snelheid loopt van nul naar min twee meter per seconde, blijft drie seconden constant en loopt daarna weer op tot nul.</desc>
+  <rect x="1" y="1" width="638" height="328" rx="14" fill="#fff" stroke="#dbe4ec"/>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2933"/></marker>
+    <marker id="blauwe-pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#3b5bdb"/></marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#1f2933">
+    <text x="28" y="34" font-size="20" font-weight="650">Snelheid v (m/s)</text>
+    <path d="M 92 88 H 526 L 402 230 H 216 Z" fill="#e9efff"/>
+    <path d="M 92 260 V 56" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#pijl)"/>
+    <path d="M 92 88 H 583" fill="none" stroke="#1f2933" stroke-width="2" marker-end="url(#pijl)"/>
+    <path d="M 92 159 H 526 M 92 230 H 526 M 216 88 V 230 M 402 88 V 230" fill="none" stroke="#a9b5c3" stroke-dasharray="4 5"/>
+    <path d="M 92 88 L 216 230 H 402 L 526 88" fill="none" stroke="#3b5bdb" stroke-width="4"/>
+    <g text-anchor="end"><text x="79" y="94">0</text><text x="79" y="165">−1</text><text x="79" y="236">−2</text></g>
+    <g text-anchor="middle"><text x="216" y="75">2</text><text x="402" y="75">5</text><text x="526" y="75">7</text></g>
+    <text x="540" y="121">Tijd t (s)</text>
+    <text x="161" y="273" text-anchor="middle">Vertrek</text>
+    <text x="308" y="273" text-anchor="middle">Vaste snelheid</text>
+    <text x="472" y="273" text-anchor="middle">Afremmen</text>
+  </g>
+</svg>

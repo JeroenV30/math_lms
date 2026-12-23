@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-labelledby="titel">
+  <title id="titel">Torsiebalans van bovenaf</title>
+  <rect x="1" y="1" width="638" height="298" rx="14" fill="#ffffff" stroke="#dbe4ee"/>
+  <defs>
+    <marker id="pijl" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="pijl-donker" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#1f2933">
+
+    <path d="M165 150H475" stroke="#1f2933" stroke-width="8" stroke-linecap="round"/>
+    <path d="M290 116A45 45 0 0 1 351 117" stroke="#3b5bdb" stroke-width="2.5" fill="none" marker-end="url(#pijl)"/>
+    <circle cx="165" cy="150" r="13" fill="#e1e9fa" stroke="#1f2933" stroke-width="2"/>
+    <circle cx="475" cy="150" r="13" fill="#e1e9fa" stroke="#1f2933" stroke-width="2"/>
+    <circle cx="165" cy="65" r="31" fill="#f3e7d6" stroke="#9c6b30" stroke-width="2"/>
+    <circle cx="475" cy="235" r="31" fill="#f3e7d6" stroke="#9c6b30" stroke-width="2"/>
+    <circle cx="320" cy="150" r="5" fill="#1f2933"/>
+    <path d="M165 135V105M475 165V195" stroke="#3b5bdb" stroke-width="3" marker-end="url(#pijl)"/>
+    <path d="M320 180V157M232 183L182 157M103 68H132" stroke="#1f2933" stroke-width="1.5" fill="none"/>
+    <text x="26" y="61">Grote</text>
+    <text x="26" y="82">loden bol</text>
+    <text x="234" y="202" text-anchor="end">Kleine bol</text>
+    <text x="320" y="207" text-anchor="middle">Draad</text>
+    <text x="371" y="112" fill="#3b5bdb">Draairichting</text>
+    <text x="509" y="186" fill="#3b5bdb">Aantrekking</text>
+  </g>
+</svg>
