@@ -15,6 +15,7 @@ import { boxplot } from './visualisations/boxplot';
 import { unitCircle } from './visualisations/unit-circle';
 import { moonPhases } from './visualisations/moon-phases';
 import { rateComparison } from './visualisations/rate-comparison';
+import { positionControl } from './visualisations/position-control';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -50,6 +51,7 @@ Alpine.data('boxplot', boxplot);
 Alpine.data('unitCircle', unitCircle);
 Alpine.data('moonPhases', moonPhases);
 Alpine.data('rateComparison', rateComparison);
+Alpine.data('positionControl', positionControl);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

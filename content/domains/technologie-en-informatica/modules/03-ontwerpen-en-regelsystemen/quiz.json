@@ -1,0 +1,385 @@
+{
+  "title": "Hoofdstuktoets – Ontwerpen en regelen",
+  "intro": "Je krijgt 15 vragen over eisen, regelkringen, schakelen, stabiliteit en testen.",
+  "questions": [
+    {
+      "id": "03-T01",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 1,
+      "question": "Voor een openbaar informatiebord moet het opschrift leesbaar zijn. Welke formulering maakt hiervan een reproduceerbare prestatie-eis?",
+      "solution": [
+        "De meetopdracht, verlichting, afstand en acceptatiegrens zijn vastgelegd."
+      ],
+      "type": "choice",
+      "answer": "Bij de testverlichting van 200 lx leest minstens 9 op de 10 proeflezers de plaatsnaam correct op 4 m afstand.",
+      "choices": [
+        "Bij de testverlichting van 200 lx leest minstens 9 op de 10 proeflezers de plaatsnaam correct op 4 m afstand.",
+        "Het bord komt op de opvallendste plek te staan.",
+        "De ontwerper gebruikt grotere letters dan in de vorige uitvoering."
+      ],
+      "feedback": [
+        {
+          "answer": "Het bord komt op de opvallendste plek te staan.",
+          "message": "De plaatsing is een ontwerpkeuze. Je hebt een grens voor het gemeten resultaat en proefomstandigheden nodig."
+        }
+      ]
+    },
+    {
+      "id": "03-T02",
+      "mode": "independent",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Wat maakt een elektronische remregeling met een wielsensor tot een gesloten regeling van de wielsnelheid?",
+      "solution": [
+        "De uitgangsmeting beïnvloedt de opdracht aan de actuator."
+      ],
+      "type": "choice",
+      "answer": "De processor gebruikt de gemeten wielsnelheid bij de nieuwe remopdracht.",
+      "choices": [
+        "De sensor schrijft de wielsnelheid alleen in een archief.",
+        "De rembekrachtiging ontvangt energie uit een voeding.",
+        "De processor gebruikt de gemeten wielsnelheid bij de nieuwe remopdracht."
+      ],
+      "feedback": [
+        {
+          "answer": "De sensor schrijft de wielsnelheid alleen in een archief.",
+          "message": "Logging maakt een terugweg voor mensen mogelijk. De automatische regeling moet de meetwaarde zelf gebruiken."
+        }
+      ]
+    },
+    {
+      "id": "03-T03",
+      "mode": "independent",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Een rollenbaan moet bewegen met 0,85 m/s. De gemeten snelheid is 0,97 m/s. Bereken de regelfout als doel min meting.",
+      "solution": [
+        "0,85 m/s min 0,97 m/s is −0,12 m/s."
+      ],
+      "type": "decimal",
+      "answer": -0.12,
+      "unit": "m/s",
+      "hints": [
+        "Houd doel als eerste term."
+      ],
+      "feedback": [
+        {
+          "answer": 0.12,
+          "message": "De baan loopt te snel. Doel min meting is dan negatief."
+        }
+      ]
+    },
+    {
+      "id": "03-T04",
+      "mode": "independent",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 2,
+      "question": "Orden één reactie van een koelbox waarvan de lucht warmer wordt. Begin bij het meerijden van een warm voorwerp en eindig bij de reactie van de box.",
+      "solution": [
+        "Het voorwerp is een verstoring. De gemeten reactie daarop geeft de regelaar informatie voor de opdracht aan de koeler."
+      ],
+      "type": "order",
+      "answer": [
+        "Het warme voorwerp geeft warmte af aan de lucht",
+        "De sensor meet een hogere luchttemperatuur",
+        "De regelaar vraagt extra koelvermogen",
+        "De koeler onttrekt extra warmte"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De sensor meet een hogere luchttemperatuur",
+            "Het warme voorwerp geeft warmte af aan de lucht",
+            "De regelaar vraagt extra koelvermogen",
+            "De koeler onttrekt extra warmte"
+          ],
+          "message": "De eerste stap levert informatie die je in de tweede stap nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "03-T05",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Twee geschikte kasten worden gewaardeerd op energiegebruik en toegankelijke bediening met gewichten 4 en 3. Kast P krijgt scores 5 en 1 en kast Q scores 3 en 4. Hoeveel punten scoort Q meer dan P?",
+      "solution": [
+        "P scoort 4 × 5 + 3 × 1 = 23. Q scoort 4 × 3 + 3 × 4 = 24. Het verschil is 1 punt."
+      ],
+      "type": "numeric",
+      "answer": 1,
+      "unit": "punt",
+      "hints": [
+        "Bereken de gewogen score van iedere kast."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Vergelijk de twee gewogen sommen in plaats van alleen de scores voor energiegebruik."
+        }
+      ]
+    },
+    {
+      "id": "03-T06",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een afzuiger schakelt aan bij minstens 70% relatieve luchtvochtigheid en uit bij hoogstens 60%. Hij staat aan. De sensor toont daarna achtereenvolgens 64%, 60% en 66%. Welke stand krijgt hij aan het einde?",
+      "solution": [
+        "De drie standen achtereenvolgens zijn aan, uit en uit."
+      ],
+      "type": "choice",
+      "answer": "Uit, bij 60% bereikt hij de uit-grens en bij 66% behoudt hij zijn stand.",
+      "choices": [
+        "Aan, bij 64% ging hij al uit en bij 66% gaat hij weer aan.",
+        "Uit, bij 60% bereikt hij de uit-grens en bij 66% behoudt hij zijn stand.",
+        "Aan, bij 66% zit hij opnieuw boven de uit-grens."
+      ],
+      "feedback": [
+        {
+          "answer": "Aan, bij 66% zit hij opnieuw boven de uit-grens.",
+          "message": "Tussen beide grenzen blijft de stand behouden. Voor opnieuw inschakelen is minstens 70% nodig."
+        }
+      ]
+    },
+    {
+      "id": "03-T07",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een modelkraan staat op 28 cm en moet naar 20 cm. Hij voert een ideale verplaatsing uit gelijk aan 1,25 maal (doel min beginpositie). Waar eindigt deze stap?",
+      "solution": [
+        "De fout bedraagt −8 cm, de verplaatsing −10 cm en de eindpositie 18 cm."
+      ],
+      "type": "numeric",
+      "answer": 18,
+      "unit": "cm",
+      "hints": [
+        "Zoek eerst de verplaatsing met teken."
+      ],
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "De grootte van de verplaatsing is 10 cm. Tel de verplaatsing met teken op bij 28 cm."
+        }
+      ]
+    },
+    {
+      "id": "03-T08",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Een eerste prototype van een sorteertafel faalt. Orden één herontwerpcyclus van de evaluatie van die mislukte proef tot het besluit over de aanpassing.",
+      "solution": [
+        "Het meetverslag vertelt welke prestatie afwijkt. Een herhaalde proef onder vergelijkbare omstandigheden levert bewijs over de gekozen verandering."
+      ],
+      "type": "order",
+      "answer": [
+        "Vergelijk de geregistreerde waarden met de eis",
+        "Kies een aanpassing bij het vastgestelde probleem",
+        "Herhaal de proef met de aangepaste opstelling",
+        "Beoordeel of de aanpassing nu aan de eis voldoet"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies een aanpassing bij het vastgestelde probleem",
+            "Vergelijk de geregistreerde waarden met de eis",
+            "Herhaal de proef met de aangepaste opstelling",
+            "Beoordeel of de aanpassing nu aan de eis voldoet"
+          ],
+          "message": "De eerste stap levert informatie die je in de tweede stap nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "03-T09",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een regelkring beweegt een laboratoriumplatform volgens het ideale model. Verplaatsing per stap is 1,6 maal (doel min huidige positie). Het doel ligt bij een harde aanslag waar het platform vanuit lagere posities naartoe beweegt. Wat volgt uit het model?",
+      "solution": [
+        "De negatieve foutfactor keert het teken om in stap één. De latere afname van de fout zegt niets over het respecteren van de aanslag in die eerste stap."
+      ],
+      "type": "choice",
+      "answer": "De fout kan uitdoven terwijl het platform in de eerste stap de doelpositie al overschrijdt.",
+      "choices": [
+        "De regeling is groeiend instabiel omdat de versterking groter dan 1 is.",
+        "De fout kan uitdoven terwijl het platform in de eerste stap de doelpositie al overschrijdt.",
+        "Het platform blijft aan de veilige kant omdat het stabiele gedrag vertoont."
+      ],
+      "feedback": [
+        {
+          "answer": "Het platform blijft aan de veilige kant omdat het stabiele gedrag vertoont.",
+          "message": "De foutfactor is −0,6. Uitdoving en wisseling van kant kunnen samengaan."
+        }
+      ]
+    },
+    {
+      "id": "03-T10",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 3,
+      "question": "Een demonstratiebak heeft 0,3 L nodig per centimeter peilverandering. Er komt 2,1 L/min in en er gaat 1,2 L/min uit, beide constant. Het peil is bij aanvang 8 cm. Welk peil is er na 40 s?",
+      "solution": [
+        "In 40 s of 2/3 min komt netto 0,6 L bij. Dat is 2 cm stijging, dus een eindpeil van 10 cm."
+      ],
+      "type": "numeric",
+      "answer": 10,
+      "unit": "cm",
+      "hints": [
+        "Vermenigvuldig het nettodebiet met de tijd in minuten."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "2 cm is de peilstijging. Gevraagd is het eindpeil vanaf 8 cm."
+        }
+      ]
+    },
+    {
+      "id": "03-T11",
+      "mode": "independent",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 3,
+      "question": "Een kasregelaar gebruikt één temperatuursensor vlak naast het verwarmingselement. Hij ziet de ingestelde temperatuur maar de planten aan het andere eind blijven koud. Welke test maakt de oorzaak het best zichtbaar?",
+      "solution": [
+        "Twee gelijktijdige metingen tonen een mogelijk ruimtelijk verschil. De bruikbaarheid van de meetplaats kan dan worden beoordeeld."
+      ],
+      "type": "choice",
+      "answer": "Meet de temperatuur tegelijk bij de stuursensor en tussen de planten.",
+      "choices": [
+        "Verhoog de instelling totdat de stuursensor een hogere waarde toont.",
+        "Vervang de sensor door een met fijner afleesbare waarden op dezelfde plek.",
+        "Meet de temperatuur tegelijk bij de stuursensor en tussen de planten."
+      ],
+      "feedback": [
+        {
+          "answer": "Verhoog de instelling totdat de stuursensor een hogere waarde toont.",
+          "message": "Een hogere instelling levert nog geen meting van de temperatuurverdeling."
+        }
+      ]
+    },
+    {
+      "id": "03-T12",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "In een model met perfecte uitvoering staat een wagen 12 cm onder een vast doel. Elke verplaatsing is 1,5 maal de fout (doel min beginpositie). Hoe groot is de afstand tot het doel na vier stappen?",
+      "solution": [
+        "De foutfactor is −0,5. De afstand is 12 × 0,5^4 cm = 0,75 cm."
+      ],
+      "type": "decimal",
+      "answer": 0.75,
+      "unit": "cm",
+      "hints": [
+        "Gebruik de grootte van de foutfactor bij elke stap."
+      ],
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "1,5 cm is de afstand na drie stappen. Bereken nog één halvering."
+        }
+      ]
+    },
+    {
+      "id": "03-T13",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 4,
+      "question": "Een droogkast warmt aan met een constant tempo en koelt uit met een ander constant tempo. De uit-grens is 40 °C. Vlak na uitschakelen meet een onafhankelijke thermometer 41,2 °C terwijl ook de stuursensor hoger blijft aanwijzen. Welke aanname van een ideaal direct reagerend model klopt hier het duidelijkst onvoldoende?",
+      "solution": [
+        "De temperatuur stijgt nog na de uit-opdracht. Een directe omslag van het temperatuursverloop beschrijft dat niet."
+      ],
+      "type": "choice",
+      "answer": "Het teken van de temperatuurverandering slaat op het schakelmoment om.",
+      "choices": [
+        "Het teken van de temperatuurverandering slaat op het schakelmoment om.",
+        "De verwarming heeft twee bedieningsstanden.",
+        "De stuursensor meet een temperatuur die kan worden vergeleken met een grens."
+      ],
+      "feedback": [
+        {
+          "answer": "De verwarming heeft twee bedieningsstanden.",
+          "message": "De stijging na het uitschakelen kan juist plaatsvinden terwijl de bedieningsstand al veranderd is."
+        }
+      ]
+    },
+    {
+      "id": "03-T14",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 4,
+      "question": "Een ideale wagen staat op 2 cm bij een doel van 12 cm. Hij verplaatst 1,5 maal (doel min beginpositie), maar maximaal 6 cm per stap in beide richtingen. Welke positie bereikt hij na twee stappen?",
+      "solution": [
+        "De eerste gevraagde stap is 15 cm en wordt 6 cm, naar 8 cm. De volgende fout is 4 cm. De gevraagde 6 cm past binnen de begrenzing en brengt de wagen op 14 cm."
+      ],
+      "type": "numeric",
+      "answer": 14,
+      "unit": "cm",
+      "hints": [
+        "Herbereken de fout nadat je de begrensde eerste verplaatsing hebt uitgevoerd."
+      ],
+      "feedback": [
+        {
+          "answer": 9.5,
+          "message": "9,5 cm volgt als de gevraagde eerste verplaatsing volledig wordt uitgevoerd. Die verplaatsing is begrensd op 6 cm."
+        }
+      ]
+    },
+    {
+      "id": "03-T15",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 4,
+      "question": "Een automatisch raam voldoet bij een windstille test. Bij windstoten registreert één verouderde sensor onverwachte standen. Welke acceptatieproef onderscheidt een fysiek verplaatst raam het beste van een foute positiewaarde?",
+      "solution": [
+        "Met een onafhankelijke standmeting toets je of de mechanische positie daadwerkelijk verandert. De motorlog toont of een opdracht aan die verandering voorafging."
+      ],
+      "type": "choice",
+      "answer": "Vergelijk de sensor onder nagebootste windstoten met een onafhankelijke fysieke standmeting en log de motoropdrachten.",
+      "choices": [
+        "Vergelijk alleen de gemiddelde sensorwaarde van een windstille en winderige proef.",
+        "Vergelijk de sensor onder nagebootste windstoten met een onafhankelijke fysieke standmeting en log de motoropdrachten.",
+        "Herhaal alleen de test zonder wind tot de sensor de beste serie heeft geregistreerd."
+      ],
+      "feedback": [
+        {
+          "answer": "Herhaal alleen de test zonder wind tot de sensor de beste serie heeft geregistreerd.",
+          "message": "De windstoten horen bij de omstandigheden waarin het probleem optrad."
+        }
+      ]
+    }
+  ]
+}

@@ -3,10 +3,10 @@
   "slug": "materialen-en-constructies",
   "title": "Materialen en constructies",
   "part": 1,
-  "status": "planned",
-  "historical_period": "Oudheid – 19e eeuw",
+  "status": "available",
+  "historical_period": "Romeinse keizertijd – 20e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 230,
   "prerequisites": [
     1
   ],
@@ -16,6 +16,163 @@
     "structures"
   ],
   "core_question": "Waarom houdt een brug stand, en waarom bezwijkt hij soms toch?",
-  "summary": "Van Galileo's balkproef tot spanning, rek en stijfheid; druk, trek en buiging, veiligheidsmarges en bezwijkgevallen zoals de Tacoma Narrows Bridge.",
-  "lessons": []
+  "summary": "Van een stenen aquaduct tot een slanke hangbrug. Je onderzoekt trek, druk, buiging en stabiliteit, en vergelijkt ontwerpen in een proef met een brugmodel.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een brug uit de gieterij",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "krachten-en-spanning",
+      "title": "Van kracht naar spanning",
+      "file": "02-krachten-en-spanning.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "rek-en-materiaalgedrag",
+      "title": "Rek, stijfheid en breuk",
+      "file": "03-rek-en-materiaalgedrag.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "buiging-en-vorm",
+      "title": "Buiging en doorsnedevorm",
+      "file": "04-buiging-en-vorm.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "bezwijken-en-veiligheidsmarges",
+      "title": "Knik, vermoeiing en veiligheidsmarges",
+      "file": "05-bezwijken-en-veiligheidsmarges.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Techniek door de eeuwen",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerp een tafelbrug",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt een belastingpad beschrijven en steunreacties voor een eenvoudig opgelegde ligger berekenen.",
+    "Je kunt normaalspanning, rek, elasticiteitsmodulus en stijfheid gebruiken om vervorming te voorspellen.",
+    "Je kunt uitleggen hoe ondersteuning en doorsnedevorm de trekzijde en de buigstijfheid van een ligger bepalen.",
+    "Je kunt knik, vermoeiing en aero-elastische wisselwerking herkennen en uitleggen welke aanvullende controle daarbij nodig is.",
+    "Je kunt met afmetingen, doorbuiging en veiligheidsmarges toetsen of een ontwerp aan de gestelde eisen voldoet."
+  ],
+  "glossary": [
+    {
+      "term": "Belastingpad",
+      "definition": "De route waarlangs een constructie een belasting naar haar steunpunten en de bodem voert."
+    },
+    {
+      "term": "Oplegging",
+      "definition": "Aansluiting die een constructie steunt en bepaalde bewegingen toelaat."
+    },
+    {
+      "term": "Normaalspanning",
+      "definition": "Kracht per oppervlakte in de richting loodrecht op een beschouwde doorsnede."
+    },
+    {
+      "term": "Rek",
+      "definition": "De lengteverandering als fractie van de oorspronkelijke lengte."
+    },
+    {
+      "term": "Elasticiteitsmodulus",
+      "definition": "De verhouding van spanning tot rek in het lineaire elastische gebied."
+    },
+    {
+      "term": "Plastische vervorming",
+      "definition": "Vormverandering die achterblijft nadat de belasting is weggenomen."
+    },
+    {
+      "term": "Neutrale lijn",
+      "definition": "Lijn in een balkdoorsnede waar bij zuivere buiging geen lengterek optreedt."
+    },
+    {
+      "term": "Oppervlaktetraagheidsmoment",
+      "definition": "Grootheid voor de verdeling van doorsnedeoppervlak rond een as, gewogen met het kwadraat van de afstand."
+    },
+    {
+      "term": "Knik",
+      "definition": "Verlies van stabiliteit waarbij een op druk belaste staaf zijwaarts uitwijkt."
+    },
+    {
+      "term": "Vermoeiing",
+      "definition": "Materiaalschade onder herhaalde belasting, die kan leiden tot scheurgroei en breuk."
+    },
+    {
+      "term": "Veiligheidsfactor",
+      "definition": "In deze module de berekende of gemeten capaciteit gedeeld door de belasting in het onderzochte geval."
+    },
+    {
+      "term": "Torsieflutter",
+      "definition": "Groeiende draaiende trilling waarbij de wisselwerking tussen stroming en beweging netto energie aan de constructie toevoegt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Normaalspanning",
+      "latex": "\\sigma=F/A",
+      "usage": "Gemiddelde spanning in een dwarsdoorsnede bij centrale trek of druk."
+    },
+    {
+      "name": "Rek",
+      "latex": "\\varepsilon=\\Delta L/L_0",
+      "usage": "Relatieve lengteverandering."
+    },
+    {
+      "name": "Lineair elastisch verband",
+      "latex": "\\sigma=E\\varepsilon",
+      "usage": "Verband tussen spanning en rek bij kleine, lineair elastische vervorming."
+    },
+    {
+      "name": "Axiale stijfheid",
+      "latex": "k=EA/L_0",
+      "usage": "Kracht per lengteverandering bij een uniforme, axiaal belaste staaf."
+    },
+    {
+      "name": "Oppervlaktetraagheidsmoment van een rechthoek",
+      "latex": "I=bh^3/12",
+      "usage": "Voer de hoogte in loodrecht op de horizontale as door het midden."
+    },
+    {
+      "name": "Doorbuiging bij een middenlast",
+      "latex": "\\delta=FL^3/(48EI)",
+      "usage": "Eenvoudig opgelegde balk met kleine elastische vervorming en constante buigstijfheid."
+    },
+    {
+      "name": "Eulerlast",
+      "latex": "F_{\\mathrm{cr}}=\\pi^2EI/L^2",
+      "usage": "Ideale rechte, slanke staaf met scharnieren aan de uiteinden en een centrale druklast."
+    },
+    {
+      "name": "Eenvoudige veiligheidsfactor",
+      "latex": "n=R/S",
+      "usage": "Verhouding tussen capaciteit en belasting in het onderzochte geval."
+    }
+  ],
+  "timeline": [
+    "discorsi-1638",
+    "iron-bridge-coalbrookdale",
+    "eerste-tacoma-narrows-brug-bezwijkt"
+  ],
+  "people": [
+    "galilei",
+    "thomas-farnolls-pritchard"
+  ]
 }

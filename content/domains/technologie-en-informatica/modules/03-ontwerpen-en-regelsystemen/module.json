@@ -3,20 +3,53 @@
   "slug": "ontwerpen-en-regelsystemen",
   "title": "Ontwerpen en regelen: systemen met terugkoppeling",
   "part": 1,
-  "status": "planned",
+  "status": "available",
   "historical_period": "18e – 20e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
-  "prerequisites": [
-    1,
-    2
-  ],
-  "topics": [
-    "control",
-    "feedback-systems",
-    "design-process"
-  ],
+  "estimated_minutes": 215,
+  "prerequisites": [1, 2],
+  "topics": ["control", "feedback-systems", "design-process"],
   "core_question": "Hoe zorg je dat een systeem zichzelf bijstuurt zonder dat iemand ingrijpt?",
-  "summary": "Wattregelaar en thermostaat als voorbeeld; sensor, regelaar en actuator, stabiliteit en oscillatie, en de ontwerpcyclus van eis tot test.",
-  "lessons": []
+  "summary": "Van de centrifugaalregelaar van Watt tot de thermostaat en positieregelaar. Je stelt eisen op, ontleedt terugkoppeling en beoordeelt het gedrag van een ontwerp met meetbare proeven.",
+  "learning_goals": [
+    "Je kunt een gebruiksvraag vertalen naar meetbare eisen en wensen, en varianten vergelijken.",
+    "Je kunt een regelkring ontleden en open sturing, terugkoppeling, verstoring en meetfout onderscheiden.",
+    "Je kunt de schakelstanden en cyclustijd van een eenvoudige thermostaat met hysterese bepalen.",
+    "Je kunt verplaatsingen met teken uitrekenen en uitleggen wanneer een ideale positieregeling naar het doel terugkeert.",
+    "Je kunt met een rekenmodel en een acceptatieproef beoordelen of een ontwerp de afgesproken grenzen haalt."
+  ],
+  "glossary": [
+    {"term": "Functie-eis", "definition": "Een toetsbare voorwaarde waaraan de werking van een ontwerp moet voldoen."},
+    {"term": "Wens", "definition": "Een voorkeur die meeweegt bij het vergelijken van varianten."},
+    {"term": "Open sturing", "definition": "Sturing waarvan de opdracht geen gebruikmaakt van de werkelijk bereikte waarde van de relevante uitgang."},
+    {"term": "Gesloten regelkring", "definition": "Regelsysteem waarin de gemeten uitgang terugkomt bij de beslissing over de volgende opdracht."},
+    {"term": "Referentie", "definition": "De gewenste waarde van de te regelen grootheid."},
+    {"term": "Regelfout", "definition": "De gewenste waarde min de gemeten waarde. Het teken geeft aan welke kant de meting afwijkt."},
+    {"term": "Sensor", "definition": "Onderdeel dat een toestand of grootheid omzet in een bruikbare meetwaarde."},
+    {"term": "Actuator", "definition": "Onderdeel dat een opdracht omzet in een fysieke ingreep, zoals het openen van een klep."},
+    {"term": "Negatieve terugkoppeling", "definition": "Terugkoppeling waarbij de ingreep de richting van de gemeten afwijking tegenwerkt."},
+    {"term": "Verstoring", "definition": "Invloed op het systeem die buiten de gevraagde ingreep om de uitgang verandert."},
+    {"term": "Hysterese", "definition": "Schakelgedrag met verschillende grenzen voor in- en uitschakelen, waarbij tussen beide grenzen de eerdere stand behouden blijft."},
+    {"term": "Versterking", "definition": "Factor waarmee een regelaar een meetverschil vermenigvuldigt om een opdracht te bepalen."},
+    {"term": "Oscillatie", "definition": "Een herhaalde schommeling. Bij gedempte oscillatie nemen de uitslagen af."},
+    {"term": "Acceptatieproef", "definition": "Proef met vooraf afgesproken omstandigheden en grenswaarden om vast te stellen of een ontwerp aan een eis voldoet."}
+  ],
+  "formulas": [
+    {"name": "Regelfout", "latex": "e_n=r-x_n", "usage": "Bereken het verschil met teken tussen doelpositie en de gemeten positie.", "origin": "Definitie van de fout in het positiemodel."},
+    {"name": "Ideale positiestap", "latex": "x_{n+1}=x_n+Ke_n", "usage": "Bereken de positie na een volledig uitgevoerde evenredige verplaatsing.", "origin": "Positie plus de verplaatsing die de regelaar vraagt."},
+    {"name": "Fout van stap naar stap", "latex": "e_{n+1}=(1-K)e_n", "usage": "Bepaal of de fout afneemt, groeit of van teken wisselt.", "origin": "Trek de uitgevoerde verplaatsing af van de oude fout."},
+    {"name": "Nettovolume", "latex": "\\Delta V=(Q_\\text{in}-Q_\\text{uit})\\Delta t", "usage": "Reken bij constante debieten uit hoeveel het volume verandert.", "origin": "Volumebalans van het reservoir in het practicum."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Een machine die haar eigen snelheid voelt", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "eisen-en-ontwerpcyclus", "title": "Van gebruiksprobleem naar ontwerp", "file": "02-eisen-en-ontwerpcyclus.md", "kind": "theory"},
+    {"slug": "de-regelkring", "title": "Het signaal dat terugkomt", "file": "03-de-regelkring.md", "kind": "theory"},
+    {"slug": "thermostaat-en-hysterese", "title": "Schakelen met een thermostaat", "file": "04-thermostaat-en-hysterese.md", "kind": "theory"},
+    {"slug": "positie-en-stabiliteit", "title": "Positie regelen en stabiliteit", "file": "05-positie-en-stabiliteit.md", "kind": "theory"},
+    {"slug": "techniek-door-de-eeuwen", "title": "Van centrifugaalregelaar tot elektrische lus", "file": "06-techniek-door-de-eeuwen.md", "kind": "history"},
+    {"slug": "ontwerppracticum", "title": "Ontwerp een peilregeling", "file": "07-ontwerppracticum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Ontwerpen, regelen en testen", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["watt-lap-engine", "maxwell-on-governors", "nyquist-regeneration-theory"],
+  "people": ["james-watt", "james-clerk-maxwell", "harry-nyquist"]
 }

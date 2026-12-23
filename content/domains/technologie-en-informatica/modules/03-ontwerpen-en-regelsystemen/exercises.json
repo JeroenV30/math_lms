@@ -1,0 +1,771 @@
+{
+  "exercises": [
+    {
+      "id": "03-001",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Een door stoom aangedreven polijstmachine gaat harder draaien wanneer de werkplaats een afnemer loskoppelt. Wat doet een correct aangesloten centrifugaalregelaar?",
+      "solution": [
+        "De bollen wijken verder uit. Hun beweging wordt via de mof en stangen omgezet in een kleinere klepopening."
+      ],
+      "type": "choice",
+      "answer": "Hij laat de stoomklep verder dichtgaan.",
+      "choices": [
+        "Hij laat de stoomklep verder dichtgaan.",
+        "Hij laat de stoomklep verder opengaan.",
+        "Hij laat de klepstand gelijk zolang hetzelfde aantal omwentelingen is ingesteld."
+      ],
+      "feedback": [
+        {
+          "answer": "Hij laat de stoomklep verder opengaan.",
+          "message": "Extra stoom zou de versnelling versterken."
+        }
+      ]
+    },
+    {
+      "id": "03-002",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Een ventilator in een broeikas draait dagelijks van 13 tot 15 uur op dezelfde stand. Wat mist deze sturing om op een plotselinge temperatuurstijging te kunnen reageren?",
+      "solution": [
+        "Een meting moet terechtkomen bij de beslissing over de stand van de ventilator."
+      ],
+      "type": "choice",
+      "answer": "Een temperatuurmeting die de ventilatoropdracht kan aanpassen.",
+      "choices": [
+        "Een logboek dat de temperatuur alleen registreert.",
+        "Een nauwkeuriger klok zonder temperatuursensor.",
+        "Een temperatuurmeting die de ventilatoropdracht kan aanpassen."
+      ],
+      "feedback": [
+        {
+          "answer": "Een logboek dat de temperatuur alleen registreert.",
+          "message": "Registratie sluit de lus pas wanneer de meetwaarde invloed krijgt op de opdracht."
+        }
+      ]
+    },
+    {
+      "id": "03-003",
+      "mode": "guided",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 1,
+      "question": "Een spoelreservoir moet na gebruik snel weer beschikbaar zijn. Welke formulering geeft een toetsbare functie-eis?",
+      "solution": [
+        "De druk, begin- en eindtoestand en maximale vultijd maken een reproduceerbare proef mogelijk."
+      ],
+      "type": "choice",
+      "answer": "Bij een invoerdruk van 2 bar duurt vullen van leeg tot 6 L hoogstens 45 s.",
+      "choices": [
+        "Het reservoir is liefst goed bereikbaar voor onderhoud.",
+        "Bij een invoerdruk van 2 bar duurt vullen van leeg tot 6 L hoogstens 45 s.",
+        "Gebruik een grotere toevoerklep zodat het reservoir snel vult."
+      ],
+      "feedback": [
+        {
+          "answer": "Gebruik een grotere toevoerklep zodat het reservoir snel vult.",
+          "message": "Een grotere klep is een mogelijke oplossing. De vereiste vultijd en omstandigheden ontbreken."
+        }
+      ]
+    },
+    {
+      "id": "03-004",
+      "mode": "guided",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 1,
+      "question": "Een magazijnluik moet binnen 80 s sluiten na een opdracht. In de acceptatieproef is het na 67 s dicht. Hoeveel tijdsmarge heeft het luik ten opzichte van de bovengrens?",
+      "solution": [
+        "80 s min 67 s is 13 s."
+      ],
+      "type": "numeric",
+      "answer": 13,
+      "unit": "s",
+      "hints": [
+        "De grens is 80 s."
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Trek de gemeten sluittijd af van de toegestane maximale tijd."
+        }
+      ]
+    },
+    {
+      "id": "03-005",
+      "mode": "guided",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Orden de werkzaamheden van een ontwerper van een lichtkast. Begin bij de ontwerpafspraak en eindig met het besluit na de test.",
+      "solution": [
+        "De eis bepaalt welke opstelling je zoekt. De proef levert de meetwaarde waarmee je het resultaat beoordeelt."
+      ],
+      "type": "order",
+      "answer": [
+        "Leg de vereiste lichtsterkte vast",
+        "Kies een lampopstelling voor het prototype",
+        "Meet de lichtsterkte van het prototype",
+        "Vergelijk de meting met de eis"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies een lampopstelling voor het prototype",
+            "Leg de vereiste lichtsterkte vast",
+            "Meet de lichtsterkte van het prototype",
+            "Vergelijk de meting met de eis"
+          ],
+          "message": "De eerste stap levert informatie die je in de tweede stap nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "03-006",
+      "mode": "guided",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Een lamp krijgt score 4 voor gelijkmatigheid en 2 voor vervangbaarheid. De gewichten zijn 5 en 3 in die volgorde. Bereken de gewogen score.",
+      "solution": [
+        "5 × 4 plus 3 × 2 is 26 punten."
+      ],
+      "type": "numeric",
+      "answer": 26,
+      "unit": "punten",
+      "hints": [
+        "Bereken eerst de bijdrage per criterium."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De twee scores moeten elk met hun eigen gewicht worden vermenigvuldigd."
+        }
+      ]
+    },
+    {
+      "id": "03-007",
+      "mode": "guided",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Een pakketlift heeft een maximale toegestane wachttijd van 20 s. Variant P heeft een gunstige wensscore maar laat pakketten 23 s wachten. Variant Q heeft een lagere wensscore en houdt een wachttijd van 18 s. Beide voldoen aan alle overige eisen. Welke beslissing past bij deze gegevens?",
+      "solution": [
+        "De grens is per variant een functie-eis. Alleen Q haalt die van de twee uitvoeringen."
+      ],
+      "type": "choice",
+      "answer": "Kies Q, of onderzoek hoe P alsnog aan de harde tijdseis kan voldoen.",
+      "choices": [
+        "Kies Q, of onderzoek hoe P alsnog aan de harde tijdseis kan voldoen.",
+        "Kies P op basis van de hogere wensscore.",
+        "Middel de wachttijden van de twee varianten en kies P."
+      ],
+      "feedback": [
+        {
+          "answer": "Kies P op basis van de hogere wensscore.",
+          "message": "De wensscore geeft voorkeuren binnen de groep van uitvoerbare varianten."
+        }
+      ]
+    },
+    {
+      "id": "03-008",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Een motor draait iedere knopdruk precies vijf seconden. Een afstandssensor schrijft het resultaat weg, maar zijn waarde wordt door niemand gebruikt om de opdracht te veranderen. Is de afstand gesloten geregeld?",
+      "solution": [
+        "Bij de beslissing om te stoppen gebruikt het systeem alleen de verstreken tijd."
+      ],
+      "type": "choice",
+      "answer": "Nee, de afstandsmeting heeft geen invloed op de opdracht.",
+      "choices": [
+        "Ja, iedere sensor maakt de regeling gesloten.",
+        "Ja, de klok meet rechtstreeks de afgelegde afstand.",
+        "Nee, de afstandsmeting heeft geen invloed op de opdracht."
+      ],
+      "feedback": [
+        {
+          "answer": "Ja, iedere sensor maakt de regeling gesloten.",
+          "message": "De meetwaarde moet terug naar de beslissing om de lus te sluiten."
+        }
+      ]
+    },
+    {
+      "id": "03-009",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 2,
+      "question": "Orden één volledige correctiestap van een transportband. Begin bij het opnemen van de werkelijke snelheid en eindig bij de verandering in de band.",
+      "solution": [
+        "De vergelijking gebruikt de sensormeting. De motor voert de berekende opdracht uit en beïnvloedt daarmee de uitgang."
+      ],
+      "type": "order",
+      "answer": [
+        "Neem de snelheid op met de sensor",
+        "Vergelijk de meetwaarde met de referentie",
+        "Geef de motor een nieuwe opdracht",
+        "De band verandert van snelheid"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vergelijk de meetwaarde met de referentie",
+            "Neem de snelheid op met de sensor",
+            "Geef de motor een nieuwe opdracht",
+            "De band verandert van snelheid"
+          ],
+          "message": "De eerste stap levert informatie die je in de tweede stap nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "03-010",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 1,
+      "question": "Een sorteertafel moet draaien met 86 omw/min, maar de sensor geeft 92 omw/min aan. Bereken de regelfout als doel min meting.",
+      "solution": [
+        "86 omw/min min 92 omw/min is −6 omw/min."
+      ],
+      "type": "numeric",
+      "answer": -6,
+      "unit": "omw/min",
+      "hints": [
+        "Trek de meetwaarde af van de doelwaarde."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Een meetwaarde boven het doel geeft bij deze aftrekvolgorde een negatieve fout."
+        }
+      ]
+    },
+    {
+      "id": "03-011",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 2,
+      "question": "Een sensor voor bandsnelheid geeft steeds 0,04 m/s te weinig aan. Het scherm meldt 0,70 m/s. Wat is de werkelijke snelheid?",
+      "solution": [
+        "Tel 0,04 m/s bij 0,70 m/s op. De werkelijke snelheid is 0,74 m/s."
+      ],
+      "type": "decimal",
+      "answer": 0.74,
+      "unit": "m/s",
+      "hints": [
+        "Is de werkelijke waarde groter of kleiner dan de getoonde waarde?"
+      ],
+      "feedback": [
+        {
+          "answer": 0.66,
+          "message": "Een sensor die te weinig aangeeft, toont een waarde onder de werkelijke snelheid."
+        }
+      ]
+    },
+    {
+      "id": "03-012",
+      "mode": "guided",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 2,
+      "question": "Een transportband lijkt plots langzamer te lopen doordat het meetdisplay een daling laat zien. Noem een mechanische en een verklaring in de meting. Hoe kun je ze uit elkaar halen?",
+      "solution": [
+        "Leg tijdelijk een afzonderlijke snelheidsmeting aan op de band. Verandert alleen de oorspronkelijke sensorwaarde, onderzoek dan eerst dat meetkanaal. Dalen beide waarden, controleer de belasting en aandrijving."
+      ],
+      "type": "text",
+      "answer": "Belasting of slip kan de band vertragen. Een defect meetkanaal kan een te lage waarde geven. Vergelijk met een onafhankelijke meting aan de band."
+    },
+    {
+      "id": "03-013",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een kastverwarming schakelt aan bij hoogstens 18 °C en uit bij minstens 22 °C. Ze staat uit als de temperatuur vanaf 23 °C naar 20 °C daalt. Welke stand krijgt ze bij 20 °C?",
+      "solution": [
+        "Bij 20 °C ligt de meting tussen de grenzen. De vorige stand blijft gelden."
+      ],
+      "type": "choice",
+      "answer": "De verwarming blijft uit.",
+      "choices": [
+        "De verwarming blijft uit.",
+        "De verwarming gaat aan zodra de temperatuur onder 22 °C komt.",
+        "De verwarming gaat aan omdat 20 °C het midden van de band is."
+      ],
+      "feedback": [
+        {
+          "answer": "De verwarming gaat aan zodra de temperatuur onder 22 °C komt.",
+          "message": "22 °C is de uit-grens. De nieuwe aan-opdracht volgt pas bij 18 °C of lager."
+        }
+      ]
+    },
+    {
+      "id": "03-014",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 1,
+      "question": "Een verwarmingsrelais schakelt aan bij 17,5 °C en uit bij 21 °C. Hoe breed is de schakelband?",
+      "solution": [
+        "21 °C min 17,5 °C is 3,5 °C."
+      ],
+      "type": "decimal",
+      "answer": 3.5,
+      "unit": "°C",
+      "hints": [
+        "Neem de afstand tussen beide grenzen."
+      ],
+      "feedback": [
+        {
+          "answer": 19.25,
+          "message": "Het gemiddelde van de grenzen geeft het midden. De bandbreedte is hun verschil."
+        }
+      ]
+    },
+    {
+      "id": "03-015",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een gebouwverwarming wordt bij dezelfde opwarm- en afkoeltempo's ingesteld met een bredere schakelband. Er is geen meetvertraging. Welk effect verwacht je?",
+      "solution": [
+        "De temperatuur beweegt over een grotere afstand met dezelfde tempo's."
+      ],
+      "type": "choice",
+      "answer": "Langere cycli en een groter temperatuurverschil tussen in- en uitschakelen.",
+      "choices": [
+        "Hetzelfde temperatuurverschil met alleen een langere wachttijd voor het relais.",
+        "Langere cycli en een groter temperatuurverschil tussen in- en uitschakelen.",
+        "Kortere cycli doordat de temperatuur over een bredere band beweegt."
+      ],
+      "feedback": [
+        {
+          "answer": "Kortere cycli doordat de temperatuur over een bredere band beweegt.",
+          "message": "Bij dezelfde tempo's duurt het langer om meer temperatuurverschil te overbruggen."
+        }
+      ]
+    },
+    {
+      "id": "03-016",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een fleswarmer schakelt in een ideaal model aan bij 32 °C en uit bij 36 °C. Aan warmt hij constant op met 2 °C per minuut. Uit koelt hij constant af met 1 °C per minuut. Hoe lang is één volledige cyclus?",
+      "solution": [
+        "Het opwarmtraject duurt 4 / 2 = 2 min en het afkoeltraject 4 / 1 = 4 min. Samen is dat 6 min."
+      ],
+      "type": "numeric",
+      "answer": 6,
+      "unit": "min",
+      "hints": [
+        "Bereken de twee trajecten afzonderlijk."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Twee minuten is de opwarmtijd. Tel daar ook de vier minuten afkoeling bij op."
+        }
+      ]
+    },
+    {
+      "id": "03-017",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een thermostaat schakelt het element gemeten bij 24 °C uit. Twee minuten later bereikt de gemeten temperatuur 24,8 °C. Wat is de beste eerstvolgende controle bij het zoeken van een verklaring?",
+      "solution": [
+        "Het gezamenlijk meetverloop helpt bepalen of de reactie na de opdracht door een thermisch effect, een meeteffect of de aansturing komt."
+      ],
+      "type": "choice",
+      "answer": "Leg tegelijk de schakeltijd, de temperatuur bij de sensor en de temperatuur bij een onafhankelijk meetpunt vast.",
+      "choices": [
+        "Kalibreer de sensor rechtstreeks op 24 °C omdat een hogere temperatuur na uitschakelen onmogelijk is.",
+        "Verhoog de uit-grens tot 24,8 °C zodat de gemeten waarde en de instelling samenvallen.",
+        "Leg tegelijk de schakeltijd, de temperatuur bij de sensor en de temperatuur bij een onafhankelijk meetpunt vast."
+      ],
+      "feedback": [
+        {
+          "answer": "Kalibreer de sensor rechtstreeks op 24 °C omdat een hogere temperatuur na uitschakelen onmogelijk is.",
+          "message": "Bij afgifte van opgeslagen warmte of meetvertraging kan de gemeten temperatuur na uitschakelen nog stijgen."
+        }
+      ]
+    },
+    {
+      "id": "03-018",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een ideale wagen staat op 6 cm en moet naar 14 cm. Iedere stap is de verplaatsing 0,75 maal (doel min beginpositie). Waar eindigt de eerste stap?",
+      "solution": [
+        "De fout is 8 cm. De wagen verplaatst 0,75 × 8 cm = 6 cm en eindigt op 12 cm."
+      ],
+      "type": "numeric",
+      "answer": 12,
+      "unit": "cm",
+      "hints": [
+        "Bereken de fout en daarna de verplaatsing."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes centimeter is de verplaatsing. Tel die op bij de beginpositie."
+        }
+      ]
+    },
+    {
+      "id": "03-019",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een wagen staat op 36 cm bij een doel van 30 cm. In het ideale model is de verplaatsing 1,5 maal (doel min beginpositie). Welke verplaatsing, met teken, maakt hij?",
+      "solution": [
+        "30 cm min 36 cm is −6 cm. Met versterking 1,5 wordt de verplaatsing −9 cm."
+      ],
+      "type": "numeric",
+      "answer": -9,
+      "unit": "cm",
+      "hints": [
+        "Hou het teken van de fout bij."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "De wagen staat voorbij het doel en moet terug bewegen."
+        }
+      ]
+    },
+    {
+      "id": "03-020",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een ideale wagen start op 0 cm bij een doel van 16 cm. Iedere stap verplaatst hij zich over de helft van de fout, met fout gelijk aan doel min beginpositie. Op welke positie staat hij na drie stappen?",
+      "solution": [
+        "De posities zijn achtereenvolgens 8 cm, 12 cm en 14 cm."
+      ],
+      "type": "numeric",
+      "answer": 14,
+      "unit": "cm",
+      "hints": [
+        "Halveer de resterende fout bij iedere stap."
+      ],
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Op 12 cm zijn twee stappen uitgevoerd. Gebruik de overgebleven 4 cm voor de derde stap."
+        }
+      ]
+    },
+    {
+      "id": "03-021",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "In een ideaal positiemodel wordt iedere verplaatsing 1,8 maal de fout (doel min beginpositie). Het doel blijft vast en de beginfout is groter dan nul. Hoe verloopt de regelfout?",
+      "solution": [
+        "De foutfactor is −0,8. De negatieve factor wisselt het teken en de grootte blijft kleiner dan 1."
+      ],
+      "type": "choice",
+      "answer": "Ze wisselt van teken en wordt kleiner in grootte.",
+      "choices": [
+        "Ze wisselt van teken en wordt groter omdat 1,8 groter is dan 1.",
+        "Ze wisselt van teken en wordt kleiner in grootte.",
+        "Ze blijft positief omdat de versterking positief is."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze blijft positief omdat de versterking positief is.",
+          "message": "De groeifactor voor de nieuwe fout is 1 min 1,8. De versterking zelf bepaalt de verplaatsing."
+        }
+      ]
+    },
+    {
+      "id": "03-022",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een ideale positioneerder staat 4 cm te laag en krijgt versterking 2,2. Hij verplaatst bij elke stap 2,2 maal de fout (doel min beginpositie). Hoe groot is de afstand tot het doel na twee stappen?",
+      "solution": [
+        "De grootte neemt per stap toe met factor 1,2. Na twee stappen is de afstand 4 × 1,2 × 1,2 cm = 5,76 cm."
+      ],
+      "type": "decimal",
+      "answer": 5.76,
+      "unit": "cm",
+      "hints": [
+        "Voor de afstand telt de grootte van de foutfactor."
+      ],
+      "feedback": [
+        {
+          "answer": 4.8,
+          "message": "4,8 cm is de afstand na de eerste stap. De tweede stap vergroot die afstand opnieuw met factor 1,2."
+        }
+      ]
+    },
+    {
+      "id": "03-023",
+      "mode": "challenge",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 4,
+      "question": "Een ideale wagen met doel 20 cm heeft twee afstellingen. Bij K = 0,6 en K = 1,4 verplaatst hij bij iedere stap K maal (doel min beginpositie). Het doel ligt tegen een kwetsbare aanslag en de wagen start op 10 cm. Geef een keuze met argument.",
+      "solution": [
+        "Bij K = 0,6 is de foutfactor 0,4 en blijft de wagen aan dezelfde kant. Bij K = 1,4 is ze −0,4. In beide gevallen wordt de foutgrootte per stap 0,4 maal zo groot, maar de tweede instelling geeft in de eerste stap een positie van 24 cm."
+      ],
+      "type": "text",
+      "answer": "K = 0,6. Beide hebben dezelfde krimpfactor voor afstand, maar bij K = 1,4 overschrijdt de wagen de aanslagpositie in het model."
+    },
+    {
+      "id": "03-024",
+      "mode": "independent",
+      "topics": [
+        "feedback-systems"
+      ],
+      "difficulty": 2,
+      "question": "Orden drie momenten van regeltechniek en één eerder ontstaan hulpmiddel in chronologische volgorde, oudste eerst.",
+      "solution": [
+        "Op bestaande molentechniek volgden de Lap Engine in 1788, het artikel van Maxwell in 1868 en het artikel van Nyquist in 1932."
+      ],
+      "type": "order",
+      "answer": [
+        "Molentechniek met draaiende bollen",
+        "Toepassing op de Lap Engine",
+        "Publicatie van On Governors",
+        "Publicatie van Regeneration Theory"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Toepassing op de Lap Engine",
+            "Molentechniek met draaiende bollen",
+            "Publicatie van On Governors",
+            "Publicatie van Regeneration Theory"
+          ],
+          "message": "De eerste stap levert informatie die je in de tweede stap nodig hebt."
+        }
+      ]
+    },
+    {
+      "id": "03-025",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 2,
+      "question": "Een ontwerper in de geest van Maxwells studie On Governors ziet dat een snelheidsregelaar bij een stijging de toevoerklep dichtstuurt. Welke vervolgvraag probeert hij met een bewegingsmodel te beantwoorden?",
+      "solution": [
+        "De vergelijking beschrijft het tijdsverloop waarin de machine en regelaar op elkaar blijven reageren."
+      ],
+      "type": "choice",
+      "answer": "Doven de bewegingen na een kleine afwijking uit of groeien ze?",
+      "choices": [
+        "Doven de bewegingen na een kleine afwijking uit of groeien ze?",
+        "Bewijst de richting van de eerste reactie dat de afwijking uitdooft?",
+        "Kunnen we de uitgangssnelheid vervangen door de klepstand zonder de machine te onderzoeken?"
+      ],
+      "feedback": [
+        {
+          "answer": "Bewijst de richting van de eerste reactie dat de afwijking uitdooft?",
+          "message": "Ook de timing en grootte van volgende ingrepen beïnvloeden het verloop van een afwijking."
+        }
+      ]
+    },
+    {
+      "id": "03-026",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "Een demonstratiebak heeft 0,4 L per centimeter peilstijging nodig. Er stroomt constant 1,8 L/min in en 1,0 L/min uit. Hoeveel centimeter stijgt het peil in 30 s?",
+      "solution": [
+        "Het nettodebiet is 0,8 L/min. Dat geeft 0,4 L in 0,5 min, ofwel precies 1 cm."
+      ],
+      "type": "numeric",
+      "answer": 1,
+      "unit": "cm",
+      "hints": [
+        "Reken 30 s om naar minuten."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "2 cm is de stijging in een hele minuut. De gevraagde stap duurt een halve minuut."
+        }
+      ]
+    },
+    {
+      "id": "03-027",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 2,
+      "question": "In een reservoir blijft de horizontale doorsnede constant 400 cm². Hoeveel liter water komt erbij als het peil 5 cm stijgt?",
+      "solution": [
+        "400 cm² × 5 cm is 2000 cm³, gelijk aan 2 L."
+      ],
+      "type": "numeric",
+      "answer": 2,
+      "unit": "L",
+      "hints": [
+        "Vermenigvuldig doorsnede met hoogteverschil."
+      ],
+      "feedback": [
+        {
+          "answer": 2000,
+          "message": "De uitkomst 2000 is in kubieke centimeter. Duizend kubieke centimeter is een liter."
+        }
+      ]
+    },
+    {
+      "id": "03-028",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een testreservoir vraagt 0,25 L per centimeter peilstijging. Een pomp levert bij aan 2 L/min en bij uit 0 L/min. De uitstroom is steeds 1 L/min. De pomp schakelt op ieder meetmoment aan bij hoogstens 8 cm en uit bij minstens 9 cm, met behoud daartussen. Het systeem begint op een meetmoment bij 8 cm. Hoe hoog is het peil na twee stappen van 15 s?",
+      "solution": [
+        "Netto stijgt het peil in de eerste stap met 1 cm en daalt het in de tweede weer met 1 cm. Het eindigt op 8 cm."
+      ],
+      "type": "numeric",
+      "answer": 8,
+      "unit": "cm",
+      "hints": [
+        "Bepaal op 9 cm opnieuw de pompstand."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Na 15 s schakelt de pomp bij 9 cm uit. Water blijft vervolgens uitstromen."
+        }
+      ]
+    },
+    {
+      "id": "03-029",
+      "mode": "independent",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 3,
+      "question": "Een doseerpomp levert steeds 1 L/min plus 0,5 L/min extra per centimeter dat het peil onder 16 cm ligt. Boven 16 cm trekt zij dezelfde hoeveelheid per centimeter af. De afvoer is constant 2 L/min en de pomp kan dit leveren. Wat is het evenwichtspeil?",
+      "solution": [
+        "Voor evenwicht is 1 L/min extra nodig. Dat vraagt om 2 cm tekort, dus een peil van 14 cm."
+      ],
+      "type": "numeric",
+      "answer": 14,
+      "unit": "cm",
+      "hints": [
+        "Bij evenwicht zijn toevoer en afvoer gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Bij 18 cm zou de pomp minder leveren dan op 16 cm, terwijl hier extra toevoer nodig is."
+        }
+      ]
+    },
+    {
+      "id": "03-030",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 3,
+      "question": "Een reservoirproef begint op 12 cm en een simulator meldt een hoogste stand van 14 cm. De eis is hoogstens 14 cm. Waarom laat je in het prototype ook een onafhankelijke peilmeter meelopen?",
+      "solution": [
+        "In het model raakt het ontwerp de grens. Een onafhankelijke meter helpt het werkelijke peil en de afwijking van de stuursensor vast te stellen."
+      ],
+      "type": "choice",
+      "answer": "Zonder meetmarge kan een systematische sensorafwijking een overschrijding verhullen.",
+      "choices": [
+        "Een tweede meter zorgt op zichzelf voor een lager peil.",
+        "Zonder meetmarge kan een systematische sensorafwijking een overschrijding verhullen.",
+        "Een waarde precies op de grens voldoet al in het model nooit."
+      ],
+      "feedback": [
+        {
+          "answer": "Een waarde precies op de grens voldoet al in het model nooit.",
+          "message": "Hoogstens 14 cm omvat precies 14 cm. Een echte meetafwijking kan de beoordeling wel veranderen."
+        }
+      ]
+    },
+    {
+      "id": "03-031",
+      "mode": "challenge",
+      "topics": [
+        "control"
+      ],
+      "difficulty": 4,
+      "question": "Een pomp levert bij aan 3 L/min en bij uit 0 L/min. Het reservoir vraagt 0,25 L per centimeter stijging en verliest constant 1 L/min via de uitloop. Na iedere 15 s beslist de pomp op een gemeten peil. Ze gaat aan bij hoogstens 12 cm en uit bij minstens 13 cm. De sensor meet steeds 1 cm te laag en de werkelijke start is 12 cm. Welke werkelijke hoogte wordt na twee stappen bereikt?",
+      "solution": [
+        "Bij werkelijke 12 cm meldt de sensor 11 cm en stijgt het peil met 2 cm. Bij 14 cm meldt hij 13 cm, dus de tweede stap is een daling met 1 cm tot 13 cm."
+      ],
+      "type": "numeric",
+      "answer": 13,
+      "unit": "cm",
+      "hints": [
+        "Gebruik op elk meetmoment het gemeten peil om de pompstand te kiezen."
+      ],
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Na de eerste stap is de echte hoogte 14 cm. De sensor meldt dan 13 cm, zodat de pomp voor de tweede stap uitgaat."
+        }
+      ]
+    },
+    {
+      "id": "03-032",
+      "mode": "independent",
+      "topics": [
+        "design-process"
+      ],
+      "difficulty": 4,
+      "question": "Een museum kiest tussen twee geteste waterbakken. De eenvoudigste variant bereikt 14 cm op de grens van wat is toegestaan. De duurdere variant bereikt maximaal 13 cm. Voor beide varianten is onderhoudstijd belangrijk. Hoe zou je vóór het kiezen de onzekerheid die het zwaarst weegt onderzoeken?",
+      "solution": [
+        "Leg de werkelijke en gemelde hoogte vast bij beide uitloopstanden en vergelijk ze met onafhankelijke referentiemetingen. Test het vervangen en kalibreren van de sensor en meet de benodigde tijd. Dan kun je de zekerheid over de peilmarge afwegen tegen gemeten onderhoudsinspanning."
+      ],
+      "type": "text",
+      "answer": "Test de peilmarge en de onderhoudsinspanning op echte prototypes onder representatieve omstandigheden."
+    }
+  ]
+}

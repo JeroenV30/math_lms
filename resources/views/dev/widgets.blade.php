@@ -24,6 +24,7 @@
         'boxplot' => ['values' => '2; 4; 4; 4; 5; 5; 7; 9'],
         'unit-circle' => ['angle' => 30],
         'moon-phases' => ['angle' => 60],
+        'position-control' => [],
         'rate-comparison' => ['times' => '0;1;2;4;8', 'a' => '10;14;18;24;28', 'b' => '0;6;12;20;25', 'quantity' => 'Hoeveelheid', 'unit' => 'µmol', 'timeunit' => 'min'],
         'stats' => ['values' => '4; 6; 6; 7; 9; 30'],
         'powers' => ['base' => 2, 'max' => 10],

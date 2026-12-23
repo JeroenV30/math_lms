@@ -1,0 +1,817 @@
+{
+  "exercises": [
+    {
+      "id": "02-001",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een wandelaar staat stil op het dek van een brug met twee liggers. Welk onderdeel kan de belasting uit het liggersysteem rechtstreeks naar de bodem doorgeven?",
+      "answer": "Een gefundeerd steunpunt",
+      "solution": [
+        "Het gefundeerde steunpunt brengt de door de liggers aangevoerde kracht naar de bodem."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Een gefundeerd steunpunt",
+        "Het dek boven de liggers",
+        "Een voeg tussen twee dekplanken"
+      ],
+      "feedback": [
+        {
+          "answer": "Het dek boven de liggers",
+          "message": "Het dek ontvangt de belasting van de persoon. Volg het pad verder langs de liggers tot aan de fundering."
+        }
+      ]
+    },
+    {
+      "id": "02-002",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Zet de delen van een eenvoudige brug met twee liggers en landhoofden in de volgorde waarin de verticale belasting van een fietser naar de ondergrond loopt.",
+      "answer": [
+        "Dek",
+        "Liggers",
+        "Landhoofd",
+        "Ondergrond"
+      ],
+      "solution": [
+        "Het dek draagt eerst af naar de liggers. Die rusten op de landhoofden, die op hun beurt de ondergrond belasten."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Dek",
+            "Landhoofd",
+            "Liggers",
+            "Ondergrond"
+          ],
+          "message": "De liggers ontvangen de last uit het dek en leiden die naar de landhoofden."
+        }
+      ]
+    },
+    {
+      "id": "02-003",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Drie identieke trekbanden zijn symmetrisch gemonteerd en delen samen een trekkracht van 900 N precies gelijk. Hoe groot is de kracht in één band?",
+      "answer": 300,
+      "solution": [
+        "Bij gelijke verdeling draagt iedere band 900 N gedeeld door drie, dus 300 N."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 900,
+          "message": "De opgegeven 900 N werkt op de drie banden samen. Zij leveren elk een derde van de totale kracht."
+        }
+      ]
+    },
+    {
+      "id": "02-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een ligger op twee eenvoudige opleggingen draagt een puntlast van 480 N exact in het midden. Het gewicht van de ligger is verwaarloosbaar. Hoe groot is de verticale reactie rechts?",
+      "answer": 240,
+      "solution": [
+        "Beide reacties zijn door symmetrie even groot en tellen op tot 480 N. Rechts is de reactie 240 N."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 480,
+          "message": "De twee steunen delen de middenlast door symmetrie. Rechts draagt maar de helft."
+        }
+      ],
+      "hints": [
+        "Een middenlast heeft gelijke afstanden tot beide opleggingen."
+      ]
+    },
+    {
+      "id": "02-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Tussen twee eenvoudige opleggingen ligt 3 m. Een last van 600 N werkt 1 m rechts van de linkeroplegging op een verder gewichtloze ligger. Hoe groot is de opwaartse reactie rechts?",
+      "answer": 200,
+      "solution": [
+        "Het moment rond de linkersteun is in evenwicht. De rechterreactie is 600 N maal 1 m, gedeeld door 3 m, dus 200 N."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 400,
+          "message": "400 N is de linkerreactie. Kies de linkeroplegging als draaipunt en gebruik voor de rechterreactie de volle overspanning als arm."
+        }
+      ],
+      "hints": [
+        "Neem momenten rond het linker steunpunt zodat de linkerreactie wegvalt."
+      ]
+    },
+    {
+      "id": "02-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee overlappende platte strippen trekken in tegengestelde richting aan een verbindingspen. Welke belasting heeft de pen in het snijvlak tussen de beide strippen wanneer je buiging en lokale druk buiten beschouwing laat?",
+      "answer": "Afschuiving",
+      "solution": [
+        "De doorsnede ligt tussen de strippen. Langs dat snijvlak bevindt zich een schuifkracht, dus de pen draagt daar afschuiving."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Druk langs de lengteas van de pen",
+        "Afschuiving",
+        "Trek langs de lengteas van de pen"
+      ],
+      "feedback": [
+        {
+          "answer": "Trek langs de lengteas van de pen",
+          "message": "De strippen proberen langs elkaar te schuiven. Daardoor werkt de kracht in het snijvlak loodrecht op de lengteas van de pen."
+        }
+      ],
+      "hints": [
+        "Kijk welke richting de kracht heeft ten opzichte van het denkbeeldige snijvlak in de pen."
+      ]
+    },
+    {
+      "id": "02-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een rechte proefstaaf met een constante doorsnede van 80 mm² staat in centrale trek onder een kracht van 3 200 N. Bereken de nominale normaalspanning.",
+      "answer": 40,
+      "solution": [
+        "3 200 N gedeeld door 80 mm² geeft 40 N/mm². Dat staat gelijk aan 40 MPa."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "MPa",
+      "feedback": [
+        {
+          "answer": 256000,
+          "message": "Spanning is de kracht gedeeld door de doorsnede. Vermenigvuldigen zou geen N per vierkante millimeter opleveren."
+        }
+      ],
+      "hints": [
+        "Deel de axiale kracht door de opgegeven doorsnede. Eén newton per vierkante millimeter is één megapascal."
+      ]
+    },
+    {
+      "id": "02-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Voor twee rechte staven geldt dezelfde grens voor de nominale trekspanning. Staaf Q heeft driemaal zoveel doorsnede als staaf P en beide worden centraal belast. Welke trekkracht kan Q volgens dit spanningsmodel hebben bij het bereiken van de grens?",
+      "answer": "Driemaal de trekkracht van P",
+      "solution": [
+        "Bij vaste spanning is de bijbehorende kracht evenredig met de doorsnede. Q bereikt die spanning dus pas bij driemaal de kracht."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "choices": [
+        "Een derde van de trekkracht van P",
+        "Dezelfde trekkracht als P",
+        "Driemaal de trekkracht van P"
+      ],
+      "feedback": [
+        {
+          "answer": "Een derde van de trekkracht van P",
+          "message": "Voor dezelfde spanning kan een grotere doorsnede meer kracht doorgeven omdat de spanning kracht per oppervlak is."
+        }
+      ],
+      "hints": [
+        "De trekspanning blijft gelijk, dus kracht en doorsnede zijn hier recht evenredig."
+      ]
+    },
+    {
+      "id": "02-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een trekstrip van 25 mm breed en 4 mm dik heeft een inkeping die plaatselijk de volledige dikte over 5 mm breedte wegneemt. De strip draagt 2 400 N in langsrichting. Welke nominale gemiddelde spanning geeft de kleinste resterende doorsnede?",
+      "answer": 30,
+      "solution": [
+        "Netto blijft 20 mm maal 4 mm over, dus 80 mm². Gedeeld door dat oppervlak geeft 2 400 N een gemiddelde van 30 MPa."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "MPa",
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "24 MPa volgt uit de bruto doorsnede. Trek de breedte van de inkeping af voordat je het netto-oppervlak bepaalt."
+        }
+      ],
+      "hints": [
+        "Halveer de doorsnede waarin de kracht gemiddeld wordt verdeeld."
+      ]
+    },
+    {
+      "id": "02-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De afstand tussen twee meetstrepen groeit van 400 mm naar 401 mm. Bepaal de gemiddelde rek in procenten.",
+      "answer": 0.25,
+      "solution": [
+        "De verlenging is 1 mm. Delen door 400 mm geeft 0,0025, dus een rek van 0,25%."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 0.0025,
+          "message": "0,0025 is de breuk. Vermenigvuldig de breuk met honderd om het percentage te krijgen."
+        }
+      ],
+      "hints": [
+        "Deel de lengteverandering door de beginlengte en zet de breuk om in procenten."
+      ]
+    },
+    {
+      "id": "02-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een uniforme trekstang van 1 800 mm ondervindt overal een nominale spanning van 90 MPa. Het materiaal blijft lineair elastisch met een modulus van 180 GPa. Hoeveel langer wordt de stang?",
+      "answer": 0.9,
+      "solution": [
+        "De rek is 90 MPa gedeeld door 180 000 MPa, dus 0,0005. Vermenigvuldigd met 1 800 mm geeft dat 0,9 mm."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 900,
+          "message": "Zet 180 GPa eerst om naar 180 000 MPa. De berekende rek wordt dan duizendmaal zo klein."
+        }
+      ],
+      "hints": [
+        "Gebruik beide spanningen in MPa en neem de verhouding van spanning tot modulus."
+      ]
+    },
+    {
+      "id": "02-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een proefstuk had een meetlengte van 200 mm. Onder spanning werd 202 mm gemeten. Na volledig ontlasten stabiliseert de meetlengte op 201 mm. Welke conclusie past bij deze betrouwbare metingen?",
+      "answer": "Van de 2 mm verlenging is 1 mm blijvend",
+      "solution": [
+        "Er verdwijnt 1 mm bij ontlasten. De resterende 1 mm wijst op plastische vervorming."
+      ],
+      "topics": [
+        "materials"
+      ],
+      "choices": [
+        "De meetlengte is bij belasting afgenomen",
+        "Van de 2 mm verlenging is 1 mm blijvend",
+        "Van de 2 mm verlenging is alles elastisch"
+      ],
+      "feedback": [
+        {
+          "answer": "Van de 2 mm verlenging is alles elastisch",
+          "message": "Bij volledig elastisch gedrag zou de meetlengte teruggaan naar 200 mm."
+        }
+      ],
+      "hints": [
+        "Vergelijk wat bij volledig wegnemen van de belasting terugkeert en wat achterblijft."
+      ]
+    },
+    {
+      "id": "02-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Materiaal X heeft in een trekproef een grotere elasticiteitsmodulus dan materiaal Y. Welke vergelijking volgt rechtstreeks uit deze informatie?",
+      "answer": "X heeft bij dezelfde kleine spanning minder elastische rek",
+      "solution": [
+        "Binnen het lineaire elastische gebied is de rek gelijk aan de spanning gedeeld door de modulus. X heeft dus de kleinste rek."
+      ],
+      "topics": [
+        "materials"
+      ],
+      "choices": [
+        "X heeft bij dezelfde kleine spanning minder elastische rek",
+        "X bereikt altijd een hogere breukspanning",
+        "X kan bij breuk altijd meer energie opnemen"
+      ],
+      "feedback": [
+        {
+          "answer": "X bereikt altijd een hogere breukspanning",
+          "message": "Een steile beginhelling zegt iets over elastische rek. De breukspanning ligt elders in het gemeten diagram."
+        }
+      ],
+      "hints": [
+        "De modulus is een helling bij kleine rek. Kijk waar in een meetgrafiek de breuk zichtbaar wordt."
+      ]
+    },
+    {
+      "id": "02-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij lineair elastische trek neemt de kracht in een rechte proefstaaf met 1 800 N toe en wordt de staaf 0,6 mm langer. Bereken de axiale stijfheid van de staaf.",
+      "answer": 3000,
+      "solution": [
+        "De verandering van de kracht gedeeld door de verlenging is 1 800 N/0,6 mm, dus 3 000 N/mm."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "N/mm",
+      "feedback": [
+        {
+          "answer": 1080,
+          "message": "Een stijfheid in N/mm vraagt om deling door het aantal millimeters. Vermenigvuldigen geeft een andere grootheid."
+        }
+      ],
+      "hints": [
+        "Stijfheid is hier de verhouding tussen de toename van kracht en die van de verlenging."
+      ]
+    },
+    {
+      "id": "02-015",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de rekenstappen voor de verlenging van een rechte trekstaaf met rechthoekige doorsnede in volgorde vanaf de bekende maten en centrale kracht. De elasticiteitsmodulus is gegeven en het gedrag is lineair elastisch.",
+      "answer": [
+        "Vermenigvuldig breedte en dikte",
+        "Deel de kracht door de doorsnede",
+        "Deel de spanning door de modulus",
+        "Vermenigvuldig de rek met de beginlengte"
+      ],
+      "solution": [
+        "De breedte en dikte geven de oppervlakte waarover je de kracht verdeelt. Via spanning en modulus vind je rek. Met de oorspronkelijke lengte maak je daar een verlenging van."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vermenigvuldig breedte en dikte",
+            "Deel de spanning door de modulus",
+            "Deel de kracht door de doorsnede",
+            "Vermenigvuldig de rek met de beginlengte"
+          ],
+          "message": "Bereken eerst de spanning uit de kracht en de oppervlakte. Die spanning deel je vervolgens door de elasticiteitsmodulus."
+        }
+      ],
+      "hints": [
+        "Een rekberekening vertrekt vanuit een gemiddelde spanning in de proefstrip."
+      ]
+    },
+    {
+      "id": "02-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Aan het vrije uiteinde van een horizontale, 0,8 m uitkragende ligger hangt een last van 150 N. De ligger is gewichtloos in het model. Hoe groot is het buigend moment vlak bij de inklemming?",
+      "answer": 120,
+      "solution": [
+        "Het moment is 150 N maal 0,8 m. De grootte is 120 N·m."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N·m",
+      "feedback": [
+        {
+          "answer": 187.5,
+          "message": "De afstand tot de inklemming is de momentarm. De kracht wordt ermee vermenigvuldigd."
+        }
+      ]
+    },
+    {
+      "id": "02-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een uniforme plank ligt op twee eenvoudige opleggingen. Een puntlast werkt omlaag in het midden. Welke spanning ontstaat aan de onderzijde bij het midden door de buiging?",
+      "answer": "Trekspanning",
+      "solution": [
+        "In het middendeel worden de onderste vezels langer. Die vezels dragen trekspanning."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Drukspanning",
+        "De spanning is daar nul omdat de kracht alleen omlaag werkt",
+        "Trekspanning"
+      ],
+      "feedback": [
+        {
+          "answer": "Drukspanning",
+          "message": "De onderzijde volgt bij deze steunwijze de buitenbocht. De vezels aan die zijde worden langer."
+        }
+      ]
+    },
+    {
+      "id": "02-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een houten lat heeft een rechthoekige doorsnede van 40 mm breed en 12 mm hoog. Bereken het oppervlaktetraagheidsmoment om de horizontale as halverwege de hoogte.",
+      "answer": 5760,
+      "solution": [
+        "40 maal 12 tot de derde macht, gedeeld door 12, geeft 5 760 mm⁴."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "mm⁴",
+      "feedback": [
+        {
+          "answer": 1600,
+          "message": "Gebruik de hoogte in de derde macht. De breedte staat alleen als eerste macht in de formule."
+        }
+      ]
+    },
+    {
+      "id": "02-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor een gelijkblijvende overspanning en last vervang je een massieve ligger door een profiel dat evenveel materiaal bevat. Waarom kan het profiel stijver zijn tegen verticale buiging?",
+      "answer": "Een groter deel van het materiaal ligt ver van de neutrale lijn",
+      "solution": [
+        "Verplaatsing naar de buitenste vezels kan het oppervlaktetraagheidsmoment vergroten bij dezelfde hoeveelheid materiaal."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Een groter deel van het materiaal ligt ver van de neutrale lijn",
+        "Gelijke hoeveelheid materiaal geeft altijd gelijke buigstijfheid",
+        "De elasticiteitsmodulus neemt bij het veranderen van de vorm automatisch toe"
+      ],
+      "feedback": [
+        {
+          "answer": "Gelijke hoeveelheid materiaal geeft altijd gelijke buigstijfheid",
+          "message": "Buigstijfheid hangt zowel van de modulus af als van de plaats van het materiaal in de doorsnede."
+        }
+      ]
+    },
+    {
+      "id": "02-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een uniforme balk op twee eenvoudige steunen zakt bij een centrale puntlast 0,25 mm. Bij dezelfde last wordt in een tweede lineair-elastische proef de overspanning tweemaal zo groot. Hoe groot is de verwachte doorbuiging in het midden?",
+      "answer": 2,
+      "solution": [
+        "Verdubbeling van de overspanning geeft een factor acht. Acht maal 0,25 mm is 2 mm."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "De doorbuiging gaat in dit model met de derde macht van de overspanning, niet recht evenredig."
+        }
+      ]
+    },
+    {
+      "id": "02-021",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je meet de doorbuiging van één proefbalk op twee steunen bij een nieuwe middenlast. Zet de meetstappen in volgorde vanaf de onbelaste proefopstelling tot de gerapporteerde verandering.",
+      "answer": [
+        "Controleer de afstand tussen de opleggingen",
+        "Lees de stand van het onbelaste midden af",
+        "Breng de middenlast aan en lees opnieuw af",
+        "Trek de beginstand van de nieuwe stand af"
+      ],
+      "solution": [
+        "De ingestelde overspanning hoort bij de proef. Je meet eerst de nulstand en daarna het verschil onder last."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Controleer de afstand tussen de opleggingen",
+            "Breng de middenlast aan en lees opnieuw af",
+            "Lees de stand van het onbelaste midden af",
+            "Trek de beginstand van de nieuwe stand af"
+          ],
+          "message": "Een verschilmeting heeft een onbelaste aflezing nodig voordat je de last aanbrengt."
+        }
+      ]
+    },
+    {
+      "id": "02-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ideale rechte slanke drukstaaf heeft bij 1 m vrije kniklengte een Eulerlast van 720 N. Een verder identiek scharnierend opgelegd exemplaar heeft 3 m vrije kniklengte. Wat wordt de Eulerlast?",
+      "answer": 80,
+      "solution": [
+        "De verhouding is één gedeeld door drie in het kwadraat. De nieuwe Eulerlast is 720 N gedeeld door negen, dus 80 N."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "De kniklast neemt af met het kwadraat van de vrije lengte. Driemaal zo lang geeft een negende van de last."
+        }
+      ]
+    },
+    {
+      "id": "02-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een slanke staaf met scharnieren aan de uiteinden wijkt opzij uit terwijl de gemiddelde drukspanning ruim onder de vloeigrens blijft. Welk eerste ontwerpidee pakt de waargenomen instabiliteit rechtstreeks aan?",
+      "answer": "Verminder de vrije kniklengte met bruikbare zijdelingse steun",
+      "solution": [
+        "Een werkzame zijdelingse steun kan de lengte van de knikgolf beperken, zodat de kritieke druklast stijgt."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Verhoog alleen de vloeigrens bij dezelfde modulus en geometrie",
+        "Bevestig een extra gewicht op de kop van de staaf om de as recht te houden",
+        "Verminder de vrije kniklengte met bruikbare zijdelingse steun"
+      ],
+      "feedback": [
+        {
+          "answer": "Verhoog alleen de vloeigrens bij dezelfde modulus en geometrie",
+          "message": "De vloeigrens bepaalt de Eulerlast niet. De vrije kniklengte en buigstijfheid doen dat in het ideale model wel."
+        }
+      ]
+    },
+    {
+      "id": "02-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een metalen verbindingsdeel doorstaat één statische proefbelasting. Na veel herhalingen van die gebruikslast verschijnt een kleine scheur naast een gat. Welk onderzoek sluit het best aan bij deze waarneming?",
+      "answer": "Meet de cyclische spanningsvariatie en onderzoek waar de scheur begonnen is",
+      "solution": [
+        "Vermoeiing past bij herhaalde belasting en een mogelijke spanningsconcentratie. Gericht onderzoek kan de verklaring toetsen."
+      ],
+      "topics": [
+        "materials"
+      ],
+      "choices": [
+        "Controleer alleen of de dikte aan de onbelaste uiteinden klopt",
+        "Meet de cyclische spanningsvariatie en onderzoek waar de scheur begonnen is",
+        "Meet alleen de gemiddelde spanning tijdens één stilstaande toestand"
+      ],
+      "feedback": [
+        {
+          "answer": "Meet alleen de gemiddelde spanning tijdens één stilstaande toestand",
+          "message": "Een momentopname van de nominale spanning vertelt weinig over herhaling en lokale pieken bij het gat."
+        }
+      ]
+    },
+    {
+      "id": "02-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een schaalmodel bezwijkt bij een langzaam opgebouwde middenlast van 96 N. De gekozen maximale gebruikslast is 24 N met dezelfde ondersteuning en belastingsplaats. Wat is de eenvoudige verhouding tussen de bezwijklast en de maximale gebruikslast?",
+      "answer": 4,
+      "solution": [
+        "De factor is 96 N gedeeld door 24 N, dus vier."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "×",
+      "feedback": [
+        {
+          "answer": 72,
+          "message": "Een veiligheidsfactor is een verhouding. Aftrekken geeft een verschil in newton."
+        }
+      ]
+    },
+    {
+      "id": "02-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een balkje in een presentatiekast mag bij dagelijkse belasting maximaal 1 mm zakken. Het zakt 1,5 mm en is bij een afzonderlijke statische proef pas bij zevenmaal de dagelijkse last bezweken. Welke beoordeling is passend?",
+      "answer": "Het balkje haalt de opgegeven gebruikseis voor verplaatsing niet",
+      "solution": [
+        "De toegestane beweging wordt overschreden, ook al ligt de in de proef gevonden bezwijklast hoger."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "De hoge factor maakt de doorbuigingsgrens overbodig",
+        "De meting toont dat het balkje bij dagelijkse belasting bezwijkt",
+        "Het balkje haalt de opgegeven gebruikseis voor verplaatsing niet"
+      ],
+      "feedback": [
+        {
+          "answer": "De hoge factor maakt de doorbuigingsgrens overbodig",
+          "message": "De verhouding tot bezwijken en de maximale doorbuiging beantwoorden verschillende vragen."
+        }
+      ]
+    },
+    {
+      "id": "02-027",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een proefbrug zakt in twee achtereenvolgende metingen bij dezelfde belasting verschillend door. Noem twee concrete waarnemingen waarmee je kunt onderzoeken of speling of een bewegend steunpunt de oorzaak is.",
+      "answer": "Meet relatieve verplaatsing rond een aansluiting en verplaatsing van de steunen ten opzichte van de tafel.",
+      "solution": [
+        "Zet merktekens aan weerszijden van een aansluiting en meet of de afstand verandert of na ontlasten veranderd blijft. Zet een vaste schaal naast elk steunblok om te zien of het blok zelf zakt of opschuift."
+      ],
+      "topics": [
+        "structures"
+      ]
+    },
+    {
+      "id": "02-028",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de historische voorbeelden in volgorde van oud naar recent, uitgaande van ontstaan, publicatie of opening van het eerste genoemde bouwwerk.",
+      "answer": [
+        "Romeinse Pont du Gard",
+        "Leidse uitgave van Galilei's Discorsi",
+        "Iron Bridge over de Severn",
+        "Eerste Tacoma Narrows Bridge"
+      ],
+      "solution": [
+        "De Pont du Gard is Romeins, de Discorsi verschenen in 1638, de Iron Bridge opende in 1781 en de eerste Tacoma Narrows Bridge in 1940."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Romeinse Pont du Gard",
+            "Iron Bridge over de Severn",
+            "Leidse uitgave van Galilei's Discorsi",
+            "Eerste Tacoma Narrows Bridge"
+          ],
+          "message": "Galilei's boek verscheen in 1638. Het gaat vooraf aan de opening van de Iron Bridge in de 18e eeuw."
+        }
+      ]
+    },
+    {
+      "id": "02-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom kan een constante zijwaartse kracht in een eenvoudige brugberekening de groeiende torsiebeweging bij de eerste Tacoma Narrows Bridge niet beschrijven?",
+      "answer": "De krachten van de luchtstroming veranderen door de draaiing van het dek",
+      "solution": [
+        "De beweging verandert de luchtkrachten die de beweging vervolgens kunnen versterken. Een vaste belasting laat die terugwerking buiten beschouwing."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Wind levert geen energie aan een bewegende constructie",
+        "Bij torsie is alleen de gemiddelde trekspanning in de kabels van belang",
+        "De krachten van de luchtstroming veranderen door de draaiing van het dek"
+      ],
+      "feedback": [
+        {
+          "answer": "Wind levert geen energie aan een bewegende constructie",
+          "message": "De wind kan juist energie aan het dek toevoegen wanneer de krachten met de beweging meeveranderen."
+        }
+      ]
+    },
+    {
+      "id": "02-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een modelbrug mag bij een last van 10 N hoogstens 3 mm inzakken. De herhaalbare meting bij 10 N is 1,2 mm. Hoeveel ruimte heeft deze uitvoering tot de doorbuigingsgrens?",
+      "answer": 1.8,
+      "solution": [
+        "De resterende ruimte is 3,0 mm min 1,2 mm, dus 1,8 mm."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 4.2,
+          "message": "De afstand tot de grens is het verschil tussen de maximaal toegestane en de gemeten beweging."
+        }
+      ]
+    },
+    {
+      "id": "02-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een draagmodel hoeft bij 12 N maximaal 2 mm te zakken. Een proefmodel van 24 g zakt 3 mm en een proefmodel van 31 g zakt 1 mm. Massa is een wens. Welke beslissing past bij de beschikbare gegevens?",
+      "answer": "Kies het model van 31 g omdat het aan de gemeten eis voldoet",
+      "solution": [
+        "Het model van 31 g voldoet aan de doorbuigingsgrens. Het lichtere model overschrijdt de grens."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Kies het model van 31 g omdat het aan de gemeten eis voldoet",
+        "Kies het model van 24 g vanwege zijn geringere massa",
+        "Behandel de modellen als uitwisselbaar omdat ze allebei 12 N gedragen hebben"
+      ],
+      "feedback": [
+        {
+          "answer": "Kies het model van 24 g vanwege zijn geringere massa",
+          "message": "Een massavoordeel kan pas meewegen als de vereiste doorbuiging wordt gehaald."
+        }
+      ]
+    },
+    {
+      "id": "02-032",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een balk staat op twee eenvoudige steunen en zakt bij een middenlast 0,75 mm. Je verdubbelt de middenlast, maakt de overspanning tweemaal zo groot en maakt het oppervlaktetraagheidsmoment viermaal zo groot. De modulus blijft gelijk en het model blijft lineair elastisch. Hoeveel zakt het midden nu?",
+      "answer": 3,
+      "solution": [
+        "De verhouding is 2 maal acht gedeeld door vier, dus vier. Vier maal 0,75 mm is 3 mm."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 0.75,
+          "message": "De overspanning staat in de derde macht. Vermenigvuldig de verhoudingen voor last en lengte en deel door de verhouding van de buigstijfheid."
+        }
+      ]
+    },
+    {
+      "id": "02-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een modelbrug mag boven het dek 12 mm hoog zijn en bij 10 N in het midden 3 mm zakken. Een platte balk van 6 mm hoog zakt 5 mm. Geef twee maakbare aanpassingen binnen de hoogte-eis en leg per aanpassing uit wat ze waarschijnlijk met de stijfheid doet.",
+      "answer": "Een hogere rechthoek binnen 12 mm, of twee verbonden flenzen met een kern binnen 12 mm.",
+      "solution": [
+        "Je kunt voor een hogere volle doorsnede binnen 12 mm kiezen. Dat vergroot het oppervlaktetraagheidsmoment. Je kunt ook flenzen dichtbij boven- en onderrand plaatsen, met een kern die ze op afstand houdt en afschuiving doorgeeft. Beide hypotheses toets je met dezelfde steunafstand en middenlast."
+      ],
+      "topics": [
+        "structures"
+      ]
+    },
+    {
+      "id": "02-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Twee lage modelbruggen halen in een eerste proef de doorbuigingseis. Bij de ene zitten de verbindingen aan de buitenkant, bij de andere achter een dunne bekleding. Ontwerp een korte herhaalproef om te onderzoeken welke uitvoering na montage het meest voorspelbaar vervormt.",
+      "answer": "Test meerdere exemplaren met dezelfde last, oplegging en meetmethode. Vergelijk spreiding, restverplaatsing en zichtbare verschuivingen.",
+      "solution": [
+        "Monteer meerdere exemplaren per uitvoering met dezelfde procedure. Breng bij gelijkblijvende overspanning en meetplek dezelfde last in stappen op. Meet per exemplaar de doorbuiging en eventuele restverplaatsing. Noteer ook wat je werkelijk kunt inspecteren en vergelijk de spreiding binnen beide uitvoeringen."
+      ],
+      "topics": [
+        "structures"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "title": "Hoofdstuktoets – Materialen en constructies",
+  "intro": "15 vragen over krachtverdeling, materiaalgedrag, constructievorm en ontwerpkeuzes.",
+  "questions": [
+    {
+      "id": "02-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Het gewicht van een dak wordt via een ligger en twee kolommen naar de fundering geleid. Welke functie hebben de kolommen daarbij hoofdzakelijk als het gewicht centrisch op hun koppen staat?",
+      "answer": "Ze voeren de belasting via druk af naar de fundering",
+      "solution": [
+        "De tegengestelde krachten aan de uiteinden zijn naar elkaar toe gericht. Het gaat om druk."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Ze voeren de belasting via druk af naar de fundering",
+        "Ze voeren de belasting via trek af naar de fundering",
+        "Ze heffen de neerwaartse belasting op voordat die de fundering bereikt"
+      ],
+      "feedback": [
+        {
+          "answer": "Ze voeren de belasting via trek af naar de fundering",
+          "message": "De ligger duwt de kolommen omlaag en de fundering duwt omhoog. Daardoor staan de kolommen onder druk."
+        }
+      ]
+    },
+    {
+      "id": "02-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een gladde ronde trekstaaf met 50 mm² doorsnede wordt centraal belast met 2 000 N. Bereken de nominale spanning in een doorsnede ver van de klemmen.",
+      "answer": 40,
+      "solution": [
+        "2 000 N gedeeld door 50 mm² is 40 N/mm² en dus 40 MPa."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "MPa",
+      "feedback": [
+        {
+          "answer": 100000,
+          "message": "Deel het aantal newton door het aantal vierkante millimeter."
+        }
+      ]
+    },
+    {
+      "id": "02-T03",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Op een proefstrip neemt de afstand tussen ingekraste meetstrepen van 250 mm toe tot 252 mm. Bereken de gemiddelde rek in procenten.",
+      "answer": 0.8,
+      "solution": [
+        "2 mm gedeeld door 250 mm is 0,008. Vermenigvuldiging met honderd geeft 0,8%."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 0.008,
+          "message": "De waarde 0,008 is de rek als verhouding. Zet haar om naar procenten."
+        }
+      ]
+    },
+    {
+      "id": "02-T04",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je wilt de verticale steunreacties vinden voor een puntlast op een ligger op twee eenvoudige opleggingen. Zet de stappen in de gebruikelijke volgorde van schets naar controle. Gebruik de linkeroplegging als draaipunt en verwaarloos het eigengewicht.",
+      "answer": [
+        "Teken het vrijlichaamsschema",
+        "Gebruik het momentenevenwicht voor de rechterreactie",
+        "Gebruik het krachtenevenwicht voor de linkerreactie",
+        "Controleer grootte en richting van beide reacties"
+      ],
+      "solution": [
+        "Het schema legt last, steunpunten en afstanden vast. Rond de linkersteun vind je eerst de rechterreactie en daarna volgt links uit de krachtensom."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Teken het vrijlichaamsschema",
+            "Gebruik het krachtenevenwicht voor de linkerreactie",
+            "Gebruik het momentenevenwicht voor de rechterreactie",
+            "Controleer grootte en richting van beide reacties"
+          ],
+          "message": "De linkerreactie volgt direct uit de krachtensom zodra je de rechterreactie met het moment hebt gevonden."
+        }
+      ]
+    },
+    {
+      "id": "02-T05",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een balk van 4 m op twee eenvoudige steunen krijgt 3 m rechts van de linkersteun een puntlast van 800 N. Verwaarloos het eigengewicht. Bepaal de grootte van de neerwaartse kracht van de balk op de rechtersteun.",
+      "answer": 600,
+      "solution": [
+        "De rechterreactie op de balk is 800 N maal 3 m, gedeeld door 4 m, dus 600 N omhoog. De kracht van de balk op de steun is even groot en omlaag gericht."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 200,
+          "message": "200 N werkt bij de linkersteun. Kies de linkersteun als draaipunt en bepaal de reactie rechts."
+        }
+      ]
+    },
+    {
+      "id": "02-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een uniforme trekstang van 1 200 mm heeft een doorsnede van 60 mm² en een lineair-elastische modulus van 120 GPa. Ze wordt aan de uiteinden getrokken met een axiale kracht van 7 200 N. Bereken de verlenging.",
+      "answer": 1.2,
+      "solution": [
+        "De spanning is 7 200 N gedeeld door 60 mm², dus 120 MPa. De rek is 120/120 000 = 0,001. Maal 1 200 mm geeft 1,2 mm."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 1200,
+          "message": "De modulus moet in dezelfde spanningseenheid staan als de uitgerekende spanning. 120 GPa is 120 000 MPa."
+        }
+      ]
+    },
+    {
+      "id": "02-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Na doormeten en ontlasten van twee proefstukken heeft X blijvende rek en is Y terug op de beginlengte. Welke conclusie wordt door deze metingen gedragen?",
+      "answer": "X heeft tijdens dit belastingsverloop plastisch vervormd",
+      "solution": [
+        "De restrek na volledig ontlasten toont plastische vervorming in X. Y kan onder belasting elastisch vervormd zijn."
+      ],
+      "topics": [
+        "materials"
+      ],
+      "choices": [
+        "X heeft tijdens dit belastingsverloop plastisch vervormd",
+        "X en Y hebben dezelfde elasticiteitsmodulus",
+        "Y heeft geen rek ondervonden toen de last aanstond"
+      ],
+      "feedback": [
+        {
+          "answer": "X en Y hebben dezelfde elasticiteitsmodulus",
+          "message": "Uit terugveren en blijvende rek volgt geen waarde voor de elasticiteitsmodulus. Daarvoor heb je de beginhelling van beide curves nodig."
+        }
+      ]
+    },
+    {
+      "id": "02-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een horizontale plank is links star ingeklemd en aan het vrije einde omlaag belast. Aan welke zijde bij de inklemming moet je een doorlopende versterking voorzien als die uitsluitend voor de trekzone onder deze last bedoeld is?",
+      "answer": "Aan de bovenzijde",
+      "solution": [
+        "Boven bij de inklemming ligt bij deze belasting de buitenkant van de kromming. Daar ontstaat trek door buiging."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Aan de onderzijde omdat de last naar beneden werkt",
+        "Precies op de neutrale lijn",
+        "Aan de bovenzijde"
+      ],
+      "feedback": [
+        {
+          "answer": "Aan de onderzijde omdat de last naar beneden werkt",
+          "message": "Kijk naar de kromming bij de inklemming. Bij deze ondersteuning wordt de bovenkant langer."
+        }
+      ]
+    },
+    {
+      "id": "02-T09",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een uniforme ligger zakt 1 mm onder een middenlast op twee eenvoudige opleggingen. Een nieuwe ligger van hetzelfde materiaal heeft driemaal zoveel oppervlaktetraagheidsmoment en overspant dezelfde afstand. De middenlast wordt zesmaal zo groot. Welke doorbuiging volgt bij klein, lineair-elastisch vervormen?",
+      "answer": 2,
+      "solution": [
+        "De last wordt zesmaal groter en het oppervlaktetraagheidsmoment driemaal groter. De verhouding tussen de nieuwe en de oude doorbuiging is twee."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Een grotere doorsnedestijfheid verkleint de doorbuiging. Deel door de factor waarmee het oppervlaktetraagheidsmoment verandert."
+        }
+      ]
+    },
+    {
+      "id": "02-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een lang scharnierend opgelegd steunstaafje buigt zijdelings al uit bij een betrekkelijk lage drukkracht. Welke wijziging vergroot volgens het Euler-model de bezwijklast wanneer het latje verder gelijk blijft?",
+      "answer": "Voeg halverwege een steun toe die de relevante zijdelingse uitwijking afdoende tegenhoudt",
+      "solution": [
+        "De extra zijdelingse steun verkleint de vrije kniklengte en kan de kniklast verhogen."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Voeg halverwege een steun toe die de relevante zijdelingse uitwijking afdoende tegenhoudt",
+        "Vergroot de lengte tussen de eindsteunen zonder de doorsnede te wijzigen",
+        "Gebruik een ander materiaal met dezelfde modulus maar een lagere vloeigrens"
+      ],
+      "feedback": [
+        {
+          "answer": "Vergroot de lengte tussen de eindsteunen zonder de doorsnede te wijzigen",
+          "message": "Een grotere vrije lengte verlaagt de kritieke druklast. De lengte staat kwadratisch in de noemer."
+        }
+      ]
+    },
+    {
+      "id": "02-T11",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een brugdek draait heen en weer in de wind. Zet een kringloop van torsieflutter vanaf een eerste afwijking tot groei van de beweging in de juiste volgorde. Neem aan dat de stroming bij de draaiende beweging energie kan toevoegen.",
+      "answer": [
+        "Het dek draait een kleine hoek",
+        "De veranderde dekstand wijzigt de luchtstroming",
+        "De luchtkrachten leveren netto energie aan de beweging",
+        "De volgende draaiing wordt groter"
+      ],
+      "solution": [
+        "De beweging verandert de stroming. Als de resulterende krachten meer energie toevoegen dan de demping per cyclus afvoert, neemt de uitslag toe."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Het dek draait een kleine hoek",
+            "De luchtkrachten leveren netto energie aan de beweging",
+            "De veranderde dekstand wijzigt de luchtstroming",
+            "De volgende draaiing wordt groter"
+          ],
+          "message": "Voor de toegevoegde energie kijk je eerst naar de aangepaste stroming, daaruit volgen de veranderde krachten."
+        }
+      ]
+    },
+    {
+      "id": "02-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een werkplaats kiest tussen twee latten voor een demonstratief vakwerk. Een proef in zuivere trek laat zien dat beide staven bij de gekozen gebruikslast ruim onder hun vloeigrens zitten. De latten zullen in het vakwerk ook als slanke drukstaven dienen. Welke extra vergelijking is het meest verhelderend?",
+      "answer": "Een gecontroleerde drukproef met de beoogde vrije kniklengte en steuncondities",
+      "solution": [
+        "Een representatieve drukproef onderzoekt stabiliteit met de eindsteunen en de vrije lengte die het vakwerk bepaalt."
+      ],
+      "topics": [
+        "materials"
+      ],
+      "choices": [
+        "Een vergelijking van de breedte van de trekproefklemmen",
+        "Een gecontroleerde drukproef met de beoogde vrije kniklengte en steuncondities",
+        "Een tweede trekproef met een grotere kracht als enige controle"
+      ],
+      "feedback": [
+        {
+          "answer": "Een tweede trekproef met een grotere kracht als enige controle",
+          "message": "Een hogere trekkracht onderzoekt materiaalgedrag in trek. Zij geeft de drukstaaf niet de stabiliteitscondities die deze in het vakwerk heeft."
+        }
+      ]
+    },
+    {
+      "id": "02-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Twee identieke trekstroken delen 7 200 N exact gelijk. Elke strook is 20 mm breed, 3 mm dik en heeft een gat van 5 mm breed midden in de relevante dwarsdoorsnede. Bereken de gemiddelde nominale trekspanning door één netto doorsnede. De lokale spanning bij de gatwand wordt buiten beschouwing gelaten.",
+      "answer": 80,
+      "solution": [
+        "Elke strook krijgt 3 600 N. De netto-oppervlakte is 15 mm maal 3 mm, dus 45 mm². Delen geeft 80 MPa."
+      ],
+      "topics": [
+        "stress-strain"
+      ],
+      "unit": "MPa",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "60 MPa gebruikt de bruto doorsnede. Het gat neemt over de dikte 5 mm van de breedte weg."
+        }
+      ]
+    },
+    {
+      "id": "02-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een brugmodel moet bij 12 N in het midden maximaal 2 mm zakken en mag in het profiel maximaal 16 mm hoog zijn. A meet 18 mm hoog en zakt 0,8 mm. B meet 15 mm hoog en zakt 1,5 mm. C meet 12 mm hoog en zakt 2,5 mm. Welk model gaat als passend prototype door naar een herhaalproef?",
+      "answer": "B, omdat zijn gemeten hoogte en doorbuiging onder de grenzen vallen",
+      "solution": [
+        "B is de enige gemeten variant die beide eisen haalt. De herhaalproef onderzoekt of dat bij nieuwe exemplaren ook geldt."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "A, omdat zijn laagste doorbuiging de hoogteoverschrijding compenseert",
+        "C, omdat de laagste hoogte alle andere eisen overtreft",
+        "B, omdat zijn gemeten hoogte en doorbuiging onder de grenzen vallen"
+      ],
+      "feedback": [
+        {
+          "answer": "A, omdat zijn laagste doorbuiging de hoogteoverschrijding compenseert",
+          "message": "Elke eis werkt als afzonderlijke grens. De lage doorbuiging van A maakt het prototype niet lager."
+        }
+      ]
+    },
+    {
+      "id": "02-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een fabrikant verhoogt voor een lage toegangsbalk de vloeigrens zonder de modulus of de vorm te veranderen. De vorige uitvoering bleef volledig elastisch maar zakte bij dagelijkse belasting te ver door. Welke keuze past bij de oorzaak van het probleem?",
+      "answer": "Onderzoek een groter oppervlaktetraagheidsmoment of een kleinere vrije overspanning",
+      "solution": [
+        "Een grotere doorsnedestijfheid of kortere overspanning verlaagt de doorbuiging in het gebruikte elastische model. De hogere vloeigrens alleen doet dat niet."
+      ],
+      "topics": [
+        "structures"
+      ],
+      "choices": [
+        "Maak de overspanning langer terwijl alle andere gegevens gelijk blijven",
+        "Onderzoek een groter oppervlaktetraagheidsmoment of een kleinere vrije overspanning",
+        "Neem de hogere vloeigrens als bewijs dat de balk bij dezelfde last minder doorbuigt"
+      ],
+      "feedback": [
+        {
+          "answer": "Neem de hogere vloeigrens als bewijs dat de balk bij dezelfde last minder doorbuigt",
+          "message": "Onder de vloeigrens wordt de elastische doorbuiging in het eenvoudige model bepaald door E, I, last, ondersteuning en lengte."
+        }
+      ]
+    }
+  ]
+}

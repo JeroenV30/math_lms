@@ -1,20 +1,27 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie, Mens & maatschappij, Taal & communicatie en Filosofie is het eerste deel compleet. In de twee overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 138 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. In zeven van de acht overige kennisdomeinen is het eerste deel compleet. In Kunst & cultuur staat de eerste module klaar. De cursusplannen bevatten samen 136 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
 | Stap | Doel | Open modules |
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
-| 2 | De eerste delen in de twee resterende domeinen afmaken | 4 |
+| 2 | Het eerste deel van Kunst & cultuur afmaken | 2 |
 | 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 56 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **138** |
+| | **Totaal** | **136** |
 
-In stap 2 volgen nog Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
+We werken per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
 
-De volgende batch is Technologie & informatica 02–03.
+De volgende batch is Kunst & cultuur 02–03.
+
+## Afgerond · Gereedschap en machines
+
+Technologie & informatica 02–03 tellen samen 16 lessen, 66 oefeningen, 30 toetsvragen en vier diagrammen.
+
+- 02 · [Materialen en constructies](../content/domains/technologie-en-informatica/modules/02-materialen-en-constructies/module.json). Vanuit de Iron Bridge onderzoek je hoe krachten door een constructie lopen. Je berekent spanning, rek en doorbuiging en vergelijkt ontwerpen aan de hand van hun gebruikseisen.
+- 03 · [Ontwerpen en regelen](../content/domains/technologie-en-informatica/modules/03-ontwerpen-en-regelsystemen/module.json). Je onderzoekt de terugkoppeling van een stoommachine en een thermostaat. Met een interactieve positieregeling test je wanneer een wagen het doel nadert en wanneer de uitwijking groeit.
 
 ## Afgerond · Wat is filosofie?
 

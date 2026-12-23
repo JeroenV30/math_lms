@@ -572,7 +572,11 @@
     }
 
     .order-text {
-        @apply flex-1 hyphens-auto;
+        @apply flex-1;
+    }
+
+    .order-text, .choice > span, .exercise-question {
+        hyphens: auto;
         overflow-wrap: anywhere;
     }
 
