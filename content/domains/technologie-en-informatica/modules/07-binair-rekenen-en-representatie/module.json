@@ -3,10 +3,10 @@
   "slug": "binair-rekenen-en-representatie",
   "title": "Binair rekenen en representatie",
   "part": 3,
-  "status": "planned",
-  "historical_period": "17e – 20e eeuw",
+  "status": "available",
+  "historical_period": "17e – 21e eeuw",
   "estimated_difficulty": 2,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     1
   ],
@@ -16,6 +16,162 @@
     "information"
   ],
   "core_question": "Hoe kun je tekst, beeld en geluid met slechts twee symbolen vastleggen?",
-  "summary": "Van Leibniz tot Shannon; binaire en hexadecimale getallen, tekst, beelden en geluid als bits, en compressie en foutcorrectie.",
-  "lessons": []
+  "summary": "Reken met binaire en hexadecimale getallen, lees bytes als tekst, beeld of geluid en ontwerp een bericht dat binnen een ruimtebudget bestand is tegen fouten.",
+  "learning_goals": [
+    "Je kunt gehele getallen zonder teken tussen binair, decimaal en hexadecimaal omzetten, optellen en overloop verklaren.",
+    "Je kunt uitleggen hoe ASCII en UTF-8 bytes aan tekens koppelen, en het verschil tussen bytes en codepunten toepassen.",
+    "Je kunt de omvang van ruwe rasterbeelden en PCM-audio berekenen en de afwegingen rond afmetingen, bitdiepte en bemonstering uitleggen.",
+    "Je kunt bij een concrete gegevensreeks verliesloze compressie met bloklengtes beoordelen en uitleggen wanneer compressie met verlies geschikt is.",
+    "Je kunt foutdetectie en foutcorrectie onderscheiden en onder een gegeven foutmodel een keuze maken tussen pariteit, herhaling en herstel met controlebits.",
+    "Je kunt vanuit eisen een berichtindeling ontwerpen en die op lengte, leesbaarheid en foutgedrag testen."
+  ],
+  "glossary": [
+    {
+      "term": "Bit",
+      "definition": "Positie met twee mogelijke waarden, geschreven als 0 en 1."
+    },
+    {
+      "term": "Byte",
+      "definition": "Groep van acht bits."
+    },
+    {
+      "term": "Plaatswaarde",
+      "definition": "Gewicht dat een cijfer aan zijn positie in een getalnotatie ontleent."
+    },
+    {
+      "term": "Hexadecimaal",
+      "definition": "Getalnotatie met grondtal zestien en cijfers 0 tot en met 9 en A tot en met F."
+    },
+    {
+      "term": "Overloop",
+      "definition": "Situatie waarin de exacte uitkomst meer posities nodig heeft dan de beschikbare opslagbreedte."
+    },
+    {
+      "term": "Representatie",
+      "definition": "Afspraak om gegevens met bepaalde symbolen en een bepaalde indeling vast te leggen."
+    },
+    {
+      "term": "ASCII",
+      "definition": "Tabel voor tekencodes van zeven bits."
+    },
+    {
+      "term": "Codepunt",
+      "definition": "Nummer dat binnen Unicode aan een positie in de tekentabel is toegewezen."
+    },
+    {
+      "term": "UTF-8",
+      "definition": "Codering die Unicode-codepunten als één tot vier bytes opslaat."
+    },
+    {
+      "term": "Raster",
+      "definition": "Rechthoekig veld waarin iedere positie één pixel of cel bevat."
+    },
+    {
+      "term": "Bemonstering",
+      "definition": "Het meten van een signaal op gekozen tijdstippen."
+    },
+    {
+      "term": "Kwantisatie",
+      "definition": "Het toewijzen van een gemeten hoogte aan een van de beschikbare niveaus."
+    },
+    {
+      "term": "Bitdiepte",
+      "definition": "Aantal bits waarmee een sample of pixelwaarde wordt beschreven."
+    },
+    {
+      "term": "PCM",
+      "definition": "Representatie van een signaal als opeenvolgende binaire codes voor gekwantiseerde samples."
+    },
+    {
+      "term": "Verliesloze compressie",
+      "definition": "Codering die uit de compacte vorm exact dezelfde digitale invoer kan reconstrueren."
+    },
+    {
+      "term": "Pariteitsbit",
+      "definition": "Extra bit dat het totale aantal enen in een controlewoord even of juist oneven maakt."
+    },
+    {
+      "term": "Foutcorrectie",
+      "definition": "Het herstellen van een gewijzigd patroon binnen de grenzen van een afgesproken foutmodel."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Aantal bitpatronen",
+      "latex": "N=2^n",
+      "usage": "Aantal mogelijke standen van n onafhankelijke bits."
+    },
+    {
+      "name": "Ruwe rasterinhoud",
+      "latex": "L=w\\cdot h\\cdot b",
+      "usage": "Omvang in bits bij breedte w en hoogte h in pixels en b bits per pixel, zonder kop of opvulling."
+    },
+    {
+      "name": "PCM-gegevenssnelheid",
+      "latex": "R=f_s\\cdot b\\cdot c",
+      "usage": "Bits per seconde bij samplefrequentie per kanaal, bitdiepte en aantal kanalen, zonder opvulling."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "A in een tabel",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "getallen-en-bits",
+      "title": "Getallen en bits",
+      "file": "02-getallen-en-bits.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "tekst-en-beeld",
+      "title": "Tekst en rasterbeelden",
+      "file": "03-tekst-en-beeld.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geluid-en-bemonstering",
+      "title": "Geluid en bemonstering",
+      "file": "04-geluid-en-bemonstering.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "compressie-en-foutcorrectie",
+      "title": "Compressie en foutcorrectie",
+      "file": "05-compressie-en-foutcorrectie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Van rekenpatroon tot communicatiecode",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerp een inspectiebericht",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "leibniz-explication-arithmetique-binaire-1705",
+    "shannon-mathematical-theory-communication-1948",
+    "hamming-error-detecting-and-correcting-codes-1950",
+    "rfc-20-ascii-1969",
+    "rfc-3629-utf8-2003"
+  ],
+  "people": [
+    "leibniz",
+    "claude-shannon",
+    "richard-hamming"
+  ]
 }

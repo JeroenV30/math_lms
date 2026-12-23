@@ -1,0 +1,887 @@
+{
+  "exercises": [
+    {
+      "type": "numeric",
+      "question": "Een teller bewaart het bitpatroon `00011010` als een geheel getal zonder teken, met het hoogste gewicht links. Hoeveel voorwerpen zijn geteld?",
+      "answer": 26,
+      "unit": "voorwerpen",
+      "hints": [
+        "Zoek de enen bij de plaatsgewichten 16, 8 en 2."
+      ],
+      "solution": [
+        "16 + 8 + 2 = 26 voorwerpen."
+      ],
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Neem ook het gewicht 16 mee. Een positie telt mee zodra er een 1 staat."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-001",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een schakelpaneel gebruikt 6 onafhankelijke bits. Hoeveel verschillende patronen kan het paneel tonen?",
+      "answer": 64,
+      "unit": "patronen",
+      "hints": [
+        "Iedere extra positie verdubbelt het aantal mogelijkheden."
+      ],
+      "solution": [
+        "Zes onafhankelijke keuzes geven 2⁶ = 64 patronen."
+      ],
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "32 hoort bij vijf bits. Het zesde bit verdubbelt de uitkomst."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-002",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "choice",
+      "question": "Wat verandert wanneer een teller de binaire getalswaarde `10110` met twee nullen aan de linkerkant afdrukt?",
+      "choices": [
+        "Zijn decimale waarde verdubbelt.",
+        "De schrijfwijze wordt langer.",
+        "De posities van de enen ten opzichte van rechts schuiven op.",
+        "De byte krijgt een nieuwe getalswaarde."
+      ],
+      "answer": "De schrijfwijze wordt langer.",
+      "hints": [
+        "Volg één 1 en tel vanaf de rechterrand."
+      ],
+      "solution": [
+        "De oorspronkelijke bits houden hun plaatsgewichten. De twee nieuwe posities dragen nul bij."
+      ],
+      "feedback": [
+        {
+          "answer": "De posities van de enen ten opzichte van rechts schuiven op.",
+          "message": "Links aangevulde nullen houden de afstand van elke bestaande positie tot de rechterrand gelijk."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-003",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een byte heeft de waarde 18 zonder teken. Je zet het uitgeschakelde bit met gewicht 64 aan. Wat is de nieuwe stand van de teller?",
+      "answer": 82,
+      "unit": "tellingen",
+      "hints": [
+        "Schakel je een nul in, dan komt het gewicht erbij."
+      ],
+      "solution": [
+        "De nieuwe stand is 18 + 64 = 82 tellingen."
+      ],
+      "feedback": [
+        {
+          "answer": 64,
+          "message": "De oude enen blijven staan. Hun gewichten tellen nog mee."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-004",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een vierbitsteller bewaart de laagste vier bits. Hij staat op 13 en ontvangt 6 nieuwe tellingen. Welke stand is daarna zichtbaar?",
+      "answer": 3,
+      "unit": "tellingen",
+      "hints": [
+        "De cyclus loopt van 0 tot en met 15."
+      ],
+      "solution": [
+        "De exacte som is 19 en per cyclus gaan er 16 tellingen voorbij. De teller toont 19 − 16 = 3."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Na 15 gaat de teller naar 0. De cyclus duurt dus 16 stappen."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-005",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "choice",
+      "question": "Een scherm toont als som van twee vierbitsgetallen `1110 + 0101 = 0011`. Welk model verklaart die uitkomst?",
+      "choices": [
+        "De teller behoudt de vier hoogste bits.",
+        "Het scherm wisselt het teken van de som.",
+        "Het scherm behandelt de cijfers als hexadecimaal.",
+        "De hoogste overdracht is weggelaten."
+      ],
+      "answer": "De hoogste overdracht is weggelaten.",
+      "hints": [
+        "Reken eerst uit hoeveel veertien plus vijf is."
+      ],
+      "solution": [
+        "De volledige uitkomst is binair 10011. Alleen de laagste vier bits leveren 0011."
+      ],
+      "feedback": [
+        {
+          "answer": "De teller behoudt de vier hoogste bits.",
+          "message": "De vier hoogste bits zouden 1001 vormen. Hier blijft juist 0011 staan."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-006",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een meter encodeert de hoeveelheid ontvangen pulsen zonder teken als `0x2F`. Hoeveel pulsen zijn ontvangen?",
+      "answer": 47,
+      "unit": "pulsen",
+      "hints": [
+        "F is 15. Links staat het aantal groepen van zestien."
+      ],
+      "solution": [
+        "2 × 16 + 15 = 47 pulsen."
+      ],
+      "feedback": [
+        {
+          "answer": 215,
+          "message": "Plaatswaarden in hexadecimaal werken met groepen van zestien. Je plakt de waarden van de cijfers niet achter elkaar."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-007",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "choice",
+      "question": "Welke hexadecimale weergave heeft de binaire byte `01110011`?",
+      "choices": [
+        "0x73",
+        "0x37",
+        "0xE3",
+        "0x71"
+      ],
+      "answer": "0x73",
+      "hints": [
+        "Deel de byte in twee groepen van vier bits."
+      ],
+      "solution": [
+        "De eerste groep 0111 is 7. De tweede groep 0011 is 3."
+      ],
+      "feedback": [
+        {
+          "answer": "0x37",
+          "message": "De eerste groep krijgt de hoogste hexadecimale plaats."
+        }
+      ],
+      "topics": [
+        "binary"
+      ],
+      "id": "07-008",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "choice",
+      "question": "Een formaat markeert een veld als ASCII-tekst. Het veld bevat één byte met getalswaarde 53. ASCII geeft aan het teken 5 de code 53. Wat geeft de tekstlezer weer?",
+      "choices": [
+        "Het tekstteken 53",
+        "Een leeg veld",
+        "Het tekstteken 5",
+        "De binaire notatie van 53"
+      ],
+      "answer": "Het tekstteken 5",
+      "hints": [
+        "De leesregel verwijst naar de tabel met tekens."
+      ],
+      "solution": [
+        "De getalswaarde 53 verwijst in ASCII naar het teken 5."
+      ],
+      "feedback": [
+        {
+          "answer": "Het tekstteken 53",
+          "message": "53 kan een getalswaarde van de byte zijn. De tabel koppelt er één tekstteken aan."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-009",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een ASCII-bestand bevat precies 44 letters en 7 spaties. Per teken is één byte gebruikt en er is geen kop. Hoe groot is de inhoud?",
+      "answer": 51,
+      "unit": "bytes",
+      "hints": [
+        "Voor de opslag nemen letters en spaties evenveel ruimte per teken."
+      ],
+      "solution": [
+        "44 + 7 = 51 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 44,
+          "message": "De spaties hebben ook een toegewezen ASCII-code."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-010",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een veld bevat letterlijk de tekst `café` met de vooraf samengestelde é. De eerste drie letters vragen in UTF-8 elk één byte, é vraagt twee bytes. Hoeveel opslag vraagt dit veld?",
+      "answer": 5,
+      "unit": "bytes",
+      "hints": [
+        "Tel de bytebehoefte van alle vier de codepunten op."
+      ],
+      "solution": [
+        "De drie ASCII-letters en é vragen samen 3 + 2 = 5 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier is het aantal codepunten. Voor dit woord vraagt één codepunt twee bytes."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-011",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "choice",
+      "question": "Een apparaat kapt een UTF-8-veld direct na de eerste byte van een codepunt dat twee bytes nodig heeft. Welk probleem ontstaat?",
+      "choices": [
+        "Het laatste codepunt is onvolledig.",
+        "De eerdere codepunten veranderen van waarde.",
+        "De bytevolgorde van de hele tekst wordt omgekeerd.",
+        "Het veld wordt automatisch ASCII."
+      ],
+      "answer": "Het laatste codepunt is onvolledig.",
+      "hints": [
+        "De ontvanger kan aan de beginbyte zien dat een vervolgbyte wordt verwacht."
+      ],
+      "solution": [
+        "De beginbyte vraagt om één vervolgbyte die ontbreekt. De resterende reeks eindigt ongeldig."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerdere codepunten veranderen van waarde.",
+          "message": "Dit knippunt raakt het laatste codepunt. Volledige eerdere codepunten blijven leesbaar."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-012",
+      "mode": "guided",
+      "difficulty": 1
+    },
+    {
+      "type": "numeric",
+      "question": "Een kaart gebruikt 40 kolommen en 24 rijen. Een pixel kost 1 bit. Hoeveel bytes vraagt het aaneengesloten raster zonder kop?",
+      "answer": 120,
+      "unit": "bytes",
+      "hints": [
+        "Bereken het aantal pixels en deel het aantal bits daarna door acht."
+      ],
+      "solution": [
+        "40 × 24 = 960 pixels. Dat kost 960 bit of 120 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 960,
+          "message": "960 is de grootte in bits. Groepeer de bits per acht voor bytes."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-013",
+      "mode": "guided",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "Een lezer krijgt 48 pixelwaarden in de juiste volgorde. Het raster heeft geen kop. Welke informatie is nodig om te weten waar bij weergave telkens een nieuwe rij begint?",
+      "choices": [
+        "Het aantal bits dat voor elke kleur is gebruikt",
+        "De waarde die zwart voorstelt",
+        "Het aantal verschillende kleuren",
+        "De breedte van het raster"
+      ],
+      "answer": "De breedte van het raster",
+      "hints": [
+        "De leesregel moet aangeven na hoeveel pixels je opnieuw links begint."
+      ],
+      "solution": [
+        "De breedte bepaalt hoeveel waarden de ontvanger per rij gebruikt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal bits dat voor elke kleur is gebruikt",
+          "message": "Bitdiepte helpt om pixels te scheiden. Om de overgang tussen de rijen te bepalen heb je de breedte nodig."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-014",
+      "mode": "guided",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een werkbuffer van 128 bij 64 pixels schrijft drie kanalen van acht bits per pixel zonder kop of opvulbytes. Hoeveel bytes gebruikt de buffer?",
+      "answer": 24576,
+      "unit": "bytes",
+      "hints": [
+        "Elk kanaal van acht bits is één byte."
+      ],
+      "solution": [
+        "128 × 64 × 3 = 24.576 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 8192,
+          "message": "8.192 is het aantal pixels. Iedere pixel krijgt drie bytes."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-015",
+      "mode": "guided",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "Een archief wil de precieze pixelwaarden behouden en ook een leesbare beschrijving van de rasterafmetingen in het bestand bewaren. Welke aanpak past het best?",
+      "choices": [
+        "Geef de gegevens dezelfde naam als de camera.",
+        "Gebruik een verliesloos rasterformaat met afmetingen in de bestandskop.",
+        "Bewaar alleen een verkleinde versie met dezelfde verhouding.",
+        "Noteer de afmetingen en sla per vier pixels één gemiddelde waarde op."
+      ],
+      "answer": "Gebruik een verliesloos rasterformaat met afmetingen in de bestandskop.",
+      "hints": [
+        "Het bestand moet gegevens én voldoende context bevatten om het raster opnieuw te vormen."
+      ],
+      "solution": [
+        "Een verliesloos rasterformaat kan de pixelwaarden behouden en de rasterafmetingen bij de inhoud bewaren."
+      ],
+      "feedback": [
+        {
+          "answer": "Noteer de afmetingen en sla per vier pixels één gemiddelde waarde op.",
+          "message": "Afmetingen helpen bij het lezen, maar de vier oorspronkelijke pixelwaarden gaan bij middelen verloren."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-016",
+      "mode": "guided",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een recorder meet per kanaal 12.000 samples per seconde. Hij neemt mono 5 seconden op. Hoeveel samples staan er in de opname?",
+      "answer": 60000,
+      "unit": "samples",
+      "hints": [
+        "Mono betekent één kanaal."
+      ],
+      "solution": [
+        "12.000 samples/s × 5 s = 60.000 samples."
+      ],
+      "feedback": [
+        {
+          "answer": 12000,
+          "message": "Dat is het aantal samples in één seconde. De opname duurt vijf seconden."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-017",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "Een sinus maakt tussen elk opeenvolgend paar meetmomenten precies één volle trilling. Waarom kunnen alle meetwaarden gelijk zijn terwijl het signaal verandert?",
+      "choices": [
+        "De bitdiepte is in dit geval altijd nul.",
+        "De omzetter meet dan noodzakelijk te snel.",
+        "Ieder meetmoment treft dezelfde fase.",
+        "Het signaal is tijdens de meting doorlopend constant."
+      ],
+      "answer": "Ieder meetmoment treft dezelfde fase.",
+      "hints": [
+        "Bedenk waar een golf na precies één volledige periode uitkomt."
+      ],
+      "solution": [
+        "Eén volle trilling brengt de sinus terug naar dezelfde fase en daarmee naar dezelfde waarde."
+      ],
+      "feedback": [
+        {
+          "answer": "Het signaal is tijdens de meting doorlopend constant.",
+          "message": "Alleen de gemeten waarden kunnen gelijk zijn. Tussen die metingen verandert de sinus."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-018",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een digitaal meetapparaat gebruikt een bitdiepte van 10 bit en wijst ieder patroon toe aan één niveau. Hoeveel niveaus heeft het?",
+      "answer": 1024,
+      "unit": "niveaus",
+      "hints": [
+        "Tien bits geven tien onafhankelijke keuzes uit twee waarden."
+      ],
+      "solution": [
+        "2¹⁰ = 1.024 niveaus."
+      ],
+      "feedback": [
+        {
+          "answer": 1023,
+          "message": "De code 0 telt ook mee. 1.023 is de hoogste getalswaarde in deze reeks, dus er zijn 1.024 niveaus."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-019",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "De bitdiepte van een recorder stijgt van 8 naar 12 bits. De samplefrequentie, het aantal kanalen en het bereik van de ingang blijven gelijk. Wat verandert?",
+      "choices": [
+        "De niveaus voor afronding liggen dichter bij elkaar.",
+        "Het bereik wordt breder.",
+        "De hoogste vast te leggen frequentie verdubbelt.",
+        "De recorder meet minder vaak per seconde."
+      ],
+      "answer": "De niveaus voor afronding liggen dichter bij elkaar.",
+      "hints": [
+        "Extra bitpatronen verdelen hetzelfde meetbereik in meer niveaus."
+      ],
+      "solution": [
+        "Met meer niveaus in hetzelfde bereik liggen naburige waarden dichter bij elkaar."
+      ],
+      "feedback": [
+        {
+          "answer": "De hoogste vast te leggen frequentie verdubbelt.",
+          "message": "De bovengrens voor frequentie hangt af van de samplefrequentie. Die is hier gelijk gebleven."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-020",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een mono-opname gebruikt ongecomprimeerde PCM met 16.000 samples per seconde en 16 bit per sample. Hoeveel bits per seconde schrijft de recorder zonder opvulling?",
+      "answer": 256000,
+      "unit": "bit/s",
+      "hints": [
+        "Vermenigvuldig het aantal samples per seconde met de bits per sample."
+      ],
+      "solution": [
+        "16.000 × 16 = 256.000 bit/s."
+      ],
+      "feedback": [
+        {
+          "answer": 32000,
+          "message": "32.000 hoort bij bytes per seconde. De vraag vraagt om bits per seconde."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-021",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een ongecomprimeerde stereo-opname duurt 8 s, met 8.000 samples per seconde per kanaal en 16 bit per sample. Hoeveel bytes vraagt de opname zonder kop of opvulling?",
+      "answer": 256000,
+      "unit": "bytes",
+      "hints": [
+        "Er zijn twee kanalen en elke sample vraagt twee bytes."
+      ],
+      "solution": [
+        "8 × 8.000 × 2 × 2 = 256.000 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 128000,
+          "message": "Dit is de opslag voor één kanaal. Stereo gebruikt er in deze opname twee."
+        }
+      ],
+      "topics": [
+        "representation"
+      ],
+      "id": "07-022",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "numeric",
+      "question": "Een rij van 36 ruwe pixels gebruikt één byte per pixel. Bij RLE zijn er 6 blokken. Elk RLE-paar bestaat uit 1 byte voor de kleur en 1 byte voor de bloklengte. Hoeveel bytes bespaart RLE zonder kop?",
+      "answer": 24,
+      "unit": "bytes",
+      "hints": [
+        "Trek de gecomprimeerde grootte van de oorspronkelijke rij af."
+      ],
+      "solution": [
+        "36 − (6 × 2) = 24 bytes."
+      ],
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "12 bytes is de gecomprimeerde grootte. De besparing meet het verschil met de oorspronkelijke grootte."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-023",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "Wanneer vergroot een RLE-formaat met twee bytes per blok zeker de opslag van een rij met één byte per ruwe pixel?",
+      "choices": [
+        "Als elk blok vijf pixels lang is.",
+        "Als een lange rij overal dezelfde pixelwaarde heeft.",
+        "Als de gemiddelde bloklengte meer dan twee pixels bedraagt.",
+        "Als iedere pixel afwijkt van zijn directe voorganger."
+      ],
+      "answer": "Als iedere pixel afwijkt van zijn directe voorganger.",
+      "hints": [
+        "Vergelijk bij korte blokken bytes per pixel."
+      ],
+      "solution": [
+        "Bij wisselende buren is elk blok één pixel. RLE bewaart dan twee bytes per oorspronkelijke byte."
+      ],
+      "feedback": [
+        {
+          "answer": "Als de gemiddelde bloklengte meer dan twee pixels bedraagt.",
+          "message": "Meer dan twee pixels per blok betekent dat twee bytes per blok gemiddeld ruimte winnen."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-024",
+      "mode": "independent",
+      "difficulty": 2
+    },
+    {
+      "type": "choice",
+      "question": "Een restaurator wil later alle afzonderlijke grijswaarden uit een opgeslagen scan kunnen teruglezen. Welke keuze past daarbij?",
+      "choices": [
+        "Vervang elke rij door de gemiddelde helderheid voor die rij.",
+        "Gebruik verliesloze compressie.",
+        "Kies dezelfde afmetingen met minder grijsniveaus.",
+        "Verwijder willekeurig kleine verschillen uit de scan."
+      ],
+      "answer": "Gebruik verliesloze compressie.",
+      "hints": [
+        "Denk aan wat de restaurator na uitpakken uit het bestand moet kunnen halen."
+      ],
+      "solution": [
+        "Een verliesloze methode geeft de opgeslagen waarden exact terug."
+      ],
+      "feedback": [
+        {
+          "answer": "Kies dezelfde afmetingen met minder grijsniveaus.",
+          "message": "Gelijke afmetingen bewaren de plaats van de pixels. Met minder grijsniveaus kun je oorspronkelijke waarden verliezen."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-025",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "order",
+      "question": "Zet de stappen in de volgorde waarin een apparaat een verliesloos gecomprimeerde rij inspectiewaarden met een foutcontrole verzendt en ontvangt. De ontvanger meldt een fout aan de zender voordat hij verder werkt.",
+      "answer": [
+        "Codeer de meetwaarden als bytes",
+        "Comprimeer de reeks",
+        "Voeg controlebits toe",
+        "Verzend het bericht",
+        "Controleer het ontvangen bericht",
+        "Pak de geldige inhoud uit"
+      ],
+      "hints": [
+        "Denk na over welke reeks je bij de ontvanger eerst wilt controleren."
+      ],
+      "solution": [
+        "De controlebits beschermen de verstuurde gecomprimeerde reeks. De ontvanger controleert die en pakt daarna uit."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Codeer de meetwaarden als bytes",
+            "Voeg controlebits toe",
+            "Comprimeer de reeks",
+            "Verzend het bericht",
+            "Controleer het ontvangen bericht",
+            "Pak de geldige inhoud uit"
+          ],
+          "message": "Controlebits horen bij de reeks die daadwerkelijk wordt verstuurd. Voeg ze na de compressie toe."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-026",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "question": "Een ontvanger gebruikt even pariteit. Het ontvangen woord is `1011010`, inclusief pariteitsbit. Hoeveel enen telt hij?",
+      "answer": 4,
+      "unit": "enen",
+      "hints": [
+        "Tel alle enen in het hele ontvangen woord."
+      ],
+      "solution": [
+        "Er staan vier enen. De pariteit is dus geldig."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Voor pariteit tellen alle posities mee, ook de positie van het pariteitsbit."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-027",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "choice",
+      "question": "Een code gebruikt één bit voor even pariteit. Een geldig woord verandert tijdens transport op precies twee bitposities en op geen andere. Wat meldt de pariteitscontrole?",
+      "choices": [
+        "Het ontvangen woord heeft geldige pariteit.",
+        "De ontvanger vindt precies één foute positie.",
+        "De ontvanger herstelt beide bits.",
+        "Het woord heeft altijd oneven pariteit."
+      ],
+      "answer": "Het ontvangen woord heeft geldige pariteit.",
+      "hints": [
+        "Elke omkering wisselt tussen even en oneven."
+      ],
+      "solution": [
+        "Na twee wisselingen is de pariteit weer even. De controle merkt de verandering niet op."
+      ],
+      "feedback": [
+        {
+          "answer": "Het woord heeft altijd oneven pariteit.",
+          "message": "Een oneven aantal omkeringen maakt de pariteit oneven. Twee wisselingen doen dat niet."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-028",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "question": "Een apparaat stuurt een kaart van 20 bij 6 cellen, met één bit per cel. Het voegt 14 kopbits en één controlebit voor het hele woord toe. Hoe lang is het bericht?",
+      "answer": 135,
+      "unit": "bit",
+      "hints": [
+        "Vermenigvuldig eerst de afmetingen en tel daarna de extra bits op."
+      ],
+      "solution": [
+        "20 × 6 + 14 + 1 = 135 bit."
+      ],
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "120 is alleen de inhoud. Ook de kop en het controlebit worden verstuurd."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-029",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "numeric",
+      "question": "Een zender heeft een bericht van 19 bits en herhaalt ieder bit driemaal. Hoeveel bits stuurt hij in totaal?",
+      "answer": 57,
+      "unit": "bit",
+      "hints": [
+        "Elk origineel bit levert een eigen groepje van drie bits."
+      ],
+      "solution": [
+        "19 × 3 = 57 bits."
+      ],
+      "feedback": [
+        {
+          "answer": 38,
+          "message": "38 is de extra bescherming bovenop de oorspronkelijke 19 bits. Gevraagd wordt de totale lengte."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-030",
+      "mode": "independent",
+      "difficulty": 3
+    },
+    {
+      "type": "choice",
+      "question": "Een meetstation stuurt berichten met een vaste tijdslimiet. Er is een betrouwbaar retourkanaal en een tweede poging past in de planning. Een enkele bitfout moet altijd ontdekt worden. Welke keuze besteedt het minst aan extra bits in iedere eerste poging?",
+      "choices": [
+        "Stuur iedere byte twee keer en vergelijk de twee versies.",
+        "Stuur ieder bit drie keer en kies bij ontvangst de meerderheid.",
+        "Voeg één pariteitsbit toe en vraag een nieuwe poging bij een afwijking.",
+        "Zend met twee verschillende verliesloze compressiemethoden."
+      ],
+      "answer": "Voeg één pariteitsbit toe en vraag een nieuwe poging bij een afwijking.",
+      "hints": [
+        "De ontvanger mag een ongeldige poging afwijzen en later een nieuwe aannemen."
+      ],
+      "solution": [
+        "Pariteit detecteert één omkering met één extra bit. Het retourkanaal maakt herhaling mogelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Stuur ieder bit drie keer en kies bij ontvangst de meerderheid.",
+          "message": "Driemaal herhalen kan een fout direct herstellen maar vraagt twee extra bits per bestaand bit."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-031",
+      "mode": "challenge",
+      "difficulty": 4
+    },
+    {
+      "type": "order",
+      "question": "Een inspectiesysteem gebruikt vaste berichten met even pariteit. Zet de stappen in volgorde, van het vastleggen van de meting tot het bewaren van een goedgekeurd resultaat.",
+      "answer": [
+        "Maak het raster van de meting",
+        "Schrijf kop en raster in afgesproken volgorde",
+        "Bereken en voeg het pariteitsbit toe",
+        "Verzend het controlewoord",
+        "Controleer de ontvangen pariteit",
+        "Bewaar het raster bij geldige pariteit"
+      ],
+      "hints": [
+        "De pariteitscontrole moet ook de kop omvatten en gaat vooraf aan bewaren."
+      ],
+      "solution": [
+        "De kop en het raster bepalen de uitgezonden pariteit. De ontvanger wacht op een goede controle voordat het raster wordt bewaard."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Maak het raster van de meting",
+            "Bereken en voeg het pariteitsbit toe",
+            "Schrijf kop en raster in afgesproken volgorde",
+            "Verzend het controlewoord",
+            "Controleer de ontvangen pariteit",
+            "Bewaar het raster bij geldige pariteit"
+          ],
+          "message": "Als je voor de kop de pariteit berekent, controleer je de kop niet goed mee."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-032",
+      "mode": "independent",
+      "difficulty": 4
+    },
+    {
+      "type": "numeric",
+      "question": "Een code gebruikt pariteitscontroles met gewichten 1, 2, 4, 8, 16, 32 en 64. Onder de aanname van één fout is het positienummer gelijk aan de som van de gewichten van de mislukte controles. Alleen 64, 16 en 2 mislukken. Welke positie moet de ontvanger omkeren?",
+      "answer": 82,
+      "unit": "positienummer",
+      "hints": [
+        "Tel alleen de gewichten van de mislukte controles op."
+      ],
+      "solution": [
+        "64 + 16 + 2 = 82. De ontvanger keert positie 82 om."
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Gewicht 2 hoort ook bij de mislukte controles en telt mee."
+        }
+      ],
+      "topics": [
+        "information"
+      ],
+      "id": "07-033",
+      "mode": "challenge",
+      "difficulty": 5
+    }
+  ]
+}

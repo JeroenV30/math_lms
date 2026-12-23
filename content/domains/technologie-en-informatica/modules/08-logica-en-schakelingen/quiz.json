@@ -1,0 +1,389 @@
+{
+  "title": "Hoofdstuktoets – Logica en rekenkundige schakelingen",
+  "intro": "15 vragen over poorten, optellers, geheugen en het ontwerpen van logische schakelingen.",
+  "questions": [
+    {
+      "id": "08-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een kast toont alleen een waarschuwing als precies één van twee controlemeldingen hoog is. Welke poort past bij deze waarschuwing?",
+      "answer": "XOR",
+      "solution": [
+        "XOR geeft 1 voor $01$ en $10$."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "OR",
+        "AND",
+        "Een NAND-poort",
+        "XOR"
+      ],
+      "feedback": [
+        {
+          "answer": "OR",
+          "message": "OR geeft ook 1 voor $11$."
+        }
+      ]
+    },
+    {
+      "id": "08-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een apparaat heeft zeven onafhankelijke binaire ingangen. Hoeveel verschillende invoerpatronen heeft het?",
+      "answer": 128,
+      "solution": [
+        "$2^7=128$ patronen."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "patronen",
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Elke extra ingang verdubbelt het aantal patronen."
+        }
+      ]
+    },
+    {
+      "id": "08-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lamp moet alleen branden als twee toestemmingen allebei ontbreken. Welke poort sluit je rechtstreeks aan op de twee toestemmingssignalen?",
+      "answer": "Een NOR-poort",
+      "solution": [
+        "NOR keert OR om en geeft uitsluitend 1 bij $00$."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "Een NOR-poort",
+        "AND",
+        "XOR",
+        "Een NAND-poort"
+      ],
+      "feedback": [
+        {
+          "answer": "Een NAND-poort",
+          "message": "NAND geeft ook 1 wanneer slechts één toestemming ontbreekt."
+        }
+      ]
+    },
+    {
+      "id": "08-T04",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de datastappen voor één binaire kolom hoger dan de eenheden. Begin direct zodra de inkomende overdracht beschikbaar is en eindig met doorgifte aan nog een hogere kolom.",
+      "answer": [
+        "Voer de inkomende overdracht met de twee kolombits in.",
+        "Bereken het aantal enen van de drie ingangen.",
+        "Splits het totaal in een restbit en een nieuw overdrachtsbit.",
+        "Geef het nieuwe overdrachtsbit door."
+      ],
+      "solution": [
+        "Het totaal volgt uit de drie invoeren en wordt uitgedrukt met de eigen plaats en de overdracht naar de hogere plaats."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken het aantal enen van de drie ingangen.",
+            "Voer de inkomende overdracht met de twee kolombits in.",
+            "Splits het totaal in een restbit en een nieuw overdrachtsbit.",
+            "Geef het nieuwe overdrachtsbit door."
+          ],
+          "message": "De inkomende overdracht is nodig om het juiste aantal enen te bepalen."
+        }
+      ]
+    },
+    {
+      "id": "08-T05",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een volledige opteller is de uitgaande overdracht 1 en het sombit 1. Hoeveel enen zaten er op de drie ingangen?",
+      "answer": 3,
+      "solution": [
+        "Het bitpaar stelt $2\\cdot1+1=3$ voor."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "enen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De overdracht telt voor twee. Het sombit telt als nog één eenheid."
+        }
+      ]
+    },
+    {
+      "id": "08-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee parallelle hulpcontacten staan op dezelfde aansluitpunten. Je vergelijkt een doorgangsmodel met Shannons belemmeringsmodel. Wanneer voorspellen beide modellen een onderbroken pad?",
+      "answer": "De beide contacten staan open.",
+      "solution": [
+        "Alleen als beide takken open zijn bestaat er geen doorgang. Dit is belemmering 1 en doorgangswaarde 0."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "choices": [
+        "Het ene contact staat open en het andere dicht.",
+        "De beide contacten staan open.",
+        "Beide contacten hebben belemmeringswaarde 0.",
+        "Eén contact heeft doorgangswaarde 1."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide contacten hebben belemmeringswaarde 0.",
+          "message": "Belemmeringswaarde 0 staat voor een gesloten contact. Bij twee gesloten contacten is er doorgang."
+        }
+      ]
+    },
+    {
+      "id": "08-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een proef krijgt een poort $Y=A\\oplus B$ alle vier mogelijke invoerparen precies eenmaal. Hoeveel keer geeft hij 0?",
+      "answer": 2,
+      "solution": [
+        "De gelijke paren $00$ en $11$ geven 0."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Niet alleen twee nullen, ook twee enen leveren twee gelijke ingangen."
+        }
+      ]
+    },
+    {
+      "id": "08-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een opteller voegt bij een drie-bitswoord de waarde 1. Het woord is 111. Welke drie sombits en extra uitgaande overdracht moet het ontwerp leveren?",
+      "answer": "Sombits 000, extra overdracht 1.",
+      "solution": [
+        "Zeven plus één geeft acht. In iedere kolom krijgt het sombit waarde 0 en ontstaat overdracht naar de volgende plaats."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "choices": [
+        "Sombits 111, extra overdracht 0.",
+        "Sombits 001, extra overdracht 1.",
+        "Sombits 000, extra overdracht 1.",
+        "Sombits 000, extra overdracht 0."
+      ],
+      "feedback": [
+        {
+          "answer": "Sombits 000, extra overdracht 0.",
+          "message": "Met drie sombits lees je onderaan inderdaad 000. De extra uitgang draagt de waarde acht."
+        }
+      ]
+    },
+    {
+      "id": "08-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de gebeurtenissen op een pad tussen twee stijgende-flankgestuurde registers. Begin met de vertrekkende klokflank en eindig met het overnemen van de berekende waarde.",
+      "answer": [
+        "Het eerste register krijgt zijn actieve flank.",
+        "De nieuwe uitgang van het eerste register wordt geldig.",
+        "De uitkomst van het combinatorische pad stabiliseert bij de volgende D-ingang.",
+        "De volgende actieve flank legt de nieuwe waarde vast."
+      ],
+      "solution": [
+        "Na de vertrekflank wordt de nieuwe registeruitgang geldig. Het combinatorische pad heeft vervolgens tijd nodig om de volgende ingang te stabiliseren."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De nieuwe uitgang van het eerste register wordt geldig.",
+            "Het eerste register krijgt zijn actieve flank.",
+            "De uitkomst van het combinatorische pad stabiliseert bij de volgende D-ingang.",
+            "De volgende actieve flank legt de nieuwe waarde vast."
+          ],
+          "message": "De nieuwe uitgang kan pas geldig worden nadat het eerste register de invoer heeft overgenomen."
+        }
+      ]
+    },
+    {
+      "id": "08-T10",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een prototype wordt een registeruitgang na maximaal 4 ns geldig. De opteller kost maximaal 15 ns en de setup-tijd is 3 ns. Neem gelijktijdige klokken aan en controleer alleen setup. Wat is de minimale klokperiode?",
+      "answer": 22,
+      "solution": [
+        "De gegevens kunnen na $4+15=19$ ns geldig zijn. Tel vervolgens 3 ns aanlooptijd mee."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 19,
+          "message": "Er moet ook tijd overblijven tussen geldige data bij de ontvangende ingang en de klokflank."
+        }
+      ]
+    },
+    {
+      "id": "08-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een technicus wil weten of aan een vraag tijdens een volledige meetsessie ooit is voldaan. Er is één geheugencel beschikbaar en de startstand is 0. Welke invoer geeft die cel op een meetflank het gewenste gedrag?",
+      "answer": "OR van de meting en de oude toestand.",
+      "solution": [
+        "Een hoge meting zet de cel op 1. Daarna blijft de OR via de oude toestand hoog."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "choices": [
+        "De acute meetwaarde.",
+        "AND van de meting en de oude toestand.",
+        "De omgekeerde oude toestand.",
+        "OR van de meting en de oude toestand."
+      ],
+      "feedback": [
+        {
+          "answer": "De acute meetwaarde.",
+          "message": "De acute waarde zou een eerdere positieve meting kunnen overschrijven met een nul."
+        }
+      ]
+    },
+    {
+      "id": "08-T12",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een display bewaart tegelijk een som van zes lampbits en twee afzonderlijke statusbits. Alle bits moeten ook buiten de actieve flank vastgehouden worden. Elke flipflop bewaart één bit. Hoeveel flipflops zijn nodig?",
+      "answer": 8,
+      "solution": [
+        "Zes onafhankelijke lampbits en twee statusbits vragen samen acht bewaarde bits."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "flipflops",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De twee statusbits hebben elk ook een opslagplaats nodig."
+        }
+      ]
+    },
+    {
+      "id": "08-T13",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In een rekenschakeling staat $P=A\\oplus B$ en $G=A\\land B$. De tweede halve opteller vormt $H=P\\land C_{\\text{in}}$. Een ontwerper vervangt $G\\lor H$ door $G\\oplus H$. Wat gebeurt er met de uitgaande overdracht als alle signalen stabiel zijn?",
+      "answer": "Bij alle invoeren blijft ze gelijk.",
+      "solution": [
+        "G en H kunnen nooit samen hoog zijn. OR en XOR geven op de drie overige patronen dezelfde waarde."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "choices": [
+        "Bij alle invoeren blijft ze gelijk.",
+        "Ze wordt 0 bij $111$.",
+        "Ze verandert voor één hoge ingang.",
+        "De uitgang volgt nu de inkomende overdracht."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze wordt 0 bij $111$.",
+          "message": "Bij $111$ is $G=1$ en $P=0$. Daardoor is $H=0$ en geven beide poorten 1."
+        }
+      ]
+    },
+    {
+      "id": "08-T14",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een ontwerper wijzigt een kabel zodat een datapad nu maximaal 12 ns vertraging door de logica heeft. De maximale vertrektijd is 3 ns, de setup-tijd 2 ns en de periode 20 ns. Klokflanken arriveren tegelijk. Hoeveel setup-marge blijft in het model over?",
+      "answer": 3,
+      "solution": [
+        "Het vereiste tijdsbudget is $3+12+2=17$ ns. De marge bedraagt $20-17=3$ ns."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "De marge moet ook rekening houden met de vereiste 2 ns aanlooptijd."
+        }
+      ]
+    },
+    {
+      "id": "08-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een paneel moet zijn waarschuwing bijwerken op dezelfde flank als zijn scherm. Bij een test licht het scherm bij de eerste grensoverschrijding direct op. De waarschuwing slaat pas aan op de volgende stijgende flank. Wat verklaart dat verschil?",
+      "answer": "De waarschuwing gebruikt de geregistreerde schermwaarde.",
+      "solution": [
+        "Op de eerste flank bevat het schermregister vlak vóór de flank nog de oude waarde. Als die draad de waarschuwing voedt, schuift het signaal één stap door."
+      ],
+      "topics": [
+        "design",
+        "circuits"
+      ],
+      "choices": [
+        "De klokperiode is gelijk voor beide functies.",
+        "De waarschuwing gebruikt de geregistreerde schermwaarde.",
+        "Beide registers krijgen hetzelfde combinatorische grensbit.",
+        "Het lampje heeft geen toestand om te bewaren."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide registers krijgen hetzelfde combinatorische grensbit.",
+          "message": "Bij gebruik van dezelfde stabiele, ongeregistreerde invoer kunnen beide registers die op de eerste flank overnemen."
+        }
+      ]
+    }
+  ]
+}

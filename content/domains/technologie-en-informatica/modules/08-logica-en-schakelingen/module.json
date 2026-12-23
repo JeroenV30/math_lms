@@ -3,19 +3,63 @@
   "slug": "logica-en-schakelingen",
   "title": "Logica en rekenkundige schakelingen",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "19e – 20e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     7
   ],
   "topics": [
     "boolean-logic",
     "logic-gates",
-    "circuits"
+    "circuits",
+    "binary",
+    "memory",
+    "design"
   ],
   "core_question": "Hoe kan een netwerk van simpele schakelaars optellen en beslissen?",
-  "summary": "Boole en Shannon; poorten, waarheidstabellen, halve en volledige opteller, en geheugen met flipflops.",
-  "lessons": []
+  "summary": "Ontwerp schakelingen met logische poorten, bouw een binaire opteller en leg de resultaten vast met flipflops. Volg hoe Boole, Nakashima, Hanzawa en Shannon algebra met logica en schakelingen verbonden.",
+  "learning_goals": [
+    "Je kunt een eis formuleren als een waarheidstabel of logische uitdrukking en uitvoeren met AND, OR, XOR en NOT.",
+    "Je kunt twee combinatorische schakelingen vergelijken en een test kiezen waarop hun gedrag verschilt.",
+    "Je kunt sombit en overdracht berekenen en daarmee een meerbitsopteller opbouwen.",
+    "Je kunt met een D-flipflop een resultaat vasthouden en een eenvoudig tijdsbudget tussen registers berekenen.",
+    "Je kunt uitleggen hoe Boole logica algebraïsch behandelde en hoe Nakashima, Hanzawa en Shannon algebra gebruikten bij relaisontwerp."
+  ],
+  "glossary": [
+    {"term": "Waarheidstabel", "definition": "Een tabel met de gewenste uitvoer bij elk invoerpatroon van een logische functie."},
+    {"term": "Logische poort", "definition": "Een bouwsteen die één of meer invoerbits volgens een vastgelegde bewerking omzet in een uitvoerbit."},
+    {"term": "AND", "definition": "De logische bewerking die alleen 1 geeft als beide ingangen 1 zijn."},
+    {"term": "OR", "definition": "De logische bewerking die 1 geeft als minstens één ingang 1 is."},
+    {"term": "XOR", "definition": "De logische bewerking die bij twee ingangen 1 geeft wanneer de ingangen verschillen."},
+    {"term": "NOT", "definition": "De logische bewerking die de waarde van één ingang omkeert."},
+    {"term": "Halve opteller", "definition": "Een bouwblok dat twee bits optelt en een sombit en een overdrachtsbit oplevert."},
+    {"term": "Volledige opteller", "definition": "Een bouwblok dat twee bits uit dezelfde kolom en een inkomend overdrachtsbit optelt."},
+    {"term": "Overdrachtsbit", "definition": "Een bit dat aangeeft of bij een optelling een eenheid voor de eerstvolgende hogere kolom ontstaat."},
+    {"term": "Combinatorische schakeling", "definition": "Een netwerk waarvan de stabiele uitvoer uitsluitend door de actuele invoer wordt bepaald."},
+    {"term": "Toestand", "definition": "Bewaarde informatie die samen met de actuele invoer bepaalt hoe een sequentiële schakeling verder werkt."},
+    {"term": "D-flipflop", "definition": "Een geheugenelement dat op een actieve klokflank de waarde van zijn gegevensingang vastlegt."},
+    {"term": "Register", "definition": "Een bouwblok dat meerdere bits als toestand tegelijk kan bewaren."}
+  ],
+  "formulas": [
+    {"name": "Aantal tabelrijen", "latex": "N=2^n", "usage": "Voor een waarheidstabel met n onafhankelijke binaire ingangen."},
+    {"name": "Binaire kolomoptelling", "latex": "T=2C_{\\text{uit}}+S", "usage": "Lees het binaire resultaat als één overdrachtsbit en één sombit."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Een tekening met een rekenregel", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "poorten-en-waarheidstabellen", "title": "Poorten en waarheidstabellen", "file": "02-poorten-en-waarheidstabellen.md", "kind": "theory"},
+    {"slug": "van-regel-naar-schakeling", "title": "Van regel naar schakeling", "file": "03-van-regel-naar-schakeling.md", "kind": "theory"},
+    {"slug": "halve-en-volledige-opteller", "title": "De halve en volledige opteller", "file": "04-halve-en-volledige-opteller.md", "kind": "theory"},
+    {"slug": "toestand-en-flipflops", "title": "Toestand en flipflops", "file": "05-toestand-en-flipflops.md", "kind": "theory"},
+    {"slug": "techniek-door-de-eeuwen", "title": "Van logische algebra naar schakelnetwerken", "file": "06-techniek-door-de-eeuwen.md", "kind": "history"},
+    {"slug": "ontwerppracticum", "title": "Ontwerp een optelpaneel", "file": "07-ontwerppracticum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": [
+    "boole-laws-of-thought-1854",
+    "nakashima-hanzawa-schakeltheorie-1936",
+    "shannon-relais-schakellogica-1937-1938"
+  ],
+  "people": ["george-boole", "akira-nakashima", "claude-shannon"]
 }

@@ -1,0 +1,842 @@
+{
+  "exercises": [
+    {
+      "id": "09-001",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een rekenmachine kan haar opdrachten rechtstreeks uit een adresseerbaar geheugen lezen. Wat kun je doen om met dezelfde hardware een andere taak te laten uitvoeren?",
+      "answer": "Een ander programma in het geheugen laden",
+      "solution": [
+        "Door andere instructiewoorden te laden kan de machine een andere volgorde van bewerkingen uitvoeren."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "choices": [
+        "Andere getallen als resultaat invoeren",
+        "Een ander programma in het geheugen laden",
+        "Voor elke berekening de klok afstellen",
+        "De interne bedrading van alle rekeneenheden wijzigen"
+      ],
+      "feedback": [
+        {
+          "answer": "De interne bedrading van alle rekeneenheden wijzigen",
+          "message": "Het opgeslagen programma verandert de reeks opdrachten die de hardware leest."
+        }
+      ]
+    },
+    {
+      "id": "09-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een geheugenwoord wordt opgehaald op het adres van de programmateller in een model met instructies en gegevens in één geheugen. Hoe behandelt de processor het opgehaalde woord?",
+      "answer": "Als te decoderen instructie",
+      "solution": [
+        "De leeshandeling op het instructieadres is een instructieopdracht. Daarop volgt decoderen."
+      ],
+      "topics": [
+        "cpu",
+        "memory"
+      ],
+      "choices": [
+        "Als tijdelijke klokinstelling",
+        "Als operand voor de laatste optelling",
+        "Als uitvoergegeven voor het scherm",
+        "Als te decoderen instructie"
+      ],
+      "feedback": [
+        {
+          "answer": "Als operand voor de laatste optelling",
+          "message": "De bewerking die het woord leest is bepalend. Het adres uit de programmateller is bestemd voor het lezen van een instructie."
+        }
+      ],
+      "hints": [
+        "Waarvoor gebruikt een processor zijn programmateller?"
+      ]
+    },
+    {
+      "id": "09-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een lesprocessor betekent JZ 2 dat de programmateller alleen bij nul in R wordt vervangen door 2. Het ophalen van deze instructie op adres 8 heeft de programmateller alvast op 9 gezet. Op welk adres gaat de machine verder als R de waarde 3 heeft?",
+      "answer": "Adres 9",
+      "solution": [
+        "R is ongelijk aan nul. De voorwaarde is dus onwaar en de programmateller behoudt de waarde 9."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "choices": [
+        "Adres 9",
+        "Adres 8",
+        "Adres 3",
+        "Adres 2"
+      ],
+      "feedback": [
+        {
+          "answer": "Adres 2",
+          "message": "De sprong naar adres 2 is voorwaardelijk en wordt alleen genomen als R nul is."
+        }
+      ],
+      "hints": [
+        "Onderzoek of de voorwaarde van JZ waar is."
+      ]
+    },
+    {
+      "id": "09-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een lescomputer bevat adres 20 een bestandsgrootte van 5 KiB en adres 21 een grootte van 7 KiB. LOAD 20 leest de eerste waarde in R, ADD 21 telt de tweede erbij op en STORE 22 bewaart R op adres 22. Welke bestandsgrootte staat dan op adres 22?",
+      "answer": 12,
+      "solution": [
+        "R wordt eerst 5 KiB en na ADD 7 KiB groter. STORE zet 12 KiB op adres 22."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "unit": "KiB",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "De tweede grootte wordt bij R opgeteld. R wordt 5 + 7 KiB."
+        }
+      ],
+      "hints": [
+        "Volg de waarde van R tot aan STORE."
+      ]
+    },
+    {
+      "id": "09-005",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lesprocessor verwerkt een instructie die twee registerwaarden optelt en de som in een derde register schrijft. Zet de stappen in oorzakelijke volgorde, van het ophalen tot de voltooide bewerking.",
+      "answer": [
+        "Lees het instructiewoord via de programmateller",
+        "Decodeer de bewerking en de registervelden",
+        "Laat de ALU de som berekenen",
+        "Schrijf de som naar het doelregister"
+      ],
+      "solution": [
+        "Eerst wordt de bitcode opgehaald. Pas na decoderen weet de processor welke bewerking en registers nodig zijn. De opdracht is voltooid wanneer de som in het doelregister staat."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Decodeer de bewerking en de registervelden",
+            "Lees het instructiewoord via de programmateller",
+            "Laat de ALU de som berekenen",
+            "Schrijf de som naar het doelregister"
+          ],
+          "message": "De decodeereenheid kan de bewerking pas kiezen na ontvangst van het instructiewoord."
+        }
+      ],
+      "hints": [
+        "De programmateller levert het startadres."
+      ]
+    },
+    {
+      "id": "09-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kern voert 3 miljoen instructies uit tegen gemiddeld 4 klokcycli per instructie. De klok is 2 GHz. Hoeveel milliseconden kost de uitvoering, als het gemiddelde alle cycluskosten omvat?",
+      "answer": 6,
+      "solution": [
+        "De processor gebruikt 12 miljoen cycli en doet er 2 miljoen per milliseconde. Dat geeft 6 ms."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "Delen van instructies door de frequentie veronderstelt één cyclus per instructie. Vermenigvuldig eerst met vier."
+        }
+      ],
+      "hints": [
+        "Reken de klok om naar cycli per milliseconde."
+      ]
+    },
+    {
+      "id": "09-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een berekening vraagt 5 miljoen instructies en gemiddeld 3 cycli per instructie. Het gemiddelde omvat alle wachttijd. Bepaal de tijd bij een klokfrequentie van 2,5 GHz.",
+      "answer": 6,
+      "solution": [
+        "Het totaal is 15 miljoen cycli. Deel het door 2,5 miljoen cycli per ms en je krijgt 6 ms."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Je rekende met één klokcyclus per instructie. Drie klokcycli per instructie geven drie keer zoveel werk."
+        }
+      ],
+      "hints": [
+        "Hoeveel cycli heeft de hele berekening nodig?"
+      ]
+    },
+    {
+      "id": "09-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een modelkern moet 4 miljoen instructies uitvoeren met gemiddeld 3 cycli per instructie. De totale toegestane tijd is 6 ms. Welke minimale klokfrequentie is nodig als er geen extra wachttijd is?",
+      "answer": 2,
+      "solution": [
+        "Er zijn 12 miljoen cycli nodig. In 6 ms vraagt dat 2 miljoen cycli per ms, of 2 GHz."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "unit": "GHz",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Deel het totale aantal cycli door 6 ms. De 4 miljoen instructies zijn geen klokfrequentie."
+        }
+      ],
+      "hints": [
+        "Schrijf benodigde cycli gedeeld door toegestane tijd op."
+      ]
+    },
+    {
+      "id": "09-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een machine telt herhaaldelijk af. Het programmabestand bevat zes instructies, maar één reeks daarvan wordt honderd keer doorlopen. Welke meting verklaart samen met het aantal cycli per instructie en de frequentie het tijdsbeslag?",
+      "answer": "Het aantal uitgevoerde instructies",
+      "solution": [
+        "De looptijd telt iedere uitvoering, zodat een instructie in een lus telkens opnieuw meetelt."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "choices": [
+        "De lengte van de opcode",
+        "Het aantal verschillende instructietypen",
+        "Het aantal uitgevoerde instructies",
+        "De hoogste waarde van de programmateller"
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal verschillende instructietypen",
+          "message": "Twee soorten instructies kunnen elk heel vaak worden uitgevoerd. Voor de tijd telt iedere uitvoering."
+        }
+      ],
+      "hints": [
+        "Wat kost een extra doorgang door de lus?"
+      ]
+    },
+    {
+      "id": "09-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een actief beeld vraagt 3 MiB werkgeheugen. Hoeveel KiB is dat, als één MiB gelijk is aan 1024 KiB?",
+      "answer": 3072,
+      "solution": [
+        "Vermenigvuldig 3 MiB met 1024 KiB per MiB. Dat is 3072 KiB."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "KiB",
+      "feedback": [
+        {
+          "answer": 3000,
+          "message": "De binaire voorvoegsels gebruiken de factor 1024."
+        }
+      ],
+      "hints": [
+        "Gebruik de omrekenfactor uit de vraag."
+      ]
+    },
+    {
+      "id": "09-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een teksteditor houdt een gewijzigde versie alleen in gewoon RAM. Het laatst duurzaam opgeslagen bestand is versie A, en versie B is nog niet naar persistente opslag geschreven. Wat vind je na volledige uitschakeling en herstart?",
+      "answer": "Versie A op de SSD",
+      "solution": [
+        "De duurzaam opgeslagen versie A is terug te lezen. Versie B stond alleen in vluchtig werkgeheugen."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "choices": [
+        "Beide versies op de SSD",
+        "Versie A op de SSD",
+        "Versie B op de SSD",
+        "Versie B in dezelfde RAM-cellen"
+      ],
+      "feedback": [
+        {
+          "answer": "Versie B in dezelfde RAM-cellen",
+          "message": "Gewoon RAM bewaart zijn toestand alleen bij de noodzakelijke voeding."
+        }
+      ],
+      "hints": [
+        "Welke versie is expliciet opgeslagen?"
+      ]
+    },
+    {
+      "id": "09-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een cacheblok bevat 48 B. Een ononderbroken reeks waarden begint op een blokgrens en elke waarde beslaat 12 B. Hoeveel complete waarden uit die reeks passen in het eerste blok?",
+      "answer": 4,
+      "solution": [
+        "48 B gedeeld door 12 B per waarde geeft 4 waarden."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "waarden",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Trek de groottes niet af. Deel de capaciteit door de grootte per waarde."
+        }
+      ],
+      "hints": [
+        "Welke deling verwijdert de eenheid byte?"
+      ]
+    },
+    {
+      "id": "09-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een geluidsprogramma leest achtereenvolgens waarden op aangrenzende adressen. Iedere waarde wordt slechts één keer opgevraagd. Welke eigenschap helpt een cache die hele blokken tegelijk laadt?",
+      "answer": "Het direct naast elkaar liggen van de waarden",
+      "solution": [
+        "Eén blok kan verschillende waarden bevatten die kort na elkaar worden gevraagd. Dat is ruimtelijke lokaliteit."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "choices": [
+        "Uitsluitend hergebruik van dezelfde waarde",
+        "Schrijven van audio naar de SSD",
+        "Het direct naast elkaar liggen van de waarden",
+        "De grootte van de volledige opslagcapaciteit"
+      ],
+      "feedback": [
+        {
+          "answer": "Uitsluitend hergebruik van dezelfde waarde",
+          "message": "De waarden worden elk één keer aangevraagd. Het voordeel komt van naburige adressen."
+        }
+      ],
+      "hints": [
+        "Kijk naar het verschil tussen hergebruik en nabijheid."
+      ]
+    },
+    {
+      "id": "09-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lescache verwerkt 12 aanvragen. Bij 9 daarvan staat de gevraagde waarde al in de cache. Hoe groot is het percentage treffers?",
+      "answer": 75,
+      "solution": [
+        "De trefkans in deze reeks is 9 gedeeld door 12. Als percentage is dat 75%."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "25% is hier het percentage missers. De vraag gaat over de negen treffers."
+        }
+      ],
+      "hints": [
+        "Deel het aantal geslaagde treffers door het totale aantal verzoeken."
+      ]
+    },
+    {
+      "id": "09-015",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Iedere cachecontrole duurt 3 ns. Bij 25% van de aanvragen is er een misser, die boven op de controle 52 ns kost. Wat is de gemiddelde toegangstijd?",
+      "answer": 16,
+      "solution": [
+        "Een kwart van 52 ns is 13 ns extra per aanvraag. Voeg de 3 ns voor elke controle toe."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "13 ns is alleen de gemiddelde extra wachttijd door missers."
+        }
+      ],
+      "hints": [
+        "De cachecontrole is bij iedere aanvraag nodig."
+      ]
+    },
+    {
+      "id": "09-016",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een controle aan een cache duurt altijd 2 ns. Bij 10% van de toegangen komt er wegens een misser 35 ns bij. Wat is de gemiddelde toegangstijd?",
+      "answer": 5.5,
+      "solution": [
+        "De verwachte meerkosten zijn 3,5 ns. Samen met de vaste 2 ns geeft dit 5,5 ns."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 3.5,
+          "message": "Tel de vaste cachecontrole nog bij de gemiddelde meerkosten op."
+        }
+      ],
+      "hints": [
+        "Gebruik 0,10 als fractie van de toegangen."
+      ]
+    },
+    {
+      "id": "09-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een computer start een enkel klein bestand elke keer met lange wachttijd, terwijl grote doorlopende overdrachten wel veel megabytes per seconde halen. Welke eigenschap past bij deze waarneming?",
+      "answer": "Hoge latentie bij een goede doorvoer",
+      "solution": [
+        "Veel gegevens per seconde over een grote overdracht zegt weinig over de wachttijd voor één aanvraag."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "choices": [
+        "Hoge latentie bij een goede doorvoer",
+        "Een grotere SSD geeft altijd lagere latentie",
+        "Hoge doorvoer bij iedere losse aanvraag",
+        "Voldoende vrije ruimte garandeert snelle toegang"
+      ],
+      "feedback": [
+        {
+          "answer": "Hoge doorvoer bij iedere losse aanvraag",
+          "message": "Doorvoer meet afgehandelde gegevens per tijdseenheid. De eerste reactie op een klein verzoek kan alsnog lang duren."
+        }
+      ]
+    },
+    {
+      "id": "09-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een teksteditor wordt twee keer gestart en iedere uitvoering heeft een eigen geopend document. Welke term duidt iedere afzonderlijke uitvoering aan?",
+      "answer": "Proces",
+      "solution": [
+        "Een proces is een uitvoering met eigen toestand en middelen. Beide processen kunnen dezelfde uitvoerbare code gebruiken."
+      ],
+      "topics": [
+        "operating-systems"
+      ],
+      "choices": [
+        "Opgeslagen instructiereeks",
+        "Uitvoerbaar bestand",
+        "Stuurprogramma",
+        "Proces"
+      ],
+      "feedback": [
+        {
+          "answer": "Uitvoerbaar bestand",
+          "message": "Het uitvoerbare bestand kan in beide gevallen hetzelfde zijn. Elke draaiende instantie is een afzonderlijk proces."
+        }
+      ]
+    },
+    {
+      "id": "09-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kern begint om 0 ms aan een achtergrondtaak en heroverweegt pas op 6 ms welke taak mag lopen. Een interactieve taak wordt klaar op 2 ms en krijgt op 6 ms meteen de kern. Hoeveel milliseconden wacht ze op processortijd?",
+      "answer": 4,
+      "solution": [
+        "Het interval tussen klaarstaan op 2 ms en beginnen op 6 ms duurt 4 ms."
+      ],
+      "topics": [
+        "operating-systems"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De interactieve taak wacht pas vanaf het moment dat ze klaarstaat om te draaien."
+        }
+      ]
+    },
+    {
+      "id": "09-020",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De scheduler heeft bepaald dat een leskern van proces P naar proces Q wisselt. Q is eerder onderbroken. Orden de stappen vanaf het onderbreken van P tot de eerste opgehaalde instructie van Q.",
+      "answer": [
+        "Stop de lopende uitvoering van P",
+        "Bewaar benodigde registers en positie van P",
+        "Herstel benodigde registers en positie van Q",
+        "Haal de volgende instructie van Q op"
+      ],
+      "solution": [
+        "De kern onderbreekt P. De staat van P wordt bewaard voordat de registers van Q hem vervangen. Daarna kan Q worden hervat."
+      ],
+      "topics": [
+        "operating-systems"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bewaar benodigde registers en positie van P",
+            "Stop de lopende uitvoering van P",
+            "Herstel benodigde registers en positie van Q",
+            "Haal de volgende instructie van Q op"
+          ],
+          "message": "De lopende uitvoering moet eerst tot een onderbrekingspunt komen voordat de toestand voor hervatting wordt vastgelegd."
+        }
+      ]
+    },
+    {
+      "id": "09-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een planningsbeleid veroorzaakt 10 proceswissels. Elke wissel voegt 0,4 ms overhead toe en de wissels overlappen elkaar niet. Hoeveel extra tijd vraagt dit beleid?",
+      "answer": 4,
+      "solution": [
+        "Tien keer 0,4 ms levert 4 ms overhead."
+      ],
+      "topics": [
+        "operating-systems"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "0,4 ms is de extra tijd van één wissel, niet van alle tien samen."
+        }
+      ]
+    },
+    {
+      "id": "09-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Proces A en proces B lezen beide virtueel adres 2048. Deze adresbereiken worden door het systeem aan afzonderlijke fysieke pagina's gekoppeld. Wat kan er gebeuren?",
+      "answer": "A en B lezen verschillende waarden",
+      "solution": [
+        "Virtuele adressen hebben betekenis binnen de zichtbare adresruimte van een proces. De verschillende fysieke pagina's kunnen verschillende waarden bevatten."
+      ],
+      "topics": [
+        "operating-systems",
+        "memory"
+      ],
+      "choices": [
+        "A kan alleen het adres van B lezen",
+        "De hardware combineert beide waarden tot één waarde",
+        "A en B lezen verschillende waarden",
+        "De processen lezen altijd dezelfde waarde"
+      ],
+      "feedback": [
+        {
+          "answer": "De processen lezen altijd dezelfde waarde",
+          "message": "Gelijke virtuele adressen impliceren alleen gelijke RAM-locaties als de toewijzingen daar ook naar verwijzen."
+        }
+      ]
+    },
+    {
+      "id": "09-023",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een teksteditor en een importprogramma lopen tegelijk. Bij vertraging wil je onderscheid maken tussen wachten op de kern en werken aan de tekstwijziging. Welke drie tijdstippen noteer je en welke intervallen vergelijk je?",
+      "answer": "Noteer het klaarstaan van de taakinvoer, het begin van de uitvoering en het einde van de bewerking.",
+      "solution": [
+        "Meet wanneer de invoertaak klaarstaat om te worden uitgevoerd, wanneer ze werkelijk begint en wanneer de teksttoestand is aangepast. Het eerste tijdsverschil schat het wachten op processortijd. Het tweede helpt de verwerkingstijd lokaliseren als het proces tussentijds niet opnieuw wordt onderbroken."
+      ],
+      "topics": [
+        "operating-systems",
+        "design-process"
+      ]
+    },
+    {
+      "id": "09-024",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gewone lettertoets in een actieve editor leidt tot een zichtbare letter. Zet de vier stappen in de volgorde waarin gegevens in dit vereenvoudigde model worden doorgegeven.",
+      "answer": [
+        "Toetsenbord meldt ingedrukte toetspositie",
+        "Invoersoftware levert tekst aan de editor",
+        "Editor werkt het document bij",
+        "Scherm toont het bijgewerkte beeld"
+      ],
+      "solution": [
+        "De apparaatmelding gaat vooraf aan interpretatie. De editor wijzigt het document voordat het bijgewerkte beeld verschijnt."
+      ],
+      "topics": [
+        "operating-systems",
+        "representation"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Invoersoftware levert tekst aan de editor",
+            "Toetsenbord meldt ingedrukte toetspositie",
+            "Editor werkt het document bij",
+            "Scherm toont het bijgewerkte beeld"
+          ],
+          "message": "De invoersoftware heeft eerst de melding van het apparaat nodig."
+        }
+      ]
+    },
+    {
+      "id": "09-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij dezelfde editor wordt een toetsenbordindeling gekozen die op één fysieke toetspositie een ander teken produceert. Welk onderdeel kan dit rechtstreeks verklaren?",
+      "answer": "De invoerlaag vertaalt de toetspositie anders",
+      "solution": [
+        "De toetsenbordindeling is een afspraak over de toewijzing van toetsen aan invoer. Ze kan een andere tekenwaarde afleveren terwijl de fysieke toets dezelfde blijft."
+      ],
+      "topics": [
+        "operating-systems",
+        "representation"
+      ],
+      "choices": [
+        "Het scherm kiest een ander frame",
+        "Cacheblokken bevatten meer invoerwoorden",
+        "De editor vervangt het bestaande lettertype",
+        "De invoerlaag vertaalt de toetspositie anders"
+      ],
+      "feedback": [
+        {
+          "answer": "De editor vervangt het bestaande lettertype",
+          "message": "Een lettertype wijzigt hoe een teken eruitziet. De vraag betreft het teken dat door indrukken ontstaat."
+        }
+      ]
+    },
+    {
+      "id": "09-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een teksteditor toont een opgeslagen teken in een ander lettertype. Welke beschrijving van de wijziging klopt?",
+      "answer": "De vorm op het scherm kan veranderen bij dezelfde tekenwaarde",
+      "solution": [
+        "De code representeert het teken; het lettertype levert een passende vorm voor de weergave."
+      ],
+      "topics": [
+        "representation",
+        "abstraction"
+      ],
+      "choices": [
+        "De tekenwaarde moet naar een ander adres worden verplaatst",
+        "De vorm op het scherm kan veranderen bij dezelfde tekenwaarde",
+        "Elke vorm wordt nu een instructie voor de processor",
+        "Het bestand krijgt automatisch een andere tekencodering"
+      ],
+      "feedback": [
+        {
+          "answer": "Het bestand krijgt automatisch een andere tekencodering",
+          "message": "De tekencodering legt tekenwaarden vast in bytes. Het gekozen lettertype is een andere afspraak."
+        }
+      ]
+    },
+    {
+      "id": "09-027",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een nieuw toetsenbord en zijn driver leveren aan de invoerlaag dezelfde berichten als het vorige toetsenbord. De editor werkt zonder aanpassing. Welke ontwerpkeuze verklaart dit?",
+      "answer": "De grens voor invoer gebruikt afgesproken berichten",
+      "solution": [
+        "De editor hangt af van betekenis en vorm van de geleverde invoerberichten. Ze hoeft de schakeling of verbinding van het toetsenbord niet te kennen."
+      ],
+      "topics": [
+        "operating-systems",
+        "abstraction"
+      ],
+      "choices": [
+        "De grens voor invoer gebruikt afgesproken berichten",
+        "De cache krijgt bij ieder verzoek een treffer",
+        "De editor verdeelt zelf de rechten op apparaten",
+        "Toetsposities worden als pixels opgeslagen"
+      ],
+      "feedback": [
+        {
+          "answer": "De editor verdeelt zelf de rechten op apparaten",
+          "message": "De editor gebruikt diensten waarmee de onderliggende invoerketen wordt afgeschermd."
+        }
+      ]
+    },
+    {
+      "id": "09-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een vereenvoudigd systeem duren invoerafhandeling, wachten op de kern en bewerken achtereenvolgens 3 ms, 4 ms en 5 ms na de toetsaanslag. Het scherm kan een klaar beeld alleen op tijden 8, 16, 24 ms enzovoort tonen. Hoe lang duurt het vanaf de aanslag tot de letter verschijnt?",
+      "answer": 16,
+      "solution": [
+        "De bewerking is klaar op 12 ms en mist het moment op 8 ms. Het beeld kan op 16 ms verschijnen."
+      ],
+      "topics": [
+        "operating-systems",
+        "cpu"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Op 12 ms is het werk klaar. De wijziging wordt pas zichtbaar op het eerstvolgende schermmoment."
+        }
+      ]
+    },
+    {
+      "id": "09-029",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet vier gebeurtenissen uit de computergeschiedenis op datum van vroeg naar laat.",
+      "answer": [
+        "Publieke presentatie van ENIAC",
+        "Eerste geslaagde programma op de Manchester Baby",
+        "Begin van Unix bij Bell Labs",
+        "Presentatie van de PARAM 8000"
+      ],
+      "solution": [
+        "De gebeurtenissen vallen respectievelijk in 1946, 1948, 1969 en 1991."
+      ],
+      "topics": [
+        "cpu",
+        "operating-systems"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Eerste geslaagde programma op de Manchester Baby",
+            "Publieke presentatie van ENIAC",
+            "Begin van Unix bij Bell Labs",
+            "Presentatie van de PARAM 8000"
+          ],
+          "message": "ENIAC werd in februari 1946 publiek gepresenteerd. De Manchester Baby voerde zijn eerste programma in juni 1948 uit."
+        }
+      ]
+    },
+    {
+      "id": "09-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ontwerp moet in maximaal 40 ms op tekstinvoer reageren. De gemeten posten zijn 13 ms voor randapparatuur, 14 ms wachten op de kern en 8 ms verwerking. De onderdelen volgen elkaar op. Hoeveel milliseconden marge heeft het ontwerp in dit model?",
+      "answer": 5,
+      "solution": [
+        "De som is 35 ms. Van de maximaal 40 ms blijft 5 ms over."
+      ],
+      "topics": [
+        "design-process",
+        "operating-systems"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 35,
+          "message": "35 ms is de geschatte vertraging. De marge is het verschil tussen de grens en de vertraging."
+        }
+      ]
+    },
+    {
+      "id": "09-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een terminal heeft twee harde eisen: invoer reageert binnen 35 ms en een batchtaak duurt ten hoogste 9 min. De opgegeven metingen zijn bovengrenzen. Welke variant voldoet aan beide eisen?",
+      "answer": "Variant D, 31 ms en 8 min",
+      "solution": [
+        "Variant D blijft binnen beide grenzen. Een lagere reactietijd bij A en C compenseert geen langere batchduur."
+      ],
+      "topics": [
+        "design-process",
+        "operating-systems"
+      ],
+      "choices": [
+        "Variant A, 22 ms en 11 min",
+        "Variant B, 36 ms en 5 min",
+        "Variant C, 20 ms en 12 min",
+        "Variant D, 31 ms en 8 min"
+      ],
+      "feedback": [
+        {
+          "answer": "Variant A, 22 ms en 11 min",
+          "message": "Variant A voldoet aan de tijdseis voor invoer en overschrijdt de tijdseis voor de batchtaak."
+        }
+      ]
+    },
+    {
+      "id": "09-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een kiosk meldt pas na een schrijfprocedure dat een document duurzaam is opgeslagen. Ontwerp een aanvaardingsproef voor gegevensbehoud bij volledige stroomonderbreking. Beschrijf wat je controleert en wanneer.",
+      "answer": "Promoveer een bekende testversie tot bevestigde versie. Simuleer daarna volledige stroomuitval en controleer na herstart exact die versie.",
+      "solution": [
+        "Gebruik een testbestand met een nieuwe en herkenbare tekst, voer de opslagprocedure uit en wacht op de bevestiging. Onderbreek in de testopstelling daarna de voeding, herstart en vergelijk de volledige teruggelezen inhoud met de bevestigde versie. Herhaal met verschillende tijdstippen na de bevestiging."
+      ],
+      "topics": [
+        "design-process",
+        "memory"
+      ]
+    },
+    {
+      "id": "09-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een interactieve taak heeft een tijdsbudget van 50 ms. De ondergrens voor invoer en uitvoer samen is 16 ms en de taak gebruikt ten minste 9 ms processortijd. Neem aan dat de drie posten, inclusief wachten op de kern, opeenvolgend zijn. Hoeveel milliseconden mag ze maximaal wachten in het gunstigste geval?",
+      "answer": 25,
+      "solution": [
+        "Trek 16 ms en 9 ms van het budget van 50 ms af. In het gunstigste geval blijft 25 ms over."
+      ],
+      "topics": [
+        "design-process",
+        "operating-systems"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 34,
+          "message": "De minimale rekentijd van 9 ms verbruikt ook budget en komt boven op de onderdelen voor invoer en uitvoer."
+        }
+      ]
+    }
+  ]
+}

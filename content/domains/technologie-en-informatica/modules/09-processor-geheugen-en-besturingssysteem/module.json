@@ -3,7 +3,7 @@
   "slug": "processor-geheugen-en-besturingssysteem",
   "title": "De computer: processor, geheugen en besturingssysteem",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1940 – heden",
   "estimated_difficulty": 4,
   "estimated_minutes": 180,
@@ -14,9 +14,150 @@
   "topics": [
     "cpu",
     "memory",
-    "operating-systems"
+    "operating-systems",
+    "abstraction"
   ],
   "core_question": "Wat gebeurt er tussen het indrukken van een toets en het verschijnen van een letter op het scherm?",
-  "summary": "Von Neumann-architectuur, instructiecyclus, geheugenhiërarchie en besturingssysteem; abstractielagen van transistor tot toepassing.",
-  "lessons": []
+  "summary": "Van ENIAC en het opgeslagen programma tot de instructiecyclus, geheugenhiërarchie en het besturingssysteem. Je volgt een toetsaanslag tot het scherm en beproeft een ontwerp voor een interactieve terminal.",
+  "learning_goals": [
+    "Je kunt uitleggen hoe ENIAC oorspronkelijk werd geprogrammeerd en wat het opgeslagen programma mogelijk maakt.",
+    "Je kunt in een lesprocessor instructies en gegevens volgen en de uitvoeringstijd berekenen uit instructies, cycli en klokfrequentie.",
+    "Je kunt de functies van registers, caches, RAM en persistente opslag verklaren en de gemiddelde toegangstijd van een cache berekenen.",
+    "Je kunt uitleggen hoe een besturingssysteem processen plant, adressen scheidt en apparaten en bestanden toegankelijk maakt.",
+    "Je kunt een toetsaanslag volgen van gemelde toetspositie via tekstinvoer naar de vorm op het scherm, met de belangrijkste abstractielagen.",
+    "Je kunt een invoerterminal toetsen aan eisen over reactietijd, importduur en gegevensbehoud."
+  ],
+  "glossary": [
+    {
+      "term": "Opgeslagen programma",
+      "definition": "Instructies die de computer als gecodeerde patronen uit geheugen kan lezen en uitvoeren."
+    },
+    {
+      "term": "Programmateller",
+      "definition": "Register met het adres van de volgende op te halen instructie in het lesmodel."
+    },
+    {
+      "term": "Instructiecyclus",
+      "definition": "Het ophalen, decoderen en uitvoeren van een machine-instructie."
+    },
+    {
+      "term": "Register",
+      "definition": "Kleine opslagplaats in de processor voor een tussenwaarde of stuurinformatie."
+    },
+    {
+      "term": "Geheugenhiërarchie",
+      "definition": "Opslaglagen met verschillende snelheden, capaciteiten en functies."
+    },
+    {
+      "term": "Cache",
+      "definition": "Snelle opslag waarin automatisch kopieën van veelgevraagde geheugenblokken kunnen zitten."
+    },
+    {
+      "term": "RAM",
+      "definition": "Adresseerbaar werkgeheugen voor actieve instructies en gegevens."
+    },
+    {
+      "term": "Persistente opslag",
+      "definition": "Opslag die bij uitschakeling haar gegevens houdt, zoals een SSD."
+    },
+    {
+      "term": "Latentie",
+      "definition": "Tijd tussen het begin van een verzoek en de gewenste reactie."
+    },
+    {
+      "term": "Proces",
+      "definition": "Uitvoering van een programma met een eigen toestand en middelen."
+    },
+    {
+      "term": "Scheduler",
+      "definition": "Onderdeel van het besturingssysteem dat uitvoerbare taken processortijd geeft."
+    },
+    {
+      "term": "Virtuele adresruimte",
+      "definition": "Adressen die een proces kan gebruiken en die het systeem aan de beschikbare fysieke geheugenplaatsen kan koppelen."
+    },
+    {
+      "term": "Driver",
+      "definition": "Software die de bediening van een bepaald apparaat toegankelijk maakt voor andere onderdelen van het systeem."
+    },
+    {
+      "term": "Abstractie",
+      "definition": "Afspraak waarmee een laag een functie kan gebruiken zonder alle details van de uitvoering te kennen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Uitvoertijd",
+      "latex": "t = \\frac{N c}{f}",
+      "usage": "N uitgevoerde instructies en gemiddeld c cycli per instructie bij frequentie f.",
+      "origin": "Deel het totale aantal cycli door het aantal cycli per seconde."
+    },
+    {
+      "name": "Gemiddelde toegangstijd",
+      "latex": "t = t_c + m p",
+      "usage": "Met controletijd t_c, misserfractie m en extra missertijd p.",
+      "origin": "De vaste kosten gelden voor elk verzoek. De extra kosten gelden alleen bij missers."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een programma aan de muur",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "processor-en-instructiecyclus",
+      "title": "Processor en instructiecyclus",
+      "file": "02-processor-en-instructiecyclus.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geheugenhierarchie",
+      "title": "De geheugenhiërarchie",
+      "file": "03-geheugenhierarchie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "besturingssysteem",
+      "title": "Het besturingssysteem",
+      "file": "04-besturingssysteem.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-toets-naar-pixel",
+      "title": "Van toets naar pixel",
+      "file": "05-van-toets-naar-pixel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Techniek door de eeuwen",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum: een invoerterminal",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "edvac-first-draft-1945",
+    "eniac-presentatie-1946",
+    "manchester-baby-programma-1948",
+    "begin-unix-1969",
+    "param-8000-presentatie"
+  ],
+  "people": [
+    "jean-bartik",
+    "frances-spence"
+  ]
 }

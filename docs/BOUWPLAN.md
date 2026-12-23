@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 29 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 26 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 29 |
-| | **Totaal** | **29** |
+| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 26 |
+| | **Totaal** | **26** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Technologie & informatica 07–09, het deel *Hoe een computer werkt*.
+De volgende batch is Technologie & informatica 10–12, het deel *Algoritmen en programmeren*.
+
+## Afgerond · Hoe een computer werkt
+
+Technologie & informatica 07–09 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, 3 diagrammen en een foto van ENIAC uit 1946. In twee interactieve proeven verander je de bits van een byte en test je een volledige opteller.
+
+- 07 · [Binair rekenen en representatie](../content/domains/technologie-en-informatica/modules/07-binair-rekenen-en-representatie/module.json). Je schakelt de bits in een byte om en vergelijkt de getalwaarde met de letter die je volgens ASCII kunt lezen.
+- 08 · [Logica en rekenkundige schakelingen](../content/domains/technologie-en-informatica/modules/08-logica-en-schakelingen/module.json). Je bouwt een opteller uit logische poorten en test hoe de uitkomst verandert bij een inkomende overdracht.
+- 09 · [De computer: processor, geheugen en besturingssysteem](../content/domains/technologie-en-informatica/modules/09-processor-geheugen-en-besturingssysteem/module.json). Je vergelijkt het programmeren van ENIAC in 1946 met de instructiecyclus van een computer die programma’s in het geheugen bewaart.
 
 ## Afgerond · Energie en techniek
 

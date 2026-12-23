@@ -1,0 +1,825 @@
+{
+  "exercises": [
+    {
+      "id": "08-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een lamp moet oplichten wanneer ten minste één van twee meldbits hoog is. Welke poort geeft dit gedrag?",
+      "answer": "Een OR-poort",
+      "solution": [
+        "OR geeft 1 bij $01$, $10$ en $11$."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "AND met twee ingangen",
+        "Een OR-poort",
+        "XOR op de meldingen",
+        "Een NAND-poort"
+      ],
+      "feedback": [
+        {
+          "answer": "XOR op de meldingen",
+          "message": "Bij twee foutmeldingen moet de lamp ook branden. XOR geeft dan 0."
+        }
+      ]
+    },
+    {
+      "id": "08-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoeveel rijen heeft een volledige waarheidstabel met vijf onafhankelijke invoerbits?",
+      "answer": 32,
+      "solution": [
+        "Elke extra ingang verdubbelt het aantal invoerpatronen. $2^5=32$ rijen."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "rijen",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Elke rij bevat een combinatie van vijf keuzes. Je vermenigvuldigt de aantallen mogelijkheden."
+        }
+      ],
+      "hints": [
+        "Begin met twee rijen voor één ingang en verdubbel vier keer."
+      ]
+    },
+    {
+      "id": "08-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoeveel van de vier rijen met twee binaire ingangen geven een 1 bij AND?",
+      "answer": 1,
+      "solution": [
+        "Alleen rij $11$ voldoet aan beide voorwaarden."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "rij",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie rijen geven een 1 bij OR. AND vraagt twee enen."
+        }
+      ],
+      "hints": [
+        "Zoek de rij waarin beide ingangen hoog zijn."
+      ]
+    },
+    {
+      "id": "08-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een indicator krijgt $A$ en $B$ en moet uitsluitend bij $01$ en $10$ oplichten. Welke regel is juist?",
+      "answer": "De ingangen verschillen.",
+      "solution": [
+        "In de twee genoemde rijen is telkens één bit 1 en het andere bit 0."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "Minstens één ingang is hoog.",
+        "Beide ingangen zijn hoog.",
+        "De ingangen verschillen.",
+        "Eén ingang is laag of beide zijn laag."
+      ],
+      "feedback": [
+        {
+          "answer": "Minstens één ingang is hoog.",
+          "message": "Bij minstens één hoge ingang zou ook rij $11$ oplichten."
+        }
+      ]
+    },
+    {
+      "id": "08-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Hoeveel invoercombinaties geven een 1 voor $(A\\lor B)\\land C$ als de drie invoerbits onafhankelijk zijn?",
+      "answer": 3,
+      "solution": [
+        "Bij $C=1$ zijn de paren voor $A$ en $B$ die door mogen $01$, $10$ en $11$. Bij $C=0$ valt elk paar weg."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "rijen",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Bij $C=1$ geeft het paar $00$ toch uitvoer 0."
+        }
+      ],
+      "hints": [
+        "Splits de telling op basis van $C$."
+      ]
+    },
+    {
+      "id": "08-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een tabel heeft zes onafhankelijke invoerbits. Hoeveel rijen blijven over wanneer één aangewezen ingang permanent op 0 wordt gezet?",
+      "answer": 32,
+      "solution": [
+        "De overige vijf bits kunnen onafhankelijk variëren. Dat geeft $2^5=32$ rijen."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "unit": "rijen",
+      "feedback": [
+        {
+          "answer": 63,
+          "message": "Een vast bit bepaalt de helft van de tabel. Het haalt geen enkele losse rij weg."
+        }
+      ],
+      "hints": [
+        "Bepaal hoeveel bits je nog kunt variëren."
+      ]
+    },
+    {
+      "id": "08-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee ideale contacten staan in serie met een lamp. Contact A staat dicht en contact B is open. Welke voorspelling klopt?",
+      "answer": "De lamp blijft uit.",
+      "solution": [
+        "Het enige stroompad wordt door B onderbroken."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "choices": [
+        "De lamp gaat aan via A.",
+        "De lamp gaat aan als A eerder sloot.",
+        "De lamp gebruikt alleen het eerste contact.",
+        "De lamp blijft uit."
+      ],
+      "feedback": [
+        {
+          "answer": "De lamp gaat aan via A.",
+          "message": "Een gesloten contact in serie biedt geen omleiding om B heen."
+        }
+      ]
+    },
+    {
+      "id": "08-008",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen om uit een bedoelde lampregel een combinatorisch schema te maken. Begin met de afspraken en werk naar de controle van het ontwerp toe.",
+      "answer": [
+        "Leg de betekenis van de invoerbits vast.",
+        "Schrijf de logische voorwaarde voor lamp aan.",
+        "Verbind de bijbehorende poortblokken.",
+        "Vergelijk de uitvoer met de verwachte tabel."
+      ],
+      "solution": [
+        "De gekozen betekenissen bepalen de voorwaarden. De voorwaarde bepaalt de blokken en de tabel controleert het resultaat."
+      ],
+      "topics": [
+        "design",
+        "circuits"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schrijf de logische voorwaarde voor lamp aan.",
+            "Leg de betekenis van de invoerbits vast.",
+            "Verbind de bijbehorende poortblokken.",
+            "Vergelijk de uitvoer met de verwachte tabel."
+          ],
+          "message": "Om een eenduidige voorwaarde te formuleren moet eerst duidelijk zijn wat een 1 per ingang betekent."
+        }
+      ]
+    },
+    {
+      "id": "08-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Drie parallelle takken hebben ieder één eigen contact en in elke tak zit bovendien een apart contact met hetzelfde toestemmingssignaal. Hoeveel contacten telt het hele schema?",
+      "answer": 6,
+      "solution": [
+        "Elke tak bevat twee contacten. Drie takken geven $3\\cdot2=6$ contacten."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "unit": "contacten",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Hetzelfde toestemmingssignaal stuurt hier drie verschillende fysieke contacten."
+        }
+      ]
+    },
+    {
+      "id": "08-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Vier parallelle bedientakken hebben ieder één bediencontact. Eén gezamenlijk toestemmingscontact zit in serie vóór deze vertakking. Hoeveel contacten telt het schema?",
+      "answer": 5,
+      "solution": [
+        "Tel de vier contacten in de afzonderlijke takken en het ene gezamenlijke contact. Het totaal is $4+1=5$ contacten."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "unit": "contacten",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "In elk pad passeer je twee contacten, maar het toestemmingscontact is gedeeld."
+        }
+      ]
+    },
+    {
+      "id": "08-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ontwerper wil $\\lnot(A\\lor B)$ schrijven met omgekeerde ingangen. Welke regel is equivalent?",
+      "answer": "$\\lnot A\\land\\lnot B$",
+      "solution": [
+        "De OR is alleen 0 wanneer beide ingangen 0 zijn. Dan zijn beide omgekeerde ingangen hoog."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "$\\lnot A\\land\\lnot B$",
+        "$\\lnot A\\lor\\lnot B$",
+        "$A\\land B$",
+        "$A\\oplus B$"
+      ],
+      "feedback": [
+        {
+          "answer": "$\\lnot A\\lor\\lnot B$",
+          "message": "Controleer rij $01$. Bij de oorspronkelijke regel is de uitkomst 0."
+        }
+      ]
+    },
+    {
+      "id": "08-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Welke invoer $TAB$ onderscheidt $T\\land(A\\lor B)$ van $(T\\land A)\\lor B$?",
+      "answer": "001",
+      "solution": [
+        "Bij $001$ wordt het hele eerste ontwerp uitgezet door $T=0$, terwijl in het tweede ontwerp $B$ zelfstandig 1 oplevert."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "111",
+        "110",
+        "000",
+        "001"
+      ],
+      "feedback": [
+        {
+          "answer": "111",
+          "message": "Bij drie enen geven beide ontwerpen 1. Je hebt een asymmetrische test nodig."
+        }
+      ]
+    },
+    {
+      "id": "08-013",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Hoeveel enen staan in de overdrachtskolom van een halve opteller als je alle vier invoerparen opschrijft?",
+      "answer": 1,
+      "solution": [
+        "Alleen bij $1+1$ ontstaat een tweetal."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "enen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Een sombit van 1 is iets anders dan een overdracht."
+        }
+      ]
+    },
+    {
+      "id": "08-014",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Hoeveel uitgangsbits zijn minimaal nodig om de volledige som van twee afzonderlijke bits als gewoon binair getal weer te geven?",
+      "answer": 2,
+      "solution": [
+        "De grootste som is twee en dat schrijf je als $10_2$."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "bits",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Eén bit kan maximaal het getal één aanduiden. Een extra positie telt als twee."
+        }
+      ]
+    },
+    {
+      "id": "08-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij een volledige opteller gelden $A=1$, $B=0$ en een inkomende overdracht van 1. Hoeveel enen komen op de twee uitgangsdraden samen?",
+      "answer": 1,
+      "solution": [
+        "De som is twee, in binair $10_2$. Alleen de uitgaande overdracht is 1."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "enen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Twee enen aan de invoer tellen samen als twee eenheden. In de uitvoer volstaat één bit van gewicht twee."
+        }
+      ]
+    },
+    {
+      "id": "08-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De eerste halve opteller van een volledige opteller levert overdracht $G=1$. Wat weet je dan zeker over overdracht $H$ van de tweede halve opteller?",
+      "answer": "Die is 0.",
+      "solution": [
+        "Bij $G=1$ zijn $A$ en $B$ beide 1. De tussensom is 0, dus de tweede halve opteller kan geen twee enen ontvangen."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "choices": [
+        "Die hangt af van de klok.",
+        "Die is 0.",
+        "Die is 1 bij inkomende overdracht 1.",
+        "Die is gelijk aan $G$."
+      ],
+      "feedback": [
+        {
+          "answer": "Die is 1 bij inkomende overdracht 1.",
+          "message": "Eén inkomende 1 is onvoldoende voor $H=1$ wanneer de tussensom 0 is."
+        }
+      ]
+    },
+    {
+      "id": "08-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Tel bij alle acht invoerrijen van een volledige opteller hoeveel rijen uitgaande overdracht 1 hebben.",
+      "answer": 4,
+      "solution": [
+        "De combinaties $011$, $101$, $110$ en $111$ hebben elk ten minste twee enen."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "rijen",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Ook de combinatie met drie enen bevat een volledig tweetal."
+        }
+      ]
+    },
+    {
+      "id": "08-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een leerling verbindt het sombit $S$ van een kolom rechtstreeks met de ingang voor inkomende overdracht van de volgende kolom. Welke draad hoort daar aan te sluiten?",
+      "answer": "De uitgaande overdracht.",
+      "solution": [
+        "De hogere kolom telt de gevormde tweetallen. Het sombit hoort bij de eigen kolom."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "choices": [
+        "De klok van het display.",
+        "De tussensom van XOR.",
+        "De uitgaande overdracht.",
+        "De tweede gewone invoerbit."
+      ],
+      "feedback": [
+        {
+          "answer": "De tussensom van XOR.",
+          "message": "XOR geeft de rest in de eigen kolom. De hogere kolom gebruikt het overdrachtsbit."
+        }
+      ]
+    },
+    {
+      "id": "08-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een register moet elk van twaalf onafhankelijke bits tegelijk kunnen bewaren. Elke D-flipflop kan één bit bewaren. Hoeveel flipflops zijn nodig?",
+      "answer": 12,
+      "solution": [
+        "Gebruik één flipflop per bitpositie. Dat geeft twaalf flipflops voor twaalf bits."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "flipflops",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Twee waarden per flipflop betekenen één bit capaciteit. Elke bitpositie vraagt een eigen flipflop."
+        }
+      ]
+    },
+    {
+      "id": "08-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Van een ideale stijgende-flankgestuurde D-flipflop is $Q$ net 1 geworden. Daarna wordt $D=0$, terwijl de klok hoog blijft. Wanneer kan $Q$ in dit model daardoor 0 worden?",
+      "answer": "Bij de volgende stijgende flank als D dan 0 is.",
+      "solution": [
+        "Bij een stijgende-flankgestuurd type wordt D alleen overgenomen als de klok van laag naar hoog gaat."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "choices": [
+        "Zodra D laag wordt.",
+        "Zolang de klok hoog is.",
+        "Bij de eerstvolgende daling van de klok.",
+        "Bij de volgende stijgende flank als D dan 0 is."
+      ],
+      "feedback": [
+        {
+          "answer": "Zodra D laag wordt.",
+          "message": "Dat zou passen bij directe doorverbinding. Tussen flanken houdt Q zijn toestand vast."
+        }
+      ]
+    },
+    {
+      "id": "08-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een stijgende-flankgestuurde D-flipflop start met $Q=0$. Op vijf opeenvolgende stijgende flanken is $D$ stabiel op de waarden 1, 1, 0, 0 en 1. Hoe vaak verandert $Q$ van waarde?",
+      "answer": 3,
+      "solution": [
+        "Vanaf de start volgt $Q$ de waarden 0, 1, 1, 0, 0, 1. Er zijn drie overgangen."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "veranderingen",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Vijf flanken betekenen vijf schrijfgebeurtenissen. Schrijven kan dezelfde waarde opleveren."
+        }
+      ]
+    },
+    {
+      "id": "08-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij een SR-latch met twee NOR-poorten zijn S en R beide 0. Hoe verklaar je dat een meting van Q soms 0 toont en soms 1?",
+      "answer": "De eerder ingestelde stand blijft bestaan.",
+      "solution": [
+        "Met beide commando’s uit zijn twee stabiele paren van uitgangswaarden mogelijk. Het actieve paar volgt uit de eerdere stand."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "choices": [
+        "De eerder ingestelde stand blijft bestaan.",
+        "Beide NOR-poorten wisselen bij elke meting.",
+        "Bij dezelfde invoer moet Q gelijk zijn aan S.",
+        "De houder geeft 1 omdat beide ingangen laag zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "De houder geeft 1 omdat beide ingangen laag zijn.",
+          "message": "De latch bestaat uit twee gekoppelde poorten. De teruggekoppelde ingang beïnvloedt de uitvoer van elke NOR."
+        }
+      ]
+    },
+    {
+      "id": "08-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een register geeft data na maximaal 3 ns door aan logica die maximaal 8 ns duurt. Het ontvangende register vraagt 2 ns setup-tijd. De klokken arriveren tegelijk en de hold-voorwaarde is apart gecontroleerd. Wat is de minimale klokperiode volgens dit model?",
+      "answer": 13,
+      "solution": [
+        "De aankomsttijd is $3+8=11$ ns. Met 2 ns aanlooptijd is de minimale periode 13 ns."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "De volgende flank moet pas komen nadat de gegevens nog 2 ns stabiel zijn geweest."
+        }
+      ]
+    },
+    {
+      "id": "08-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een datapad vereist minstens 17 ns tussen gelijktijdige registerflanken. Een ontwerp gebruikt een klokperiode van 25 ns. Hoeveel tijdmarge is er voor dat pad?",
+      "answer": 8,
+      "solution": [
+        "De ingestelde periode overschrijdt de vereiste periode met $25-17=8$ ns."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 42,
+          "message": "De marge is de beschikbare tijd min de tijd die het ontwerp al gebruikt."
+        }
+      ]
+    },
+    {
+      "id": "08-025",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet deze publicaties en octrooiaanvraag in chronologische volgorde, oudste eerst.",
+      "answer": [
+        "Booles The Laws of Thought",
+        "Eccles en Jordan vragen GB148582 aan",
+        "Nakashima en Hanzawa publiceren hun algebraïsche ontwerpmethode",
+        "Het AIEE publiceert Shannons artikel over relais"
+      ],
+      "solution": [
+        "De data zijn 1854, 1918, 1936 en 1938."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Eccles en Jordan vragen GB148582 aan",
+            "Booles The Laws of Thought",
+            "Nakashima en Hanzawa publiceren hun algebraïsche ontwerpmethode",
+            "Het AIEE publiceert Shannons artikel over relais"
+          ],
+          "message": "Booles boek verscheen in 1854. De aanvraag voor GB148582 volgde in 1918."
+        }
+      ]
+    },
+    {
+      "id": "08-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In Shannons belemmeringsmodel staat 1 voor een open contact. Twee contacten staan parallel. Wanneer is het hele pad open?",
+      "answer": "Als beide contacten open zijn.",
+      "solution": [
+        "Een gesloten tak volstaat voor doorgang. Het hele pad is alleen open als beide takken onderbroken zijn."
+      ],
+      "topics": [
+        "boolean-logic",
+        "logic-gates"
+      ],
+      "choices": [
+        "Als minstens één contact open is.",
+        "Zodra beide contacten dicht zijn.",
+        "Als beide contacten open zijn.",
+        "Uitsluitend als de contacten verschillend staan."
+      ],
+      "feedback": [
+        {
+          "answer": "Als minstens één contact open is.",
+          "message": "Eén open tak verbreekt de parallelverbinding pas wanneer de andere tak ook open is."
+        }
+      ]
+    },
+    {
+      "id": "08-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat laat het werk van Akira Nakashima en Masao Hanzawa uit 1936 over de geschiedenis van schakellogica zien?",
+      "answer": "Een Japans team publiceerde een algebraïsche methode voor relaisnetwerken vóór Shannons artikel.",
+      "solution": [
+        "Nakashima en Hanzawa publiceerden in 1936. Shannons vakartikel over de algebra van relais verscheen in 1938."
+      ],
+      "topics": [
+        "circuits",
+        "logic-gates"
+      ],
+      "choices": [
+        "Japanse ingenieurs bouwden de eerste D-flipflop in 1936.",
+        "Een Japans team publiceerde een algebraïsche methode voor relaisnetwerken vóór Shannons artikel.",
+        "Hun methode behandelde relais als analoge versterkers.",
+        "Booles werk werd in Tokio als relaisontwerp gepubliceerd."
+      ],
+      "feedback": [
+        {
+          "answer": "Hun methode behandelde relais als analoge versterkers.",
+          "message": "Hun ontwerpmethode ging uit van schakelcontacten met verschillende standen."
+        }
+      ]
+    },
+    {
+      "id": "08-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een demonstratiepaneel telt twee onafhankelijke binaire woorden van elk twee bits op. Hoeveel verschillende invoerparen moeten voorkomen in een volledige test?",
+      "answer": 16,
+      "solution": [
+        "Elke invoer kan vier waarden aannemen. Vier keuzes per woord geven $4\\cdot4=16$ invoerparen."
+      ],
+      "topics": [
+        "design",
+        "circuits"
+      ],
+      "unit": "invoerparen",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Koppel bij elk van de vier waarden van het eerste woord alle vier waarden van het tweede woord."
+        }
+      ]
+    },
+    {
+      "id": "08-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een twee-bitsopteller ontvangt de woorden 11 en 10. De woorden zijn binaire aantallen testpunten. Hoeveel testpunten telt het paneel in totaal?",
+      "answer": 5,
+      "solution": [
+        "$11_2$ is drie en $10_2$ is twee. Samen geven ze vijf testpunten, oftewel $101_2$."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "testpunten",
+      "feedback": [
+        {
+          "answer": 21,
+          "message": "Lees de twee invoerwoorden in grondtal twee. De meest linkse 1 draagt twee bij."
+        }
+      ]
+    },
+    {
+      "id": "08-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een testpaneel toont na correct optellen 110 in grondtal twee. Hoeveel enen bevat het getoonde patroon?",
+      "answer": 2,
+      "solution": [
+        "Op de posities met waarde vier en twee zie je een 1. De positie met waarde één geeft 0."
+      ],
+      "topics": [
+        "binary",
+        "circuits"
+      ],
+      "unit": "enen",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes is de som die de bits voorstellen. Gevraagd is het aantal enen in de weergave."
+        }
+      ]
+    },
+    {
+      "id": "08-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je vermoedt dat een lamp achter een opteller rechtstreeks aan het resultaat hangt, terwijl ze het resultaat alleen op stijgende flanken hoort over te nemen. Welke proef onderscheidt deze ontwerpen?",
+      "answer": "Verander de som tussen twee stijgende flanken en observeer de lamp.",
+      "solution": [
+        "Een lamp achter een register moet tot de volgende flank de vorige resultaatwaarde tonen."
+      ],
+      "topics": [
+        "design",
+        "circuits"
+      ],
+      "choices": [
+        "Verander de som tussen twee stijgende flanken en observeer de lamp.",
+        "Houd de invoer tijdens twee flanken gelijk en lees het resultaat.",
+        "Controleer alleen een proef met constante invoer nul.",
+        "Meet de lamp pas lang nadat de volgende flank geweest is."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet de lamp pas lang nadat de volgende flank geweest is.",
+          "message": "Na de volgende stijgende flank kunnen beide uitvoeringen alweer dezelfde waarde tonen."
+        }
+      ]
+    },
+    {
+      "id": "08-032",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Een blijvende grensmelding start op 0. Ze wordt op iedere meting 1 als de som minstens vier is of als de lamp al aan was. De opeenvolgende sommen zijn 2, 4, 1, 6 en 0. Bij hoeveel metingen brandt de melding direct na het vastleggen?",
+      "answer": 4,
+      "solution": [
+        "De grens wordt voor het eerst bereikt bij de tweede meting. De vastgelegde standen zijn $0,1,1,1,1$."
+      ],
+      "topics": [
+        "memory",
+        "circuits"
+      ],
+      "unit": "metingen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De twee overschrijdingen zijn niet alle brandmomenten. Na de eerste overschrijding blijft de melding aan."
+        }
+      ]
+    },
+    {
+      "id": "08-033",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een paneel voor sommen van nul tot zes bewaart op elke klokflank ook of ooit een som van minstens vier is gemeten. Welke waarde moet voor die blijvende melding samen met de oude meldstand naar een OR?",
+      "answer": "Het hoogste combinatorische resultaatbit vóór registratie.",
+      "solution": [
+        "Het hoogste ongeregistreerde bit is hoog bij de nieuwe sommen vier, vijf en zes. Daarmee zijn de melding en het scherm bij dezelfde flank actueel."
+      ],
+      "topics": [
+        "design",
+        "circuits"
+      ],
+      "choices": [
+        "Het laagste combinatorische sombit.",
+        "De geregistreerde uitvoer met gewicht vier.",
+        "Het hoogste combinatorische resultaatbit vóór registratie.",
+        "De actieve klokwaarde."
+      ],
+      "feedback": [
+        {
+          "answer": "De geregistreerde uitvoer met gewicht vier.",
+          "message": "De geregistreerde uitvoer bevat vóór de flank nog de uitslag van de vorige meting."
+        }
+      ]
+    }
+  ]
+}

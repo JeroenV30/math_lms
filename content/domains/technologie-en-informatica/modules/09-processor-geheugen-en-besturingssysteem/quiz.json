@@ -1,0 +1,402 @@
+{
+  "title": "Hoofdstuktoets – De computer",
+  "intro": "15 vragen over instructies, geheugen, besturing en de weg van invoer naar beeld.",
+  "questions": [
+    {
+      "id": "09-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welk onderdeel bevat in een eenvoudig processormodel het adres van de volgende op te halen instructie?",
+      "answer": "De programmateller",
+      "solution": [
+        "De programmateller dient om de volgende instructie in het geheugen te vinden."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "choices": [
+        "De programmateller",
+        "Een apparaatbuffer",
+        "De ALU",
+        "Het doelregister van de laatste bewerking"
+      ],
+      "feedback": [
+        {
+          "answer": "Het doelregister van de laatste bewerking",
+          "message": "Het doelregister ontvangt het resultaat van een bewerking; de programmateller volgt de instructieposities."
+        }
+      ]
+    },
+    {
+      "id": "09-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een editor gebruikt een RAM-buffer en kan een bestand naar een SSD wegschrijven. Waar kan de bevestigde, duurzaam opgeslagen versie zich nog bevinden nadat de pc geheel uit stond?",
+      "answer": "In het bestand op de SSD",
+      "solution": [
+        "De SSD is persistente opslag. Gewoon RAM, registers en vluchtige caches behouden hun inhoud bij volledige uitschakeling niet."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "choices": [
+        "In een werkregister van de processor",
+        "In het gewone RAM van de editor",
+        "In het bestand op de SSD",
+        "In een vluchtige processorcache"
+      ],
+      "feedback": [
+        {
+          "answer": "In het gewone RAM van de editor",
+          "message": "De RAM-buffer bevat een werkversie en heeft voeding nodig om haar inhoud te bewaren."
+        }
+      ]
+    },
+    {
+      "id": "09-T03",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lescomputer heeft een instructie die een operand uit RAM leest en in register R plaatst. Orden de stappen van de verantwoordelijkheden van de programmateller tot het plaatsen van de operand.",
+      "answer": [
+        "Bepaal het instructieadres uit de programmateller",
+        "Haal het instructiewoord op",
+        "Decodeer de leesopdracht en het operandadres",
+        "Lees de operand uit het geheugen",
+        "Plaats de operand in R"
+      ],
+      "solution": [
+        "Het adres in de programmateller leidt eerst naar de instructie. De instructie beschrijft vervolgens het adres van de te lezen operand en het doelregister."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Haal het instructiewoord op",
+            "Bepaal het instructieadres uit de programmateller",
+            "Decodeer de leesopdracht en het operandadres",
+            "Lees de operand uit het geheugen",
+            "Plaats de operand in R"
+          ],
+          "message": "Het instructieadres moet bekend zijn voordat je het instructiewoord kunt ophalen."
+        }
+      ]
+    },
+    {
+      "id": "09-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kern voert bij 4 GHz een taak van 8 miljoen instructies uit. De uitvoering gebruikt gemiddeld 3 cycli per instructie, inclusief wachttijd. Hoelang draait de taak in dit model?",
+      "answer": 6,
+      "solution": [
+        "De 8 miljoen instructies vragen 24 miljoen cycli. Deel door 4 miljoen cycli per milliseconde en je krijgt 6 ms."
+      ],
+      "topics": [
+        "cpu"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Je rekende alsof elke instructie slechts één cyclus gebruikt."
+        }
+      ]
+    },
+    {
+      "id": "09-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een audio-editor leest via een normale bestandsdienst een bestand zonder de aansturing van de SSD zelf te kennen. Welke afspraak maakt dat mogelijk?",
+      "answer": "De editor vraagt een besturingssysteemdienst die de opslagdetails afhandelt",
+      "solution": [
+        "De software kan een bestandsdienst aanroepen. Het besturingssysteem en de driver regelen de details van de opslag."
+      ],
+      "topics": [
+        "operating-systems",
+        "abstraction"
+      ],
+      "choices": [
+        "Bij ieder leesverzoek verplaatst de processor het hele bestand naar registers",
+        "De editor vraagt een besturingssysteemdienst die de opslagdetails afhandelt",
+        "De editor krijgt directe zeggenschap over alle fysieke geheugenpagina's",
+        "Een proces mag alle ingesloten gegevens van andere processen lezen"
+      ],
+      "feedback": [
+        {
+          "answer": "De editor krijgt directe zeggenschap over alle fysieke geheugenpagina's",
+          "message": "Fysieke geheugenrechten zijn een afzonderlijke kwestie. De aanvraag werkt via een dienst die toegang en overdracht beheert."
+        }
+      ]
+    },
+    {
+      "id": "09-T06",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een cache begint leeg en haalt bij een misser precies 64 B op. Een beeldfilter leest een aaneengesloten reeks van 32 B vanaf een blokgrens en daarna direct de volgende 32 B. Neem aan dat beide delen per stuk worden opgevraagd en het blok in cache blijft. Hoeveel bytes worden door de ene noodzakelijke ophaalbewerking uit het geheugen gelezen?",
+      "answer": 64,
+      "solution": [
+        "De eerste aanvraag haalt het hele blok van 64 B op. De tweede helft staat daardoor al in cache."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "B",
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "De cache haalt in dit model een geheel blok op, ook wanneer de eerste aanvraag maar de helft gebruikt."
+        }
+      ]
+    },
+    {
+      "id": "09-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Het Manchester-team probeerde met de Baby een nieuw geheugensysteem. Een demonstrator wil laten zien dat instructies uit elektronisch lees- en schrijfgeheugen komen. Welke proef past het best?",
+      "answer": "Een gewijzigd instructiewoord in schrijfbaar geheugen verandert de bewerking",
+      "solution": [
+        "De proef verandert een instructie in het lees- en schrijfgeheugen en toont het effect daarvan op de uitvoering."
+      ],
+      "topics": [
+        "cpu",
+        "memory"
+      ],
+      "choices": [
+        "De klok loopt twee keer zo snel met hetzelfde programma en dezelfde gegevens",
+        "Twee berekeningen leveren een andere uitkomst na invoer van verschillende getallen",
+        "De lampen geven de stand van iedere afzonderlijke schakelaar weer",
+        "Een gewijzigd instructiewoord in schrijfbaar geheugen verandert de bewerking"
+      ],
+      "feedback": [
+        {
+          "answer": "Twee berekeningen leveren een andere uitkomst na invoer van verschillende getallen",
+          "message": "Verandering door andere invoergegevens is ook mogelijk met een vast bedrade rekenprocedure."
+        }
+      ]
+    },
+    {
+      "id": "09-T08",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een geheugenmodel heeft een cachecontrole van 4 ns en 20% missers. De totale toegangstijd bij een misser is 49 ns, inclusief de cachecontrole. Hoe groot is de gemiddelde toegangstijd?",
+      "answer": 13,
+      "solution": [
+        "Een misser voegt 45 ns toe. De gemiddelde extra tijd is 9 ns en met 4 ns controle komt het totaal op 13 ns."
+      ],
+      "topics": [
+        "memory"
+      ],
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 13.8,
+          "message": "De totale missertijd bevat de cachecontrole al. Gebruik 45 ns als extra tijd in de som met de vaste 4 ns."
+        }
+      ]
+    },
+    {
+      "id": "09-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op een werkstation zet de invoerlaag een toetsaanslag om in tekstinvoer. De editor toont het teken bij het eerstvolgende bruikbare beeld. Orden de stappen vanaf de hardwaremelding tot en met het zien van de letter.",
+      "answer": [
+        "Invoerstapel ontvangt de gemelde toetspositie",
+        "Invoerlaag levert een geïnterpreteerd teken",
+        "Editor verandert de documenttoestand",
+        "Grafische laag vormt een beeld met het teken",
+        "Scherm toont het nieuwe beeld"
+      ],
+      "solution": [
+        "De interpretatie van de toets vindt plaats voordat de editor zijn document wijzigt. De grafische laag geeft daarna de gewijzigde toestand weer."
+      ],
+      "topics": [
+        "operating-systems",
+        "representation",
+        "abstraction"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Invoerlaag levert een geïnterpreteerd teken",
+            "Invoerstapel ontvangt de gemelde toetspositie",
+            "Editor verandert de documenttoestand",
+            "Grafische laag vormt een beeld met het teken",
+            "Scherm toont het nieuwe beeld"
+          ],
+          "message": "De invoerlaag heeft eerst de melding van de toetspositie nodig."
+        }
+      ]
+    },
+    {
+      "id": "09-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een invoerprogramma en een mediaspeler beschikken elk over een eigen virtuele adresruimte. De ontwerper wil voorkomen dat een schrijffout van het ene proces de werkgegevens van het andere overschrijft. Welke voorziening helpt daar direct bij?",
+      "answer": "Beheerde vertaling en toegangsrechten per adresruimte",
+      "solution": [
+        "Adresvertaling en toegangswaarden zorgen dat een schrijfopdracht alleen op de daarvoor toegewezen en schrijfbare plaatsen terechtkomt."
+      ],
+      "topics": [
+        "operating-systems",
+        "memory"
+      ],
+      "choices": [
+        "Beheerde vertaling en toegangsrechten per adresruimte",
+        "Een groter aantal cachetreffers bij elk proces",
+        "Het toewijzen van langere stukken processortijd",
+        "Persistente opslag voor eerder opgeslagen documenten"
+      ],
+      "feedback": [
+        {
+          "answer": "Persistente opslag voor eerder opgeslagen documenten",
+          "message": "Persistente opslag helpt bij herstel van bestanden, maar stuurt een schrijfactie in RAM niet naar de juiste adresruimte."
+        }
+      ]
+    },
+    {
+      "id": "09-T11",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een planner geeft een achtergrondtaak de kern van 0 tot 7 ms. Een interactieve taak staat klaar op 2 ms en krijgt op 7 ms de kern. De taakwissel is dan nog niet begonnen, duurt 1 ms en daarna heeft de interactieve taak 3 ms nodig. Hoeveel tijd zit er tussen het klaarstaan en de voltooiing?",
+      "answer": 9,
+      "solution": [
+        "De wachtperiode is 5 ms, de wissel duurt 1 ms en de taak draait 3 ms. Samen duurt dat vanaf klaarstaan 9 ms."
+      ],
+      "topics": [
+        "operating-systems",
+        "design-process"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Naast de wachttijd en het werk van de taak telt de taakwissel van 1 ms mee."
+        }
+      ]
+    },
+    {
+      "id": "09-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Gebruikers van een meetterminal zien een letter ongeveer één beeldinterval te laat. Loggegevens tonen dat de editor de nieuwe teksttoestand op tijd heeft. Welke volgende meting kan een verklaring in de latere keten direct toetsen?",
+      "answer": "Tijd tussen de opgemaakte tekstregel en het verschijnen van het frame",
+      "solution": [
+        "De latere keten omvat de vorming en aflevering van het beeld. Met een meting rond die overgang kun je daar vertraging lokaliseren."
+      ],
+      "topics": [
+        "operating-systems",
+        "design-process",
+        "representation"
+      ],
+      "choices": [
+        "Aantal uitgevoerde instructies bij het opstarten van de editor",
+        "Aantal bytes van het installatiebestand op de SSD",
+        "Tijd tussen de opgemaakte tekstregel en het verschijnen van het frame",
+        "Tijd tussen de eerste toetsdruk en de invoermelding"
+      ],
+      "feedback": [
+        {
+          "answer": "Tijd tussen de eerste toetsdruk en de invoermelding",
+          "message": "Die meting gaat over een eerder deel van de keten, terwijl de nieuwe documenttoestand al tijdig beschikbaar was."
+        }
+      ]
+    },
+    {
+      "id": "09-T13",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij een acceptatieproef is de eis dat een duurzaam bevestigde documentversie een stroomonderbreking overleeft. Orden de handelingen na het kiezen van een testdocument, van voorbereiding tot controle van die garantie.",
+      "answer": [
+        "Breng een herkenbare nieuwe versie aan",
+        "Schrijf de versie en wacht op duurzame bevestiging",
+        "Onderbreek de stroom van het testsysteem",
+        "Herstart het systeem en open het testbestand",
+        "Vergelijk de inhoud met de bevestigde versie"
+      ],
+      "solution": [
+        "De bevestiging hoort bij de nieuwe inhoud en moet vóór de stroomonderbreking vallen. Na herstart kun je testen welke versie overbleef."
+      ],
+      "topics": [
+        "memory",
+        "design-process"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schrijf de versie en wacht op duurzame bevestiging",
+            "Breng een herkenbare nieuwe versie aan",
+            "Onderbreek de stroom van het testsysteem",
+            "Herstart het systeem en open het testbestand",
+            "Vergelijk de inhoud met de bevestigde versie"
+          ],
+          "message": "Maak eerst de versie met de specifieke testinhoud. Bevestig daarna duurzame opslag van die versie."
+        }
+      ]
+    },
+    {
+      "id": "09-T14",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een terminalsysteem geldt maximaal 48 ms zichtbare reactietijd. Invoer en beeld vergen samen 18 ms, wachten op de kern kost 12 ms en de toepassing heeft 5 ms verwerking per invoergebeurtenis nodig. Hoeveel hele invoergebeurtenissen kunnen achter elkaar worden verwerkt binnen dit budget als de eerste twee posten eenmaal per groep worden betaald en de posten elkaar opvolgen?",
+      "answer": 3,
+      "solution": [
+        "Er blijft 18 ms voor de toepassing. Drie gebeurtenissen kosten 15 ms, vier zouden 20 ms kosten."
+      ],
+      "topics": [
+        "operating-systems",
+        "design-process",
+        "cpu"
+      ],
+      "unit": "gebeurtenissen",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Een vierde gebeurtenis brengt het totaal op 50 ms, boven het budget."
+        }
+      ]
+    },
+    {
+      "id": "09-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Een stationsdisplay heeft één kern en twee harde eisen. Toetsinvoer moet maximaal 30 ms kosten en een batch moet binnen 8 min af zijn. Nu zijn de gemeten bovengrenzen 34 ms en 7 min. Van de 34 ms zijn 20 ms wachttijd voor de kern, 8 ms rekenwerk en 6 ms overige tijd. Welke wijziging voldoet volgens deze nieuwe bovengrenzen aan beide eisen, als de ongenoemde posten gelijk blijven?",
+      "answer": "Beperk wachten tot 14 ms; batchduur 8 min",
+      "solution": [
+        "Bij 14 ms wachten wordt de reactietijd 28 ms en duurt de batch precies 8 min. De andere varianten overschrijden minstens één grens."
+      ],
+      "topics": [
+        "operating-systems",
+        "cpu",
+        "design-process"
+      ],
+      "choices": [
+        "Halveer alleen de 6 ms overige tijd; batchduur 7 min",
+        "Beperk wachten tot 14 ms; batchduur 8 min",
+        "Beperk de rekentijd tot 3 ms; batchduur 9 min",
+        "Beperk wachten tot 18 ms; batchduur 6 min"
+      ],
+      "feedback": [
+        {
+          "answer": "Beperk de rekentijd tot 3 ms; batchduur 9 min",
+          "message": "De reactietijd wordt 29 ms, maar de batch duurt een minuut te lang."
+        }
+      ]
+    }
+  ]
+}
