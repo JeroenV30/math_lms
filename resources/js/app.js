@@ -1,6 +1,6 @@
 import Alpine from 'alpinejs';
 import katex from 'katex';
-import { renderMath } from './course';
+import { postJson, renderMath } from './course';
 import exercise from './exercises/exercise';
 import { numberLine, tally } from './visualisations/counting';
 import { babylonian, placeValue, roman } from './visualisations/numeral-systems';
@@ -65,6 +65,28 @@ import { setupCodeExamples } from './code-examples';
 import { setupFigureViewer } from './figure-viewer';
 
 Alpine.data('exercise', exercise);
+Alpine.data('lessonNote', () => ({
+    saved: false,
+    busy: false,
+    dirty: false,
+    message: '',
+    async save(form) {
+        if (this.busy) return;
+        const data = Object.fromEntries(new FormData(form));
+        this.busy = true;
+        try {
+            const result = await postJson(form.action, data);
+            if (!result.saved) throw new Error();
+            this.dirty = false;
+            this.saved = Boolean(data.bookmarked || data.body.trim());
+            this.message = this.saved ? 'Opgeslagen.' : 'Uit je verzameling verwijderd.';
+        } catch {
+            this.message = 'Opslaan is mislukt. Je tekst staat nog in het veld. Probeer het opnieuw.';
+        } finally {
+            this.busy = false;
+        }
+    },
+}));
 
 Alpine.data('tally', tally);
 Alpine.data('numberLine', numberLine);

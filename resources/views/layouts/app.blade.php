@@ -50,6 +50,8 @@
         }
         $general = [
             ['route' => 'home', 'label' => 'Start'],
+            ['route' => 'study.index', 'label' => 'Mijn Leerhuis'],
+            ['route' => 'study.saved', 'label' => 'Notities en bladwijzers'],
             ['route' => 'domains.index', 'label' => 'Kaart van kennis'],
             ['route' => 'applications.index', 'label' => 'Toepassingen'],
             ['route' => 'history.all', 'label' => 'Tijdlijn van alle domeinen'],

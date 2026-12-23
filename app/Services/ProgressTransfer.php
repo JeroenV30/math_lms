@@ -18,10 +18,10 @@ class ProgressTransfer
 {
     public const FORMAT = 'kennis-door-de-eeuwen/voortgang';
 
-    public const VERSION = 1;
+    public const VERSION = 2;
 
     /** Tabellen met gebruikersgegevens, in de volgorde waarin ze worden teruggezet. */
-    public const TABLES = ['user_settings', 'module_progress', 'lesson_progress', 'topic_mastery', 'quiz_attempts', 'exercise_attempts'];
+    public const TABLES = ['user_settings', 'module_progress', 'lesson_progress', 'topic_mastery', 'quiz_attempts', 'exercise_attempts', 'lesson_notes'];
 
     /**
      * @return array{format: string, version: int, exported_at: string, tables: array<string, list<array<string, mixed>>>}
@@ -59,7 +59,7 @@ class ProgressTransfer
             throw new InvalidArgumentException('Dit bestand is geen voortgangsback-up van deze leeromgeving.');
         }
 
-        if (($data['version'] ?? null) !== self::VERSION) {
+        if (! in_array($data['version'] ?? null, [1, self::VERSION], true)) {
             throw new InvalidArgumentException('Deze back-up heeft een onbekende versie.');
         }
 
@@ -70,11 +70,18 @@ class ProgressTransfer
         $rows = [];
 
         foreach (self::TABLES as $table) {
-            $rows[$table] = $this->rows($table, $data['tables'][$table] ?? []);
+            // Een oudere back-up bevat geen notitieboek. Laat dat bij herstel intact.
+            if ($table === 'lesson_notes' && $data['version'] === 1) {
+                continue;
+            }
+            if (! isset($data['tables'][$table])) {
+                throw new InvalidArgumentException("De back-up mist tabel {$table}.");
+            }
+            $rows[$table] = $this->rows($table, $data['tables'][$table]);
         }
 
         DB::transaction(function () use ($rows) {
-            foreach (array_reverse(self::TABLES) as $table) {
+            foreach (array_reverse(array_keys($rows)) as $table) {
                 DB::table($table)->delete();
             }
 

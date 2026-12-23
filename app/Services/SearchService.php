@@ -19,6 +19,8 @@ use Illuminate\Support\Str;
  */
 class SearchService
 {
+    public const TYPES = ['module' => 'Modules', 'lesson' => 'Lessen', 'glossary' => 'Begrippen', 'formula' => 'Formules', 'person' => 'Personen', 'timeline' => 'Tijdlijn'];
+
     private const TYPE_WEIGHT = ['module' => 6, 'glossary' => 5, 'person' => 5, 'formula' => 4, 'lesson' => 3, 'timeline' => 3];
 
     public function __construct(
@@ -29,7 +31,7 @@ class SearchService
     /**
      * @return Collection<int, array{type: string, title: string, excerpt: ?string, url: string, domain: string, score: int}>
      */
-    public function search(string $course, string $query): Collection
+    public function search(string $course, string $query, string $type = ''): Collection
     {
         $terms = $this->terms($query);
 
@@ -37,7 +39,8 @@ class SearchService
             return collect();
         }
 
-        return $this->documents($course)
+        return $this->documents($course, $type)
+            ->filter(fn ($doc) => $type === '' || $doc['kind'] === $type)
             ->map(fn (array $doc) => [...$doc, 'score' => $this->score($doc, $terms)])
             ->filter(fn (array $doc) => $doc['score'] > 0)
             ->sortByDesc('score')
@@ -55,10 +58,10 @@ class SearchService
     /**
      * Zoeken in alle cursussen tegelijk, voor de kaart van kennis.
      */
-    public function searchAll(string $query): Collection
+    public function searchAll(string $query, ?array $ids = null, string $type = ''): Collection
     {
-        return collect($this->courses->ids())
-            ->flatMap(fn (string $id) => $this->search($id, $query))
+        return collect($ids ?? $this->courses->ids())
+            ->flatMap(fn (string $id) => $this->search($id, $query, $type))
             ->sortByDesc('score')
             ->values();
     }
@@ -114,7 +117,7 @@ class SearchService
      *
      * @return Collection<int, array{kind: string, label: string, title: string, text: string, excerpt: ?string, url: string}>
      */
-    private function documents(string $course): Collection
+    private function documents(string $course, string $type): Collection
     {
         $content = $this->courses->for($course);
         $route = fn (string $name, array $parameters = []) => route($name, ['domain' => $course, ...$parameters]);
@@ -128,7 +131,7 @@ class SearchService
                 'excerpt' => $m->summary,
                 'url' => $route('module.show', ['module' => $m->slug]),
             ]))
-            ->concat($this->lessonTexts($course)->map(fn (array $l) => [
+            ->concat(($type === '' || $type === 'lesson' ? $this->lessonTexts($course) : collect())->map(fn (array $l) => [
                 'kind' => 'lesson',
                 'label' => 'Les',
                 'title' => $l['title'].' · Module '.$l['module'],

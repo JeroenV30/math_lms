@@ -13,6 +13,15 @@ Gebouwd volgens `build_plan.docx`.
 
 **Kern:** begrijpen → toepassen → fouten maken → uitleg krijgen → opnieuw proberen → beheersen.
 
+## Mijn Leerhuis
+
+Ga via de startpagina of het menu naar **Mijn Leerhuis** (`/mijn-leerhuis`). Je ziet de voortgang van je zichtbare cursussen en kiest een programma van 15, 30 of 60 minuten. De tijd per onderdeel is een schatting. Het programma combineert openstaande fouten, geplande herhaling en verder lezen. Stel in **Instellingen** desgewenst een weekdoel in. Iedere nieuw afgeronde les telt één keer, vanaf maandag.
+
+- **Verder leren** opent je laatst bezochte ongelezen les, de eerstvolgende ongelezen les of de toets.
+- **Fouten oefenen** staat ook onder Oefenen en bij de toetsuitslag. Bekijk je vorige poging, filter op onderwerp of lees de bijbehorende les terug. Zodra je de vraag goed beantwoordt, verdwijnt ze bij het vernieuwen uit de lijst. Je oorspronkelijke toetsscore blijft staan.
+- Open **Notitie en bladwijzer** onder een lestitel en kies **Opslaan**. Via `/mijn-leerhuis/bewaard` kun je je teksten en bladwijzers terugvinden. Alles staat lokaal in dezelfde leeromgeving. Iedereen met toegang tot dit profiel kan de notities lezen.
+- Zoek via `/zoeken` in alle zichtbare cursussen of binnen een domein. Filter op domein en soort resultaat en blader per twintig treffers door de lijst.
+
 ## Stand van zaken
 
 Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen en een toets.
@@ -90,7 +99,7 @@ Tijdens ontwikkelen in een tweede terminal `npm run dev` voor live herladen.
 ### Starten met een dubbelklik (Windows)
 
 Na de installatie kun je dubbelklikken op [`start.bat`](start.bat). Het bestand
-bouwt de vormgeving en scripts, start de lokale server en opent de applicatie
+bouwt de vormgeving en scripts als de bronbestanden nieuwer zijn of de build onvolledig is, start de lokale server en opent de applicatie
 automatisch in je browser. Het kiest de eerste vrije poort vanaf 8000 (tot en
 met 8099). Als poort 8000 bezet is, opent het bijvoorbeeld
 <http://127.0.0.1:8001>. Het gekozen adres staat ook in het servervenster.
@@ -111,8 +120,8 @@ Content en applicatielogica zijn volledig gescheiden (bouwplan §4):
   `php artisan content:ids <domein>` toont de tijdlijn- en persoon-id's.
 - **Laag B – applicatie** (`app/`, `resources/`, `routes/`): Laravel leest en
   presenteert de content.
-- **Laag C – gebruikersgegevens** (SQLite): alleen pogingen, voortgang,
-  beheersing en instellingen.
+- **Laag C – gebruikersgegevens** (SQLite) bewaart pogingen, voortgang,
+  beheersing, notities, bladwijzers en instellingen.
 
 ```
 ContentService ──► LessonRenderer / MarkdownRenderer ──► lessen, kaders, KaTeX, widgets
@@ -143,6 +152,14 @@ Alle leerdata staat in `database/database.sqlite`. Via **Instellingen** download
 een back-up (JSON) en zet je die terug; daar kun je ook de voortgang van één
 domein wissen. `start.bat` voert nieuwe databasemigraties automatisch uit; start je
 zonder `start.bat`, draai dan na een update `php artisan migrate`.
+
+Back-ups vanaf versie 2 bevatten ook de notities en bladwijzers. Terugzetten van zo’n back-up vervangt deze gegevens. Een oudere back-up terugzetten of de voortgang wissen laat je huidige notities en bladwijzers staan.
+
+## Broncontrole
+
+GitHub Actions draait **Broncontrole** op de eerste dag van de maand. Je kunt deze workflow ook handmatig starten. Het rapport `broncontrole.txt` vermeldt de lesbestanden en regelnummers. De workflow meldt een fout na twee antwoorden met HTTP 404 of 410 voor dezelfde link. Andere gevallen zoals tijdelijke uitval, toegangsbeperkingen en een pdf die als webpagina opent vragen om handmatige controle. De controle beoordeelt bereikbaarheid en wijzigt geen lesstof.
+
+Lokaal tel je met `python scripts/check_sources.py --list` de unieke externe links in de Markdown-lessen. Gebruik bijvoorbeeld `python scripts/check_sources.py --domain kleuren` voor een kleine controle of laat de domeinkeuze weg voor alle cursussen.
 
 ## Content toevoegen
 

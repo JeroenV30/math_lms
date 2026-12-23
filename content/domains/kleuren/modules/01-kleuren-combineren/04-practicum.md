@@ -18,7 +18,7 @@ Voor de pose in de spiegel verdeelt ze de kleding over drie afstanden. Van dicht
 Bij de opening branden warme lampen. Noor merkt dat de petroljas gedempter oogt dan bij het raam. Ze drapeert eerst de sjaal over één schouder, zodat het roestkleurige vlak kleiner wordt. Waar trekt haar blik heen? Daarna legt ze de sjaal weer hetzelfde en wisselt ze het crème T-shirt voor lichtblauw. Nu verandert een tweede factor. Door steeds naar de beginopstelling terug te keren, kan Noor beoordelen welk verschil uit de sjaal komt en welk uit het shirt.
 :::
 
-{{ exercises: 01-008, 01-009 }}
+{{ exercises: 01-008, 01-009, 01-010 }}
 
 ## Probeer het met je eigen kleding
 

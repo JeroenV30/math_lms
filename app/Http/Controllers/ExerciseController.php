@@ -2,7 +2,9 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\ExerciseAttempt;
 use App\Services\ExerciseService;
+use App\ValueObjects\Exercise;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
@@ -15,6 +17,20 @@ class ExerciseController extends Controller
 
         abort_if($found->isQuizQuestion, 403, 'Toetsvragen worden via de toets ingeleverd.');
 
+        return $this->submit($found, $request, $exercises);
+    }
+
+    public function retry(string $exercise, Request $request, ExerciseService $exercises): JsonResponse
+    {
+        $found = $exercises->find($exercise) ?? abort(404);
+        $last = ExerciseAttempt::where('exercise_id', $exercise)->latest('id')->first();
+        abort_unless($last && ! $last->is_correct && $found->type !== 'text', 403);
+
+        return $this->submit($found, $request, $exercises, true);
+    }
+
+    private function submit(Exercise $found, Request $request, ExerciseService $exercises, bool $retry = false): JsonResponse
+    {
         $validated = $request->validate([
             // Eén tekstveld, bij meerdere invoervelden een array label => antwoord,
             // bij ordenen de items in de gekozen volgorde.
@@ -29,6 +45,10 @@ class ExerciseController extends Controller
         $answer = $found->hasListAnswer()
             ? array_map(fn ($v) => (string) $v, (array) ($validated['answer'] ?? []))
             : (string) ($validated['answer'] ?? '');
+
+        if ($retry) {
+            $validated['context'] = 'practice';
+        }
 
         return response()->json($exercises->submit($found, $answer, $validated));
     }

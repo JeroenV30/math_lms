@@ -14,6 +14,10 @@
             <p class="mt-1 text-sm text-muted">Gebruikt voor de begroeting op het dashboard.</p>
             <input id="name" name="name" type="text" value="{{ old('name', $name) }}" maxlength="60" class="input mt-3">
             @error('name') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
+            <label for="weekly_goal" class="mt-6 block text-sm font-semibold text-ink">Weekdoel in lessen</label>
+            <p class="mt-1 text-sm text-muted">Kies 1 tot 100 nieuwe lessen per week. Laat leeg om zonder weekdoel te leren.</p>
+            <input id="weekly_goal" type="number" min="1" max="100" name="weekly_goal" class="input mt-2 max-w-32" value="{{ old('weekly_goal', $goal) }}">
+            @error('weekly_goal') <p class="text-danger">Vul een heel getal van 1 tot 100 in.</p> @enderror
 
             @if ($hideablePersonal)
                 <input type="hidden" name="show_personal" value="0">
@@ -68,11 +72,11 @@
             <form method="post" action="{{ route('settings.import') }}" enctype="multipart/form-data" class="mt-6 border-t border-line pt-5">
                 @csrf
                 <label for="backup" class="block text-sm text-ink">Back-up terugzetten</label>
-                <input id="backup" name="backup" type="file" accept="application/json,.json" class="mt-2 block text-sm text-ink-soft file:mr-3 file:cursor-pointer file:rounded-lg file:border file:border-line file:bg-paper file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-line/40">
+                <input id="backup" name="backup" type="file" accept="application/json,.json" class="mt-2 block max-w-full text-sm text-ink-soft file:mr-3 file:cursor-pointer file:rounded-lg file:border file:border-line file:bg-paper file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-line/40">
                 @error('backup') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
                 <label class="mt-3 flex items-start gap-2 text-sm text-ink-soft">
                     <input type="checkbox" name="replace" value="1" class="mt-1">
-                    <span>Ik begrijp dat dit al mijn huidige voortgang, in alle domeinen, vervangt door die uit de back-up.</span>
+                    <span>Ik begrijp dat dit mijn voortgang, notities en bladwijzers in alle domeinen vervangt. Bij een oude back-up zonder notitieboek blijven notities en bladwijzers behouden.</span>
                 </label>
                 @error('replace') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
                 <button class="btn btn-secondary mt-4">Terugzetten</button>
@@ -82,7 +86,7 @@
         <form method="post" action="{{ route('settings.reset') }}" class="card mt-6 border-danger/25 p-6">
             @csrf
             <p class="text-sm font-semibold text-danger">Voortgang wissen</p>
-            <p class="mt-1 text-sm text-muted">Wist pogingen, gelezen lessen, toetsscores en beheersing. De cursusinhoud blijft staan. Dit kan niet ongedaan worden gemaakt; download eerst een back-up als je twijfelt.</p>
+            <p class="mt-1 text-sm text-muted">Wist pogingen, gelezen lessen, toetsscores en beheersing. De cursusinhoud, notities en bladwijzers blijven staan. Download eerst een back-up als je twijfelt.</p>
             <label for="course" class="mt-4 block text-sm text-ink">Welke voortgang?</label>
             <select id="course" name="course" class="input mt-2 block max-w-xs">
                 <option value="">Alle domeinen</option>

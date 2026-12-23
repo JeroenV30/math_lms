@@ -2,8 +2,12 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\ExerciseAttempt;
 use App\Services\ContentService;
+use App\Services\CourseRegistry;
+use App\Services\ExerciseService;
 use App\Services\MasteryService;
+use App\Services\MistakeService;
 use App\Services\ProgressService;
 use App\ValueObjects\Exercise;
 use Illuminate\Http\Request;
@@ -11,6 +15,38 @@ use Illuminate\View\View;
 
 class PracticeController extends Controller
 {
+    public function mistakes(Request $request, CourseRegistry $courses, MistakeService $mistakes, ContentService $content, ExerciseService $exercises): View
+    {
+        $module = $request->filled('module') ? $this->availableModule((string) $request->integer('module')) : null;
+        $pending = $mistakes->outstanding([$courses->currentId()], $module?->id);
+        $topics = $pending->flatMap(fn ($row) => $content->getExercise($row->exercise_id)->topics)->countBy()->sortDesc();
+        $topic = $request->string('onderwerp')->toString();
+        if ($topic !== '') {
+            $pending = $pending->filter(fn ($row) => in_array($topic, $content->getExercise($row->exercise_id)->topics, true));
+        }
+        $size = max(1, min(12, $request->integer('aantal', 8)));
+        $lastPage = max(1, (int) ceil($pending->count() / $size));
+        $page = max(1, min($lastPage, $request->integer('pagina', 1)));
+        $batch = $pending->forPage($page, $size);
+        $wrong = ExerciseAttempt::whereIn('exercise_id', $batch->pluck('exercise_id'))->where('is_correct', false)
+            ->groupBy('exercise_id')->selectRaw('exercise_id, count(*) as n')->pluck('n', 'exercise_id');
+        $items = $batch->map(function ($row) use ($content, $mistakes, $wrong, $exercises) {
+            $exercise = $content->getExercise($row->exercise_id);
+            $feedback = $exercise->hasListAnswer() || blank($row->answer) ? null : $exercises->evaluate($exercise, $row->answer)['feedback'];
+
+            return [
+                'exercise' => $exercise, 'attempt' => $row, 'lesson' => $mistakes->lessonFor($exercise),
+                'module' => $content->getModule($exercise->moduleId), 'wrong' => $wrong[$exercise->id], 'feedback' => $feedback,
+            ];
+        });
+
+        return view('practice.mistakes', [
+            'items' => $items, 'total' => $pending->count(), 'topics' => $topics, 'topic' => $topic,
+            'content' => $content, 'module' => $module,
+            'page' => $page, 'lastPage' => $lastPage,
+        ]);
+    }
+
     public function index(ContentService $content, MasteryService $mastery): View
     {
         $exercises = $content->allExercises();

@@ -35,6 +35,9 @@
             </p>
             <div class="mt-6 flex flex-wrap gap-2">
                 <a href="{{ route('quiz.show', $module->slug) }}" class="btn btn-secondary">Herkansing met nieuwe vragen</a>
+                @if ($attempt->correct < $attempt->total)
+                    <a href="{{ route('practice.mistakes', ['module' => $module->id]) }}" class="btn btn-secondary">Oefen je fouten uit deze module</a>
+                @endif
                 @if ($next)
                     <a href="{{ route('module.show', $next->slug) }}" class="btn btn-primary">Verder naar module {{ $next->id }} <span aria-hidden="true">→</span></a>
                 @endif
@@ -54,6 +57,9 @@
                     </header>
                     <div class="exercise-body">
                         <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
+                        @if (! ($r['correct'] ?? false) && ($related = $mistakes->lessonFor($question)))
+                            <a class="link mt-3 inline-block text-sm" href="{{ route('lesson.show', [$module->slug, $related->slug]) }}">Lees terug · {{ $related->title }}</a>
+                        @endif
                         <dl class="mt-4 grid gap-2 text-sm sm:grid-cols-2">
                             <div>
                                 <dt class="text-muted">Jouw antwoord</dt>

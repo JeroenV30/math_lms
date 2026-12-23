@@ -5,7 +5,7 @@ namespace App\Http\Controllers;
 use App\Services\ContentService;
 use App\Services\CourseRegistry;
 use App\Services\DomainService;
-use App\Services\ReviewService;
+use App\Services\StudyService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
 
@@ -14,9 +14,9 @@ class DomainController extends Controller
     /**
      * Startpagina: kies de kennisdomeinen of een toepassing. Herhalingen van vandaag staan hier voor alle domeinen samen.
      */
-    public function home(DomainService $domains, CourseRegistry $courses): View
+    public function home(DomainService $domains, StudyService $study): View
     {
-        $visible = $domains->visible()->pluck('id')->all();
+        $visible = $study->visible();
 
         return view('domains.home', [
             'page' => $domains->overview()['home'] ?? [],
@@ -26,10 +26,8 @@ class DomainController extends Controller
             ])->filter(fn (array $section) => $section['domains']->isNotEmpty())->values(),
             'domains' => $domains->all(),
             // Herhalingen van vandaag, per domein: wie meer domeinen volgt, ziet ze hier bij elkaar.
-            'reviews' => collect($courses->ids())
-                ->filter(fn (string $id) => in_array($id, $visible, true))
-                ->mapWithKeys(fn (string $id) => [$id => $courses->within($id, fn () => app(ReviewService::class)->dueCount())])
-                ->filter(),
+            'reviews' => $study->reviews($visible),
+            'resume' => $study->resume($visible),
         ]);
     }
 

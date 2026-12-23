@@ -5,6 +5,7 @@
                    intro="Kies een onderwerp. Je krijgt eerst de opgaven die nog niet lukten, dan nieuwe, en daarna herhaling." />
 
     <div class="container-page mt-10">
+        <a href="{{ route('practice.mistakes') }}" class="btn btn-secondary mb-6">Oefen mijn fouten →</a>
         @if ($topics->isEmpty())
             <p class="text-muted">Er zijn nog geen oefeningen beschikbaar.</p>
         @else

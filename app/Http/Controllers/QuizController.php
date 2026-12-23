@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\QuizAttempt;
 use App\Services\ContentService;
 use App\Services\ExerciseService;
+use App\Services\MistakeService;
 use App\Services\ProgressService;
 use App\Services\QuizService;
 use Illuminate\Http\RedirectResponse;
@@ -44,7 +45,7 @@ class QuizController extends Controller
         return redirect()->route('quiz.result', [$module->slug, $attempt->id]);
     }
 
-    public function result(string $module, int $attempt, ContentService $content, ProgressService $progress, ExerciseService $exercises, QuizService $quizzes): View
+    public function result(string $module, int $attempt, ContentService $content, ProgressService $progress, ExerciseService $exercises, QuizService $quizzes, MistakeService $mistakes): View
     {
         $module = $this->availableModule($module);
         $attempt = QuizAttempt::query()->where('module_id', $module->id)->findOrFail($attempt);
@@ -59,6 +60,7 @@ class QuizController extends Controller
             'progress' => $progress->forModule($module->id),
             'next' => $content->nextModule($module),
             'exercises' => $exercises,
+            'mistakes' => $mistakes,
         ]);
     }
 }

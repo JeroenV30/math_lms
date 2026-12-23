@@ -73,7 +73,7 @@ class ConnectionService
      */
     public function timeline(): Collection
     {
-        return collect($this->courses->ids())
+        return collect($this->courses->ids())->intersect($this->domains->visible()->pluck('id'))
             ->flatMap(fn (string $id) => $this->courses->for($id)->timeline()->map(fn (array $event) => [
                 ...$event,
                 'domain' => $this->domains->find($id),
@@ -127,6 +127,7 @@ class ConnectionService
      */
     private function otherCourses(string $course): Collection
     {
-        return collect($this->courses->ids())->reject(fn (string $id) => $id === $course)->values();
+        return collect($this->courses->ids())->intersect($this->domains->visible()->pluck('id'))
+            ->reject(fn (string $id) => $id === $course)->values();
     }
 }

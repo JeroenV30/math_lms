@@ -11,7 +11,7 @@
         'id' => $exercise->id,
         'mode' => $exercise->mode,
         'context' => $context,
-        'checkUrl' => route('exercise.check', $exercise->id),
+        'checkUrl' => route(($retry ?? false) ? 'practice.retry' : 'exercise.check', $exercise->id),
         'hintsTotal' => count($exercise->hints),
         'state' => $state,
         'parts' => array_map(fn ($part) => $part['label'], $exercise->parts()),

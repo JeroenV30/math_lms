@@ -9,6 +9,24 @@
                    :intro="$page['intro'] ?? null" />
 
     <div class="container-page mt-10">
+        <section class="card mb-6 flex flex-wrap items-center justify-between gap-5 p-5 sm:p-6" aria-label="Mijn Leerhuis">
+            @if ($resume)
+                <div class="min-w-0 flex-1 basis-64">
+                    <p class="eyebrow">Verder leren · {{ $resume['domain']['name'] }}</p>
+                    <a class="mt-2 block font-serif text-xl font-semibold text-ink hover:underline" href="{{ $resume['url'] }}">{{ $resume['title'] }}</a>
+                    <p class="mt-1 text-sm text-muted">{{ $resume['module']->title }}</p>
+                </div>
+            @else
+                <div>
+                    <h2 class="font-serif text-xl font-semibold">Mijn Leerhuis</h2>
+                    <p class="mt-1 text-sm text-muted">Je dagprogramma, voortgang en bewaarde lessen.</p>
+                </div>
+            @endif
+            <div class="flex flex-wrap gap-2">
+                @if ($resume)<a href="{{ $resume['url'] }}" class="btn btn-primary">Ga verder →</a>@endif
+                <a class="btn btn-secondary" href="{{ route('study.index') }}">Mijn Leerhuis</a>
+            </div>
+        </section>
         @if ($reviews->isNotEmpty())
             <section class="card mb-8 p-5" aria-labelledby="reviews-title">
                 <h2 id="reviews-title" class="eyebrow">Vandaag herhalen</h2>

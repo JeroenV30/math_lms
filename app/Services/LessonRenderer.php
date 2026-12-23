@@ -25,8 +25,7 @@ class LessonRenderer
     {
         ['markdown' => $markdown, 'subtitle' => $subtitle] = $this->splitOpeningHeading($markdown, $title);
 
-        preg_match_all('/\{\{\s*exercises?\s*:\s*([^}]*)\}\}/', $markdown, $matches);
-        $ids = collect($matches[1])->flatMap(fn (string $list) => $this->ids($list))->unique()->values()->all();
+        $ids = $this->exerciseIds($markdown);
         $states = $this->progress->exerciseStates($ids);
 
         $document = $this->markdown->renderDocument($markdown, function (string $name, string $arguments) use ($module, $context, $states) {
@@ -103,6 +102,13 @@ class LessonRenderer
     /**
      * @return list<string>
      */
+    public function exerciseIds(string $markdown): array
+    {
+        preg_match_all('/\{\{\s*exercises?\s*:\s*([^}]*)\}\}/', $markdown, $matches);
+
+        return collect($matches[1])->flatMap(fn (string $list) => $this->ids($list))->unique()->values()->all();
+    }
+
     private function ids(string $list): array
     {
         return array_values(array_filter(array_map('trim', explode(',', $list))));

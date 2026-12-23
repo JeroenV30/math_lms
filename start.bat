@@ -30,9 +30,14 @@ echo De database wordt bijgewerkt...
 php artisan migrate --force --no-interaction
 if errorlevel 1 goto :error
 
-echo De vormgeving en scripts worden klaargemaakt...
-call npm.cmd run build
-if errorlevel 1 goto :error
+php scripts/frontend-current.php
+if errorlevel 1 (
+    echo De vormgeving en scripts worden klaargemaakt...
+    call npm.cmd run build
+    if errorlevel 1 goto :error
+) else (
+    echo De vormgeving en scripts zijn al actueel.
+)
 
 rem Gebruik de gebouwde bestanden, ook na een eerdere Vite-ontwikkelsessie.
 if exist "public\hot" del "public\hot"

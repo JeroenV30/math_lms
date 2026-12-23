@@ -24,6 +24,7 @@ class SettingsController extends Controller
 
         return view('settings.edit', [
             'name' => UserSetting::get('name'),
+            'goal' => UserSetting::get('weekly_goal'),
             'hideablePersonal' => $domains->hasHideableGroups(),
             'hidePersonal' => (bool) UserSetting::get('hide_personal'),
             'courses' => collect($courses->ids())->map(fn (string $id) => [
@@ -39,10 +40,14 @@ class SettingsController extends Controller
     {
         $validated = $request->validate([
             'name' => ['nullable', 'string', 'max:60'],
+            'weekly_goal' => ['nullable', 'integer', 'between:1,100'],
             'show_personal' => ['nullable', 'boolean'],
         ]);
 
         UserSetting::put('name', $validated['name'] ?? null);
+        if ($request->has('weekly_goal')) {
+            UserSetting::put('weekly_goal', $validated['weekly_goal'] ?? null);
+        }
         // Het formulier stuurt altijd show_personal mee (verborgen veld 0, vinkje 1).
         if ($request->has('show_personal')) {
             UserSetting::put('hide_personal', $request->boolean('show_personal') ? null : '1');

@@ -12,6 +12,7 @@ use App\Http\Controllers\ProgressController;
 use App\Http\Controllers\QuizController;
 use App\Http\Controllers\ReviewController;
 use App\Http\Controllers\SettingsController;
+use App\Http\Controllers\StudyController;
 use App\Http\Middleware\ResolveDomain;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
@@ -23,6 +24,8 @@ Route::get('/kaart', [DomainController::class, 'index'])->name('domains.index');
 Route::get('/toepassingen', [DomainController::class, 'applications'])->name('applications.index');
 Route::get('/zoeken', [LibraryController::class, 'searchAll'])->name('search.all');
 Route::get('/tijdlijn', [HistoryController::class, 'all'])->name('history.all');
+Route::get('/mijn-leerhuis', [StudyController::class, 'index'])->name('study.index');
+Route::get('/mijn-leerhuis/bewaard', [StudyController::class, 'saved'])->name('study.saved');
 
 Route::prefix('kennis/{domain}')->where(['domain' => '[a-z0-9-]+'])->group(function () {
     Route::middleware(ResolveDomain::class)->group(function () {
@@ -35,6 +38,7 @@ Route::prefix('kennis/{domain}')->where(['domain' => '[a-z0-9-]+'])->group(funct
         Route::get('/cursus', [CourseController::class, 'index'])->name('course.index');
         Route::get('/cursus/{module}', [ModuleController::class, 'show'])->name('module.show');
         Route::get('/cursus/{module}/les/{lesson}', [LessonController::class, 'show'])->name('lesson.show');
+        Route::post('/cursus/{module}/les/{lesson}/notitie', [LessonController::class, 'saveNote'])->name('lesson.note');
         Route::post('/cursus/{module}/les/{lesson}/gelezen', [LessonController::class, 'complete'])->name('lesson.complete');
         Route::get('/cursus/{module}/toets', [QuizController::class, 'show'])->name('quiz.show');
         Route::post('/cursus/{module}/toets', [QuizController::class, 'submit'])->name('quiz.submit');
@@ -43,6 +47,8 @@ Route::prefix('kennis/{domain}')->where(['domain' => '[a-z0-9-]+'])->group(funct
         Route::post('/oefening/{exercise}/controleer', [ExerciseController::class, 'check'])->name('exercise.check');
 
         Route::get('/oefenen', [PracticeController::class, 'index'])->name('practice.index');
+        Route::get('/fouten', [PracticeController::class, 'mistakes'])->name('practice.mistakes');
+        Route::post('/fouten/{exercise}', [ExerciseController::class, 'retry'])->name('practice.retry');
         Route::get('/oefenen/{topic}', [PracticeController::class, 'show'])->name('practice.show');
         Route::get('/herhalen', [ReviewController::class, 'index'])->name('review.index');
         Route::get('/voortgang', [ProgressController::class, 'index'])->name('progress.index');
