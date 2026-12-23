@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 64 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 62 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 64 |
-| | **Totaal** | **64** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 62 |
+| | **Totaal** | **62** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 04–05, het begin van *Hoe taal werkt*.
+De volgende batch is Taal & communicatie 06–07, het vervolg van *Hoe taal werkt*.
+
+## Afgerond · Klanken en woorden
+
+Taal & communicatie 04–05 tellen samen 16 lessen, 67 oefeningen, 30 toetsvragen, 2 diagrammen en een interactieve oefening met minimale paren.
+
+- 04 · [Klanken en fonologie](../content/domains/taal-en-communicatie/modules/04-klanken-en-fonologie/module.json). Je legt klanken op dezelfde positie naast elkaar en ontdekt met minimale paren welke verschillen in een taal betekenis onderscheiden.
+- 05 · [Woorden en morfologie](../content/domains/taal-en-communicatie/modules/05-woorden-en-morfologie/module.json). Je vergelijkt woordvormen, leidt de functie van woorddelen af en toetst je analyse aan nieuwe voorbeelden.
 
 ## Afgerond · Mens & maatschappij is compleet
 
