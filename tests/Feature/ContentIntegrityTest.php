@@ -36,6 +36,31 @@ class ContentIntegrityTest extends TestCase
         $this->assertSame([], app(ContentValidator::class)->validate()['errors']);
     }
 
+    public function test_choice_feedback_must_match_an_option_the_learner_can_select(): void
+    {
+        $copy = sys_get_temp_dir().'/lms-feedback-'.uniqid();
+        File::copyDirectory(__DIR__.'/../Fixtures/content', $copy);
+
+        try {
+            $path = $copy.'/domains/geschiedenis/modules/01-bronnen/exercises.json';
+            $data = json_decode(File::get($path), true);
+            $data['exercises'][1]['feedback'] = [
+                ['answer' => 'EEN RECENTE WEBSITE', 'message' => 'Kijk naar de datum.'],
+                ['answer' => 'Een vervallen optie', 'message' => 'Deze uitleg krijgt niemand.'],
+            ];
+            File::put($path, json_encode($data));
+            config(['course.content_path' => $copy]);
+            $this->app->forgetInstance(CourseRegistry::class);
+
+            $this->assertSame(
+                ["01-002: feedback-antwoord 'Een vervallen optie' staat niet tussen de keuzes."],
+                app(ContentValidator::class)->validate()['errors'],
+            );
+        } finally {
+            File::deleteDirectory($copy);
+        }
+    }
+
     public function test_unmerged_additions_count_as_known_with_a_warning(): void
     {
         // Kopie van de testcursus, waarin een agent een nieuw onderwerp gebruikt dat

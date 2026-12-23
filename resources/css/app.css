@@ -257,7 +257,7 @@
         @apply list-disc pl-6;
     }
 
-    .prose-content ol {
+    .prose-content ol:not(.order-list) {
         @apply list-decimal pl-6;
     }
 
@@ -551,7 +551,7 @@
     }
 
     .order-item {
-        @apply flex items-center gap-3 rounded-lg border border-line bg-paper px-4 py-2 font-serif text-[1.02rem] leading-snug text-ink;
+        @apply flex items-center gap-2 rounded-lg border border-line bg-paper px-2 py-2 font-serif text-[1.02rem] leading-snug text-ink sm:gap-3 sm:px-4;
     }
 
     .order-correct {
@@ -567,11 +567,12 @@
     }
 
     .order-text {
-        @apply flex-1;
+        @apply flex-1 hyphens-auto;
+        overflow-wrap: anywhere;
     }
 
     .order-buttons {
-        @apply flex shrink-0 gap-1;
+        @apply flex shrink-0 flex-col gap-1 sm:flex-row;
     }
 
     .order-btn {

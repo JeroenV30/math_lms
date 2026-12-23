@@ -312,6 +312,11 @@ class ContentValidator
                 "{$id}: feedback-antwoord '{$shownRule}' is eigenlijk goed.",
             );
 
+            if ($exercise->isChoice()) {
+                $reachable = array_any($exercise->choices, fn (string $choice) => $checker->check($choice, $ruleAnswer)->correct);
+                $this->expect($reachable, "{$id}: feedback-antwoord '{$shownRule}' staat niet tussen de keuzes.");
+            }
+
             if ($exercise->isOrder()) {
                 $this->expect($checker->check($ruleAnswer, $exercise->answer)->valid, "{$id}: feedback-antwoord '{$shownRule}' is geen herschikking van de items.");
             }
