@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 60 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 57 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 60 |
-| | **Totaal** | **60** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 57 |
+| | **Totaal** | **57** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 08–10, het deel *Lezen en schrijven*.
+De volgende batch is Taal & communicatie 11–13, het deel *Argumenteren en retorica*.
+
+## Afgerond · Lezen en schrijven
+
+Taal & communicatie 08–10 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, 3 diagrammen en een interactieve schrijfoefening met revisiemarkeringen.
+
+- 08 · [Tekststructuur en tekstanalyse](../content/domains/taal-en-communicatie/modules/08-tekststructuur-en-tekstanalyse/module.json). Je volgt verwijzingen en verbanden in authentieke teksten en onderzoekt welke kennis de lezer zelf moet aanvullen.
+- 09 · [Lezen en geletterdheid](../content/domains/taal-en-communicatie/modules/09-lezen-en-geletterdheid/module.json). Je gebruikt een prent van Kitagawa Utamaro als historische bron en beoordeelt onderzoek naar leesbegrip op papier en op een scherm.
+- 10 · [Schrijven als proces](../content/domains/taal-en-communicatie/modules/10-schrijven-als-proces/module.json). Je past een bericht aan de lezer en de situatie aan. In de vergelijking van je versies zie je welke woorden je schrapt of toevoegt.
 
 ## Afgerond · Hoe taal werkt
 

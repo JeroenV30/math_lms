@@ -45,6 +45,7 @@
         'market-shift' => ['intercept' => 140, 'slope' => 10],
         'response-bounds' => ['total' => 100, 'returned' => 60, 'yes' => 42],
         'sound-pairs' => ['words' => 'kat k ɑ t|kop k ɔ p|lat l ɑ t|los l ɔ s|kap k ɑ p|lot l ɔ t|kas k ɑ s|pot p ɔ t'],
+        'revision' => ['text' => 'In verband met de vervanging van de verlichting zal de studiezaal op donderdag vanaf 15.00 uur niet meer voor bezoekers toegankelijk zijn. Er bestaat de mogelijkheid om tot 18.00 uur gebruik te maken van de bovenzaal.'],
         'distance-scale' => ['d' => '0.5;1;2', 'v' => '-100;200;450'],
         'seismic-map' => ['a' => '0;0;10', 'b' => '80;0;10', 'c' => '40;70;8', 'factor' => 5],
         'climate-window' => ['first' => 1961, 'values' => '0;0;-0.1;0.1;0;-0.2;0;0.1;0;0.1;0.2;0.1;0.3;0.4;0.2;0.3;0.1;0.2;0.3;0.4;0.3;0.4;0.5;0.3;0.2;0.1;0.4;0.6;0.5;0.6;0.4;0.6;0.5;0.6;0.7;0.8;0.9;0.7;0.8;1'],

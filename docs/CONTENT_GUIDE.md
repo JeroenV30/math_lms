@@ -4,6 +4,12 @@ Alle cursusinhoud staat in `content/`. De applicatie leest deze bestanden; er st
 geen lesstof in controllers, Blade of JavaScript. Nieuwe lessen of oefeningen
 toevoegen = bestanden aanpassen, niet programmeren.
 
+Sla Markdown en JSON op als **UTF-8 zonder BOM**. Een BOM vóór het eerste
+JSON-teken verhindert dat de applicatie de modulelijst leest. In Windows
+PowerShell 5.1 voegt `Set-Content -Encoding UTF8` die bytes toe. Gebruik daar
+`[System.IO.File]::WriteAllText($pad, $tekst, [System.Text.UTF8Encoding]::new($false))`
+met een absoluut pad, of schrijf in Python met `encoding="utf-8"`.
+
 Elk kennisdomein met een cursus heeft een eigen map `content/domains/<domein>/` met
 precies dezelfde opbouw; de cursus is dan te vinden onder `/kennis/<domein>/…`.
 Hieronder het voorbeeld van wiskunde.
@@ -346,6 +352,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `market-shift` | intercept (10–100 maal slope), slope (1–100), beide geheel | Verschuif de vraag- en aanbodlijn en volg de evenwichtsprijs en de verhandelde hoeveelheid. |
 | `response-bounds` | total (genodigden), returned (respondenten), yes (ja), gehele aantallen, minstens één antwoord | Verken bij een ja-neevraag hoe ontbrekende antwoorden het aandeel ja onder alle genodigden begrenzen. |
 | `sound-pairs` | words (woorden met evenveel fonemen, bv. `words="kat k ɑ t\|lat l ɑ t"`) | Kies een woord en bepaal welke andere vormen op één klankpositie verschillen. Spaties scheiden de fonemen. |
+| `revision` | text (brontekst tussen dubbele aanhalingstekens, maximaal 400 tekens) | Herschrijf een tekst en vergelijk beide versies. De markeringen tonen geschrapte en toegevoegde woorden en leestekens. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

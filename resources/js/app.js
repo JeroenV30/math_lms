@@ -40,6 +40,7 @@ import { groupComposition } from './visualisations/group-composition';
 import { marketShift } from './visualisations/market-shift';
 import { responseBounds } from './visualisations/response-bounds';
 import { soundPairs } from './visualisations/sound-pairs';
+import { revision } from './visualisations/revision';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -100,6 +101,7 @@ Alpine.data('groupComposition', groupComposition);
 Alpine.data('marketShift', marketShift);
 Alpine.data('responseBounds', responseBounds);
 Alpine.data('soundPairs', soundPairs);
+Alpine.data('revision', revision);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
