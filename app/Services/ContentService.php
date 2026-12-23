@@ -244,6 +244,23 @@ class ContentService
         return $this->timeline()->firstWhere('id', $id);
     }
 
+    /** Een verwijzing aan één kant legt de koppeling voor beide pagina's vast. */
+    public function eventsForPerson(array $person): Collection
+    {
+        return $this->timeline()->filter(fn (array $event) => $this->isLinked($person, $event));
+    }
+
+    public function peopleForEvent(array $event): Collection
+    {
+        return $this->people()->filter(fn (array $person) => $this->isLinked($person, $event));
+    }
+
+    private function isLinked(array $person, array $event): bool
+    {
+        return in_array($event['id'], $person['timeline'] ?? [], true)
+            || in_array($person['id'], $event['people'] ?? [], true);
+    }
+
     /**
      * Woordenlijst: alle kernbegrippen uit de modules, alfabetisch.
      */

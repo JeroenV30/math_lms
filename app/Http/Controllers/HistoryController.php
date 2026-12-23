@@ -49,7 +49,7 @@ class HistoryController extends Controller
         return view('history.person', [
             'person' => $person,
             'modules' => collect($person['modules'] ?? [])->map(fn ($id) => $content->getModule($id))->filter(),
-            'events' => collect($person['timeline'] ?? [])->map(fn ($id) => $content->timelineEvent($id))->filter(),
+            'events' => $content->eventsForPerson($person),
             'elsewhere' => $connections->personElsewhere($person['id'], $courses->currentId()),
             'others' => $content->people(),
         ]);

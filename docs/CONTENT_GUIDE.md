@@ -357,6 +357,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `inference-table` | Geen | Kies twee premissen en een conclusie. Onderzoek alle vier waarderingen van P en Q en herken tegenvoorbeelden. |
 | `rule-test` | solution (uitleg van de regel na afloop) | Toets drietallen gehele getallen op strikt stijgende volgorde en vergelijk de uitkomsten met je voorspellingen. |
 | `distribution` | equal (beide scores in A), first en second (scores in B), elk geheel van 0 tot 12 | Vergelijk per verdeling het totaal en de laagste individuele score. |
+| `causal-routes` | Geen | Vergelijk een lamp met en zonder signaal bij gelijke instellingen van circuit en handschakelaar. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |
@@ -422,6 +423,10 @@ Alle widgets met een voorbeelddirectief zijn te zien op `/dev/widgets` (alleen l
 
 De validator waarschuwt als een tijdlijngebeurtenis naar een onbekende persoon of
 module verwijst. `php artisan content:ids <domein>` toont alle geldige id's.
+
+Een koppeling tussen een persoon en een gebeurtenis werkt binnen de cursus in beide
+richtingen. Je kunt de persoon opnemen in `people` van de gebeurtenis of de gebeurtenis
+in `timeline` van de persoon. Beide invullen geeft één link per pagina.
 
 Een persoon of gebeurtenis die ook in een ander domein voorkomt, krijgt daar dezelfde
 id. Personen worden zo aan elkaar gekoppeld ("Ook in andere domeinen"), en een gedeelde

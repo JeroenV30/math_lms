@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 39 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 37 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 39 |
-| | **Totaal** | **39** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 37 |
+| | **Totaal** | **37** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 12–13, het deel *Metafysica*.
+De volgende batch is Filosofie 14–15, het deel *Filosofie van de geest*.
+
+## Afgerond · Metafysica
+
+Filosofie 12–13 tellen samen 16 lessen, 67 oefeningen, 30 toetsvragen, 2 diagrammen en een interactieve proef met een signaal en een handschakelaar.
+
+- 12 · [Bestaan, tijd en causaliteit](../content/domains/filosofie/modules/12-bestaan-tijd-en-causaliteit/module.json). Je vergelijkt opvattingen over tijd en bestaan. Met twee routes naar dezelfde lamp onderzoek je wanneer een oorzaak verschil maakt.
+- 13 · [Vrije wil en determinisme](../content/domains/filosofie/modules/13-vrije-wil-en-determinisme/module.json). Je onderzoekt of iemand verantwoordelijk kan zijn voor een besluit als de uitkomst al vastligt.
 
 ## Afgerond · Ethiek
 

@@ -50,6 +50,7 @@
         'inference-table' => [],
         'rule-test' => ['solution' => 'Elk volgend getal moet groter zijn dan het vorige. Hoe groot de stappen zijn, maakt niet uit.'],
         'distribution' => ['equal' => 6, 'first' => 2, 'second' => 10],
+        'causal-routes' => [],
         'distance-scale' => ['d' => '0.5;1;2', 'v' => '-100;200;450'],
         'seismic-map' => ['a' => '0;0;10', 'b' => '80;0;10', 'c' => '40;70;8', 'factor' => 5],
         'climate-window' => ['first' => 1961, 'values' => '0;0;-0.1;0.1;0;-0.2;0;0.1;0;0.1;0.2;0.1;0.3;0.4;0.2;0.3;0.1;0.2;0.3;0.4;0.3;0.4;0.5;0.3;0.2;0.1;0.4;0.6;0.5;0.6;0.4;0.6;0.5;0.6;0.7;0.8;0.9;0.7;0.8;1'],

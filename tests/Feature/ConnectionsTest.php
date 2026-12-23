@@ -15,6 +15,26 @@ class ConnectionsTest extends TestCase
 {
     use RefreshDatabase;
 
+    public function test_a_single_reference_connects_person_and_event_in_both_directions(): void
+    {
+        $courses = app(CourseRegistry::class);
+        foreach ([
+            ['filosofie', 'plato', 'proces-socrates-399'],
+            ['aarde-en-ruimte', 'james-hall', 'hutton-siccar-point'],
+            ['taal-en-communicatie', 'aristoteles', 'aristoteles-retorica'],
+        ] as [$domain, $id, $event]) {
+            $content = $courses->for($domain);
+            $events = $content->eventsForPerson($content->person($id));
+            $people = $content->peopleForEvent($content->timelineEvent($event));
+            $this->assertCount(1, $events->where('id', $event));
+            $this->assertCount(1, $people->where('id', $id));
+            $this->get("/kennis/{$domain}/personen/{$id}")->assertOk()
+                ->assertSee('href="'.route('history.index', ['domain' => $domain]).'#'.$event.'"', false);
+            $this->get("/kennis/{$domain}/tijdlijn")->assertOk()
+                ->assertSee('href="'.route('people.show', ['domain' => $domain, 'person' => $id]).'"', false);
+        }
+    }
+
     public function test_a_person_links_to_the_same_person_in_other_domains(): void
     {
         $this->get('/kennis/wiskunde/personen/eratosthenes')

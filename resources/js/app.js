@@ -45,6 +45,7 @@ import { binaryEntropy } from './visualisations/binary-entropy';
 import { inferenceTable } from './visualisations/inference-table';
 import { ruleTest } from './visualisations/rule-test';
 import { distribution } from './visualisations/distribution';
+import { causalRoutes } from './visualisations/causal-routes';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -110,6 +111,7 @@ Alpine.data('binaryEntropy', binaryEntropy);
 Alpine.data('inferenceTable', inferenceTable);
 Alpine.data('ruleTest', ruleTest);
 Alpine.data('distribution', distribution);
+Alpine.data('causalRoutes', causalRoutes);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

@@ -41,7 +41,7 @@
 
                             @php
                                 $modules = collect($event['modules'] ?? [])->map(fn ($id) => $content->getModule($id))->filter();
-                                $people = collect($event['people'] ?? [])->map(fn ($id) => $content->person($id))->filter();
+                                $people = $content->peopleForEvent($event);
                             @endphp
                             @if ($modules->isNotEmpty() || $people->isNotEmpty())
                                 <ul class="mt-3 flex flex-wrap gap-2">
