@@ -13,14 +13,15 @@ class ProgressController extends Controller
     {
         $dashboard = $progress->dashboard();
         $mastery = $dashboard['mastery'];
-        $threshold = (int) config('course.weak_threshold');
+        $strongThreshold = (int) config('course.mastered_score');
+        $weakThreshold = (int) config('course.weak_threshold');
 
         return view('progress.index', [
             'dashboard' => $dashboard,
             'stats' => $progress->statistics(),
             'mastery' => $mastery,
-            'strong' => $mastery->filter(fn ($m) => $m->score >= 85)->sortByDesc('score')->take(5),
-            'weak' => $mastery->filter(fn ($m) => $m->score < $threshold)->sortBy('score')->take(5),
+            'strong' => $mastery->filter(fn ($m) => $m->score >= $strongThreshold)->sortByDesc('score')->take(5),
+            'weak' => $mastery->filter(fn ($m) => $m->score < $weakThreshold)->sortBy('score')->take(5),
             'parts' => $content->parts(),
             'moduleProgress' => $progress->all(),
             'quizAttempts' => QuizAttempt::query()->latest()->limit(10)->get(),

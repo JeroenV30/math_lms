@@ -41,6 +41,58 @@ class LearningIntegrityTest extends TestCase
         $this->assertGreaterThan($score, TopicMastery::query()->value('score'));
     }
 
+    public function test_open_answers_count_as_activity_without_affecting_correctness_statistics(): void
+    {
+        $this->postJson('/kennis/wiskunde/oefening/01-006/controleer', [
+            'answer' => 'Acht is het aantal voorwerpen, ongeacht of je appels of schapen telt.',
+        ])->assertOk()->assertJson(['code' => 'submitted']);
+
+        $this->get('/kennis/wiskunde/voortgang')->assertOk()->assertSee('0 automatisch beoordeeld');
+
+        $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '1'])->assertJson(['correct' => false]);
+        $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '518'])->assertJson(['correct' => true]);
+
+        $stats = $this->get('/kennis/wiskunde/voortgang')->assertOk()->viewData('stats');
+        $this->assertSame(3, $stats['total_attempts']);
+        $this->assertSame(2, $stats['exercises']);
+        $this->assertSame(1, $stats['scored_exercises']);
+        $this->assertSame(0, $stats['first_try']);
+        $this->assertSame(100, $stats['after_help']);
+        $this->assertSame(0, $stats['not_yet']);
+        $this->assertSame(50, $stats['correct_rate']);
+    }
+
+    public function test_activity_chart_uses_the_last_fourteen_calendar_days(): void
+    {
+        $exercise = '/kennis/wiskunde/oefening/01-001/controleer';
+        $this->travelTo(Carbon::parse('2026-10-01 10:00'), fn () => $this->postJson($exercise, ['answer' => '1'])->assertOk());
+        $this->travelTo(Carbon::parse('2026-10-02 00:00'), fn () => $this->postJson($exercise, ['answer' => '1'])->assertOk());
+
+        $this->travelTo(Carbon::parse('2026-10-15 12:00'), function () use ($exercise) {
+            $this->postJson($exercise, ['answer' => '518'])->assertOk();
+            $stats = $this->get('/kennis/wiskunde/voortgang')->assertOk()->viewData('stats');
+            $byDay = $stats['by_day'];
+
+            $this->assertSame(3, $stats['total_attempts']);
+            $this->assertCount(14, $byDay);
+            $this->assertSame('2026-10-02', $byDay->keys()->first());
+            $this->assertSame('2026-10-15', $byDay->keys()->last());
+            $this->assertSame(1, $byDay->get('2026-10-02'));
+            $this->assertSame(0, $byDay->get('2026-10-03'));
+            $this->assertSame(1, $byDay->get('2026-10-15'));
+        });
+    }
+
+    public function test_the_strong_topics_use_the_configured_mastery_threshold(): void
+    {
+        config(['course.mastered_score' => 90]);
+        TopicMastery::query()->create(['topic' => 'multiplication', 'score' => 89]);
+        TopicMastery::query()->create(['topic' => 'counting', 'score' => 90]);
+
+        $strong = $this->get('/kennis/wiskunde/voortgang')->assertOk()->viewData('strong');
+        $this->assertSame(['counting'], $strong->pluck('topic')->all());
+    }
+
     public function test_only_studied_modules_count_as_started_and_feed_the_review(): void
     {
         Carbon::setTestNow('2026-10-02 10:00:00');

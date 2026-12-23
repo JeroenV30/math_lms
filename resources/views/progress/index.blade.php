@@ -8,23 +8,24 @@
 
     <div class="container-page mt-10 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-4">
         <div class="card p-5">
-            <p class="eyebrow">Totaal gemaakte opgaven</p>
+            <p class="eyebrow">Totaal aantal pogingen</p>
             <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ number_format($stats['total_attempts'], 0, ',', '.') }}</p>
             <p class="mt-1 text-xs text-muted">{{ $stats['exercises'] }} verschillende opgaven</p>
+            <p class="mt-1 text-xs text-muted">{{ $stats['scored_exercises'] }} automatisch beoordeeld</p>
         </div>
         <div class="card p-5">
             <p class="eyebrow">Correct eerste poging</p>
-            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['first_try'] }}%</p>
+            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['first_try'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">zonder hint of oplossing</p>
         </div>
         <div class="card p-5">
             <p class="eyebrow">Correct na hulp</p>
-            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['after_help'] }}%</p>
+            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['after_help'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">na hint, oplossing of nieuwe poging</p>
         </div>
         <div class="card p-5">
             <p class="eyebrow">Nog niet gelukt</p>
-            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['not_yet'] }}%</p>
+            <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['not_yet'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">komt terug in de herhaling</p>
         </div>
 
@@ -45,7 +46,7 @@
             <div>
                 <h2 class="eyebrow">Sterk</h2>
                 @if ($strong->isEmpty())
-                    <p class="mt-2 text-sm text-muted">Nog geen onderwerpen boven de {{ config('course.mastered_score') }}%.</p>
+                    <p class="mt-2 text-sm text-muted">Nog geen onderwerpen met een beheersing van {{ config('course.mastered_score') }}% of hoger.</p>
                 @else
                     <ul class="mt-2 space-y-1 font-serif text-ink">
                         @foreach ($strong as $topic)
@@ -68,12 +69,12 @@
             </div>
             @if ($stats['by_day']->isNotEmpty())
                 <div>
-                    <h2 class="eyebrow">Sommen per dag</h2>
+                    <h2 class="eyebrow">Pogingen per dag</h2>
                     @php $maxDay = max(1, $stats['by_day']->max()); @endphp
-                    <div class="mt-3 flex h-24 items-end gap-1.5" role="img" aria-label="Aantal opgaven per dag, laatste 14 dagen">
+                    <div class="mt-3 flex h-24 items-end gap-1.5" role="img" aria-label="Aantal pogingen per dag, laatste 14 dagen">
                         @foreach ($stats['by_day'] as $day => $count)
                             <div class="flex flex-1 flex-col items-center gap-1" title="{{ \Illuminate\Support\Carbon::parse($day)->locale('nl')->isoFormat('D MMM') }}: {{ $count }}">
-                                <div class="w-full max-w-6 rounded-t bg-accent/80" style="height: {{ max(4, $count / $maxDay * 80) }}px"></div>
+                                <div class="w-full max-w-6 rounded-t bg-accent/80" style="height: {{ $count > 0 ? max(4, $count / $maxDay * 80) : 0 }}px"></div>
                                 <span class="text-[0.6rem] text-faint">{{ \Illuminate\Support\Carbon::parse($day)->format('j') }}</span>
                             </div>
                         @endforeach

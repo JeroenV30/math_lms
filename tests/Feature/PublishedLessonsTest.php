@@ -3,6 +3,7 @@
 namespace Tests\Feature;
 
 use App\Services\ContentService;
+use App\Services\CourseRegistry;
 use App\Services\DomainService;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Testing\TestResponse;
@@ -17,20 +18,25 @@ class PublishedLessonsTest extends TestCase
 
     public function test_all_published_lessons_and_quizzes_can_be_opened(): void
     {
-        foreach (app(ContentService::class)->availableModules() as $module) {
-            $this->assertCleanText($this->get('/kennis/wiskunde/cursus/'.$module->slug)->assertOk());
+        $courses = app(CourseRegistry::class);
 
-            foreach ($module->lessons as $lesson) {
-                $response = $this->get('/kennis/wiskunde/cursus/'.$module->slug.'/les/'.$lesson->slug)
-                    ->assertOk()
-                    ->assertDontSee('directive-error', false);
+        foreach ($courses->ids() as $domain) {
+            foreach ($courses->for($domain)->availableModules() as $module) {
+                $path = '/kennis/'.$domain.'/cursus/'.$module->slug;
+                $this->assertCleanText($this->get($path)->assertOk());
 
-                $this->assertCleanText($response);
-                // De lestitel is de enige <h1>; een openingskop "# …" in de Markdown wordt geen tweede.
-                $this->assertSame(1, substr_count($response->getContent(), '<h1'), "Les {$module->id}/{$lesson->slug} heeft meer dan één <h1>.");
+                foreach ($module->lessons as $lesson) {
+                    $lessonPath = $path.'/les/'.$lesson->slug;
+                    $response = $this->get($lessonPath)->assertOk();
+                    $response->assertDontSee('directive-error', false);
+
+                    $this->assertCleanText($response);
+                    // De lestitel is de enige <h1>; een openingskop "# …" in de Markdown wordt geen tweede.
+                    $this->assertSame(1, substr_count($response->getContent(), '<h1'), "Verwacht één <h1> op {$lessonPath}.");
+                }
+
+                $this->assertCleanText($this->get($path.'/toets')->assertOk());
             }
-
-            $this->assertCleanText($this->get('/kennis/wiskunde/cursus/'.$module->slug.'/toets')->assertOk());
         }
     }
 

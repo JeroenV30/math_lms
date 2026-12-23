@@ -9,6 +9,8 @@ use App\Models\QuizAttempt;
 use App\Models\TopicMastery;
 use App\ValueObjects\Lesson;
 use App\ValueObjects\Module;
+use Carbon\CarbonInterface;
+use Carbon\CarbonPeriod;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Collection;
 
@@ -215,32 +217,44 @@ class ProgressService
     {
         $attempts = ExerciseAttempt::query()->orderBy('id')->get();
         $perExercise = $attempts->groupBy('exercise_id');
+        // De opgeslagen vlag bij open antwoorden betekent 'ingeleverd'.
+        $scored = $perExercise->filter(function (Collection $tries) {
+            $exercise = $this->content->getExercise($tries->first()->exercise_id);
 
-        $firstTry = $perExercise->filter(function (Collection $tries) {
+            return $exercise !== null && $exercise->type !== 'text';
+        });
+        $firstTry = $scored->filter(function (Collection $tries) {
             $first = $tries->first();
 
             return $first->is_correct && $first->hints_used === 0 && ! $first->solution_viewed;
         })->count();
 
-        $eventually = $perExercise->filter(fn (Collection $tries) => $tries->contains('is_correct', true))->count();
-        $exercises = $perExercise->count();
+        $eventually = $scored->filter(fn (Collection $tries) => $tries->contains('is_correct', true))->count();
+        $scoredCount = $scored->count();
+        $scoredAttempts = $scored->collapse();
+        $percent = fn (int $n) => $scoredCount > 0 ? (int) round($n / $scoredCount * 100) : 0;
 
-        $percent = fn (int $n) => $exercises > 0 ? (int) round($n / $exercises * 100) : 0;
+        $today = Carbon::today();
+        $start = $today->copy()->subDays(13);
+        $recent = $attempts->whereBetween('created_at', [$start, $today->copy()->endOfDay()])
+            ->countBy(fn (ExerciseAttempt $attempt) => $attempt->created_at->toDateString());
+        $byDay = $recent->isEmpty() ? $recent : collect(CarbonPeriod::create($start, $today))
+            ->mapWithKeys(fn (CarbonInterface $date) => [$date->toDateString() => $recent->get($date->toDateString(), 0)]);
 
         return [
             'total_attempts' => $attempts->count(),
-            'exercises' => $exercises,
+            'exercises' => $perExercise->count(),
+            'scored_exercises' => $scoredCount,
             'first_try' => $percent($firstTry),
             'after_help' => $percent($eventually - $firstTry),
-            'not_yet' => $percent($exercises - $eventually),
-            'correct_rate' => $attempts->count() > 0
-                ? (int) round($attempts->where('is_correct', true)->count() / $attempts->count() * 100)
+            'not_yet' => $percent($scoredCount - $eventually),
+            'correct_rate' => $scoredAttempts->isNotEmpty()
+                ? (int) round($scoredAttempts->where('is_correct', true)->count() / $scoredAttempts->count() * 100)
                 : 0,
             'hints_used' => $attempts->sum('hints_used'),
             'average_response' => $attempts->whereNotNull('response_time')->avg('response_time'),
             'by_context' => $attempts->groupBy('context')->map->count(),
-            'by_day' => $attempts->groupBy(fn (ExerciseAttempt $a) => $a->created_at->toDateString())
-                ->map->count()->sortKeys()->take(-14),
+            'by_day' => $byDay,
         ];
     }
 
