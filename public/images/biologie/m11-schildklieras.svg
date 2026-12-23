@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Schildklieras met negatieve terugkoppeling</title>
+  <desc id="uitleg">De hypothalamus geeft TRH af en stimuleert de hypofyse. De hypofyse geeft TSH af en stimuleert de schildklier. Schildklierhormoon remt de hypothalamus en hypofyse.</desc>
+  <defs>
+    <marker id="stimuleert" orient="auto" markerWidth="8" markerHeight="8" refX="7" refY="4" viewBox="0 0 8 8">
+      <path d="M0 0l8 4-8 4z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="remt" orient="auto" markerWidth="8" markerHeight="10" refX="6" refY="5" viewBox="0 0 8 10">
+      <path d="M6 1v8" fill="none" stroke="#9c6b30" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="448" rx="14" fill="#fff" stroke="#d8e1eb"/>
+  <g fill="#f3f6ff" stroke="#1f2933" stroke-width="2">
+    <rect x="189" y="33" width="222" height="54" rx="10"/>
+    <rect x="189" y="125" width="222" height="54" rx="10"/>
+    <rect x="189" y="217" width="222" height="54" rx="10"/>
+    <rect x="189" y="309" width="222" height="54" rx="10"/>
+  </g>
+  <g fill="none" stroke="#3b5bdb" stroke-width="3" marker-end="url(#stimuleert)">
+    <path d="M300 88v35"/>
+    <path d="M300 180v35"/>
+    <path d="M300 272v35"/>
+  </g>
+  <g fill="none" stroke="#9c6b30" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#remt)">
+    <path d="M188 336H89V60H185"/>
+    <path d="M412 336h94V152h-91"/>
+  </g>
+  <g fill="#1f2933" text-anchor="middle" font-family="system-ui, sans-serif" font-size="21" font-weight="600">
+    <text x="300" y="67">Hypothalamus</text>
+    <text x="300" y="159">Hypofyse</text>
+    <text x="300" y="251">Schildklier</text>
+    <text x="300" y="343">Schildklierhormoon</text>
+  </g>
+  <g fill="#3b5bdb" font-family="system-ui, sans-serif" font-size="18" font-weight="600">
+    <text x="319" y="113">TRH</text>
+    <text x="319" y="207">TSH</text>
+  </g>
+  <g fill="none" stroke-width="3">
+    <path d="M85 411h38" stroke="#3b5bdb" marker-end="url(#stimuleert)"/>
+    <path d="M315 411h38" stroke="#9c6b30" stroke-dasharray="8 6" marker-end="url(#remt)"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="19">
+    <text x="139" y="417">Stimulering</text>
+    <text x="369" y="417">Remming</text>
+  </g>
+</svg>

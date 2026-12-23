@@ -336,6 +336,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `stellar-radius` | Geen | Kies de effectieve temperatuur en lichtkracht in zonne-eenheden. Het HR-diagram toont de bijbehorende straal en de lijn voor één zonnestraal. |
 | `sample-count` | `chance` (0.25, 0.5 of 0.75) | Onderzoek de binomiale verdeling van een telling bij 4, 16 of 64 onafhankelijke waarnemingen. |
 | `genotype-frequency` | Geen | Varieer de allelfrequentie en vergelijk de drie verwachte genotypefrequenties in het model van Hardy en Weinberg. |
+| `thermostat` | Geen | Vergelijk bij verschillende buitentemperaturen het verloop van de kamertemperatuur met en zonder thermostaat. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

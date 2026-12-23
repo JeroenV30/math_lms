@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 282" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Dempende en versterkende terugkoppeling</title>
+  <desc id="uitleg">In beide kringen leidt meer X tot meer Y. In de eerste werkt Y terug als minder X en in de tweede als meer X.</desc>
+  <defs>
+    <marker id="pijl" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <g fill="#f8fafc" stroke="#d7dee7" stroke-width="2">
+    <rect x="3" y="3" width="287" height="276" rx="18"/>
+    <rect x="310" y="3" width="287" height="276" rx="18"/>
+  </g>
+  <g fill="#fff" stroke="#1f2933" stroke-width="2">
+    <rect x="49" y="74" width="194" height="43" rx="10"/>
+    <rect x="49" y="170" width="194" height="43" rx="10"/>
+    <rect x="357" y="74" width="194" height="43" rx="10"/>
+    <rect x="357" y="170" width="194" height="43" rx="10"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="middle">
+    <text x="146" y="40">Negatieve kring</text>
+    <text x="454" y="40">Positieve kring</text>
+    <text x="146" y="96">Variabele X</text>
+    <text x="146" y="192">Respons Y</text>
+    <text x="454" y="96">Variabele X</text>
+    <text x="454" y="192">Respons Y</text>
+  </g>
+  <g fill="none" stroke="#3b5bdb" stroke-width="3" marker-end="url(#pijl)">
+    <path d="M146 120 V164"/>
+    <path d="M46 192 H29 Q21 192 21 184 V104 Q21 96 29 96 H43"/>
+    <path d="M454 120 V164"/>
+    <path d="M354 192 H337 Q329 192 329 184 V104 Q329 96 337 96 H351"/>
+  </g>
+  <g fill="#3b5bdb" font-family="system-ui, sans-serif" font-size="21" text-anchor="middle" dominant-baseline="middle">
+    <text x="80" y="143">Meer Y</text>
+    <text x="388" y="143">Meer Y</text>
+    <text x="146" y="246">Meer Y geeft minder X</text>
+    <text x="454" y="246">Meer Y geeft meer X</text>
+  </g>
+</svg>

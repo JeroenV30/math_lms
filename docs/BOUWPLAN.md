@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 90 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 87 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 12 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 9 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **90** |
+| | **Totaal** | **87** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 10–12, het deel *Het menselijk lichaam*.
+De volgende batch is Biologie 13–15, het deel *Planten en fotosynthese*.
+
+## Afgerond · Het menselijk lichaam
+
+Biologie 10–12 tellen samen 24 lessen, 102 oefeningen, 45 toetsvragen, zes diagrammen en een interactieve thermostaat.
+
+- 10 · [Homeostase en terugkoppeling](../content/domains/biologie/modules/10-homeostase-en-terugkoppeling/module.json). Je vergelijkt het gedrag van twee kamers in een thermostaatmodel en verklaart hoe terugkoppeling schommelingen in het lichaam kan begrenzen of versterken.
+- 11 · [Zenuwstelsel en hormonen](../content/domains/biologie/modules/11-zenuwstelsel-en-hormonen/module.json). Je leest een actiepotentiaal af en vergelijkt de manier waarop zenuwen en hormonen informatie overdragen.
+- 12 · [Bloedsomloop, ademhaling en afweer](../content/domains/biologie/modules/12-bloed-ademhaling-en-immuunsysteem/module.json). Je reconstrueert Harveys berekening, volgt zuurstof van de long naar de cel en onderscheidt vormen van afweer.
 
 ## Afgerond · Evolutie
 

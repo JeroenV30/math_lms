@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="titel uitleg">
+  <title id="titel">Spanning tijdens één actiepotentiaal</title>
+  <desc id="uitleg">De membraanspanning is in rust min 70 millivolt, passeert de drempel bij min 55 millivolt en bereikt een piek van ongeveer plus 30 millivolt. De spanning daalt daarna kort tot onder de rustwaarde.</desc>
+  <defs>
+    <marker id="as-pijl" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3" viewBox="0 0 6 6">
+      <path d="M0 0l6 3-6 3z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="328" rx="14" fill="#fff" stroke="#d8e1eb"/>
+  <g font-family="system-ui, sans-serif" fill="#1f2933" font-size="19">
+    <text x="16" y="26" font-weight="600">Membraanspanning (mV)</text>
+    <text x="31" y="69">+30</text>
+    <text x="57" y="119">0</text>
+    <text x="32" y="215">−55</text>
+    <text x="32" y="242">−70</text>
+    <text x="509" y="310">Tijd</text>
+    <text x="89" y="269">Rust</text>
+    <text x="233" y="54" font-weight="600" fill="#3b5bdb">Piek</text>
+    <text x="329" y="156" fill="#3b5bdb">Repolarisatie</text>
+    <text x="432" y="196" fill="#9c6b30">Drempel</text>
+  </g>
+  <g fill="none" stroke="#1f2933" stroke-width="2">
+    <path d="M85 285V50" marker-end="url(#as-pijl)"/>
+    <path d="M85 285H551" marker-end="url(#as-pijl)"/>
+    <path d="M78 64h7m-7 50h7m-7 96h7m-7 27h7"/>
+  </g>
+  <path d="M86 210H535" fill="none" stroke="#9c6b30" stroke-width="2" stroke-dasharray="7 6"/>
+  <path d="M86 237H535" fill="none" stroke="#aab8c7" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <path d="M86 237H135C161 237 178 228 190 210C208 183 204 64 250 64C284 64 300 184 335 237C351 262 371 268 396 253C419 239 444 237 472 237H535"
+        fill="none" stroke="#3b5bdb" stroke-width="4" stroke-linecap="round"/>
+</svg>

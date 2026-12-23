@@ -1,0 +1,899 @@
+{
+  "exercises": [
+    {
+      "id": "10-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welk compartiment omgeeft een spiercel direct buiten haar membraan?",
+      "solution": [
+        "Weefselvocht ligt tussen de spiercellen en vormt hun directe extracellulaire omgeving."
+      ],
+      "topics": [
+        "homeostasis"
+      ],
+      "choices": [
+        "Het celplasma",
+        "Het weefselvocht",
+        "De inhoud van het bloedvat",
+        "De kernvloeistof"
+      ],
+      "answer": "Het weefselvocht",
+      "feedback": [
+        {
+          "answer": "De inhoud van het bloedvat",
+          "message": "Bloedplasma bereikt de spiercel indirect. Volg de route eerst door de wand van het bloedvat."
+        }
+      ]
+    },
+    {
+      "id": "10-002",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Orden de plaatsen op de route van een glucosemolecuul vanuit een haarvat tot binnen een spiercel.",
+      "solution": [
+        "Na de haarvatwand ligt het weefselvocht. Het celmembraan vormt daarna de grens naar het celplasma."
+      ],
+      "topics": [
+        "homeostasis",
+        "body-systems"
+      ],
+      "answer": [
+        "Bloedplasma",
+        "Haarvatwand",
+        "Weefselvocht",
+        "Spiercelmembraan",
+        "Celplasma"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Haarvatwand",
+            "Bloedplasma",
+            "Weefselvocht",
+            "Spiercelmembraan",
+            "Celplasma"
+          ],
+          "message": "De start van de route ligt in het bloedplasma, vóór de haarvatwand."
+        }
+      ]
+    },
+    {
+      "id": "10-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoeveel stof X bevat het compartiment aan het eind van de minuut?",
+      "solution": [
+        "Begin met 18 mmol. Tel 5 mmol op en trek 7 mmol af. Dat geeft 16 mmol."
+      ],
+      "topics": [
+        "homeostasis"
+      ],
+      "context": "Een fictief compartiment bevat 18 mmol X. In één minuut komt 5 mmol binnen en stroomt 7 mmol weg.",
+      "answer": 16,
+      "unit": "mmol",
+      "feedback": [
+        {
+          "answer": 23,
+          "message": "Met 18 + 5 bereken je de voorraad voordat je het verlies van 7 mmol meeneemt."
+        }
+      ]
+    },
+    {
+      "id": "10-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welk onderdeel is de effector in dit model van temperatuurregeling?",
+      "solution": [
+        "De klier verandert de aanvoer van zweet naar de huid. Die verandering kan de warmteafgifte beïnvloeden."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "Een huidneuron reageert op warmte. Na verwerking van het signaal geeft een zweetklier meer zweet af.",
+      "choices": [
+        "De doeltemperatuur",
+        "Het temperatuurgevoelige neuron",
+        "De plotseling warmere lucht",
+        "De zweetklier"
+      ],
+      "answer": "De zweetklier",
+      "feedback": [
+        {
+          "answer": "Het temperatuurgevoelige neuron",
+          "message": "Het temperatuurgevoelige neuron levert hier informatie en vervult de rol van sensor."
+        }
+      ]
+    },
+    {
+      "id": "10-005",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen van initiële warmte-invoer tot het eerste corrigerende effect op de temperatuur.",
+      "solution": [
+        "De veranderde temperatuur wordt eerst gedetecteerd. Via aansturing en verdamping krijgt de kring invloed op de volgende temperatuur."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "answer": [
+        "Temperatuur stijgt",
+        "Sensor detecteert de stijging",
+        "Aansturing van zweetklieren neemt toe",
+        "Meer zweet verdampt",
+        "Temperatuurstijging wordt afgeremd"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Sensor detecteert de stijging",
+            "Temperatuur stijgt",
+            "Aansturing van zweetklieren neemt toe",
+            "Meer zweet verdampt",
+            "Temperatuurstijging wordt afgeremd"
+          ],
+          "message": "De temperatuurverandering is hier de begingebeurtenis. De sensor reageert daarop."
+        }
+      ]
+    },
+    {
+      "id": "10-006",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Met hoeveel nam de afstand tot de uitgangstemperatuur af?",
+      "solution": [
+        "De eerste afwijking is 1,0 °C. De tweede afwijking is 0,4 °C. De afname is 0,6 °C."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "De uitgangstemperatuur is 37,0 °C. Na een prikkel stijgt die tot 38,0 °C, waarna ze daalt tot 37,4 °C.",
+      "answer": 0.6,
+      "unit": "°C",
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "0,4 °C is de afwijking die na afloop nog resteert."
+        }
+      ]
+    },
+    {
+      "id": "10-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke relatie maakt de beschreven kring negatief?",
+      "solution": [
+        "Het gevolg werkt de begintoename tegen. Daardoor heeft de gesloten kring een dempende richting."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "De temperatuur stijgt. De sensor wordt actiever, de warmteafgifte neemt toe en de temperatuur gaat daarna omlaag.",
+      "choices": [
+        "Het gevolg verlaagt de variabele na haar eerdere stijging.",
+        "De sensor verhoogt zijn activiteit wanneer de variabele stijgt.",
+        "De effector krijgt een signaal nadat de sensor actief wordt.",
+        "De variabele heeft voor en na de prikkel een andere waarde."
+      ],
+      "answer": "Het gevolg verlaagt de variabele na haar eerdere stijging.",
+      "feedback": [
+        {
+          "answer": "De sensor verhoogt zijn activiteit wanneer de variabele stijgt.",
+          "message": "De richting van het sensorsignaal zegt nog niet wat de respons met de variabele doet."
+        }
+      ]
+    },
+    {
+      "id": "10-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke uitspraak past bij de twee gemeten temperaturen?",
+      "solution": [
+        "De waarden liggen beide tussen 19,5 en 20,5 °C. Het model schrijft binnen dat gebied geen nieuwe schakelactie voor."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "Een model schakelt alleen onder 19,5 °C of boven 20,5 °C. Het meet kort na elkaar 19,7 °C en 20,3 °C.",
+      "choices": [
+        "De sensor is na de eerste meting gestopt.",
+        "De referentiewaarde is met 0,6 °C gestegen.",
+        "Beide waarden kunnen binnen de speelruimte vallen.",
+        "De verwarming moet tussen beide metingen aanstaan."
+      ],
+      "answer": "Beide waarden kunnen binnen de speelruimte vallen.",
+      "feedback": [
+        {
+          "answer": "De verwarming moet tussen beide metingen aanstaan.",
+          "message": "De temperatuurlijn kan ook zonder verwarming veranderen. Vergelijk elke meting met de grenzen."
+        }
+      ]
+    },
+    {
+      "id": "10-009",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Hoe kun je een grote regelrespons onderscheiden van groter passief warmteverlies?",
+      "solution": [
+        "Vergelijk situaties met dezelfde gewone warmte-uitwisseling en warmteproductie. Meet het proces dat de effector aanstuurt, bijvoorbeeld de warmteafgifte per minuut door verdamping."
+      ],
+      "topics": [
+        "feedback",
+        "scientific-method"
+      ],
+      "context": "In reeks A herstelt de temperatuur na een warmteprikkel sneller dan in reeks B. De oorzaak is onbekend.",
+      "answer": "Vergelijk de effectorrespons en houd de gewone warmte-uitwisseling gelijk."
+    },
+    {
+      "id": "10-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke extra meting helpt nagaan of de warmere huid samengaat met meer transport van warmte vanuit de kern?",
+      "solution": [
+        "Warmer bloed kan warmte van binnen naar de huid transporteren. De huiddoorbloeding is voor die stap relevant."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "context": "In twee reeksen is de diepe temperatuur vergelijkbaar, maar bij reeks A wordt de huid warmer.",
+      "choices": [
+        "Het waterverlies via urine",
+        "De bloedstroom naar de huid",
+        "De glucosevoorraad van de lever",
+        "De relatieve luchtvochtigheid buiten"
+      ],
+      "answer": "De bloedstroom naar de huid",
+      "feedback": [
+        {
+          "answer": "De relatieve luchtvochtigheid buiten",
+          "message": "De luchtvochtigheid helpt vooral iets zeggen over verdamping van de huid naar de omgeving."
+        }
+      ]
+    },
+    {
+      "id": "10-011",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de koude-respons vanaf het eerste signaal tot de verandering van de warmtestroom.",
+      "solution": [
+        "De verwerking ligt tussen het temperatuurgevoelige signaal en de verandering in vaatdiameter."
+      ],
+      "topics": [
+        "feedback",
+        "body-systems"
+      ],
+      "answer": [
+        "Receptoren merken afkoeling van de huid",
+        "Hersenen verwerken het signaal",
+        "Huidvaten vernauwen",
+        "Minder warm bloed bereikt de huid"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Hersenen verwerken het signaal",
+            "Receptoren merken afkoeling van de huid",
+            "Huidvaten vernauwen",
+            "Minder warm bloed bereikt de huid"
+          ],
+          "message": "Detectie door receptoren is de eerste stap in deze keten."
+        }
+      ]
+    },
+    {
+      "id": "10-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke term in de warmtebalans stijgt door de activiteit van de spieren tijdens rillen?",
+      "solution": [
+        "De verhoogde spieractiviteit draagt bij aan de interne productie van warmte."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "choices": [
+        "De doorlaatbaarheid van de huid",
+        "Het mechanische warmteverlies aan lucht",
+        "De passieve aanvoer van warmte van buiten",
+        "De productie van warmte in het lichaam"
+      ],
+      "answer": "De productie van warmte in het lichaam",
+      "feedback": [
+        {
+          "answer": "De passieve aanvoer van warmte van buiten",
+          "message": "De spieren werken binnen het lichaam. Hun warmtebijdrage komt dus aan de productiekant."
+        }
+      ]
+    },
+    {
+      "id": "10-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Met hoeveel neemt de opgeslagen warmte toe?",
+      "solution": [
+        "De afgifte is 18 + 36 = 54 kJ. De opslag neemt toe met 72 − 54 = 18 kJ."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "context": "Een fictief systeem produceert 72 kJ warmte. Het geeft 18 kJ af zonder verdamping en 36 kJ door verdamping.",
+      "answer": 18,
+      "unit": "kJ",
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "54 kJ is de totale afgifte. Trek die van de productie af."
+        }
+      ]
+    },
+    {
+      "id": "10-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke extra meting helpt verklaren waarom evenveel afgescheiden zweet voor een andere afkoeling kan zorgen?",
+      "solution": [
+        "Warmte wordt bij de faseovergang aan het lichaamsoppervlak onttrokken. Meet dus het verdampte deel."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "context": "Twee fictieve reeksen hebben gelijke warmteproductie en zweetafgifte. Toch verschilt de warmteafgifte door verdamping.",
+      "choices": [
+        "Hoeveel zweet aan de huid verdampt",
+        "Hoeveel zweet zich in de klieren bevindt",
+        "Wat de kerntemperatuur aan het begin is",
+        "Hoeveel spierweefsel warmte produceert"
+      ],
+      "answer": "Hoeveel zweet aan de huid verdampt",
+      "feedback": [
+        {
+          "answer": "Hoeveel zweet zich in de klieren bevindt",
+          "message": "Een voorraad in de klier vertelt nog niet hoeveel water op de huid in waterdamp overgaat."
+        }
+      ]
+    },
+    {
+      "id": "10-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke vraag vraagt om een evolutionaire verklaring voor zweetafgifte?",
+      "solution": [
+        "Een verklaring via selectie verbindt de eigenschap met verschillen in overleving en voortplanting in een populatie."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "choices": [
+        "Waar liggen de klieren die zweet afscheiden?",
+        "Hoe verandert verdamping bij een vochtiger omgeving?",
+        "Welke selectiedruk kan zweetafgifte hebben bevoordeeld?",
+        "Hoe snel verandert zweetproductie na een temperatuursprong?"
+      ],
+      "answer": "Welke selectiedruk kan zweetafgifte hebben bevoordeeld?",
+      "feedback": [
+        {
+          "answer": "Hoe snel verandert zweetproductie na een temperatuursprong?",
+          "message": "De tijd tot een zweetrespons gaat over het werkingsmechanisme in een organisme."
+        }
+      ]
+    },
+    {
+      "id": "10-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat gebeurt er met de glucoseconcentratie als de uitstroom de instroom blijft overtreffen?",
+      "solution": [
+        "Bij gelijk volume geeft een nettoverlies van glucose een lagere concentratie."
+      ],
+      "topics": [
+        "homeostasis",
+        "body-systems"
+      ],
+      "context": "In een model met vast bloedvolume stroomt per minuut 6 mmol glucose naar binnen en 8 mmol naar buiten.",
+      "choices": [
+        "Ze daalt.",
+        "Ze blijft gelijk.",
+        "Ze stijgt.",
+        "Ze wordt onmeetbaar."
+      ],
+      "answer": "Ze daalt.",
+      "feedback": [
+        {
+          "answer": "Ze blijft gelijk.",
+          "message": "Voor een gelijke voorraad moet de instroom de uitstroom compenseren."
+        }
+      ]
+    },
+    {
+      "id": "10-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen van een stijging in glucose na opname uit de darm tot een toename van opname door spiercellen.",
+      "solution": [
+        "Op de detectie volgen afgifte en transport van het hormoon, zodat doelcellen hun opname veranderen."
+      ],
+      "topics": [
+        "feedback",
+        "body-systems"
+      ],
+      "answer": [
+        "Glucoseconcentratie in bloed stijgt",
+        "Bètacellen reageren",
+        "Insulineafgifte neemt toe",
+        "Insuline bereikt spierweefsel",
+        "Spiercellen nemen meer glucose op"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bètacellen reageren",
+            "Glucoseconcentratie in bloed stijgt",
+            "Insulineafgifte neemt toe",
+            "Insuline bereikt spierweefsel",
+            "Spiercellen nemen meer glucose op"
+          ],
+          "message": "Het veranderde glucoseaanbod vormt hier de prikkel waarop de bètacellen reageren."
+        }
+      ]
+    },
+    {
+      "id": "10-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welk effect van insuline in de lever werkt een stijging van bloedglucose tegen?",
+      "solution": [
+        "Opslag houdt glucose tijdelijk in een andere vorm in de lever."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "choices": [
+        "Toegenomen afgifte van glucose",
+        "Versnelde afbraak van glycogeen tot glucose",
+        "Afgifte van glucose die gelijk blijft",
+        "Toegenomen opslag van glucose als glycogeen"
+      ],
+      "answer": "Toegenomen opslag van glucose als glycogeen",
+      "feedback": [
+        {
+          "answer": "Toegenomen afgifte van glucose",
+          "message": "Een grotere afgifte vanuit de lever is een extra toevoer naar bloed en werkt de stijging niet tegen."
+        }
+      ]
+    },
+    {
+      "id": "10-019",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen van een daling in bloedglucose tot een tegenwerkende invloed van de lever.",
+      "solution": [
+        "De daling gaat vooraf aan het hormoonsignaal. De grotere afgifte uit de lever werkt daarna terug op de glucoseconcentratie."
+      ],
+      "topics": [
+        "feedback",
+        "body-systems"
+      ],
+      "answer": [
+        "Bloedglucose daalt",
+        "Alfacellen verhogen glucagonafgifte",
+        "Glucagon bereikt de lever",
+        "De lever geeft meer glucose af"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Alfacellen verhogen glucagonafgifte",
+            "Bloedglucose daalt",
+            "Glucagon bereikt de lever",
+            "De lever geeft meer glucose af"
+          ],
+          "message": "De glucagonafgifte verandert in dit geval als respons op de al begonnen daling."
+        }
+      ]
+    },
+    {
+      "id": "10-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoe groot was de gemiddelde daling per minuut in deze modelreeks?",
+      "solution": [
+        "De concentratie daalt 8,0 − 6,0 = 2,0 mmol/L in 40 minuten. Dat is 0,05 mmol/L per minuut."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "context": "Om 12.00 uur is een fictieve glucoseconcentratie 8,0 mmol/L. Om 12.40 uur is de concentratie 6,0 mmol/L.",
+      "answer": 0.05,
+      "unit": "mmol/L per min",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "2,0 mmol/L is het volledige verschil. Deel dit nog door 40 minuten."
+        }
+      ]
+    },
+    {
+      "id": "10-021",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom is de gelijktijdige stijging op zichzelf onvoldoende om de route van stimulatie te bepalen?",
+      "solution": [
+        "Zowel hogere bloedglucose als aanvullende signalen uit de darm kunnen bijdragen. Vergelijk insulineafgifte bij overeenkomende glucosewaarden en verschillende darmsignalen."
+      ],
+      "topics": [
+        "feedback",
+        "scientific-method"
+      ],
+      "context": "In een meetreeks stijgen insuline en glucose vlak na een maaltijd.",
+      "answer": "Waarneming van samenloop onderscheidt prikkels vanuit darm en glucoseconcentratie onvoldoende."
+    },
+    {
+      "id": "10-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welk gevolg voor osmolaliteit verwacht je in het beschreven compartiment?",
+      "solution": [
+        "Osmolaliteit beschrijft de verhouding tussen deeltjes en watermassa."
+      ],
+      "topics": [
+        "homeostasis"
+      ],
+      "context": "Uit een vloeistofcompartiment verdwijnt zuiver water. De hoeveelheid opgeloste deeltjes verandert niet.",
+      "choices": [
+        "De osmolaliteit blijft gelijk omdat de hoeveelheid deeltjes gelijk blijft.",
+        "De osmolaliteit stijgt omdat er minder water per deeltje overblijft.",
+        "De osmolaliteit daalt omdat de totale massa afneemt.",
+        "De osmolaliteit blijft gelijk zolang er meer water dan deeltjes overblijven."
+      ],
+      "answer": "De osmolaliteit stijgt omdat er minder water per deeltje overblijft.",
+      "feedback": [
+        {
+          "answer": "De osmolaliteit blijft gelijk omdat de hoeveelheid deeltjes gelijk blijft.",
+          "message": "In de verhouding staat de watermassa onderaan. Die massa is veranderd."
+        }
+      ]
+    },
+    {
+      "id": "10-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke osmolaliteit heeft de oplossing na het verlies?",
+      "solution": [
+        "Er resteert 2,0 kg water. Deel $900 \\div 2{,}0 = 450$. De nieuwe osmolaliteit is 450 mOsm/kg."
+      ],
+      "topics": [
+        "homeostasis"
+      ],
+      "context": "Een fictieve oplossing bevat 900 mOsm in 3,0 kg water. Er verdwijnt 1,0 kg zuiver water.",
+      "answer": 450,
+      "unit": "mOsm/kg",
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "300 mOsm/kg is de uitgangswaarde. Gebruik de overgebleven watermassa."
+        }
+      ]
+    },
+    {
+      "id": "10-024",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen vanaf stijgende plasmaosmolaliteit tot het eerste effect van vasopressine op het membraan.",
+      "solution": [
+        "Het sensorsignaal verandert de hormoonafgifte. Via bloed bereikt het hormoon de nier."
+      ],
+      "topics": [
+        "feedback",
+        "body-systems"
+      ],
+      "answer": [
+        "Plasmaosmolaliteit stijgt",
+        "Osmoreceptoren reageren",
+        "Afgifte van vasopressine neemt toe",
+        "Vasopressine bereikt de nier",
+        "Meer aquaporine-2 komt in het membraan"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Osmoreceptoren reageren",
+            "Plasmaosmolaliteit stijgt",
+            "Afgifte van vasopressine neemt toe",
+            "Vasopressine bereikt de nier",
+            "Meer aquaporine-2 komt in het membraan"
+          ],
+          "message": "Begin bij de verandering in plasma die door de osmoreceptoren wordt gemeten."
+        }
+      ]
+    },
+    {
+      "id": "10-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat verandert vasopressine rechtstreeks via de waterkanalen in dit vereenvoudigde model?",
+      "solution": [
+        "Meer kanalen bieden water meer routes door het membraan."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "choices": [
+        "De hoeveelheid zout in de hele nier",
+        "Het aantal gevormde urineverzamelbuizen",
+        "De waterproductie in het lichaam",
+        "De doorlaatbaarheid van een membraan voor water"
+      ],
+      "answer": "De doorlaatbaarheid van een membraan voor water",
+      "feedback": [
+        {
+          "answer": "De waterproductie in het lichaam",
+          "message": "Een waterkanaal kan bestaand water doorlaten. Het vormt geen nieuw water."
+        }
+      ]
+    },
+    {
+      "id": "10-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat gebeurt er bij meer waterkanalen wanneer een effectieve osmotische drijvende kracht en een drukverschil beide ontbreken?",
+      "solution": [
+        "Hogere doorlaatbaarheid opent een route. Voor een netto stroom is ook een drijvende kracht nodig."
+      ],
+      "topics": [
+        "body-systems"
+      ],
+      "choices": [
+        "Er ontstaat geen netto waterstroom.",
+        "Alle watermoleculen komen tot stilstand.",
+        "Water verlaat toch netto de verzamelbuis.",
+        "Water stroomt aanhoudend netto de verzamelbuis in."
+      ],
+      "answer": "Er ontstaat geen netto waterstroom.",
+      "feedback": [
+        {
+          "answer": "Water verlaat toch netto de verzamelbuis.",
+          "message": "De kanalen versnellen beweging door het membraan, maar geven die zonder drijvende kracht geen netto richting."
+        }
+      ]
+    },
+    {
+      "id": "10-027",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Leg uit waarom meer warmteafgifte door zweet tegelijk een verstoring van de waterbalans kan geven.",
+      "solution": [
+        "Verdamping vraagt energie aan het lichaamsoppervlak en helpt warmte afvoeren. Het verdampte water verlaat tegelijkertijd het lichaam. Verlies van water kan de verhouding tussen opgeloste deeltjes en water veranderen."
+      ],
+      "topics": [
+        "homeostasis",
+        "body-systems"
+      ],
+      "answer": "Verdamping onttrekt warmte en verwijdert water aan het lichaam."
+    },
+    {
+      "id": "10-028",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen in de versterkende rekrespons vanaf druk op de baarmoederhals tot sterkere contracties.",
+      "solution": [
+        "De rekprikkel wordt door zenuwuiteinden doorgegeven. Het daarop afgegeven hormoon kan contracties versterken."
+      ],
+      "topics": [
+        "feedback",
+        "body-systems"
+      ],
+      "answer": [
+        "Rek van baarmoederhals neemt toe",
+        "Rekgevoelige zenuwuiteinden geven een signaal",
+        "Oxytocineafgifte neemt toe",
+        "Baarmoedercontracties worden versterkt"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Rekgevoelige zenuwuiteinden geven een signaal",
+            "Rek van baarmoederhals neemt toe",
+            "Oxytocineafgifte neemt toe",
+            "Baarmoedercontracties worden versterkt"
+          ],
+          "message": "De zenuwuiteinden reageren op de rek. Zet de rekverandering vooraan."
+        }
+      ]
+    },
+    {
+      "id": "10-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat sluit de beschreven positieve terugkoppeling?",
+      "solution": [
+        "De respons levert opnieuw meer rek op. Daardoor vergroot zij de prikkel aan het begin van de lus."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "In een model zorgt rek aan de baarmoederhals via oxytocine voor sterkere baarmoedercontracties.",
+      "choices": [
+        "Het hormoon wordt naar spieren vervoerd.",
+        "Een contractie zet druk om in een temperatuurstijging.",
+        "Sterkere contracties vergroten de eerdere rekprikkel.",
+        "Het signaal daalt zodra de druk toeneemt."
+      ],
+      "answer": "Sterkere contracties vergroten de eerdere rekprikkel.",
+      "feedback": [
+        {
+          "answer": "Het hormoon wordt naar spieren vervoerd.",
+          "message": "Het vervoeren van een hormoon is een tussenschakel. Volg wat de uiteindelijke respons met de rek doet."
+        }
+      ]
+    },
+    {
+      "id": "10-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoeveel groter is de eindwaarde met retourpijl dan zonder retourpijl?",
+      "solution": [
+        "Trek van 32 de vergelijkingswaarde 21 af. De extra toename bedraagt 11 modeleenheden."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "Model A eindigt op 32 en model B op 21. Alleen in A is de versterkende retourpijl actief.",
+      "answer": 11,
+      "unit": "modeleenheden",
+      "feedback": [
+        {
+          "answer": 21,
+          "message": "21 is de eindwaarde zonder retourpijl. Gebruik die om het verschil te berekenen."
+        }
+      ]
+    },
+    {
+      "id": "10-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Welke waarneming past ook bij een stijgende meetlijn zonder positieve terugkoppeling?",
+      "solution": [
+        "Externe toevoer kan een voorraad steeds verhogen. Daarvoor is een lus over de voorraad zelf overbodig."
+      ],
+      "topics": [
+        "feedback",
+        "scientific-method"
+      ],
+      "choices": [
+        "Een grotere waarde veroorzaakt via een lus verdere groei.",
+        "Er komt elke minuut extra materiaal van buiten binnen.",
+        "De effector versterkt een gemeten afwijking via een retourpijl.",
+        "Een variabele draagt indirect bij aan haar eigen stijging."
+      ],
+      "answer": "Er komt elke minuut extra materiaal van buiten binnen.",
+      "feedback": [
+        {
+          "answer": "Een grotere waarde veroorzaakt via een lus verdere groei.",
+          "message": "Die beschrijving bevat juist het versterkende terugkerende effect waar de vraag naar vraagt."
+        }
+      ]
+    },
+    {
+      "id": "10-032",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Welke combinatie kan een doorschot rond een referentiewaarde verklaren?",
+      "solution": [
+        "Een vertraagde correctie kan krachtig blijven terwijl de variabele alweer dicht bij de referentie ligt."
+      ],
+      "topics": [
+        "feedback"
+      ],
+      "context": "In een model daalt een aanvankelijk hoge waarde, passeert de referentie en stijgt daarna weer.",
+      "choices": [
+        "Voortdurende versterking zonder hefboom of vertraging",
+        "Een effector die de variabele helemaal niet kan veranderen",
+        "Een permanent onderbroken terugweg naar de variabele",
+        "Een dempende correctie die met flinke vertraging doorwerkt"
+      ],
+      "answer": "Een dempende correctie die met flinke vertraging doorwerkt",
+      "feedback": [
+        {
+          "answer": "Een permanent onderbroken terugweg naar de variabele",
+          "message": "Met een onderbroken retourpijl kan het beschreven doorschot niet door die kring ontstaan."
+        }
+      ]
+    },
+    {
+      "id": "10-033",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Hoe groot is het verschil tussen de totale temperatuurdalingen van A en B?",
+      "solution": [
+        "A daalt 1,0 °C en B 0,4 °C. Het verschil is 0,6 °C."
+      ],
+      "topics": [
+        "feedback",
+        "scientific-method"
+      ],
+      "context": "A daalt van 38,0 naar 37,0 °C. B daalt van 38,0 naar 37,6 °C. Alleen A heeft een extra verdampingsrespons.",
+      "answer": 0.6,
+      "unit": "°C",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "1,0 °C is de daling in A. Vergelijk met de daling in B."
+        }
+      ]
+    },
+    {
+      "id": "10-034",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Welke uitkomst past het best als een sensor tijdens de hele reeks precies 0,5 °C te hoog meet?",
+      "solution": [
+        "Bij het verschil tussen twee metingen valt een constante verschuiving weg."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "choices": [
+        "Het verschil tussen begin- en eindmeting blijft gelijk.",
+        "Alleen de eerste meting verschuift 0,5 °C.",
+        "De temperatuurdaling wordt altijd 0,5 °C groter.",
+        "Alleen de laatste meting verschuift 0,5 °C."
+      ],
+      "answer": "Het verschil tussen begin- en eindmeting blijft gelijk.",
+      "feedback": [
+        {
+          "answer": "De temperatuurdaling wordt altijd 0,5 °C groter.",
+          "message": "De verschuiving zit op beide metingen. Bij aftrekken heffen de verschuivingen elkaar op."
+        }
+      ]
+    },
+    {
+      "id": "10-035",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp met een tweede prikkel een gecontroleerde vergelijking tussen hoeveel een regelrespons en een vooraf vastgelegde respons veranderen.",
+      "solution": [
+        "Dien dezelfde tweede prikkel toe in beide modellen en vergelijk per model met de reeks zonder die tweede prikkel. Houd passieve warmte-uitwisseling gelijk. Meet extra verdamping. Verwacht die alleen in het regelmodel, zolang de respons nog kan toenemen."
+      ],
+      "topics": [
+        "feedback",
+        "scientific-method"
+      ],
+      "context": "Model A reageert op temperatuur met verdamping. Model B volgt een vooraf vastgelegd verdampingsschema. Na één prikkel zijn de gemeten eindtemperaturen gelijk.",
+      "answer": "Voeg een identieke tweede prikkel toe en vergelijk de respons onder gelijke omstandigheden met een reeks zonder deze prikkel."
+    }
+  ]
+}

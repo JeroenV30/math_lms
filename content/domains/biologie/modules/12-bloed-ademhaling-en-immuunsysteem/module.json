@@ -3,10 +3,10 @@
   "slug": "bloed-ademhaling-en-immuunsysteem",
   "title": "Bloedsomloop, ademhaling en afweer",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "17e – 20e eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 195,
   "prerequisites": [
     3,
     10
@@ -14,9 +14,146 @@
   "topics": [
     "circulation",
     "gas-exchange",
-    "immune-system"
+    "immune-system",
+    "scientific-method"
   ],
   "core_question": "Hoe voorziet het lichaam elke cel van zuurstof en beschermt het zichzelf tegelijk tegen binnendringers?",
-  "summary": "Harvey en de bloedsomloop, gaswisseling en transport, aangeboren en verworven afweer; vaccinatie van Jenner tot antilichamen.",
-  "lessons": []
+  "summary": "Volg bloed door hart, longen en weefsels, reken aan zuurstoftransport en verklaar met meetreeksen hoe afweer en geheugen samenwerken.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een boek dat bloed laat rondgaan",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "twee-kringen",
+      "title": "Twee kringen en één doorgaande stroom",
+      "file": "02-twee-kringen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "doorstroming-en-uitwisseling",
+      "title": "Doorstroming en uitwisseling in het weefsel",
+      "file": "03-doorstroming-en-uitwisseling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "ventilatie-en-gaswisseling",
+      "title": "Van ventilatie naar gaswisseling",
+      "file": "04-ventilatie-en-gaswisseling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "zuurstof-van-long-naar-cel",
+      "title": "Van long naar cel met hemoglobine",
+      "file": "05-zuurstof-van-long-naar-cel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "afweer",
+      "title": "Afweer, herkenning en geheugen",
+      "file": "06-afweer.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "07-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je volgt het bloed door beide kringen en verklaart de werking van hartkleppen vanuit drukverschillen.",
+    "Je berekent hartminuutvolume en verklaart de relatie tussen volumestroom, gezamenlijke doorsnede en snelheid.",
+    "Je onderscheidt ventilatie, gaswisseling en gastransport en voorspelt de netto diffusierichting vanuit partiële drukken.",
+    "Je verklaart de rol van hemoglobine en berekent de netto zuurstofopname van een weefsel uit gegeven waarden.",
+    "Je koppelt aangeboren en verworven afweer aan herkenning, verplaatsing, klonale expansie en geheugen.",
+    "Je gebruikt historische waarnemingen en fictieve meetreeksen om een hypothese te toetsen en grenzen aan het bewijs te benoemen."
+  ],
+  "glossary": [
+    {
+      "term": "Dubbele bloedsomloop",
+      "definition": "De longkring en de lichaamskring, achter elkaar verbonden via de twee harthelften."
+    },
+    {
+      "term": "Hartminuutvolume",
+      "definition": "Het gemiddelde bloedvolume dat één hartkamer per minuut uitpompt."
+    },
+    {
+      "term": "Slagvolume",
+      "definition": "Het volume dat een hartkamer per slag uitpompt."
+    },
+    {
+      "term": "Haarvat",
+      "definition": "Een klein, dunwandig bloedvat dicht bij het gebied waar stoffen worden uitgewisseld."
+    },
+    {
+      "term": "Ventilatie",
+      "definition": "Verversing van de lucht in de longen door in- en uitademing."
+    },
+    {
+      "term": "Partiële druk",
+      "definition": "De bijdrage van één gas aan de druk van een gasmengsel."
+    },
+    {
+      "term": "Hemoglobine",
+      "definition": "Het eiwit in rode bloedcellen dat zuurstof omkeerbaar kan binden."
+    },
+    {
+      "term": "Fagocytose",
+      "definition": "Het opnemen van deeltjes of celresten door een cel die het materiaal omsluit."
+    },
+    {
+      "term": "Antigeen",
+      "definition": "Een moleculaire structuur die de verworven afweer kan herkennen."
+    },
+    {
+      "term": "Klonale expansie",
+      "definition": "De vermeerdering van afweercellen die afstammen van één geactiveerde lymfocyt."
+    },
+    {
+      "term": "Immunologisch geheugen",
+      "definition": "Behoud van onder meer geheugencellen die bij hernieuwde herkenning een specifieke reactie kunnen versnellen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Hartminuutvolume",
+      "latex": "Q=V_s\\,f",
+      "usage": "Vermenigvuldig het slagvolume met het aantal slagen per minuut.",
+      "origin": "Volumebalans per hartslag."
+    },
+    {
+      "name": "Gemiddelde stroomsnelheid",
+      "latex": "v=Q/A",
+      "usage": "Deel de volumestroom door de totale actieve doorsnede.",
+      "origin": "Volumebalans van een stroom door een vat of netwerk."
+    },
+    {
+      "name": "Netto zuurstofafgifte",
+      "latex": "Q\\,(C_{\\mathrm{in}}-C_{\\mathrm{uit}})",
+      "usage": "Vermenigvuldig de volumestroom met het verschil in zuurstofinhoud per liter.",
+      "origin": "Balans tussen zuurstofaanvoer en -afvoer."
+    }
+  ],
+  "timeline": [
+    "harvey-de-motu-cordis-1628",
+    "malpighi-de-pulmonibus-1661",
+    "jenner-an-inquiry-1798",
+    "metsjnikov-ehrlich-nobelprijs-1908"
+  ],
+  "people": [
+    "william-harvey",
+    "marcello-malpighi",
+    "edward-jenner",
+    "ilja-metsjnikov",
+    "paul-ehrlich"
+  ]
 }
