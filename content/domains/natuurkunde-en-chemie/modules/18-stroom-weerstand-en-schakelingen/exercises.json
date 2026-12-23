@@ -1,0 +1,929 @@
+{
+  "exercises": [
+    {
+      "id": "18-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "In $4{,}0\\ \\text{s}$ passeert $28\\ \\text{mC}$ netto door een doorsnede. Hoe groot is de gemiddelde stroom in mA?",
+      "answer": 7,
+      "solution": [
+        "Deel $28\\ \\text{mC}$ door $4{,}0\\ \\text{s}$.",
+        "De uitkomst is $7\\ \\text{mA}$, want millicoulomb per seconde betekent milliampère."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 112,
+          "message": "Je hebt de lading met de tijd vermenigvuldigd. Stroom is lading gedeeld door tijd."
+        },
+        {
+          "answer": 0.007,
+          "message": "Dit getal drukt de stroom uit in ampère. Gevraagd is milliampère."
+        }
+      ],
+      "hints": [
+        "Welke bewerking geeft millicoulomb per seconde?"
+      ]
+    },
+    {
+      "id": "18-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De conventionele stroompijl in één metalen draad wijst naar links. Welke beschrijving van de gemiddelde drift van elektronen past hierbij?",
+      "answer": "De drift wijst naar rechts.",
+      "solution": [
+        "De conventionele richting is die van positief ladingstransport. Voor negatieve elektronen wijst de drift naar de andere kant."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "De drift wijst naar rechts.",
+        "De drift wijst naar links.",
+        "De drift telt in beide richtingen op tot nul.",
+        "De drift heeft de richting van de draadtemperatuur."
+      ],
+      "feedback": [
+        {
+          "answer": "De drift wijst naar links.",
+          "message": "De stroompijl volgt positief ladingstransport. Negatieve elektronen hebben een tegengestelde drift."
+        },
+        {
+          "answer": "De drift telt in beide richtingen op tot nul.",
+          "message": "Willekeurige beweging gaat samen met een netto drift bij een stroom."
+        },
+        {
+          "answer": "De drift heeft de richting van de draadtemperatuur.",
+          "message": "Temperatuur is een scalair en bepaalt geen richting langs de draad."
+        }
+      ]
+    },
+    {
+      "id": "18-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Over een ideale weerstand van $250\\ \\Omega$ staat $5{,}0\\ \\text{V}$. Bereken de stroom in mA.",
+      "answer": 20,
+      "solution": [
+        "$I=5{,}0\\ \\text{V}/250\\ \\Omega=0{,}020\\ \\text{A}$.",
+        "Dat is $20\\ \\text{mA}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 0.02,
+          "message": "Je hebt de stroom in ampère gevonden. Vermenigvuldig de getalswaarde met duizend voor milliampère."
+        }
+      ],
+      "hints": [
+        "Gebruik $I=U/R$ voor deze weerstand."
+      ]
+    },
+    {
+      "id": "18-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een grafiek staat $I$ in A verticaal en $U$ in V horizontaal. Twee ideale weerstanden geven lijnen door de oorsprong. Welke lijn hoort bij de grootste weerstand?",
+      "answer": "De minst steile van de twee.",
+      "solution": [
+        "De helling is $\\Delta I/\\Delta U=1/R$. Een grotere $R$ geeft een kleinere helling."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "De steilste van de twee.",
+        "De lijn die het dichtst bij de verticale stroomas ligt.",
+        "De minst steile van de twee.",
+        "Beide lijnen hebben dezelfde helling."
+      ],
+      "feedback": [
+        {
+          "answer": "De steilste van de twee.",
+          "message": "Bij deze assen is de helling stroom per volt. Die wordt kleiner bij een grotere weerstand."
+        },
+        {
+          "answer": "De lijn die het dichtst bij de verticale stroomas ligt.",
+          "message": "Dicht bij de stroomas is er al veel stroom bij weinig spanning."
+        },
+        {
+          "answer": "Beide lijnen hebben dezelfde helling.",
+          "message": "Door de oorsprong gaan is verenigbaar met verschillende hellingen."
+        }
+      ]
+    },
+    {
+      "id": "18-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Door een weerstand van $220\\ \\Omega$ loopt $15\\ \\text{mA}$. Bereken de spanning over de weerstand in V, op één decimaal.",
+      "answer": 3.3,
+      "solution": [
+        "$15\\ \\text{mA}=0{,}015\\ \\text{A}$.",
+        "$U=(0{,}015\\ \\text{A})(220\\ \\Omega)=3{,}3\\ \\text{V}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 3300,
+          "message": "Bereken eerst in ampère. Met milliampère maal ohm lees je millivolt af."
+        }
+      ],
+      "hints": [
+        "Zet milliampère om naar ampère voordat je vermenigvuldigt."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een component voert bij $1{,}0\\ \\text{V}$ een stroom van $10\\ \\text{mA}$ en bij $2{,}0\\ \\text{V}$ een stroom van $15\\ \\text{mA}$. De meetfout is verwaarloosbaar. Welke conclusie volgt?",
+      "answer": "De verhouding spanning per stroom is bij 2 V groter.",
+      "solution": [
+        "Bij de eerste aflezing is $U/I=100\\ \\Omega$.",
+        "Bij de tweede is het quotiënt ongeveer $133\\ \\Omega$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "Een constante weerstand van 100 Ω verklaart beide punten.",
+        "De verhouding spanning per stroom is bij 2 V groter.",
+        "De stroom neemt recht evenredig toe met de spanning.",
+        "De verhouding spanning per stroom is bij 2 V kleiner."
+      ],
+      "feedback": [
+        {
+          "answer": "Een constante weerstand van 100 Ω verklaart beide punten.",
+          "message": "Met 100 Ω zou 2 V een stroom van 20 mA geven."
+        },
+        {
+          "answer": "De stroom neemt recht evenredig toe met de spanning.",
+          "message": "Bij recht evenredige groei zou verdubbeling van de spanning ook de stroom verdubbelen."
+        },
+        {
+          "answer": "De verhouding spanning per stroom is bij 2 V kleiner.",
+          "message": "De spanning verdubbelt. De stroom groeit met factor anderhalf. Hun quotiënt neemt dus toe."
+        }
+      ]
+    },
+    {
+      "id": "18-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Hoe plaats je in een circuitsimulatie een ideale ampèremeter om de stroom door één gekozen weerstand te vinden?",
+      "answer": "In serie met die weerstand, op dezelfde tak.",
+      "solution": [
+        "De lading die per seconde door de weerstand passeert, moet ook door de meter gaan. Dat bereik je met serieaansluiting."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Over de twee aansluitpunten van de weerstand.",
+        "Altijd in de hoofdleiding vóór de takken.",
+        "In een aparte tak met een eigen bron.",
+        "In serie met die weerstand, op dezelfde tak."
+      ],
+      "feedback": [
+        {
+          "answer": "Over de twee aansluitpunten van de weerstand.",
+          "message": "Een voltmeter kijkt naar het verschil tussen twee punten."
+        },
+        {
+          "answer": "Altijd in de hoofdleiding vóór de takken.",
+          "message": "Daar meet je de totale stroom, die meerdere takstromen kan bevatten."
+        },
+        {
+          "answer": "In een aparte tak met een eigen bron.",
+          "message": "De meter moet de stroom van het onderzochte onderdeel door zich heen laten lopen."
+        }
+      ]
+    },
+    {
+      "id": "18-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Ideale weerstanden van $180\\ \\Omega$ en $270\\ \\Omega$ staan in serie. Bereken in Ω de vervangingsweerstand.",
+      "answer": 450,
+      "solution": [
+        "Tel $180\\ \\Omega$ en $270\\ \\Omega$ op. Dat geeft $450\\ \\Omega$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "Ω",
+      "feedback": [
+        {
+          "answer": 108,
+          "message": "Deze waarde krijg je als de onderdelen parallel staan. Volg hier één onvertakte route."
+        }
+      ],
+      "hints": [
+        "Welke route volgt de stroom door de twee onderdelen?"
+      ]
+    },
+    {
+      "id": "18-009",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale bron van $7{,}5\\ \\text{V}$ voedt weerstanden van $100\\ \\Omega$ en $150\\ \\Omega$ in serie. Hoeveel spanning staat over $150\\ \\Omega$, in V op één decimaal?",
+      "answer": 4.5,
+      "solution": [
+        "De totale weerstand is $250\\ \\Omega$, dus de stroom is $0{,}030\\ \\text{A}$.",
+        "$U=(0{,}030\\ \\text{A})(150\\ \\Omega)=4{,}5\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Dat is de spanning over de weerstand van 100 Ω. Lees welk onderdeel de vraag bedoelt."
+        }
+      ],
+      "hints": [
+        "Bereken de ene stroom die door beide onderdelen loopt."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee ohmse weerstanden van 100 Ω en 300 Ω staan in serie. Over welke van de twee staat de grootste spanning bij een positieve bronspanning?",
+      "answer": "Over 300 Ω, bij gelijke stroom.",
+      "solution": [
+        "De verhouding van de spanningen is $300/100=3$, omdat $U=IR$ met dezelfde $I$ voor beide onderdelen."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Over 300 Ω, bij gelijke stroom.",
+        "Over 100 Ω, met de hoogste stroom.",
+        "Over beide staat dezelfde spanning.",
+        "Dat hangt af van de volgorde."
+      ],
+      "feedback": [
+        {
+          "answer": "Over 100 Ω, met de hoogste stroom.",
+          "message": "In een serietak loopt door beide weerstanden dezelfde stroom."
+        },
+        {
+          "answer": "Over beide staat dezelfde spanning.",
+          "message": "Gelijke spanning volgt bij gedeelde knooppunten aan beide uiteinden."
+        },
+        {
+          "answer": "Dat hangt af van de volgorde.",
+          "message": "Dezelfde stroom passeert beide onderdelen, ongeacht hun positie op de route."
+        }
+      ]
+    },
+    {
+      "id": "18-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale bron van $4{,}0\\ \\text{V}$ staat over twee parallelle weerstanden van elk $160\\ \\Omega$. Hoe groot is de bronstroom in mA?",
+      "answer": 50,
+      "solution": [
+        "Elke tak voert $4{,}0\\ \\text{V}/160\\ \\Omega=0{,}025\\ \\text{A}$.",
+        "De som van de takstromen is 50 mA."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Dit is de stroom per tak. De bron levert beide takstromen samen."
+        }
+      ],
+      "hints": [
+        "Bereken de takstroom en tel beide bijdragen op."
+      ]
+    },
+    {
+      "id": "18-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale weerstand van $120\\ \\Omega$ staat parallel aan een van $180\\ \\Omega$. Bereken de vervangingsweerstand van dit paar in Ω.",
+      "answer": 72,
+      "solution": [
+        "Tel $1/(120\\ \\Omega)$ en $1/(180\\ \\Omega)$ op.",
+        "De som is $1/(72\\ \\Omega)$, dus de vervangingsweerstand is $72\\ \\Omega$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "Ω",
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "De som van de weerstandswaarden geldt voor serie. In parallel tel je de omgekeerde waarden op."
+        }
+      ],
+      "hints": [
+        "De vervangingsweerstand moet lager uitkomen dan 120 Ω."
+      ]
+    },
+    {
+      "id": "18-013",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden deze werkwijze om de vervangingsweerstand te vinden van een los parallelblok met twee bekende weerstanden. Begin bij herkenning in het schema en eindig met de berekende weerstand.",
+      "answer": [
+        "Volg de draden tot beide knooppunten",
+        "Kies een spanning over het parallelblok",
+        "Bereken de stroom door elk onderdeel",
+        "Tel de twee takstromen op",
+        "Deel de gekozen spanning door de totale stroom"
+      ],
+      "solution": [
+        "Herken het blok, leg een denkbeeldige spanning vast en bereken de takstromen. De spanning gedeeld door hun som is de gevraagde weerstand."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Volg de draden tot beide knooppunten",
+            "Bereken de stroom door elk onderdeel",
+            "Kies een spanning over het parallelblok",
+            "Tel de twee takstromen op",
+            "Deel de gekozen spanning door de totale stroom"
+          ],
+          "message": "Om via de wet van Ohm een takstroom uit te rekenen is eerst de gezamenlijke spanning nodig."
+        }
+      ]
+    },
+    {
+      "id": "18-014",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een stationair knooppunt ontvangt $13\\ \\text{mA}$ via één tak. Het voert $8\\ \\text{mA}$ af via een tweede tak. Bereken de grootte van de uitgaande stroom in de enige resterende tak in mA.",
+      "answer": 5,
+      "solution": [
+        "In totaal moet 13 mA via beide uitgaande takken vertrekken.",
+        "Trek van 13 mA de bekende 8 mA af. Er blijft 5 mA over."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 21,
+          "message": "Je telt de inkomende en uitgaande stroom op. Voor de ontbrekende uitstroom moet de som van de uitstromen juist 13 mA zijn."
+        }
+      ],
+      "hints": [
+        "Gebruik behoud van lading bij het knooppunt."
+      ]
+    },
+    {
+      "id": "18-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je kiest een stroompijl naar een knooppunt. Uit de berekening volgt voor deze stroom −6 mA. Hoe geef je de werkelijke stroom weer?",
+      "answer": "6 mA van het knooppunt af.",
+      "solution": [
+        "Lees de absolute waarde af voor de grootte. Keer de richting van de gekozen stroompijl om."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "6 mA naar het knooppunt.",
+        "0 mA door de tak.",
+        "6 mA van het knooppunt af.",
+        "6 mA in elke richting."
+      ],
+      "feedback": [
+        {
+          "answer": "6 mA naar het knooppunt.",
+          "message": "Het negatieve teken geeft de richting tegengesteld aan de gekozen pijl aan."
+        },
+        {
+          "answer": "0 mA door de tak.",
+          "message": "Een negatief resultaat draagt gewoon bij aan de balans. Het geeft hier de omgekeerde richting aan."
+        },
+        {
+          "answer": "6 mA in elke richting.",
+          "message": "Eén stroomwaarde geeft de netto stroom voor de gekozen referentierichting."
+        }
+      ]
+    },
+    {
+      "id": "18-016",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je doorloopt een enkele lus met een stijging van $6{,}0\\ \\text{V}$ door een bron en spanningsdalingen over twee weerstanden. De eerste daling is $1{,}7\\ \\text{V}$. Bereken de grootte van de tweede daling in V, op één decimaal.",
+      "answer": 4.3,
+      "solution": [
+        "Stel $6{,}0\\ \\text{V}-1{,}7\\ \\text{V}-U_2=0$.",
+        "De grootte van de daling is $4{,}3\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 7.7,
+          "message": "De eerste weerstand gebruikt al een deel van het door de bron geleverde potentiaalverschil."
+        }
+      ],
+      "hints": [
+        "Geef de bronstijging en de beide dalingen tegengestelde tekens."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je doorloopt een stationaire gelijkstroomlus via de gekozen stroompijl door een weerstand. Wat verandert er aan de potentiaal als je die weerstand passeert?",
+      "answer": "De potentiaal daalt als de stroompijl de werkelijke conventionele richting aangeeft.",
+      "solution": [
+        "Bij een passieve weerstand loopt conventionele stroom van hogere naar lagere potentiaal."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "De potentiaal stijgt altijd langs een conventionele stroompijl.",
+        "De potentiaal daalt als de stroompijl de werkelijke conventionele richting aangeeft.",
+        "De potentiaal blijft gelijk, zoals in een ideale draad.",
+        "De potentiaalrichting hangt af van het vermogen in de andere takken."
+      ],
+      "feedback": [
+        {
+          "answer": "De potentiaal stijgt altijd langs een conventionele stroompijl.",
+          "message": "Een bron kan de potentiaal verhogen. Bij een passieve weerstand daalt de potentiaal met de stroom mee."
+        },
+        {
+          "answer": "De potentiaal blijft gelijk, zoals in een ideale draad.",
+          "message": "Een weerstand met stroom heeft een spanningsval."
+        },
+        {
+          "answer": "De potentiaalrichting hangt af van het vermogen in de andere takken.",
+          "message": "Voor één passieve weerstand volgt de richting uit de stroom door dat onderdeel."
+        }
+      ]
+    },
+    {
+      "id": "18-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Drie vaste potentialen van $0\\ \\text{V}$, $3\\ \\text{V}$ en $9\\ \\text{V}$ zijn elk via één weerstand van $300\\ \\Omega$ aangesloten op hetzelfde verder onbelaste knooppunt. Bepaal de potentiaal van dit knooppunt in V ten opzichte van de referentie.",
+      "answer": 4,
+      "solution": [
+        "Kies alle stromen naar het knooppunt. De som van de drie tellertermen moet nul zijn omdat de noemers gelijk zijn.",
+        "Los $0\\ \\text{V}+3\\ \\text{V}+9\\ \\text{V}-3V_\\text{k}=0$ op. Dat geeft $4\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Die uitkomst zou passen bij het gemiddelde van alleen 3 V en 9 V. De aansluiting op 0 V heeft ook een stroomterm."
+        }
+      ],
+      "hints": [
+        "Schrijf elke takstroom als potentiaalverschil gedeeld door 300 Ω."
+      ]
+    },
+    {
+      "id": "18-019",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een rekenblad geeft in een stationaire kring twee takstromen van 9 mA en 6 mA vanaf een knooppunt en een brontak met 12 mA ernaartoe. Leg uit welke foutcontrole je kunt doen en wat je als eerste in het schema of rekenblad wilt nalopen.",
+      "answer": "Vergelijk 12 mA aanvoer met 15 mA afvoer. Controleer extra takken, stroompijlen en eenheden.",
+      "solution": [
+        "Er ontbreekt 3 mA aan aanvoer als het model stationair is en het knooppunt geen andere takken heeft. Volg de drie ingevoerde takken op het schema. Controleer hun referentierichtingen en eenheden en zoek eventueel een vierde aangesloten tak."
+      ],
+      "topics": [
+        "circuits"
+      ]
+    },
+    {
+      "id": "18-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een ideale bron levert bij $8{,}0\\ \\text{V}$ een stroom van $25\\ \\text{mA}$. Hoe groot is het geleverde vermogen in mW?",
+      "answer": 200,
+      "solution": [
+        "Vermenigvuldig $8{,}0\\ \\text{V}$ met $0{,}025\\ \\text{A}$ en krijg $0{,}20\\ \\text{W}$.",
+        "Dat is $200\\ \\text{mW}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mW",
+      "feedback": [
+        {
+          "answer": 0.2,
+          "message": "Het getal 0,20 hoort bij watt. De vraag vraagt om milliwatt."
+        }
+      ],
+      "hints": [
+        "Volt maal milliampère is milliwatt."
+      ]
+    },
+    {
+      "id": "18-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ideale weerstand behoudt zijn waarde. Je verdubbelt de spanning over dit onderdeel. Wat gebeurt er met het opgenomen vermogen?",
+      "answer": "Het wordt vier keer zo groot.",
+      "solution": [
+        "De stroom verdubbelt met de spanning. Het product $UI$ groeit dan met $2\\cdot 2=4$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "Het verdubbelt met de spanning.",
+        "Het halveert door de hogere stroom.",
+        "Het blijft gelijk zolang de weerstand gelijk blijft.",
+        "Het wordt vier keer zo groot."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verdubbelt met de spanning.",
+          "message": "De stroom verdubbelt mee met de spanning. Vermenigvuldig de veranderingen van beide factoren."
+        },
+        {
+          "answer": "Het halveert door de hogere stroom.",
+          "message": "Spanning en stroom nemen allebei toe. Hun product neemt ook toe."
+        },
+        {
+          "answer": "Het blijft gelijk zolang de weerstand gelijk blijft.",
+          "message": "Een vaste weerstand legt het verband tussen spanning en stroom vast. Het vermogen hangt af van het werkpunt."
+        }
+      ]
+    },
+    {
+      "id": "18-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een weerstand van $560\\ \\Omega$ staat in een simulatie onder $5{,}6\\ \\text{V}$. Bereken het opgenomen vermogen in mW.",
+      "answer": 56,
+      "solution": [
+        "De stroom is $5{,}6\\ \\text{V}/560\\ \\Omega=0{,}010\\ \\text{A}$.",
+        "Het product van spanning en stroom is $0{,}056\\ \\text{W}=56\\ \\text{mW}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mW",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Dat is de takstroom in mA. Vermenigvuldig die met de spanning om het vermogen in mW te vinden."
+        }
+      ],
+      "hints": [
+        "Vind eerst de stroom door deze weerstand."
+      ]
+    },
+    {
+      "id": "18-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een weerstand van 100 Ω staat parallel aan 400 Ω op een ideale bron. Beide waarden blijven constant. Welk onderdeel ontvangt het grootste vermogen?",
+      "answer": "De weerstand van 100 Ω, met de grootste takstroom.",
+      "solution": [
+        "Bij vaste spanning levert de kleinste weerstand de grootste stroom en dus het grootste opgenomen vermogen."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "De weerstand van 100 Ω, met de grootste takstroom.",
+        "De weerstand van 400 Ω, omdat het vermogen met weerstand stijgt.",
+        "Beide nemen evenveel op door hun gelijke spanning.",
+        "Dat hangt af van de plaats van de tak in de tekening."
+      ],
+      "feedback": [
+        {
+          "answer": "De weerstand van 400 Ω, omdat het vermogen met weerstand stijgt.",
+          "message": "Die redenering geldt bij vaste stroom. Hier is juist de spanning voor beide takken gelijk."
+        },
+        {
+          "answer": "Beide nemen evenveel op door hun gelijke spanning.",
+          "message": "De stroom verschilt per tak. Vergelijk ook die factor van het vermogen."
+        },
+        {
+          "answer": "Dat hangt af van de plaats van de tak in de tekening.",
+          "message": "Dezelfde twee knooppunten bepalen de spanning, ongeacht waar de tak getekend is."
+        }
+      ]
+    },
+    {
+      "id": "18-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een component neemt constant $45\\ \\text{mW}$ op gedurende $2{,}0\\ \\text{min}$. Hoeveel energie ontvangt de component in J, op één decimaal?",
+      "answer": 5.4,
+      "solution": [
+        "Gebruik $P=0{,}045\\ \\text{J/s}$ en $t=120\\ \\text{s}$.",
+        "$E=(0{,}045\\ \\text{J/s})(120\\ \\text{s})=5{,}4\\ \\text{J}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "J",
+      "feedback": [
+        {
+          "answer": 0.09,
+          "message": "Je hebt met 2 vermenigvuldigd. Zet minuten eerst om naar seconden."
+        },
+        {
+          "answer": 5400,
+          "message": "Deze uitkomst is in millijoule. Reken om naar joule."
+        }
+      ],
+      "hints": [
+        "Hoeveel seconden duren twee minuten?"
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-025",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bron met onbelast $9{,}0\\ \\text{V}$ heeft $12\\ \\Omega$ inwendige weerstand. De bron levert $75\\ \\text{mA}$. Bereken de belaste klemspanning in V, op één decimaal.",
+      "answer": 8.1,
+      "solution": [
+        "$Ir=(0{,}075\\ \\text{A})(12\\ \\Omega)=0{,}90\\ \\text{V}$.",
+        "$U_\\text{k}=9{,}0\\ \\text{V}-0{,}90\\ \\text{V}=8{,}1\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 9.9,
+          "message": "Bij geleverde stroom kost de interne weerstand een deel van de onbelaste spanning. Trek de spanningsval af."
+        },
+        {
+          "answer": 0.9,
+          "message": "Dat is alleen de interne spanningsval."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst de daling over de inwendige weerstand."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet deze publicaties op volgorde van jaar, van vroeg naar laat.",
+      "answer": [
+        "Volta beschrijft zijn zuil aan Banks",
+        "Ohm publiceert Die galvanische Kette",
+        "Kirchhoff publiceert zijn onderzoek naar stroom door een geleidend vlak",
+        "De eerste editie van de SI-brochure verschijnt"
+      ],
+      "solution": [
+        "De jaartallen zijn achtereenvolgens 1800, 1827, 1845 en 1970."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Volta beschrijft zijn zuil aan Banks",
+            "Kirchhoff publiceert zijn onderzoek naar stroom door een geleidend vlak",
+            "Ohm publiceert Die galvanische Kette",
+            "De eerste editie van de SI-brochure verschijnt"
+          ],
+          "message": "Ohms boek uit 1827 verscheen vóór Kirchhoffs onderzoek uit 1845."
+        }
+      ]
+    },
+    {
+      "id": "18-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke onderzoeksmogelijkheid maakte Volta’s zuil in 1800 beter toegankelijk?",
+      "answer": "Een stroom onderhouden terwijl je verschillende kringconfiguraties vergelijkt.",
+      "solution": [
+        "De zuil leverde een meer aanhoudende stroom dan elektrostatische ontladingen. Daarmee werden vergelijkingen tijdens een stroom veel beter uitvoerbaar."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "De elektrische weerstand zonder spanning of stroom direct aflezen.",
+        "Een stroom onderhouden terwijl je verschillende kringconfiguraties vergelijkt.",
+        "Een vaste weerstand dwingen om altijd dezelfde stroom te voeren.",
+        "De afleesfout van een stroommeter automatisch uitschakelen."
+      ],
+      "feedback": [
+        {
+          "answer": "De elektrische weerstand zonder spanning of stroom direct aflezen.",
+          "message": "Je hebt voor een elektrische bepaling van weerstand een relatie tussen spanning en stroom nodig."
+        },
+        {
+          "answer": "Een vaste weerstand dwingen om altijd dezelfde stroom te voeren.",
+          "message": "De stroom hangt samen met de spanning en met de belasting van de bron."
+        },
+        {
+          "answer": "De afleesfout van een stroommeter automatisch uitschakelen.",
+          "message": "Het bestaan van een bron zegt niets over de eigenschappen van een aangesloten meter."
+        }
+      ]
+    },
+    {
+      "id": "18-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee ideale weerstanden van $300\\ \\Omega$ en $600\\ \\Omega$ liggen in serie aan $9\\ \\text{V}$. Bereken het bronvermogen in mW.",
+      "answer": 90,
+      "solution": [
+        "De stroom is $9\\ \\text{V}/900\\ \\Omega=10\\ \\text{mA}$.",
+        "$P=(9\\ \\text{V})(10\\ \\text{mA})=90\\ \\text{mW}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "mW",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Deze waarde geeft de stroom in mA. Vermenigvuldig die met de bronspanning in volt."
+        }
+      ],
+      "hints": [
+        "Vertrek vanuit de vervangingsweerstand en de bronspanning."
+      ]
+    },
+    {
+      "id": "18-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee ideale weerstanden van $200\\ \\Omega$ en $500\\ \\Omega$ staan parallel aan $10\\ \\text{V}$. Bereken de totale bronstroom in mA.",
+      "answer": 70,
+      "solution": [
+        "De stromen zijn $10\\ \\text{V}/200\\ \\Omega=50\\ \\text{mA}$ en $10\\ \\text{V}/500\\ \\Omega=20\\ \\text{mA}$.",
+        "De bron levert samen 70 mA."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Dit is alleen de stroom van de tak met de kleinste weerstand."
+        }
+      ],
+      "hints": [
+        "Welke spanning staat over elke tak?"
+      ]
+    },
+    {
+      "id": "18-030",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Meten of een weerstand constant blijft: bij spanning 2,00 V vind je 10,0 mA en bij 4,00 V vind je 20,0 mA. Beide instrumenten hebben een kleine meetmarge. Welke conclusie is het best onderbouwd?",
+      "answer": "Een weerstand van ongeveer 200 Ω past bij de twee aflezingen.",
+      "solution": [
+        "Beide centrale waarden geven 200 Ω. Die uitkomst past daarmee bij beide onzekerheidsmarges."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "Ook bij elke hogere spanning geldt exact 200 Ω.",
+        "Het onderdeel heeft 100 Ω omdat de tweede stroom tweemaal zo groot is.",
+        "Een weerstand van ongeveer 200 Ω past bij de twee aflezingen.",
+        "Met deze aflezingen is een kromme meetcurve bewezen."
+      ],
+      "feedback": [
+        {
+          "answer": "Ook bij elke hogere spanning geldt exact 200 Ω.",
+          "message": "De metingen beperken de conclusie tot het onderzochte bereik."
+        },
+        {
+          "answer": "Het onderdeel heeft 100 Ω omdat de tweede stroom tweemaal zo groot is.",
+          "message": "Gebruik bij elk spanningsniveau het daar gemeten stroomgetal in ampère."
+        },
+        {
+          "answer": "Met deze aflezingen is een kromme meetcurve bewezen.",
+          "message": "De verhouding van de centrale waarden is in beide gevallen gelijk."
+        }
+      ]
+    },
+    {
+      "id": "18-031",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een meting levert $U=(3{,}00\\pm0{,}04)\\ \\text{V}$ en $I=(10{,}0\\pm0{,}2)\\ \\text{mA}$. Beschouw de marges als grenzen. Bereken de grootste mogelijke waarde van $U/I$ in Ω, op één decimaal.",
+      "answer": 310.2,
+      "solution": [
+        "Kies $U=3{,}04\\ \\text{V}$ en $I=0{,}0098\\ \\text{A}$.",
+        "$U/I\\approx310{,}2\\ \\Omega$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "Ω",
+      "feedback": [
+        {
+          "answer": 300,
+          "message": "Dit is de centrale weerstand. Gebruik de bovengrens van spanning en de ondergrens van stroom."
+        },
+        {
+          "answer": 298,
+          "message": "Je gebruikt bij beide aflezingen de bovengrens. Een kleinere stroom geeft bij dezelfde spanning een groter quotiënt."
+        }
+      ],
+      "hints": [
+        "Welke combinatie maakt de teller groot en de noemer klein?"
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-032",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een component heeft met onzekerheid een mogelijk weerstandsinterval van 196–204 Ω bij 2 V en van 244–256 Ω bij 5 V. Formuleer een conclusie over een model met constante weerstand en geef één voorbeeld van een alternatieve verklaring die je apart moet toetsen.",
+      "answer": "De intervallen zijn disjunct. Een constante weerstand past bij deze marges niet. Toets bijvoorbeeld zelfopwarming of een instrumentfout.",
+      "solution": [
+        "Er bestaat geen gemeenschappelijk getal waarin beide intervallen elkaar overlappen. Bij de opgegeven marges kan één vaste weerstand niet beide instellingen verklaren. Temperatuurverandering of een systematische meetfout kan tot het patroon bijdragen en vraagt om een afzonderlijke controle."
+      ],
+      "topics": [
+        "current-resistance"
+      ]
+    },
+    {
+      "id": "18-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "In een simulatie vertoont een onbekend onderdeel bij 4,0 V na korte tijd meer stroom dan na lange tijd. Ontwerp een reeks aflezingen die toetst of het stroomverschil zich bij dezelfde spanning herhaalt.",
+      "answer": "Houd de spanning op 4,0 V, begin telkens vanuit dezelfde toestand en lees op vaste tijden af. Vergelijk herhalingen met hun meetmarges.",
+      "solution": [
+        "Laat het model voor iedere herhaling in dezelfde begintoestand starten. Stel steeds dezelfde spanning in en noteer stroom op vooraf vastgelegde tijdstippen, bijvoorbeeld na 1, 5 en 10 s. Vergelijk de resultaten op gelijke tijdstippen. Controleer of het verschil tussen korte en lange wachttijd groter blijft dan de marges."
+      ],
+      "topics": [
+        "current-resistance"
+      ]
+    }
+  ]
+}

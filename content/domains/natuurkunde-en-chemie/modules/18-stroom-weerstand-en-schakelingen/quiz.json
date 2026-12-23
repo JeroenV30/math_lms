@@ -1,0 +1,464 @@
+{
+  "title": "Hoofdstuktoets – Stroom, weerstand en schakelingen",
+  "intro": "15 vragen. Je hebt 70% nodig om de module af te ronden en 85% om haar te beheersen.",
+  "questions": [
+    {
+      "id": "18-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een ideale bron is verbonden met een weerstand en een onderbroken schakelaar in één serielus. Wat kan na het instellen van de toestand tegelijk gelden?",
+      "answer": "Spanning over de opening en nul stroom door de lus.",
+      "solution": [
+        "De opening onderbreekt de stroomroute. De bron kan tussen de contacten van de schakelaar wel een potentiaalverschil handhaven."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Spanning over de weerstand en een gelijke stroom op elke plek.",
+        "Nul spanning op elke plek in het schema.",
+        "Spanning over de opening en nul stroom door de lus.",
+        "Een stationaire stroom door de bron en nul stroom door de weerstand."
+      ],
+      "feedback": [
+        {
+          "answer": "Spanning over de weerstand en een gelijke stroom op elke plek.",
+          "message": "Een onderbroken route biedt geen doorlopend pad voor lading."
+        },
+        {
+          "answer": "Nul spanning op elke plek in het schema.",
+          "message": "De bron kan ook zonder belaste stroom een potentiaalverschil in stand houden."
+        },
+        {
+          "answer": "Een stationaire stroom door de bron en nul stroom door de weerstand.",
+          "message": "Een onvertakte lus kan geen verschillende stationaire stromen voeren."
+        }
+      ]
+    },
+    {
+      "id": "18-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een constante stroom van $12\\ \\text{mA}$ passeert gedurende $5{,}0\\ \\text{s}$ door een doorsnede. Hoeveel nettolading passeert in mC?",
+      "answer": 60,
+      "solution": [
+        "$Q=(0{,}012\\ \\text{A})(5{,}0\\ \\text{s})=0{,}060\\ \\text{C}$.",
+        "Dat is $60\\ \\text{mC}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mC",
+      "feedback": [
+        {
+          "answer": 0.06,
+          "message": "Je hebt in coulomb gerekend. Vermenigvuldig de getalswaarde met duizend voor millicoulomb."
+        }
+      ],
+      "hints": [
+        "Druk stroom uit als hoeveelheid lading per seconde."
+      ]
+    },
+    {
+      "id": "18-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Je kent de weerstand van een component en wilt controleren of haar spanning verandert wanneer de broninstelling in een simulator wijzigt. Waar sluit je een ideale voltmeter aan?",
+      "answer": "Tussen de twee aansluitpunten van de component.",
+      "solution": [
+        "Een voltmeter geeft een potentiaalverschil tussen twee punten. Kies de twee punten die ook de aansluitingen van het onderdeel zijn."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Tussen de twee aansluitpunten van de component.",
+        "Direct achter de component op dezelfde tak.",
+        "Tussen het positieve contact van de bron en een willekeurig knooppunt.",
+        "In serie met de bron op een andere tak."
+      ],
+      "feedback": [
+        {
+          "answer": "Direct achter de component op dezelfde tak.",
+          "message": "Een spanningsmeting heeft twee referentiepunten nodig. Op één plaats in de tak meet je een stroom."
+        },
+        {
+          "answer": "Tussen het positieve contact van de bron en een willekeurig knooppunt.",
+          "message": "De gekozen punten moeten hetzelfde potentiaalverschil overbruggen als de component."
+        },
+        {
+          "answer": "In serie met de bron op een andere tak.",
+          "message": "Daar kan de voltmeter de gewenste klemspanning niet onderscheiden."
+        }
+      ]
+    },
+    {
+      "id": "18-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Over een ohmse weerstand van $440\\ \\Omega$ staat $11\\ \\text{V}$. Bereken de stroom door deze weerstand in mA.",
+      "answer": 25,
+      "solution": [
+        "$I=11\\ \\text{V}/440\\ \\Omega=0{,}025\\ \\text{A}$.",
+        "Dat is $25\\ \\text{mA}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mA",
+      "feedback": [
+        {
+          "answer": 0.025,
+          "message": "Dit is de uitkomst in ampère. De gevraagde eenheid is milliampère."
+        }
+      ],
+      "hints": [
+        "Deel spanning door weerstand."
+      ]
+    },
+    {
+      "id": "18-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je wilt Volta’s oorspronkelijke beschrijving als vertrekpunt gebruiken voor een gesimuleerde vergelijking van twee belastingen op een spanningsbron. Orden de handelingen van brononderzoek naar vergelijking van de uitkomsten.",
+      "answer": [
+        "Volta’s brief aan Banks uit de archiefcatalogus opzoeken",
+        "Uit de brief bepalen wat de zuil kan onderhouden",
+        "De functie van de bron in een eenvoudige simulatie modelleren",
+        "Stroomuitkomsten bij twee gekozen weerstanden vergelijken"
+      ],
+      "solution": [
+        "Begin bij de brief en bepaal welke eigenschap van de zuil relevant is voor de vergelijking. Modelleer daarna een bron die stroom kan onderhouden en vergelijk de twee gesimuleerde belastingen."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De functie van de bron in een eenvoudige simulatie modelleren",
+            "Volta’s brief aan Banks uit de archiefcatalogus opzoeken",
+            "Uit de brief bepalen wat de zuil kan onderhouden",
+            "Stroomuitkomsten bij twee gekozen weerstanden vergelijken"
+          ],
+          "message": "In deze aanpak bepaalt de historische beschrijving welke functie je eerst modelleert."
+        }
+      ]
+    },
+    {
+      "id": "18-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ideale bron van $6{,}4\\ \\text{V}$ is aangesloten op $120\\ \\Omega$ en $200\\ \\Omega$ in serie. Bereken in V de spanning over de kleinste weerstand, op één decimaal.",
+      "answer": 2.4,
+      "solution": [
+        "De totale weerstand is $320\\ \\Omega$.",
+        "De stroom is $6{,}4\\ \\text{V}/320\\ \\Omega=0{,}020\\ \\text{A}$.",
+        "De spanning over $120\\ \\Omega$ is dan $2{,}4\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Die spanning staat over de grotere weerstand. Over beide samen staat 6,4 V."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst de stroom die door beide onderdelen loopt."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een rondgang in een stationaire schakeling gaat van de minklem naar de plusklem door een ideale bron en vervolgens met de stroom mee door twee weerstanden. Welke tekenreeks beschrijft de drie potentiaalveranderingen?",
+      "answer": "Plus, min, min.",
+      "solution": [
+        "De bron levert een stijging in deze rondgang. Een passieve weerstand geeft met de stroom mee een daling."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Min, plus, plus.",
+        "Plus, min, min.",
+        "Plus, plus, min.",
+        "Min, min, min."
+      ],
+      "feedback": [
+        {
+          "answer": "Min, plus, plus.",
+          "message": "Dit zijn de tekens voor dezelfde onderdelen als je ze in de andere richting passeert."
+        },
+        {
+          "answer": "Plus, plus, min.",
+          "message": "Beide passieve weerstanden in deze rondgang vormen een potentiaaldaling."
+        },
+        {
+          "answer": "Min, min, min.",
+          "message": "Over de bron stijgt de potentiaal als je van min naar plus gaat."
+        }
+      ]
+    },
+    {
+      "id": "18-T08",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Er staat $8{,}0\\ \\text{V}$ over twee parallelle weerstanden van $200\\ \\Omega$ en $800\\ \\Omega$. Bereken de vervangingsweerstand in Ω.",
+      "answer": 160,
+      "solution": [
+        "Bij $8{,}0\\ \\text{V}$ zijn de takstromen $40\\ \\text{mA}$ en $10\\ \\text{mA}$.",
+        "Deel $8{,}0\\ \\text{V}$ door $0{,}050\\ \\text{A}$ en vind $160\\ \\Omega$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "Ω",
+      "feedback": [
+        {
+          "answer": 1000,
+          "message": "De weerstanden optellen is de serieregel. Als plausibiliteitscontrole ligt de uitkomst hier onder beide takweerstanden."
+        },
+        {
+          "answer": 400,
+          "message": "Volg de twee takstromen afzonderlijk of tel de omgekeerden van beide weerstandswaarden op."
+        }
+      ],
+      "hints": [
+        "De bronstroom bedraagt de som van de stromen door beide weerstanden."
+      ]
+    },
+    {
+      "id": "18-T09",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een simulatie voert een ohmse weerstand van $150\\ \\Omega$ een constante stroom van $40\\ \\text{mA}$. Bereken het in deze weerstand opgenomen vermogen in mW.",
+      "answer": 240,
+      "solution": [
+        "Bij $0{,}040\\ \\text{A}$ is de spanning $(0{,}040\\ \\text{A})(150\\ \\Omega)=6{,}0\\ \\text{V}$.",
+        "Dan is $P=(6{,}0\\ \\text{V})(40\\ \\text{mA})=240\\ \\text{mW}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "mW",
+      "feedback": [
+        {
+          "answer": 0.24,
+          "message": "Die waarde drukt het vermogen uit in watt."
+        },
+        {
+          "answer": 6,
+          "message": "Dat is de spanning in volt. Vermenigvuldig met de stroom om vermogen te vinden."
+        }
+      ],
+      "hints": [
+        "Bereken de klemspanning en gebruik dan spanning maal stroom."
+      ]
+    },
+    {
+      "id": "18-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet deze waarden van elektrisch vermogen in oplopende volgorde. Reken ze eerst om naar dezelfde eenheid.",
+      "answer": [
+        "0,018 W",
+        "24 mW",
+        "0,051 W",
+        "105 mW"
+      ],
+      "solution": [
+        "In mW zijn de waarden 18, 24, 51 en 105."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "0,018 W",
+            "0,051 W",
+            "24 mW",
+            "105 mW"
+          ],
+          "message": "0,051 W is 51 mW en dus groter dan 24 mW."
+        }
+      ]
+    },
+    {
+      "id": "18-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een weerstandsmeting geeft drie intervallen voor dezelfde component: 102–110 Ω bij 1 V, 107–113 Ω bij 2 V en 109–118 Ω bij 3 V. Beschouw de intervallen als harde grenzen. Welke conclusie geldt voor een model met constante weerstand?",
+      "answer": "De drie intervallen delen een bereik rond 109–110 Ω.",
+      "solution": [
+        "Neem de grootste ondergrens en de kleinste bovengrens. Hier vormen 109 en 110 Ω een gemeenschappelijke doorsnede."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "choices": [
+        "De eerste en laatste interval sluiten elkaar uit.",
+        "De laagste grens, 102 Ω, past bij alle metingen.",
+        "De hoogste grens, 118 Ω, past bij minstens twee van de aflezingen.",
+        "De drie intervallen delen een bereik rond 109–110 Ω."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerste en laatste interval sluiten elkaar uit.",
+          "message": "Het eerste interval loopt door tot 110 Ω. Het laatste begint bij 109 Ω."
+        },
+        {
+          "answer": "De laagste grens, 102 Ω, past bij alle metingen.",
+          "message": "Bij 2 V is de ondergrens al 107 Ω."
+        },
+        {
+          "answer": "De hoogste grens, 118 Ω, past bij minstens twee van de aflezingen.",
+          "message": "Die bovengrens is hoger dan beide andere bovengrenzen."
+        }
+      ]
+    },
+    {
+      "id": "18-T12",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een knooppunt is met een weerstand van $400\\ \\Omega$ verbonden aan een punt op $8\\ \\text{V}$. Via een tweede weerstand van $200\\ \\Omega$ is het verbonden aan de referentie van $0\\ \\text{V}$. Via een derde tak komt $5\\ \\text{mA}$ het knooppunt in. Bereken de knooppuntpotentiaal in V ten opzichte van de referentie, op twee decimalen.",
+      "answer": 3.33,
+      "solution": [
+        "Stel $(8\\ \\text{V}-V_\\text{k})/(400\\ \\Omega)+0{,}005\\ \\text{A}=V_\\text{k}/(200\\ \\Omega)$.",
+        "Vermenigvuldig alle termen met $400\\ \\Omega$ en krijg $8\\ \\text{V}-V_\\text{k}+2\\ \\text{V}=2V_\\text{k}$.",
+        "Los $3V_\\text{k}=10\\ \\text{V}$ op. Dat geeft $3{,}33\\ \\text{V}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 2.67,
+          "message": "Deze waarde krijg je zonder de 5 mA die via de derde tak binnenkomt."
+        },
+        {
+          "answer": 2,
+          "message": "Controleer het teken van de extra stroom. De derde tak voert 5 mA aan en verhoogt de knooppuntpotentiaal."
+        }
+      ],
+      "hints": [
+        "Kies voor elke takstroom een teken bij de knooppuntvergelijking."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "18-T13",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een gesimuleerde weerstandsbelasting staat onder $3{,}0\\ \\text{V}$. De stroom is $20\\ \\text{mA}$ gedurende 2,0 min en daarna $10\\ \\text{mA}$ gedurende 4,0 min. Bereken de totale ontvangen energie in J, op één decimaal.",
+      "answer": 14.4,
+      "solution": [
+        "In de eerste periode krijg je $0{,}060\\ \\text{W}$ gedurende $120\\ \\text{s}$, dus $7{,}2\\ \\text{J}$.",
+        "In de tweede periode krijg je $0{,}030\\ \\text{W}$ gedurende $240\\ \\text{s}$, eveneens $7{,}2\\ \\text{J}$.",
+        "De totale energie is $14{,}4\\ \\text{J}$."
+      ],
+      "topics": [
+        "current-resistance"
+      ],
+      "unit": "J",
+      "feedback": [
+        {
+          "answer": 7.2,
+          "message": "Dit is de energie tijdens één van beide periodes. Tel de twee bijdragen op."
+        },
+        {
+          "answer": 16.2,
+          "message": "Een gewoon gemiddelde van de stromen geeft de periodes evenveel gewicht. De tweede periode duurt tweemaal zo lang."
+        }
+      ],
+      "hints": [
+        "Bereken voor iedere periode afzonderlijk eerst het vermogen."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "18-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een bron geeft onbelast 6,00 V, bij 25 mA een klemspanning van 5,75 V en bij 50 mA een klemspanning van 5,50 V. Welke verklaring past bij alle drie de centrale aflezingen?",
+      "answer": "Een ideale bron van 6,00 V in serie met inwendig 10 Ω.",
+      "solution": [
+        "De interne spanningsval is achtereenvolgens 0,00 V, 0,25 V en 0,50 V. De twee niet-nul verhoudingen tussen spanningsval en stroom leveren beide 10 Ω op."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "choices": [
+        "Een ideale bron van 6,00 V in serie met inwendig 10 Ω.",
+        "Een ideale bron van 5,50 V met een klemspanning die bij belasting constant blijft.",
+        "Een bron met inwendig 230 Ω bij 25 mA, afgeleid uit de belaste klemspanning.",
+        "Een ideale bron van 6,00 V in serie met inwendig 20 Ω."
+      ],
+      "feedback": [
+        {
+          "answer": "Een ideale bron van 5,50 V met een klemspanning die bij belasting constant blijft.",
+          "message": "De onbelaste aflezing is hoger en de klemspanning daalt met stroom."
+        },
+        {
+          "answer": "Een bron met inwendig 230 Ω bij 25 mA, afgeleid uit de belaste klemspanning.",
+          "message": "De inwendige weerstand veroorzaakt het verschil tussen onbelaste en belaste spanning."
+        },
+        {
+          "answer": "Een ideale bron van 6,00 V in serie met inwendig 20 Ω.",
+          "message": "Bij 50 mA zou 20 Ω een interne spanningsval van 1,00 V geven. De gemeten val is 0,50 V."
+        }
+      ]
+    },
+    {
+      "id": "18-T15",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Een ideale bron van $12\\ \\text{V}$ voedt een weerstand van $200\\ \\Omega$ in serie met een parallelpaar van $300\\ \\Omega$ en $600\\ \\Omega$. Bereken hoeveel vermogen de weerstand van $600\\ \\Omega$ ontvangt in mW.",
+      "answer": 60,
+      "solution": [
+        "Het parallelpaar is gelijkwaardig aan $200\\ \\Omega$.",
+        "De bronstroom is $12\\ \\text{V}/400\\ \\Omega=30\\ \\text{mA}$.",
+        "Over het parallelpaar staat $6\\ \\text{V}$.",
+        "Door $600\\ \\Omega$ loopt dus $10\\ \\text{mA}$. Het vermogen is $(6\\ \\text{V})(10\\ \\text{mA})=60\\ \\text{mW}$."
+      ],
+      "topics": [
+        "circuits"
+      ],
+      "unit": "mW",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Deze waarde gebruikt 12 V over de tak. De serieweerstand krijgt ook een deel van de bronspanning."
+        },
+        {
+          "answer": 180,
+          "message": "Dit is het vermogen van het volledige parallelpaar."
+        }
+      ],
+      "hints": [
+        "Herleid het parallelpaar, bereken de blokspanning en werk terug naar de gekozen tak."
+      ]
+    }
+  ]
+}

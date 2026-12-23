@@ -1,0 +1,916 @@
+{
+  "exercises": [
+    {
+      "id": "17-001",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een afstoting tussen twee vaste ladingen is 90 µN op 4,0 cm. Welke kracht in µN voorspelt een omgekeerd kwadratisch model op 12 cm?",
+      "hints": [],
+      "solution": [
+        "De afstand groeit met factor 3. Deel 90 µN door 9, dus 10 µN."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "µN",
+      "answer": 10,
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Een derde hoort bij omgekeerde evenredigheid zonder kwadraat."
+        }
+      ]
+    },
+    {
+      "id": "17-002",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Wat heb je bij een torsiebalans nodig om uit de afgelezen draaihoek de elektrische kracht af te leiden?",
+      "hints": [],
+      "solution": [
+        "De elektrische kracht levert bij evenwicht het tegengestelde moment. De geometrie bepaalt hoe de kracht bijdraagt."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "choice",
+      "answer": "Het tegenmoment bij de hoek en de geometrie van de arm.",
+      "choices": [
+        "Het gewicht en volume van het bolletje.",
+        "Het tegenmoment bij de hoek en de geometrie van de arm.",
+        "De schaal in graden alleen.",
+        "De wachttijd en massa van de arm."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gewicht en volume van het bolletje.",
+          "message": "De verticale zwaartekracht bepaalt de elektrische kracht niet."
+        },
+        {
+          "answer": "De schaal in graden alleen.",
+          "message": "Een stijvere draad levert bij dezelfde hoek een ander moment."
+        },
+        {
+          "answer": "De wachttijd en massa van de arm.",
+          "message": "Voor het statische evenwicht gebruik je het tegenmoment."
+        }
+      ]
+    },
+    {
+      "id": "17-003",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een voorwerp neemt $5{,}0\\times10^{10}$ elektronen op. Gebruik $e=1{,}60\\times10^{-19}\\ \\text{C}$. Welke getekende lading krijgt het erbij, in nC?",
+      "hints": [
+        "Welke lading draagt één opgenomen elektron?"
+      ],
+      "solution": [
+        "Vermenigvuldig het aantal met $-e$. Zo krijg je $-8{,}0\\times10^{-9}\\ \\text{C}$ of $-8{,}0\\ \\text{nC}$."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "numeric",
+      "unit": "nC",
+      "answer": -8,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Elektronen toevoegen maakt de lading negatiever."
+        }
+      ]
+    },
+    {
+      "id": "17-004",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "A en B zijn samen geïsoleerd. A had −11 nC en B +3 nC. Na contact en scheiding heeft A −5 nC. Wat is de getekende eindlading van B in nC?",
+      "hints": [
+        "Schrijf de totale beginlading op. Die som geldt ook na contact."
+      ],
+      "solution": [
+        "De som blijft −8 nC. Trek −5 nC af om de eindlading van B, −3 nC, te vinden."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "numeric",
+      "unit": "nC",
+      "answer": -3,
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "A wordt 6 nC positiever. De verandering van B heeft het tegengestelde teken."
+        }
+      ]
+    },
+    {
+      "id": "17-005",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een druppel heeft nettolading $+0{,}64\\ \\text{aC}$. Neem $e=0{,}160\\ \\text{aC}$. Hoe groot is haar elektronentekort in aantal elektronen?",
+      "hints": [
+        "Deel de nettolading door de positieve ladingstap."
+      ],
+      "solution": [
+        "Deel 0,64 aC door 0,160 aC. Het tekort is vier elektronen."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "numeric",
+      "unit": "elektronen",
+      "answer": 4,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "De nettolading bestaat uit stapjes van 0,160 aC."
+        }
+      ]
+    },
+    {
+      "id": "17-006",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een positief geladen bol nadert een neutrale, geïsoleerde metalen bol. Welke herschikking ontstaat in het metaal?",
+      "hints": [
+        "Welke ladingdragers kunnen zich door het metaal verplaatsen?"
+      ],
+      "solution": [
+        "De positieve bron trekt de elektronen aan. De geïsoleerde bol behoudt zijn totale lading."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "choice",
+      "answer": "Elektronen gaan naar de zijde die het dichtst bij de positieve bol ligt.",
+      "choices": [
+        "Elektronen gaan naar de zijde die het verst van de positieve bol ligt.",
+        "Positieve kernen gaan naar de verste zijde.",
+        "Elektronen gaan naar de zijde die het dichtst bij de positieve bol ligt.",
+        "De ladingsverdeling verandert pas bij contact."
+      ],
+      "feedback": [
+        {
+          "answer": "Elektronen gaan naar de zijde die het verst van de positieve bol ligt.",
+          "message": "Positieve lading trekt elektronen aan."
+        },
+        {
+          "answer": "Positieve kernen gaan naar de verste zijde.",
+          "message": "De kernen blijven in het rooster op hun plaats."
+        },
+        {
+          "answer": "De ladingsverdeling verandert pas bij contact.",
+          "message": "Een veld kan vrije elektronen zonder contact herschikken."
+        }
+      ]
+    },
+    {
+      "id": "17-007",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een geladen bron trekt een klein voorwerp aan. Welke mogelijkheid blijft open voor het aangetrokken voorwerp?",
+      "hints": [
+        "Denk aan de verdeling van lading in een voorwerp met nettolading nul."
+      ],
+      "solution": [
+        "In een neutraal voorwerp kan ladingsscheiding optreden. De nabije tegengestelde bijdragen kunnen overheersen."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "choice",
+      "answer": "Het kan neutraal en polariseerbaar zijn.",
+      "choices": [
+        "Het kan neutraal en polariseerbaar zijn.",
+        "Het moet tegengesteld geladen zijn.",
+        "Het kan alleen neutraal zijn als de bron eveneens neutraal is.",
+        "Het moet evenveel lading dragen als de bron."
+      ],
+      "feedback": [
+        {
+          "answer": "Het moet tegengesteld geladen zijn.",
+          "message": "Ook neutraliteit met polarisatie kan aantrekking verklaren."
+        },
+        {
+          "answer": "Het kan alleen neutraal zijn als de bron eveneens neutraal is.",
+          "message": "Een geladen bron kan een neutraal voorwerp polariseren."
+        },
+        {
+          "answer": "Het moet evenveel lading dragen als de bron.",
+          "message": "Aantrekking legt de grootte van de nettolading niet vast."
+        }
+      ]
+    },
+    {
+      "id": "17-008",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom kan een puntlading nul de kracht op een neutraal metalen bolletje vlak bij een geladen bron niet goed beschrijven?",
+      "hints": [
+        "Vergelijk de afstand van beide zijden tot de bron."
+      ],
+      "solution": [
+        "Het veld herschikt de vrije elektronen. De nabije en verre bijdragen ondervinden verschillende krachten. Een puntlading nul beschrijft de nettolading maar laat dat verschil in afstand weg."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "text",
+      "answer": "Polarisatie maakt de afstanden van verschillende bijdragen tot de bron ongelijk."
+    },
+    {
+      "id": "17-009",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bereken de grootte van de kracht in µN tussen $+2{,}0\\ \\text{nC}$ en $-3{,}0\\ \\text{nC}$ bij $6{,}0\\ \\text{cm}$ afstand. Neem $k=9{,}0\\times10^9\\ \\text{N·m}^2/\\text{C}^2$.",
+      "hints": [
+        "Zet de ladingen en afstand eerst om naar coulomb en meter."
+      ],
+      "solution": [
+        "De teller is $5{,}4\\times10^{-8}\\ \\text{N·m}^2$ en de noemer $0{,}0036\\ \\text{m}^2$. Delen geeft $15\\ \\text{µN}$."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "µN",
+      "answer": 15,
+      "feedback": [
+        {
+          "answer": -15,
+          "message": "Tegengestelde tekens betekenen aantrekking. Gevraagd is de grootte."
+        }
+      ]
+    },
+    {
+      "id": "17-010",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een positieve lading ligt links van een grotere negatieve puntlading. Welke richtingen hebben de elektrische krachten?",
+      "hints": [
+        "Teken voor beide ladingen een aparte pijl."
+      ],
+      "solution": [
+        "Ongelijknamige ladingen trekken elkaar aan langs de lijn die hun posities verbindt."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "choice",
+      "answer": "Op de linker lading naar rechts, op de rechter naar links.",
+      "choices": [
+        "Op beide ladingen naar rechts.",
+        "Op beide ladingen naar links.",
+        "Op de linker lading naar links, op de rechter naar rechts.",
+        "Op de linker lading naar rechts, op de rechter naar links."
+      ],
+      "feedback": [
+        {
+          "answer": "Op beide ladingen naar rechts.",
+          "message": "De krachten wijzen tegengesteld."
+        },
+        {
+          "answer": "Op beide ladingen naar links.",
+          "message": "De negatieve lading trekt de positieve bron naar zich toe."
+        },
+        {
+          "answer": "Op de linker lading naar links, op de rechter naar rechts.",
+          "message": "Tegengestelde tekens betekenen aantrekking."
+        }
+      ]
+    },
+    {
+      "id": "17-011",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De afstotingskracht van twee puntladingen is eerst 32 µN. Beide ladingen verdubbelen in grootte en de afstand verdubbelt. Hoe groot wordt de kracht in µN?",
+      "hints": [
+        "Bepaal de factor voor het product en daarna die voor het afstandskwadraat."
+      ],
+      "solution": [
+        "Teller en noemer groeien beide met factor vier. De kracht blijft 32 µN."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "µN",
+      "answer": 32,
+      "feedback": [
+        {
+          "answer": 64,
+          "message": "De afstandsfactor moet je kwadrateren."
+        }
+      ]
+    },
+    {
+      "id": "17-012",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee puntladingen van elk $+10\\ \\text{nC}$ stoten elkaar af met $90\\ \\text{µN}$. Neem $k=9{,}0\\times10^9\\ \\text{N·m}^2/\\text{C}^2$. Bereken hun afstand in cm.",
+      "hints": [
+        "Los eerst het afstandskwadraat op en neem daarna de wortel."
+      ],
+      "solution": [
+        "Deel $k|q_1q_2|$ door $F$. Je krijgt $0{,}010\\ \\text{m}^2$. De wortel is $0{,}10\\ \\text{m}$ of $10\\ \\text{cm}$."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "cm",
+      "answer": 10,
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Bereken de wortel in meter en reken daarna om naar centimeter."
+        }
+      ]
+    },
+    {
+      "id": "17-013",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Rangschik de afstanden van kleinste naar grootste elektrische krachtgrootte tussen twee vaste puntladingen.",
+      "hints": [
+        "Een grotere afstand geeft een kleinere kracht."
+      ],
+      "solution": [
+        "De grootste afstand geeft bij gelijke ladingen de kleinste kracht."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "order",
+      "answer": [
+        "20 cm",
+        "15 cm",
+        "10 cm",
+        "5 cm"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "15 cm",
+            "20 cm",
+            "10 cm",
+            "5 cm"
+          ],
+          "message": "Twintig centimeter komt vóór vijftien centimeter wanneer de kleinste kracht eerst komt."
+        }
+      ]
+    },
+    {
+      "id": "17-014",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een positieve proeflading ligt tussen bronnen van +4,0 nC en +9,0 nC, die 25 cm uit elkaar staan. Hoeveel cm ligt het punt met nettokracht nul van de bron van +4,0 nC?",
+      "hints": [
+        "De twee krachten hebben gelijke groottes en tegengestelde richtingen."
+      ],
+      "solution": [
+        "Bij gelijke krachtgroottes hebben de afstanden de verhouding √4 : √9, dus 2 : 3. Twee vijfde van 25 cm is 10 cm."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "cm",
+      "answer": 10,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Neem de wortel van de ladingverhouding vanwege het afstandskwadraat."
+        }
+      ]
+    },
+    {
+      "id": "17-015",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een puntbron van $+4{,}0\\ \\text{nC}$ ligt $30\\ \\text{cm}$ van P. Neem $k=9{,}0\\times10^9\\ \\text{N·m}^2/\\text{C}^2$. Hoe groot is het veld op P in N/C?",
+      "hints": [],
+      "solution": [
+        "$kQ=36\\ \\text{N·m}^2/\\text{C}$. Delen door $(0{,}30\\ \\text{m})^2$ geeft $400\\ \\text{N/C}$."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "N/C",
+      "answer": 400,
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "Het veld van een puntlading neemt af volgens het afstandskwadraat."
+        }
+      ]
+    },
+    {
+      "id": "17-016",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De elektrische veldsterkte is 250 N/C. Welke krachtgrootte in µN ondervindt een proeflading van −8,0 nC?",
+      "hints": [],
+      "solution": [
+        "Vermenigvuldig 8,0 nC met 250 N/C. Dat geeft 2000 nN, gelijk aan 2,0 µN."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "µN",
+      "answer": 2,
+      "feedback": [
+        {
+          "answer": -2,
+          "message": "Het negatieve teken bepaalt de richting. De krachtgrootte is positief."
+        }
+      ]
+    },
+    {
+      "id": "17-017",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Op een punt wijst het veld naar links. Welke richting heeft de elektrische kracht op een elektron dat op dat moment naar boven beweegt?",
+      "hints": [],
+      "solution": [
+        "Een negatieve lading ondervindt een kracht tegen de veldrichting in."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "choice",
+      "answer": "Horizontaal naar rechts.",
+      "choices": [
+        "Horizontaal naar links.",
+        "Horizontaal naar rechts.",
+        "Verticaal naar boven.",
+        "Schuin naar linksboven."
+      ],
+      "feedback": [
+        {
+          "answer": "Horizontaal naar links.",
+          "message": "Die krachtrichting geldt voor een positieve proeflading."
+        },
+        {
+          "answer": "Verticaal naar boven.",
+          "message": "De bewegingsrichting legt de kracht niet vast."
+        },
+        {
+          "answer": "Schuin naar linksboven.",
+          "message": "De kracht wordt alleen bepaald door de veldvector en lading."
+        }
+      ]
+    },
+    {
+      "id": "17-018",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Velden van 12 N/C naar het oosten en 5 N/C naar het noorden komen samen in één punt. Bereken in N/C de grootte van het resulterende veld.",
+      "hints": [],
+      "solution": [
+        "Gebruik Pythagoras voor de loodrechte componenten. De wortel uit 144 plus 25 is 13, dus 13 N/C."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "numeric",
+      "unit": "N/C",
+      "answer": 13,
+      "feedback": [
+        {
+          "answer": 17,
+          "message": "Groottes rechtstreeks optellen kan alleen bij bijdragen in dezelfde richting."
+        }
+      ]
+    },
+    {
+      "id": "17-019",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Sorteer de afstanden tot één puntbron op afnemende veldsterkte, met het sterkste veld eerst. Gebruik 1 cm = 10 mm.",
+      "hints": [],
+      "solution": [
+        "In millimeter zijn de afstanden 12, 20, 35 en 50. Het veld neemt af met de afstand."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "order",
+      "answer": [
+        "12 mm",
+        "2,0 cm",
+        "35 mm",
+        "5,0 cm"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "12 mm",
+            "35 mm",
+            "2,0 cm",
+            "5,0 cm"
+          ],
+          "message": "Twee centimeter is 20 mm. Dat is kleiner dan 35 mm."
+        }
+      ]
+    },
+    {
+      "id": "17-020",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Hoe kun je uit bestaande veldmetingen met onzekerheid onderzoeken of het veld dichtbij de rand van twee platen minder uniform is dan in het midden?",
+      "hints": [],
+      "solution": [
+        "Kies in het centrale gebied en nabij de rand meerdere locaties. Vergelijk binnen elk gebied veldgroottes en richtingen. Een duidelijk verschil tussen posities dat te groot is om door hun meetonzekerheid te worden verklaard, vormt een aanwijzing voor niet-uniformiteit."
+      ],
+      "topics": [
+        "electric-field"
+      ],
+      "type": "text",
+      "answer": "Vergelijk veldgroottes en richtingen op verschillende locaties met hun onzekerheden."
+    },
+    {
+      "id": "17-021",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lading van +2,5 nC gaat van −2,0 V naar +4,0 V. Bereken de verandering van de elektrische potentiële energie in nJ.",
+      "hints": [],
+      "solution": [
+        "Het potentiaalverschil is +6,0 V. Vermenigvuldigen met +2,5 nC levert +15 nJ."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "numeric",
+      "unit": "nJ",
+      "answer": 15,
+      "feedback": [
+        {
+          "answer": -15,
+          "message": "Het negatieve teken geldt voor de arbeid van het veld."
+        }
+      ]
+    },
+    {
+      "id": "17-022",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lading van −5,0 nC gaat van 3,0 V naar 4,5 V. Bereken de getekende arbeid van het veld in nJ.",
+      "hints": [],
+      "solution": [
+        "De potentiële energie verandert met (−5,0 nC) × (1,5 V) = −7,5 nJ. De arbeid van het veld is +7,5 nJ."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "decimal",
+      "unit": "nJ",
+      "answer": 7.5,
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": -7.5,
+          "message": "De arbeid van het veld is het negatieve van de energieverandering."
+        }
+      ]
+    },
+    {
+      "id": "17-023",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat geldt bij verplaatsing van een geladen deeltje langs een equipotentiaalvlak in een statisch veld?",
+      "hints": [],
+      "solution": [
+        "Het nulverschil in potentiaal geeft nul veldarbeid, ongeacht het teken van de lading."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "choice",
+      "answer": "Het veld verricht over dat traject nul arbeid.",
+      "choices": [
+        "Het veld verricht over dat traject nul arbeid.",
+        "Het elektrische veld op elk trajectpunt is nul.",
+        "De potentiële energie neemt af als de lading negatief is.",
+        "De veldarbeid hangt af van de lengte van het traject."
+      ],
+      "feedback": [
+        {
+          "answer": "Het elektrische veld op elk trajectpunt is nul.",
+          "message": "Loodrecht op het vlak kan de potentiaal wel veranderen."
+        },
+        {
+          "answer": "De potentiële energie neemt af als de lading negatief is.",
+          "message": "Het product van de lading met nul is altijd nul."
+        },
+        {
+          "answer": "De veldarbeid hangt af van de lengte van het traject.",
+          "message": "De arbeid van het statische veld hangt alleen af van de eindpunten."
+        }
+      ]
+    },
+    {
+      "id": "17-024",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een uniform elektrisch veld neemt de potentiaal over 8,0 mm in de veldrichting af met 2,4 V. Bereken de veldsterkte in V/m.",
+      "hints": [],
+      "solution": [
+        "Deel 2,4 V door 0,0080 m. De veldsterkte is 300 V/m."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "numeric",
+      "unit": "V/m",
+      "answer": 300,
+      "feedback": [
+        {
+          "answer": 0.3,
+          "message": "Een deling door 8,0 geeft een waarde per millimeter."
+        }
+      ]
+    },
+    {
+      "id": "17-025",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee equipotentiaalvlakken verschillen 2 V. Bij P liggen de vlakken dichter bijeen dan bij Q. Wat leid je lokaal uit een vergelijkbare loodrechte doorsnede af?",
+      "hints": [],
+      "solution": [
+        "Bij een kleinere afstand over hetzelfde verschil is de potentiaalgradiënt groter."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "choice",
+      "answer": "Het veld is sterker bij P door de grotere potentiaalverandering per meter.",
+      "choices": [
+        "Het veld is zwakker bij P door de kleinere afstand.",
+        "Het veld is even sterk doordat het spanningsverschil vaststaat.",
+        "Het veld is sterker bij P door de grotere potentiaalverandering per meter.",
+        "Het veld is nul doordat beide vlakken equipotentiaal zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Het veld is zwakker bij P door de kleinere afstand.",
+          "message": "Hetzelfde verschil verdeeld over minder lengte geeft een grotere verandering per meter."
+        },
+        {
+          "answer": "Het veld is even sterk doordat het spanningsverschil vaststaat.",
+          "message": "Voor het veld telt ook de afstand."
+        },
+        {
+          "answer": "Het veld is nul doordat beide vlakken equipotentiaal zijn.",
+          "message": "Het veld staat loodrecht op de vlakken, waarlangs de potentiaal verandert."
+        }
+      ]
+    },
+    {
+      "id": "17-026",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Ladingen van $+4{,}0\\ \\text{nC}$ en $-2{,}0\\ \\text{nC}$ liggen respectievelijk $20\\ \\text{cm}$ en $40\\ \\text{cm}$ van P. Neem $k=9{,}0\\times10^9\\ \\text{N·m}^2/\\text{C}^2$. Bereken de potentiaal in P in volt ten opzichte van oneindig.",
+      "hints": [],
+      "solution": [
+        "De bijdragen $kQ/r$ zijn $+180\\ \\text{V}$ en $-45\\ \\text{V}$. Hun som is $+135\\ \\text{V}$."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "numeric",
+      "unit": "V",
+      "answer": 135,
+      "feedback": [
+        {
+          "answer": 225,
+          "message": "De negatieve bron levert een negatieve potentiaalbijdrage."
+        }
+      ]
+    },
+    {
+      "id": "17-027",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Tussen even grote, tegengestelde puntladingen is de potentiaal in het midden nul ten opzichte van oneindig. Wat geldt daar voor het veld?",
+      "hints": [],
+      "solution": [
+        "Beide veldbijdragen wijzen in het midden naar de negatieve lading."
+      ],
+      "topics": [
+        "electric-potential"
+      ],
+      "type": "choice",
+      "answer": "Het wijst naar de negatieve lading.",
+      "choices": [
+        "Het veld is nul.",
+        "Het wijst naar de negatieve lading.",
+        "Het veld wijst naar de positieve lading.",
+        "Het veld staat loodrecht op de verbindingslijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Het veld is nul.",
+          "message": "Het veld volgt uit de verandering van de potentiaal om het punt."
+        },
+        {
+          "answer": "Het veld wijst naar de positieve lading.",
+          "message": "De veldrichting is die van de kracht op een positieve proeflading."
+        },
+        {
+          "answer": "Het veld staat loodrecht op de verbindingslijn.",
+          "message": "De afzonderlijke bijdragen liggen op de verbindingslijn."
+        }
+      ]
+    },
+    {
+      "id": "17-028",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet vier momenten uit de elektrostatica en het SI in chronologische volgorde, met de oudste eerst.",
+      "hints": [],
+      "solution": [
+        "De gebeurtenissen dateren van 1785, 1838, 1913 en 2019."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "order",
+      "answer": [
+        "Coulomb presenteert zijn elektrische balans",
+        "Faradays elfde reeks verschijnt",
+        "Millikan publiceert zijn resultaten in Physical Review",
+        "Het SI legt de elementaire lading exact vast"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Coulomb presenteert zijn elektrische balans",
+            "Millikan publiceert zijn resultaten in Physical Review",
+            "Faradays elfde reeks verschijnt",
+            "Het SI legt de elementaire lading exact vast"
+          ],
+          "message": "Faradays onderzoek uit de negentiende eeuw ging aan de oliedruppelmetingen vooraf."
+        }
+      ]
+    },
+    {
+      "id": "17-029",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk resultaat wijst sterker op ladingsstappen dan één nauwkeurige meting van één druppellading?",
+      "hints": [],
+      "solution": [
+        "Voor één waarde kun je vele stapgroottes kiezen. Gehele veelvouden die bij meerdere waarden en verschillen passen zijn veel specifieker."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "choice",
+      "answer": "Meerdere ladingen en sprongen passen bij gehele veelvouden van één waarde.",
+      "choices": [
+        "Alle druppels vallen zonder veld omlaag.",
+        "Grotere druppels hebben meer effectief gewicht.",
+        "De tijdaflezing heeft veel cijfers.",
+        "Meerdere ladingen en sprongen passen bij gehele veelvouden van één waarde."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle druppels vallen zonder veld omlaag.",
+          "message": "Die daling betreft zwaartekracht."
+        },
+        {
+          "answer": "Grotere druppels hebben meer effectief gewicht.",
+          "message": "Een gewicht zegt niets over opeenvolgende mogelijke druppelladingen."
+        },
+        {
+          "answer": "De tijdaflezing heeft veel cijfers.",
+          "message": "Een precieze aflezing toont niet welke andere ladingen mogelijk zijn."
+        }
+      ]
+    },
+    {
+      "id": "17-030",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een negatieve druppel zweeft bij 12 kV/m en heeft een effectief gewicht van 4,8 fN. Geef de ladinggrootte in aC. Een attocoulomb is 10⁻¹⁸ C.",
+      "hints": [],
+      "solution": [
+        "Deel 4,8 fN door 12 kV/m. De schaalfactor is 10⁻¹⁵/10³. Dat geeft 0,40 aC."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "decimal",
+      "unit": "aC",
+      "answer": 0.4,
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.04,
+          "message": "Delen van de getalswaarden in fN en kV/m geeft rechtstreeks aC."
+        }
+      ]
+    },
+    {
+      "id": "17-031",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Het effectieve gewicht ligt tussen 3,8 en 4,2 fN. Het veld bij evenwicht ligt tussen 19 en 21 kV/m. Geef de bovengrens voor de ladinggrootte in aC, afgerond op drie decimalen.",
+      "hints": [],
+      "solution": [
+        "Deel het maximale gewicht 4,2 fN door de minimale veldsterkte 19 kV/m. Dat geeft 0,221 aC."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "decimal",
+      "unit": "aC",
+      "answer": 0.221,
+      "tolerance": 0.00055,
+      "feedback": [
+        {
+          "answer": 0.2,
+          "message": "Het delen van twee nominale waarden of twee bovengrenzen geeft niet de bovengrens van het quotiënt."
+        }
+      ]
+    },
+    {
+      "id": "17-032",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een druppel blijft gemiddeld stil bij de twee veldgroottes in de tabel. Het effectieve gewicht verandert niet. Bereken $|q_Y|/|q_X|$.",
+      "hints": [],
+      "solution": [
+        "Het gewicht valt weg. De verhouding van de ladinggroottes is de omgekeerde veldverhouding, dus 24/8,0 = 3."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "numeric",
+      "unit": "—",
+      "answer": 3,
+      "feedback": [
+        {
+          "answer": 0.33,
+          "message": "Bij kleiner veld is meer lading nodig om hetzelfde effectieve gewicht te compenseren."
+        }
+      ],
+      "context": "| Toestand | Veldsterkte (kV/m) |\n| --- | ---: |\n| X | 24 |\n| Y | 8,0 |"
+    },
+    {
+      "id": "17-033",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een meetserie geeft 0,16 aC, 0,32 aC en 0,48 aC. Sluiten die waarden een stap van 0,080 aC uit?",
+      "hints": [],
+      "solution": [
+        "Beide kandidaatstappen geven gehele veelvouden. Meer gegevens kunnen het verschil helpen onderscheiden."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "choice",
+      "answer": "Nee. Dan passen de waarden bij twee, vier en zes stappen.",
+      "choices": [
+        "Ja. De kleinste gemeten lading moet precies één stap zijn.",
+        "Ja. Alleen het direct waargenomen verschil van 0,16 aC kan de stap zijn.",
+        "Nee. Dan passen de waarden bij twee, vier en zes stappen.",
+        "Nee. Gehele veelvouden kun je hier helemaal niet toetsen."
+      ],
+      "feedback": [
+        {
+          "answer": "Ja. De kleinste gemeten lading moet precies één stap zijn.",
+          "message": "De eerste waarneming kan twee stappen bevatten."
+        },
+        {
+          "answer": "Ja. Alleen het direct waargenomen verschil van 0,16 aC kan de stap zijn.",
+          "message": "Ook tweemaal een kleinere stap geeft hetzelfde verschil."
+        },
+        {
+          "answer": "Nee. Gehele veelvouden kun je hier helemaal niet toetsen.",
+          "message": "Meerdere kandidaten passen maar sommige kunnen wel worden verworpen."
+        }
+      ]
+    },
+    {
+      "id": "17-034",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Twee druppelmetingen geven stapgroottes van $(0{,}159\\pm0{,}005)\\ \\text{aC}$ en $(0{,}161\\pm0{,}004)\\ \\text{aC}$. Beide gebruiken dezelfde veldkalibratie. Wat betekent de overlap en wat beperkt die kalibratie?",
+      "hints": [],
+      "solution": [
+        "De eerste reeks geeft 0,154 tot 0,164 aC en de tweede 0,157 tot 0,165 aC. Een gemeenschappelijke stap in de overlap is verenigbaar met beide. Als het gebruikte veld over de gehele reeks verkeerd is geschaald, verschuiven beide afgeleide ladingsgroottes."
+      ],
+      "topics": [
+        "electric-charge"
+      ],
+      "type": "text",
+      "answer": "De bereiken overlappen. Een gedeelde kalibratiefout kan beide stappen in dezelfde richting verschuiven."
+    }
+  ]
+}

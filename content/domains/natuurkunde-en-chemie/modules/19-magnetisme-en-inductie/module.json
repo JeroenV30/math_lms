@@ -3,10 +3,10 @@
   "slug": "magnetisme-en-inductie",
   "title": "Magnetisme en inductie",
   "part": 6,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     18
   ],
@@ -16,6 +16,152 @@
     "maxwell-equations"
   ],
   "core_question": "Hoe zijn elektriciteit en magnetisme twee kanten van dezelfde natuurkracht?",
-  "summary": "Van Oersted en Ampère naar Faradays inductiewet, de generator en de transformator, en Maxwells vergelijkingen als synthese.",
-  "lessons": []
+  "summary": "Van de magneetnaald van Ørsted en de ring van Faraday naar de generator, de transformator en de veldwetten van Maxwell.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "De ring van Faraday",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "velden-en-krachten",
+      "title": "Magneetvelden en magnetische krachten",
+      "file": "02-velden-en-krachten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "magnetische-flux",
+      "title": "Magnetische flux",
+      "file": "03-magnetische-flux.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "faraday-en-lenz",
+      "title": "Faraday en Lenz",
+      "file": "04-faraday-en-lenz.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "generator-transformator-maxwell",
+      "title": "Generator, transformator en Maxwell",
+      "file": "05-generator-transformator-maxwell.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-kompas-tot-veldtheorie",
+      "title": "Van kompas tot veldtheorie",
+      "file": "06-van-kompas-tot-veldtheorie.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum",
+      "title": "Datapracticum inductie",
+      "file": "07-datapracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van veld naar spanning",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je bepaalt richting en grootte van het magneetveld rond een rechte draad en van de magnetische kracht op een lading of draad.",
+    "Je berekent de getekende flux door een winding en onderscheidt flux van fluxverandering en fluxkoppeling.",
+    "Je gebruikt de wetten van Faraday en Lenz om de grootte en richting van een inductiesignaal te voorspellen.",
+    "Je verklaart de werking van een generator en een transformator en controleert het ideale model met een vermogensbalans.",
+    "Je verbindt de proeven van Ørsted en Faraday met de veldtheorie van Maxwell.",
+    "Je toetst een inductiemodel aan gegevens met onzekerheidsmarges en ontwerpt een onderscheidende vervolgmeting."
+  ],
+  "glossary": [
+    {
+      "term": "Magneetveld",
+      "definition": "Een vectorveld $\\vec B$ dat via de magnetische kracht inwerkt op bewegende elektrische ladingen. De SI-eenheid is tesla."
+    },
+    {
+      "term": "Lorentzkracht",
+      "definition": "De som van de elektrische en magnetische kracht op een geladen deeltje."
+    },
+    {
+      "term": "Magnetische flux",
+      "definition": "De opgetelde normale veldcomponent door een georiënteerd oppervlak, uitgedrukt in weber."
+    },
+    {
+      "term": "Fluxkoppeling",
+      "definition": "De som van de georiënteerde fluxen door de windingen van een spoel."
+    },
+    {
+      "term": "Elektromotorische kracht",
+      "definition": "De elektrische aandrijving per eenheid lading bij een rondgang, uitgedrukt in volt."
+    },
+    {
+      "term": "Regel van Lenz",
+      "definition": "Een geïnduceerde stroom maakt een magnetische bijdrage die de fluxverandering tegenwerkt."
+    },
+    {
+      "term": "Generator",
+      "definition": "Een machine die via inductie mechanische energie omzet in elektrische energie."
+    },
+    {
+      "term": "Transformator",
+      "definition": "Een apparaat waarin een gezamenlijke veranderende flux de spanning en energieoverdracht tussen twee wikkelingen bepaalt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Veld van een lange rechte draad",
+      "latex": "B=\\frac{\\mu_0 I}{2\\pi r}",
+      "usage": "Veldgrootte in lucht, buiten een lange rechte geleider.",
+      "origin": "De wet van Ampère voor een stationaire stroom."
+    },
+    {
+      "name": "Magnetische kracht op een lading",
+      "latex": "F_{\\mathrm m}=|q|vB\\sin\\theta",
+      "usage": "Voor de hoek tussen deeltjessnelheid en magneetveld.",
+      "origin": "De magnetische term van de Lorentzkracht."
+    },
+    {
+      "name": "Magnetische kracht op een draad",
+      "latex": "F=I\\ell B\\sin\\theta",
+      "usage": "Voor de hoek tussen stroomrichting en een homogeen extern veld.",
+      "origin": "De som van magnetische krachten op de ladingsdragers."
+    },
+    {
+      "name": "Magnetische flux",
+      "latex": "\\Phi_B=BA\\cos\\theta",
+      "usage": "Voor een vlak oppervlak in een homogeen veld, met de hoek tussen het veld en de normaal.",
+      "origin": "Projectie van de veldcomponent loodrecht door het oppervlak."
+    },
+    {
+      "name": "Gemiddelde inductiespanning",
+      "latex": "\\mathcal E_{\\mathrm{gem}}=-N\\frac{\\Delta\\Phi_B}{\\Delta t}",
+      "usage": "Voor een spoel waarvan de windingen dezelfde georiënteerde flux zien.",
+      "origin": "De inductiewet van Faraday en de regel van Lenz."
+    },
+    {
+      "name": "Piekspanning van een modelgenerator",
+      "latex": "\\mathcal E_{\\max}=NBA\\omega",
+      "usage": "Voor een spoel die in een homogeen veld om een as loodrecht op het veld draait.",
+      "origin": "De grootste helling van een sinusvormige fluxkoppeling."
+    },
+    {
+      "name": "Spanningsverhouding van een ideale transformator",
+      "latex": "\\frac{U_{\\mathrm s}}{U_{\\mathrm p}}=\\frac{N_{\\mathrm s}}{N_{\\mathrm p}}",
+      "usage": "Vergelijk bijvoorbeeld twee effectieve spanningen.",
+      "origin": "Een gemeenschappelijke flux levert aan beide zijden dezelfde spanning per winding in grootte."
+    }
+  ],
+  "timeline": [
+    "oersted-stroom-kompas-1820",
+    "faraday-elektromagnetische-inductie-1831",
+    "maxwell-dynamische-veldtheorie-1865"
+  ],
+  "people": [
+    "hans-christian-oersted",
+    "andre-marie-ampere",
+    "michael-faraday",
+    "james-clerk-maxwell"
+  ]
 }

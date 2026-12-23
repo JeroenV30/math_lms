@@ -1,0 +1,902 @@
+{
+  "exercises": [
+    {
+      "id": "19-001",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Hoe groot is het draadveld in µT op $6{,}0\\ \\mathrm{cm}$ van een lange rechte draad met $3{,}0\\ \\mathrm A$? Gebruik $\\mu_0/(2\\pi)=2{,}0\\times10^{-7}\\ \\mathrm{T\\cdot m/A}$.",
+      "answer": 10,
+      "solution": [
+        "$r=0{,}060\\ \\mathrm m$ en $I/r=50\\ \\mathrm{A/m}$.",
+        "$B=1{,}0\\times10^{-5}\\ \\mathrm T=10\\ \\mathrm{\\mu T}$."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "µT",
+      "tolerance": 0.1,
+      "mode": "guided",
+      "hints": [
+        "De afstand hoort in meter."
+      ],
+      "feedback": [
+        {
+          "answer": 0.1,
+          "message": "Reken de afstand in centimeter om naar meter voordat je deelt."
+        }
+      ]
+    },
+    {
+      "id": "19-002",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Je kijkt recht op een draaddoorsnede. De conventionele stroom gaat van je af. Hoe loopt het draadveld rond de doorsnede?",
+      "answer": "Met de klok mee",
+      "solution": [
+        "Richt je rechterduim van je af. De vingers krullen met de klok mee."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Tegen de klok in",
+        "Radiaal naar binnen",
+        "Met de klok mee",
+        "Van je af, langs de draadas"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Gebruik je duim voor de stroom."
+      ],
+      "feedback": [
+        {
+          "answer": "Tegen de klok in",
+          "message": "Deze richting hoort bij een stroom naar je toe."
+        },
+        {
+          "answer": "Radiaal naar binnen",
+          "message": "Met je duim langs de stroom krullen je vingers om de draad heen."
+        },
+        {
+          "answer": "Van je af, langs de draadas",
+          "message": "De stroom loopt langs de draad. Het bijbehorende veld loopt eromheen."
+        }
+      ]
+    },
+    {
+      "id": "19-003",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een lading van $6{,}0\\ \\mathrm{nC}$ beweegt met $400\\ \\mathrm{m/s}$ loodrecht op een veld van $0{,}25\\ \\mathrm T$. Wat is de grootte van de magnetische kracht in nN?",
+      "answer": 600,
+      "solution": [
+        "De ladingsgrootte is $6{,}0\\times10^{-9}\\ \\mathrm C$. De sinusfactor is één.",
+        "Het product $|q|vB$ is $6{,}0\\times10^{-7}\\ \\mathrm N=600\\ \\mathrm{nN}$."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "nN",
+      "mode": "guided",
+      "hints": [
+        "Zet de lading in coulomb en reken de uitkomst om naar nanonewton."
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "De magnetische kracht is maximaal bij een rechte hoek. Gebruik de sinus van de hoek."
+        }
+      ]
+    },
+    {
+      "id": "19-004",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "In een uniform veld van $0{,}20\\ \\mathrm T$ ligt $15\\ \\mathrm{cm}$ stroomdraad loodrecht op het veld. De stroom is $0{,}40\\ \\mathrm A$. Bereken de kracht op dat stuk draad in mN.",
+      "answer": 12,
+      "solution": [
+        "De actieve draadlengte is $0{,}15\\ \\mathrm m$.",
+        "$I\\ell B=0{,}012\\ \\mathrm N=12\\ \\mathrm{mN}$."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "mN",
+      "mode": "guided",
+      "hints": [
+        "Het veld staat loodrecht op de stroomrichting."
+      ],
+      "feedback": [
+        {
+          "answer": 1200,
+          "message": "Vermenigvuldig met de lengte in meter. De gevraagde uitkomst is daarna in millinewton."
+        }
+      ]
+    },
+    {
+      "id": "19-005",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een geladen deeltje met impuls $6{,}4\\times10^{-22}\\ \\mathrm{kg\\cdot m/s}$ beweegt loodrecht op een homogeen veld van $0{,}20\\ \\mathrm T$. De ladingsgrootte is $1{,}6\\times10^{-19}\\ \\mathrm C$. Hoe groot is de baanstraal in cm als alleen de magnetische kracht werkt?",
+      "answer": 2,
+      "solution": [
+        "$|q|B=3{,}2\\times10^{-20}\\ \\mathrm{kg/s}$.",
+        "$r=p/(|q|B)=0{,}020\\ \\mathrm m=2{,}0\\ \\mathrm{cm}$."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "cm",
+      "tolerance": 0.02,
+      "mode": "guided",
+      "hints": [
+        "Vervang het product van massa en snelheid door de impuls."
+      ],
+      "feedback": [
+        {
+          "answer": 0.02,
+          "message": "Je waarde is in meter. Vermenigvuldig met 100 voor centimeter."
+        }
+      ]
+    },
+    {
+      "id": "19-006",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een geladen deeltje beweegt in een homogeen magneetveld zonder andere krachten. Wat gebeurt met de kinetische energie?",
+      "answer": "Ze blijft constant.",
+      "solution": [
+        "De magnetische kracht verandert de richting van de snelheid en levert geen arbeid."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Ze blijft constant.",
+        "Ze neemt af zolang de baan kromt.",
+        "Ze groeit door aanhoudende magnetische arbeid.",
+        "Ze wisselt periodiek bij een cirkelbaan."
+      ],
+      "mode": "guided",
+      "hints": [
+        "Kijk naar de hoek tussen kracht en verplaatsing."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze neemt af zolang de baan kromt.",
+          "message": "Een verandering van richting kan bij een gelijke snelheidsgrootte plaatsvinden."
+        },
+        {
+          "answer": "Ze groeit door aanhoudende magnetische arbeid.",
+          "message": "De magnetische kracht staat loodrecht op de snelheid en levert geen arbeid."
+        },
+        {
+          "answer": "Ze wisselt periodiek bij een cirkelbaan.",
+          "message": "De magnetische kracht staat ook tijdens de draaiing altijd dwars op de snelheid."
+        }
+      ]
+    },
+    {
+      "id": "19-007",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Een krachtmodel gebruikt de totale draadlengte in een magneet. De werkelijke draad steekt aan beide kanten ver uit het veld. Welke lengtekeuze zou je eerst proberen, en welke meting helpt om die keuze te beoordelen?",
+      "answer": "Begin met de effectieve lengte in het veld en meet het veldprofiel langs de draad.",
+      "solution": [
+        "Bij een ongeveer homogeen binnengebied en een vrijwel veldloze buitenzone is de lengte in het binnengebied een eerste benadering. Een veldprofiel langs de draad laat zien of bijdragen uit de randen meetellen."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Vergelijk de krachtbijdragen van verschillende draadgedeelten."
+      ]
+    },
+    {
+      "id": "19-008",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een vlakke winding omsluit $32\\ \\mathrm{cm^2}$. Het homogene veld van $0{,}050\\ \\mathrm T$ wijst langs de positieve normaal. Bereken de flux in µWb.",
+      "answer": 160,
+      "solution": [
+        "$A=3{,}2\\times10^{-3}\\ \\mathrm{m^2}$.",
+        "$\\Phi_B=BA=1{,}6\\times10^{-4}\\ \\mathrm{Wb}=160\\ \\mathrm{\\mu Wb}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "µWb",
+      "mode": "guided",
+      "hints": [
+        "De hoek met de normaal is nul."
+      ],
+      "feedback": [
+        {
+          "answer": 16000,
+          "message": "Voor vierkante centimeter naar vierkante meter gebruik je een factor 0,0001."
+        }
+      ]
+    },
+    {
+      "id": "19-009",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "In een homogeen veld van $40\\ \\mathrm{mT}$ ligt een winding van $30\\ \\mathrm{cm^2}$. Het veld maakt $120^\\circ$ met de gekozen normaal. Wat is de getekende flux in µWb?",
+      "answer": -60,
+      "solution": [
+        "$BA=0{,}040\\ \\mathrm T\\cdot0{,}0030\\ \\mathrm{m^2}=120\\ \\mathrm{\\mu Wb}$.",
+        "$\\cos120^\\circ=-0{,}50$, dus $\\Phi_B=-60\\ \\mathrm{\\mu Wb}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "µWb",
+      "mode": "guided",
+      "hints": [
+        "Gebruik de cosinus met de gekozen normaal."
+      ],
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "De normaal maakt een stompe hoek met het veld. De loodrechte component is negatief."
+        }
+      ]
+    },
+    {
+      "id": "19-010",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Een vlakke winding bevindt zich in een homogeen magneetveld. De veldlijnen lopen parallel aan het windingvlak. Hoe groot is de flux door het vlak?",
+      "answer": "Nul weber",
+      "solution": [
+        "De hoek tussen de positieve normaal en het veld is 90 graden, dus de normale component is nul."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Gelijk aan het veld maal het oppervlak",
+        "Gelijk aan het veld gedeeld door het oppervlak",
+        "Gelijk aan de helft van het veld maal het oppervlak",
+        "Nul weber"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Stel je een pijl loodrecht op het windingvlak voor."
+      ],
+      "feedback": [
+        {
+          "answer": "Gelijk aan het veld maal het oppervlak",
+          "message": "Die grootte hoort bij een veld loodrecht op het windingvlak."
+        },
+        {
+          "answer": "Gelijk aan het veld gedeeld door het oppervlak",
+          "message": "Een flux heeft de eenheid tesla maal vierkante meter."
+        },
+        {
+          "answer": "Gelijk aan de helft van het veld maal het oppervlak",
+          "message": "Er is in deze stand geen veldcomponent loodrecht door het vlak."
+        }
+      ]
+    },
+    {
+      "id": "19-011",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een winding omsluit $6{,}0\\ \\mathrm{cm^2}$ met normale veldcomponent $+30\\ \\mathrm{mT}$ en $4{,}0\\ \\mathrm{cm^2}$ met normale veldcomponent $-10\\ \\mathrm{mT}$. Wat is de nettoflux in µWb?",
+      "answer": 14,
+      "solution": [
+        "Het eerste deel draagt $+18\\ \\mathrm{\\mu Wb}$ bij. Het tweede deel draagt $-4\\ \\mathrm{\\mu Wb}$ bij.",
+        "Optellen met teken geeft $+14\\ \\mathrm{\\mu Wb}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "µWb",
+      "mode": "guided",
+      "hints": [
+        "Vermenigvuldig per deeloppervlak en tel de twee bijdragen op."
+      ],
+      "feedback": [
+        {
+          "answer": 22,
+          "message": "De flux in het tweede deel gaat tegen de gekozen normaal in."
+        }
+      ]
+    },
+    {
+      "id": "19-012",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een winding ligt helemaal in een homogeen stationair veld. Je verschuift haar zijwaarts zonder te draaien en zonder dat een deel het veldgebied verlaat. Wat gebeurt met de flux?",
+      "answer": "Ze blijft constant.",
+      "solution": [
+        "De winding behoudt dezelfde oppervlakte, normale component en normaalrichting."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Ze neemt toe zolang de winding beweegt.",
+        "Ze blijft constant.",
+        "Ze daalt tot nul na een verplaatsing.",
+        "Ze keert om door de nieuwe positie."
+      ],
+      "mode": "guided",
+      "hints": [
+        "Kijk welke factoren uit de fluxformule veranderen."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze neemt toe zolang de winding beweegt.",
+          "message": "Beweging verandert in dit geval geen veldcomponent of geometrie."
+        },
+        {
+          "answer": "Ze daalt tot nul na een verplaatsing.",
+          "message": "Bij een homogeen veld heeft de winding ook op de nieuwe locatie dezelfde flux."
+        },
+        {
+          "answer": "Ze keert om door de nieuwe positie.",
+          "message": "Het teken hangt af van veldrichting en normaal. Die blijven hier gelijk."
+        }
+      ]
+    },
+    {
+      "id": "19-013",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een winding van $18\\ \\mathrm{cm^2}$ draait in een homogeen veld van $0{,}15\\ \\mathrm T$. Haar normaal gaat van evenwijdig met het veld naar precies tegengesteld. Wat is eindflux min beginflux in µWb?",
+      "answer": -540,
+      "solution": [
+        "Het product $BA$ is $270\\ \\mathrm{\\mu Wb}$.",
+        "De eindflux is $-270\\ \\mathrm{\\mu Wb}$ en de beginflux $+270\\ \\mathrm{\\mu Wb}$. Het verschil is $-540\\ \\mathrm{\\mu Wb}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "µWb",
+      "mode": "guided",
+      "hints": [
+        "Bereken beide fluxen voordat je aftrekt."
+      ],
+      "feedback": [
+        {
+          "answer": -270,
+          "message": "De eindflux is negatief en de beginflux positief. Bereken hun verschil."
+        }
+      ]
+    },
+    {
+      "id": "19-014",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een modelspoel heeft acht windingen, steeds met gelijke fluxgrootte per winding. Twee windingen zijn tegengesteld in serie aangesloten ten opzichte van de overige zes. Met hoeveel gelijk georiënteerde windingen is de nettofluxkoppeling gelijkwaardig?",
+      "answer": "Vier windingen",
+      "solution": [
+        "De zes bijdragen in de gekozen richting en de twee omgekeerde bijdragen geven netto zes min twee."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Acht windingen",
+        "Zes windingen",
+        "Vier windingen",
+        "Twee windingen"
+      ],
+      "mode": "guided",
+      "hints": [
+        "Geef elke winding een bijdrage met teken."
+      ],
+      "feedback": [
+        {
+          "answer": "Acht windingen",
+          "message": "Twee bijdragen hebben door de aansluiting omgekeerd teken."
+        },
+        {
+          "answer": "Zes windingen",
+          "message": "Tegengesteld aangesloten windingen leveren een negatieve bijdrage aan de som."
+        },
+        {
+          "answer": "Twee windingen",
+          "message": "Tel de zes positieve en twee negatieve bijdragen op."
+        }
+      ]
+    },
+    {
+      "id": "19-015",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Door elk van $160$ gelijk georiënteerde windingen verandert de flux in $24\\ \\mathrm{ms}$ met $+9{,}0\\ \\mathrm{\\mu Wb}$. Bereken de getekende gemiddelde elektromotorische kracht in mV.",
+      "answer": -60,
+      "solution": [
+        "De totale verandering is $+1{,}44\\ \\mathrm{mWb}$.",
+        "$\\mathcal E_{\\mathrm{gem}}=-1{,}44\\ \\mathrm{mWb}/(0{,}024\\ \\mathrm s)=-60\\ \\mathrm{mV}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mV",
+      "tolerance": 0.2,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Een positieve fluxverandering geeft bij deze tekenafspraak een negatieve elektromotorische kracht."
+        }
+      ]
+    },
+    {
+      "id": "19-016",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een spoel met $80$ gelijke windingen heeft gedurende $50\\ \\mathrm{ms}$ een gemiddelde elektromotorische kracht van $+32\\ \\mathrm{mV}$. Bereken de getekende fluxverandering per winding in µWb.",
+      "answer": -20,
+      "solution": [
+        "$-\\mathcal E_{\\mathrm{gem}}\\Delta t=-0{,}0016\\ \\mathrm{Wb}$ is de verandering van de totale fluxkoppeling.",
+        "Na delen door $80$ volgt $-20\\ \\mathrm{\\mu Wb}$ per winding."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "µWb",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": -1600,
+          "message": "Je hebt de totale verandering in fluxkoppeling bepaald. Deel door het windingaantal."
+        }
+      ]
+    },
+    {
+      "id": "19-017",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Je kijkt recht op een gesloten weerstandslus. Een magneetveld dat naar je toe door de lus wijst, wordt zwakker. Welke stroomrichting verwacht je?",
+      "answer": "Tegen de klok in",
+      "solution": [
+        "De stroom ondersteunt de afnemende flux naar je toe. Met de rechterhandregel hoort daar tegen de klok in bij."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Met de klok mee",
+        "Tegen de klok in",
+        "Geen stroom zolang het veld naar je toe wijst",
+        "Een richting die wisselt tijdens de gestage afname"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Met de klok mee",
+          "message": "Die stroom maakt een veld van je af en zou de afname versterken."
+        },
+        {
+          "answer": "Geen stroom zolang het veld naar je toe wijst",
+          "message": "Een veld met een vaste richting kan in grootte veranderen."
+        },
+        {
+          "answer": "Een richting die wisselt tijdens de gestage afname",
+          "message": "Bij een verandering met gelijkblijvend teken blijft de aandrijfrichting gelijk."
+        }
+      ]
+    },
+    {
+      "id": "19-018",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Orden de stappen voor het bepalen van de geïnduceerde stroomrichting in een gesloten weerstandslus. Begin bij de tekenafspraak en eindig met de stroomrichting.",
+      "answer": [
+        "Kies de positieve normaal.",
+        "Bepaal het teken van de fluxverandering.",
+        "Keer dat teken om voor de elektromotorische kracht.",
+        "Vertaal met de positieve omloop naar stroomrichting."
+      ],
+      "solution": [
+        "De normaal bepaalt het teken van de flux en de positieve omloop. De wet van Faraday levert daarna de elektrische aandrijfrichting."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal het teken van de fluxverandering.",
+            "Kies de positieve normaal.",
+            "Keer dat teken om voor de elektromotorische kracht.",
+            "Vertaal met de positieve omloop naar stroomrichting."
+          ],
+          "message": "Zonder een keuze voor de normaal heeft de getekende fluxverandering nog geen vast teken."
+        }
+      ]
+    },
+    {
+      "id": "19-019",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een gesloten modelkring met verwaarloosbare zelfinductie heeft een totale weerstand van $3{,}0\\ \\Omega$. De elektromotorische kracht heeft grootte $90\\ \\mathrm{mV}$. Bereken de grootte van de stroom in mA.",
+      "answer": 30,
+      "solution": [
+        "$I=0{,}090\\ \\mathrm V/(3{,}0\\ \\Omega)=0{,}030\\ \\mathrm A$.",
+        "Dat is $30\\ \\mathrm{mA}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mA",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 270,
+          "message": "De stroom volgt uit de spanning gedeeld door de weerstand."
+        }
+      ]
+    },
+    {
+      "id": "19-020",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een geïnduceerde stroom van $24\\ \\mathrm{mA}$ loopt door een weerstand van $5{,}0\\ \\Omega$. Bereken het joulevermogen in deze weerstand in mW. Rond af op één cijfer na de komma.",
+      "answer": 2.9,
+      "solution": [
+        "In SI-eenheden is $I=0{,}024\\ \\mathrm A$.",
+        "$I^2R=0{,}00288\\ \\mathrm W=2{,}88\\ \\mathrm{mW}$, afgerond $2{,}9\\ \\mathrm{mW}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mW",
+      "tolerance": 0.06,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 2880,
+          "message": "Kwadrateer de stroom in ampère en zet pas daarna watt om naar milliwatt."
+        }
+      ]
+    },
+    {
+      "id": "19-021",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een rechthoekige lus schuift met gelijkblijvende stand een begrensd statisch magneetveld uit. Het veld staat loodrecht op het lusvlak. Wat veroorzaakt de inductie zolang de rand het veldgebied passeert?",
+      "answer": "Een afname van de oppervlakte van de lus in het veld",
+      "solution": [
+        "Het overlappende oppervlak wordt kleiner en daarmee verandert de flux door de lus."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Een toename van het veld op een vaste plek",
+        "Een toename van de totale geometrische lusoppervlakte",
+        "Een draaiing van de normaal van de lus",
+        "Een afname van de oppervlakte van de lus in het veld"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Een toename van het veld op een vaste plek",
+          "message": "Het veld is statisch. Kijk naar het deel van het lusoppervlak binnen het veld."
+        },
+        {
+          "answer": "Een toename van de totale geometrische lusoppervlakte",
+          "message": "De lus blijft even groot. Het overlappende gedeelte verandert."
+        },
+        {
+          "answer": "Een draaiing van de normaal van de lus",
+          "message": "De stand van de lus blijft gelijk."
+        }
+      ]
+    },
+    {
+      "id": "19-022",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een ideale generator heeft $50$ windingen van elk $40\\ \\mathrm{cm^2}$ en draait met $4{,}0$ omwentelingen per seconde in een veld van $0{,}12\\ \\mathrm T$. De draai-as staat loodrecht op het veld en ligt in het spoelvlak. Geef de piekspanning in V, afgerond op twee decimalen.",
+      "answer": 0.6,
+      "solution": [
+        "$A=0{,}0040\\ \\mathrm{m^2}$ en $\\omega=2\\pi f\\approx25{,}1\\ \\mathrm{rad/s}$.",
+        "$NBA=0{,}024\\ \\mathrm{Wb}$ en $NBA\\omega\\approx0{,}60\\ \\mathrm V$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "V",
+      "tolerance": 0.006,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 0.1,
+          "message": "De formule gebruikt hoeksnelheid. Vermenigvuldig omwentelingen per seconde met twee pi."
+        }
+      ]
+    },
+    {
+      "id": "19-023",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een ideale transformator heeft $360$ primaire en $120$ secundaire windingen. De primaire effectieve spanning is $9{,}0\\ \\mathrm V$. Wat is de secundaire effectieve spanning in V?",
+      "answer": 3,
+      "solution": [
+        "De secundaire spoel heeft een derde van het primaire windingaantal.",
+        "$U_{\\mathrm s}=9{,}0\\ \\mathrm V\\cdot(120/360)=3{,}0\\ \\mathrm V$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "V",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 27,
+          "message": "De secundaire spoel heeft minder windingen. Haar spanning is daardoor kleiner."
+        }
+      ]
+    },
+    {
+      "id": "19-024",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een ideale transformator met een weerstandsbelasting heeft een primaire effectieve spanning van $9{,}0\\ \\mathrm V$ en een secundaire van $4{,}5\\ \\mathrm V$. De primaire effectieve stroom is $0{,}10\\ \\mathrm A$. Wat is de secundaire effectieve stroom in mA?",
+      "answer": 200,
+      "solution": [
+        "Het vermogen dat binnenkomt is $0{,}90\\ \\mathrm W$.",
+        "Aan de secundaire kant volgt $0{,}90\\ \\mathrm W/(4{,}5\\ \\mathrm V)=0{,}20\\ \\mathrm A=200\\ \\mathrm{mA}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mA",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "De secundaire spanning is gehalveerd. Met hetzelfde vermogen verdubbelt de stroom."
+        }
+      ]
+    },
+    {
+      "id": "19-025",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "De primaire stroom in een transformator is lang na een overgang constant geworden. Wat verwacht je in het model van de secundaire inductiespanning zolang de primaire stroom constant blijft?",
+      "answer": "Ze is nul doordat de gekoppelde flux niet verandert.",
+      "solution": [
+        "Een constant kernveld geeft een constante flux door de secundaire spoel en dus geen geïnduceerde spanning."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Ze is nul doordat de gekoppelde flux niet verandert.",
+        "Ze blijft gelijk aan de spanning tijdens de overgang.",
+        "Ze blijft evenredig met de grootte van de stroom.",
+        "Ze wisselt van teken bij iedere kernomloop."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Ze blijft gelijk aan de spanning tijdens de overgang.",
+          "message": "Na de overgang is de helling van de flux nul."
+        },
+        {
+          "answer": "Ze blijft evenredig met de grootte van de stroom.",
+          "message": "Een constante stroom kan een veld onderhouden. Inductie volgt uit verandering."
+        },
+        {
+          "answer": "Ze wisselt van teken bij iedere kernomloop.",
+          "message": "Een statisch kernveld heeft geen wisselend tijdsverloop."
+        }
+      ]
+    },
+    {
+      "id": "19-026",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Een ideale condensator wordt opgeladen. Hoe kunnen twee oppervlakken met dezelfde rand, waarvan er één tussen de platen doorloopt, toch dezelfde magnetische omloop opleveren?",
+      "answer": "Door het eerste oppervlak telt geleidingsstroom, door het tweede een verandering van elektrische flux.",
+      "solution": [
+        "Het oppervlak dat de draad snijdt bevat een geleidingsstroombijdrage. Het oppervlak tussen de platen heeft bij een ideale condensator geen geleidingsstroom, maar wel veranderende elektrische flux. Volgens de wet van Ampère-Maxwell leveren beide oppervlakken dezelfde magnetische omloop bij de ene rand."
+      ],
+      "topics": [
+        "maxwell-equations"
+      ],
+      "mode": "challenge"
+    },
+    {
+      "id": "19-027",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Wat maakte Ørsteds kompaswaarneming uit 1820 fysisch bijzonder?",
+      "answer": "Ze liet zien dat een stroom de richting van een magneetnaald kan veranderen.",
+      "solution": [
+        "De kompasnaald reageerde op een draad met elektrische stroom. Dat maakte een magnetisch effect van elektrische stroom waarneembaar."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Ze leverde een meting van de absolute lichtsnelheid.",
+        "Ze toonde een inductiepuls in een tweede spoel.",
+        "Ze liet zien dat een stroom de richting van een magneetnaald kan veranderen.",
+        "Ze bevestigde de veldterm tussen condensatorplaten rechtstreeks."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Ze leverde een meting van de absolute lichtsnelheid.",
+          "message": "Het instrument wees een verandering van richting in de buurt van een draad aan."
+        },
+        {
+          "answer": "Ze toonde een inductiepuls in een tweede spoel.",
+          "message": "De latere proeven van Faraday maakten dit effect zichtbaar."
+        },
+        {
+          "answer": "Ze bevestigde de veldterm tussen condensatorplaten rechtstreeks.",
+          "message": "De condensatorredenering hoort bij de latere veldtheorie van Maxwell."
+        }
+      ]
+    },
+    {
+      "id": "19-028",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de publicaties en waarnemingen in chronologische volgorde, met de oudste eerst.",
+      "answer": [
+        "Ørsted publiceert zijn kompaswaarnemingen.",
+        "Faraday gebruikt de inductiering met succes.",
+        "Faradays onderzoek naar inductie verschijnt in druk.",
+        "Maxwell publiceert zijn dynamische veldtheorie."
+      ],
+      "solution": [
+        "De gebeurtenissen dateren achtereenvolgens uit 1820, 1831, 1832 en 1865."
+      ],
+      "topics": [
+        "maxwell-equations"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Ørsted publiceert zijn kompaswaarnemingen.",
+            "Faradays onderzoek naar inductie verschijnt in druk.",
+            "Faraday gebruikt de inductiering met succes.",
+            "Maxwell publiceert zijn dynamische veldtheorie."
+          ],
+          "message": "Faraday deed de ringproef in 1831. De publicatie volgde in 1832."
+        }
+      ]
+    },
+    {
+      "id": "19-029",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een modelspoel met $120$ identieke windingen heeft een fluxhelling per winding van $-1{,}60\\ \\mathrm{mWb/s}$. Bereken de voorspelde getekende gemiddelde spanning in mV.",
+      "answer": 192,
+      "solution": [
+        "$\\mathrm{mWb/s}=\\mathrm{mV}$.",
+        "Toepassing van $-N$ op de helling geeft $+192\\ \\mathrm{mV}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mV",
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": -192,
+          "message": "De fluxhelling is negatief. Het minteken van Faraday maakt de spanning positief."
+        }
+      ]
+    },
+    {
+      "id": "19-030",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een spoel met $90$ gelijke windingen heeft tijdens een meetinterval een fluxhelling met een marge van $0{,}07\\ \\mathrm{mWb/s}$. Hoe groot is de bijbehorende marge in de voorspelde spanning in mV? Laat onzekerheid in het windingaantal buiten beschouwing.",
+      "answer": 6.3,
+      "solution": [
+        "De schaalfactor in grootte is $90$.",
+        "$90\\cdot0{,}07\\ \\mathrm{mWb/s}=6{,}3\\ \\mathrm{mV}$."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "unit": "mV",
+      "tolerance": 0.06,
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": 0.07,
+          "message": "Ook de marge in de fluxhelling schaalt met het aantal windingen."
+        }
+      ]
+    },
+    {
+      "id": "19-031",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "De voorspelling voor een inductiepuls is $+110\\pm6\\ \\mathrm{mV}$. De meting is $+119\\pm5\\ \\mathrm{mV}$. Vergelijk de bereiken op basis van de gegeven marges. Welke uitspraak volgt?",
+      "answer": "De bereiken overlappen tussen 114 en 116 mV.",
+      "solution": [
+        "De voorspelling omvat 104 tot 116 mV en de meting 114 tot 124 mV. De gemeenschappelijke waarden liggen tussen 114 en 116 mV."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "De bereiken raken elkaar nergens.",
+        "De bereiken overlappen tussen 114 en 116 mV.",
+        "De volledige meetband ligt binnen het voorspelde bereik.",
+        "De bereiken overlappen alleen bij 119 mV."
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "De bereiken raken elkaar nergens.",
+          "message": "Het voorspelde bereik eindigt bij 116 mV en de meetband begint bij 114 mV."
+        },
+        {
+          "answer": "De volledige meetband ligt binnen het voorspelde bereik.",
+          "message": "De bovengrens van de meetband is 124 mV."
+        },
+        {
+          "answer": "De bereiken overlappen alleen bij 119 mV.",
+          "message": "De centrale meetwaarde ligt boven de bovengrens van het voorspelde bereik."
+        }
+      ]
+    },
+    {
+      "id": "19-032",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "In een dataset worden positieve én negatieve inductiepulsen minder groot weergegeven naarmate ze korter duren. Een nulwaarde blijft bij een stilstaand veld rond nul. Welke verklaring wil je als eerste afzonderlijk toetsen?",
+      "answer": "Onvoldoende tijdresolutie voor de korte overgangen",
+      "solution": [
+        "Tijdmiddeling of een grove bemonstering kan korte pulsen afvlakken. Vergelijk bij gelijke verwachte piekgrootte verschillende pulsbreedtes."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "choices": [
+        "Een vaste positieve nulverschuiving",
+        "Een verwisseling van positieve en negatieve meetpolen",
+        "Onvoldoende tijdresolutie voor de korte overgangen",
+        "Een vaste schaalfactor voor alle pulsbreedtes"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Een vaste positieve nulverschuiving",
+          "message": "Een vaste positieve verschuiving zou positieve pulsen juist verhogen en ook de nulwaarde beïnvloeden."
+        },
+        {
+          "answer": "Een verwisseling van positieve en negatieve meetpolen",
+          "message": "Omkeren van de polen wisselt de tekens, zonder de groottes te verkleinen."
+        },
+        {
+          "answer": "Een vaste schaalfactor voor alle pulsbreedtes",
+          "message": "Een vaste schaalfactor verklaart een verschil dat afhangt van de pulsduur alleen wanneer er nog een ander effect meespeelt."
+        }
+      ]
+    },
+    {
+      "id": "19-033",
+      "type": "text",
+      "difficulty": 5,
+      "question": "Ontwerp met een simulatie of bestaande spoeldata een manier om een constante meetoffset te onderscheiden van afvlakking van korte inductiepulsen. Noem een nulcontrole en tegengestelde voorspellingen voor positieve en negatieve pulsen.",
+      "answer": "Neem een nulinterval op en vergelijk positieve en negatieve pulsen voor verschillende duren.",
+      "solution": [
+        "Bij een constante positieve offset schuiven de nulwaarde en beide pulstekens omhoog. Afvlakking brengt beide pieken dichter bij nul en treedt sterker op bij kortere pulsen. Kies pulsen die theoretisch dezelfde piekgrootte hebben en analyseer ze met overeenkomstige meetvensters."
+      ],
+      "topics": [
+        "electromagnetic-induction"
+      ],
+      "mode": "challenge"
+    }
+  ]
+}

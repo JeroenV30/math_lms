@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 120 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 117 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 42 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 39 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **120** |
+| | **Totaal** | **117** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 17–19, *Elektriciteit en magnetisme*.
+De volgende batch is Natuurkunde & chemie 20–22, *Licht en golven*.
+
+## Afgerond · Elektriciteit en magnetisme
+
+Natuurkunde & chemie 17–19 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen en zeven diagrammen.
+
+- 17 · [Elektrische lading en velden](../content/domains/natuurkunde-en-chemie/modules/17-elektrische-lading-en-velden/module.json). Je onderzoekt de kracht tussen ladingen en bepaalt uit gesimuleerde oliedruppelmetingen of lading in regelmatige stappen verandert.
+- 18 · [Stroom, weerstand en schakelingen](../content/domains/natuurkunde-en-chemie/modules/18-stroom-weerstand-en-schakelingen/module.json). Je vergelijkt stroom en spanning in een serie- en een parallelschakeling. In de simulator controleer je of de weerstanden samen evenveel vermogen opnemen als de bron levert.
+- 19 · [Magnetisme en inductie](../content/domains/natuurkunde-en-chemie/modules/19-magnetisme-en-inductie/module.json). Vanuit de ijzeren ring van Faraday onderzoek je wanneer er in een spoel een spanning ontstaat. Je toetst met meetgegevens hoe de spanning afhangt van de verandering van de magnetische flux.
 
 ## Afgerond · Reactiesnelheid, evenwicht en elektrochemie
 

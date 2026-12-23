@@ -3,19 +3,162 @@
   "slug": "elektrische-lading-en-velden",
   "title": "Elektrische lading en velden",
   "part": 6,
-  "status": "planned",
-  "historical_period": "Achttiende eeuw",
+  "status": "available",
+  "historical_period": "Achttiende tot twintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
-    5
+    5,
+    6
   ],
   "topics": [
     "electric-charge",
     "electric-field",
     "electric-potential"
   ],
-  "core_question": "Hoe werkt een kracht over een afstand zonder dat er iets tussen zit?",
-  "summary": "De wet van Coulomb, het veldbegrip, potentiaal en spanning, en de oliedruppelproef van Millikan.",
-  "lessons": []
+  "core_question": "Hoe meet en beschrijf je een elektrische kracht op afstand, en welke voorspellingen kun je ermee doen?",
+  "summary": "Van ladingbehoud en de wet van Coulomb naar elektrisch veld, potentiaal en spanning. Je analyseert gesimuleerde oliedruppelgegevens op aanwijzingen voor ladingsstappen.",
+  "learning_goals": [
+    "Je kunt nettolading en ladingsbehoud toepassen en aantrekking door polarisatie verklaren.",
+    "Je kunt grootte en richting van elektrische krachten tussen puntladingen berekenen en meerdere bijdragen combineren.",
+    "Je kunt een elektrisch veld berekenen en vanuit veldpijlen de kracht op een positieve of negatieve proeflading voorspellen.",
+    "Je kunt potentiaalverschillen koppelen aan elektrische veldsterkte, potentiële energie en arbeid.",
+    "Je kunt de historische rol van de torsiebalans, Faradays inductieonderzoek en de oliedruppelmethode verklaren.",
+    "Je kunt uit gesimuleerde gegevens met onzekerheid een lading afleiden en toetsen of de uitkomsten bij ladingsstappen passen."
+  ],
+  "glossary": [
+    {
+      "term": "Nettolading",
+      "definition": "De som van de positieve en negatieve elektrische ladingen in een systeem."
+    },
+    {
+      "term": "Coulomb",
+      "definition": "SI-eenheid van elektrische lading, met symbool C."
+    },
+    {
+      "term": "Elementaire lading",
+      "definition": "De positieve constante e die gelijk is aan de ladinggrootte van een elektron."
+    },
+    {
+      "term": "Polarisatie",
+      "definition": "Herverdeling van positieve en negatieve lading in of aan een voorwerp."
+    },
+    {
+      "term": "Wet van Coulomb",
+      "definition": "De elektrische kracht tussen stilstaande puntladingen is evenredig met het ladingproduct en omgekeerd evenredig met het kwadraat van de afstand."
+    },
+    {
+      "term": "Elektrisch veld",
+      "definition": "De krachtvector per eenheid positieve proeflading op een bepaalde plaats."
+    },
+    {
+      "term": "Superpositie",
+      "definition": "Het afzonderlijk bepalen en vervolgens optellen van de bijdragen van meerdere bronnen."
+    },
+    {
+      "term": "Elektrische potentiaal",
+      "definition": "Elektrische potentiële energie per eenheid positieve proeflading ten opzichte van een gekozen nulniveau."
+    },
+    {
+      "term": "Spanning",
+      "definition": "Het potentiaalverschil tussen twee punten, uitgedrukt in volt."
+    },
+    {
+      "term": "Equipotentiaalvlak",
+      "definition": "Vlak waarvan alle punten dezelfde elektrische potentiaal hebben."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Kracht tussen twee puntladingen",
+      "latex": "F=k\\frac{|q_1q_2|}{r^2}",
+      "usage": "Bepaal de grootte in vacuüm. Bepaal de richting afzonderlijk uit de tekens en de ligging."
+    },
+    {
+      "name": "Kracht in een elektrisch veld",
+      "latex": "\\vec F=q\\vec E",
+      "usage": "Vermenigvuldig de veldvector met de proeflading inclusief teken."
+    },
+    {
+      "name": "Potentiaal van een puntlading",
+      "latex": "V=\\frac{kQ}{r}",
+      "usage": "Kies nul op oneindige afstand. Tel potentialen van verschillende bronnen algebraïsch op."
+    },
+    {
+      "name": "Verandering van elektrische potentiële energie",
+      "latex": "\\Delta U_{\\mathrm{el}}=q\\Delta V",
+      "usage": "Gebruik eindpotentiaal min beginpotentiaal. De veldarbeid heeft het tegengestelde teken."
+    },
+    {
+      "name": "Potentiaalverschil in een uniform veld",
+      "latex": "\\Delta V=-E\\Delta x",
+      "usage": "Gebruik de verplaatsingscomponent in de richting van het veld."
+    },
+    {
+      "name": "Lading van een zwevende druppel",
+      "latex": "|q|=\\frac{W}{E}",
+      "usage": "Gebruik het effectieve gewicht en een elektrische kracht die daartegenin wijst."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "een-kracht-aan-een-draad",
+      "title": "Een kracht aan een draad",
+      "file": "01-een-kracht-aan-een-draad.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "lading-en-polarisatie",
+      "title": "Lading en polarisatie",
+      "file": "02-lading-en-polarisatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-wet-van-coulomb",
+      "title": "De wet van Coulomb",
+      "file": "03-de-wet-van-coulomb.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "het-elektrische-veld",
+      "title": "Het elektrische veld",
+      "file": "04-het-elektrische-veld.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "potentiaal-en-spanning",
+      "title": "Potentiaal en spanning",
+      "file": "05-potentiaal-en-spanning.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-torsiebalans-tot-oliedruppel",
+      "title": "Van torsiebalans tot oliedruppel",
+      "file": "06-van-torsiebalans-tot-oliedruppel.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum-een-ladingsstap",
+      "title": "Datapracticum: een ladingsstap",
+      "file": "07-datapracticum-een-ladingsstap.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "coulomb-torsiebalans-1785",
+    "faraday-inductieonderzoek-1838",
+    "millikan-oliedruppels-1913",
+    "herdefinitie-si-2019"
+  ],
+  "people": [
+    "charles-augustin-de-coulomb",
+    "michael-faraday",
+    "robert-andrews-millikan"
+  ]
 }

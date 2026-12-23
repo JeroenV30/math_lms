@@ -3,10 +3,10 @@
   "slug": "stroom-weerstand-en-schakelingen",
   "title": "Stroom, weerstand en schakelingen",
   "part": 6,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     17
   ],
@@ -16,5 +16,45 @@
   ],
   "core_question": "Welke wet verbindt spanning, stroom en weerstand, en wanneer geldt ze niet?",
   "summary": "De wet van Ohm, serie- en parallelschakelingen, elektrisch vermogen en de wetten van Kirchhoff, vanaf Volta's zuil.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt stroomsterkte verklaren als netto lading per tijdseenheid en een passende stroom- of spanningsmeting aanwijzen in een schema.",
+    "Je kunt de wet van Ohm toepassen en met een meetreeks en onzekerheidsmarges beoordelen of een constante weerstand bij de gegevens past.",
+    "Je kunt serie- en parallelverbindingen herkennen en voor elke aansluiting de vervangingsweerstand, stroom en spanning bepalen.",
+    "Je kunt met de knooppunt- en lusregel stroomrichtingen, potentialen en spanningen bepalen en controleren.",
+    "Je kunt het elektrisch vermogen en de overgedragen energie berekenen en de energiebalans van een ideale schakeling controleren.",
+    "Je kunt uitleggen hoe de zuil van Volta, de metingen aan geleiders en de netwerkregels van Kirchhoff elk nieuwe elektrische vragen onderzoekbaar maakten."
+  ],
+  "glossary": [
+    {"term": "Stroomsterkte", "definition": "Netto elektrische lading die per tijdseenheid een doorsnede passeert, uitgedrukt in ampère."},
+    {"term": "Conventionele stroomrichting", "definition": "Richting waarin positief ladingstransport telt, tegengesteld aan de gemiddelde elektronendrift in een metaal."},
+    {"term": "Spanning", "definition": "Verschil in elektrische potentiaal tussen twee punten, uitgedrukt in volt."},
+    {"term": "Ohmse weerstand", "definition": "Een onderdeel waarvoor de spanning recht evenredig is met de stroom, met een constante waarde van de weerstand in ohm."},
+    {"term": "Serieschakeling", "definition": "Aansluiting op één onvertakte route, waarin de onderdelen dezelfde stroom voeren."},
+    {"term": "Parallelschakeling", "definition": "Aansluiting tussen dezelfde twee knooppunten, waardoor over de takken dezelfde spanning staat."},
+    {"term": "Vervangingsweerstand", "definition": "Weerstand van één ideaal onderdeel dat aan de buitenste aansluitpunten hetzelfde stroom-spanningsverband geeft als het oorspronkelijke blok weerstanden."},
+    {"term": "Knooppuntregel", "definition": "In stationaire toestand is de som van de stromen naar een knooppunt gelijk aan de som van de stromen die vertrekken."},
+    {"term": "Lusregel", "definition": "In het stationaire gelijkstroommodel is de som van de potentiaalveranderingen met hun tekens langs een gesloten route gelijk aan nul."},
+    {"term": "Inwendige weerstand", "definition": "Weerstand in een eenvoudig bronmodel die bij een geleverde stroom een daling van de klemspanning veroorzaakt."},
+    {"term": "Elektrisch vermogen", "definition": "De hoeveelheid elektrisch overgedragen energie per tijdseenheid, uitgedrukt in watt."}
+  ],
+  "formulas": [
+    {"name": "Stroomsterkte", "latex": "I=\\frac{\\Delta Q}{\\Delta t}", "usage": "Bereken de gemiddelde stroom uit de gepasseerde nettolading en de duur van het interval.", "origin": "Definitie van stroomsterkte."},
+    {"name": "Wet van Ohm", "latex": "U=IR", "usage": "Gebruik met spanning over, stroom door en weerstand van hetzelfde ohmse onderdeel.", "origin": "Georg Simon Ohm onderzocht de galvanische kring en publiceerde zijn boek in 1827."},
+    {"name": "Vervangingsweerstand in serie", "latex": "R_\\text{v}=R_1+R_2", "usage": "Tel weerstandswaarden op langs een onvertakte route.", "origin": "De spanningen tellen op bij gelijke stroom."},
+    {"name": "Vervangingsweerstand parallel", "latex": "\\frac{1}{R_\\text{v}}=\\frac{1}{R_1}+\\frac{1}{R_2}", "usage": "Tel de omgekeerde weerstandswaarden op voor takken tussen dezelfde knooppunten.", "origin": "De takstromen tellen op bij gelijke spanning."},
+    {"name": "Elektrisch vermogen", "latex": "P=UI", "usage": "Vermenigvuldig de spanning over het onderdeel met de stroomsterkte daardoor.", "origin": "Energie per coulomb maal coulomb per seconde."},
+    {"name": "Energie bij constant vermogen", "latex": "E=P\\Delta t", "usage": "Vermenigvuldig vermogen in watt met de tijdsduur in seconden voor energie in joule.", "origin": "Definitie van vermogen als energieoverdracht per tijdseenheid."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Een bron voor aanhoudende stroom", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "stroom-en-weerstand", "title": "Ladingstransport en de wet van Ohm", "file": "02-stroom-en-weerstand.md", "kind": "theory"},
+    {"slug": "serie-en-parallel", "title": "Stromen en spanningen in serie en parallel", "file": "03-serie-en-parallel.md", "kind": "theory"},
+    {"slug": "kirchhoff", "title": "Knooppunten en lussen volgens Kirchhoff", "file": "04-kirchhoff.md", "kind": "theory"},
+    {"slug": "vermogen-en-energie", "title": "Elektrisch vermogen en energie", "file": "05-vermogen-en-energie.md", "kind": "theory"},
+    {"slug": "van-volta-tot-kirchhoff", "title": "Van Volta's zuil naar Kirchhoffs netwerken", "file": "06-van-volta-tot-kirchhoff.md", "kind": "history"},
+    {"slug": "practicum", "title": "Schakelingen voorspellen en meetgegevens toetsen", "file": "07-practicum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "De hele schakeling in beeld", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["volta-zuil-1800", "ohm-galvanische-kette-1827", "kirchhoff-netwerkregels-1845"],
+  "people": ["alessandro-volta", "georg-simon-ohm", "gustav-robert-kirchhoff"]
 }
