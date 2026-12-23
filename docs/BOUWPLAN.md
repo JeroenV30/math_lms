@@ -1,20 +1,27 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie, Mens & maatschappij en Taal & communicatie is het eerste deel compleet. In de drie overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 140 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie, Mens & maatschappij, Taal & communicatie en Filosofie is het eerste deel compleet. In de twee overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 138 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
 | Stap | Doel | Open modules |
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
-| 2 | De eerste delen in de drie resterende domeinen afmaken | 6 |
+| 2 | De eerste delen in de twee resterende domeinen afmaken | 4 |
 | 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 56 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **140** |
+| | **Totaal** | **138** |
 
-In stap 2 volgen nog Filosofie 02–03, Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
+In stap 2 volgen nog Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
 
-De volgende batch is Filosofie 02–03.
+De volgende batch is Technologie & informatica 02–03.
+
+## Afgerond · Wat is filosofie?
+
+Filosofie 02–03 tellen samen 16 lessen, 65 oefeningen, 30 toetsvragen en vijf diagrammen.
+
+- 02 · [Van Thales tot Aristoteles](../content/domains/filosofie/modules/02-de-griekse-start/module.json). Je reconstrueert klassieke argumenten over verandering en onderzoekt welke kenmerken bepalen of een vernieuwd waterrad nog hetzelfde rad is.
+- 03 · [Filosofie in de middeleeuwen](../content/domains/filosofie/modules/03-filosofie-in-de-middeleeuwen/module.json). Je vergelijkt verklaringen voor oorzaak en afhankelijkheid bij onder anderen Avicenna, al-Ghazali en Thomas van Aquino. Bij een denkbeeldige klok onderzoek je het verschil tussen een begin in de tijd en een grond voor het bestaan.
 
 ## Afgerond · Schrift en alfabet
 
