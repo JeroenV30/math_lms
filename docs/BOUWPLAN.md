@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 37 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 35 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 37 |
-| | **Totaal** | **37** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 35 |
+| | **Totaal** | **35** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 14–15, het deel *Filosofie van de geest*.
+De volgende batch is Filosofie 16–18, het deel *Politieke filosofie*.
+
+## Afgerond · Filosofie van de geest
+
+Filosofie 14–15 tellen samen 16 lessen, 63 oefeningen, 30 toetsvragen, 2 diagrammen en een historische illustratie uit Descartes’ *Traité de l’homme*.
+
+- 14 · [Lichaam en geest](../content/domains/filosofie/modules/14-lichaam-en-geest/module.json). Je volgt op een prent van Descartes de weg van een prikkel naar een beweging en onderzoekt welke rol de ervaring van pijn in de verklaring speelt.
+- 15 · [Bewustzijn, persoonlijke identiteit en kunstmatige intelligentie](../content/domains/filosofie/modules/15-bewustzijn-persoon-en-kunstmatige-intelligentie/module.json). Je vergelijkt twee opvolgers van een digitale museumgids. Wat zeggen hun antwoorden over herinnering, bewustzijn en de vraag of het nog dezelfde gids is?
 
 ## Afgerond · Metafysica
 
