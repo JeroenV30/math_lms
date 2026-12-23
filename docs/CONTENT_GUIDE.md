@@ -338,6 +338,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `genotype-frequency` | Geen | Varieer de allelfrequentie en vergelijk de drie verwachte genotypefrequenties in het model van Hardy en Weinberg. |
 | `thermostat` | Geen | Vergelijk bij verschillende buitentemperaturen het verloop van de kamertemperatuur met en zonder thermostaat. |
 | `wood-carbon` | Geen | Vergelijk bij verschillende droge houtmassa’s en koolstofaandelen de massa’s hout en koolstofdioxide met evenveel koolstof. |
+| `group-rates` | a, b (aantallen), na, nb (groepsgrootten), positieve gehele getallen | Vergelijk twee absolute aantallen en herleid ze tot dezelfde noemer per 1.000 of 10.000. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

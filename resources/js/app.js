@@ -32,6 +32,7 @@ import { sampleCount } from './visualisations/sample-count';
 import { genotypeFrequency } from './visualisations/genotype-frequency';
 import { thermostat } from './visualisations/thermostat';
 import { woodCarbon } from './visualisations/wood-carbon';
+import { groupRates } from './visualisations/group-rates';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -84,6 +85,7 @@ Alpine.data('sampleCount', sampleCount);
 Alpine.data('genotypeFrequency', genotypeFrequency);
 Alpine.data('thermostat', thermostat);
 Alpine.data('woodCarbon', woodCarbon);
+Alpine.data('groupRates', groupRates);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

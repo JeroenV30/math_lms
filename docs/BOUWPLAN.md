@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 84 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 81 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 6 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 3 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **84** |
+| | **Totaal** | **81** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 16–18, het deel *Micro-organismen*.
+De volgende batch is Biologie 19–21, het deel *Ecosystemen en biodiversiteit*.
+
+## Afgerond · Micro-organismen
+
+Biologie 16–18 tellen samen 24 lessen, 98 oefeningen, 45 toetsvragen, vier diagrammen en een interactieve vergelijking van absolute en relatieve aantallen.
+
+- 16 · [Bacteriën en de kiemtheorie](../content/domains/biologie/modules/16-bacterien-en-kiemtheorie/module.json). Je beoordeelt historisch bewijs voor de kiemtheorie en vergelijkt Snows Londense tellingen per waterbedrijf met dezelfde noemer.
+- 17 · [Virussen en infectieziekten](../content/domains/biologie/modules/17-virussen-en-infectieziekten/module.json). Je onderzoekt welke kenmerken van leven bij virussen passen en onderscheidt historische waarnemingen, schattingen en besluiten.
+- 18 · [Antibiotica, microbioom en biotechnologie](../content/domains/biologie/modules/18-antibiotica-microbioom-en-biotechnologie/module.json). Je vergelijkt percentages, weegt bewijs over het microbioom en onderzoekt wie baat heeft bij biotechnologische toepassingen.
 
 ## Afgerond · Planten en fotosynthese
 
