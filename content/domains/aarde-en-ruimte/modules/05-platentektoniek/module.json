@@ -3,10 +3,10 @@
   "slug": "platentektoniek",
   "title": "Platentektoniek",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1912 – 1970",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 230,
   "prerequisites": [
     3,
     4
@@ -14,9 +14,134 @@
   "topics": [
     "continental-drift",
     "seafloor-spreading",
-    "plate-tectonics"
+    "plate-tectonics",
+    "magnetic-lineations",
+    "relative-plate-motion"
   ],
-  "core_question": "Waarom werd Wegeners continentverschuiving eerst verworpen en later toch aanvaard?",
-  "summary": "Wegeners bewijs, het paleomagnetisme, de zeebodemspreiding en de synthese van de platentektoniek rond 1965.",
-  "lessons": []
+  "core_question": "Welke metingen maakten van continentverschuiving een toetsbare theorie over bewegende platen?",
+  "summary": "Je reconstrueert vroegere continentposities, leidt spreidingssnelheden af uit magnetische stroken en gebruikt bevingen en GNSS-metingen om plaatgrenzen te onderscheiden.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een oceaan die van vorm veranderde",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "sporen-op-land",
+      "title": "Een vroegere aansluiting toetsen",
+      "file": "02-sporen-op-land.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "zeebodemspreiding",
+      "title": "De leeftijd van de zeebodem",
+      "file": "03-zeebodemspreiding.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "magnetische-sporen",
+      "title": "Het magnetische archief van de oceaanbodem",
+      "file": "04-magnetische-sporen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "plaatgrenzen",
+      "title": "Plaatgrenzen herkennen",
+      "file": "05-plaatgrenzen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van Wegener tot platentektoniek",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Twee flanken en twee bevingsprofielen",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van sporen naar plaatbeweging",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt uitleggen hoe fossielen, gesteentegordels en oude klimaatsporen samen een reconstructie van continenten toetsen.",
+    "Je kunt uit afstand en ouderdom een gemiddelde spreidingssnelheid berekenen en de snelheid per flank onderscheiden van de volle spreidingssnelheid.",
+    "Je kunt afleiden welk magnetisch patroon bij symmetrische spreiding hoort en benoemen welke meting een afwijking kan verklaren.",
+    "Je kunt de ligging en dieptes van aardbevingen en de relatieve beweging van grondstations gebruiken om plaatgrenzen te onderscheiden.",
+    "Je kunt aanwijzen waarom Wegeners voorstelling omstreden bleef en hoe onafhankelijk oceaanbewijs in de moderne theorie samenkwam."
+  ],
+  "glossary": [
+    {
+      "term": "Continentverschuiving",
+      "definition": "Verandering van de onderlinge ligging van continenten in de geologische tijd."
+    },
+    {
+      "term": "Lithosfeer",
+      "definition": "De stijve buitenlaag van de aarde, bestaande uit de korst en het stijve bovenste deel van de mantel."
+    },
+    {
+      "term": "Asthenosfeer",
+      "definition": "Het relatief gemakkelijk vervormbare deel van de bovenmantel onder de lithosfeer."
+    },
+    {
+      "term": "Zeebodemspreiding",
+      "definition": "Vorming van nieuwe oceaankorst bij een rug en transport daarvan met de platen van de rugas af."
+    },
+    {
+      "term": "Magnetische anomalie",
+      "definition": "Verschil tussen een gemeten magneetveld en een gekozen referentieveld."
+    },
+    {
+      "term": "Polariteit",
+      "definition": "De richtingstoestand van het aardmagnetische veld, normaal zoals nu of omgekeerd."
+    },
+    {
+      "term": "Volle spreidingssnelheid",
+      "definition": "Snelheid waarmee de twee flanken van een rug dwars op de as uit elkaar gaan."
+    },
+    {
+      "term": "Subductie",
+      "definition": "Proces waarbij een plaat aan een convergerende grens onder een andere plaat duikt en in de mantel zakt."
+    },
+    {
+      "term": "Transformgrens",
+      "definition": "Plaatgrens waar de relatieve beweging hoofdzakelijk zijdelings langs het contact verloopt."
+    },
+    {
+      "term": "GNSS",
+      "definition": "Satellietnavigatiesysteem waarmee grondstations regelmatig hun positie kunnen bepalen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Diepte bij verticale echo",
+      "latex": "d = \\frac{c\\,t}{2}",
+      "usage": "Met gemiddelde geluidssnelheid c en gemeten heen-en-terugtijd t bepaal je de diepte onder de zender."
+    },
+    {
+      "name": "Spreidingssnelheid van een flank",
+      "latex": "v = \\frac{d}{t}",
+      "usage": "Neem de afstand d dwars op de rugas en de vormingsouderdom t, als het gesteente bij de rug ontstond en de as bekend is."
+    },
+    {
+      "name": "Volle spreiding bij symmetrie",
+      "latex": "v_{\\mathrm{vol}} = 2\\,v_{\\mathrm{flank}}",
+      "usage": "Bij gelijke snelheden van beide flanken is de onderlinge verwijdering tweemaal de snelheid van één flank."
+    }
+  ],
+  "timeline": [
+    "wegener-continentverschuiving-1912",
+    "hess-oceaanbekkens-1962",
+    "vine-matthews-zeebodemmagnetisme-1963"
+  ],
+  "people": [
+    "alfred-wegener"
+  ]
 }

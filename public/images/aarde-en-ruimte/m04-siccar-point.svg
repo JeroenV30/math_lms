@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 365" role="img" aria-labelledby="title description">
+  <title id="title">Schematische doorsnede van de hoekdiscordantie bij Siccar Point</title>
+  <desc id="description">Een onregelmatig erosievlak kapt steile lagen af. Zwak hellende jongere lagen bedekken het vlak. Brokken van het oudere gesteente liggen bij de basis van de jongere afzetting.</desc>
+  <defs>
+    <clipPath id="old-beds">
+      <path d="M75 199 128 184 169 196 218 185 260 195 310 204 355 195 412 208 466 212 542 226 542 304 75 304Z"/>
+    </clipPath>
+    <clipPath id="young-beds">
+      <path d="M75 101 542 142 542 226 466 212 412 208 355 195 310 204 260 195 218 185 169 196 128 184 75 199Z"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="638" height="363" rx="14" fill="#faf8f3"/>
+  <g fill="#1f2933" font-family="system-ui, sans-serif">
+    <text x="32" y="40" font-weight="700" font-size="24">Siccar Point</text>
+    <text x="32" y="69" font-size="18">Doorsnede, niet op schaal</text>
+  </g>
+  <g clip-path="url(#old-beds)">
+    <path d="M60 167H556V318H60Z" fill="#dae3f9"/>
+    <path d="M68 165 82 311M104 165 118 311M140 165 154 311M176 165 190 311M212 165 226 311M248 165 262 311M284 165 298 311M320 165 334 311M356 165 370 311M392 165 406 311M428 165 442 311M464 165 478 311M500 165 514 311M536 165 550 311" fill="none" stroke="#3b5bdb" stroke-width="2.5"/>
+  </g>
+  <g clip-path="url(#young-beds)">
+    <path d="M60 89H560V239H60Z" fill="#e9cda6"/>
+    <path d="M65 122 550 166M65 145 550 189M65 168 550 212" fill="none" stroke="#9c6b30" stroke-width="2.5"/>
+  </g>
+  <path d="M75 101 542 142V304H75Z" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <path d="M75 199 128 184 169 196 218 185 260 195 310 204 355 195 412 208 466 212 542 226" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <g fill="#dae3f9" stroke="#3b5bdb" stroke-width="1.5">
+    <path d="m105 181 12-10 15 7-11 5Z"/>
+    <path d="m209 176 9-9 12 4-2 9Z"/>
+    <path d="m297 197 8-11 13 3-4 9Z"/>
+    <path d="m439 207 8-11 11 4-1 8Z"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600">
+    <rect x="245" y="134" width="175" height="29" rx="5" fill="#faf8f3"/>
+    <text x="254" y="154" fill="#65451f">Jongere lagen</text>
+    <rect x="102" y="251" width="153" height="29" rx="5" fill="#faf8f3"/>
+    <text x="110" y="271" fill="#283f9f">Oudere lagen</text>
+    <path d="M491 266 492 223" fill="none" stroke="#1f2933" stroke-width="2"/>
+    <circle cx="492" cy="217" r="3" fill="#1f2933"/>
+    <rect x="421" y="265" width="178" height="29" rx="5" fill="#faf8f3"/>
+    <text x="429" y="285" fill="#1f2933">Erosievlak</text>
+  </g>
+</svg>

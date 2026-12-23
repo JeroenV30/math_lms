@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 111 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 108 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 33 |
+| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 30 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **111** |
+| | **Totaal** | **108** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Aarde & ruimte 03–04, het begin van *Gesteenten en platentektoniek*.
+De volgende batch is Aarde & ruimte 06, het slot van *Gesteenten en platentektoniek*.
+
+## Afgerond · Van mineralen tot bewegende platen
+
+Aarde & ruimte 03–05 tellen samen 24 lessen, 98 oefeningen, 45 toetsvragen, zeven diagrammen, een veldfoto en een interactief model.
+
+- 03 · [Mineralen, gesteenten en de gesteentekringloop](../content/domains/aarde-en-ruimte/modules/03-mineralen-en-gesteenten/module.json). Je gebruikt krasproeven en korrelmetingen om mogelijke ontstaanswijzen van gesteenten te vergelijken.
+- 04 · [Lagen, fossielen en diepe tijd](../content/domains/aarde-en-ruimte/modules/04-lagen-fossielen-en-diepe-tijd/module.json). Je herkent ontbrekende tijd bij Siccar Point en toetst met aslagen en fossielen of twee boorprofielen bij elkaar passen.
+- 05 · [Platentektoniek](../content/domains/aarde-en-ruimte/modules/05-platentektoniek/module.json). Je reconstrueert plaatbewegingen uit gesteentegordels en magnetische stroken. In het interactieve model laat je de twee flanken van een oceaanrug met verschillende snelheden bewegen.
 
 ## Afgerond · Moderne natuurkunde
 
