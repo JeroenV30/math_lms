@@ -3,10 +3,10 @@
   "slug": "chemische-bindingen-en-molecuulstructuur",
   "title": "Chemische bindingen en molecuulstructuur",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Twintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 220,
   "prerequisites": [
     11
   ],
@@ -17,5 +17,136 @@
   ],
   "core_question": "Waarom houden atomen elkaar vast, en waarom bepaalt de vorm van een molecuul zijn eigenschappen?",
   "summary": "Ionbinding, covalente binding en metaalbinding, lewisstructuren, molecuulvorm en de intermoleculaire krachten achter kook- en smeltpunten.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Van elektronenpunten naar de vorm van water",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "binding-in-stoffen",
+      "title": "Ionbinding, covalente binding en metaalbinding",
+      "file": "02-binding-in-stoffen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lewisstructuren",
+      "title": "Lewisstructuren en formele lading",
+      "file": "03-lewisstructuren.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "vorm-en-polariteit",
+      "title": "Molecuulvorm en polariteit",
+      "file": "04-vorm-en-polariteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "krachten-tussen-moleculen",
+      "title": "Krachten tussen moleculen",
+      "file": "05-krachten-tussen-moleculen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van lewistekening naar gemeten structuur",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-water",
+      "title": "Practicum: toets de geometrie van water",
+      "file": "07-practicum-water.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt ionbinding, covalente binding en metaalbinding verbinden met structuur en elektrische geleiding.",
+    "Je kunt een lewisstructuur opbouwen en controleren met het budget voor valentie-elektronen en met formele ladingen.",
+    "Je kunt met VSEPR een molecuulvorm voorspellen en met dipoolvectoren de polariteit beoordelen.",
+    "Je kunt dispersie, permanente dipoolinteracties en waterstofbruggen herkennen en toepassen bij een vergelijking van faseovergangen.",
+    "Je kunt een voorspelde structuurhoek vergelijken met spectroscopische gegevens en de onzekerheid meewegen in je conclusie.",
+    "Je kunt uitleggen hoe elektronenboekhouding en structuurbepaling verschillende vragen over een molecuul beantwoorden."
+  ],
+  "glossary": [
+    {
+      "term": "Ionbinding",
+      "definition": "Samenhang door elektrostatische aantrekking tussen tegengesteld geladen ionen."
+    },
+    {
+      "term": "Covalente binding",
+      "definition": "Binding waarbij elektronen door twee atomen worden gedeeld."
+    },
+    {
+      "term": "Metaalbinding",
+      "definition": "Samenhang van positieve atoomrompen en over het metaal gedelokaliseerde elektronen."
+    },
+    {
+      "term": "Lewisstructuur",
+      "definition": "Tekening van atoomverbindingen, gedeelde en vrije valentie-elektronenparen en eventuele formele ladingen."
+    },
+    {
+      "term": "Formele lading",
+      "definition": "Lading in een lewisstructuur waarbij de elektronen van iedere binding half om half aan de twee atomen worden toegewezen."
+    },
+    {
+      "term": "Resonantie",
+      "definition": "Beschrijving waarin meerdere lewisbijdragen samen één elektronenverdeling weergeven."
+    },
+    {
+      "term": "VSEPR",
+      "definition": "Model dat molecuulvormen voorspelt uit de ruimtelijke rangschikking van elektronenrijke gebieden rond een atoom."
+    },
+    {
+      "term": "Dipoolmoment",
+      "definition": "Vectorgrootheid die de omvang en richting van een elektrische ladingsscheiding beschrijft."
+    },
+    {
+      "term": "Londondispersie",
+      "definition": "Aantrekking door gecorreleerde tijdelijke fluctuaties van elektronenwolken."
+    },
+    {
+      "term": "Waterstofbrug",
+      "definition": "Richtingsgevoelige aantrekking van een geschikte donorgroep met gebonden waterstof tot een elektronenrijke acceptor."
+    },
+    {
+      "term": "Evenwichtsgeometrie",
+      "definition": "Rangschikking van de kernen bij een minimum van de potentiële energie van het molecuul."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Formele lading",
+      "latex": "q_\\mathrm{f}/e = V-N-B/2",
+      "usage": "Verdeel bindingselektronen gelijk en controleer de totale formele lading.",
+      "origin": "Elektronenboekhouding van een lewisstructuur."
+    },
+    {
+      "name": "Dipoolmoment van twee puntladingen",
+      "latex": "p=qr",
+      "usage": "Bepaal de grootte voor tegengestelde ladingen van grootte q en onderlinge afstand r.",
+      "origin": "Definitie van het elektrisch dipoolmoment, toegepast op twee puntladingen."
+    },
+    {
+      "name": "Optelling van twee gelijke bindingsdipolen",
+      "latex": "p_\\mathrm{net}=2p_b\\cos(\\theta/2)",
+      "usage": "Bepaal de resultante voor twee bijdragen van gelijke grootte onder een hoek.",
+      "origin": "Projectie langs de bissectrice."
+    }
+  ],
+  "timeline": [
+    "lewis-gedeeld-elektronenpaar-1916",
+    "gillespie-nyholm-stereochemie-1957",
+    "hoy-bunker-waterhoek-1979"
+  ],
+  "people": [
+    "gilbert-newton-lewis"
+  ]
 }

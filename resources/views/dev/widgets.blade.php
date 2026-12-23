@@ -26,6 +26,7 @@
         'moon-phases' => ['angle' => 60],
         'position-control' => [],
         'cart-collision' => [],
+        'ionisation' => ['pairs' => 'Li,5.39,Na,5.14;Be,9.32,Mg,7.65;B,8.30,Al,5.99;C,11.26,Si,8.15;N,14.53,P,10.49;O,13.62,S,10.36;F,17.42,Cl,12.97;Ne,21.56,Ar,15.76'],
         'rate-comparison' => ['times' => '0;1;2;4;8', 'a' => '10;14;18;24;28', 'b' => '0;6;12;20;25', 'quantity' => 'Hoeveelheid', 'unit' => 'µmol', 'timeunit' => 'min'],
         'stats' => ['values' => '4; 6; 6; 7; 9; 30'],
         'powers' => ['base' => 2, 'max' => 10],
@@ -53,7 +54,7 @@
                     $name = trim($name);
                     $directive = '{'.'{ widget: '.$name.$args.' }'.'}';
                 @endphp
-                <code class="rounded bg-mist px-2 py-1 text-sm text-ink">{{ $directive }}</code>
+                <code class="rounded bg-mist px-2 py-1 text-sm text-ink [overflow-wrap:anywhere]">{{ $directive }}</code>
                 @include('widgets.'.$name, ['params' => $params])
             </section>
         @endforeach

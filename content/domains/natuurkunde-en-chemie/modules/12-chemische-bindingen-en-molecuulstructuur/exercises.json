@@ -1,0 +1,938 @@
+{
+  "exercises": [
+    {
+      "id": "12-001",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een modelstof heeft één binding per molecuul. De dissociatie-energie is $180{,}0\\ \\mathrm{kJ/mol}$. Welke energie in kJ kost het in dit model om alle bindingen in $0{,}0250\\ \\mathrm{mol}$ te verbreken?",
+      "answer": 4.5,
+      "solution": [
+        "$E=(0{,}0250\\ \\mathrm{mol})(180{,}0\\ \\mathrm{kJ/mol})=4{,}50\\ \\mathrm{kJ}$."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": 4500,
+          "message": "Het getal 4500 hoort bij J. Deel door 1000 voor kJ."
+        }
+      ],
+      "unit": "kJ",
+      "hints": [
+        "Vermenigvuldig de hoeveelheid stof met de energie per mol."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een modelcurve van de potentiële energie van twee gebonden atomen heeft bij een eindige kernafstand een minimum en loopt rechts daarvan op naar nul. Welke uitspraak geldt bij het minimum?",
+      "answer": "De kracht langs de kernlijn is nul.",
+      "solution": [
+        "De helling is nul. Voor scheiding moet de energie stijgen tot de waarde van de gescheiden toestand."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": "De atomen gaan bij een kleine uitwijking verder uiteen.",
+          "message": "Op de oplopende rechterkant werkt de kracht terug naar het minimum."
+        },
+        {
+          "answer": "De kracht langs de kernlijn wijst naar grotere afstand.",
+          "message": "Op de minimumpositie geeft de horizontale raaklijn nul kracht langs de kernlijn."
+        },
+        {
+          "answer": "De benodigde energie voor scheiding is nul.",
+          "message": "Het energieverschil tot de gescheiden toestand blijft positief."
+        }
+      ],
+      "choices": [
+        "De atomen gaan bij een kleine uitwijking verder uiteen.",
+        "De kracht langs de kernlijn wijst naar grotere afstand.",
+        "De kracht langs de kernlijn is nul.",
+        "De benodigde energie voor scheiding is nul."
+      ],
+      "hints": [
+        "Maak onderscheid tussen de helling van de curve en de hoogte van het minimum."
+      ]
+    },
+    {
+      "id": "12-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een stukje calciumchloride bevat 80 calciumionen $\\mathrm{Ca}^{2+}$. Er zijn verder alleen chloride-ionen $\\mathrm{Cl}^{-}$. Hoeveel chloride-ionen bevat dit elektrisch neutrale stukje? Geef een geheel aantal ionen.",
+      "answer": 160,
+      "solution": [
+        "$+160e+N(-e)=0$, dus $N=160$ chloride-ionen."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Ieder calciumion heeft lading +2e. Er zijn twee chloride-ionen per calciumion nodig."
+        }
+      ],
+      "unit": "ionen",
+      "hints": [
+        "Welke totale positieve lading hebben de calciumionen?"
+      ]
+    },
+    {
+      "id": "12-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een elektrisch neutrale formule-eenheid van aluminiumoxide bestaat uit twee $\\mathrm{Al}^{3+}$-ionen en een aantal $\\mathrm{O}^{2-}$-ionen. Hoeveel oxide-ionen zijn nodig? Geef een geheel aantal ionen.",
+      "answer": 3,
+      "solution": [
+        "Twee aluminiumionen geven $+6e$. Drie oxide-ionen leveren samen $-6e$."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De totale positieve lading is +6e, maar elk oxide-ion neutraliseert er 2e van."
+        }
+      ],
+      "unit": "ionen",
+      "hints": [
+        "Tel ladingen op in eenheden van e."
+      ]
+    },
+    {
+      "id": "12-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welk model verklaart waarom gesmolten natriumchloride een elektrische stroom kan dragen?",
+      "answer": "Natriumionen en chloride-ionen kunnen netto door de smelt bewegen.",
+      "solution": [
+        "Een veld stuurt beide soorten geladen ionen in tegengestelde richtingen. Beide stromen dragen bij."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": "De vaste roosterposities worden talrijker en maken transport mogelijk.",
+          "message": "De vaste roosterorde verdwijnt grotendeels bij het smelten."
+        },
+        {
+          "answer": "Vrije elektronen bewegen tussen neutrale zoutmoleculen.",
+          "message": "Het relevante transport in de zoutsmelt berust op ionen."
+        },
+        {
+          "answer": "Elk natriumion neemt tijdens het transport een chloride-ion mee.",
+          "message": "Een gezamenlijk neutraal paar zou per saldo geen lading vervoeren."
+        }
+      ],
+      "choices": [
+        "De vaste roosterposities worden talrijker en maken transport mogelijk.",
+        "Vrije elektronen bewegen tussen neutrale zoutmoleculen.",
+        "Elk natriumion neemt tijdens het transport een chloride-ion mee.",
+        "Natriumionen en chloride-ionen kunnen netto door de smelt bewegen."
+      ],
+      "hints": [
+        "Welke deeltjes dragen elektrische lading?"
+      ]
+    },
+    {
+      "id": "12-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke beschrijving van een vast stukje koper past bij metaalbinding en elektrische geleiding?",
+      "answer": "Positieve atoomrompen vormen een rooster met gedelokaliseerde elektronen.",
+      "solution": [
+        "De roosterstructuur blijft bestaan en een deel van de elektronen kan netto door het materiaal bewegen."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ],
+      "feedback": [
+        {
+          "answer": "Koperionen wisselen van roosterplaats om alle stroom te dragen.",
+          "message": "De atoomrompen hoeven hun sites voor gewone stroomgeleiding niet te wisselen."
+        },
+        {
+          "answer": "Koper bestaat uit geïsoleerde moleculen die zich onder een veld richten.",
+          "message": "Vast koper bestaat uit een uitgebreid metaalrooster."
+        },
+        {
+          "answer": "Alle valentie-elektronen blijven tijdens geleiding aan afzonderlijke atomen gebonden.",
+          "message": "Een elektrische stroom vereist netto verplaatsing van lading over afstand."
+        }
+      ],
+      "choices": [
+        "Positieve atoomrompen vormen een rooster met gedelokaliseerde elektronen.",
+        "Koperionen wisselen van roosterplaats om alle stroom te dragen.",
+        "Koper bestaat uit geïsoleerde moleculen die zich onder een veld richten.",
+        "Alle valentie-elektronen blijven tijdens geleiding aan afzonderlijke atomen gebonden."
+      ]
+    },
+    {
+      "id": "12-007",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een nieuw vast materiaal geleidt bij kamertemperatuur. Geef twee plausibele structuren en stel een vervolgmeting voor waarmee je het onderscheid scherper maakt.",
+      "answer": "Vergelijk een metaalmodel en een gelaagd covalent model. Meet de geleiding langs en loodrecht op de lagen en benoem wat deze vergelijking wel en niet kan vaststellen.",
+      "solution": [
+        "Een metaal met beweeglijke elektronen kan geleiden. Een gelaagd covalent materiaal zoals grafiet kan dat ook. Sterke richtingsafhankelijkheid kan bij een aantoonbaar gelaagde structuur wijzen op transport vooral binnen de lagen. Eén meting beslist niet definitief, omdat ook metalen richtingsafhankelijk kunnen reageren."
+      ],
+      "topics": [
+        "chemical-bonds"
+      ]
+    },
+    {
+      "id": "12-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zuurstof levert 6 en waterstof 1 valentie-elektron als neutraal atoom. Hoeveel valentie-elektronen staan er in de lewisboekhouding van $\\mathrm{OH}^{-}$? Geef een geheel aantal elektronen.",
+      "answer": 8,
+      "solution": [
+        "De som voor de neutrale atomen is 7. De negatieve lading voegt één elektron toe."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Een negatieve lading betekent een extra elektron."
+        }
+      ],
+      "unit": "elektronen",
+      "hints": [
+        "Reken eerst het aantal uit voor de neutrale atomen samen."
+      ]
+    },
+    {
+      "id": "12-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "H levert 1 en O levert 6 valentie-elektronen als neutraal atoom. Hoeveel valentie-elektronen bevat het budget van $\\mathrm{H_3O}^{+}$? Geef een geheel aantal elektronen.",
+      "answer": 8,
+      "solution": [
+        "$3\\times1+6-1=8$ elektronen."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Bij een positief ion is er een elektron minder dan bij de som van de neutrale atomen."
+        }
+      ],
+      "unit": "elektronen",
+      "hints": [
+        "Let op het teken van de ionlading."
+      ]
+    },
+    {
+      "id": "12-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In de lewisstructuur van stikstofgas staat $\\mathrm{N{\\equiv}N}$ en is op elk N-atoom één vrij paar getekend. Hoeveel elektronen staan in het totale budget van de getekende structuur? Geef een geheel aantal elektronen.",
+      "answer": 10,
+      "solution": [
+        "De drievoudige binding bevat zes elektronen. De twee vrije paren leveren er vier, samen tien."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Zestien krijg je als je de lokale octetten optelt. Gedeelde elektronen horen slechts eenmaal in het totale budget."
+        }
+      ],
+      "unit": "elektronen",
+      "hints": [
+        "Tel de elektronen achter één bindingsstreep."
+      ]
+    },
+    {
+      "id": "12-011",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden deze werkwijze voor de lewisstructuur van koolstofdioxide. Begin bij de informatie uit de formule en volg het elektronenbudget tot de schilcontrole.",
+      "answer": [
+        "Bepaal het totale elektronenbudget.",
+        "Verbind C met beide O-atomen via één streep.",
+        "Vul de octetten van beide O-atomen met vrije paren.",
+        "Maak aan beide kanten een vrij paar tot een gedeeld paar."
+      ],
+      "solution": [
+        "Eerst budget en skelet. De uitdeling geeft volle zuurstofoctetten, maar een onvolledig octet rond C. Twee extra gedeelde paren lossen dat op zonder elektronen toe te voegen."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Verbind C met beide O-atomen via één streep.",
+            "Bepaal het totale elektronenbudget.",
+            "Vul de octetten van beide O-atomen met vrije paren.",
+            "Maak aan beide kanten een vrij paar tot een gedeeld paar."
+          ],
+          "message": "Bepaal eerst hoeveel elektronen de hele tekening mag bevatten."
+        }
+      ],
+      "hints": [
+        "Begin bij de informatie die je kunt vastleggen zonder een streep te trekken."
+      ]
+    },
+    {
+      "id": "12-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een O-atoom met 6 valentie-elektronen in vrije toestand heeft in een lewisbijdrage één enkelvoudige binding en drie vrije paren. Wat is zijn formele lading in eenheden van $e$?",
+      "answer": -1,
+      "solution": [
+        "De formele elektrontoewijzing is $6+1=7$. Daarmee is $q_\\mathrm{f}/e=6-7=-1$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "Voor de formele lading krijgt dit O-atoom ook één elektron uit het bindende paar."
+        }
+      ],
+      "unit": "e"
+    },
+    {
+      "id": "12-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De formele lading van O in de gebruikelijke lewistekening van water is nul. Welke conclusie over de O–H-binding is gerechtvaardigd?",
+      "answer": "Een scheve elektronenverdeling blijft mogelijk.",
+      "solution": [
+        "De formele lading berust op een gelijke boekhoudkundige verdeling. De werkelijke verdeling kan naar O zijn verschoven."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "Beide gedeelde elektronen liggen altijd tussen de kernen.",
+          "message": "Een formele toewijzing geeft geen exacte plaats van een elektron."
+        },
+        {
+          "answer": "Het dipoolmoment van water is door deze telling nul.",
+          "message": "Het dipoolmoment hangt af van de werkelijke verdeling en de vorm."
+        },
+        {
+          "answer": "Zuurstof en waterstof hebben dezelfde elektronegativiteit.",
+          "message": "Elektronegativiteiten volgen uit ander bewijs dan de formele lading."
+        }
+      ],
+      "choices": [
+        "Beide gedeelde elektronen liggen altijd tussen de kernen.",
+        "Een scheve elektronenverdeling blijft mogelijk.",
+        "Het dipoolmoment van water is door deze telling nul.",
+        "Zuurstof en waterstof hebben dezelfde elektronegativiteit."
+      ]
+    },
+    {
+      "id": "12-014",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In elke van drie equivalente lewisbijdragen van carbonaat heeft één C–O-contact orde 2 en hebben de andere orde 1. Bereken voor één gekozen contact de gemiddelde getekende bindingsorde, afgerond op twee decimalen.",
+      "answer": 1.33,
+      "solution": [
+        "Een gekozen contact heeft in één bijdrage orde 2, in twee bijdragen orde 1. Dat geeft (2 + 1 + 1)/3 ≈ 1,33."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 1.67,
+          "message": "Je hebt voor één contact tweemaal orde 2 geteld. Dat contact is maar één keer dubbel getekend."
+        }
+      ],
+      "unit": "dimensieloos",
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Alle drie C–O-afstanden in een carbonaation zijn in een symmetrische omgeving gelijk. Welke interpretatie past bij drie equivalente lewisbijdragen?",
+      "answer": "De drie C–O-contacten zijn gemiddeld equivalent door delokalisatie.",
+      "solution": [
+        "Samen beschrijven de bijdragen een verdeling met drie equivalente contacten."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "De dubbele binding wisselt steeds op een meetbare frequentie van plaats.",
+          "message": "Resonantietekeningen zijn bijdragen aan één beschrijving van de toestand."
+        },
+        {
+          "answer": "De drie zuurstofatomen moeten drie verschillende formele ladingen hebben.",
+          "message": "De equivalentie betreft de volledige structuur. In een individuele bijdrage staan er twee gelijke formele ladingen op O."
+        },
+        {
+          "answer": "De drie C–O-contacten zijn allemaal permanente dubbele bindingen.",
+          "message": "Drie dubbele bindingen zouden koolstof in de tekening meer dan acht elektronen geven."
+        }
+      ],
+      "choices": [
+        "De dubbele binding wisselt steeds op een meetbare frequentie van plaats.",
+        "De drie zuurstofatomen moeten drie verschillende formele ladingen hebben.",
+        "De drie C–O-contacten zijn gemiddeld equivalent door delokalisatie.",
+        "De drie C–O-contacten zijn allemaal permanente dubbele bindingen."
+      ]
+    },
+    {
+      "id": "12-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een centraal atoom heeft twee enkelvoudige bindingen, één dubbele binding en één vrij paar. Hoeveel elektronenrijke gebieden tel je rond dit atoom in VSEPR? Geef een geheel aantal gebieden.",
+      "answer": 4,
+      "solution": [
+        "Dubbelen en enkelen tellen ieder eenmaal per richting. De drie bindingsrichtingen plus één vrij paar maken vier gebieden."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "De twee paren van de dubbele binding wijzen naar dezelfde buur en vormen samen één gebied."
+        }
+      ],
+      "unit": "gebieden"
+    },
+    {
+      "id": "12-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee ideale tetraëderrichtingen hebben een inproduct van $-1$ als de vectorlengtes beide $\\sqrt{3}$ zijn. Bereken de hoek tussen de richtingen in graden op één decimaal.",
+      "answer": 109.5,
+      "solution": [
+        "$\\cos\\theta=-1/(\\sqrt{3}\\sqrt{3})=-1/3$. Dan is $\\theta\\approx109{,}5^\\circ$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 70.5,
+          "message": "De hoek is stomp omdat het inproduct negatief is."
+        }
+      ],
+      "unit": "°",
+      "tolerance": 0.05
+    },
+    {
+      "id": "12-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een centraal atoom heeft in een VSEPR-model drie enkelvoudige bindingen en één vrij paar. Welke vorm maken de atoomkernen?",
+      "answer": "Trigonaal piramidaal",
+      "solution": [
+        "De vier gebieden volgen ongeveer tetraëderrichtingen. Drie daarvan hebben buitenkernen, die met het centrale atoom een piramide vormen."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "Vlak trigonaal",
+          "message": "Dit past bij drie bindingsgebieden zonder vrij paar."
+        },
+        {
+          "answer": "Tetraëdrisch",
+          "message": "De term tetraëdrisch past bij de vier gebieden. Eén richting heeft hier geen buitenkern."
+        },
+        {
+          "answer": "T-vormig",
+          "message": "Een T-vorm volgt niet uit drie bindingsrichtingen in vier tetraëdrische gebieden."
+        }
+      ],
+      "choices": [
+        "Vlak trigonaal",
+        "Trigonaal piramidaal",
+        "Tetraëdrisch",
+        "T-vormig"
+      ]
+    },
+    {
+      "id": "12-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een lineair molecuul X–Y–X heeft twee even grote bindingsdipolen. Welke conclusie volgt uit het vectoroptelmodel?",
+      "answer": "De netto dipool is nul.",
+      "solution": [
+        "De vectoren hebben gelijke grootte en tegengestelde richting."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "De netto dipool is langszij gericht.",
+          "message": "Beide vectoren liggen langs de molecuulas, dus geen van beide heeft een dwarse component."
+        },
+        {
+          "answer": "De netto dipool heeft de grootte van één bijdrage.",
+          "message": "De bijdrage van de tweede vector heft de eerste op."
+        },
+        {
+          "answer": "De netto dipool is tweemaal zo groot als één bijdrage.",
+          "message": "Optelling van groottes geldt wanneer de vectoren dezelfde kant op wijzen."
+        }
+      ],
+      "choices": [
+        "De netto dipool is langszij gericht.",
+        "De netto dipool heeft de grootte van één bijdrage.",
+        "De netto dipool is nul.",
+        "De netto dipool is tweemaal zo groot als één bijdrage."
+      ]
+    },
+    {
+      "id": "12-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee puntladingen hebben elk grootte $3{,}0\\times10^{-20}\\ \\mathrm C$ en liggen $0{,}100\\ \\mathrm{nm}$ uit elkaar. De tekens zijn tegengesteld. Geef hun dipoolmoment in D op twee decimalen. Gebruik $1\\ \\mathrm{D}=3{,}336\\times10^{-30}\\ \\mathrm{C\\,m}$.",
+      "answer": 0.9,
+      "solution": [
+        "$p=(3{,}0\\times10^{-20}\\ \\mathrm C)(1{,}00\\times10^{-10}\\ \\mathrm m)=3{,}0\\times10^{-30}\\ \\mathrm{C\\,m}\\approx0{,}90\\ \\mathrm D$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 9.0,
+          "message": "Een tiende nanometer is één maal tien tot de macht min tien meter."
+        }
+      ],
+      "unit": "D",
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-021",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een dipoolmoment is $2{,}50\\ \\mathrm D$. Gebruik $1\\ \\mathrm D=3{,}336\\times10^{-30}\\ \\mathrm{C\\,m}$. Geef de grootte in eenheden van $10^{-30}\\ \\mathrm{C\\,m}$ op twee decimalen.",
+      "answer": 8.34,
+      "solution": [
+        "$2{,}50\\times3{,}336=8{,}34$ in de gevraagde eenheid."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 0.75,
+          "message": "Een waarde in debye vermenigvuldig je met de omrekenfactor om een dipoolmoment in coulombmeter te krijgen."
+        }
+      ],
+      "unit": "10⁻³⁰ C·m",
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee bindingsdipolen van elk $1{,}20\\ \\mathrm D$ maken een hoek van $120^\\circ$. Bereken het netto dipoolmoment in D op twee decimalen.",
+      "answer": 1.2,
+      "solution": [
+        "$p_\\mathrm{net}=2(1{,}20\\ \\mathrm D)\\cos(60^\\circ)=1{,}20\\ \\mathrm D$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 2.4,
+          "message": "Alleen de componenten langs de bissectrice tellen op. Reken met de halve hoek."
+        }
+      ],
+      "unit": "D",
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een symmetrisch gebogen molecuul heeft in een optelmodel twee even grote bindingsdipolen. De bindingshoek wordt groter, terwijl de bijdragen gelijk blijven. Wat gebeurt er met de netto dipoolgrootte?",
+      "answer": "Ze wordt kleiner.",
+      "solution": [
+        "De projecties langs de bissectrice worden kleiner als de halve hoek toeneemt tot negentig graden."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "Ze blijft precies gelijk.",
+          "message": "De richting van de bijdragen verandert. Daarmee veranderen ook hun componenten."
+        },
+        {
+          "answer": "Ze wordt groter.",
+          "message": "De cosinus van de halve hoek neemt af voor hoeken tussen nul en negentig graden."
+        },
+        {
+          "answer": "Ze is steeds nul.",
+          "message": "Pas bij de gestrekte vorm heffen gelijke tegengestelde bijdragen elkaar op."
+        }
+      ],
+      "choices": [
+        "Ze wordt kleiner.",
+        "Ze blijft precies gelijk.",
+        "Ze wordt groter.",
+        "Ze is steeds nul."
+      ]
+    },
+    {
+      "id": "12-024",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Voor twee deeltjes geldt in een dispersiemodel $|U|\\propto1/r^6$. Bij $0{,}40\\ \\mathrm{nm}$ is $|U|=32{,}0\\ \\mathrm{zJ}$. Hoe groot is $|U|$ bij $0{,}80\\ \\mathrm{nm}$ in zJ, afgerond op twee decimalen? Een zeptojoule is $10^{-21}\\ \\mathrm J$.",
+      "answer": 0.5,
+      "solution": [
+        "Verdubbeling van de afstand deelt $|U|$ door $2^6=64$. De uitkomst is $0{,}50\\ \\mathrm{zJ}$."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "De energie is in dit model omgekeerd evenredig met de zesde macht van de afstand."
+        }
+      ],
+      "unit": "zJ",
+      "tolerance": 0.005
+    },
+    {
+      "id": "12-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Argonatomen hebben geen permanent dipoolmoment. Welke interactie kan toch aantrekking tussen twee neutrale argonatomen verklaren?",
+      "answer": "Londondispersie door samenhangende fluctuaties",
+      "solution": [
+        "Samenhang tussen tijdelijke ladingsverdelingen verlaagt gemiddeld de energie."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ],
+      "feedback": [
+        {
+          "answer": "Ionbinding door permanente argonionen",
+          "message": "De gegeven argonatomen zijn neutraal."
+        },
+        {
+          "answer": "Permanente dipool-dipoolaantrekking",
+          "message": "Een permanente dipool ontbreekt bij een neutraal argonatoom."
+        },
+        {
+          "answer": "Covalente koppeling via een gedeeld paar in de grondtoestand",
+          "message": "De gewone aantrekking tussen argonatomen bij condensatie vereist geen gedeeld bindend elektronenpaar."
+        }
+      ],
+      "choices": [
+        "Ionbinding door permanente argonionen",
+        "Permanente dipool-dipoolaantrekking",
+        "Covalente koppeling via een gedeeld paar in de grondtoestand",
+        "Londondispersie door samenhangende fluctuaties"
+      ]
+    },
+    {
+      "id": "12-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Ethanol $\\mathrm{CH_3CH_2OH}$ en dimethylether $\\mathrm{CH_3OCH_3}$ bevatten een zuurstof met vrije paren. Wat onderscheidt ethanol in een eenvoudige analyse van conventionele waterstofbruggen tussen gelijke moleculen?",
+      "answer": "Ethanol kan via O–H aan een ander ethanolmolecuul doneren.",
+      "solution": [
+        "Ethanol heeft naast een acceptor ook een O–H-donor. Dimethylether heeft hier alleen een acceptor."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ],
+      "feedback": [
+        {
+          "answer": "Ethanol heeft geen vrij elektronenpaar als acceptor.",
+          "message": "De zuurstof in ethanol heeft vrije paren die als acceptor kunnen optreden."
+        },
+        {
+          "answer": "Ether heeft een O–H-donor aan zijn centrale zuurstof.",
+          "message": "De formule van ether bevat geen H aan O."
+        },
+        {
+          "answer": "Ethanol verbindt moleculen uitsluitend door waterstofbruggen.",
+          "message": "Dispersie en andere aantrekking kunnen blijven bijdragen."
+        }
+      ],
+      "choices": [
+        "Ethanol kan via O–H aan een ander ethanolmolecuul doneren.",
+        "Ethanol heeft geen vrij elektronenpaar als acceptor.",
+        "Ether heeft een O–H-donor aan zijn centrale zuurstof.",
+        "Ethanol verbindt moleculen uitsluitend door waterstofbruggen."
+      ]
+    },
+    {
+      "id": "12-027",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Een onderzoeker wil weten of het verschil in dampdruk van twee verwante vloeistoffen past bij de aanwezigheid van een O–H-donor in één ervan. Beschrijf hoe je een vergelijking opzet en welke conclusie mogelijk is.",
+      "answer": "Vergelijk evenwichtsdampdruk bij gelijke temperatuur, controleer zuiverheid en kies vergelijkbare moleculen. Schrijf een beperkte conclusie over de gezamenlijke interacties.",
+      "solution": [
+        "Kies zoveel mogelijk gelijkwaardige moleculen in grootte en vorm en lees evenwichtsdampdrukken af bij dezelfde temperatuur. Een lagere dampdruk voor de vloeistof met donor past bij sterkere aantrekking in de vloeistof. De vergelijking bepaalt de energie van afzonderlijke contacten niet."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ]
+    },
+    {
+      "id": "12-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee denkbeeldige zuivere stoffen koken bij dezelfde druk op respectievelijk $358{,}4\\ \\mathrm K$ en $329{,}1\\ \\mathrm K$. Hoeveel groter is de eerste kooktemperatuur in K? Geef één decimaal.",
+      "answer": 29.3,
+      "solution": [
+        "$358{,}4\\ \\mathrm K-329{,}1\\ \\mathrm K=29{,}3\\ \\mathrm K$."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ],
+      "feedback": [
+        {
+          "answer": 687.5,
+          "message": "Je vergelijkt het verschil van twee temperaturen, dus je trekt ze van elkaar af."
+        }
+      ],
+      "unit": "K",
+      "tolerance": 0.05
+    },
+    {
+      "id": "12-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee moleculaire stoffen met gelijke formule hebben bijna gelijke kookpunten en duidelijk verschillende smeltpunten. Welk gegeven kan het verschil in smeltpunt helpen verklaren?",
+      "answer": "Hun moleculen stapelen in de vaste fase anders.",
+      "solution": [
+        "Verschillen in vastefasepakking kunnen de stabiliteit van de kristallen beïnvloeden zonder dat de vloeistoffen sterk verschillen."
+      ],
+      "topics": [
+        "intermolecular-forces"
+      ],
+      "feedback": [
+        {
+          "answer": "Hun aantal protonen per molecuul verschilt.",
+          "message": "Dezelfde formule impliceert hetzelfde aantal protonen."
+        },
+        {
+          "answer": "Hun gedeelde bindingen verdwijnen bij dezelfde temperatuur.",
+          "message": "Gewoon smelten van een moleculaire stof verbreekt de covalente bindingen binnen de moleculen niet."
+        },
+        {
+          "answer": "Hun moleculaire massa blijkt bij smelten verschillend.",
+          "message": "De molecuulmassa verandert bij deze faseovergang niet."
+        }
+      ],
+      "choices": [
+        "Hun aantal protonen per molecuul verschilt.",
+        "Hun moleculen stapelen in de vaste fase anders.",
+        "Hun gedeelde bindingen verdwijnen bij dezelfde temperatuur.",
+        "Hun moleculaire massa blijkt bij smelten verschillend."
+      ]
+    },
+    {
+      "id": "12-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet deze gebeurtenissen rond de ontwikkeling van bindings- en structuurmodellen in chronologische volgorde, de oudste eerst.",
+      "answer": [
+        "Lewis maakt zijn vroege memorandum over buitenste elektronen.",
+        "Lewis publiceert The Atom and the Molecule.",
+        "Gillespie en Nyholm publiceren Inorganic stereochemistry.",
+        "Hoy en Bunker publiceren hun behandeling van rotatie en buiging van water."
+      ],
+      "solution": [
+        "Het memorandum dateert van 1902, het artikel van Lewis van 1916, het werk van Gillespie en Nyholm van 1957 en dat van Hoy en Bunker van 1979."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lewis publiceert The Atom and the Molecule.",
+            "Lewis maakt zijn vroege memorandum over buitenste elektronen.",
+            "Gillespie en Nyholm publiceren Inorganic stereochemistry.",
+            "Hoy en Bunker publiceren hun behandeling van rotatie en buiging van water."
+          ],
+          "message": "Het memorandum uit 1902 ging vooraf aan het artikel uit 1916."
+        }
+      ]
+    },
+    {
+      "id": "12-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke stap verbindt een gemeten rotatiespectrum van water met een uitspraak over de H–O–H-hoek?",
+      "answer": "Je vergelijkt de frequenties met een model waarin massa en geometrie de rotatie bepalen.",
+      "solution": [
+        "De hoek is een uit het spectrum afgeleide modelparameter."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": "Je leest de hoek direct af van de plaats van een spectraallijn.",
+          "message": "De as van een spectrum geeft geen directe kernhoeken."
+        },
+        {
+          "answer": "Je telt de strepen in de lewisstructuur en zet ze om in graden.",
+          "message": "Een streep geeft een gedeeld paar aan en heeft op zichzelf geen geometrische maat."
+        },
+        {
+          "answer": "Je schrijft de hoek gelijk aan de verhouding van gangbare valenties.",
+          "message": "Valenties geven een telregel, geen gemeten frequentie of hoek."
+        }
+      ],
+      "choices": [
+        "Je leest de hoek direct af van de plaats van een spectraallijn.",
+        "Je telt de strepen in de lewisstructuur en zet ze om in graden.",
+        "Je vergelijkt de frequenties met een model waarin massa en geometrie de rotatie bepalen.",
+        "Je schrijft de hoek gelijk aan de verhouding van gangbare valenties."
+      ]
+    },
+    {
+      "id": "12-032",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideale tetraëderhoek is $109{,}4712^\\circ$. De uit spectroscopie afgeleide evenwichtshoek van water is $104{,}4776^\\circ$. Hoeveel kleiner is die waarde dan de ideaalhoek? Geef het verschil in graden op drie decimalen.",
+      "answer": 4.994,
+      "solution": [
+        "Het positieve verschil is $(109{,}4712-104{,}4776)^\\circ=4{,}9936^\\circ\\approx4{,}994^\\circ$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": -4.994,
+          "message": "Voor hoeveel kleiner neem je de grotere hoek min de kleinere."
+        }
+      ],
+      "unit": "°",
+      "tolerance": 0.0005
+    },
+    {
+      "id": "12-033",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de stappen van een eerlijke vergelijking van een modelhoek en een gemeten structuurhoek in werkvolgorde. Begin met de modeltoets en eindig met de conclusie.",
+      "answer": [
+        "Leg de modelvoorspelling vooraf vast.",
+        "Selecteer het gemeten hoektype dat erbij hoort.",
+        "Bereken het verschil in dezelfde hoekeenheid.",
+        "Beoordeel of het verschil groot is tegenover de onzekerheid."
+      ],
+      "solution": [
+        "De vergelijking vraagt een vooraf gespecificeerde voorspelling, een passend meetgegeven, een verschil in gelijke eenheden en een beoordeling van de grootte."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Selecteer het gemeten hoektype dat erbij hoort.",
+            "Leg de modelvoorspelling vooraf vast.",
+            "Bereken het verschil in dezelfde hoekeenheid.",
+            "Beoordeel of het verschil groot is tegenover de onzekerheid."
+          ],
+          "message": "Formuleer vooraf welke hoek je verwacht. Dan kun je de meting selecteren die die voorspelling toetst."
+        }
+      ]
+    },
+    {
+      "id": "12-034",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een databank geeft voor de evenwichtsafstand O–H ongeveer $0{,}958\\ \\text{Å}$. Hoe groot is die afstand in pm op één decimaal? Gebruik $1\\ \\text{Å}=10^{-10}\\ \\mathrm m$ en $1\\ \\mathrm{pm}=10^{-12}\\ \\mathrm m$.",
+      "answer": 95.8,
+      "solution": [
+        "Eén ångström is honderd picometer. Dus $0{,}958\\ \\text{Å}=95{,}8\\ \\mathrm{pm}$."
+      ],
+      "topics": [
+        "molecular-structure"
+      ],
+      "feedback": [
+        {
+          "answer": 9.58,
+          "message": "De exponenten min tien en min twaalf verschillen twee stappen, dus de factor is honderd."
+        }
+      ],
+      "unit": "pm",
+      "tolerance": 0.05
+    },
+    {
+      "id": "12-035",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Twee bijdragen van gelijke grootte maken in een optelmodel voor water een hoek van $104{,}48^\\circ$. Het totale gemeten dipoolmoment is $1{,}86\\ \\mathrm D$. Leg uit welk deel van een afgeleide waarde per binding afhangt van het model.",
+      "answer": "De gemeten waarde geldt voor het hele molecuul. De gelijke verdeling in twee bijdragen langs de O–H-richtingen is een modelaanname.",
+      "solution": [
+        "De vectorsom is in het model tweemaal de projectie van één bijdrage langs de bissectrice. Met die constructie is de waarde per binding ongeveer 1,52 D. Het spectrum rechtvaardigt de totale waarde. Het geeft zonder het optelmodel geen twee aparte bindingsdipolen."
+      ],
+      "topics": [
+        "molecular-structure"
+      ]
+    }
+  ]
+}

@@ -3,19 +3,135 @@
   "slug": "het-periodiek-systeem",
   "title": "Het periodiek systeem",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     10
   ],
   "topics": [
     "periodic-table",
     "periodicity",
-    "ionization-energy"
+    "atomic-radius",
+    "ionization-energy",
+    "reactivity-trends",
+    "uncertainty"
   ],
   "core_question": "Waarom herhalen de eigenschappen van elementen zich, en hoe kon Mendelejev onontdekte elementen voorspellen?",
   "summary": "Mendelejevs ordening, de periodiciteit van eigenschappen en hoe de elektronenconfiguratie trends in atoomstraal, ionisatie-energie en reactiviteit verklaart.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een tabel met open plaatsen",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "groepen-en-perioden",
+      "title": "Groepen, perioden en blokken",
+      "file": "02-groepen-en-perioden.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "atoomstraal",
+      "title": "Atoomstraal en afscherming",
+      "file": "03-atoomstraal.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "ionisatie-energie",
+      "title": "Ionisatie-energie en schilsprongen",
+      "file": "04-ionisatie-energie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "reactiviteit",
+      "title": "Reactiviteit en de omgeving",
+      "file": "05-reactiviteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van atoommassa naar atoomnummer",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Practicum: een lokale trend toetsen",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je bepaalt de plaats van een hoofdgroepelement uit het atoomnummer of de buitenste elektronenconfiguratie.",
+    "Je verklaart trends in de covalente straal met schilnummer, afscherming en effectieve kernlading.",
+    "Je vergelijkt eerste en opeenvolgende ionisatie-energieën en verklaart plaatselijke afwijkingen.",
+    "Je leidt een eenvoudige ionverhouding af en kiest meetgegevens voor een vergelijking van reactiviteit.",
+    "Je legt uit hoe Mendelejevs voorspellingen en Moseleys metingen de ordening van de elementen onderbouwden.",
+    "Je toetst bij vergelijkbare meetgegevens of een trend of een lokaal verschil binnen de opgegeven onzekerheid aantoonbaar is."
+  ],
+  "glossary": [
+    {
+      "term": "Atoomnummer",
+      "definition": "Aantal protonen in de kern. Het bepaalt de identiteit en de plaats van een element."
+    },
+    {
+      "term": "Groep",
+      "definition": "Verticale kolom in het periodiek systeem. Elementen in een hoofdgroep hebben doorgaans overeenkomstige buitenste elektronenconfiguraties."
+    },
+    {
+      "term": "Periode",
+      "definition": "Horizontale rij in het periodiek systeem."
+    },
+    {
+      "term": "Periodiciteit",
+      "definition": "Het terugkeren van vergelijkbare eigenschappen wanneer elementen volgens hun atoomnummer worden geordend."
+    },
+    {
+      "term": "Afscherming",
+      "definition": "De vermindering van de effectieve aantrekkingswerking van de kern op een elektron door de aanwezigheid van andere elektronen."
+    },
+    {
+      "term": "Covalente straal",
+      "definition": "Karakteristieke bijdrage van een atoom aan de afstand tussen twee covalent gebonden atoomkernen."
+    },
+    {
+      "term": "Eerste ionisatie-energie",
+      "definition": "Minimale energie om een elektron te verwijderen uit een vrij, neutraal atoom in de grondtoestand."
+    },
+    {
+      "term": "Reactiviteit",
+      "definition": "Hoe gemakkelijk een stof onder gespecificeerde omstandigheden aan een bepaalde reactie deelneemt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Afstand bij twee gelijke covalente bijdragen",
+      "latex": "r=d/2",
+      "usage": "Leid een covalente straal af uit de gemeten kern-kern-afstand d tussen twee gelijke, direct gebonden atomen."
+    },
+    {
+      "name": "Elektronvolt in joule",
+      "latex": "1\\ \\text{eV}=1{,}602\\,176\\,634\\times10^{-19}\\ \\text{J}",
+      "usage": "Druk een ionisatiedrempel per atoom uit in de SI-eenheid voor energie."
+    }
+  ],
+  "timeline": [
+    "mendelejev-periodiek-systeem-1869",
+    "winkler-germanium-1886",
+    "moseley-rontgenspectra-1913"
+  ],
+  "people": [
+    "dmitri-mendelejev",
+    "clemens-winkler",
+    "henry-moseley"
+  ]
 }

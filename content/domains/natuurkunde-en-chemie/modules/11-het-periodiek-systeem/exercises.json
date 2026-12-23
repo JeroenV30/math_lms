@@ -1,0 +1,886 @@
+{
+  "exercises": [
+    {
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een zwavelisotoop heeft atoomnummer 16 en massagetal 34. Hoeveel neutronen heeft de kern? Geef het aantal in neutronen.",
+      "answer": 18,
+      "solution": [
+        "Het massagetal telt neutronen en protonen. Trek 16 protonen af van 34 kerndeeltjes. Er blijven $34-16=18$ neutronen over."
+      ],
+      "hints": [
+        "Atoomnummer en massagetal tellen verschillende verzamelingen deeltjes."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "unit": "neutronen",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Het atoomnummer telt de protonen. Trek dat aantal af van het massagetal."
+        }
+      ],
+      "id": "11-001",
+      "mode": "guided"
+    },
+    {
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Een ion heeft 19 protonen, 20 neutronen en 18 elektronen. Welk gegeven bepaalt zijn plaats in het periodiek systeem?",
+      "answer": "De 19 protonen.",
+      "solution": [
+        "Het protonental is het atoomnummer. Kalium staat op plaats 19, ook wanneer het een elektron kwijtraakt."
+      ],
+      "hints": [
+        "Zoek een grootheid die bij ionvorming en bij een andere isotoop gelijk blijft."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "choices": [
+        "De 18 elektronen.",
+        "De 19 protonen.",
+        "De 20 neutronen.",
+        "Het verschil tussen protonen en elektronen."
+      ],
+      "feedback": [
+        {
+          "answer": "De 18 elektronen.",
+          "message": "De elektronentelling verandert bij ionisatie terwijl het element hetzelfde blijft."
+        },
+        {
+          "answer": "De 20 neutronen.",
+          "message": "Een isotoop kan een ander neutronental hebben en op dezelfde plaats staan."
+        },
+        {
+          "answer": "Het verschil tussen protonen en elektronen.",
+          "message": "Dit verschil geeft de lading van het ion in eenheden van de elementaire lading."
+        }
+      ],
+      "id": "11-002",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een neutraal atoom heeft configuratie $[\\mathrm{Ne}]\\,3s^2 3p^3$. Ne bevat 10 elektronen. Geef het aantal elektronen in het atoom in elektronen.",
+      "answer": 15,
+      "solution": [
+        "Je telt de drie bijdragen op. Dat geeft $10+2+3=15$ elektronen."
+      ],
+      "hints": [
+        "De edelgasconfiguratie staat voor elektronen die al in binnenste schillen zitten."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "unit": "elektronen",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Je hebt alleen de buitenste vijf elektronen geteld. De neonconfiguratie draagt er tien bij."
+        }
+      ],
+      "id": "11-003",
+      "mode": "guided"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke plaats past bij het neutrale hoofdgroepatoom $[\\mathrm{He}]\\,2s^2 2p^5$?",
+      "answer": "Periode 2, groep 17.",
+      "solution": [
+        "De hoogste bezette schil heeft nummer 2. Zeven buitenste elektronen plaatsen het atoom in groep 17."
+      ],
+      "hints": [
+        "Lees schilnummer en bezetting afzonderlijk."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "choices": [
+        "Periode 2, groep 15.",
+        "Periode 5, groep 17.",
+        "Periode 2, groep 7.",
+        "Periode 2, groep 17."
+      ],
+      "feedback": [
+        {
+          "answer": "Periode 2, groep 15.",
+          "message": "Vijf is hier het aantal p-elektronen. De buitenste schil bevat ook twee s-elektronen."
+        },
+        {
+          "answer": "Periode 5, groep 17.",
+          "message": "Het getal 5 bovenaan hoort bij de bezetting van de p-subschil. De hoofdschil heeft nummer 2."
+        },
+        {
+          "answer": "Periode 2, groep 7.",
+          "message": "Voor zeven buitenste elektronen kom je in het p-blok uit bij de moderne groep 17."
+        }
+      ],
+      "id": "11-004",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een s-subschil heeft één orbitaal, een p-subschil drie en een d-subschil vijf. Elk orbitaal kan twee elektronen bevatten. Hoeveel plaatsen breed zijn het d-blok en het p-blok samen? Geef het antwoord in plaatsen.",
+      "answer": 16,
+      "solution": [
+        "Het d-blok telt tien plaatsen en het p-blok zes. Samen is dat $10+6=16$ plaatsen."
+      ],
+      "hints": [
+        "De s-subschil hoort bij een blok dat hier buiten de vraag valt."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "unit": "plaatsen",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Bij 18 tel je het s-blok met twee plaatsen mee."
+        }
+      ],
+      "id": "11-005",
+      "mode": "guided"
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Orden de stappen om uit een bekende grondtoestandconfiguratie van een neutraal p-blokatoom de groep te vinden. Begin bij de configuratie en eindig met de groep.",
+      "answer": [
+        "Lees het hoogste bezette schilnummer af.",
+        "Zoek de s- en p-subschillen van die hoofdschil op.",
+        "Tel de elektronen in die twee subschillen bij elkaar op.",
+        "Koppel het totaal aan het nummer van de hoofdgroep."
+      ],
+      "solution": [
+        "Eerst baken je de buitenste schil af. Daarna bepaal je de bezetting en vertaal je die via de hoofdgroepregel naar een groepsnummer."
+      ],
+      "hints": [
+        "Je moet eerst weten welke schil je als buitenste behandelt."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Lees het hoogste bezette schilnummer af.",
+            "Zoek de s- en p-subschillen van die hoofdschil op.",
+            "Koppel het totaal aan het nummer van de hoofdgroep.",
+            "Tel de elektronen in die twee subschillen bij elkaar op."
+          ],
+          "message": "Het groepsnummer volgt nadat je beide bijdragen in de buitenste schil hebt opgeteld."
+        }
+      ],
+      "id": "11-006",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Twee gelijke covalent gebonden atomen hebben kernen op 0,224 nm afstand. Geef de covalente straal in pm volgens het model met gelijke bijdragen.",
+      "answer": 112,
+      "solution": [
+        "De afstand is $224\\ \\text{pm}$. De helft daarvan is $112\\ \\text{pm}$."
+      ],
+      "hints": [
+        "Halveer de kern-kern-afstand en gebruik 1000 pm per nm."
+      ],
+      "topics": [
+        "atomic-radius"
+      ],
+      "unit": "pm",
+      "feedback": [
+        {
+          "answer": 224,
+          "message": "Dat is de hele afstand tussen de kernen. Beide atomen dragen in dit model evenveel bij."
+        }
+      ],
+      "id": "11-007",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Voor twee gelijke gebonden atomen ligt de kern-kern-afstand tussen 196 en 204 pm. Welke bovengrens volgt voor de straal van elk atoom als beide bijdragen gelijk zijn? Antwoord in pm.",
+      "answer": 102,
+      "solution": [
+        "Voor de hoogste mogelijke straal gebruik je de grootste afstand. Die geeft $204\\ \\text{pm}/2=102\\ \\text{pm}$."
+      ],
+      "hints": [
+        "Een grotere afstand geeft in dit model een grotere straal."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "pm",
+      "feedback": [
+        {
+          "answer": 100,
+          "message": "Dit getal hoort bij het midden van het interval. Halveer voor de bovengrens de grootste afstand."
+        }
+      ],
+      "id": "11-008",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Covalente stralen van Na en Si zijn ongeveer 166 en 111 pm. Hoeveel pm neemt de centrale waarde af van Na naar Si?",
+      "answer": 55,
+      "solution": [
+        "Het gevraagde bedrag van de afname is $166\\ \\text{pm}-111\\ \\text{pm}=55\\ \\text{pm}$."
+      ],
+      "hints": [
+        "Gebruik een positief getal voor de grootte van de afname."
+      ],
+      "topics": [
+        "atomic-radius"
+      ],
+      "unit": "pm",
+      "feedback": [
+        {
+          "answer": -55,
+          "message": "Dit is de verandering met teken. De vraag vraagt om hoeveel de waarde afneemt."
+        }
+      ],
+      "id": "11-009",
+      "mode": "guided"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "question": "In een overzicht staat voor Na een covalente straal en voor Ar een van der Waals-straal. Kun je dit tweetal gebruiken om een stijging van de covalente straal aan het eind van periode 3 vast te stellen?",
+      "answer": "Vergelijk pas nadat je voor beide elementen een covalente straal hebt.",
+      "solution": [
+        "Voor een trend in covalente stralen moeten alle betrokken getallen diezelfde grootheid beschrijven."
+      ],
+      "hints": [
+        "Vergelijk wat de naam van elke straal zegt over de onderliggende afstanden."
+      ],
+      "topics": [
+        "atomic-radius"
+      ],
+      "choices": [
+        "Ja, beide waarden zijn stralen en staan in dezelfde periode.",
+        "Ja, als je beide stralen eerst in picometer uitdrukt.",
+        "Vergelijk pas nadat je voor beide elementen een covalente straal hebt.",
+        "Ja, mits je eerst de twee stralen tot diameters verdubbelt."
+      ],
+      "feedback": [
+        {
+          "answer": "Ja, beide waarden zijn stralen en staan in dezelfde periode.",
+          "message": "De periode vertelt waar de elementen staan. De definitie bepaalt welke afstand aan de straal ten grondslag ligt."
+        },
+        {
+          "answer": "Ja, als je beide stralen eerst in picometer uitdrukt.",
+          "message": "Eenheden gelijk maken verandert een van der Waals-straal niet in een covalente straal."
+        },
+        {
+          "answer": "Ja, mits je eerst de twee stralen tot diameters verdubbelt.",
+          "message": "Door beide waarden te verdubbelen houd je twee verschillend gedefinieerde lengtes."
+        }
+      ],
+      "id": "11-010",
+      "mode": "guided"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Neem de covalente stralen 128 pm voor Li en 203 pm voor K. Hoeveel procent groter is de straal van K, met Li als referentie? Rond af op één decimaal en antwoord in procent.",
+      "answer": 58.6,
+      "solution": [
+        "Het verschil is $203\\ \\text{pm}-128\\ \\text{pm}=75\\ \\text{pm}$. Vergeleken met $128\\ \\text{pm}$ is dat $75/128 \\approx 0{,}586$, dus 58,6 procent."
+      ],
+      "hints": [
+        "Het getal in de noemer hoort bij het referentie-element."
+      ],
+      "topics": [
+        "atomic-radius"
+      ],
+      "unit": "%",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 36.9,
+          "message": "Je hebt het verschil gedeeld door de straal van K. Gebruik voor deze procentuele vergelijking Li als basis."
+        }
+      ],
+      "id": "11-011",
+      "mode": "guided"
+    },
+    {
+      "type": "order",
+      "difficulty": 3,
+      "question": "Orden de covalente stralen van klein naar groot. Zet alles eerst om naar pm.",
+      "answer": [
+        "Chloor: 0,102 nm",
+        "Silicium: 111 pm",
+        "Aluminium: 0,121 nm",
+        "Magnesium: 141 pm"
+      ],
+      "solution": [
+        "Na omrekening is de reeks in pm 102, 111, 121, 141."
+      ],
+      "hints": [
+        "Eén nanometer telt duizend picometer."
+      ],
+      "topics": [
+        "atomic-radius"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Chloor: 0,102 nm",
+            "Aluminium: 0,121 nm",
+            "Silicium: 111 pm",
+            "Magnesium: 141 pm"
+          ],
+          "message": "Silicium heeft 111 pm als straal, terwijl 0,121 nm voor aluminium overeenkomt met 121 pm."
+        }
+      ],
+      "id": "11-012",
+      "mode": "guided"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Ionisatie kost 4,34 eV per atoom. Gebruik 1 eV per atoom ≈ 96,485 kJ/mol. Geef de ionisatie-energie in kJ/mol, afgerond op een hele kJ/mol.",
+      "answer": 419,
+      "solution": [
+        "Elke eV per atoom komt overeen met $96{,}485\\ \\text{kJ/mol}$. Vermenigvuldig $4{,}34$ met deze factor voor ongeveer $419\\ \\text{kJ/mol}$."
+      ],
+      "hints": [
+        "Een grotere invoer in eV per atoom levert meer kJ/mol op."
+      ],
+      "topics": [
+        "ionization-energy"
+      ],
+      "unit": "kJ/mol",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De getalswaarde in kJ/mol is door de omrekenfactor veel groter dan de waarde in eV per atoom."
+        }
+      ],
+      "id": "11-013",
+      "mode": "independent"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "De eerste en tweede ionisatie van magnesium kosten per atoom 7,65 en 15,04 eV. Hoeveel eV kost het samen om een aanvankelijk neutraal magnesiumatoom tweemaal te ioniseren?",
+      "answer": 22.69,
+      "solution": [
+        "Het proces heeft twee opeenvolgende stappen. Samen is de energie $7{,}65\\ \\text{eV}+15{,}04\\ \\text{eV}=22{,}69\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Neem beide processen mee, vanaf het neutrale atoom."
+      ],
+      "topics": [
+        "ionization-energy"
+      ],
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 15.04,
+          "message": "Dit is de energie van alleen de tweede stap, die bij het al enkelvoudig geïoniseerde magnesium begint."
+        }
+      ],
+      "id": "11-014",
+      "mode": "independent"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "De eerste ionisatiedrempels zijn 12,97 eV voor Cl en 15,76 eV voor Ar. Hoeveel eV hoger is de drempel van Ar?",
+      "answer": 2.79,
+      "solution": [
+        "Het positieve verschil is $15{,}76\\ \\text{eV}-12{,}97\\ \\text{eV}=2{,}79\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Trek de chloordrempel af van de argondrempel."
+      ],
+      "topics": [
+        "ionization-energy"
+      ],
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.22,
+          "message": "Een deling geeft een verhouding zonder eenheid. Gevraagd is het verschil in eV."
+        }
+      ],
+      "id": "11-015",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Argon heeft een hogere eerste ionisatie-energie dan kalium, hoewel kalium één proton meer heeft. Welke verandering verklaart de daling het best?",
+      "answer": "Het buitenste elektron van K zit in een nieuwe, afgeschermde hoofdschil.",
+      "solution": [
+        "Kalium begint een nieuwe periode met een buitenste 4s-elektron. Dat elektron is verder van de kern en afgeschermd door meer binnenste elektronen."
+      ],
+      "hints": [
+        "Kijk eerst of de elementen in dezelfde periode staan."
+      ],
+      "topics": [
+        "ionization-energy"
+      ],
+      "choices": [
+        "Het buitenste elektron van K zit in een nieuwe, afgeschermde hoofdschil.",
+        "Het vrijgekomen elektron van K moet eerst naar een lagere hoofdschil.",
+        "Het verwijderde elektron van K komt uit een binnenste, volledig gevulde hoofdschil.",
+        "Het lagere aantal protonen van Ar veroorzaakt een hogere effectieve aantrekking."
+      ],
+      "feedback": [
+        {
+          "answer": "Het vrijgekomen elektron van K moet eerst naar een lagere hoofdschil.",
+          "message": "Bij ionisatie eindigt het elektron buiten het atoom. Kijk naar de hoofdschil van zijn begintoestand."
+        },
+        {
+          "answer": "Het verwijderde elektron van K komt uit een binnenste, volledig gevulde hoofdschil.",
+          "message": "Het buitenste elektron zit bij neutraal K in 4s. De binnenste schillen blijven bij de eerste stap gevuld."
+        },
+        {
+          "answer": "Het lagere aantal protonen van Ar veroorzaakt een hogere effectieve aantrekking.",
+          "message": "Het extra proton bepaalt de sprong niet alleen. De ligging en afscherming van de buitenste elektronen veranderen ook."
+        }
+      ],
+      "id": "11-016",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Fosfor eindigt op $3p^3$, zwavel op $3p^4$. Welke verandering helpt verklaren dat de eerste ionisatiedrempel bij zwavel iets lager is?",
+      "answer": "In de 3p-subschil van zwavel verschijnt een paar met onderlinge afstoting.",
+      "solution": [
+        "Het vierde p-elektron moet een al bezet orbitaal delen. Door de onderlinge afstoting is het relatief makkelijk één elektron uit het paar te verwijderen."
+      ],
+      "hints": [
+        "Verdeel drie en vier elektronen afzonderlijk over drie p-orbitalen."
+      ],
+      "topics": [
+        "ionization-energy"
+      ],
+      "choices": [
+        "In zwavel opent een nieuwe hoofdschil waarin het vierde elektron komt.",
+        "In zwavel verdwijnt één bezet p-orbitaal waardoor de andere orbitalen voller worden.",
+        "In de 3p-subschil van zwavel verschijnt een paar met onderlinge afstoting.",
+        "In de 3p-subschil van fosfor is al één orbitaal dubbel bezet."
+      ],
+      "feedback": [
+        {
+          "answer": "In zwavel opent een nieuwe hoofdschil waarin het vierde elektron komt.",
+          "message": "De exponent telt elektronen in dezelfde 3p-subschil. Het hoofdschilnummer blijft 3."
+        },
+        {
+          "answer": "In zwavel verdwijnt één bezet p-orbitaal waardoor de andere orbitalen voller worden.",
+          "message": "Drie p-orbitalen blijven beschikbaar. Eén is nu dubbel bezet."
+        },
+        {
+          "answer": "In de 3p-subschil van fosfor is al één orbitaal dubbel bezet.",
+          "message": "Bij fosfor kunnen drie p-elektronen over de drie orbitalen gespreid zijn."
+        }
+      ],
+      "id": "11-017",
+      "mode": "independent"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een neutrale verhoudingseenheid van kaliumbromide bevat één bromide-ion met lading −1. Hoeveel kaliumionen met lading +1 bevat zij? Geef het antwoord in ionen.",
+      "answer": 1,
+      "solution": [
+        "Eén positief kaliumion en één negatief bromide-ion geven samen lading nul. De verhouding is één op één."
+      ],
+      "hints": [
+        "Verbind de ladingen met de aantallen."
+      ],
+      "topics": [
+        "reactivity-trends"
+      ],
+      "unit": "ionen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Twee kaliumionen zouden samen lading +2 leveren, waarna één bromide-ion nog een nettolading van +1 overlaat."
+        }
+      ],
+      "id": "11-018",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke meting geeft het meest rechtstreeks informatie over verschillen in snelheid van een gespecificeerde reactie waarbij een gas ontstaat?",
+      "answer": "De toename van het gasvolume per seconde.",
+      "solution": [
+        "De tijdsverandering van het gevormde gasvolume kan bij gelijke omstandigheden als maat voor de reactiesnelheid dienen."
+      ],
+      "hints": [
+        "Een snelheid beschrijft een verandering per tijdseenheid."
+      ],
+      "topics": [
+        "reactivity-trends"
+      ],
+      "choices": [
+        "Het gasvolume dat wordt bereikt nadat de reactie is afgelopen.",
+        "De toename van het gasvolume per seconde.",
+        "De eerste ionisatiedrempel van een vrij atoom van één van de reactanten.",
+        "Het verschil in straal tussen de atomen van beide reactanten."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gasvolume dat wordt bereikt nadat de reactie is afgelopen.",
+          "message": "De totale opbrengst geeft zonder verloop in de tijd geen reactiesnelheid."
+        },
+        {
+          "answer": "De eerste ionisatiedrempel van een vrij atoom van één van de reactanten.",
+          "message": "Die drempel karakteriseert een geïsoleerd atoom. De reactiesnelheid vereist gegevens over het reactieproces."
+        },
+        {
+          "answer": "Het verschil in straal tussen de atomen van beide reactanten.",
+          "message": "Een vergelijking van stralen bevat geen verandering per tijdseenheid."
+        }
+      ],
+      "id": "11-019",
+      "mode": "independent"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "De eerste ionisatiedrempel van Li is 5,39 eV en die van K 4,34 eV. Hoeveel procent lager is die van K, met Li als referentie? Rond af op één decimaal en antwoord in procent.",
+      "answer": 19.5,
+      "solution": [
+        "Het verschil is $1{,}05\\ \\text{eV}$. Gedeeld door de lithiumwaarde van $5{,}39\\ \\text{eV}$ en vermenigvuldigd met 100 geeft dit 19,5 procent."
+      ],
+      "hints": [
+        "De gevraagde afname wordt bepaald ten opzichte van lithium."
+      ],
+      "topics": [
+        "reactivity-trends"
+      ],
+      "unit": "%",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 24.2,
+          "message": "Dat percentage gebruikt K als referentie. Deel het verschil door de waarde voor Li."
+        }
+      ],
+      "id": "11-020",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Onder gebruikelijke omstandigheden kan chloor in oplossing bromide omzetten in broom. Welke procesbeschrijving past bij die waarneming?",
+      "answer": "Chloor neemt elektronen op, terwijl bromide elektronen afstaat.",
+      "solution": [
+        "Een chloormolecuul levert twee chloride-ionen. De elektronen komen van de omzetting van bromide in broom."
+      ],
+      "hints": [
+        "Volg de verandering van de lading per halogeenatoom."
+      ],
+      "topics": [
+        "reactivity-trends"
+      ],
+      "choices": [
+        "Chloor staat elektronen af, terwijl bromide elektronen opneemt.",
+        "Chloor en bromide nemen beide elektronen op uit het water.",
+        "Chloor en bromide staan beide elektronen af aan het water.",
+        "Chloor neemt elektronen op, terwijl bromide elektronen afstaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Chloor staat elektronen af, terwijl bromide elektronen opneemt.",
+          "message": "Het product chloride is negatief geladen. Bij de omzetting van chloor naar chloride worden elektronen opgenomen."
+        },
+        {
+          "answer": "Chloor en bromide nemen beide elektronen op uit het water.",
+          "message": "Bromide wordt neutraal broom en staat bij die verandering elektronen af."
+        },
+        {
+          "answer": "Chloor en bromide staan beide elektronen af aan het water.",
+          "message": "Het ontstaan van chloride uit neutraal chloor vraagt per chlooratoom één elektron."
+        }
+      ],
+      "id": "11-021",
+      "mode": "independent"
+    },
+    {
+      "type": "text",
+      "difficulty": 3,
+      "question": "Iemand wil aantonen dat natrium in een zoutkristal even sterk op water reageert als natriummetaal omdat het atoomnummer in beide gevallen 11 is. Hoe beoordeel je die redenering?",
+      "answer": "In zout is natrium al positief geladen. In metaal kan het bij de reactie nog een elektron afstaan.",
+      "solution": [
+        "Het protonental bevestigt dat het om hetzelfde element gaat. In het zout is natrium al als ion aanwezig, met een andere elektronentelling en omgeving. Het metaal bevat natrium in de elementaire toestand. Voor reactiviteit moet je specificeren welk deeltje en welk proces je vergelijkt."
+      ],
+      "hints": [
+        "Welke lading heeft natrium voordat het zout met water in contact komt?"
+      ],
+      "topics": [
+        "reactivity-trends"
+      ],
+      "id": "11-022",
+      "mode": "independent"
+    },
+    {
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Voor eka-silicium werd een dichtheid van 5,5 g/cm³ voorspeld; in een historische vergelijking staat voor germanium 5,35 g/cm³. Wat is het absolute verschil in kg/m³ op basis van deze getallen?",
+      "answer": 150,
+      "solution": [
+        "Op de afgedrukte getallen is het verschil $0{,}15\\ \\text{g/cm}^3$. Omdat $1\\ \\text{g/cm}^3=1000\\ \\text{kg/m}^3$, geeft dat ongeveer $150\\ \\text{kg/m}^3$."
+      ],
+      "hints": [
+        "Reken het dichtheidsverschil om met 1000 kg/m³ per g/cm³."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "unit": "kg/m³",
+      "feedback": [
+        {
+          "answer": 0.15,
+          "message": "Dit getal heeft nog g/cm³ als eenheid. Het antwoordveld vraagt kg/m³."
+        }
+      ],
+      "id": "11-023",
+      "mode": "independent"
+    },
+    {
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden vier gebeurtenissen uit de geschiedenis van het periodiek systeem, de oudste eerst.",
+      "answer": [
+        "Döbereiner beschrijft triaden.",
+        "Mendelejev publiceert zijn eerste periodieke tabel.",
+        "Winkler ontdekt germanium.",
+        "Moseley publiceert zijn eerste röntgenmetingen aan elementen."
+      ],
+      "solution": [
+        "De gebeurtenissen dateren uit 1829, 1869, 1886 en 1913."
+      ],
+      "hints": [
+        "Een voorspelling voor de positie van germanium ging vooraf aan de ontdekking."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Döbereiner beschrijft triaden.",
+            "Winkler ontdekt germanium.",
+            "Mendelejev publiceert zijn eerste periodieke tabel.",
+            "Moseley publiceert zijn eerste röntgenmetingen aan elementen."
+          ],
+          "message": "De tabel met het periodieke patroon verscheen in 1869. Winkler ontdekte germanium pas in 1886."
+        }
+      ],
+      "id": "11-024",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Twee elementen hebben dezelfde soort röntgenlijn bij 0,178 en 0,169 nm. Je neemt aan dat het verband van Moseley geldt. Welke conclusie over de atoomnummers volgt?",
+      "answer": "Bij 0,169 nm hoort het hoogste atoomnummer.",
+      "solution": [
+        "De kortste golflengte geeft de hoogste frequentie. Voor hetzelfde lijntype correspondeert die in het geldigheidsgebied met het hogere atoomnummer."
+      ],
+      "hints": [
+        "Gebruik $\\nu=c/\\lambda$ en vergelijk eerst de frequenties."
+      ],
+      "topics": [
+        "periodic-table"
+      ],
+      "choices": [
+        "Bij 0,169 nm hoort het hoogste atoomnummer.",
+        "Het element met 0,178 nm heeft het hogere atoomnummer.",
+        "De atoomnummers kunnen gelijk zijn omdat dezelfde lijnsoort is gebruikt.",
+        "De atoomnummers nemen toe in volgorde van de gemeten golflengte."
+      ],
+      "feedback": [
+        {
+          "answer": "Het element met 0,178 nm heeft het hogere atoomnummer.",
+          "message": "Een grotere golflengte heeft een kleinere frequentie. Bij deze lijnen hangt de grotere frequentie samen met een hoger atoomnummer."
+        },
+        {
+          "answer": "De atoomnummers kunnen gelijk zijn omdat dezelfde lijnsoort is gebruikt.",
+          "message": "Dezelfde lijnsoort maakt de vergelijking mogelijk. De lijnfrequentie neemt in dit model toe met het atoomnummer."
+        },
+        {
+          "answer": "De atoomnummers nemen toe in volgorde van de gemeten golflengte.",
+          "message": "De frequentie neemt toe met atoomnummer. De golflengte en frequentie veranderen tegengesteld."
+        }
+      ],
+      "id": "11-025",
+      "mode": "challenge"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "P en S hebben eerste ionisatiedrempels van respectievelijk 10,49 en 10,36 eV, beide afgerond tot op 0,01 eV. Geef de grootste absolute afwijking door afronding van het verschil in eV.",
+      "answer": 0.01,
+      "solution": [
+        "Elke afrondingsfout is maximaal $0{,}005\\ \\text{eV}$. In het ongunstigste geval werken de fouten in het verschil dezelfde kant op, dus $0{,}010\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Beide tabelwaarden zijn afgerond. Denk aan de ongunstigste combinatie."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "eV",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": 0.005,
+          "message": "Dit is de maximale afwijking van één afgeronde waarde. Beide afwijkingen kunnen doorwerken in het verschil."
+        }
+      ],
+      "id": "11-026",
+      "mode": "independent"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Een instrument geeft voor B een interval van 6,10 tot 6,24 eV en voor A 7,38 tot 7,52 eV. Wat is de grootste mogelijke waarde van B min A? Antwoord in eV.",
+      "answer": -1.14,
+      "solution": [
+        "Gebruik B op zijn bovengrens en A op zijn ondergrens. Dan is $6{,}24\\ \\text{eV}-7{,}38\\ \\text{eV}=-1{,}14\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Maak het verschil zo positief mogelijk, al blijft het in dit geval negatief."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": -1.42,
+          "message": "Dit is de kleinste waarde van B min A. Gebruik voor de grootste een groter B en een kleiner A."
+        }
+      ],
+      "id": "11-027",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een oefenmeting geeft drempels (10,47 ± 0,10) eV voor X en (10,39 ± 0,10) eV voor Y. De marges gelden als maximale afwijkingen. Welke uitspraak wordt door deze gegevens gedragen?",
+      "answer": "De centrale waarden verschillen, terwijl beide rangordes binnen de grenzen mogelijk zijn.",
+      "solution": [
+        "Het verschil Y min X kan van −0,28 eV tot +0,12 eV lopen. Het teken is met deze grenzen onbeslist."
+      ],
+      "hints": [
+        "Bereken het verschil in beide uiterste combinaties."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "choices": [
+        "De drempels moeten gelijk zijn omdat de twee intervallen elkaar overlappen.",
+        "De centrale waarden verschillen, terwijl beide rangordes binnen de grenzen mogelijk zijn.",
+        "De drempel van X moet hoger zijn omdat de centrale waarde hoger is.",
+        "De drempel van Y moet hoger zijn omdat de afwijkingen groter zijn dan het verschil."
+      ],
+      "feedback": [
+        {
+          "answer": "De drempels moeten gelijk zijn omdat de twee intervallen elkaar overlappen.",
+          "message": "Een overlap geeft mogelijke gelijke waarden, maar beide intervallen laten ook verschillen toe."
+        },
+        {
+          "answer": "De drempel van X moet hoger zijn omdat de centrale waarde hoger is.",
+          "message": "De ondergrens van X ligt beneden de bovengrens van Y, zodat de omgekeerde volgorde kan voorkomen."
+        },
+        {
+          "answer": "De drempel van Y moet hoger zijn omdat de afwijkingen groter zijn dan het verschil.",
+          "message": "Een ruime marge bepaalt het teken van het verschil niet."
+        }
+      ],
+      "id": "11-028",
+      "mode": "independent"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Voor A geldt een drempel van 10,00 tot 10,14 eV en voor B een drempel van 10,19 tot 10,26 eV. Wat is het minimale verschil B min A? Geef je antwoord in eV.",
+      "answer": 0.05,
+      "solution": [
+        "De minimale afstand krijg je bij de ondergrens van B en de bovengrens van A. Ze bedraagt $10{,}19\\ \\text{eV}-10{,}14\\ \\text{eV}=0{,}05\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Kies de twee intervalgrenzen die het dichtst bij elkaar liggen."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.26,
+          "message": "Dit is het grootste verschil. Neem de andere uiteinden voor de minimale afstand."
+        }
+      ],
+      "id": "11-029",
+      "mode": "independent"
+    },
+    {
+      "type": "text",
+      "difficulty": 4,
+      "question": "Je bepaalt een ionisatiedrempel vijfmaal met een opstelling die steeds langs dezelfde schaal wordt afgelezen. Waarom kan een verkeerd nulpunt ook na het middelen van de vijf uitkomsten invloed houden? Geef aan welke extra controle je zou doen.",
+      "answer": "Een gedeelde kalibratiefout verschuift alle lezingen. Een bekende referentie kan die afwijking zichtbaar maken.",
+      "solution": [
+        "Middelen kan toevallige schommelingen temperen. Een nulpuntfout verschuift alle vijf uitlezingen ongeveer evenveel, waardoor ook het gemiddelde opschuift. Meet een geschikte referentie met bekende drempel om de schaal en het nulpunt te controleren."
+      ],
+      "hints": [
+        "Teken vijf meetwaarden en verschuif ze allemaal met hetzelfde bedrag."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "id": "11-030",
+      "mode": "challenge"
+    },
+    {
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Twee drempelmetingen hebben centrale waarden 10,51 en 10,37 eV. Beide hebben een symmetrische maximale fout van dezelfde grootte. Bij welke fout per meting raken de twee intervallen elkaar precies? Antwoord in eV.",
+      "answer": 0.07,
+      "solution": [
+        "Het verschil is $0{,}14\\ \\text{eV}$. Elk interval strekt zich vanuit zijn eigen midden uit, zodat ieder de helft van de afstand naar het raakpunt aflegt. Dat is $0{,}07\\ \\text{eV}$."
+      ],
+      "hints": [
+        "Het raakpunt ligt hier halverwege de twee centrale waarden."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.14,
+          "message": "Dit is de volledige afstand tussen de middens. Beide marges tellen mee tot aan het raakpunt."
+        }
+      ],
+      "id": "11-031",
+      "mode": "challenge"
+    }
+  ]
+}
