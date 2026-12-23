@@ -1,0 +1,504 @@
+{
+  "title": "Hoofdstuktoets – Propositielogica en predicatenlogica",
+  "intro": "Beoordeel vijftien redeneringen en analyses. Gebruik de gegeven premissen en houd waarheidswaarden, reikwijdte en mogelijke tegengevallen uit elkaar.",
+  "questions": [
+    {
+      "id": "05-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "context": "Laat $V$ betekenen dat het veld open is en $T$ dat de sporthal open is. Het veld is gesloten en de sporthal is open.",
+      "question": "Wat zijn in deze situatie de waarden van eerst $V\\lor T$ en daarna $V\\land T$?",
+      "answer": "Waar en onwaar.",
+      "solution": [
+        "De sporthal is open, dus minstens één locatie is open.",
+        "Het gesloten veld maakt de combinatie van twee open locaties onwaar."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Onwaar en waar.",
+        "Waar en onwaar.",
+        "Onwaar en onwaar.",
+        "Waar en waar."
+      ],
+      "hints": [
+        "Lees de twee verbindingswoorden afzonderlijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Onwaar en waar.",
+          "message": "Eén open locatie volstaat voor de disjunctie en is te weinig voor de conjunctie."
+        }
+      ]
+    },
+    {
+      "id": "05-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "context": "Een reparateur zegt: ‘Als de nieuwe accu geplaatst is, start de machine.’ Onderdelen buiten de accu worden in deze uitspraak niet genoemd.",
+      "question": "Welke waarneming maakt de materiële implicatie onwaar?",
+      "answer": "De nieuwe accu is geplaatst en de machine start niet.",
+      "solution": [
+        "De linkerkant is waar doordat de nieuwe accu geplaatst is.",
+        "Dat de machine niet start maakt de rechterkant onwaar.",
+        "Die combinatie weerspreekt de afspraak."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "De nieuwe accu ontbreekt en de machine start met de oude accu.",
+        "De nieuwe accu ontbreekt en de machine start niet.",
+        "De nieuwe accu is geplaatst en de machine start na inschakeling.",
+        "De nieuwe accu is geplaatst en de machine start niet."
+      ],
+      "hints": [
+        "Kijk waar de voorwaarde geldt terwijl het gevolg faalt."
+      ],
+      "feedback": [
+        {
+          "answer": "De nieuwe accu ontbreekt en de machine start met de oude accu.",
+          "message": "Een rij met een onwaar antecedent maakt de gegeven implicatie waar."
+        }
+      ]
+    },
+    {
+      "id": "05-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Als het nummer is geverifieerd, activeert het systeem de code. Het nummer is geverifieerd.",
+      "question": "Wat kan je uit deze twee premissen geldig afleiden?",
+      "answer": "Het systeem activeert de code.",
+      "solution": [
+        "De tweede premisse bevestigt de voorwaarde in de eerste premisse.",
+        "Met modus ponens leid je de activering af."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Het systeem activeert de code.",
+        "Alleen bij een geverifieerd nummer wordt de code geactiveerd.",
+        "Het systeem kan elke willekeurige code verifiëren.",
+        "Het nummer zou ook zonder activering geverifieerd zijn."
+      ],
+      "hints": [
+        "Bevestig het antecedent en trek het consequent."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen bij een geverifieerd nummer wordt de code geactiveerd.",
+          "message": "De regel zegt wat verificatie oplevert en beschrijft geen noodzakelijke voorwaarde voor activering."
+        }
+      ]
+    },
+    {
+      "id": "05-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Wie een live demonstratie geeft, draagt een zendmicrofoon. Willem draagt een zendmicrofoon en iemand concludeert dat hij een live demonstratie geeft.",
+      "question": "Welke situatie is een tegenvoorbeeld voor die stap?",
+      "answer": "Willem draagt de microfoon tijdens een besloten repetitie.",
+      "solution": [
+        "Willem draagt een microfoon, zoals de tweede premisse stelt.",
+        "De regel voor live demonstraties blijft gelden.",
+        "De repetitie is geen live demonstratie, dus de conclusie is onwaar."
+      ],
+      "topics": [
+        "logic",
+        "fallacies"
+      ],
+      "choices": [
+        "Willem draagt de microfoon tijdens een live demonstratie.",
+        "Willem geeft een live demonstratie zonder zendmicrofoon.",
+        "Willem draagt de microfoon tijdens een besloten repetitie.",
+        "Willem woont een demonstratie bij zonder microfoon om te doen."
+      ],
+      "hints": [
+        "Houd de microfoon van Willem en de regel in stand."
+      ],
+      "feedback": [
+        {
+          "answer": "Willem draagt de microfoon tijdens een live demonstratie.",
+          "message": "De conclusie blijft hier waar. Een tegenvoorbeeld moet haar onwaar maken."
+        }
+      ]
+    },
+    {
+      "id": "05-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "In een toegangsschema zijn de premissen $F\\to G$, $F$ en $\\lnot G$.",
+      "question": "Wat geldt voor deze drie premissen samen in een klassieke waarheidstabel?",
+      "answer": "Ze zijn onverenigbaar.",
+      "solution": [
+        "$F$ is volgens de tweede premisse waar.",
+        "$G$ is volgens de derde onwaar.",
+        "Dat is de ene combinatie waarin de eerste premisse faalt."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Ze zijn verenigbaar zodra F onwaar is.",
+        "Ze zijn verenigbaar zodra G waar is.",
+        "Ze zijn onverenigbaar.",
+        "Ze zijn alleen verenigbaar als F en G beide waar zijn."
+      ],
+      "hints": [
+        "De tweede en derde premisse leggen de rij volledig vast."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze zijn verenigbaar zodra F onwaar is.",
+          "message": "Dan is de losse premisse F onwaar, ongeacht de waarde van de andere premissen."
+        }
+      ]
+    },
+    {
+      "id": "05-T06",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Als een schip de haven formeel is binnengekomen, staat de aankomst in het register. De aankomst van schip C staat niet in het register.",
+      "question": "Orden een beoordeling met modus tollens, van het vastleggen van de voorwaardelijke regel tot de conclusie.",
+      "answer": [
+        "Noteer dat binnenkomst registratie vereist.",
+        "Noteer voor schip C dat de registratie ontbreekt.",
+        "Herken het ontbrekende registergegeven als de ontkenning van het gevolg.",
+        "Concludeer dat schip C volgens de premissen niet formeel is binnengekomen."
+      ],
+      "solution": [
+        "Een formele binnenkomst zou registratie opleveren.",
+        "Het gegeven ontbreken van registratie sluit de formele binnenkomst uit."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "Welke observatie sluit het gevolg uit?"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Noteer dat binnenkomst registratie vereist.",
+            "Concludeer dat schip C volgens de premissen niet formeel is binnengekomen.",
+            "Noteer voor schip C dat de registratie ontbreekt.",
+            "Herken het ontbrekende registergegeven als de ontkenning van het gevolg."
+          ],
+          "message": "De conclusie over binnenkomst hangt af van de vastgestelde afwezigheid van het gevolg."
+        }
+      ]
+    },
+    {
+      "id": "05-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "In een museum levert $M(x)$ de eigenschap ‘maquette’ op en $B(x)$ de eigenschap ‘beschadigd’.",
+      "question": "Welke formule zegt dat minstens één maquette beschadigd is?",
+      "answer": "$\\exists x(M(x)\\land B(x))$",
+      "solution": [
+        "De hoofdbewering is existentieel.",
+        "De conjunctie vereist van de getuige dat het een maquette is én dat die beschadigd is."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "$\\exists x(M(x)\\land B(x))$",
+        "$\\exists x(M(x)\\to B(x))$",
+        "$\\forall x(M(x)\\to B(x))$",
+        "$\\exists x(M(x)\\lor B(x))$"
+      ],
+      "hints": [
+        "De getuige moet beide eigenschappen tegelijk hebben."
+      ],
+      "feedback": [
+        {
+          "answer": "$\\exists x(M(x)\\to B(x))$",
+          "message": "Een object dat geen maquette is, zou bij deze implicatie ook als getuige meetellen."
+        }
+      ]
+    },
+    {
+      "id": "05-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Laat $T(x)$ staan voor ‘$x$ is een tentoonstelling’ en $G(x)$ voor ‘$x$ heeft een geldige vergunning’.",
+      "question": "Welke uitspraak is de logische ontkenning van ‘Elke tentoonstelling heeft een geldige vergunning’?",
+      "answer": "Minstens één tentoonstelling heeft geen geldige vergunning.",
+      "solution": [
+        "De algemene formule is $\\forall x(T(x)\\to G(x))$.",
+        "Een tegengeval vereist $T(x)$ waar en $G(x)$ onwaar.",
+        "Het bestaan van zo’n geval ontkent de algemene formule."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Geen enkele tentoonstelling heeft een geldige vergunning.",
+        "Minstens één tentoonstelling heeft een geldige vergunning.",
+        "Alle tentoonstellingen hebben een verlopen vergunning.",
+        "Minstens één tentoonstelling heeft geen geldige vergunning."
+      ],
+      "hints": [
+        "Bedenk hoe één geval de algemene bewering kan weerleggen."
+      ],
+      "feedback": [
+        {
+          "answer": "Geen enkele tentoonstelling heeft een geldige vergunning.",
+          "message": "De algemene eis faalt ook wanneer een deel wél een geldige vergunning heeft."
+        }
+      ]
+    },
+    {
+      "id": "05-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Alle retourartikelen in een magazijn krijgen een sticker. In het magazijn liggen alleen artikelen die nooit geretourneerd zijn.",
+      "question": "Welke combinatie is volgens de gebruikelijke formalisering mogelijk?",
+      "answer": "De stickerregel geldt en er liggen geen retourartikelen.",
+      "solution": [
+        "Voor ieder artikel is het antecedent onwaar.",
+        "De implicatie is daardoor in elk geval waar.",
+        "De formulering levert geen retourartikel op."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "De stickerregel geldt en er moet minstens één retourartikel liggen.",
+        "De stickerregel geldt en er liggen geen retourartikelen.",
+        "De stickerregel faalt zolang één niet-geretourneerd artikel geen sticker heeft.",
+        "De stickerregel faalt omdat het domein van magazijnartikelen leeg is."
+      ],
+      "hints": [
+        "De antecedenten worden voor ieder artikel apart gecontroleerd."
+      ],
+      "feedback": [
+        {
+          "answer": "De stickerregel geldt en er moet minstens één retourartikel liggen.",
+          "message": "De universele implicatie garandeert geen object dat aan haar antecedent voldoet."
+        }
+      ]
+    },
+    {
+      "id": "05-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "$S(x,y)$ betekent dat stagiair $x$ spreekuur $y$ bezocht. De variabelen lopen over stagiairs en spreekuren.",
+      "question": "Welke gevolgtrekking is algemeen geldig?",
+      "answer": "Van $\\exists y\\forall x\\,S(x,y)$ naar $\\forall x\\exists y\\,S(x,y)$.",
+      "solution": [
+        "Kies het gemeenschappelijke spreekuur.",
+        "Wijs voor iedere stagiair naar datzelfde spreekuur.",
+        "Zo is er voor iedere stagiair minstens één bezocht spreekuur."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "Van $\\forall x\\exists y\\,S(x,y)$ naar $\\exists y\\forall x\\,S(x,y)$.",
+        "Van $\\exists x\\exists y\\,S(x,y)$ naar $\\forall x\\forall y\\,S(x,y)$.",
+        "Van $\\forall x\\exists y\\,S(x,y)$ naar $\\forall y\\forall x\\,S(x,y)$.",
+        "Van $\\exists y\\forall x\\,S(x,y)$ naar $\\forall x\\exists y\\,S(x,y)$."
+      ],
+      "hints": [
+        "Ga na wat je met één gezamenlijke getuige voor elk groepslid kunt doen."
+      ],
+      "feedback": [
+        {
+          "answer": "Van $\\forall x\\exists y\\,S(x,y)$ naar $\\exists y\\forall x\\,S(x,y)$.",
+          "message": "Twee stagiairs kunnen elk uitsluitend een ander spreekuur hebben bezocht."
+        }
+      ]
+    },
+    {
+      "id": "05-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Een kweker zegt dat voor elke plant minstens één kas geschikt is. Een aannemer wil daarom slechts één kas bouwen en verwacht dat die voor alle planten geschikt is.",
+      "question": "Welk model weerlegt de stap naar één geschikte kas voor alle planten?",
+      "answer": "Plant A groeit alleen in kas 1 en plant B alleen in kas 2.",
+      "solution": [
+        "Elke plant heeft een passende kas.",
+        "Kas 1 is ongeschikt voor B en kas 2 voor A.",
+        "Het model bevat dus geen kas die voor beide planten geschikt is."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Plant A groeit nergens en plant B groeit in kas 2.",
+        "Beide planten groeien in kas 1 en plant B ook in kas 2.",
+        "Plant A groeit alleen in kas 1 en plant B alleen in kas 2.",
+        "Beide planten groeien in kas 2 en in geen andere kas."
+      ],
+      "hints": [
+        "Geef elke plant een geschikte kas, zonder een gemeenschappelijke getuige te creëren."
+      ],
+      "feedback": [
+        {
+          "answer": "Plant A groeit nergens en plant B groeit in kas 2.",
+          "message": "Hier faalt ook de premisse dat er voor iedere plant een geschikte kas bestaat."
+        }
+      ]
+    },
+    {
+      "id": "05-T12",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Alle verslagen in map R hebben een geregistreerde auteur. Verslag V zit in map R. De identiteit van de geregistreerde auteur van V is onbekend.",
+      "question": "Orden de redenering in vier stappen, van toepassing van de regel tot het zorgvuldig formuleren van het resultaat.",
+      "answer": [
+        "Specialiseer de algemene regel tot een voorwaarde voor verslag V.",
+        "Combineer die voorwaarde met de mapregistratie van V.",
+        "Leid af dat er voor V een geregistreerde auteur is.",
+        "Laat open welke persoon de auteur is."
+      ],
+      "solution": [
+        "De regel zegt wat bij plaatsing in map R geldt.",
+        "Verslag V is daar geplaatst.",
+        "Er volgt een existentiële conclusie over een auteur, waarvan de naam open blijft."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "De naam van de auteur is geen onderdeel van de premissen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Specialiseer de algemene regel tot een voorwaarde voor verslag V.",
+            "Leid af dat er voor V een geregistreerde auteur is.",
+            "Combineer die voorwaarde met de mapregistratie van V.",
+            "Laat open welke persoon de auteur is."
+          ],
+          "message": "De algemene regel levert de resultaatzin pas op nadat de losse premisse over V is toegepast."
+        }
+      ]
+    },
+    {
+      "id": "05-T13",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "‘De meeste omwonenden hebben een sleutel’ en ‘Maya is omwonende’. Iemand vertaalt de eerste zin als ‘Alle omwonenden hebben een sleutel’ en leidt af dat Maya een sleutel heeft.",
+      "question": "Op welk punt moet je deze analyse corrigeren?",
+      "answer": "Bij de vertaling van de eerste zin naar een universele premisse.",
+      "solution": [
+        "‘De meeste’ laat uitzonderingen toe.",
+        "Maya kan zo’n uitzondering zijn.",
+        "De universalisering wist dat geval uit en maakt de premisse sterker."
+      ],
+      "topics": [
+        "logic",
+        "reading-texts"
+      ],
+      "choices": [
+        "Bij de toepassing van een universele regel op het genoemde individu.",
+        "Bij de vertaling van de eerste zin naar een universele premisse.",
+        "Bij de keuze om de naam van Maya in het model op te nemen.",
+        "Bij de aanname dat een sleutel door meer dan één persoon gebruikt kan worden."
+      ],
+      "hints": [
+        "Vergelijk wat beide versies over uitzonderingen toestaan."
+      ],
+      "feedback": [
+        {
+          "answer": "Bij de toepassing van een universele regel op het genoemde individu.",
+          "message": "Die toepassing is geldig voor de sterkere premisse. De vertaling heeft die sterkere premisse ten onrechte toegevoegd."
+        }
+      ]
+    },
+    {
+      "id": "05-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "context": "Alle aangemelde voertuigen hebben een inspecteur. Een garage concludeert dat alle voertuigen de weg op mogen. Er zijn aangemelde voertuigen waarvan de inspectie nog niet is afgerond.",
+      "question": "Welke aanvulling maakt een geldige conclusie mogelijk over welke aangemelde voertuigen al de weg op mogen?",
+      "answer": "Elk aangemeld voertuig met een geslaagde inspectie mag de weg op. Voor de conclusie wijs je die geslaagde inspecties aan.",
+      "solution": [
+        "De toewijzing garandeert alleen de aanwezigheid van een inspecteur.",
+        "De toegevoegde regel maakt een geslaagde inspectie voldoende voor toestemming.",
+        "Pas de regel toe op de voertuigen waarvoor die uitslag vaststaat."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Elk aangemeld voertuig met een geslaagde inspectie mag de weg op. Voor de conclusie wijs je die geslaagde inspecties aan.",
+        "Elke inspecteur mag een aangemeld voertuig keuren. Voor de conclusie wijs je per voertuig een inspecteur aan.",
+        "Ieder voertuig dat de weg op mag heeft een inspecteur. Voor de conclusie controleer je de toewijzing van inspecteurs.",
+        "Ieder voertuig dat nog niet onderweg is heeft een inspecteur. Voor de conclusie controleer je waar het voertuig staat."
+      ],
+      "hints": [
+        "Zoek een voldoende voorwaarde voor toelating en een gegeven dat haar bevestigt."
+      ],
+      "feedback": [
+        {
+          "answer": "Elke inspecteur mag een aangemeld voertuig keuren. Voor de conclusie wijs je per voertuig een inspecteur aan.",
+          "message": "De bevoegdheid om te keuren garandeert geen toelating."
+        }
+      ]
+    },
+    {
+      "id": "05-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "context": "Een school heeft als regel dat iedere deelnemer minstens één bevoegde mentor krijgt. Mees en Lea zijn deelnemers. Mees heeft mentor Fara en Lea heeft mentor Rob. Fara en Rob zijn beiden bevoegd.",
+      "question": "Welke beoordeling houdt de gevolgen van de regel, de feiten en de onbekende toewijzingen uit elkaar?",
+      "answer": "Elke deelnemer heeft een bevoegde mentor. Of er een gezamenlijke mentor is, blijft open.",
+      "solution": [
+        "De regel verplicht minstens één bevoegde mentor per deelnemer.",
+        "De genoemde toewijzingen geven getuigen voor Mees en Lea.",
+        "Extra toewijzingen zijn verenigbaar met de feiten, maar hun bestaan volgt er niet uit."
+      ],
+      "topics": [
+        "logic",
+        "argument",
+        "thought-experiments"
+      ],
+      "choices": [
+        "Omdat Mees en Lea verschillende genoemde mentoren hebben, is een gezamenlijke mentor uitgesloten.",
+        "Elke deelnemer heeft een bevoegde mentor. Of er een gezamenlijke mentor is, blijft open.",
+        "Omdat Fara bevoegd is, is zij de mentor voor alle deelnemers.",
+        "Uit de bevoegdheid van Fara en Rob volgt dat iedere deelnemer beide mentoren heeft."
+      ],
+      "hints": [
+        "Is uit de premissen af te leiden dat elke deelnemer precies één mentor heeft?"
+      ],
+      "feedback": [
+        {
+          "answer": "Omdat Mees en Lea verschillende genoemde mentoren hebben, is een gezamenlijke mentor uitgesloten.",
+          "message": "De gegevens leggen geen bovengrens van één mentor per deelnemer op."
+        }
+      ]
+    }
+  ]
+}

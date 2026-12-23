@@ -42,6 +42,7 @@ import { responseBounds } from './visualisations/response-bounds';
 import { soundPairs } from './visualisations/sound-pairs';
 import { revision } from './visualisations/revision';
 import { binaryEntropy } from './visualisations/binary-entropy';
+import { inferenceTable } from './visualisations/inference-table';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -104,6 +105,7 @@ Alpine.data('responseBounds', responseBounds);
 Alpine.data('soundPairs', soundPairs);
 Alpine.data('revision', revision);
 Alpine.data('binaryEntropy', binaryEntropy);
+Alpine.data('inferenceTable', inferenceTable);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

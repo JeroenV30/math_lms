@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="titel beschrijving">
+  <title id="titel">Een tekst per lezer en één tekst voor alle lezers</title>
+  <desc id="beschrijving">Boven leest Ada tekst B, Birgit tekst C en Cem tekst A. Onder lezen Ada, Birgit en Cem allemaal tekst B.</desc>
+  <defs>
+    <marker id="punt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <polygon points="0,0 10,5 0,10" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="478" rx="14" fill="#ffffff" stroke="#1f2933"/>
+  <path d="M24 240H576" stroke="#c8ced8"/>
+  <g fill="#f3f5ff" stroke="#3b5bdb" stroke-width="2">
+    <rect x="436" y="74" width="128" height="40" rx="8"/>
+    <rect x="436" y="126" width="128" height="40" rx="8"/>
+    <rect x="436" y="178" width="128" height="40" rx="8"/>
+    <rect x="436" y="366" width="128" height="40" rx="8"/>
+  </g>
+  <g fill="none" stroke="#3b5bdb" stroke-width="3" marker-end="url(#punt)">
+    <path d="M142 94H420"/>
+    <path d="M142 146H420"/>
+    <path d="M142 198H420"/>
+    <path d="M142 334C251 334 330 346 420 377"/>
+    <path d="M142 386H420"/>
+    <path d="M142 438C251 438 330 426 420 395"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2933">
+    <g font-size="24" font-weight="700">
+      <text x="36" y="49">Iedere lezer heeft een tekst</text>
+      <text x="36" y="289">Er is één tekst voor alle lezers</text>
+    </g>
+    <g font-size="21">
+      <text x="36" y="101">Ada</text>
+      <text x="36" y="153">Birgit</text>
+      <text x="36" y="205">Cem</text>
+      <text x="36" y="341">Ada</text>
+      <text x="36" y="393">Birgit</text>
+      <text x="36" y="445">Cem</text>
+      <g text-anchor="middle">
+        <text x="500" y="101">Tekst B</text>
+        <text x="500" y="153">Tekst C</text>
+        <text x="500" y="205">Tekst A</text>
+        <text x="500" y="393">Tekst B</text>
+      </g>
+    </g>
+  </g>
+</svg>

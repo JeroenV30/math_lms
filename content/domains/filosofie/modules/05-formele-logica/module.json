@@ -3,7 +3,7 @@
   "slug": "formele-logica",
   "title": "Propositielogica en predicatenlogica",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende – twintigste eeuw",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
@@ -11,9 +11,43 @@
     4
   ],
   "topics": [
-    "logic"
+    "logic",
+    "argument",
+    "concepts",
+    "fallacies",
+    "reading-texts"
   ],
   "core_question": "Kun je redeneren volledig tot een rekenregel terugbrengen?",
-  "summary": "Waarheidstabellen, afleidingsregels en kwantoren, van Aristoteles' syllogismen tot Frege, en de grenzen van formalisering.",
-  "lessons": []
+  "summary": "Toets gevolgtrekkingen met waarheidstabellen, afleidingsregels en kwantoren. Onderzoek met Aristoteles, Frege en Dignāga wat zo’n analyse zichtbaar maakt.",
+  "learning_goals": [
+    "Je kunt een samengestelde propositie vertalen en haar waarheidswaarde bepalen.",
+    "Je kunt met een waarheidstabel of afleiding een geldig argument, een tegengeval en onverenigbare premissen herkennen.",
+    "Je kunt uitspraken vertalen met predicaten, relaties en universele en existentiële kwantoren.",
+    "Je kunt met een tegenmodel laten zien waarom een wisselende getuige geen gezamenlijke getuige garandeert.",
+    "Je kunt een redenering in stappen reconstrueren en bepalen welke inhoudelijke aanname of context nodig is."
+  ],
+  "glossary": [
+    {"term": "Propositie", "definition": "Een uitspraak die waar of onwaar kan zijn."},
+    {"term": "Waarheidsfunctie", "definition": "Een verbinding waarvan de uitkomst wordt bepaald door de waarheidswaarden van de invoer."},
+    {"term": "Materiële implicatie", "definition": "Een logische verbinding die alleen onwaar is wanneer het antecedent waar en het consequent onwaar is."},
+    {"term": "Tegenwaardering", "definition": "Een toekenning van waarheidswaarden waaronder alle premissen waar zijn en de conclusie onwaar is."},
+    {"term": "Modus ponens", "definition": "De afleidingsregel die uit een implicatie en haar antecedent het consequent haalt."},
+    {"term": "Modus tollens", "definition": "De afleidingsregel die uit een implicatie en de ontkenning van haar consequent de ontkenning van het antecedent haalt."},
+    {"term": "Predicaat", "definition": "Een uitdrukking die een eigenschap van een object of een relatie tussen objecten kan weergeven."},
+    {"term": "Model", "definition": "Een domein met een interpretatie van de namen en predicaten."},
+    {"term": "Kwantor", "definition": "Een symbool dat aangeeft voor hoeveel objecten in het domein de formule moet gelden, bijvoorbeeld voor alle of voor minstens één."},
+    {"term": "Getuige", "definition": "Een object dat voldoet aan de eis in een existentiële bewering."}
+  ],
+  "lessons": [
+    {"slug": "introductie", "title": "Frege en de vorm van een redenering", "file": "01-introductie.md", "kind": "intro"},
+    {"slug": "waarheidsfuncties", "title": "Proposities en waarheidstabellen", "file": "02-waarheidsfuncties.md", "kind": "theory"},
+    {"slug": "van-tabel-naar-gevolg", "title": "Van waarheidstabel naar gevolgtrekking", "file": "03-van-tabel-naar-gevolg.md", "kind": "theory"},
+    {"slug": "predicaten-en-kwantoren", "title": "Predicaten en kwantoren", "file": "04-predicaten-en-kwantoren.md", "kind": "theory"},
+    {"slug": "relaties-en-bereik", "title": "Relaties en het bereik van kwantoren", "file": "05-relaties-en-bereik.md", "kind": "theory"},
+    {"slug": "filosofen-in-debat", "title": "Aristoteles, Frege en Dignāga", "file": "06-filosofen-in-debat.md", "kind": "history"},
+    {"slug": "argumentatiepracticum", "title": "Argumentatiepracticum over digitale toegang", "file": "07-argumentatiepracticum.md", "kind": "practice"},
+    {"slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary"}
+  ],
+  "timeline": ["frege-begriffsschrift-1879"],
+  "people": ["aristoteles", "dignaga", "gottlob-frege"]
 }

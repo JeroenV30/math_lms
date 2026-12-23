@@ -1,0 +1,1047 @@
+{
+  "exercises": [
+    {
+      "id": "05-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "context": "Een licentie is verplicht voor elke gids die excursies leidt. Imane leidt excursies en is gids.",
+      "question": "Welk verband moet de notatie bewaren om te kunnen afleiden dat Imane een licentie nodig heeft?",
+      "answer": "Dat de algemene verplichting ook voor gids Imane geldt.",
+      "solution": [
+        "De verplichting geldt voor elke gids die excursies leidt.",
+        "Imane voldoet aan beide kenmerken.",
+        "Pas de verplichting daarom op Imane toe."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Dat Imane haar licentie al in bezit heeft.",
+        "Dat de algemene verplichting ook voor gids Imane geldt.",
+        "Dat iedereen met een licentie excursies moet leiden.",
+        "Dat een licentie op zichzelf iemand tot gids maakt."
+      ],
+      "hints": [
+        "Kijk wie onder de algemene regel valt."
+      ],
+      "feedback": [
+        {
+          "answer": "Dat Imane haar licentie al in bezit heeft.",
+          "message": "De tekst geeft een vereiste. Of Imane eraan voldoet, staat nog open."
+        }
+      ]
+    },
+    {
+      "id": "05-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "context": "Uit twee premissen leidt iemand af dat een sleutel in de kluis ligt.",
+      "question": "Wat moet één situatie laten zien om de gevolgtrekking te weerleggen?",
+      "answer": "Beide premissen kloppen en de sleutel ligt elders.",
+      "solution": [
+        "Houd beide premissen waar.",
+        "Maak daarna de conclusie onwaar door de sleutel buiten de kluis te plaatsen."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Minstens één premisse klopt niet en de sleutel ligt elders.",
+        "De tweede premisse klopt niet en de sleutel ligt in de kluis.",
+        "Beide premissen kloppen en de sleutel ligt in de kluis.",
+        "Beide premissen kloppen en de sleutel ligt elders."
+      ],
+      "hints": [
+        "Een tegengeval houdt het vertrekpunt intact."
+      ],
+      "feedback": [
+        {
+          "answer": "Minstens één premisse klopt niet en de sleutel ligt elders.",
+          "message": "Een geldig argument mag een onware conclusie hebben als een premisse onwaar is."
+        }
+      ]
+    },
+    {
+      "id": "05-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "context": "Een geluidstechnicus kent de instelling van een kanaal nog niet.",
+      "question": "Welke zin kan als propositieletter in een waarheidstabel worden opgenomen?",
+      "answer": "Kanaal drie staat open.",
+      "solution": [
+        "De mededeling over de stand van het kanaal kan waar of onwaar zijn.",
+        "De technicus hoeft de stand nog niet te kennen."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Kanaal drie staat open.",
+        "Zet kanaal drie open.",
+        "Staat kanaal drie open?",
+        "Alstublieft, kanaal drie."
+      ],
+      "hints": [
+        "Vraag welke zin waar of onwaar kan zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Zet kanaal drie open.",
+          "message": "Een bevel heeft in de gebruikte tabel geen waarheidswaarde."
+        }
+      ]
+    },
+    {
+      "id": "05-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "context": "$P$ betekent dat de lift werkt. $Q$ betekent dat de trap open is. De lift werkt en de trap is open.",
+      "question": "Wat is de waarheidswaarde van $P\\lor Q$?",
+      "answer": "Waar, want minstens één route is bruikbaar.",
+      "solution": [
+        "$P$ is waar en $Q$ is waar.",
+        "Bij $\\lor$ is één ware uitspraak voldoende, dus de formule is waar."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Onwaar, want beide routes zijn bruikbaar.",
+        "Onbeslist, want er is nog geen route gekozen.",
+        "Waar, want minstens één route is bruikbaar.",
+        "Onwaar, want niemand gebruikt beide routes tegelijk."
+      ],
+      "hints": [
+        "Controleer ook de rij waarin beide letters waar zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Onwaar, want beide routes zijn bruikbaar.",
+          "message": "De klassieke disjunctie laat beide ware uitspraken toe."
+        }
+      ]
+    },
+    {
+      "id": "05-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "$P$ is waar en $Q$ is onwaar.",
+      "question": "Wat zijn de waarden van eerst $\\lnot(P\\land Q)$ en daarna $\\lnot P\\land\\lnot Q$?",
+      "answer": "Waar en onwaar.",
+      "solution": [
+        "$P\\land Q$ is onwaar, dus $\\lnot(P\\land Q)$ is waar.",
+        "$\\lnot P$ is onwaar en $\\lnot Q$ is waar. Hun conjunctie is onwaar."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "Waar en waar.",
+        "Onwaar en waar.",
+        "Waar en onwaar.",
+        "Onwaar en onwaar."
+      ],
+      "hints": [
+        "Let erop wat elke ontkenning precies ontkent."
+      ],
+      "feedback": [
+        {
+          "answer": "Waar en waar.",
+          "message": "De tweede formule vraagt twee ware ontkenningen, maar $\\lnot P$ is onwaar."
+        }
+      ]
+    },
+    {
+      "id": "05-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "$H$ staat voor ‘Het formulier is ondertekend’ en $K$ voor ‘De aanvraag krijgt een kenmerk’.",
+      "question": "Welke rij maakt de materiële implicatie $H\\to K$ onwaar?",
+      "answer": "Ondertekend en geen kenmerk.",
+      "solution": [
+        "Maak $H$ waar, zodat de voorwaarde is vervuld.",
+        "Maak $K$ onwaar. Dan is $H\\to K$ onwaar."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Ondertekend en geen kenmerk.",
+        "Geen handtekening en wel een kenmerk.",
+        "Ondertekend en wel een kenmerk.",
+        "Geen handtekening en geen kenmerk."
+      ],
+      "hints": [
+        "Zoek de combinatie waarin de voorwaarde geldt en het toegezegde resultaat uitblijft."
+      ],
+      "feedback": [
+        {
+          "answer": "Geen handtekening en wel een kenmerk.",
+          "message": "Die situatie zou de omgekeerde implicatie weerleggen."
+        }
+      ]
+    },
+    {
+      "id": "05-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Een werkplaatsregel zegt dat je de draaibank uitsluitend met begeleiding bedient. Laat $D$ staan voor bedienen en $B$ voor begeleiding.",
+      "question": "Welke implicatie geeft deze regel weer?",
+      "answer": "$D\\to B$",
+      "solution": [
+        "Bediening zonder begeleiding is in strijd met de regel.",
+        "In die situatie is $D$ waar en $B$ onwaar. Juist daar faalt $D\\to B$."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "$B\\to D$",
+        "$\\lnot D\\to B$",
+        "$D\\to\\lnot B$",
+        "$D\\to B$"
+      ],
+      "hints": [
+        "Wat is volgens de regel voorwaarde voor de handeling?"
+      ],
+      "feedback": [
+        {
+          "answer": "$B\\to D$",
+          "message": "Aanwezige begeleiding verplicht je niet om de draaibank te bedienen."
+        }
+      ]
+    },
+    {
+      "id": "05-008",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Bereken $\\lnot(P\\lor Q)$ als $P$ onwaar en $Q$ waar is.",
+      "question": "Orden de stappen volgens de berekening, van invoer naar het eindresultaat.",
+      "answer": [
+        "Noteer de waarden van de twee letters.",
+        "Bereken de disjunctie binnen de haakjes.",
+        "Ontken de uitkomst van de disjunctie.",
+        "Lees de waarde van de hele formule af."
+      ],
+      "solution": [
+        "De disjunctie is waar doordat Q waar is.",
+        "Ontken die tussenuitkomst. De hele formule is onwaar."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "hints": [
+        "Volg de haakjes."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Noteer de waarden van de twee letters.",
+            "Ontken de uitkomst van de disjunctie.",
+            "Bereken de disjunctie binnen de haakjes.",
+            "Lees de waarde van de hele formule af."
+          ],
+          "message": "De ontkenning heeft de waarde van de disjunctie als invoer."
+        }
+      ]
+    },
+    {
+      "id": "05-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "context": "Neem $M\\to N$ en $M$ als premissen.",
+      "question": "Welke rij voldoet aan beide premissen tegelijk?",
+      "answer": "$M$ en $N$ zijn allebei waar.",
+      "solution": [
+        "$M$ is waar door de tweede premisse.",
+        "De implicatie laat bij een waar antecedent uitsluitend een waar consequent toe."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "$M$ is waar en $N$ is onwaar.",
+        "$M$ en $N$ zijn allebei waar.",
+        "$M$ is onwaar en $N$ is waar.",
+        "$M$ en $N$ zijn allebei onwaar."
+      ],
+      "hints": [
+        "Maak de losse premisse eerst waar."
+      ],
+      "feedback": [
+        {
+          "answer": "$M$ is waar en $N$ is onwaar.",
+          "message": "In die rij faalt de implicatie."
+        }
+      ]
+    },
+    {
+      "id": "05-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Wie lid is van de commissie ontvangt een agenda. Roos ontving een agenda. Iemand concludeert dat Roos commissielid is.",
+      "question": "Welke situatie is een tegenvoorbeeld?",
+      "answer": "Roos is gast en gasten krijgen ook een agenda.",
+      "solution": [
+        "Roos ontvangt een agenda, zoals de tweede premisse zegt.",
+        "De regel voor commissieleden blijft gelden.",
+        "Roos is gast, dus de conclusie is onwaar."
+      ],
+      "topics": [
+        "logic",
+        "fallacies"
+      ],
+      "choices": [
+        "Roos is commissielid en ontvangt de agenda als eerste.",
+        "Roos is commissielid en kreeg uitsluitend een bijlage.",
+        "Roos is gast en ziet de agenda pas na de vergadering bij iemand anders.",
+        "Roos is gast en gasten krijgen ook een agenda."
+      ],
+      "hints": [
+        "Houd de regel en de ontvangst bij Roos intact."
+      ],
+      "feedback": [
+        {
+          "answer": "Roos is commissielid en ontvangt de agenda als eerste.",
+          "message": "Dit houdt de conclusie waar. Een tegenvoorbeeld zou haar onwaar moeten maken."
+        }
+      ]
+    },
+    {
+      "id": "05-011",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Het argument heeft premissen $S\\to T$ en $T$. De conclusie is $S$.",
+      "question": "Orden de stappen van een doelgerichte poging om deze gevolgtrekking te weerleggen.",
+      "answer": [
+        "Kies $S$ onwaar om de conclusie te laten falen.",
+        "Neem $T$ waar voor de losse premisse.",
+        "Bereken de implicatie met de gekozen waarden.",
+        "Stel vast dat beide premissen waar blijven."
+      ],
+      "solution": [
+        "Bij $S$ onwaar en $T$ waar zijn beide premissen waar.",
+        "Daarmee is de gevolgtrekking weerlegd."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "De route vertrekt bij een onware conclusie."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kies $S$ onwaar om de conclusie te laten falen.",
+            "Bereken de implicatie met de gekozen waarden.",
+            "Neem $T$ waar voor de losse premisse.",
+            "Stel vast dat beide premissen waar blijven."
+          ],
+          "message": "Je hebt de beide waarden nodig om de implicatie in deze rij te evalueren."
+        }
+      ]
+    },
+    {
+      "id": "05-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Als een restaurant vandaag open is, brandt de keukenverlichting tijdens de dienst. Tijdens de dienst brandt die verlichting niet.",
+      "question": "Wat volgt uit beide premissen?",
+      "answer": "Het restaurant is vandaag gesloten.",
+      "solution": [
+        "De verlichting zou dan branden tijdens de dienst.",
+        "Het gegeven ontbreken daarvan sluit openstelling vandaag uit.",
+        "De stap is modus tollens."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "De lampen zijn tijdens de dienst kapot.",
+        "De verlichting schakelt alleen aan als een gast binnenkomt.",
+        "Het restaurant is vandaag gesloten.",
+        "De verlichting stond vóór de dienst wel aan."
+      ],
+      "hints": [
+        "Wat zou volgens de eerste regel gebeuren als het restaurant open was?"
+      ],
+      "feedback": [
+        {
+          "answer": "De lampen zijn tijdens de dienst kapot.",
+          "message": "De premissen noemen geen oorzaak voor de afwezige verlichting."
+        }
+      ]
+    },
+    {
+      "id": "05-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "De premissen zijn $A\\to B$ en $\\lnot A$. Iemand concludeert $\\lnot B$.",
+      "question": "Welke waardetoekenning maakt de premissen waar en de conclusie onwaar?",
+      "answer": "$A$ onwaar en $B$ waar.",
+      "solution": [
+        "Voor een onware conclusie moet $B$ waar zijn.",
+        "Voor de tweede premisse moet $A$ onwaar zijn.",
+        "De implicatie is in die rij waar."
+      ],
+      "topics": [
+        "logic",
+        "fallacies"
+      ],
+      "choices": [
+        "$A$ onwaar en $B$ onwaar.",
+        "$A$ onwaar en $B$ waar.",
+        "$A$ waar en $B$ onwaar.",
+        "$A$ waar en $B$ waar."
+      ],
+      "hints": [
+        "Maak eerst de conclusie onwaar."
+      ],
+      "feedback": [
+        {
+          "answer": "$A$ onwaar en $B$ onwaar.",
+          "message": "Bij deze toekenning is ook de conclusie $\\lnot B$ waar."
+        }
+      ]
+    },
+    {
+      "id": "05-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Drie premissen over één meting krijgen de notatie $A\\to B$, $A$ en $\\lnot B$.",
+      "question": "Wat laat een volledige waarheidstabel over de premissen zien?",
+      "answer": "Geen rij maakt de drie premissen tegelijk waar.",
+      "solution": [
+        "$A$ moet waar en $B$ moet onwaar zijn.",
+        "Bij die waarden faalt $A\\to B$.",
+        "De premissen zijn onverenigbaar."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Geen rij maakt de drie premissen tegelijk waar.",
+        "Er blijft exact één rij over waarin alle drie waar zijn.",
+        "Alle rijen met een ware implicatie maken ook de twee andere premissen waar.",
+        "Precies de rijen met een ware conclusie maken alle drie premissen waar."
+      ],
+      "hints": [
+        "Begin bij de twee premissen zonder pijl."
+      ],
+      "feedback": [
+        {
+          "answer": "Er blijft exact één rij over waarin alle drie waar zijn.",
+          "message": "De laatste twee premissen eisen de rij waarin de implicatie onwaar is."
+        }
+      ]
+    },
+    {
+      "id": "05-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "context": "In een domein van instrumenten betekent $S(x)$ dat $x$ een snaarinstrument is. $b$ wijst een bepaald instrument aan.",
+      "question": "Wat moet het model vastleggen om de waarde van $S(b)$ te bepalen?",
+      "answer": "Welk instrument b aanduidt en welke instrumenten snaren hebben.",
+      "solution": [
+        "De naam wijst één object aan.",
+        "De interpretatie van het predicaat bepaalt of dat object onder de eigenschap valt."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Hoeveel verschillende letters in de formule voorkomen.",
+        "Welk instrument b aanduidt en welke instrumenten snaren hebben.",
+        "Welke instrumenten bespeeld worden en door hoeveel personen.",
+        "Of de variabele x een snaarinstrument als vaste naam heeft."
+      ],
+      "hints": [
+        "Bepaal eerst het genoemde object en controleer daarna het predicaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Hoeveel verschillende letters in de formule voorkomen.",
+          "message": "Het aantal letters zegt niets over het gekozen object en de eigenschap."
+        }
+      ]
+    },
+    {
+      "id": "05-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Het domein omvat alle planten van een tuin. $R(x)$ betekent roos, $G(x)$ betekent geënt.",
+      "question": "Welke formule zegt dat er een geënte roos in de tuin staat?",
+      "answer": "$\\exists x(R(x)\\land G(x))$",
+      "solution": [
+        "Gebruik een existentiële kwantor voor minstens één plant.",
+        "Verbind de twee eisen met een conjunctie."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "$\\exists x(R(x)\\to G(x))$",
+        "$\\forall x(R(x)\\land G(x))$",
+        "$\\exists x(R(x)\\lor G(x))$",
+        "$\\exists x(R(x)\\land G(x))$"
+      ],
+      "hints": [
+        "Eén object moet tegelijk aan twee eisen voldoen."
+      ],
+      "feedback": [
+        {
+          "answer": "$\\exists x(R(x)\\to G(x))$",
+          "message": "Met de implicatie zou een plant die geen roos is de formule al waar kunnen maken."
+        }
+      ]
+    },
+    {
+      "id": "05-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Iedere kast van type L heeft een metalen scharnier. Kast A is van type L.",
+      "question": "Orden het bewijs van algemeen naar bijzonder. Specialiseer de regel vóór je modus ponens toepast.",
+      "answer": [
+        "Neem de regel voor elke kast van type L.",
+        "Schrijf de voorwaardelijke regel voor kast A.",
+        "Gebruik de classificatie van kast A om de voorwaarde te bevestigen.",
+        "Leid af dat kast A een metalen scharnier heeft."
+      ],
+      "solution": [
+        "Deel van de algemene regel af wat voor A geldt als A van type L is.",
+        "Combineer dat met de classificatie en leid het gevolg af."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "De regel moet eerst toepasbaar worden op de genoemde kast."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Neem de regel voor elke kast van type L.",
+            "Schrijf de voorwaardelijke regel voor kast A.",
+            "Leid af dat kast A een metalen scharnier heeft.",
+            "Gebruik de classificatie van kast A om de voorwaarde te bevestigen."
+          ],
+          "message": "De bevestiging van de voorwaarde gaat vooraf aan het gevolg."
+        }
+      ]
+    },
+    {
+      "id": "05-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "In een digitale collectie staat één roman en er staan geen kaarten. Het domein omvat alle collectieobjecten.",
+      "question": "Hoe beoordeel je de uitspraak ‘Alle kaarten in de collectie zijn ingescand’ met de gebruikelijke universele implicatie?",
+      "answer": "Waar, want er is geen kaart die de regel schendt.",
+      "solution": [
+        "De ene roman maakt het antecedent onwaar.",
+        "De implicatie geldt voor de roman en daarmee voor elk object in dit domein."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Waar, want er is geen kaart die de regel schendt.",
+        "Onwaar, want er staat geen ingescande kaart in de collectie.",
+        "Onwaar, want er staat een roman in de collectie.",
+        "Onbeslisbaar zolang onbekend is of de roman is ingescand."
+      ],
+      "hints": [
+        "Zoek wat een tegenvoorbeeld voor de universele bewering moet zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Onwaar, want er staat geen ingescande kaart in de collectie.",
+          "message": "De universele implicatie vereist geen voorbeeld dat aan het antecedent voldoet."
+        }
+      ]
+    },
+    {
+      "id": "05-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Een laboratorium inventariseert alle aanwezige monsters. De beheerder zegt dat minstens één monster nog niet is gelabeld.",
+      "question": "Welke bewering geeft precies dezelfde informatie?",
+      "answer": "Niet alle monsters zijn gelabeld.",
+      "solution": [
+        "Het ongelabelde monster is een uitzondering op de bewering dat alle monsters gelabeld zijn.",
+        "De uitzondering zegt niets over de overige monsters."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Geen enkel monster is gelabeld.",
+        "Sommige monsters zijn wel gelabeld.",
+        "Niet alle monsters zijn gelabeld.",
+        "Alle monsters missen een label."
+      ],
+      "hints": [
+        "Welke algemene bewering wordt door één ongelabeld monster weerlegd?"
+      ],
+      "feedback": [
+        {
+          "answer": "Geen enkel monster is gelabeld.",
+          "message": "De oorspronkelijke bewering laat toe dat andere monsters een label hebben."
+        }
+      ]
+    },
+    {
+      "id": "05-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "$V(x)$ betekent dat $x$ een veld is en $D(x)$ dat $x$ gedraineerd is.",
+      "question": "Welke formule ontkent $\\exists x(V(x)\\land D(x))$?",
+      "answer": "$\\forall x\\,\\lnot(V(x)\\land D(x))$",
+      "solution": [
+        "Voor elk object moet de conjunctie falen.",
+        "Verwissel daarom de existentiële kwantor voor een universele en ontken de hele conjunctie."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "$\\exists x\\,\\lnot(V(x)\\land D(x))$",
+        "$\\forall x(V(x)\\land\\lnot D(x))$",
+        "$\\forall x\\,\\lnot(V(x)\\land D(x))$",
+        "$\\forall x\\,\\lnot V(x)$"
+      ],
+      "hints": [
+        "Sluit iedere mogelijke getuige uit."
+      ],
+      "feedback": [
+        {
+          "answer": "$\\exists x\\,\\lnot(V(x)\\land D(x))$",
+          "message": "Eén object dat niet voldoet sluit andere getuigen niet uit."
+        }
+      ]
+    },
+    {
+      "id": "05-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "$L(x,y)$ betekent dat bibliotheek $x$ boek $y$ uitleent. Bibliotheek A leent boek B uit.",
+      "question": "Wat volgt uit dit feit over de omgewisselde argumentplaatsen?",
+      "answer": "De orde legt vast wie uitleent en wat wordt uitgeleend.",
+      "solution": [
+        "De definitie geeft de bibliotheek de eerste plaats.",
+        "De tweede plaats hoort bij het boek.",
+        "De volgorde is dus onderdeel van de gekozen relationele betekenis."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "De orde legt vast wie uitleent en wat wordt uitgeleend.",
+        "De omgekeerde formule is waar zodra de oorspronkelijke klopt.",
+        "De omgekeerde formule vraagt of een andere editie wordt uitgeleend.",
+        "De orde geeft alleen aan welk object groter is."
+      ],
+      "hints": [
+        "Let op welke rol aan elke plaats is toegewezen."
+      ],
+      "feedback": [
+        {
+          "answer": "De omgekeerde formule is waar zodra de oorspronkelijke klopt.",
+          "message": "Met omgewisselde plaatsen zou B de rol van uitlener krijgen."
+        }
+      ]
+    },
+    {
+      "id": "05-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Neem $x$ uit de deelnemers, $y$ uit de routes en $R(x,y)$ voor ‘deelnemer $x$ loopt route $y$’.",
+      "question": "Welke formule zegt dat er een route is die door alle deelnemers gelopen wordt?",
+      "answer": "$\\exists y\\forall x\\,R(x,y)$",
+      "solution": [
+        "Kies eerst de route.",
+        "Controleer daarna voor iedere deelnemer of die dezelfde route loopt."
+      ],
+      "topics": [
+        "logic"
+      ],
+      "choices": [
+        "$\\forall x\\exists y\\,R(x,y)$",
+        "$\\forall y\\exists x\\,R(x,y)$",
+        "$\\exists x\\forall y\\,R(x,y)$",
+        "$\\exists y\\forall x\\,R(x,y)$"
+      ],
+      "hints": [
+        "Welke keuze moet gedurende alle controles vast blijven staan?"
+      ],
+      "feedback": [
+        {
+          "answer": "$\\forall x\\exists y\\,R(x,y)$",
+          "message": "Die volgorde laat iedere deelnemer een andere route lopen."
+        }
+      ]
+    },
+    {
+      "id": "05-023",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Een uitgever beweert dat uit ‘Elke auteur heeft een redacteur’ volgt ‘Er is één redacteur voor alle auteurs’.",
+      "question": "Orden de aangegeven route om een tegenmodel te bouwen. Kies eerst de objecten.",
+      "answer": [
+        "Neem twee auteurs en twee redacteuren.",
+        "Wijs elke auteur uitsluitend een verschillende redacteur toe.",
+        "Controleer dat elke auteur een redacteur toegewezen kreeg.",
+        "Controleer dat geen redacteur aan beide auteurs is toegewezen."
+      ],
+      "solution": [
+        "Het model maakt de eerste zin waar.",
+        "De tweede zin is onwaar doordat geen redacteur de toewijzing met beide auteurs deelt."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "Leg eerst de relaties vast en controleer daarna premisse en conclusie, in die volgorde."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Neem twee auteurs en twee redacteuren.",
+            "Controleer dat elke auteur een redacteur toegewezen kreeg.",
+            "Wijs elke auteur uitsluitend een verschillende redacteur toe.",
+            "Controleer dat geen redacteur aan beide auteurs is toegewezen."
+          ],
+          "message": "Zonder toewijzingen kun je de universele premisse nog niet controleren."
+        }
+      ]
+    },
+    {
+      "id": "05-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "In een sportclub is er een lid dat de trainingen opent en er is een lid dat de trainingen sluit. De namen zijn onbekend.",
+      "question": "Welke uitspraak kan je uit deze twee premissen afleiden?",
+      "answer": "Er is ten minste één lid met de openingstaak.",
+      "solution": [
+        "De eerste premisse garandeert minstens één lid met de openingstaak.",
+        "Of die persoon ook de sluiting op zich neemt, blijft open."
+      ],
+      "topics": [
+        "logic",
+        "concepts"
+      ],
+      "choices": [
+        "Er is een lid dat beide taken op zich neemt.",
+        "Er is ten minste één lid met de openingstaak.",
+        "De taken zijn over precies twee personen verdeeld.",
+        "Wie een training opent, sluit haar die dag ook."
+      ],
+      "hints": [
+        "Beoordeel wat je over de identiteit van de genoemde leden weet."
+      ],
+      "feedback": [
+        {
+          "answer": "Er is een lid dat beide taken op zich neemt.",
+          "message": "De twee existentiële premissen kunnen verschillende getuigen hebben."
+        }
+      ]
+    },
+    {
+      "id": "05-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Een schoolregel zegt dat een inschrijving pas definitief is nadat een medewerker het identiteitsbewijs heeft gezien.",
+      "question": "Welk detail verlies je als je uitsluitend noteert dat er bij iedere leerling een controlerende medewerker is?",
+      "answer": "Dat de controle vóór de definitieve inschrijving moet plaatsvinden.",
+      "solution": [
+        "Een relatie tussen leerling en medewerker geeft alleen aan wie controleert.",
+        "Neem ook de inschrijving en de ordening tussen beide gebeurtenissen op."
+      ],
+      "topics": [
+        "logic",
+        "reading-texts"
+      ],
+      "choices": [
+        "Dat dezelfde medewerker elke leerling moet controleren.",
+        "Dat één medewerker meerdere identiteitsbewijzen mag inzien.",
+        "Dat elke leerling een eigen vaste medewerker moet kiezen.",
+        "Dat de controle vóór de definitieve inschrijving moet plaatsvinden."
+      ],
+      "hints": [
+        "Leg de regel naast een registratie waarin de controle pas na de inschrijving plaatsvindt."
+      ],
+      "feedback": [
+        {
+          "answer": "Dat dezelfde medewerker elke leerling moet controleren.",
+          "message": "De schoolregel schrijft geen gezamenlijke medewerker voor."
+        }
+      ]
+    },
+    {
+      "id": "05-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Alle oude affiches in de opslag zijn papieren voorwerpen. Alle affiches uit kist 4 zijn oude affiches uit de opslag.",
+      "question": "Welke term vervult de middenfunctie in de afleiding dat alle affiches uit kist 4 papieren voorwerpen zijn?",
+      "answer": "Oude affiches in de opslag.",
+      "solution": [
+        "De eerste premisse brengt de oude affiches onder papieren voorwerpen.",
+        "De tweede premisse verbindt de affiches uit kist 4 met de oude affiches.",
+        "De oude affiches zijn de middenterm."
+      ],
+      "topics": [
+        "logic",
+        "reading-texts",
+        "ancient-philosophy"
+      ],
+      "choices": [
+        "Papieren voorwerpen.",
+        "Affiches uit kist 4.",
+        "Oude affiches in de opslag.",
+        "Alle voorwerpen in de opslag."
+      ],
+      "hints": [
+        "Welk deel komt in beide premissen terug en verdwijnt uit de conclusie?"
+      ],
+      "feedback": [
+        {
+          "answer": "Papieren voorwerpen.",
+          "message": "Dat is een van de eindtermen. De middenterm verbindt deze groep met de affiches uit kist 4."
+        }
+      ]
+    },
+    {
+      "id": "05-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Een medewerker ziet een afgesleten hoek en vermoedt dat een negatief uit een bepaalde serie komt. Er blijken ook negatieven uit andere series met die slijtage te zijn.",
+      "question": "Welke stap sluit het best aan bij Dignāga’s vergelijking van gevallen?",
+      "answer": "Onderzoek of de slijtage onderscheid maakt tussen de series.",
+      "solution": [
+        "De negatieven uit andere series hebben het aangevoerde teken.",
+        "Zij missen juist het lidmaatschap van de gezochte serie.",
+        "Het teken volstaat daarom niet om die serie te identificeren."
+      ],
+      "topics": [
+        "logic",
+        "reading-texts"
+      ],
+      "choices": [
+        "Behandel de slijtage bij het onderzochte negatief als beslissend bewijs.",
+        "Onderzoek of de slijtage onderscheid maakt tussen de series.",
+        "Zoek uitsluitend naar meer exemplaren uit de gewenste serie met dezelfde hoek.",
+        "Stel vast dat alles behalve het onderzochte negatief irrelevant is."
+      ],
+      "hints": [
+        "Zoek gevallen met het teken waarin de gezochte eigenschap ontbreekt."
+      ],
+      "feedback": [
+        {
+          "answer": "Behandel de slijtage bij het onderzochte negatief als beslissend bewijs.",
+          "message": "De gevallen uit andere series laten juist zien dat het teken daar ook voorkomt."
+        }
+      ]
+    },
+    {
+      "id": "05-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Elk volledig inzageverzoek heeft minstens één toegewezen beoordelaar. Joy heeft een volledig inzageverzoek.",
+      "question": "Welke conclusie volgt uit deze gegevens alleen?",
+      "answer": "Joy heeft een toegewezen beoordelaar.",
+      "solution": [
+        "Pas de algemene regel op Joys verzoek toe.",
+        "Daaruit volgt het bestaan van ten minste één beoordelaar voor Joy."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Joy heeft een toegewezen beoordelaar.",
+        "Joy ontvangt het inzagedossier vandaag.",
+        "Joy heeft precies één beoordelaar.",
+        "Joy wordt door alle beoordelaars behandeld."
+      ],
+      "hints": [
+        "Splits wat er over toewijzing staat uit van het mogelijke resultaat."
+      ],
+      "feedback": [
+        {
+          "answer": "Joy ontvangt het inzagedossier vandaag.",
+          "message": "Toewijzing van een beoordelaar zegt nog niets over de datum van verzending."
+        }
+      ]
+    },
+    {
+      "id": "05-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Een stichting schrijft dat iemand met bevoegdheid een aanvraag beoordeelt. Een collega concludeert dat het besluit al is genomen.",
+      "question": "Welke lezing laat zien dat de conclusie te sterk is?",
+      "answer": "Een bevoegd persoon beoordeelt de aanvraag en wacht nog op een rapport.",
+      "solution": [
+        "De aanwezigheid van een bevoegde beoordelaar maakt de premisse waar.",
+        "Het lopende onderzoek laat een nog onbesliste aanvraag toe.",
+        "Dat is een geval met een onware conclusie."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Een onbevoegd persoon neemt een besluit in naam van de stichting.",
+        "Een bevoegd persoon beoordeelt de aanvraag en wacht nog op een rapport.",
+        "Een bevoegd persoon heeft een eindbesluit genomen en verzonden.",
+        "Het eindbesluit was al vastgelegd voordat de bevoegde persoon het dossier opende."
+      ],
+      "hints": [
+        "Zoek een situatie met beoordeling maar zonder afgerond besluit."
+      ],
+      "feedback": [
+        {
+          "answer": "Een onbevoegd persoon neemt een besluit in naam van de stichting.",
+          "message": "Deze situatie bewaart de premisse over de bevoegde beoordelaar niet."
+        }
+      ]
+    },
+    {
+      "id": "05-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Bij één aanvraag zijn zowel een toegewezen behandelaar als een adrescontrole verplicht. De behandelaar staat in het dossier.",
+      "question": "Orden een beoordeling van de bewering ‘De aanvraag kan nu worden verzonden’. Begin met de regels lezen en eindig met de conclusie die de gegevens dragen.",
+      "answer": [
+        "Bepaal welke twee voorwaarden de procedure stelt.",
+        "Leg vast dat de behandelaar is toegewezen.",
+        "Controleer of de adrescontrole is vastgelegd.",
+        "Beslis of toestemming tot verzending uit het dossier volgt."
+      ],
+      "solution": [
+        "De procedure vraagt beide kenmerken.",
+        "De vastgelegde behandelaar levert één daarvan.",
+        "Bij ontbrekende informatie over de adrescontrole blijft de conclusie onbewezen."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "hints": [
+        "Een gevonden voorwaarde is pas genoeg als zij op zichzelf voldoende is."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal welke twee voorwaarden de procedure stelt.",
+            "Leg vast dat de behandelaar is toegewezen.",
+            "Beslis of toestemming tot verzending uit het dossier volgt.",
+            "Controleer of de adrescontrole is vastgelegd."
+          ],
+          "message": "Stel de status van de tweede voorwaarde vast vóór je het verzendoordeel geeft."
+        }
+      ]
+    },
+    {
+      "id": "05-031",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "context": "Alle complete subsidieaanvragen hebben een toegewezen behandelaar. Elke behandelaar die een aanvraag krijgt, kan een advies schrijven. Vela heeft een complete aanvraag.",
+      "question": "Welke conclusie volgt, met behoud van dezelfde getuige?",
+      "answer": "Vela heeft een toegewezen behandelaar die een advies kan schrijven.",
+      "solution": [
+        "De eerste regel geeft een behandelaar voor Vela.",
+        "Deze persoon heeft een aanvraag gekregen en valt daarom onder de tweede regel.",
+        "Dezelfde persoon kan een advies schrijven."
+      ],
+      "topics": [
+        "logic",
+        "argument"
+      ],
+      "choices": [
+        "Vela heeft een advies van haar behandelaar ontvangen.",
+        "Iedereen met een complete aanvraag deelt Vela’s behandelaar.",
+        "Iedereen die een advies kan schrijven, behandelt Vela’s aanvraag.",
+        "Vela heeft een toegewezen behandelaar die een advies kan schrijven."
+      ],
+      "hints": [
+        "Gebruik een onbekende behandelaar van Vela en onderzoek wat voor die persoon geldt."
+      ],
+      "feedback": [
+        {
+          "answer": "Vela heeft een advies van haar behandelaar ontvangen.",
+          "message": "Het kunnen schrijven van een advies houdt niet in dat het advies al is geschreven."
+        }
+      ]
+    },
+    {
+      "id": "05-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "context": "Elk lopend dossier heeft een behandelaar. De directeur leidt daaruit af dat er één behandelaar is die aan ieder lopend dossier is toegewezen.",
+      "question": "Weerleg de gevolgtrekking met twee dossiers en twee behandelaars. Beschrijf welke extra premisse de gewenste conclusie wel kan dragen.",
+      "answer": "Ieder dossier krijgt een andere behandelaar. Een bevestigde gezamenlijke toewijzing levert de benodigde getuige.",
+      "solution": [
+        "Neem dossiers A en B en behandelaars Ina en Loek.",
+        "Wijs Ina uitsluitend aan A toe en Loek uitsluitend aan B.",
+        "Ieder dossier heeft een behandelaar en geen behandelaar heeft beide dossiers.",
+        "De bevestigde toewijzing van Ina aan alle lopende dossiers zou de sterkere conclusie dragen."
+      ],
+      "topics": [
+        "logic",
+        "argument",
+        "thought-experiments"
+      ],
+      "min_length": 60,
+      "hints": [
+        "Houd de eerste zin waar terwijl je de gezamenlijke getuige laat ontbreken."
+      ]
+    }
+  ]
+}

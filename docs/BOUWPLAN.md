@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 47 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 45 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 47 |
-| | **Totaal** | **47** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 45 |
+| | **Totaal** | **45** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 04–05, het deel *Logica en argumentatie*.
+De volgende batch is Filosofie 06–08, het deel *Kennistheorie*.
+
+## Afgerond · Logica en argumentatie
+
+Filosofie 04–05 tellen samen 16 lessen, 64 oefeningen, 30 toetsvragen, 2 diagrammen en een interactieve waarheidstabel.
+
+- 04 · [Argumenten en drogredenen](../content/domains/filosofie/modules/04-argumenten-en-drogredenen/module.json). Je reconstrueert een redenering, maakt verzwegen premissen zichtbaar en onderzoekt welke kritiek een argument werkelijk treft.
+- 05 · [Propositielogica en predicatenlogica](../content/domains/filosofie/modules/05-formele-logica/module.json). Je zoekt tegenvoorbeelden met een waarheidstabel en onderzoekt wat de volgorde van kwantoren aan de betekenis van een uitspraak verandert.
 
 ## Afgerond · Taal & communicatie is compleet
 
