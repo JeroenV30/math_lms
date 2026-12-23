@@ -1,0 +1,59 @@
+# Bouwplan voor de kennisdomeinen
+
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie en Mens & maatschappij is het eerste deel compleet. In elk van de vier overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 142 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+
+## Bouwvolgorde
+
+| Stap | Doel | Open modules |
+|---|---|---:|
+| 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
+| 2 | De eerste delen in de vier resterende domeinen afmaken | 8 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 56 |
+| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
+| | **Totaal** | **142** |
+
+In stap 2 volgen nog Taal & communicatie 02–03, Filosofie 02–03, Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
+
+De volgende batch is Taal & communicatie 02–03.
+
+## Afgerond · Psychologie
+
+Mens & maatschappij 02–04 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen en negen diagrammen.
+
+- 02 · [Waarnemen, geheugen en denken](../content/domains/mens-en-maatschappij/modules/02-waarnemen-geheugen-en-denken/module.json). Je onderzoekt hoe waarneming en geheugen reconstrueren en rekent met natuurlijke frequenties.
+- 03 · [Leren en ontwikkeling](../content/domains/mens-en-maatschappij/modules/03-leren-en-ontwikkeling/module.json). Je vergelijkt leertheorieën en scheidt leeftijd, cohort en uitval in cijfers.
+- 04 · [Sociale psychologie: invloed van anderen](../content/domains/mens-en-maatschappij/modules/04-sociale-psychologie/module.json). Je weegt de klassieke experimenten, hun kritiek en de ethische grenzen.
+
+## Afgerond · De aarde als planeet en De cel
+
+De drie nieuwe modules tellen elk acht lessen, 32 oefeningen, vijftien toetsvragen en drie diagrammen.
+
+- Aarde & ruimte 02 · [De maan, de getijden en de tijdrekening](../content/domains/aarde-en-ruimte/modules/02-maan-getijden-en-tijdrekening/module.json). Je onderzoekt de maanfasen met een interactief model en vergelijkt de verandering van het getijverschil in twee havens met een grafiek.
+- Biologie 02 · [Biomoleculen en enzymen](../content/domains/biologie/modules/02-biomoleculen-en-enzymen/module.json). Je vergelijkt reactiesnelheden bij verschillende beginwaarden met dezelfde interactieve grafiek.
+- Biologie 03 · [Energie in de cel: ademhaling en gisting](../content/domains/biologie/modules/03-celademhaling-en-gisting/module.json). Je volgt de omzetting van glucose en onderzoekt de rol van ATP en de verschillen tussen ademhaling en gisting.
+
+## Afgerond · Grafieken, modellen en verbanden
+
+De [module](../content/domains/natuurkunde-en-chemie/modules/02-grafieken-en-modellen/module.json) telt acht lessen, 32 oefeningen en vijftien toetsvragen. Vier diagrammen en een interactieve grafiek ondersteunen de uitleg.
+
+Deze module gebruikt de eenheden en meetonzekerheid uit *Meten en eenheden*. De grafieken vormen de voorbereiding op module 03, *Beweging beschrijven*.
+
+| Les | Inhoud |
+|---|---|
+| 01 · Het hellend vlak | Galilei's publicatie als openingsbron. Laat de lezer voorspellen hoe de afgelegde afstand verandert als de tijd verdubbelt. |
+| 02 · Van meettabel naar grafiek | Eenheden en schaal op de assen, meetpunten en onzekerheid. |
+| 03 · Recht evenredig of lineair | De betekenis en eenheid van helling en snijpunt, met voorbeelden uit kalibratie. |
+| 04 · Machtsverbanden herkennen | Een kwadratisch en een omgekeerd evenredig verband herkennen. Een kwadratisch verband lineariseren door tegen het kwadraat van de invoer te plotten. |
+| 05 · Past het model bij de metingen? | Residuen berekenen en interpreteren, interpoleren, en een geldigheidsgebied onderbouwen. |
+| 06 · Galilei en de valbeweging | De beschrijving van de proef en het wiskundige model bespreken aan de hand van de historische bron. |
+| 07 · Een werklijn testen | In een duidelijk als oefendata gemarkeerde meetreeks twee modellen vergelijken en een controlemeting ontwerpen. |
+| 08 · Samenvatting en toets | De stappen van meetsituatie tot conclusie verbinden en zelfstandig toepassen. |
+
+Bronnen voor deze module zijn [Galilei's *Discorsi* uit 1638, exemplaar van de ETH-Bibliothek](https://www.e-rara.ch/zut/content/titleinfo/1232604), [de toelichting van de ETH-Bibliothek op Galilei en de kinematica](https://library.ethz.ch/en/collections-and-archives/platforms/virtual-exhibitions/galileo-galilei/galileos-works/the-dialogue-and-kinematics.html) en het [NIST-handboek over grafische residuanalyse](https://www.itl.nist.gov/div898/handbook/pmd/section6/pmd614.htm).
+
+## Wanneer een module klaar is
+
+- De lessen, leerdoelen, oefeningen, toets, bronverwijzingen en illustraties voldoen aan de contentgids en de domeinaanvulling.
+- Voor de eerste module betekent dit acht lessen, circa 30–35 oefeningen met gerichte foutfeedback, een eigen diagram en vijftien toetsvragen die zelfstandig leesbaar zijn. Rekenuitkomsten, toleranties, eenheden en volgorde-antwoorden worden nagerekend.
+- Eventuele toevoegingen aan tijdlijn, personen en onderwerpen worden samengevoegd. Contentvalidatie, PHP-tests en KaTeX-controle slagen. Elke gepubliceerde les wordt via haar normale route geladen. Gewijzigde lessen krijgen ook een centrale browsercontrole.
+- De beschikbare module komt in het cursusoverzicht en telt mee in de domeinstatus. De batch wordt volgens `AGENTS.md` gecommit en gepusht.

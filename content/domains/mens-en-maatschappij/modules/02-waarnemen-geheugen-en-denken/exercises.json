@@ -1,0 +1,857 @@
+{
+  "exercises": [
+    {
+      "id": "02-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke uitspraak beschrijft een waarneming en niet alleen een sensatie?",
+      "choices": [
+        "Licht van een bepaalde golflengte bereikt het netvlies",
+        "Ik zie dat mijn buurman de straat oversteekt",
+        "Een geluidstrilling brengt het trommelvlies in beweging"
+      ],
+      "answer": "Ik zie dat mijn buurman de straat oversteekt",
+      "hints": [
+        "Waar is al betekenis toegekend?"
+      ],
+      "solution": [
+        "Herkennen van een persoon en een handeling is interpreteren van signalen."
+      ],
+      "feedback": [
+        {
+          "answer": "Licht van een bepaalde golflengte bereikt het netvlies",
+          "message": "Dat is het opvangen van een signaal; er is nog niets geïnterpreteerd."
+        }
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Op een formulier staat het veld voor de geboortedatum dichter bij het kopje 'Datum van aanvraag' dan bij het kopje 'Geboortedatum'. Veel mensen vullen het verkeerd in. Welk gestaltprincipe verklaart dat het best?",
+      "choices": [
+        "Geslotenheid",
+        "Gemeenschappelijk lot",
+        "Nabijheid",
+        "Goede voortzetting"
+      ],
+      "answer": "Nabijheid",
+      "hints": [
+        "Het gaat om afstanden."
+      ],
+      "solution": [
+        "Wat dicht bij elkaar staat, wordt als bij elkaar horend gezien."
+      ],
+      "feedback": [
+        {
+          "answer": "Geslotenheid",
+          "message": "Geslotenheid gaat over het aanvullen van een vorm met ontbrekende stukken."
+        }
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-003",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen in de volgorde van prikkel naar ervaring, volgens de beschrijving van waarnemen als gevolgtrekking.",
+      "answer": [
+        "Licht van een voorwerp valt op het netvlies",
+        "Zintuigcellen zetten het licht om in zenuwsignalen",
+        "Het brein weegt de signalen met eerdere ervaring",
+        "Je ervaart een voorwerp op een bepaalde afstand"
+      ],
+      "hints": [
+        "Begin buiten het lichaam."
+      ],
+      "solution": [
+        "Eerst de prikkel, dan de omzetting, dan de interpretatie en ten slotte de ervaring. In werkelijkheid lopen er ook signalen terug."
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je leest een slordig geschreven boodschappenbriefje en herkent een onduidelijk woord als 'melk', omdat het tussen 'brood' en 'eieren' staat. Welke verwerking speelt hier de hoofdrol?",
+      "choices": [
+        "Top-downverwerking: context en verwachting sturen de herkenning",
+        "Bottom-upverwerking alleen: de lijnen bepalen het woord volledig",
+        "Sensatie: het oog vangt het woord compleet op"
+      ],
+      "answer": "Top-downverwerking: context en verwachting sturen de herkenning",
+      "hints": [
+        "Wat weet je al voordat je het woord ontcijfert?"
+      ],
+      "solution": [
+        "De lijst wekt een verwachting die de vage vorm invult. Bottom-upverwerking levert de vorm, maar die is hier niet genoeg."
+      ],
+      "feedback": [
+        {
+          "answer": "Bottom-upverwerking alleen: de lijnen bepalen het woord volledig",
+          "message": "Als de lijnen genoeg waren, was het woord niet onduidelijk."
+        }
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Fictief onderzoek. Een deelnemer stelt een lijn in tot die even lang lijkt als een standaardlijn van 100 mm. Bij de standaard met vinnen stelt ze 112, 118, 115 en 119 mm in. Bij een kale standaardlijn stelt ze gemiddeld 102 mm in.",
+      "question": "Hoe groot is de illusie in mm, na aftrek van de neiging die de deelnemer ook zonder vinnen laat zien?",
+      "answer": 14,
+      "tolerance": 0.001,
+      "unit": "mm",
+      "hints": [
+        "Bereken eerst het gemiddelde.",
+        "Trek de afwijking uit de controleconditie af."
+      ],
+      "solution": [
+        "Gemiddelde met vinnen: (112 + 118 + 115 + 119) / 4 = 116 mm, dus 16 mm te lang.",
+        "Zonder vinnen 102 mm, dus 2 mm te lang.",
+        "Illusie: 16 − 2 = 14 mm."
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Dit is de afwijking zonder correctie. Trek de 2 mm uit de controleconditie af."
+        },
+        {
+          "answer": 116,
+          "message": "Dit is de gemiddelde instelling, niet de grootte van de illusie."
+        }
+      ],
+      "topics": [
+        "perception",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-006",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Iemand zegt: 'Als ik weet dat de lijnen even lang zijn en ze toch ongelijk zie, dan zijn mijn ogen onbetrouwbaar en kan ik niets geloven van wat ik zie.' Beoordeel deze conclusie in twee of drie zinnen.",
+      "answer": "De conclusie gaat te ver: de illusie ontstaat in een bijzondere figuur uit processen die meestal nuttig zijn, en met meten is de fout te controleren.",
+      "min_length": 60,
+      "hints": [
+        "Van een bijzonder geval naar alle gevallen?"
+      ],
+      "solution": [
+        "Modelantwoord: een illusie toont dat waarneming interpreteert en onder bepaalde omstandigheden voorspelbaar afwijkt. Daaruit volgt niet dat waarneming meestal fout is; dezelfde processen werken in gewone situaties goed. Bovendien kun je waar het ertoe doet meten in plaats van schatten."
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "context": "Fictieve herhaling van een aandachtsexperiment. Van de 45 tellers van het zwarte team merken er 27 de onverwachte figuur op; van de 60 tellers van het witte team merken er 18 haar op.",
+      "question": "Hoeveel procentpunt hoger is het percentage dat de figuur opmerkt bij het tellen van het zwarte team dan bij het witte?",
+      "answer": 30,
+      "unit": "procentpunt",
+      "hints": [
+        "Reken eerst beide percentages uit."
+      ],
+      "solution": [
+        "Zwart: 27 van 45 is 60%. Wit: 18 van 60 is 30%.",
+        "60 − 30 = 30 procentpunten."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Je hebt de aantallen afgetrokken, maar de groepen zijn niet even groot."
+        },
+        {
+          "answer": 100,
+          "message": "Je hebt de relatieve toename berekend (60 is het dubbele van 30). Gevraagd is het verschil in procentpunten."
+        }
+      ],
+      "topics": [
+        "perception",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een fietser is aangereden. De automobilist verklaart: 'Ik keek die kant op en er was niemand.' Wat kun je op grond van onderzoek naar onoplettendheidsblindheid het best zeggen?",
+      "choices": [
+        "De automobilist liegt, want wie kijkt, ziet alles",
+        "De fietser kan er niet geweest zijn",
+        "Kijken in een richting garandeert niet dat iets daar is opgemerkt"
+      ],
+      "answer": "Kijken in een richting garandeert niet dat iets daar is opgemerkt",
+      "hints": [
+        "Wat liet het gorilla-experiment over kijken en opmerken zien?"
+      ],
+      "solution": [
+        "Aandacht selecteert. De verklaring kan oprecht zijn terwijl de fietser er wel was."
+      ],
+      "feedback": [
+        {
+          "answer": "De automobilist liegt, want wie kijkt, ziet alles",
+          "message": "Juist dat uitgangspunt wordt door het onderzoek weerlegd."
+        },
+        {
+          "answer": "De fietser kan er niet geweest zijn",
+          "message": "Niet opmerken is iets anders dan afwezigheid."
+        }
+      ],
+      "topics": [
+        "perception",
+        "bias"
+      ]
+    },
+    {
+      "id": "02-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Iemand onthoudt de reeks NOSEUCBSOV veel beter wanneer ze er de afkortingen NOS, EU, CBS en OV in ziet. Hoe verklaar je dat met Millers begrip chunk?",
+      "choices": [
+        "De capaciteit van haar geheugen groeit tijdelijk tot tien brokken",
+        "De tien letters worden vier betekenisvolle brokken",
+        "De letters gaan direct naar het langetermijngeheugen en tellen niet mee"
+      ],
+      "answer": "De tien letters worden vier betekenisvolle brokken",
+      "hints": [
+        "Tel de eenheden voor en na het groeperen."
+      ],
+      "solution": [
+        "Door kennis te gebruiken daalt het aantal eenheden dat moet worden vastgehouden."
+      ],
+      "feedback": [
+        {
+          "answer": "De capaciteit van haar geheugen groeit tijdelijk tot tien brokken",
+          "message": "Niet de grens verschuift, maar de inhoud van elk brok wordt groter."
+        }
+      ],
+      "topics": [
+        "memory"
+      ]
+    },
+    {
+      "id": "02-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Volgens het model van Baddeley en Hitch: welke bijtaak stoort het onthouden van een telefoonnummer waarschijnlijk het meest?",
+      "choices": [
+        "Met een vinger een vierkant in de lucht tekenen",
+        "Naar een rustig landschap op een foto kijken",
+        "Voortdurend hardop de lettergreep 'bla' herhalen"
+      ],
+      "answer": "Voortdurend hardop de lettergreep 'bla' herhalen",
+      "hints": [
+        "Welk onderdeel houdt cijfers vast die je voor jezelf herhaalt?"
+      ],
+      "solution": [
+        "Een nummer wordt vooral als klank vastgehouden in de fonologische lus, en hardop herhalen bezet die lus."
+      ],
+      "feedback": [
+        {
+          "answer": "Met een vinger een vierkant in de lucht tekenen",
+          "message": "Dat belast vooral het visuospatiële schetsblad."
+        }
+      ],
+      "topics": [
+        "memory"
+      ]
+    },
+    {
+      "id": "02-011",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen van een toets van het werkgeheugenmodel in de volgorde waarin een onderzoeker ze uitvoert.",
+      "answer": [
+        "Uit het model een voorspelling over twee bijtaken afleiden",
+        "Deelnemers door loting aan een volgorde van voorwaarden toewijzen",
+        "Het geheugen meten met en zonder bijtaak",
+        "Het verlies per taak vergelijken met de voorspelling"
+      ],
+      "hints": [
+        "De voorspelling moet vastliggen voordat je de uitkomst kent."
+      ],
+      "solution": [
+        "Een voorspelling komt vóór de gegevens; toewijzing vóór de meting; vergelijking aan het eind."
+      ],
+      "topics": [
+        "memory",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-012",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Leg uit waarom het tegelijk voeren van een telefoongesprek en het rijden door een onbekende, drukke stad meer risico geeft dan luisteren naar muziek op een lege, bekende weg. Gebruik het begrip aandacht.",
+      "answer": "Onbekend druk verkeer vraagt veel bewuste aandacht, en een gesprek vraagt ook aandacht; op een bekende lege weg verloopt rijden grotendeels automatisch en vraagt muziek weinig.",
+      "min_length": 60,
+      "hints": [
+        "Welke taken zijn geautomatiseerd?"
+      ],
+      "solution": [
+        "Modelantwoord: aandacht is beperkt. In de eerste situatie vragen zowel de taak als het gesprek bewuste verwerking, zodat ze concurreren en onverwachte gebeurtenissen later worden opgemerkt. In de tweede situatie is rijden sterk geautomatiseerd en hoeft muziek niet beantwoord te worden."
+      ],
+      "topics": [
+        "perception"
+      ]
+    },
+    {
+      "id": "02-013",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een student heeft een begrip geleerd, weet het op het tentamen niet meer, maar herkent het meteen als een medestudent het eerste woord noemt. In welk proces lag het probleem het meest waarschijnlijk?",
+      "choices": [
+        "Coderen",
+        "Opslaan",
+        "Ophalen"
+      ],
+      "answer": "Ophalen",
+      "hints": [
+        "Is de informatie er nog?"
+      ],
+      "solution": [
+        "Met een aanwijzing komt het terug, dus het was gecodeerd en opgeslagen."
+      ],
+      "feedback": [
+        {
+          "answer": "Coderen",
+          "message": "Was het nooit gecodeerd, dan had een aanwijzing weinig geholpen."
+        },
+        {
+          "answer": "Opslaan",
+          "message": "Het begrip komt terug met een aanwijzing, dus het was niet verdwenen."
+        }
+      ],
+      "topics": [
+        "memory"
+      ]
+    },
+    {
+      "id": "02-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In Bartletts onderzoek veranderden vreemde onderdelen van een verhaal bij het navertellen vaak in vertrouwde. Welke uitleg gaf hij?",
+      "choices": [
+        "Deelnemers logen om het verhaal interessanter te maken",
+        "Deelnemers bouwden het verhaal op met behulp van schema's",
+        "Het geheugen wist willekeurig losse woorden, als ruis op een band"
+      ],
+      "answer": "Deelnemers bouwden het verhaal op met behulp van schema's",
+      "hints": [
+        "De veranderingen hadden een richting."
+      ],
+      "solution": [
+        "Schema's zijn verwachtingen over hoe dingen gewoonlijk gaan; ze vullen gaten en passen vreemde elementen aan."
+      ],
+      "feedback": [
+        {
+          "answer": "Het geheugen wist willekeurig losse woorden, als ruis op een band",
+          "message": "Willekeurig verlies verklaart niet dat details juist vertrouwder werden."
+        }
+      ],
+      "topics": [
+        "memory"
+      ]
+    },
+    {
+      "id": "02-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom voegden Loftus en Palmer in hun tweede experiment een vraag over gebroken glas toe, een week na de film?",
+      "choices": [
+        "Om te zien of de formulering ook de herinnering kon raken en niet alleen de directe schatting",
+        "Om te controleren of de studenten de film wel hadden gezien",
+        "Om de snelheid van de auto's nauwkeuriger te laten schatten"
+      ],
+      "answer": "Om te zien of de formulering ook de herinnering kon raken en niet alleen de directe schatting",
+      "hints": [
+        "Welke twee verklaringen liet het eerste experiment open?"
+      ],
+      "solution": [
+        "Een verschil in schattingen kan een antwoordneiging zijn. Een later gemeld detail dat er niet was, wijst op een verandering in wat men meent gezien te hebben, al is ook die uitleg bediscussieerd."
+      ],
+      "topics": [
+        "memory",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "In het tweede experiment van Loftus en Palmer zei in de groep 'knalden' 16 van de 50 deelnemers glas gezien te hebben, in de groep 'raakten' 7 van de 50 en in de groep zonder snelheidsvraag 6 van de 50. In de film was geen glas.",
+      "question": "Hoeveel procentpunt meer meldt de groep 'knalden' gebroken glas dan de controlegroep?",
+      "answer": 20,
+      "unit": "procentpunt",
+      "hints": [
+        "Zet beide aantallen om in procenten."
+      ],
+      "solution": [
+        "16 van 50 is 32%; 6 van 50 is 12%.",
+        "32 − 12 = 20 procentpunten."
+      ],
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Dat is het verschil in aantallen. Gevraagd is het verschil in procentpunten."
+        },
+        {
+          "answer": 18,
+          "message": "Je hebt met de groep 'raakten' vergeleken; gevraagd is de controlegroep."
+        }
+      ],
+      "topics": [
+        "memory",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Deelnemers zagen een film van een auto-ongeluk zonder gebroken glas. Een week later werd gevraagd of ze glas hadden gezien.",
+      "question": "Ook in de controlegroep zei 12% gebroken glas gezien te hebben. Wat volgt daaruit?",
+      "choices": [
+        "De film bevatte toch een beetje glas",
+        "Ook zonder sturende vraag vullen sommige mensen details in die bij een ongeluk verwacht worden",
+        "Het experiment is mislukt, want de controlegroep had 0% moeten scoren"
+      ],
+      "answer": "Ook zonder sturende vraag vullen sommige mensen details in die bij een ongeluk verwacht worden",
+      "hints": [
+        "Waarvoor dient een controlegroep?"
+      ],
+      "solution": [
+        "De controlegroep geeft de uitgangswaarde. Het effect van de formulering is wat daarbovenop komt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het experiment is mislukt, want de controlegroep had 0% moeten scoren",
+          "message": "Een controlegroep hoeft niet foutloos te zijn; ze laat zien wat er zonder de ingreep gebeurt."
+        }
+      ],
+      "topics": [
+        "memory",
+        "bias"
+      ]
+    },
+    {
+      "id": "02-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Na vijf minuten deed herlezen het bij Roediger en Karpicke beter dan zelftoetsen, na een week was het omgekeerd. Wat is de beste conclusie?",
+      "choices": [
+        "Herlezen is altijd beter, want het wint direct",
+        "Welke methode beter lijkt, hangt af van het moment waarop je meet",
+        "De twee metingen spreken elkaar tegen, dus er is niets te concluderen"
+      ],
+      "answer": "Welke methode beter lijkt, hangt af van het moment waarop je meet",
+      "hints": [
+        "Wat veranderde er tussen de twee metingen?"
+      ],
+      "solution": [
+        "De volgorde draait om met de termijn; een meting op korte termijn voorspelt de lange termijn niet vanzelf."
+      ],
+      "feedback": [
+        {
+          "answer": "De twee metingen spreken elkaar tegen, dus er is niets te concluderen",
+          "message": "Ze meten verschillende termijnen en kunnen beide kloppen."
+        }
+      ],
+      "topics": [
+        "memory",
+        "validity"
+      ]
+    },
+    {
+      "id": "02-019",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je wilt de woordjes van een nieuwe taal over drie maanden nog kennen en hebt in totaal drie uur. Schets een aanpak en verantwoord die met twee bevindingen uit het geheugenonderzoek.",
+      "answer": "Verdeel de tijd over meerdere momenten (spreidingseffect) en haal de woorden actief op in plaats van herlezen (toetseffect).",
+      "min_length": 60,
+      "hints": [
+        "Denk aan wanneer én hoe je oefent."
+      ],
+      "solution": [
+        "Modelantwoord: bijvoorbeeld zes sessies van een half uur met oplopende tussenpozen, waarin je jezelf overhoort en daarna nakijkt. Dit benut spreiding en ophalen. Of het precieze schema optimaal is, hangt af van het materiaal."
+      ],
+      "topics": [
+        "memory"
+      ]
+    },
+    {
+      "id": "02-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Na uitgebreid nieuws over een haaienaanval schat iemand het risico van zwemmen in zee ineens veel hoger. Welke heuristiek speelt vooral?",
+      "choices": [
+        "Representativiteit",
+        "Beschikbaarheid",
+        "Framing"
+      ],
+      "answer": "Beschikbaarheid",
+      "hints": [
+        "Wat is er door het nieuws veranderd?"
+      ],
+      "solution": [
+        "Een levendig, recent voorbeeld komt makkelijk op en wordt gelezen als teken van frequentie."
+      ],
+      "feedback": [
+        {
+          "answer": "Representativiteit",
+          "message": "Er wordt niet op gelijkenis met een type beoordeeld."
+        },
+        {
+          "answer": "Framing",
+          "message": "Framing gaat over de formulering van dezelfde uitkomsten; hier verandert wat je te binnen schiet."
+        }
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke van deze uitspraken kan volgens de kansrekening nooit kloppen?",
+      "choices": [
+        "De kans dat Sam marathonloper is, is groter dan de kans dat Sam arts is",
+        "De kans dat Sam arts is, is groter dan de kans dat Sam arts én marathonloper is",
+        "De kans dat Sam arts én marathonloper is, is groter dan de kans dat Sam arts is"
+      ],
+      "answer": "De kans dat Sam arts én marathonloper is, is groter dan de kans dat Sam arts is",
+      "hints": [
+        "Zoek de combinatie van twee kenmerken."
+      ],
+      "solution": [
+        "Alle artsen die marathons lopen zijn ook artsen, dus de combinatie kan niet waarschijnlijker zijn."
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een folder zegt 'deze behandeling heeft 90% overlevingskans', een andere over dezelfde behandeling 'deze behandeling heeft 10% sterfterisico'. Als lezers na de eerste folder vaker instemmen, is dat een voorbeeld van:",
+      "choices": [
+        "een framingeffect",
+        "de beschikbaarheidsheuristiek",
+        "een conjunctiefout",
+        "een verschil in werkelijk risico"
+      ],
+      "answer": "een framingeffect",
+      "hints": [
+        "Tel 90% en 10% op."
+      ],
+      "solution": [
+        "De informatie is gelijk; alleen de formulering als winst of verlies verschilt."
+      ],
+      "feedback": [
+        {
+          "answer": "een verschil in werkelijk risico",
+          "message": "90% overleven en 10% sterven beschrijven precies hetzelfde."
+        }
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Fictief geval. Van alle auto's in een wijk is 20% blauw en 80% rood. Een getuige noemt een blauwe auto in 90% van de gevallen 'blauw' en een rode auto in 20% van de gevallen ten onrechte 'blauw'.",
+      "question": "Hoeveel van de 100 keer dat de getuige 'blauw' zegt, is de auto werkelijk blauw? Rond af op een geheel percentage.",
+      "answer": 53,
+      "unit": "%",
+      "hints": [
+        "Stel je 200 auto's voor.",
+        "Deel de terechte 'blauw' door alle keren 'blauw'."
+      ],
+      "solution": [
+        "Van 200 auto's zijn er 40 blauw en 160 rood.",
+        "Terecht 'blauw': 0,90 × 40 = 36. Ten onrechte: 0,20 × 160 = 32.",
+        "36 / 68 ≈ 0,529, dus 53%."
+      ],
+      "feedback": [
+        {
+          "answer": 90,
+          "message": "Dat is de kans dat ze 'blauw' zegt als de auto blauw is, niet andersom."
+        },
+        {
+          "answer": 36,
+          "message": "36 is het aantal terechte meldingen op 200 auto's; deel het nog door alle meldingen 'blauw'."
+        }
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-024",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de stappen van een berekening met natuurlijke frequenties in de juiste volgorde.",
+      "answer": [
+        "Kies een handig totaal aantal gevallen",
+        "Verdeel het totaal volgens de basisfrequentie",
+        "Bepaal in elke groep hoe vaak de aanwijzing optreedt",
+        "Deel de treffers door alle gevallen met de aanwijzing"
+      ],
+      "hints": [
+        "De basisfrequentie komt vóór de getuige of de test."
+      ],
+      "solution": [
+        "Eerst het totaal, dan de groepen, dan de aanwijzing per groep, ten slotte de breuk."
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wanneer is 'ik ken deze stad, dus ze is waarschijnlijk groter' de minst bruikbare vuistregel?",
+      "choices": [
+        "Als grote steden in jouw omgeving veel vaker genoemd worden dan kleine",
+        "Als je de stad alleen kent door een recente ramp die er plaatsvond",
+        "Als je van de andere stad nog nooit hebt gehoord"
+      ],
+      "answer": "Als je de stad alleen kent door een recente ramp die er plaatsvond",
+      "hints": [
+        "Waar komt de bekendheid vandaan?"
+      ],
+      "solution": [
+        "De bekendheid hangt dan niet samen met de grootte."
+      ],
+      "feedback": [
+        {
+          "answer": "Als je van de andere stad nog nooit hebt gehoord",
+          "message": "Dat is juist de situatie waarin de regel toepasbaar is."
+        }
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-026",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een vriend zegt: 'Die test is 95% betrouwbaar en hij is positief, dus ik heb de ziekte vrijwel zeker.' Welke informatie ontbreekt en hoe zou je het hem met aantallen uitleggen?",
+      "answer": "De basisfrequentie en de kans op een fout-positieve uitslag ontbreken; bij een zeldzame ziekte zijn veel positieve uitslagen vals.",
+      "min_length": 60,
+      "hints": [
+        "Stel je 1000 mensen voor."
+      ],
+      "solution": [
+        "Modelantwoord (fictieve cijfers): stel 1% van 1000 mensen heeft de ziekte, dat zijn er 10. De test vindt er ongeveer 10 (95%), maar geeft bij 5% van de 990 gezonden ook een positieve uitslag, ongeveer 50. Van de ongeveer 60 positieven is dan ongeveer een op de zes ziek. Vraag dus naar de basisfrequentie in zijn situatie en naar wat '95% betrouwbaar' precies betekent; klachten kunnen de uitgangskans verhogen."
+      ],
+      "topics": [
+        "bias",
+        "decision-making"
+      ]
+    },
+    {
+      "id": "02-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een getuige zei bij de eerste confrontatie 'misschien nummer drie' en zegt een jaar later bij de rechter 'honderd procent zeker'. Welke beoordeling past het best bij het onderzoek van Wixted en Wells?",
+      "choices": [
+        "De latere zekerheid telt, want de getuige heeft er intussen lang en grondig over kunnen nadenken",
+        "Zekerheid zegt nooit iets over juistheid, dus beide uitspraken kunnen worden genegeerd",
+        "De eerste, lage zekerheid is informatiever dan de latere stelligheid"
+      ],
+      "answer": "De eerste, lage zekerheid is informatiever dan de latere stelligheid",
+      "hints": [
+        "Wat kan er in dat jaar gebeurd zijn?"
+      ],
+      "solution": [
+        "Latere zekerheid kan gegroeid zijn door bevestiging en herhaling."
+      ],
+      "feedback": [
+        {
+          "answer": "Zekerheid zegt nooit iets over juistheid, dus beide uitspraken kunnen worden genegeerd",
+          "message": "Bij een goed uitgevoerde eerste test hangt zekerheid wel samen met juistheid."
+        },
+        {
+          "answer": "De latere zekerheid telt, want de getuige heeft er intussen lang en grondig over kunnen nadenken",
+          "message": "Nadenken maakt de oorspronkelijke waarneming niet scherper."
+        }
+      ],
+      "topics": [
+        "memory",
+        "validity"
+      ]
+    },
+    {
+      "id": "02-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat is de kern van Gigerenzers kritiek op het programma van Kahneman en Tversky?",
+      "choices": [
+        "Mensen maken bij kansvragen in werkelijkheid nooit fouten",
+        "De norm voor goed oordelen is te smal, en vuistregels moeten in hun omgeving worden beoordeeld",
+        "Experimenten met mensen kunnen niets over denken zeggen"
+      ],
+      "answer": "De norm voor goed oordelen is te smal, en vuistregels moeten in hun omgeving worden beoordeeld",
+      "hints": [
+        "Denk aan natuurlijke frequenties."
+      ],
+      "solution": [
+        "Hij ontkent niet dat mensen fouten maken, maar betwist de maatstaf en wijst op het effect van de aanbiedingsvorm."
+      ],
+      "topics": [
+        "decision-making",
+        "bias"
+      ]
+    },
+    {
+      "id": "02-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Fictief onderzoek. Studenten die uit eigen keuze kauwgom kauwden tijdens een college, haalden een week later gemiddeld 7,1; de anderen 6,4.",
+      "question": "Wat is de belangrijkste reden dat dit onderzoek niet aantoont dat kauwgom het geheugen verbetert?",
+      "choices": [
+        "De toets werd pas na een week afgenomen",
+        "Het verschil is kleiner dan een heel punt",
+        "De studenten kozen zelf of ze kauwgom namen"
+      ],
+      "answer": "De studenten kozen zelf of ze kauwgom namen",
+      "hints": [
+        "Waarin kunnen de groepen nog meer verschillen?"
+      ],
+      "solution": [
+        "Zonder toewijzing kunnen de groepen al vooraf verschillen."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verschil is kleiner dan een heel punt",
+          "message": "Ook een klein verschil kan causaal zijn; het probleem is het ontwerp."
+        }
+      ],
+      "topics": [
+        "causation",
+        "research-methods"
+      ]
+    },
+    {
+      "id": "02-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "context": "Fictief onderzoek. 120 studenten werden door loting verdeeld. Na een week beantwoordde de groep die oefenvragen had gemaakt gemiddeld 62% van de vragen goed, de groep die had herlezen 51%.",
+      "question": "Hoeveel procentpunt scoorde de oefengroep hoger dan de herleesgroep?",
+      "answer": 11,
+      "unit": "procentpunt",
+      "hints": [
+        "Trek de percentages van elkaar af."
+      ],
+      "solution": [
+        "62 − 51 = 11 procentpunten."
+      ],
+      "feedback": [
+        {
+          "answer": 22,
+          "message": "Dat is ongeveer de relatieve toename in procenten (11 van 51). Gevraagd is het verschil in procentpunten."
+        }
+      ],
+      "topics": [
+        "research-methods",
+        "memory"
+      ]
+    },
+    {
+      "id": "02-031",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "context": "Fictief persbericht: 'Na vier weken met onze geheugenapp vond 80% van de 35 gebruikers dat hun geheugen beter was geworden.'",
+      "question": "Noem twee zwakke punten van dit onderzoek en één verbetering.",
+      "answer": "Geen controlegroep en alleen zelfrapportage; voeg door loting een vergelijkingsgroep toe en meet het geheugen met een toets.",
+      "min_length": 60,
+      "hints": [
+        "Wat is vergeleken, en wat is gemeten?"
+      ],
+      "solution": [
+        "Modelantwoord: er is geen vergelijkingsgroep, en 'vinden dat je geheugen beter is' meet een indruk, niet de prestatie. Bovendien weten deelnemers wat er verwacht wordt. Verbetering: loting over training en een geloofwaardige andere activiteit, met een geheugentoets vooraf en achteraf, afgenomen door iemand die de groep niet kent."
+      ],
+      "topics": [
+        "research-methods",
+        "validity"
+      ]
+    },
+    {
+      "id": "02-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een experiment naar de vraag of de waarschuwing 'de dader staat er misschien niet tussen' getuigen helpt. Beschrijf de groepen, de soorten fotoreeksen en de uitkomsten die je vergelijkt.",
+      "answer": "Loting over wel of geen waarschuwing, reeksen met en zonder dader, en vergelijken van juiste herkenningen en valse aanwijzingen.",
+      "min_length": 60,
+      "hints": [
+        "Zonder reeksen zonder dader kun je één soort fout niet goed meten."
+      ],
+      "solution": [
+        "Modelantwoord: deelnemers zien een geënsceneerd voorval en worden door loting verdeeld over vier voorwaarden: wel of geen waarschuwing, gecombineerd met een reeks met of zonder dader. Een begeleider die niet weet waar de dader staat, neemt de reeks af. Je vergelijkt het percentage juiste herkenningen (reeksen met dader) én het percentage valse aanwijzingen (vooral reeksen zonder dader). Een maatregel die alleen terughoudender maakt, verlaagt beide."
+      ],
+      "topics": [
+        "research-methods",
+        "memory",
+        "research-ethics"
+      ]
+    }
+  ]
+}

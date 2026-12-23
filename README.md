@@ -6,8 +6,8 @@ Een lokaal draaiende, interactieve leeromgeving met twee ingangen.
   geschiedenis, filosofie en kunst. Elk domein is een eigen cursus die van een
   toegankelijk begin opbouwt tot het niveau van een eerste studiejaar, met de
   geschiedenis van het denken als leidraad. Wiskunde en Geschiedenis zijn volledig uitgewerkt.
-- **Toepassingen**: korte, praktische cursussen. Groep SubCode: Economie, Bedrijven en
-  WBSO; groep Persoonlijk: Beleggen (te verbergen in de instellingen).
+- **Toepassingen**: tien korte cursussen in de groepen SubCode en Persoonlijk.
+  De groep Persoonlijk kun je verbergen in de instellingen.
 
 Gebouwd volgens `build_plan.docx`.
 
@@ -20,15 +20,33 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 | Domein | Modules uitgewerkt | Lessen | Oefeningen | Toetsvragen | Tijdlijn | Personen |
 |---|---|---|---|---|---|---|
 | Wiskunde | 42 van 42 | 330 | 1.746 | 630 | 60 | 23 |
-| Geschiedenis | 10 van 23 | 80 | 335 | 150 | 104 | 64 |
+| Geschiedenis | 23 van 23 | 184 | 772 | 345 | 359 | 221 |
 | Natuurkunde & chemie | 2 van 25 | 16 | 71 | 30 | 11 | 6 |
 | Biologie | 3 van 21 | 24 | 101 | 45 | 21 | 20 |
 | Aarde & ruimte | 2 van 17 | 16 | 71 | 30 | 21 | 16 |
-| Mens & maatschappij | 1 van 18 | 8 | 36 | 15 | 9 | 7 |
+| Mens & maatschappij | 4 van 18 | 32 | 135 | 60 | 24 | 22 |
 | Taal & communicatie | 1 van 20 | 8 | 37 | 15 | 12 | 7 |
 | Filosofie | 1 van 18 | 8 | 35 | 15 | 5 | 8 |
 | Technologie & informatica | 1 van 18 | 8 | 35 | 15 | 9 | 7 |
 | Kunst & cultuur | 1 van 20 | 8 | 34 | 15 | 7 | 3 |
+
+Voor de acht kennisdomeinen in opbouw staan nog 142 modules in het cursusplan.
+De [bouwvolgorde en eerste module](docs/BOUWPLAN.md) staan in het bouwplan voor de kennisdomeinen.
+
+### Toepassingen
+
+| Groep | Cursus | Modules | Lessen |
+|---|---|---:|---:|
+| SubCode | Economie | 4 | 20 |
+| SubCode | Bedrijven | 4 | 20 |
+| SubCode | WBSO | 4 | 20 |
+| SubCode | Innovatie | 4 | 20 |
+| Persoonlijk | Beleggen | 4 | 20 |
+| Persoonlijk | Gezonde voeding | 4 | 20 |
+| Persoonlijk | Filmhistorie | 4 | 20 |
+| Persoonlijk | De Tweede Wereldoorlog | 4 | 20 |
+| Persoonlijk | The Art of War | 7 | 37 |
+| Persoonlijk | Kleur & kleding | 1 | 5 |
 
 ### Rekenen & Wiskunde
 
@@ -172,7 +190,8 @@ De engine-tests draaien op een kleine vaste testcursus (`tests/Fixtures/content`
 
 ## Routes
 
-`/` kaart van kennis · `/kennis/{domein}` dashboard (of opzet van een domein in voorbereiding) ·
+`/` startpagina · `/kaart` kaart van kennis · `/toepassingen` toepassingen ·
+`/kennis/{domein}` dashboard (of opzet van een domein in voorbereiding) ·
 `/kennis/{domein}/cursus` · `…/cursus/{module}` · `…/cursus/{module}/les/{les}` · `…/cursus/{module}/toets` ·
 `/kennis/{domein}/oefenen` · `…/herhalen` · `…/voortgang` · `…/tijdlijn` · `…/personen` · `…/begrippen` ·
 `…/formules` · `…/zoeken` · `/tijdlijn` (alle domeinen) · `/zoeken` (alle domeinen) · `/instellingen`. Oude adressen (`/course/…`, `/practice` …) verwijzen door naar wiskunde.
@@ -185,16 +204,16 @@ toegevoegd.
 
 ## Kennisdomeinen
 
-Links in de applicatie staat een navigatiebalk met alle domeinen (in te klappen
-tot monogrammen); `/` toont de kaart. De domeinen staan in `content/domains.json`
+Links in de applicatie staat een navigatiebalk met de domeinen (in te klappen
+tot monogrammen). De startpagina verwijst naar de kaart en de toepassingen.
+De domeinen staan in `content/domains.json`
 (naam, kernwoorden, kleur, status en voorziene opbouw).
 
 Elk domein is een eigen cursus in `content/domains/{domein}/` met dezelfde
 structuur (course.json, modules/, history/) en dezelfde engine: lessen,
 oefeningen, toetsen, beheersing en herhaling, met voortgang per cursus. Alle
-pagina's van een domein staan onder `/kennis/{domein}/…`. Wiskunde is volledig
-uitgewerkt; de andere negen domeinen hebben een moduleplan in `course.json` en
-groeien module voor module (status *in opbouw*).
+pagina's van een domein staan onder `/kennis/{domein}/…`. Voor de kennisdomeinen
+in opbouw laat het cursusoverzicht zien welke modules al beschikbaar zijn.
 
 De domeinen zijn met elkaar verbonden (`ConnectionService`). Een persoon die in
 meer domeinen voorkomt (zelfde id in `history/people.json`, bijv. Aristoteles),
