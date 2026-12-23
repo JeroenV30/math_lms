@@ -1,0 +1,860 @@
+{
+  "exercises": [
+    {
+      "id": "04-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke waarneming vraagt om een verklaring waarbij de aanleg voor rimpels bewaard blijft?",
+      "answer": "Gerimpelde zaden verschijnen in F₂ na een ronde F₁.",
+      "solution": [
+        "De terugkeer na een ronde generatie laat zien dat een aanleg kan worden doorgegeven zonder in het fenotype zichtbaar te zijn."
+      ],
+      "topics": [
+        "inheritance",
+        "mendel"
+      ],
+      "choices": [
+        "De twee ouderlijnen hebben een verschillende zaadvorm.",
+        "De F₁-zaden hebben allemaal een ronde vorm.",
+        "Gerimpelde zaden verschijnen in F₂ na een ronde F₁.",
+        "De F₂ bevat meer ronde dan gerimpelde zaden."
+      ],
+      "feedback": [
+        {
+          "answer": "De F₁-zaden hebben allemaal een ronde vorm.",
+          "message": "De ronde F₁ laat op zichzelf nog niet zien dat de aanleg voor rimpels is doorgegeven."
+        }
+      ]
+    },
+    {
+      "id": "04-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat gaat schuil achter de vaststelling dat een ouderlijn zuiver is voor zaadvorm?",
+      "answer": "De lijn geeft bij zelfbevruchting steeds dezelfde zaadvorm.",
+      "solution": [
+        "Zuiverheid slaat hier op de constante zaadvorm over generaties binnen de lijn."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "De lijn geeft bij zelfbevruchting steeds dezelfde zaadvorm.",
+        "Alle kenmerken van de lijn hebben dezelfde dominante variant.",
+        "Alle nakomelingen van iedere kruising krijgen dezelfde vorm.",
+        "De lijn geeft bij zelfbevruchting alle mogelijke zaadvormen."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle kenmerken van de lijn hebben dezelfde dominante variant.",
+          "message": "De uitspraak beperkt zich tot het onderzochte kenmerk. Over andere loci heb je afzonderlijke gegevens nodig."
+        }
+      ]
+    },
+    {
+      "id": "04-003",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Rangschik de observaties van een kruising met zuivere ouderlijnen, van de oudste proefgeneratie naar de jongste.",
+      "answer": [
+        "Verschillende zaadvormen in de twee ouderlijnen",
+        "Ronde F₁-zaden uit de kruising",
+        "F₂-zaden uit zelfbevruchting van F₁",
+        "Beoordeling van nakomelingen van F₂-planten"
+      ],
+      "solution": [
+        "De generatie waarin vorm terugkeert na F₁ is F₂. De nakomelingenanalyse van die planten volgt een generatie later."
+      ],
+      "topics": [
+        "inheritance",
+        "mendel"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Ronde F₁-zaden uit de kruising",
+            "Verschillende zaadvormen in de twee ouderlijnen",
+            "F₂-zaden uit zelfbevruchting van F₁",
+            "Beoordeling van nakomelingen van F₂-planten"
+          ],
+          "message": "Controleer welke van de eerste twee stappen al mogelijk is met de gegevens aan het begin."
+        }
+      ]
+    },
+    {
+      "id": "04-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke reeks geeft achtereenvolgens een fenotype, een genotype en één allel voor zaadvorm?",
+      "answer": "Gerimpeld, $rr$, $r$",
+      "solution": [
+        "Gerimpeld is de zichtbare vorm, rr is een combinatie van twee allelen en r is één variant."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "$r$, gerimpeld, $rr$",
+        "$Rr$, $R$, rond",
+        "Rond, $R$, $RR$",
+        "Gerimpeld, $rr$, $r$"
+      ],
+      "feedback": [
+        {
+          "answer": "Rond, $R$, $RR$",
+          "message": "Een genotype op deze locus noemt beide varianten die samen in het embryo zitten."
+        }
+      ]
+    },
+    {
+      "id": "04-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Waarom valt een erwtenzaad met genotype $Rr$ onder de beschrijving volledig dominant rond?",
+      "answer": "Het zaad heeft het fenotype van $RR$.",
+      "solution": [
+        "Volledige dominantie betekent hier dat de heterozygoot in dezelfde zichtbare klasse valt als de homozygote dominante vorm."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "Het zaad draagt twee kopieën van $R$.",
+        "Het zaad heeft het fenotype van $RR$.",
+        "Het zaad bevat meer chromosomen dan $rr$.",
+        "Het zaad zal in elke kruising $R$ doorgeven."
+      ],
+      "feedback": [
+        {
+          "answer": "Het zaad zal in elke kruising $R$ doorgeven.",
+          "message": "De heterozygoot heeft ook een recessief allel en kan dat volgens de splitsingsregel doorgeven."
+        }
+      ]
+    },
+    {
+      "id": "04-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoeveel van de gegeven planten dragen ten minste één recessief allel voor zaadvorm?",
+      "answer": 100,
+      "solution": [
+        "Alle 4 planten met $Rr$ en alle 96 met $rr$ dragen een recessief allel. Samen zijn dat 100 planten."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "context": "Een modelgroep bestaat uit 96 planten met genotype $rr$ en 4 planten met genotype $Rr$.",
+      "unit": "planten",
+      "feedback": [
+        {
+          "answer": 96,
+          "message": "Ook een heterozygote plant draagt een recessief allel, ongeacht zijn fenotype."
+        }
+      ]
+    },
+    {
+      "id": "04-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke waarneming maakt in het model duidelijk dat een ronde ouder bij zelfbevruchting heterozygoot was?",
+      "answer": "Er ontstaat een gerimpeld zaad.",
+      "solution": [
+        "De ronde ouder moet twee keer een recessief allel hebben kunnen bijdragen."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "Er groeien minder zaden dan verwacht.",
+        "De ouder is rond van fenotype.",
+        "Er ontstaat een gerimpeld zaad.",
+        "Alle beoordeelde zaden blijken rond."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle beoordeelde zaden blijken rond.",
+          "message": "Een kleine groep van een heterozygoot kan geheel rond uitvallen."
+        }
+      ]
+    },
+    {
+      "id": "04-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat staat er op de rijlabels van een kruisschema voor de eicellen van een $Rr$-plant?",
+      "answer": "De twee afzonderlijke allelen",
+      "solution": [
+        "Per gevolgde locus draagt een geslachtscel één allel."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "De twee afzonderlijke allelen",
+        "De twee homozygote genotypen",
+        "Tweemaal het heterozygote genotype",
+        "De twee fenotypen"
+      ],
+      "feedback": [
+        {
+          "answer": "De twee homozygote genotypen",
+          "message": "De labels geven de bijdrage van een geslachtscel weer, met één kopie voor de locus."
+        }
+      ]
+    },
+    {
+      "id": "04-009",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen van chromosoompaar tot twee allelen in het nieuwe embryo in oorzakelijke volgorde.",
+      "answer": [
+        "Twee homologen in de diploïde moedercel",
+        "Scheiding van de homologen in meiose I",
+        "Uiteengaan van zusterchromatiden in meiose II",
+        "Vereniging van twee haploïde geslachtscellen"
+      ],
+      "solution": [
+        "De meiose halveert het aantal chromosomensets. De bevruchting verenigt twee haploïde bijdragen."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Scheiding van de homologen in meiose I",
+            "Twee homologen in de diploïde moedercel",
+            "Uiteengaan van zusterchromatiden in meiose II",
+            "Vereniging van twee haploïde geslachtscellen"
+          ],
+          "message": "Controleer welke van de eerste twee stappen al mogelijk is met de gegevens aan het begin."
+        }
+      ]
+    },
+    {
+      "id": "04-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom heeft $Rr$ bij $Rr$ × $Rr$ een kans van een half?",
+      "answer": "Twee verschillende routes geven samen $Rr$.",
+      "solution": [
+        "Er zijn twee elkaar uitsluitende routes, $R$ van de ene of van de andere kant. Elke route heeft kans $\\tfrac14$."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "choices": [
+        "Alle geslachtscellen dragen het genotype $Rr$.",
+        "Het dominante allel wordt dubbel zo vaak doorgegeven.",
+        "Het is de enige combinatie met een rond fenotype.",
+        "Twee verschillende routes geven samen $Rr$."
+      ],
+      "feedback": [
+        {
+          "answer": "Het is de enige combinatie met een rond fenotype.",
+          "message": "Ook $RR$ is rond. Tel voor deze vraag de routes naar het genotype $Rr$."
+        }
+      ]
+    },
+    {
+      "id": "04-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welk percentage van de zaden verwacht je met ronde vorm uit $Rr$ × $Rr$ bij volledige dominantie van $R$?",
+      "answer": 75,
+      "solution": [
+        "Drie van de vier even waarschijnlijke vakken zijn $RR$ of $Rr$. Dat is 75%."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "De heterozygoten vormen de helft. Voeg ook de homozygoot dominante klasse toe."
+        }
+      ]
+    },
+    {
+      "id": "04-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Hoeveel gerimpelde zaden verwacht het gegeven model voor de historische groep?",
+      "answer": 1831,
+      "solution": [
+        "De groep bevat $5474 + 1850 = 7324$ zaden. Een kwart daarvan is 1.831."
+      ],
+      "topics": [
+        "mendel",
+        "probability"
+      ],
+      "context": "Mendel telde 5.474 ronde en 1.850 gerimpelde zaden in F₂. Het model voorspelt één gerimpeld op vier.",
+      "unit": "zaden",
+      "feedback": [
+        {
+          "answer": 1850,
+          "message": "Dat is de waarneming. Pas de modelkans toe op het totale aantal zaden."
+        }
+      ]
+    },
+    {
+      "id": "04-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke oudergenotypen kunnen in het eenvoudige model gerimpelde zaden geven als beide ouders rond zijn?",
+      "answer": "Beide ouders heterozygoot",
+      "solution": [
+        "Beide ronde ouders moeten $r$ kunnen doorgeven. Alleen $Rr$ verenigt deze aanleg met het ronde fenotype."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "Beide ouders homozygoot dominant",
+        "Beide ouders heterozygoot",
+        "Homozygoot dominant en heterozygoot",
+        "Heterozygoot en homozygoot recessief"
+      ],
+      "feedback": [
+        {
+          "answer": "Heterozygoot en homozygoot recessief",
+          "message": "Een ouder met $rr$ draagt wel $r$ bij, maar heeft zelf een gerimpeld fenotype."
+        }
+      ]
+    },
+    {
+      "id": "04-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk deel van de ronde F₂-zaden uit $Rr$ × $Rr$ verwacht je heterozygoot?",
+      "answer": "$\\tfrac23$",
+      "solution": [
+        "Verwijder het vak $rr$ uit de vergelijkingsgroep. Twee van de drie resterende vakken zijn heterozygoot."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "choices": [
+        "$\\tfrac14$",
+        "$\\tfrac12$",
+        "$\\tfrac23$",
+        "$\\tfrac34$"
+      ],
+      "feedback": [
+        {
+          "answer": "$\\tfrac12$",
+          "message": "Dat deel betreft alle F₂-zaden. Hier is bekend dat het zaad rond is."
+        }
+      ]
+    },
+    {
+      "id": "04-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Hoeveel planten met een gemengde nakomelingengroep werden geteld?",
+      "answer": 372,
+      "solution": [
+        "Van de 565 onderzochte planten leverden er 193 alleen ronde zaden op. Er blijven 372 planten met een gemengde groep over."
+      ],
+      "topics": [
+        "mendel",
+        "probability"
+      ],
+      "context": "Mendel beoordeelde 565 planten uit ronde F₂-zaden. Bij 193 zag hij alleen ronde zaden. De overige planten leverden ronde en gerimpelde zaden.",
+      "unit": "planten",
+      "feedback": [
+        {
+          "answer": 193,
+          "message": "De 193 planten behoren tot de groep met uitsluitend ronde zaden."
+        }
+      ]
+    },
+    {
+      "id": "04-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Waarom is bij een toetskruising de partner met $rr$ informatief voor het genotype van een ronde kandidaat?",
+      "answer": "Die partner levert steeds $r$.",
+      "solution": [
+        "De vaste recessieve bijdrage maakt zichtbaar of het andere allel van de ronde kandidaat dominant of recessief is."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "Die partner levert steeds $r$.",
+        "Die partner levert vaker $r$ dan $R$.",
+        "Die partner maakt alle nakomelingen rond.",
+        "Die partner halveert de doorgifte van $r$."
+      ],
+      "feedback": [
+        {
+          "answer": "Die partner levert vaker $r$ dan $R$.",
+          "message": "De toetsouder heeft alleen $r$ op deze locus, zodat een bijdrage $R$ onmogelijk is."
+        }
+      ]
+    },
+    {
+      "id": "04-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de modelstappen van een toetskruising in volgorde, van de kandidaat met bekend fenotype tot de conclusie bij gerimpelde nakomelingen.",
+      "answer": [
+        "Ronde kandidaat kan $RR$ of $Rr$ zijn",
+        "Toetsouder levert telkens $r$",
+        "Gerimpelde nakomeling moet $rr$ zijn",
+        "Het andere $r$ kwam van de ronde kandidaat"
+      ],
+      "solution": [
+        "De gerimpelde klasse onthult welke recessieve bijdrage van de kandidaat mogelijk was."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Toetsouder levert telkens $r$",
+            "Ronde kandidaat kan $RR$ of $Rr$ zijn",
+            "Gerimpelde nakomeling moet $rr$ zijn",
+            "Het andere $r$ kwam van de ronde kandidaat"
+          ],
+          "message": "Controleer welke van de eerste twee stappen al mogelijk is met de gegevens aan het begin."
+        }
+      ]
+    },
+    {
+      "id": "04-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Hoe groot is de kans op twee ronde zaden uit $Rr$ × $rr$, als de uitkomsten onafhankelijk zijn?",
+      "answer": 25,
+      "solution": [
+        "Per zaad is de ronde kans $\\tfrac12$. Voor twee ronde zaden is de kans $\\tfrac12 \\cdot \\tfrac12 = \\tfrac14$."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Dat is de kans op één rond zaad. Beide moeten rond zijn."
+        }
+      ]
+    },
+    {
+      "id": "04-019",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Waarom bewijst een toetskruising met zes ronde zaden op zichzelf geen homozygotie bij de ronde ouder?",
+      "answer": "Een heterozygoot kan zes keer achter elkaar $R$ bijdragen. De kans is klein maar groter dan nul.",
+      "solution": [
+        "Onder $Rr$ × $rr$ heeft iedere ronde uitkomst kans $\\tfrac12$. Voor zes onafhankelijke uitkomsten is de kans $(\\tfrac12)^6=\\tfrac1{64}$. De reeks maakt $RR$ aannemelijker, maar past ook bij een zeldzame uitkomst van $Rr$."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ]
+    },
+    {
+      "id": "04-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke combinatie kan een geslachtscel van een $RrYy$-plant bij onafhankelijke verdeling bevatten?",
+      "answer": "$Ry$",
+      "solution": [
+        "Eén letter hoort bij vorm, één bij kleur. Beide loci leveren één allel."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "$Rr$",
+        "$YY$",
+        "$RrY$",
+        "$Ry$"
+      ],
+      "feedback": [
+        {
+          "answer": "$Rr$",
+          "message": "Deze allelen zijn twee varianten van dezelfde locus. Voeg één allel voor kleur toe aan één voor vorm."
+        }
+      ]
+    },
+    {
+      "id": "04-021",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de stappen van $RrYy$ bij onafhankelijke verdeling naar de kans op rond groen bij $RrYy$ × $RrYy$ in rekenvolgorde.",
+      "answer": [
+        "Bepaal de bijdragen van beide ouders per locus",
+        "Vorm de mogelijke genotypen van de nakomelingen per locus",
+        "Groepeer de genotypen per fenotype",
+        "Vermenigvuldig de kansen op rond en op groen"
+      ],
+      "solution": [
+        "Je combineert de afzonderlijke fenotypekansen zodra je ze uit de genotypen hebt afgeleid."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vorm de mogelijke genotypen van de nakomelingen per locus",
+            "Bepaal de bijdragen van beide ouders per locus",
+            "Groepeer de genotypen per fenotype",
+            "Vermenigvuldig de kansen op rond en op groen"
+          ],
+          "message": "Controleer welke van de eerste twee stappen al mogelijk is met de gegevens aan het begin."
+        }
+      ]
+    },
+    {
+      "id": "04-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Hoeveel gerimpelde groene zaden worden verwacht bij deze kruising?",
+      "answer": 20,
+      "solution": [
+        "Beide recessieve fenotypen hebben kans $\\tfrac14$. Samen geeft dat $\\tfrac1{16}$. Van 320 zijn dat er 20."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "context": "Twee $RrYy$-planten geven 320 zaden. Dominantie is volledig en de loci gedragen zich onafhankelijk.",
+      "unit": "zaden",
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "Dat is de verwachting voor één recessief fenotype. Hier moet ieder geteld zaad beide vertonen."
+        }
+      ]
+    },
+    {
+      "id": "04-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke fenotypen neem je mee in de inclusieve kans op rond óf geel bij $RrYy$ × $RrYy$?",
+      "answer": "Alle behalve gerimpeld groen",
+      "solution": [
+        "Een zaad dat rond én geel is voldoet ook. Alleen gerimpeld groen voldoet aan geen van beide."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "choices": [
+        "Alle vier fenotypen",
+        "Alle behalve gerimpeld groen",
+        "Alleen de ronde gele klasse",
+        "Rond groen en gerimpeld geel"
+      ],
+      "feedback": [
+        {
+          "answer": "Rond groen en gerimpeld geel",
+          "message": "Dat telt zaden met exact één van beide kenmerken. De vraag neemt ook zaden met beide mee."
+        }
+      ]
+    },
+    {
+      "id": "04-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Hoeveel ronde zaden bevat de gegeven gezamenlijke telling?",
+      "answer": 423,
+      "solution": [
+        "Tel beide ronde klassen op. Dat geeft 315 + 108 = 423 zaden."
+      ],
+      "topics": [
+        "mendel",
+        "probability"
+      ],
+      "context": "In een F₂ werden 315 rond geel, 108 rond groen, 101 gerimpeld geel en 32 gerimpeld groen geteld.",
+      "unit": "zaden",
+      "feedback": [
+        {
+          "answer": 416,
+          "message": "Daarmee tel je de gele klassen op. Combineer de twee klassen met vorm rond."
+        }
+      ]
+    },
+    {
+      "id": "04-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke conclusie past bij de twee gegeven losse totalen?",
+      "answer": "De gezamenlijke klassen zijn nodig om onafhankelijkheid te beoordelen.",
+      "solution": [
+        "De losse totalen laten verschillende vullingen van de gezamenlijke tabel toe. Je moet weten hoe vorm en kleur per zaad gepaard gaan."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "context": "Van 200 zaden zijn er 150 rond en 50 gerimpeld. Afzonderlijk geteld zijn er 150 geel en 50 groen.",
+      "choices": [
+        "De gezamenlijke verdeling is daarmee precies bekend.",
+        "De kans op groen is bij beide vormen gelijk.",
+        "De gezamenlijke klassen zijn nodig om onafhankelijkheid te beoordelen.",
+        "Alle 50 groene zaden zijn ook gerimpeld."
+      ],
+      "feedback": [
+        {
+          "answer": "De gezamenlijke verdeling is daarmee precies bekend.",
+          "message": "Je weet per kenmerk hoeveel gevallen in elke klasse vallen, terwijl combinaties met dezelfde totalen kunnen verschillen."
+        }
+      ]
+    },
+    {
+      "id": "04-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke bijdrage kwam van de dubbelheterozygote ouder bij een ronde groene nakomeling?",
+      "answer": "$Ry$: dominant voor vorm, recessief voor kleur",
+      "solution": [
+        "De toetsouder leverde $ry$. Om rond groen te worden combineert die vaste bijdrage met $Ry$."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "context": "De ouders zijn $RrYy$ en $rryy$. $R$ maakt rond en $Y$ maakt geel bij volledige dominantie.",
+      "choices": [
+        "$Ry$: dominant voor vorm, recessief voor kleur",
+        "$RY$: beide allelen dominant",
+        "$ry$: beide allelen recessief",
+        "$rY$: recessief voor vorm, dominant voor kleur"
+      ],
+      "feedback": [
+        {
+          "answer": "$RY$: beide allelen dominant",
+          "message": "Een bijdrage $Y$ zou met de toetsouder een geel zaad geven."
+        }
+      ]
+    },
+    {
+      "id": "04-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Hoeveel nakomelingen per fenotype verwacht het onafhankelijke model voor deze toetskruising?",
+      "answer": 25,
+      "solution": [
+        "Elke combinatie uit de ouder $RrYy$ heeft kans $\\tfrac14$. Bij 100 nakomelingen verwacht je er dus 25 per klasse."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "context": "Er zijn 100 beoordeelde zaden uit $RrYy$ × $rryy$. De loci gedragen zich onafhankelijk, met volledige dominantie.",
+      "unit": "zaden",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Neem behalve de keuze tussen twee vormallelen ook de keuze tussen twee kleurvarianten mee."
+        }
+      ]
+    },
+    {
+      "id": "04-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke combinatie is recombinant voor de ouder met chromosoomcombinaties $RY/ry$?",
+      "answer": "$rY$: recessief voor vorm en dominant voor kleur",
+      "solution": [
+        "$rY$ combineert allelen van twee verschillende ouderlijke chromosomen."
+      ],
+      "topics": [
+        "inheritance"
+      ],
+      "choices": [
+        "$RY$: twee dominante allelen",
+        "$ry$: twee recessieve allelen",
+        "$rY$: recessief voor vorm en dominant voor kleur",
+        "$Rr$: beide allelen voor vorm"
+      ],
+      "feedback": [
+        {
+          "answer": "$RY$: twee dominante allelen",
+          "message": "De combinatie $RY$ zat al samen op één homoloog."
+        }
+      ]
+    },
+    {
+      "id": "04-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk percentage van de nakomelingen bevat een recombinante bijdrage van de eerste ouder?",
+      "answer": 17,
+      "solution": [
+        "De combinaties $Ry$ en $rY$ zijn recombinant. Dat zijn 9 + 8 = 17 nakomelingen op 100."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "context": "Een toetskruising met $RY/ry$ als dubbelheterozygoot geeft 42 rond geel, 41 gerimpeld groen, 9 rond groen en 8 gerimpeld geel. De toetsouder geeft $ry$ door. $R$ en $Y$ zijn dominant.",
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 83,
+          "message": "Dat is het gezamenlijke percentage van de ouderlijke klassen."
+        }
+      ]
+    },
+    {
+      "id": "04-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de stappen om uit een toetskruising het waargenomen percentage recombinanten af te leiden.",
+      "answer": [
+        "Noteer de fenotypen van de nakomelingen",
+        "Leid per fenotype de bijdrage van de getoetste ouder af",
+        "Tel de klassen met nieuwe allelcombinaties op",
+        "Deel door het totale aantal beoordeelde nakomelingen",
+        "Zet de fractie om in een percentage"
+      ],
+      "solution": [
+        "De vaste bijdrage van de toetsouder vertaalt fenotype naar doorgifte. De verhouding heeft alle beoordeelde zaden in de noemer."
+      ],
+      "topics": [
+        "inheritance",
+        "probability"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Leid per fenotype de bijdrage van de getoetste ouder af",
+            "Noteer de fenotypen van de nakomelingen",
+            "Tel de klassen met nieuwe allelcombinaties op",
+            "Deel door het totale aantal beoordeelde nakomelingen",
+            "Zet de fractie om in een percentage"
+          ],
+          "message": "Controleer welke van de eerste twee stappen al mogelijk is met de gegevens aan het begin."
+        }
+      ]
+    },
+    {
+      "id": "04-031",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Hoe kan een F₂ met drie zichtbare vormklassen toch samengaan met Mendels splitsingsregel?",
+      "answer": "Als beide allelen gelijkelijk splitsen en de heterozygoot een eigen fenotype heeft, ontstaan drie zichtbare klassen.",
+      "solution": [
+        "Bij $Aa$ × $Aa$ ontstaan $AA$, $Aa$ en $aa$ in verhouding $1:2:1$. Als elk genotype een herkenbare vorm geeft, blijft die verhouding ook bij het fenotype zichtbaar."
+      ],
+      "topics": [
+        "inheritance"
+      ]
+    },
+    {
+      "id": "04-032",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke waarneming biedt een passende vergelijking voor splitsende zaadvorm bij zelfbevruchting van hybriden?",
+      "answer": "Zelfbevruchte zuivere lijnen behouden elk hun vorm.",
+      "solution": [
+        "De stabiele fenotypen binnen de lijnen maken zichtbaar welk patroon verandert bij de hybriden."
+      ],
+      "topics": [
+        "mendel",
+        "scientific-method"
+      ],
+      "choices": [
+        "Zelfbevruchte zuivere lijnen behouden elk hun vorm.",
+        "De hybride families liggen in hetzelfde gebouw.",
+        "Een andere plantensoort levert minder zaden op.",
+        "Bij alle hybride families is ongeveer de helft rond."
+      ],
+      "feedback": [
+        {
+          "answer": "Bij alle hybride families is ongeveer de helft rond.",
+          "message": "Een telling bij hybriden kan een uitkomst zijn. De lijnvergelijking levert de controle bij de vraag naar splitsing."
+        }
+      ]
+    },
+    {
+      "id": "04-033",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat kun je het best controleren voordat je twee archieftabellen als onafhankelijke steun telt?",
+      "answer": "Of beide tabellen gegevens uit dezelfde families gebruiken",
+      "solution": [
+        "Herbruikte of overlappende proefgroepen maken de tweede telling minder onafhankelijk als bewijs."
+      ],
+      "topics": [
+        "mendel",
+        "scientific-method"
+      ],
+      "choices": [
+        "Of alle aantallen deelbaar zijn door vier",
+        "Of beide tabellen precies dezelfde verhouding tonen",
+        "Of beide tabellen dezelfde kolomtitels hebben",
+        "Of beide tabellen gegevens uit dezelfde families gebruiken"
+      ],
+      "feedback": [
+        {
+          "answer": "Of beide tabellen precies dezelfde verhouding tonen",
+          "message": "Dezelfde verhouding kan ook in onafhankelijke reeksen ontstaan. Kijk naar de herkomst van de eenheden."
+        }
+      ]
+    },
+    {
+      "id": "04-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Onderbouw hoe een anders ingedeeld zaad de twee gegeven percentages beïnvloedt en wat je wilt weten over de herkomst.",
+      "answer": "Een zaad verandert de percentages met ongeveer 8,3 en 0,083 procentpunt. Controleer of groepen of familielijnen overlappen.",
+      "solution": [
+        "Een verschil van één op 12 is ongeveer 8,3 procentpunt. Eén op 1.200 is ongeveer 0,083 procentpunt. Controleer of de kleinere telling deel uitmaakt van de grotere en hoe de beide reeksen tot stand kwamen."
+      ],
+      "topics": [
+        "mendel",
+        "probability",
+        "scientific-method"
+      ],
+      "context": "Tabel A telt 3 van 12 zaden als gerimpeld. Tabel B telt 300 van 1.200 zaden als gerimpeld."
+    }
+  ]
+}

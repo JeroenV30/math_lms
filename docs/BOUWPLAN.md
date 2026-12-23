@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 96 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 93 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 18 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 15 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **96** |
+| | **Totaal** | **93** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 04–06, het deel *Erfelijkheid en DNA*.
+De volgende batch is Biologie 07–09, het deel *Evolutie*.
+
+## Afgerond · Erfelijkheid en DNA
+
+Biologie 04–06 tellen samen 24 lessen, 101 oefeningen, 45 toetsvragen, zeven diagrammen en een interactieve kansverdeling.
+
+- 04 · [Mendel en de regels van erfelijkheid](../content/domains/biologie/modules/04-mendel-en-erfelijkheid/module.json). Je reconstrueert Mendels redenering uit zijn erwtentellingen en vergelijkt verwachte en gevonden aantallen in een interactieve kansverdeling.
+- 05 · [DNA: structuur en replicatie](../content/domains/biologie/modules/05-dna-structuur-en-replicatie/module.json). Je vergelijkt voorspellingen voor het kopiëren van DNA met historische metingen en verbindt die uitkomsten aan de bouw van de dubbele helix.
+- 06 · [Van gen naar eiwit: expressie en regulatie](../content/domains/biologie/modules/06-genexpressie-en-regulatie/module.json). Je volgt de informatiestroom van gen naar eiwit en onderzoekt waarom cellen met hetzelfde genoom verschillende kenmerken hebben.
 
 ## Afgerond · Aarde & ruimte is compleet
 

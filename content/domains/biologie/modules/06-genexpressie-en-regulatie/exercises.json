@@ -1,0 +1,884 @@
+{
+  "exercises": [
+    {
+      "id": "06-001",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Wat levert aan een bestaand ribosoom de specifieke informatie voor een nieuwe eiwitketen?",
+      "answer": "Een nieuw mRNA",
+      "solution": [
+        "Het ribosoom leest de codons van het betreffende mRNA af."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Het ribosomale RNA zelf",
+          "message": "Ribosomaal RNA maakt deel uit van het ribosoom. Het mRNA bepaalt welke aminozuurvolgorde het ribosoom maakt."
+        }
+      ],
+      "choices": [
+        "Een nieuw mRNA",
+        "Het ribosomale RNA zelf",
+        "Het oude eiwitproduct",
+        "Het hele chromosoom"
+      ]
+    },
+    {
+      "id": "06-002",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel keer zo groot is de gemiddelde RNA-voorraad in A als in B?",
+      "answer": 3,
+      "solution": [
+        "Deel de gemiddelden: $45/15 = 3$."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "independent",
+      "context": "Voor één gen zijn de RNA-gemiddelden 45 moleculen per cel in celtype A en 15 in B.",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Dertig is het verschil in moleculen per cel. Gevraagd wordt de verhouding."
+        }
+      ],
+      "unit": "keer"
+    },
+    {
+      "id": "06-003",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke bewering is in overeenstemming met de waarnemingen?",
+      "answer": "De RNA-hoeveelheid verschilt tussen beide celtypen.",
+      "solution": [
+        "Van dit specifieke gen is de hoeveelheid RNA gemeten. Voor het DNA of het eiwit zijn op die basis geen oorzaken vastgesteld."
+      ],
+      "topics": [
+        "gene-expression",
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "context": "Van één gen wordt in twee typen lichaamscellen evenveel DNA per celkern gevonden. Voor hetzelfde gen is het RNA-signaal in celtype B groter.",
+      "feedback": [
+        {
+          "answer": "Het RNA-verschil bewijst een DNA-verschil.",
+          "message": "De meting geeft gelijke DNA-kopieaantallen. Een groter RNA-signaal kan bijvoorbeeld samenhangen met verschillen in aanmaak of afbraak."
+        }
+      ],
+      "choices": [
+        "Al het RNA behoort tot één gen.",
+        "Het RNA-verschil bewijst een DNA-verschil.",
+        "De RNA-hoeveelheid verschilt tussen beide celtypen.",
+        "Beide celtypen bevatten evenveel mRNA voor alle genen."
+      ]
+    },
+    {
+      "id": "06-004",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke uitspraak beschrijft transcriptie van een eiwitcoderend gen in een celkern?",
+      "answer": "RNA-polymerase maakt RNA vanaf een DNA-matrijs.",
+      "solution": [
+        "Transcriptie vormt RNA. De matrijs is bij dit gen een van de twee strengen van het DNA."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "DNA-polymerase vormt een nieuw DNA-molecuul.",
+          "message": "Het maken van een nieuwe DNA-kopie hoort bij replicatie."
+        }
+      ],
+      "choices": [
+        "Een gen krijgt er een eigen ribosoom bij.",
+        "RNA-polymerase maakt RNA vanaf een DNA-matrijs.",
+        "Het ribosoom gebruikt RNA als matrijs.",
+        "DNA-polymerase vormt een nieuw DNA-molecuul."
+      ]
+    },
+    {
+      "id": "06-005",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden deze mijlpalen van een eiwitcoderend kern-gen, van begin van de aflezing tot aankomst van het rijpe mRNA in het cytoplasma.",
+      "answer": [
+        "Vorming van het transcriptiecomplex",
+        "Start van RNA-vorming",
+        "Afgeronde bewerking van het RNA",
+        "Uitvoer van rijp mRNA uit de kern"
+      ],
+      "solution": [
+        "Het complex helpt transcriptie te beginnen. Zodra het RNA is gevormd en de bedoelde bewerkingen zijn afgerond kan het de kern verlaten."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Start van RNA-vorming",
+            "Vorming van het transcriptiecomplex",
+            "Afgeronde bewerking van het RNA",
+            "Uitvoer van rijp mRNA uit de kern"
+          ],
+          "message": "Het transcriptiecomplex ontstaat op de plaats waar de RNA-vorming vervolgens begint."
+        }
+      ]
+    },
+    {
+      "id": "06-006",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke verklaring past het best bij twee rijpe RNA-vormen met dezelfde uiteinden maar verschillende behouden binnendelen?",
+      "answer": "Alternatieve splicing",
+      "solution": [
+        "Bij alternatieve splicing kunnen interne exons in de ene versie worden behouden en in een andere versie worden overgeslagen."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Een eerder gestopte transcriptie",
+          "message": "Eerder stoppen levert in beginsel een ander uiteinde op. Het verklaart niet waarom juist een binnendeel ontbreekt."
+        }
+      ],
+      "choices": [
+        "Een langere ribosoomvertaling",
+        "Verdubbeling van het chromosoom",
+        "Een eerder gestopte transcriptie",
+        "Alternatieve splicing"
+      ]
+    },
+    {
+      "id": "06-007",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel overgeschreven nucleotiden bevat het rijpe RNA als je de toevoegingen aan de uiteinden buiten beschouwing laat?",
+      "answer": 240,
+      "solution": [
+        "Tel de lengtes van de behouden exons: $80+160 = 240$."
+      ],
+      "topics": [
+        "gene-expression"
+      ],
+      "mode": "guided",
+      "context": "Een RNA-voorloper bevat een exon van 80 nucleotiden, een intron van 70 nucleotiden en een exon van 160 nucleotiden. Beide exons worden behouden.",
+      "feedback": [
+        {
+          "answer": 310,
+          "message": "Het intron van 70 nucleotiden is uit het RNA verwijderd."
+        }
+      ],
+      "unit": "nucleotiden"
+    },
+    {
+      "id": "06-008",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de gebeurtenissen op grond van het gevolgde RNA, van eerste aflezing tot uitlezing van een codon.",
+      "answer": [
+        "Ontstaan van het voorloper-RNA",
+        "Verbinding van exons",
+        "Aankomst van mRNA in het cytoplasma",
+        "Aflezing door een ribosoom"
+      ],
+      "solution": [
+        "Het RNA wordt eerst afgeschreven, daarna bewerkt en uitgevoerd. In het cytoplasma kan het ribosoom het RNA aflezen."
+      ],
+      "topics": [
+        "gene-expression",
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Ontstaan van het voorloper-RNA",
+            "Verbinding van exons",
+            "Aflezing door een ribosoom",
+            "Aankomst van mRNA in het cytoplasma"
+          ],
+          "message": "Bij dit RNA uit de celkern vindt aflezen door het ribosoom plaats na aankomst in het cytoplasma."
+        }
+      ]
+    },
+    {
+      "id": "06-009",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke gevolgtrekking past bij deze waarnemingen?",
+      "answer": "Het behoud van het middelste exon verschilt.",
+      "solution": [
+        "Dezelfde voorloper kan bij verwerking verschillende exoncombinaties opleveren."
+      ],
+      "topics": [
+        "gene-expression",
+        "scientific-method"
+      ],
+      "mode": "guided",
+      "context": "In twee eukaryote celtypen zijn alle drie exons aanwezig in de RNA-voorloper. Alleen in celtype A bevat het rijpe mRNA het middelste exon.",
+      "feedback": [
+        {
+          "answer": "De RNA-voorlopers zijn op verschillende plaatsen begonnen.",
+          "message": "In beide voorloper-RNA’s zijn alle exons aanwezig. Het verschil wordt pas bij de rijpe vormen gezien."
+        }
+      ],
+      "choices": [
+        "Het behoud van het middelste exon verschilt.",
+        "De ribosomen bepalen welke stukken in het rijpe RNA staan.",
+        "De twee cellen missen allebei het middelste exon in hun DNA.",
+        "De RNA-voorlopers zijn op verschillende plaatsen begonnen."
+      ]
+    },
+    {
+      "id": "06-010",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke onderdelen verbinden het aflezen van een codon met het aanvoeren van een aminozuur?",
+      "answer": "De tRNA-moleculen",
+      "solution": [
+        "Een tRNA kan een passend codon herkennen en tegelijk het bijbehorende aminozuur dragen."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "De introns van het mRNA",
+          "message": "Introns zijn stukken die bij splicing uit een voorloper-RNA worden verwijderd."
+        }
+      ],
+      "choices": [
+        "De introns van het mRNA",
+        "De transcriptiefactoren",
+        "De tRNA-moleculen",
+        "De uiteinden van het DNA"
+      ]
+    },
+    {
+      "id": "06-011",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de mijlpalen van translatie in uitvoeringsvolgorde, van het vastleggen van het leesraam tot het vrijkomen van de keten.",
+      "answer": [
+        "Herkenning van de startpositie",
+        "Aflezing van een volgend coderend codon",
+        "Toevoeging van het bijbehorende aminozuur",
+        "Herkenning van stop en vrijgave"
+      ],
+      "solution": [
+        "Het ribosoom leest vanuit de startpositie achtereenvolgens codons tot de keten bij een stop vrijkomt."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Herkenning van de startpositie",
+            "Toevoeging van het bijbehorende aminozuur",
+            "Aflezing van een volgend coderend codon",
+            "Herkenning van stop en vrijgave"
+          ],
+          "message": "In het schema wordt het codon eerst herkend. Daarna kan het aangevoerde aminozuur aan de keten worden toegevoegd."
+        }
+      ]
+    },
+    {
+      "id": "06-012",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Wat betekent het dat de standaardcode gedegenereerd is?",
+      "answer": "Sommige aminozuren hebben meer dan één passend codon.",
+      "solution": [
+        "De relatie loopt van elk gelezen codon naar de betekenis in zijn context. Verschillende codons kunnen dezelfde aminozuuridentiteit aanwijzen."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": "Een codon heeft altijd meerdere betekenissen.",
+          "message": "Meer dan één codon per aminozuur betekent niet dat een gelezen codon in de standaardcode willekeurig verschillende aminozuren aanduidt."
+        }
+      ],
+      "choices": [
+        "Een codon heeft altijd meerdere betekenissen.",
+        "Sommige aminozuren hebben meer dan één passend codon.",
+        "Het ribosoom slaat af en toe een compleet codon over.",
+        "Elk RNA bevat meer dan één startcodon dat gebruikt wordt."
+      ]
+    },
+    {
+      "id": "06-013",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel aminozuren bevat de nieuw gevormde keten?",
+      "answer": 17,
+      "solution": [
+        "Deel de lengte door drie: $54/3 = 18$ codons.",
+        "Trek het stopcodon af: $18-1 = 17$ aminozuren."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "context": "Een leesregio telt 54 nucleotiden van het begin van het startcodon tot en met het stopcodon. Het ribosoom leest de regio in een vast leesraam.",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Dit is het aantal codons. Voor het stopcodon wordt geen aminozuur ingebouwd."
+        }
+      ],
+      "unit": "aminozuren"
+    },
+    {
+      "id": "06-014",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Wat ontbreekt om van de gemeten RNA-lengte de vertaalde ketenlengte af te leiden?",
+      "answer": "De ligging van het begin en einde van de leesregio",
+      "solution": [
+        "Een rijp mRNA kan naast de vertaalde regio ook een stuk voor de start of na de stop bevatten."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "context": "Van een rijp eukaryoot mRNA is de totale lengte bekend. Het RNA bevat mogelijk delen buiten de afgelezen regio.",
+      "feedback": [
+        {
+          "answer": "De chemische naam van elk aminozuur",
+          "message": "Voor de lengte telt ieder afgelezen coderend codon voor één aminozuur, ongeacht welk aminozuur het is."
+        }
+      ],
+      "choices": [
+        "De lengte van het betrokken chromosoom",
+        "De chemische naam van elk aminozuur",
+        "De totale hoeveelheid ribosomen per cel",
+        "De ligging van het begin en einde van de leesregio"
+      ]
+    },
+    {
+      "id": "06-015",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden toestanden van één eiwitproduct van eerste herkenning van het leesraam tot werken in een complex met een tweede keten.",
+      "answer": [
+        "Startpositie van het mRNA herkend",
+        "Aminozuurketen in aanbouw",
+        "Complete enkele keten beschikbaar",
+        "Werkend complex van twee complete ketens"
+      ],
+      "solution": [
+        "Leesraam, opbouw, complete keten en complexvorming volgen elkaar in dit model op."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Startpositie van het mRNA herkend",
+            "Aminozuurketen in aanbouw",
+            "Werkend complex van twee complete ketens",
+            "Complete enkele keten beschikbaar"
+          ],
+          "message": "In deze casus vormen twee complete ketens samen het complex. De gevolgde keten moet dus voltooid zijn."
+        }
+      ]
+    },
+    {
+      "id": "06-016",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Hoe heet dit verschil in een afgelezen codon?",
+      "answer": "Synonieme verandering",
+      "solution": [
+        "Wanneer een ander codon hetzelfde aminozuur aanduidt, is de wijziging op die positie synoniem."
+      ],
+      "topics": [
+        "protein-synthesis"
+      ],
+      "mode": "independent",
+      "context": "Twee vormen van een mRNA hebben op één positie een verschillend codon. Beide codons duiden in de standaardcode hetzelfde aminozuur aan.",
+      "feedback": [
+        {
+          "answer": "Verschuiving van het leesraam",
+          "message": "Het aantal nucleotiden is gelijk en de codons blijven op dezelfde plaats afgebakend."
+        }
+      ],
+      "choices": [
+        "Synonieme verandering",
+        "Nonsenseverandering",
+        "Verschuiving van het leesraam",
+        "Verandering in transcriptiehoeveelheid"
+      ]
+    },
+    {
+      "id": "06-017",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet deze gebeurtenissen bij één tekort van een nucleotide in de leesregio in volgorde, van oorspronkelijk DNA-verschil tot verschil in keten.",
+      "answer": [
+        "Variant in het DNA aanwezig",
+        "Overeenkomstig verschil in mRNA aanwezig",
+        "Codons verderop anders gelezen",
+        "Andere aminozuurketen vrijgekomen"
+      ],
+      "solution": [
+        "Het DNA-verschil werkt door in het mRNA. Vanaf het veranderde leesraam leest het ribosoom de verdere codons van de variant."
+      ],
+      "topics": [
+        "gene-expression",
+        "protein-synthesis"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Variant in het DNA aanwezig",
+            "Codons verderop anders gelezen",
+            "Overeenkomstig verschil in mRNA aanwezig",
+            "Andere aminozuurketen vrijgekomen"
+          ],
+          "message": "Het verschil moet aanwezig zijn in het mRNA voordat het ribosoom dat RNA anders kan lezen."
+        }
+      ]
+    },
+    {
+      "id": "06-018",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Met hoeveel procent is de RNA-voorraad in B lager dan in A?",
+      "answer": 20,
+      "solution": [
+        "Het verschil is $50-40 = 10$ moleculen.",
+        "Bereken het percentage met A als basis: $100 \\times 10/50 = 20$."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "context": "Celgroep A heeft gemiddeld 50 rijpe RNA-moleculen per cel van een gen. Celgroep B heeft er gemiddeld 40 per cel.",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Gebruik 50 als basis, omdat de vraag uitgaat van groep A."
+        }
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "06-019",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke verklaring blijft bij deze gegevens mogelijk?",
+      "answer": "Een verschil in de aanmaak van het rijpe RNA",
+      "solution": [
+        "Een verschil in transcriptie of verwerking kan de hoeveelheid rijp RNA veranderen terwijl de gevonden eiwitten dezelfde keten hebben."
+      ],
+      "topics": [
+        "gene-expression",
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "context": "Twee celgroepen produceren een eiwit met identieke aminozuurketens. In groep B zijn zowel het rijpe RNA als het eiwit in lagere hoeveelheden gemeten.",
+      "feedback": [
+        {
+          "answer": "Een andere aminozuurvolgorde van de gemeten eiwitten",
+          "message": "De waarneming meldt dezelfde aminozuurvolgorde. Het verschil dat moet worden verklaard gaat over de hoeveelheid."
+        }
+      ],
+      "choices": [
+        "Een andere lengte van alle DNA-kopieën",
+        "Een stopcodon dat de keten voortijdig beëindigt",
+        "Een verschil in de aanmaak van het rijpe RNA",
+        "Een andere aminozuurvolgorde van de gemeten eiwitten"
+      ]
+    },
+    {
+      "id": "06-020",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke uitspraak kun je uit de gegevens afleiden?",
+      "answer": "De varianten verschillen onder minstens één voorwaarde in activiteit.",
+      "solution": [
+        "De temperatuurvergelijking geeft een voorbeeld van een voorwaarde waaronder de gemeten functies verschillen."
+      ],
+      "topics": [
+        "protein-synthesis",
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "context": "Twee versies van een eiwit meten bij temperatuur A een gelijke activiteit. Bij temperatuur B heeft de ene versie duidelijk minder activiteit dan de andere.",
+      "feedback": [
+        {
+          "answer": "De variant met de hoogste activiteit wordt altijd algemener.",
+          "message": "Een conclusie over selectie vraagt gegevens over erfelijkheid en gevolgen voor voortplantingssucces."
+        }
+      ],
+      "choices": [
+        "De variant ontstond door de gemeten omgeving.",
+        "De varianten verschillen onder minstens één voorwaarde in activiteit.",
+        "De variant met de hoogste activiteit wordt altijd algemener.",
+        "De varianten hebben een verschillende ketenlengte."
+      ]
+    },
+    {
+      "id": "06-021",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Leg uit waarom een verschil in RNA-hoeveelheid op zichzelf geen bewijs is voor een DNA-variant.",
+      "answer": "RNA-hoeveelheid hangt af van aanmaak, verwerking en afbraak. Bij gelijk DNA kan regulatie op die punten verschillen.",
+      "solution": [
+        "Vergelijk eerst het soort meting. Een RNA-meting geeft de toestand van het product op een meetmoment. Een variant is een verschil op DNA-niveau. Afwijkende aanmaak, verwerking of afbraak kan het RNA-verschil ook bij gelijk DNA verklaren."
+      ],
+      "topics": [
+        "gene-expression",
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "min_length": 35
+    },
+    {
+      "id": "06-022",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Wat is het kenmerk van de genen die tot één operon behoren?",
+      "answer": "Ze kunnen gezamenlijk tot één RNA worden afgeschreven.",
+      "solution": [
+        "De betrokken DNA-regio’s worden gezamenlijk gereguleerd en kunnen in één gezamenlijk RNA terechtkomen."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Ze zijn allemaal even sterk vertegenwoordigd als eiwit.",
+          "message": "Een gezamenlijk RNA kan verschillende producten opleveren. Hun aantallen en gebruik kunnen verschillen."
+        }
+      ],
+      "choices": [
+        "Ze delen noodzakelijk dezelfde aminozuurketen.",
+        "Elk gen maakt een eigen kopie van het chromosoom.",
+        "Ze zijn allemaal even sterk vertegenwoordigd als eiwit.",
+        "Ze kunnen gezamenlijk tot één RNA worden afgeschreven."
+      ]
+    },
+    {
+      "id": "06-023",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke invloed past bij de rol van allolactose bij het lac-operon?",
+      "answer": "Het helpt de remming door de repressor te verminderen.",
+      "solution": [
+        "Binden van allolactose aan de repressor vermindert diens binding aan de operator."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Het verhindert altijd de transcriptie van het operon.",
+          "message": "De repressor bindt minder gemakkelijk aan de operator wanneer allolactose eraan bindt."
+        }
+      ],
+      "choices": [
+        "Het helpt de remming door de repressor te verminderen.",
+        "Het laat ribosomen DNA lezen in plaats van RNA.",
+        "Het bepaalt zelf de volgorde van de aminozuren.",
+        "Het verhindert altijd de transcriptie van het operon."
+      ]
+    },
+    {
+      "id": "06-024",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de gebeurtenissen in het model van het lac-operon, van aanwezigheid van lactose tot meer eiwitproductie. Ga uit van weinig glucose.",
+      "answer": [
+        "Lactose in de omgeving aanwezig",
+        "Allolactose bindt aan de repressor",
+        "Minder remming van transcriptie",
+        "Grotere productie van betrokken eiwitten"
+      ],
+      "solution": [
+        "In het model werkt de lactose via allolactose op de repressor. Verminderde remming bevordert de aflezing en daarna kan meer eiwit ontstaan."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Lactose in de omgeving aanwezig",
+            "Minder remming van transcriptie",
+            "Allolactose bindt aan de repressor",
+            "Grotere productie van betrokken eiwitten"
+          ],
+          "message": "De binding van het signaal aan de repressor gaat vooraf aan afname van de remming."
+        }
+      ]
+    },
+    {
+      "id": "06-025",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel keer zo groot is het signaal met lactose als zonder lactose onder deze glucoseomstandigheid?",
+      "answer": 8,
+      "solution": [
+        "Deel de waarde met lactose door de waarde zonder: $32/4 = 8$."
+      ],
+      "topics": [
+        "gene-regulation",
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "context": "Bij weinig glucose bedraagt het relatieve RNA-signaal van een operon 32 in aanwezigheid van lactose en 4 zonder lactose.",
+      "unit": "keer"
+    },
+    {
+      "id": "06-026",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Welke vergelijking houdt lactose constant om het verband tussen glucose en RNA-signaal te beoordelen bij aanwezigheid van lactose?",
+      "answer": "B en D",
+      "solution": [
+        "B en D bevatten beide lactose. Alleen de glucoseomstandigheid verschilt."
+      ],
+      "topics": [
+        "gene-regulation",
+        "scientific-method"
+      ],
+      "mode": "challenge",
+      "context": "A: geen lactose, genoeg glucose, signaal 1. B: lactose en genoeg glucose, signaal 6. C: geen lactose en weinig glucose, signaal 2. D: lactose en weinig glucose, signaal 30.",
+      "feedback": [
+        {
+          "answer": "C en D",
+          "message": "Bij C en D is glucose constant. In die vergelijking verschilt juist lactose."
+        }
+      ],
+      "choices": [
+        "A en D",
+        "B en D",
+        "C en D",
+        "A en C"
+      ]
+    },
+    {
+      "id": "06-027",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke uitspraak geeft voor bacteriën een ultieme verklaring voor behoud van een respons op wisselende suikers?",
+      "answer": "Een erfelijke respons kan in een wisselende omgeving meer nakomelingen opleveren.",
+      "solution": [
+        "Een ultieme verklaring verbindt erfelijke eigenschappen en voortplanting in een bepaalde omgeving."
+      ],
+      "topics": [
+        "gene-regulation",
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "Een regulerend eiwit kan aan DNA binden.",
+          "message": "Binding van een eiwit aan DNA beschrijft een proximaal mechanisme."
+        }
+      ],
+      "choices": [
+        "Een regulerend eiwit kan aan DNA binden.",
+        "RNA-polymerase begint de transcriptie op een herkenbare plaats.",
+        "Een erfelijke respons kan in een wisselende omgeving meer nakomelingen opleveren.",
+        "Het aanbod van suikers verandert de gemeten hoeveelheid RNA."
+      ]
+    },
+    {
+      "id": "06-028",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke uitspraak past bij verschillen tussen twee gedifferentieerde celtypen met grotendeels hetzelfde genoom?",
+      "answer": "Toegang tot dezelfde DNA-regio kan per celtype verschillen.",
+      "solution": [
+        "Verschillen in chromatine en regulerende eiwitten kunnen dezelfde regio in het ene celtype toegankelijker maken dan in het andere."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": "In beide typen moet elke regio evenveel RNA opleveren.",
+          "message": "Een gedeelde DNA-volgorde legt geen gelijke transcriptiesnelheid of RNA-voorraad op."
+        }
+      ],
+      "choices": [
+        "Toegang tot dezelfde DNA-regio kan per celtype verschillen.",
+        "Alle genen verdubbelen in het ene celtype bij iedere expressie.",
+        "Elk aangetroffen eiwit vraagt een apart door de cel gemaakt gen.",
+        "In beide typen moet elke regio evenveel RNA opleveren."
+      ]
+    },
+    {
+      "id": "06-029",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Orden deze gebeurtenissen in het vereenvoudigde model van een kern-gen, van toenemende toegankelijkheid tot eiwitproduct.",
+      "answer": [
+        "DNA-regio wordt toegankelijker",
+        "Regelend eiwit bindt de DNA-regio",
+        "Transcriptie levert een RNA-voorloper",
+        "Een ribosoom vertaalt rijp mRNA"
+      ],
+      "solution": [
+        "In dit model kan toegankelijkheid binding bevorderen, binding transcriptie beïnvloeden en het rijpe RNA later voor translatie worden gebruikt."
+      ],
+      "topics": [
+        "gene-regulation",
+        "gene-expression"
+      ],
+      "mode": "independent",
+      "feedback": [
+        {
+          "answer": [
+            "Regelend eiwit bindt de DNA-regio",
+            "DNA-regio wordt toegankelijker",
+            "Transcriptie levert een RNA-voorloper",
+            "Een ribosoom vertaalt rijp mRNA"
+          ],
+          "message": "De vraag beschrijft een model waarin meer toegankelijkheid voorafgaat aan binding."
+        }
+      ]
+    },
+    {
+      "id": "06-030",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel keer zoveel eiwit per cel is in X gemeten als in Y?",
+      "answer": 5,
+      "solution": [
+        "Bereken de verhouding: $125/25 = 5$."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "context": "In X en Y wordt evenveel mRNA van het gen gemeten. X heeft gemiddeld 125 moleculen van het eiwit per cel en Y 25.",
+      "unit": "keer"
+    },
+    {
+      "id": "06-031",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke verklaring past bij het verschil tussen de twee celtypen?",
+      "answer": "De afbraak van het eiwit in A zou langzamer kunnen zijn.",
+      "solution": [
+        "Met dezelfde RNA-voorraad kan langzamere eiwitafbraak zorgen voor een grotere eiwitvoorraad."
+      ],
+      "topics": [
+        "gene-regulation"
+      ],
+      "mode": "independent",
+      "context": "Celtypen A en B hebben gemiddeld evenveel DNA-kopieën van een gen en houden evenveel rijp RNA op voorraad. A bevat meer van het bijbehorende eiwit dan B.",
+      "feedback": [
+        {
+          "answer": "Een grotere hoeveelheid aanwezig rijp RNA in A.",
+          "message": "De gemeten hoeveelheid rijp RNA is gelijk."
+        }
+      ],
+      "choices": [
+        "Een grotere hoeveelheid aanwezig rijp RNA in A.",
+        "Meer aanwezige DNA-kopieën van het onderzochte gen in A.",
+        "De afbraak van het eiwit in A zou langzamer kunnen zijn.",
+        "Een verschil in volgorde tussen de gemeten eiwitten moet bestaan."
+      ]
+    },
+    {
+      "id": "06-032",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke vraag is het meest direct relevant voor de gevolgen voor volgende generaties?",
+      "answer": "Kan een verandering via de kiembaan worden doorgegeven?",
+      "solution": [
+        "Gevolgen voor erfelijkheid over generaties hangen onder meer af van de vraag of de wijziging via de kiembaan kan worden doorgegeven."
+      ],
+      "topics": [
+        "gene-regulation",
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "context": "Een bericht vergelijkt wijzigingen die beperkt blijven tot lichaamscellen met wijzigingen die de kiembaan betreffen.",
+      "feedback": [
+        {
+          "answer": "Hoeveel soorten RNA komen in één lichaamscel voor?",
+          "message": "De hoeveelheid RNA in een lichaamscel geeft geen antwoord over overdracht aan nakomelingen."
+        }
+      ],
+      "choices": [
+        "Welk tijdschrift publiceerde het onderzoek?",
+        "Kan een verandering via de kiembaan worden doorgegeven?",
+        "Hoeveel soorten RNA komen in één lichaamscel voor?",
+        "Hebben de onderzoekers hetzelfde eiwit tweemaal geteld?"
+      ]
+    },
+    {
+      "id": "06-033",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke conclusie is gerechtvaardigd wanneer de referentie een laag achtergrondsignaal bepaalt?",
+      "answer": "De hogere eiwitwaarde ligt boven de gemeten achtergrond.",
+      "solution": [
+        "Het contrast met de referentie helpt de gemeten eiwitwaarde interpreteren. De waarneming bevat geen gegevens over de leeftijd van ribosomen."
+      ],
+      "topics": [
+        "scientific-method"
+      ],
+      "mode": "independent",
+      "context": "Een verslag meldt een relatief eiwitsignaal van 28 in de onderzochte groep. De referentie en de geschatte achtergrond blijven onder 5.",
+      "feedback": [
+        {
+          "answer": "De ribosomen in de groep met het hogere signaal zijn ouder.",
+          "message": "De meting gaat over eiwitsignaal. Ouderdom van ribosomen zou afzonderlijk moeten worden vastgesteld."
+        }
+      ],
+      "choices": [
+        "De waarneming beslist welk DNA het signaal veroorzaakt.",
+        "Het eiwit komt uitsluitend in de groep met de hoge waarde voor.",
+        "De ribosomen in de groep met het hogere signaal zijn ouder.",
+        "De hogere eiwitwaarde ligt boven de gemeten achtergrond."
+      ]
+    },
+    {
+      "id": "06-034",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Leg uit welke hypothese deze waarnemingen ondersteunen en waarom het bewijs voor een specifieke boodschap verder gaat dan associatie.",
+      "answer": "Bestaande ribosomen kunnen na het verschijnen van nieuw RNA aan nieuwe eiwitten bijdragen. Associatie bewijst geen specifieke codering voor één product.",
+      "solution": [
+        "Het patroon past bij een boodschapper die door al aanwezige ribosomen wordt gebruikt. Om een specifiek RNA aan een specifiek eiwit te koppelen moet het verslag ook bewijs geven dat de informatie in dat RNA overeenkomt met de keten van dat product."
+      ],
+      "topics": [
+        "gene-expression",
+        "scientific-method"
+      ],
+      "mode": "challenge",
+      "context": "Een verslag meldt nieuw RNA op reeds bestaande ribosomen en het verschijnen van een nieuw eiwit in dezelfde celtoestand.",
+      "min_length": 45
+    }
+  ]
+}

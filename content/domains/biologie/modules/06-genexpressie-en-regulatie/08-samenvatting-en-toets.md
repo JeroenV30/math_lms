@@ -1,0 +1,29 @@
+## Van gegevensdrager naar product
+
+Een chromosoom draagt informatie in de vorm van een volgorde van nucleotiden. Bij transcriptie wordt van een deel van het DNA een RNA gemaakt. Sommige RNA's vervullen zelf een functie. Bij eiwitcoderende genen in de celkern is het eerste RNA doorgaans een voorloper van het mRNA. Na bewerkingen zoals splicing kan rijp mRNA in het cytoplasma worden vertaald. Bij alternatieve splicing kan uit één gen meer dan één rijpe RNA-vorm ontstaan. Een vergelijking van twee RNA's van één gen kan daarom onderscheid vragen tussen de hoeveelheid RNA en de onderlinge verdeling van de vormen.
+
+Tijdens translatie leest het ribosoom de relevante regio in codons van drie nucleotiden. De start bepaalt de groepering in codons. Gelezen codons koppelen via onder meer tRNA aan het toevoegen van een aminozuur. Een stopcodon beëindigt de aanmaak zonder een aminozuur toe te voegen. Als de bedoelde RNA-regio 24 codons inclusief stop telt, bevat de nieuw gevormde keten 23 aminozuren. Een telling van het hele RNA geeft minder specifieke informatie, omdat er RNA voor en na de leesregio kan liggen. Na de synthese hangt de eiwitfunctie mede af van vouwing, verwerking, plaats en interacties met andere moleculen.
+
+Een DNA-variant binnen een leesregio kan de betekenis van een codon veranderen. Dat kan resulteren in behoud van het aminozuur, vervanging of vroegtijdig stoppen. Verlies of toevoeging van één nucleotide kan de indeling in codons verderop veranderen. Een verschil in een regulerende regio kan invloed hebben op hoeveel RNA of eiwit wordt gemaakt, en een verschil dat de bewerking van RNA raakt kan de verdeling tussen productvormen veranderen. Wie het gevolg van een waargenomen variant wil beoordelen, koppelt de plaats van het verschil aan gegevens op het volgende niveau. Een verandering in de volgorde, een verschil in hoeveelheid en een verschil in activiteit zijn afzonderlijk te meten eigenschappen.
+
+## Van één genoom naar meer celtypen
+
+Regulatie kan op meerdere momenten in de route aangrijpen. Het lac-operon laat zien hoe een repressor en activering gezamenlijk bijdragen aan het verband tussen de aanwezige suikers en de hoeveelheid RNA. Door bij het vergelijken van twee rijen in een tabel de ene suiker constant te houden, beoordeel je de samenhang met de andere. Om een mechanisme te onderscheiden is dan nog bewijs nodig over wat in de cel aan de vergelijking ten grondslag ligt. Een uitspraak over evolutionair voordeel vraagt op haar beurt gegevens over erfelijkheid en gevolgen voor voortplantingssucces in een omgeving.
+
+Bij eukaryoten draagt onder meer de bereikbaarheid van DNA in het chromatine bij aan verschillen in transcriptie. Een deel van zulke eigenschappen kan over celdelingen heen behouden blijven. De hoeveelheid rijp RNA hangt ook af van bewerking en afbraak. De hoeveelheid werkend eiwit hangt daarnaast af van translatie en processen die volgen nadat een keten is gemaakt. Dat geeft verschillende routes van dezelfde informatie in het DNA naar uiteenlopende eigenschappen van spier- en levercellen. De verklaring voor een gemeten verschil begint met de vraag welk onderdeel van die route precies is gemeten.
+
+## Ontwikkeling van de verklaring
+
+In **1961** lieten Brenner, Jacob en Meselson zien dat bestaand ribosoommateriaal met nieuw RNA kon worden geassocieerd bij het ontstaan van nieuwe eiwitproducten. Jacob en Monod brachten datzelfde jaar regulatie samen in een model waarin genen gecoördineerd kunnen worden afgelezen. In **1968** werd het onderzoek naar de genetische code en de werking ervan bij eiwitsynthese bekroond. Crick preciseerde in **1970** de betekenis van het centrale dogma. Hij behandelde daarbij de overdracht van volgorde-informatie als een nauwkeurig omschreven vraag. In **1977** werd duidelijk dat rijp RNA van sommige genen overeenkomt met uit elkaar liggende delen van het DNA. Voor die ontdekking van onderbroken genen volgde de Nobelprijs in **1993**. Dit tijdlijnoverzicht verbindt de achtereenvolgende studies met wat ze toevoegen aan het model dat je nu gebruikt.
+
+## Wat je nu kunt toepassen
+
+Neem een verslag waarin twee celtypen met dezelfde DNA-variant verschillende hoeveelheden van een eiwit hebben. Je kunt meerdere verklaringen formuleren en bij elk een passende waarneming noemen. Bij gewijzigde transcriptie verwacht je een verschil in de aanmaak van RNA over een bepaald tijdsinterval. Gelijke hoeveelheden rijp RNA kunnen samengaan met verschillen in eiwitaanmaak of eiwitafbraak. Bij alternatieve splicing kan de ene versie van het mRNA in het ene en de andere versie in het andere celtype domineren. Alleen de eindwaarde van de eiwitmeting is onvoldoende om tussen die verklaringen te beslissen.
+
+:::example Dezelfde totalen, andere verdeling
+Celgroep A heeft gemiddeld 18 RNA-moleculen van vorm P en 6 van vorm Q per cel. Celgroep B heeft er gemiddeld 6 van P en 18 van Q. In beide groepen is de som 24 moleculen per cel. Vorm P is in A $18/24 = 75\%$ van de twee gemeten vormen en in B $6/24 = 25\%$. Gelijke totalen hebben hier verschillende samenstellingen. De meting leert waar je naar een verklaring kunt zoeken. Ze toont niet op zichzelf of de gewijzigde verhouding bij de aanmaak, verwerking of afbraak van RNA tot stand is gekomen.
+:::
+
+De toets vraagt je om aflezing en vertaling uit elkaar te houden, te voorspellen waar een verandering gevolgen kan hebben en conclusies te beoordelen aan de hand van korte gegevensreeksen. Let bij het lezen van iedere reeks op de eenheden en op wat de vergelijkingen constant houden. Geef bij een conclusie voorrang aan de verklaring waarvoor de gegeven gegevens onderscheidend zijn. Een reeks met gelijke DNA-kopieaantallen en verschillende RNA-waarden ondersteunt bijvoorbeeld een verschil op RNA-niveau, maar onderscheidt transcriptiesnelheid en RNA-afbraak pas wanneer daar aanvullende waarnemingen voor zijn.
+
+{{ quiz }}
