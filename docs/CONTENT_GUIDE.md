@@ -375,6 +375,8 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `pulse-groups` | Geen | Beluister twaalf gelijke pulsen met een accent om de twee, drie of vier pulsen. Het tempo is instelbaar. |
 | `voice-entries` | Geen | Volg dezelfde melodie alleen, met een gelijktijdige octaafverdubbeling en met een tweede stem die twee tellen later inzet. |
 | `swing-timing` | Geen | Vergelijk bij gelijk tempo drie tijdsverhoudingen tussen de aanslagen van een ritme. |
+| `stage-view` | Geen | Kies een plaats in de zaal en verschuif een scherm om de zichtlijn naar het toneel te onderzoeken. |
+| `city-block` | Geen | Vergelijk bij dezelfde vloeroppervlakte de bebouwde grond, de open ruimte en het aantal bouwlagen van drie ontwerpen. |
 | `reading-order` | `events`, `order` | Lees een verhaal stap voor stap in vertelvolgorde of tijdsvolgorde. Zet de fragmenten chronologisch in `events`, gescheiden door verticale strepen (&#124;). Geef de vertelvolgorde met nummers vanaf 1, bijvoorbeeld `order=3;1;4;2`. |
 | `full-adder` | Geen | Stel twee invoerbits en de inkomende overdracht in en lees sombit, uitgaande overdracht en decimale som af. |
 | `threshold-table` | scores en labels, elk met puntkomma’s gescheiden. Gehele scores 0–100 en labels 0 of 1 | Varieer de beslisgrens en vergelijk fouten, precisie en recall. |
