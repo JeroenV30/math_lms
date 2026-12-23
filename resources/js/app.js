@@ -26,6 +26,7 @@ import { seafloor } from './visualisations/seafloor';
 import { climateWindow } from './visualisations/climate-window';
 import { seismicMap } from './visualisations/seismic-map';
 import { orbitSectors } from './visualisations/orbit-sectors';
+import { stellarRadius } from './visualisations/stellar-radius';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -72,6 +73,7 @@ Alpine.data('seafloor', seafloor);
 Alpine.data('climateWindow', climateWindow);
 Alpine.data('seismicMap', seismicMap);
 Alpine.data('orbitSectors', orbitSectors);
+Alpine.data('stellarRadius', stellarRadius);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

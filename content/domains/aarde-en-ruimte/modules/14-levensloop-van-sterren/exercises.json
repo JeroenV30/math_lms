@@ -1,0 +1,795 @@
+{
+  "exercises": [
+    {
+      "id": "14-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat stelt één punt in een kleur-magnitudediagram van een sterrenhoop voor?",
+      "answer": "Twee eigenschappen van één waargenomen bron",
+      "solution": [
+        "Een bron staat op een positie die door haar kleur en absolute magnitude wordt bepaald."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": "De verandering van één ster in een eeuw",
+          "message": "Tijd staat op geen van beide assen van dit diagram."
+        }
+      ],
+      "choices": [
+        "De verandering van één ster in een eeuw",
+        "Twee eigenschappen van één waargenomen bron",
+        "De totale lichtkracht van de volledige hoop"
+      ]
+    },
+    {
+      "id": "14-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom kun je in een hoop met gelijktijdig gevormde sterren onderzoeken wat beginmassa voor de evolutie uitmaakt?",
+      "answer": "De sterren hebben ongeveer dezelfde leeftijd en kunnen verschillen in massa.",
+      "solution": [
+        "Bij ongeveer gelijke leeftijden kun je sterren met verschillende beginmassa vergelijken."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De sterren hebben dezelfde massa en verschillen sterk in leeftijd.",
+          "message": "Voor de vergelijking houd je de leeftijd ongeveer gelijk."
+        }
+      ],
+      "choices": [
+        "De sterren hebben dezelfde massa en verschillen sterk in leeftijd.",
+        "De sterren hebben hetzelfde spectrum en verschillen alleen in afstand.",
+        "De sterren hebben ongeveer dezelfde leeftijd en kunnen verschillen in massa."
+      ]
+    },
+    {
+      "id": "14-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee sterren hebben dezelfde totale flux. Ster X staat viermaal zo ver weg als Y en je verwaarloost uitdoving. Hoeveel keer zo groot is de lichtkracht van X als die van Y? Geef een geheel getal.",
+      "answer": 16,
+      "solution": [
+        "De verhouding volgt uit de boloppervlakken, $4^2=16$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Gebruik het kwadraat van de afstandsverhouding."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Vergelijk het oppervlak van twee bollen rond de bronnen."
+      ]
+    },
+    {
+      "id": "14-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Ster P heeft driemaal de totale flux van Q en staat tweemaal zo ver weg. Stof speelt geen rol. Hoeveel keer zo groot is de lichtkracht van P als die van Q? Geef een geheel getal.",
+      "answer": 12,
+      "solution": [
+        "De afstandsfactor is $2^2=4$. De lichtkrachtverhouding is $3\\times4=12$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De afstandsverhouding moet je eerst kwadrateren."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Vermenigvuldig de fluxverhouding met de verhouding van de boloppervlakken."
+      ]
+    },
+    {
+      "id": "14-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee sterren hebben dezelfde effectieve temperatuur. Ster A heeft vijfmaal de straal van B. Hoeveel keer zo groot is de lichtkracht van A als die van B? Geef een geheel getal.",
+      "answer": 25,
+      "solution": [
+        "Het vermogen per vierkante meter is gelijk. De verhouding van de oppervlakken is $5^2=25$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Het oppervlak groeit met het kwadraat van de straal."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Welk deel van de wet van Stefan-Boltzmann blijft gelijk?"
+      ]
+    },
+    {
+      "id": "14-006",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een modelster heeft tweemaal de effectieve temperatuur van de zon en dezelfde lichtkracht. Hoe groot is haar straal in zonnestralen? Rond af op twee decimalen.",
+      "answer": 0.25,
+      "solution": [
+        "Per vierkante meter geeft de ster $2^4=16$ maal zoveel vermogen. Haar oppervlak is een zestiende en haar straal is $1/4$ van de zonnestraal."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 0.0625,
+          "message": "Een zestiende is de verhouding tussen de oppervlakken. Neem haar vierkantswortel."
+        }
+      ],
+      "unit": "zonnestraal",
+      "hints": [
+        "Bereken eerst de factor per vierkante meter."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "14-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waar verwacht je een koele, maar zeer lichtkrachtige ster in een HR-diagram met temperatuur en lichtkracht?",
+      "answer": "Rechtsboven, in de richting van de reuzen",
+      "solution": [
+        "Temperatuur neemt naar rechts af en lichtkracht naar boven toe."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": "Linksboven, in de richting van hete hoofdreekssterren",
+          "message": "De linkerzijde staat voor hogere effectieve temperaturen."
+        }
+      ],
+      "choices": [
+        "Rechtsboven, in de richting van de reuzen",
+        "Linksboven, in de richting van hete hoofdreekssterren",
+        "Rechtsonder, in de richting van koele hoofdreekssterren"
+      ]
+    },
+    {
+      "id": "14-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Op een logaritmische lichtkrachtas is elke stap een factor tien. Een ster gaat van 0,01 naar 100 zonnelichtkrachten. Met hoeveel gelijke stappen gaat zij omhoog? Geef een geheel getal.",
+      "answer": 4,
+      "solution": [
+        "De verhouding $100/0{,}01=10^4$, dus het zijn vier stappen."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Tel ook de stap van 0,01 naar 0,1 zonnelichtkracht."
+        }
+      ],
+      "unit": "stappen",
+      "hints": [
+        "Vermenigvuldig vanaf 0,01 telkens met tien."
+      ]
+    },
+    {
+      "id": "14-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke energiebron kan een protoster laten stralen voordat langdurige waterstoffusie inzet?",
+      "answer": "Warmte uit de samentrekking door zwaartekracht",
+      "solution": [
+        "Dalende zwaarte-energie kan via invallend en samentrekkend gas in warmte overgaan."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "Warmte uit heliumfusie in een oude schil",
+          "message": "Heliumfusie hoort bij een latere fase van geschikte sterren."
+        }
+      ],
+      "choices": [
+        "Warmte uit de samentrekking door zwaartekracht",
+        "Warmte uit heliumfusie in een oude schil",
+        "Warmte uit een reeds afgekoelde witte dwerg"
+      ]
+    },
+    {
+      "id": "14-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waardoor kan een laag gas in een kalme hoofdreeksster op ongeveer dezelfde hoogte blijven?",
+      "answer": "Het drukverschil tussen diepere en ondiepere lagen compenseert de zwaartekracht.",
+      "solution": [
+        "Dieper in de ster is de druk hoger. De daardoor uitgeoefende kracht naar buiten compenseert het gewicht van de laag."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "Het drukverschil aan beide zijden is nul en de kernfusie straalt naar buiten.",
+          "message": "Een drukverschil is juist nodig om het gewicht van de laag in evenwicht te houden."
+        }
+      ],
+      "choices": [
+        "Het laagje draait precies zo snel dat de zwaartekracht ophoudt te werken.",
+        "Het drukverschil tussen diepere en ondiepere lagen compenseert de zwaartekracht.",
+        "Het drukverschil aan beide zijden is nul en de kernfusie straalt naar buiten."
+      ]
+    },
+    {
+      "id": "14-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een hoofdreeksster heeft driemaal de bruikbare fusie-energie van de zon en gemiddeld dertigmaal haar lichtkracht. Neem voor de zon een totale hoofdreeksduur van 10 miljard jaar. Bereken de hoofdreeksduur van de andere ster in dit model. Geef een geheel getal.",
+      "answer": 1,
+      "solution": [
+        "De tijd heeft de verhouding $3/30=1/10$ tot de referentie. Dat geeft één miljard jaar."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Neem naast de brandstofvoorraad het dertigmaal zo grote verbruik mee."
+        }
+      ],
+      "unit": "miljard jaar",
+      "hints": [
+        "Deel de voorraadfactor door de verbruiksfactor."
+      ]
+    },
+    {
+      "id": "14-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Voor twee sterren neem je aan dat de bruikbare energie evenredig is met de massa. Ster C heeft tweemaal de massa en 25 maal de gemiddelde lichtkracht van ster D. Ster D blijft 10 miljard jaar op de hoofdreeks. Hoe lang blijft C op de hoofdreeks? Rond af op één decimaal.",
+      "answer": 0.8,
+      "solution": [
+        "De levensduur is $2/25$ van 10 miljard jaar, dus $0{,}8$ miljard jaar."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Neem ook mee dat de bruikbare voorraad tweemaal zo groot is."
+        }
+      ],
+      "unit": "miljard jaar",
+      "hints": [
+        "Gebruik de verhouding van de tijden volgens voorraad gedeeld door verbruik."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "14-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee modelsterren van 2 en 4 zonsmassa's hebben beschikbare brandstof evenredig met hun massa. De lichtkrachten zijn 16 en 256 zonnelichtkrachten. Hoeveel keer zo lang duurt de hoofdreeksfase van de lichtere ster? Geef een geheel getal.",
+      "answer": 8,
+      "solution": [
+        "De lichtkrachtfactor is $256/16=16$. De zware ster heeft tweemaal de brandstof, dus de lichtere gaat $16/2=8$ keer zo lang mee."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Het verschil in bruikbare brandstof verkleint het verschil in levenstijd."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Vergelijk eerst de lichtkrachten, daarna de beschikbare brandstof."
+      ]
+    },
+    {
+      "id": "14-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom moet je voorzichtig zijn als je een gemeten massa omzet in een oorspronkelijke brandstofvoorraad?",
+      "answer": "De totale massa kan na de geboorte door massaverlies of massaoverdracht zijn veranderd.",
+      "solution": [
+        "Bij massaverlies of massaoverdracht verwijst de actuele massa naar een andere toestand dan de beginmassa."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De totale massa blijft altijd gelijk en het spectrum kan hoogstens door kleur veranderen.",
+          "message": "Sterren kunnen materiaal kwijt raken in een wind of door wisselwerking met een metgezel."
+        }
+      ],
+      "choices": [
+        "De totale massa kan na de geboorte door massaverlies of massaoverdracht zijn veranderd.",
+        "De totale massa blijft altijd gelijk en het spectrum kan hoogstens door kleur veranderen.",
+        "De bruikbare voorraad neemt altijd toe zodra een ster een metgezel krijgt."
+      ]
+    },
+    {
+      "id": "14-015",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de modellering van een ster zoals de zon. Zet de vroegste fase eerst.",
+      "answer": [
+        "Protoster door samentrekking",
+        "Waterstoffusie in de kern",
+        "Rode reus met waterstoffusie in een schil",
+        "Afkoelende witte dwerg"
+      ],
+      "solution": [
+        "De ster ontstaat door samentrekking, fuseert waterstof centraal en krijgt na centrale uitputting een actieve schil. Na verdere ontwikkeling blijft een witte dwerg over."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ]
+    },
+    {
+      "id": "14-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat verklaart dat een planetaire nevel na de laatste actieve fasen van een zonachtige ster kan oplichten?",
+      "answer": "De buitenlagen zijn uitgestoten en straling van de hete kern laat het gas oplichten.",
+      "solution": [
+        "De hete blootgelegde kern kan het omringende, uitgestoten materiaal ioniseren."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De koele nevel krijgt licht doordat nabije planeten zelf nieuwe kernen vormen.",
+          "message": "Planeten veroorzaken de nevel niet. Haar naam komt uit de geschiedenis van de waarneming."
+        }
+      ],
+      "choices": [
+        "De koele nevel krijgt licht doordat nabije planeten zelf nieuwe kernen vormen.",
+        "De buitenlagen zijn uitgestoten en straling van de hete kern laat het gas oplichten.",
+        "De vaste korsten van de planeten leveren deeltjes die nieuwe sterren vormen."
+      ]
+    },
+    {
+      "id": "14-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een compact restant bevat de helft van de zonsmassa en heeft een vijftigste van de zonnestraal. Beide objecten zijn bolvormig. Hoeveel keer zo groot is de gemiddelde dichtheid van het restant als die van de zon? Geef een geheel getal.",
+      "answer": 62500,
+      "solution": [
+        "Het volume is $1/50^3$ van het zonnevolume. De verhouding van de dichtheden is $0{,}5\\times50^3=62\\,500$."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 1250,
+          "message": "Gebruik de derde macht voor de volumeverhouding, in plaats van de tweede."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Schrijf de dichtheid als massa gedeeld door volume."
+      ]
+    },
+    {
+      "id": "14-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een witte dwerg heeft dezelfde effectieve temperatuur als de zon en een straal van een honderdste zonnestraal. Druk haar lichtkracht uit in tienduizendsten van de zonnelichtkracht. Geef een geheel getal.",
+      "answer": 1,
+      "solution": [
+        "Door de gelijke temperaturen geldt $L/L_\\odot=(1/100)^2=1/10\\,000$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 100,
+          "message": "Lichtkracht is bij gelijke temperatuur evenredig met het oppervlak. Kwadrateer de straalverhouding."
+        }
+      ],
+      "unit": "tienduizendsten",
+      "hints": [
+        "Welke eigenschap bepaalt de lichtkracht als de temperatuur gelijk blijft?"
+      ]
+    },
+    {
+      "id": "14-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Waardoor kan een sterk geëvolueerde zware ster in een kerninstorting terechtkomen?",
+      "answer": "De zware kern kan zichzelf niet langer ondersteunen en ijzerfusie vormt geen toereikende energiebron.",
+      "solution": [
+        "Bij een gevorderde kern leveren fusies van ijzergroepkernen geen energiebron zoals fusie van lichtere kernen."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "Fusie van ijzergroepkernen levert extra druk en drijft alle gas naar buiten.",
+          "message": "Een ijzerrijke kern luistert naar dezelfde energiebalans als andere kernen. Het verder fuseren ervan kan de druk niet zo op peil houden."
+        }
+      ],
+      "choices": [
+        "Fusie van ijzergroepkernen levert extra druk en drijft alle gas naar buiten.",
+        "Het verdwijnen van zichtbare koelere lagen schakelt tijdelijk de zwaartekracht uit.",
+        "De zware kern kan zichzelf niet langer ondersteunen en ijzerfusie vormt geen toereikende energiebron."
+      ]
+    },
+    {
+      "id": "14-020",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden op karakteristieke straal, van klein naar groot. Neem een neutronenster van 12 km, een witte dwerg van 7000 km en de zon van ongeveer 700.000 km.",
+      "answer": [
+        "Neutronenster",
+        "Witte dwerg",
+        "Zon"
+      ],
+      "solution": [
+        "Je vergelijkt 12 km, 7000 km en ongeveer 700.000 km."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ]
+    },
+    {
+      "id": "14-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waarom kunnen twee zware sterren met dezelfde beginmassa verschillende compacte resten achterlaten?",
+      "answer": "Hun massaverlies kan verschillen, waardoor verschillende kernen instorten.",
+      "solution": [
+        "Hun evolutie kan via andere routes lopen en verschillen in de massa en de structuur van de instortende kern veroorzaken."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De zichtbare kleur van de rest bepaalt rechtstreeks wat de beginmassa was.",
+          "message": "De mogelijke eindtoestand hangt af van de kern en haar voorafgaande evolutie."
+        }
+      ],
+      "choices": [
+        "De zichtbare kleur van de rest bepaalt rechtstreeks wat de beginmassa was.",
+        "Hun massaverlies kan verschillen, waardoor verschillende kernen instorten.",
+        "Een grotere gemeten flux maakt de kern op het moment van instorten zwaarder."
+      ]
+    },
+    {
+      "id": "14-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een modelneutronenster heeft een straal van 12 km. Een witte dwerg heeft bij benadering dezelfde massa en een straal van 6000 km. Bereken hoeveel keer zo groot de gemiddelde dichtheid van de neutronenster is. Geef een geheel getal.",
+      "answer": 125000000,
+      "solution": [
+        "De straalverhouding van groot naar klein is $6000/12=500$. Bij gelijke massa schaalt dichtheid omgekeerd met volume, dus $500^3=125\\,000\\,000$."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 250000,
+          "message": "Je hebt de straalverhouding gekwadrateerd. Voor volume gebruik je de derde macht."
+        }
+      ],
+      "unit": "keer",
+      "hints": [
+        "Massa valt weg, vergelijk de volumes."
+      ]
+    },
+    {
+      "id": "14-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke plek in een sterrenhoop gebruik je om te onderzoeken welke leden pas hun centrale waterstof hebben verbruikt?",
+      "answer": "De plek waar het patroon van de hoofdreeks naar latere fasen afbuigt",
+      "solution": [
+        "Bij het afbuigpunt verandert het dominante evolutiestadium van de sterren."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De dichtstbevolkte plek onder aan de hoofdreeks",
+          "message": "Het grote aantal koele hoofdreekssterren alleen geeft de leeftijd van de hoop niet."
+        }
+      ],
+      "choices": [
+        "De dichtstbevolkte plek onder aan de hoofdreeks",
+        "De plek waar het patroon van de hoofdreeks naar latere fasen afbuigt",
+        "De plek van de sterkst afgekoelde witte dwerg buiten de reeks"
+      ]
+    },
+    {
+      "id": "14-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat vergelijkt een isochroon voor een sterrenhoop op één gekozen leeftijd?",
+      "answer": "De voorspelde posities van sterren met verschillende beginmassa's",
+      "solution": [
+        "Een isochroon houdt leeftijd gelijk en toont het verschil tussen de voorspelde posities van verschillende modelsterren."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": "Het spoor dat één ster tijdens haar volledige leven doorloopt",
+          "message": "Een spoor volgt één modelster in de tijd, terwijl een isochroon één tijdstip kiest."
+        }
+      ],
+      "choices": [
+        "Het spoor dat één ster tijdens haar volledige leven doorloopt",
+        "De gemeten verplaatsing van dezelfde ster gedurende een aardbaan",
+        "De voorspelde posities van sterren met verschillende beginmassa's"
+      ]
+    },
+    {
+      "id": "14-025",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een model geeft een hoofdreeksduur van 1,4 miljard jaar voor een sterrenmassa waarvan je in een hoop al reuzen vindt. Een lichtere groep met een modelduur van 3,9 miljard jaar staat nog op de hoofdreeks. Bereken de breedte van het geschatte leeftijdsinterval. Rond af op één decimaal.",
+      "answer": 2.5,
+      "solution": [
+        "De modelduren geven grenzen. De breedte is $3{,}9-1{,}4=2{,}5$ miljard jaar."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 5.3,
+          "message": "Trek de ondergrens van de bovengrens af."
+        }
+      ],
+      "unit": "miljard jaar",
+      "hints": [
+        "Een breedte is het verschil tussen de grenzen."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "14-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De sterren in het midden van een hoop lijken systematisch roder en zwakker dan vergelijkbare sterren aan de rand. Welke verklaring toets je met een onafhankelijke kaart van het stof?",
+      "answer": "Niet-uniforme uitdoving langs verschillende gezichtslijnen",
+      "solution": [
+        "Stof verzwakt zichtbaar licht en neemt doorgaans meer blauw dan rood weg."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": "Een verdubbeling van de lichtkracht door identieke metgezellen",
+          "message": "Twee identieke sterren worden samen lichtkrachtiger en veranderen samen niet van kleur."
+        }
+      ],
+      "choices": [
+        "Niet-uniforme uitdoving langs verschillende gezichtslijnen",
+        "Verschillende rotatiesnelheden van de aarde tijdens de meting",
+        "Een verdubbeling van de lichtkracht door identieke metgezellen"
+      ]
+    },
+    {
+      "id": "14-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee identieke hoofdreekssterren worden als één bron gemeten. Elk zendt 4 zonnelichtkrachten uit. De afstand is bekend en lichtverliezen spelen geen rol. Welke lichtkracht leid je af voor de ene gemeten bron? Geef een geheel getal.",
+      "answer": 8,
+      "solution": [
+        "De bijdragen tellen op, $4+4=8$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Lichtkrachten tel je op. Bij samengevoegde straling vermenigvuldigen ze elkaar niet."
+        }
+      ],
+      "unit": "zonnelichtkrachten",
+      "hints": [
+        "Tel het vermogen van de afzonderlijke sterren op."
+      ]
+    },
+    {
+      "id": "14-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een heldere blauwe ster ligt op een hemelbeeld midden in een oude sterrenhoop. Welke meting helpt direct om te beoordelen of die ster lid is?",
+      "answer": "Haar parallax en eigenbeweging vergeleken met die van de sterrenhoop",
+      "solution": [
+        "Afstand en verplaatsing van een werkelijk lid moeten verenigbaar zijn met die van de groep."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": "De verhouding van haar gemeten flux in twee zichtbare filters",
+          "message": "Kleur is nuttig voor het diagram. Ze geeft op zichzelf geen bewijs dat een bron ruimtelijk bij de hoop hoort."
+        }
+      ],
+      "choices": [
+        "De totale lichtkracht van de tien zwakste leden",
+        "De verhouding van haar gemeten flux in twee zichtbare filters",
+        "Haar parallax en eigenbeweging vergeleken met die van de sterrenhoop"
+      ]
+    },
+    {
+      "id": "14-029",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een oefenmodel geeft $t=10/m^3$ miljard jaar voor een hoofdreeksster met massa $m$ in zonsmassa's. De afbuigmassa van hoop B is $1{,}3$ zonsmassa. Welke leeftijd volgt in dit model? Rond af op één decimaal.",
+      "answer": 4.6,
+      "solution": [
+        "De derde macht is $1{,}3^3=2{,}197$. De uitkomst van $10/2{,}197$ is afgerond $4{,}6$."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 5.9,
+          "message": "Controleer dat je de derde macht gebruikt. Met de tweede macht schat je de leeftijd te hoog."
+        }
+      ],
+      "unit": "miljard jaar",
+      "hints": [
+        "Bereken eerst de noemer."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "14-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Gebruik $t=10/m^3$ miljard jaar met de afbuigmassa $m$ uitgedrukt in zonsmassa's. Je zet een afzonderlijke blauwe bron van $2{,}5$ zonsmassa ten onrechte op het afbuigpunt. Welke leeftijd bereken je dan? Rond af op twee decimalen.",
+      "answer": 0.64,
+      "solution": [
+        "De bron geeft $2{,}5^3=15{,}625$ in de noemer. Dan is $10/15{,}625=0{,}64$."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ],
+      "feedback": [
+        {
+          "answer": 1.6,
+          "message": "De fout ontstaat bij gebruik van het kwadraat in plaats van de derde macht."
+        }
+      ],
+      "unit": "miljard jaar",
+      "hints": [
+        "Bereken de derde macht van de veronderstelde afbuigmassa."
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "14-031",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Volgens het lokale oefenmodel is $L/L_\\odot=m^4$ met $m$ in zonsmassa's. Twee identieke sterren met elk $1{,}3$ zonsmassa worden niet afzonderlijk opgelost. Welke gezamenlijke lichtkracht heeft hun bron? Rond af op één decimaal.",
+      "answer": 5.7,
+      "solution": [
+        "Per component volgt $1{,}3^4=2{,}8561$. Twee componenten geven samen afgerond $5{,}7$."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": 45.7,
+          "message": "Bereken voor elke ster haar eigen lichtkracht en tel de resultaten op."
+        }
+      ],
+      "unit": "zonnelichtkrachten",
+      "hints": [
+        "Reken eerst een lichtkracht per ster uit en daarna de gezamenlijke."
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "14-032",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een bron in een oudere sterrenhoop is veel blauwer en meer dan tienmaal zo lichtkrachtig als de sterren aan het afbuigpunt. Welke conclusie geldt voor een dubbelster van twee identieke sterren precies op dat afbuigpunt?",
+      "answer": "Zo'n paar kan het patroon niet verklaren omdat het slechts tweemaal zoveel licht geeft en dezelfde kleur houdt.",
+      "solution": [
+        "Lichtkrachten van de identieke sterren tellen op, maar hun genormaliseerde kleurverhouding blijft gelijk."
+      ],
+      "topics": [
+        "hr-diagram"
+      ],
+      "feedback": [
+        {
+          "answer": "Zo'n paar kan het patroon verklaren omdat bij samengevoegd licht het lichtkrachtverschil wordt gekwadrateerd.",
+          "message": "Tel bij een onopgelost paar de afzonderlijke vermogens op."
+        }
+      ],
+      "choices": [
+        "Zo'n paar kan het patroon verklaren omdat de gezamenlijke straal de kleur blauwer maakt.",
+        "Zo'n paar kan het patroon niet verklaren omdat het slechts tweemaal zoveel licht geeft en dezelfde kleur houdt.",
+        "Zo'n paar kan het patroon verklaren omdat bij samengevoegd licht het lichtkrachtverschil wordt gekwadrateerd."
+      ]
+    },
+    {
+      "id": "14-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een hete, lichtkrachtige bron lijkt lid van een oude hoop. Haar gemeten afstand wijkt af, maar de afstandsfout is groot. Noem een vervolgmeting en beschrijf twee resultaten die tot een andere conclusie leiden.",
+      "answer": "Toets lidmaatschap met bijvoorbeeld een preciezere parallax en vergelijk de uitkomst met de spreiding van de parallaxen van andere leden.",
+      "solution": [
+        "Een preciezere parallax die binnen het ledenbereik valt, houdt lidmaatschap mogelijk. Een waarde die daar overtuigend buiten valt, maakt een voor- of achtergrondbron aannemelijk."
+      ],
+      "topics": [
+        "stellar-evolution"
+      ]
+    }
+  ]
+}

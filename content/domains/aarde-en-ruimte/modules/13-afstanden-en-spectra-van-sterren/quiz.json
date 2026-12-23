@@ -1,0 +1,288 @@
+{
+  "title": "Hoofdstuktoets – Afstanden en spectra van sterren",
+  "intro": "15 vragen over parallax, helderheid, de afstandsladder en het lezen van sterspectra.",
+  "questions": [
+    {
+      "id": "13-T01",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke grootheid ontstaat doordat een waarnemer dezelfde ster vanuit verschillende punten van de aardbaan ziet?",
+      "answer": "De jaarlijkse parallax.",
+      "solution": [
+        "De jaarlijkse parallax is de periodieke verandering van de kijkrichting door de veranderende positie van de waarnemer."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "choices": [
+        "De absolute magnitude.",
+        "De jaarlijkse parallax.",
+        "De radiale snelheid."
+      ]
+    },
+    {
+      "id": "13-T02",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Bereken de afstand in hele parsecs. Gebruik 1000 gedeeld door de parallax in mas.",
+      "answer": 20,
+      "solution": [
+        "1000 gedeeld door 50 is 20 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "unit": "pc",
+      "context": "Ster M heeft een jaarlijkse parallax van 50 mas.",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "De meetwaarde is een hoek. De afstand volgt door 1000 door die hoek te delen."
+        }
+      ]
+    },
+    {
+      "id": "13-T03",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Wat wijst in een gecorrigeerd spectrum op absorptie ten opzichte van het continuüm?",
+      "answer": "Een smal dal op een bepaalde golflengte.",
+      "solution": [
+        "Absorptie kan de uitgaande intensiteit op een beperkt golflengtegebied verlagen."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "choices": [
+        "Een hogere piek op een smalle golflengte.",
+        "Een brede kromme met een maximum.",
+        "Een smal dal op een bepaalde golflengte."
+      ]
+    },
+    {
+      "id": "13-T04",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Rangschik de afstanden van klein naar groot op basis van de gemelde parallaxen.",
+      "answer": [
+        "Ster L: 250 mas",
+        "Ster Q: 100 mas",
+        "Ster M: 40 mas",
+        "Ster Z: 5 mas"
+      ],
+      "solution": [
+        "De afstanden zijn respectievelijk 4, 10, 25 en 200 pc."
+      ],
+      "topics": [
+        "parallax"
+      ]
+    },
+    {
+      "id": "13-T05",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Bereken hoeveel keer zo groot de flux van A als die van B is. Rond af op een gehele factor.",
+      "answer": 25,
+      "solution": [
+        "De afstandsfactor 5 geeft een factor 25 in flux."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "keer zo groot",
+      "context": "Sterren A en B hebben dezelfde lichtkracht. A ligt op 16 pc en B op 80 pc. Verwaarloos uitdoving.",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "De afstandsfactor moet voor flux worden gekwadrateerd."
+        }
+      ]
+    },
+    {
+      "id": "13-T06",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke ster levert zonder uitdoving op 10 pc de meeste flux?",
+      "answer": "Ster C.",
+      "solution": [
+        "De absolute magnitude geeft de flux op 10 pc weer. Het kleinste magnitudegetal betekent de hoogste flux."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "context": "Ster C heeft absolute magnitude 1 en ster D absolute magnitude 4 in dezelfde meetband.",
+      "choices": [
+        "Ster C.",
+        "Ster D.",
+        "Beide sterren evenveel."
+      ]
+    },
+    {
+      "id": "13-T07",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Bereken de temperatuur volgens Wien, afgerond op hele kelvin.",
+      "answer": 4000,
+      "solution": [
+        "Deel 2.900.000 nm K door 725 nm om 4000 K te vinden."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "unit": "K",
+      "context": "Een thermisch continuüm piekt per golflengte-interval rond 725 nm. De constante van Wien is 2.900.000 nm K."
+    },
+    {
+      "id": "13-T08",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke conclusie over de lijnmeting is het best onderbouwd?",
+      "answer": "Er zit waarschijnlijk neutraal natrium in de gezichtslijn.",
+      "solution": [
+        "De overeenkomst van twee opgeloste lijnen ondersteunt de identificatie van natrium langs de gezichtslijn. De lijnplaatsen leveren op zichzelf geen rangorde van elementhoeveelheden."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "context": "Je meet twee afzonderlijke absorptiedalen, bij 589,0 en 589,6 nm. Beide vallen samen met de sterke laboratoriumlijnen van neutraal natrium.",
+      "choices": [
+        "De ster straalt haar meeste energie uit in het geel.",
+        "Er zit waarschijnlijk neutraal natrium in de gezichtslijn.",
+        "Natrium moet het meest voorkomende element in de ster zijn."
+      ]
+    },
+    {
+      "id": "13-T09",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Rangschik de radialebeweging van sterkste nadering naar sterkste verwijdering.",
+      "answer": [
+        "Lijn A: 499,85 nm",
+        "Lijn D: 499,95 nm",
+        "Lijn B: 500,05 nm",
+        "Lijn C: 500,10 nm"
+      ],
+      "solution": [
+        "De relatieve verschuivingen geven achtereenvolgens −90, −30, +30 en +60 km/s."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "context": "In vier sterren meet je dezelfde lijn met rustgolflengte 500,00 nm. Elke waarde is naar dezelfde referentie gecorrigeerd."
+    },
+    {
+      "id": "13-T10",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Gebruik $v_r=300\\,000\\,\\Delta\\lambda/\\lambda_0$ in km/s. Bereken de radialebeweging met teken en rond af op hele km/s.",
+      "answer": -120,
+      "solution": [
+        "De verschuiving is −0,24 nm. De breuk met rustgolflengte 600,00 nm geeft −0,0004, dus −120 km/s."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "unit": "km/s",
+      "context": "De gecorrigeerde golflengte van een geïdentificeerde lijn is 599,76 nm bij een rustgolflengte van 600,00 nm.",
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "De meting ligt links van de rustgolflengte op een toenemende golflengteas."
+        }
+      ]
+    },
+    {
+      "id": "13-T11",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke conclusie over de afstand volgt uit de kwaliteit van deze hoekmeting?",
+      "answer": "De afstand vergt aanvullende gegevens.",
+      "solution": [
+        "De onzekerheid is even groot als de gemeten parallax. Dicht bij nul is het omgekeerde van de hoek zeer gevoelig."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "context": "Een catalogus geeft voor een zwakke ster 4 ± 4 mas.",
+      "choices": [
+        "De uitkomst is precies 250 pc.",
+        "Het omgekeerde geeft een symmetrische foutmarge.",
+        "De afstand vergt aanvullende gegevens."
+      ]
+    },
+    {
+      "id": "13-T12",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Bereken de afstand in hele parsecs na stofcorrectie. Gebruik een verschil van 5 magnitudes per factor tien in afstand voorbij 10 pc.",
+      "answer": 1000,
+      "solution": [
+        "Het gemeten verschil is 12,5 magnitudes. Na 2,5 magnitudes stofcorrectie blijven er 10 over. Dat zijn twee factoren tien vanaf 10 pc."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "pc",
+      "context": "Een ster heeft in dezelfde band m = 14,5, M = 2 en uitdoving A = 2,5."
+    },
+    {
+      "id": "13-T13",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke controle kan een gedeelde kalibratiefout in de afstandsladder blootleggen?",
+      "answer": "Meet de afstanden van de ijksterren onafhankelijk.",
+      "solution": [
+        "Een onafhankelijke methode kan een gezamenlijk verschoven afstandsschaal zichtbaar maken. Meer gegevens met dezelfde fout nemen die fout niet weg."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "choices": [
+        "Meet de afstanden van de ijksterren onafhankelijk.",
+        "Meet meer verre sterren met exact dezelfde kalibratie.",
+        "Kies een nauwkeuriger gemiddelde van de bestaande ijkwaarden."
+      ]
+    },
+    {
+      "id": "13-T14",
+      "type": "decimal",
+      "difficulty": 4,
+      "question": "Bereken de verhouding van de lichtkracht van U tot die van V in deze band. Rond af op één decimaal.",
+      "answer": 2.4,
+      "solution": [
+        "U staat viermaal zo ver. Vermenigvuldig de fluxverhouding 0,15 met 16."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "unit": "verhouding U/V",
+      "tolerance": 0.05,
+      "context": "De flux in dezelfde meetband bedraagt voor U 0,15 maal die van V. Afstanden uit parallax zijn 120 pc voor U en 30 pc voor V. Uitdoving speelt geen rol.",
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "De afstandsverhouding komt gekwadrateerd in het verband met de lichtkracht voor."
+        }
+      ]
+    },
+    {
+      "id": "13-T15",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Welke interpretatie laat je het best toetsen met een schatting van uitdoving en een onafhankelijke temperatuurschatting uit meerdere lijnen?",
+      "answer": "De rode kleur wijst op een lagere temperatuur.",
+      "solution": [
+        "De lijnen kunnen informatie over de toestand van het gas geven, terwijl een stofschatting helpt de intrinsieke continuümvorm terug te vinden."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "context": "Een fotometer ziet een rood continuüm bij een ster achter een mogelijk stoffige wolk. De geometrische afstand is goed bepaald.",
+      "choices": [
+        "De ster neemt elk halfjaar een andere plaats aan de hemel in.",
+        "De rode kleur wijst op een lagere temperatuur.",
+        "De ster beweegt vrijwel uitsluitend langs de gezichtslijn."
+      ]
+    }
+  ]
+}

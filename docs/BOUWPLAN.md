@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 102 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 99 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 24 |
+| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 21 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **102** |
+| | **Totaal** | **99** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Aarde & ruimte 12, het slot van *Het zonnestelsel*.
+De volgende batch is Aarde & ruimte 15–17, het slot van *Sterren en sterrenstelsels* en heel *Kosmologie*.
+
+## Afgerond · Van de jonge zon tot de levensloop van sterren
+
+Aarde & ruimte 12–14 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, zes diagrammen, een historische prent en een interactief model. Het deel *Het zonnestelsel* is compleet.
+
+- 12 · [De zon en het ontstaan van het zonnestelsel](../content/domains/aarde-en-ruimte/modules/12-de-zon-en-het-ontstaan-van-het-zonnestelsel/module.json). Je leidt de lichtkracht van de zon af en onderzoekt wat dateringen van meteorieten en beelden van jonge sterren vertellen over planeetvorming.
+- 13 · [Afstanden en spectra van sterren](../content/domains/aarde-en-ruimte/modules/13-afstanden-en-spectra-van-sterren/module.json). Je vergelijkt parallaxen, helderheden en spectraallijnen van twee sterren en bestudeert een historische prent van Fraunhofer.
+- 14 · [De levensloop van sterren](../content/domains/aarde-en-ruimte/modules/14-levensloop-van-sterren/module.json). Je vergelijkt sterrenhopen en bepaalt de straal van een modelster door in het HR-diagram de temperatuur en lichtkracht te veranderen.
 
 ## Afgerond · Klimaat, planeetbanen en kraters
 

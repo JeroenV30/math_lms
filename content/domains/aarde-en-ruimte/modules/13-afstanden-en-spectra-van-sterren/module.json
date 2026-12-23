@@ -3,10 +3,10 @@
   "slug": "afstanden-en-spectra-van-sterren",
   "title": "Afstanden en spectra van sterren",
   "part": 5,
-  "status": "planned",
-  "historical_period": "Negentiende en twintigste eeuw",
+  "status": "available",
+  "historical_period": "Negentiende eeuw tot heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     10
   ],
@@ -15,7 +15,47 @@
     "stellar-distance",
     "stellar-spectra"
   ],
-  "core_question": "Hoe meet je de afstand tot een ster die je nooit kunt bereiken?",
-  "summary": "Parallax, schijnbare en absolute helderheid, de afstandsladder en wat een spectrum onthult over temperatuur en samenstelling.",
-  "lessons": []
+  "core_question": "Hoe leid je uit de stand en het licht van een ster haar afstand, temperatuur, samenstelling en beweging af?",
+  "summary": "Meet sterafstanden met parallax, ijk lichtkrachten met flux en leid temperatuur, samenstelling en beweging af uit spectra.",
+  "learning_goals": [
+    "Je kunt eigenbeweging van jaarlijkse parallax onderscheiden en een nauwkeurig gemeten hoek omrekenen naar parsec en lichtjaar.",
+    "Je kunt flux, lichtkracht, schijnbare en absolute magnitude met afstand verbinden en de rol van stof en ijking uitleggen.",
+    "Je kunt de temperatuur uit een thermisch continuüm schatten en verklaren waarom absorptie- en emissielijnen informatie over stoffen bevatten.",
+    "Je kunt een relatieve lijnverschuiving naar een radiale snelheid omrekenen en uitleggen welke beweging die uitkomst beschrijft.",
+    "Je kunt meetonzekerheid laten doorwerken in een schatting en een vervolgmeting kiezen die twee verklaringen uit elkaar helpt halen."
+  ],
+  "glossary": [
+    {"term": "Jaarlijkse parallax", "definition": "De hoek die volgt uit de veranderende positie van een waarnemer in de aardbaan, uitgedrukt als de maximale halve uitslag voor een basislijn van 1 AE."},
+    {"term": "Eigenbeweging", "definition": "De geleidelijke verandering van de richting naar een ster aan de hemel door relatieve dwarse beweging, bijvoorbeeld in mas per jaar."},
+    {"term": "Parsec", "definition": "Afstand die bij een jaarlijkse parallax van één boogseconde hoort. Eén parsec is ongeveer 3,26 lichtjaar."},
+    {"term": "Lichtjaar", "definition": "Afstand die licht in vacuüm in één juliaans jaar aflegt."},
+    {"term": "Flux", "definition": "Vermogen aan straling dat per vierkante meter aankomt, gemeten in een gekozen band of over alle golflengten."},
+    {"term": "Lichtkracht", "definition": "Het vermogen waarmee een ster straling uitzendt, gemeten in watt."},
+    {"term": "Schijnbare magnitude", "definition": "Logaritmische maat voor de gemeten helderheid in een meetband. Een kleiner getal hoort bij meer ontvangen licht."},
+    {"term": "Absolute magnitude", "definition": "De schijnbare magnitude die een ster zonder uitdoving op 10 pc afstand zou hebben."},
+    {"term": "Afstandsladder", "definition": "Opeenvolging van methoden waarbij al bepaalde afstanden helpen om een nieuwe methode voor grotere afstanden te ijken."},
+    {"term": "Continuüm", "definition": "De brede, doorlopende lichtverdeling waartegen afzonderlijke spectraallijnen zichtbaar zijn."},
+    {"term": "Absorptielijn", "definition": "Een smal dal in een spectrum waar op bepaalde golflengten minder licht aankomt dan er direct naast."},
+    {"term": "Emissielijn", "definition": "Een smalle piek in een spectrum waar licht op bepaalde golflengten extra wordt uitgezonden."},
+    {"term": "Radiale snelheid", "definition": "De snelheidscomponent langs de gezichtslijn, hier positief voor verwijdering."}
+  ],
+  "formulas": [
+    {"name": "Afstand uit parallax", "latex": "d_{\\mathrm{pc}}=\\frac{1000}{p_{\\mathrm{mas}}}", "usage": "Gebruik de jaarlijkse parallax in mas wanneer die voldoende nauwkeurig is gemeten."},
+    {"name": "Flux en lichtkracht", "latex": "F=\\frac{L}{4\\pi d^2}", "usage": "Voor een gelijkmatig in alle richtingen stralende bron, zonder uitdoving."},
+    {"name": "Afstandsmodulus", "latex": "m-M=5\\log_{10}(d_{\\mathrm{pc}}/10)+A", "usage": "Gebruik magnitudes en uitdoving in dezelfde meetband."},
+    {"name": "Wet van Wien", "latex": "\\lambda_{\\max}T\\approx 2{,}90\\times10^6\\ \\mathrm{nm\\,K}", "usage": "Gebruik de continuümpiek per golflengte-interval in nm en de temperatuur in kelvin."},
+    {"name": "Dopplerbenadering", "latex": "v_r\\approx c\\frac{\\lambda_{\\mathrm{gem}}-\\lambda_0}{\\lambda_0}", "usage": "Gebruik voor radiale snelheden klein ten opzichte van de lichtsnelheid."}
+  ],
+  "lessons": [
+    {"slug": "een-tekening-van-zonlicht", "title": "Een tekening van zonlicht", "file": "01-een-tekening-van-zonlicht.md", "kind": "intro"},
+    {"slug": "afstand-uit-parallax", "title": "Afstand uit parallax", "file": "02-afstand-uit-parallax.md", "kind": "theory"},
+    {"slug": "helderheid-en-afstandsladder", "title": "Helderheid en de afstandsladder", "file": "03-helderheid-en-afstandsladder.md", "kind": "theory"},
+    {"slug": "licht-ontleed", "title": "Licht ontleed", "file": "04-licht-ontleed.md", "kind": "theory"},
+    {"slug": "beweging-uit-lijnverschuiving", "title": "Beweging uit lijnverschuiving", "file": "05-beweging-uit-lijnverschuiving.md", "kind": "theory"},
+    {"slug": "historisch-intermezzo", "title": "Hoe afstand en samenstelling meetbaar werden", "file": "06-historisch-intermezzo.md", "kind": "history"},
+    {"slug": "practicum-twee-sterren", "title": "Practicum met twee sterren", "file": "07-practicum-twee-sterren.md", "kind": "practice"},
+    {"slug": "samenvatting-en-toets", "title": "Samenvatting en toets", "file": "08-samenvatting-en-toets.md", "kind": "summary"}
+  ],
+  "timeline": ["fraunhofer-zonnespectrum-1814", "bessel-parallax-61-cygni-1838"],
+  "people": ["joseph-von-fraunhofer", "friedrich-wilhelm-bessel"]
 }

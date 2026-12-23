@@ -333,6 +333,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `light-clock` | Geen | Vergelijk een tik van een lichtklok in het ruststelsel van de klok en in het lab. Snelheden van 0 tot 0,95 c, een volledige tik duurt in het klokstelsel 2 ns. |
 | `seafloor` | Geen | Vergelijk de afstanden van even oude boorkernen tot een oceaanrug. Kies de twee flanksnelheden en de ouderdom. |
 | `orbit-sectors` | Geen | Varieer de excentriciteit en de tijd per perk. Vergelijk bij gelijke oppervlakte de draaihoeken rond de zon. |
+| `stellar-radius` | Geen | Kies de effectieve temperatuur en lichtkracht in zonne-eenheden. Het HR-diagram toont de bijbehorende straal en de lijn voor één zonnestraal. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |
 | `ionisation` | `pairs` (acht paren zoals `Li,5.39,Na,5.14` gescheiden door `;`, in groepsvolgorde) | Vergelijk de eerste ionisatie-energie in eV van de elementen in periode 2 en 3. |

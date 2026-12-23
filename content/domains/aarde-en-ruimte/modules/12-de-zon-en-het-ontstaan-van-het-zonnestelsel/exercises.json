@@ -1,0 +1,799 @@
+{
+  "exercises": [
+    {
+      "id": "12-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een insluitsel is 4567 miljoen jaar oud. Een jongere korrel is 4561 miljoen jaar oud. Hoeveel miljoen jaar later ontstond de jongere korrel? Geef een geheel aantal.",
+      "answer": 6,
+      "solution": [
+        "Trek 4561 af van 4567."
+      ],
+      "unit": "miljoen jaar",
+      "feedback": [
+        {
+          "answer": -6,
+          "message": "Het grootste getal in jaren geleden hoort bij de oudste korrel. Gevraagd wordt naar een duur."
+        }
+      ],
+      "hints": [
+        "Bereken het verschil van beide leeftijden."
+      ]
+    },
+    {
+      "id": "12-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een CAI wordt gedateerd op ongeveer 4,57 miljard jaar. Welke uitspraak ondersteunt die meting het meest rechtstreeks?",
+      "answer": "Rond die tijd ontstond deze insluiting.",
+      "solution": [
+        "De gedateerde mineralen verbinden de isotoopverhouding met een gebeurtenis in het insluitsel zelf."
+      ],
+      "choices": [
+        "Toen waren alle planeten volgroeid.",
+        "Rond die tijd ontstond deze insluiting.",
+        "Toen kwam de meteoriet op aarde aan.",
+        "Toen begon de gaswolk te krimpen."
+      ],
+      "feedback": [
+        {
+          "answer": "Toen waren alle planeten volgroeid.",
+          "message": "De groei van een planeet beslaat een eigen tijdsinterval."
+        }
+      ]
+    },
+    {
+      "id": "12-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "topics": [
+        "sun"
+      ],
+      "question": "Een ster straalt gelijkmatig. Je meet op 1 AE een instraling van 1440 W/m². Welke instraling volgt op 2 AE? Rond af op hele W/m².",
+      "answer": 360,
+      "solution": [
+        "Tweemaal zo ver betekent viermaal zoveel boloppervlak. Deel 1440 door 4."
+      ],
+      "unit": "W/m²",
+      "feedback": [
+        {
+          "answer": 720,
+          "message": "Het boloppervlak neemt toe met het kwadraat van de afstandsverhouding."
+        }
+      ],
+      "hints": [
+        "Hoe verandert het boloppervlak als de straal verdubbelt?"
+      ]
+    },
+    {
+      "id": "12-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Op een bol rond een ster is de gemiddelde instraling 500 W/m². Het oppervlak van de bol is 2,00 × 10²³ m². Wat is het vermogen in eenheden van 10²⁶ W, afgerond op één decimaal?",
+      "answer": 1,
+      "solution": [
+        "Vermenigvuldig 500 W/m² met 2,00 × 10²³ m². Je krijgt 1,00 × 10²⁶ W."
+      ],
+      "unit": "× 10²⁶ W",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Controleer de machten van tien. 500 is 5,00 × 10²."
+        }
+      ],
+      "hints": [
+        "Vermenigvuldig het oppervlak met het vermogen per vierkante meter."
+      ]
+    },
+    {
+      "id": "12-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Een model geeft een zwaartekrachtsreserve van 3 × 10⁴¹ J en een vast vermogen van 3 × 10²⁶ J/s. Hoe lang gaat die reserve mee? Geef het gehele aantal eenheden van 10¹⁵ seconden.",
+      "answer": 1,
+      "solution": [
+        "Energie gedeeld door vermogen geeft 10¹⁵ seconden."
+      ],
+      "unit": "× 10¹⁵ s",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "De factor 3 zit zowel boven als onder de deelstreep en valt weg."
+        }
+      ],
+      "hints": [
+        "De eenheid joule valt bij deling weg."
+      ]
+    },
+    {
+      "id": "12-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Een stermodel met alleen samentrekking is goed voor 25 miljoen jaar straling. Een tweede model moet 4500 miljoen jaar straling verklaren. Hoeveel maal zo lang duurt de tweede periode? Geef een geheel getal.",
+      "answer": 180,
+      "solution": [
+        "Deel 4500 miljoen jaar door 25 miljoen jaar."
+      ],
+      "unit": "maal",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Controleer de orde van grootte. 4500 gedeeld door 25 ligt boven 100."
+        }
+      ],
+      "hints": [
+        "De tijdseenheid is al gelijk aan beide kanten."
+      ]
+    },
+    {
+      "id": "12-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Gebruik $E=mc^2$ en $c=3{,}00\\times10^8\\ \\mathrm{m/s}$. Een ster straalt $2{,}7\\times10^{26}$ W uit. Hoeveel miljard kilogram per seconde is het massa-equivalent van die energie? Rond op hele miljarden af.",
+      "answer": 3,
+      "solution": [
+        "Deel het vermogen door 9,00 × 10¹⁶ m²/s². Je krijgt 3 × 10⁹ kg/s."
+      ],
+      "unit": "miljard kg/s",
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "De waarde 9 hoort bij het kwadraat van de lichtsnelheid. Deel het vermogen door dat kwadraat."
+        }
+      ],
+      "hints": [
+        "Kwadrateer eerst de lichtsnelheid."
+      ]
+    },
+    {
+      "id": "12-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Bij fusie wordt in een model 0,7 procent van de waterstofmassa omgezet in energie. Het massa-equivalent van het vermogen is 3,5 miljard kg/s. Hoeveel miljard kg waterstof verwerkt de ster per seconde? Rond af op een geheel getal.",
+      "answer": 500,
+      "solution": [
+        "Deel 3,5 miljard kg/s door 0,007."
+      ],
+      "unit": "miljard kg/s",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Delen door 0,7 behandelt het rendement als 70 procent."
+        }
+      ],
+      "hints": [
+        "Schrijf 0,7 procent als fractie van één."
+      ]
+    },
+    {
+      "id": "12-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Welk gegeven bereikt je het meest rechtstreeks vanuit de huidige kernreacties in de zon?",
+      "answer": "De energie van een zonne-neutrino.",
+      "solution": [
+        "Een neutrino heeft na productie weinig wisselwerking met gewone materie en geeft informatie over recente reacties in de kern."
+      ],
+      "choices": [
+        "De kleurverdeling van het fotosfeerlicht.",
+        "De helderheid van een zonnevlek.",
+        "De energie van een zonne-neutrino.",
+        "De lichtreistijd vanaf de fotosfeer."
+      ],
+      "feedback": [
+        {
+          "answer": "De kleurverdeling van het fotosfeerlicht.",
+          "message": "De fotosfeer geeft vooral informatie over de omstandigheden waar licht uiteindelijk ontsnapt."
+        }
+      ]
+    },
+    {
+      "id": "12-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een gaspakket beweegt op 120 AE van een draaias met 0,4 km/s dwars op de straal. Het komt op 12 AE en wisselt geen impulsmoment uit. Gebruik $rv=\\text{constant}$. Hoe groot wordt zijn tangentiële snelheid? Rond af op hele km/s.",
+      "answer": 4,
+      "solution": [
+        "De afstand wordt tienmaal zo klein. De snelheid wordt tienmaal zo groot."
+      ],
+      "unit": "km/s",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Vergroot de snelheid met de factor waarmee de afstand afneemt."
+        }
+      ],
+      "hints": [
+        "Bereken de verhouding 120 AE tot 12 AE."
+      ]
+    },
+    {
+      "id": "12-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een gaspakket beweegt op 40 AE met 1,5 km/s dwars op de straal. Met hetzelfde impulsmoment per kilogram beweegt het nu met 2,5 km/s dwars op de straal. Gebruik $rv=\\text{constant}$. Hoe ver is het van de draaias? Rond af op één decimaal.",
+      "answer": 24,
+      "solution": [
+        "Het product van 40 en 1,5 is 60. Deel 60 door 2,5."
+      ],
+      "unit": "AE",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 66.7,
+          "message": "Met een hogere tangentiële snelheid hoort bij een constant product een kleinere straal."
+        }
+      ],
+      "hints": [
+        "Bereken het product eerst met de oorspronkelijke gegevens."
+      ]
+    },
+    {
+      "id": "12-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een gaspakket verliest impulsmoment terwijl het in een schijf naar binnen stroomt. Waar kan zijn oorspronkelijke impulsmoment naartoe gaan?",
+      "answer": "Ander gas of een uitstroom voert het af.",
+      "solution": [
+        "Krachten tussen delen van de schijf en winden kunnen impulsmoment overdragen."
+      ],
+      "choices": [
+        "Het verdwijnt als het gas afkoelt.",
+        "Het wordt volledig massa van de ster.",
+        "Het stopt bij het binnenste van het gaspakket.",
+        "Ander gas of een uitstroom voert het af."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verdwijnt als het gas afkoelt.",
+          "message": "Een schijf kan energie uitstralen. Het impulsmoment wordt doorgegeven aan ander materiaal of afgevoerd."
+        }
+      ]
+    },
+    {
+      "id": "12-013",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Orden de modelmomenten vanaf de vroegste toestand. Ga uit van een wolkkern die eerst verdicht, daarna een schijf vormt, waarna daarin planetesimalen en planeetembryo’s groeien.",
+      "answer": [
+        "Wolkkern verdicht",
+        "Draaiende schijf vormt zich",
+        "Planetesimalen ontstaan",
+        "Planeetembryo’s groeien"
+      ],
+      "solution": [
+        "Verdichting levert materiaal voor een schijf. Daarin vormen planetesimalen bouwstenen voor de embryo’s."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Draaiende schijf vormt zich",
+            "Wolkkern verdicht",
+            "Planetesimalen ontstaan",
+            "Planeetembryo’s groeien"
+          ],
+          "message": "In dit model komt de verdichting van de wolkkern vóór de schijf."
+        }
+      ]
+    },
+    {
+      "id": "12-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Gas lijkt aan één kant van een gekantelde schijf te naderen en aan de tegenoverliggende kant zich te verwijderen. Welke verklaring past het eenvoudigst bij dit patroon?",
+      "answer": "De schijf heeft een netto rotatie.",
+      "solution": [
+        "Een gekantelde draaiende schijf heeft langs haar twee zijden tegengestelde snelheidscomponenten langs de gezichtslijn."
+      ],
+      "choices": [
+        "De schijf heeft een netto rotatie.",
+        "De schijf koelt overal gelijkmatig af.",
+        "De ster wordt gelijkmatig helderder.",
+        "De schijf zet in alle richtingen gelijkmatig uit."
+      ],
+      "feedback": [
+        {
+          "answer": "De schijf koelt overal gelijkmatig af.",
+          "message": "Een algemene temperatuurverandering verklaart geen tegengestelde lijnverschuivingen aan de twee zijden."
+        }
+      ]
+    },
+    {
+      "id": "12-015",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 3,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een bijna cirkelvormige schijf vertoont maar een klein Dopplerverschil tussen beide zijden. Hoe kan de schijf toch snel draaien?",
+      "answer": "Bij een zichtlijn bijna langs de draaias beweegt het gas hoofdzakelijk dwars op het zicht. Het spectrum meet alleen de component langs de zichtlijn. Een geringe gemeten component kan daarom samengaan met een grote baansnelheid.",
+      "solution": [
+        "Bij een zichtlijn bijna langs de draaias beweegt het gas hoofdzakelijk dwars op het zicht. Het spectrum meet alleen de component langs de zichtlijn. Een geringe gemeten component kan daarom samengaan met een grote baansnelheid."
+      ],
+      "min_length": 50
+    },
+    {
+      "id": "12-016",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "In een eenvoudige schijf geldt $T=300/\\sqrt{r}$ met $r$ in AE en $T$ in kelvin. Gebruik 150 K als grens voor waterijs. Op welke afstand ligt die grens? Rond af op één decimaal.",
+      "answer": 4,
+      "solution": [
+        "De wortel van de afstand is 300/150 = 2. Kwadrateer 2."
+      ],
+      "unit": "AE",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De deling levert de wortel van de afstand."
+        }
+      ],
+      "hints": [
+        "Zoek eerst de waarde van de wortel."
+      ]
+    },
+    {
+      "id": "12-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Twee even grote schijfgebieden hebben elk 12 massa-eenheden rots. Aan de koude kant voegt ijs 18 massa-eenheden toe. Hoeveel massa-eenheden vaste stof zijn er daar in totaal? Geef een geheel getal.",
+      "answer": 30,
+      "solution": [
+        "Het totaal is 12 voor het rotsmateriaal plus 18 voor het ijs."
+      ],
+      "unit": "massa-eenheden",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "De 18 beschrijft de extra vaste stof. Het rotsmateriaal hoort er nog bij."
+        }
+      ],
+      "hints": [
+        "Tel de twee vaste bestanddelen op."
+      ]
+    },
+    {
+      "id": "12-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een steentje beweegt sneller rond de ster dan het omringende gas en ondervindt tegenwind. Wat kan dat voor zijn baan betekenen?",
+      "answer": "Het verliest impulsmoment en kan naar binnen schuiven.",
+      "solution": [
+        "De tegenwind oefent een remmende kracht uit. Het steentje kan daardoor impulsmoment verliezen en naar binnen afdrijven."
+      ],
+      "choices": [
+        "Het wint draaiing en schuift naar buiten.",
+        "Het verliest impulsmoment en kan naar binnen schuiven.",
+        "Het krijgt uitsluitend een hogere temperatuur.",
+        "Het verandert van baanvlak zonder afstandsverandering."
+      ],
+      "feedback": [
+        {
+          "answer": "Het wint draaiing en schuift naar buiten.",
+          "message": "Een remmende kracht tegen de baanbeweging veroorzaakt verlies van impulsmoment."
+        }
+      ]
+    },
+    {
+      "id": "12-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "In een simulatie hopen vaste deeltjes zich plaatselijk snel op. Welke extra stap laat zien hoe daaruit planetesimalen kunnen ontstaan?",
+      "answer": "De lokale ophoping stort door eigen zwaartekracht samen.",
+      "solution": [
+        "Een dichte ophoping kan onder haar eigen zwaartekracht een gebonden lichaam vormen."
+      ],
+      "choices": [
+        "Ieder deeltje warmt op tot water verdampt.",
+        "Het gas verliest overal tegelijkertijd zijn druk.",
+        "De lokale ophoping stort door eigen zwaartekracht samen.",
+        "Alle bestaande planeten verschuiven van baan."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gas verliest overal tegelijkertijd zijn druk.",
+          "message": "Een algemene verandering van gasdruk bindt de vaste stof op zichzelf niet tot een lichaam."
+        }
+      ]
+    },
+    {
+      "id": "12-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een model geeft een planeetkern 4 aardmassa’s aan vaste stof per miljoen jaar. Het gas verdwijnt na 3 miljoen jaar. Hoeveel aardmassa’s ontvangt de kern tot dat moment? Geef een geheel getal.",
+      "answer": 12,
+      "solution": [
+        "Vermenigvuldig 4 aardmassa’s per miljoen jaar met 3 miljoen jaar."
+      ],
+      "unit": "aardmassa’s",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Een toevoer per tijdseenheid vermenigvuldig je met de duur."
+        }
+      ],
+      "hints": [
+        "De miljoen jaren van het tempo en de duur vallen tegen elkaar weg."
+      ]
+    },
+    {
+      "id": "12-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een planeetkern groeit pas groot genoeg voor een zware gasmantel nadat het schijfgas verdwenen is. Waar heeft dit in het model vooral invloed op?",
+      "answer": "Op de mogelijkheid een omvangrijke gasmantel te vormen.",
+      "solution": [
+        "Zonder resterend gas in de schijf mist de kern de aanvoer voor een omvangrijke gasmantel."
+      ],
+      "choices": [
+        "Op de snelheid van radioactief verval.",
+        "Op de mogelijkheid een omvangrijke gasmantel te vormen.",
+        "Op het nulpunt van de meteorietklok.",
+        "Op de samenstelling van eerder gevormde CAI’s."
+      ],
+      "feedback": [
+        {
+          "answer": "Op de snelheid van radioactief verval.",
+          "message": "De halfwaardetijd volgt uit het kernverval. De beschikbaarheid van gas beïnvloedt het groeiproces."
+        }
+      ]
+    },
+    {
+      "id": "12-022",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een millimeteropname toont een donkere ring rond een jonge ster. Geef twee fysische verklaringen en één onderscheidende vervolgmeting.",
+      "answer": "Een begeleider kan het stof uit een smalle zone weren. Bij een andere temperatuur of korrelgrootte kan het aanwezige stof op deze golflengte zwakker lijken. Een gaslijn met een plaatselijke snelheidsafwijking rond een mogelijke begeleider helpt de dynamische verklaring toetsen.",
+      "solution": [
+        "Een begeleider kan het stof uit een smalle zone weren. Bij een andere temperatuur of korrelgrootte kan het aanwezige stof op deze golflengte zwakker lijken. Een gaslijn met een plaatselijke snelheidsafwijking rond een mogelijke begeleider helpt de dynamische verklaring toetsen."
+      ],
+      "min_length": 50
+    },
+    {
+      "id": "12-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Van een moederisotoop waren er bij sluiting 1600 eenheden aanwezig. Hoeveel zijn er na vier halfwaardetijden gemiddeld over? Geef een geheel getal.",
+      "answer": 100,
+      "solution": [
+        "Halveer vier keer, van 1600 via 800, 400 en 200 naar 100."
+      ],
+      "unit": "eenheden",
+      "feedback": [
+        {
+          "answer": 400,
+          "message": "Bij 400 zijn pas twee halveringen uitgevoerd."
+        }
+      ],
+      "hints": [
+        "Gebruik telkens de helft van de overgebleven voorraad."
+      ]
+    },
+    {
+      "id": "12-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een goed gemengde voorraad bevat nog een kwart van de oorspronkelijke moederisotoop. De halfwaardetijd bedraagt 0,72 miljoen jaar. Hoeveel tijd is verstreken? Rond af op twee decimalen.",
+      "answer": 1.44,
+      "solution": [
+        "Een kwart is het resultaat van twee halveringen. Tweemaal 0,72 miljoen jaar geeft 1,44 miljoen jaar."
+      ],
+      "unit": "miljoen jaar",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 2.88,
+          "message": "Na vier halveringen resteert één zestiende."
+        }
+      ],
+      "hints": [
+        "Schrijf een kwart als product van helften."
+      ]
+    },
+    {
+      "id": "12-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Na verhitting en hernieuwde sluiting geeft een mineraal een jongere loodouderdom dan omliggende ongewijzigde mineralen. Welk proces past daarbij?",
+      "answer": "Een deel van het verzamelde lood ging bij de verhitting verloren.",
+      "solution": [
+        "Bij verlies van dochterproduct kan de oude verhouding worden verstoord. De nieuwe klok kan een jongere gebeurtenis dateren."
+      ],
+      "choices": [
+        "De halfwaardetijd nam af toen het monster opwarmde.",
+        "Het stabiele lood ontstond pas tijdens de meting.",
+        "De andere mineralen werden ouder bij afkoeling.",
+        "Een deel van het verzamelde lood ging bij de verhitting verloren."
+      ],
+      "feedback": [
+        {
+          "answer": "De halfwaardetijd nam af toen het monster opwarmde.",
+          "message": "Verhitting biedt een route voor verlies van atomen. Je gebruikt dezelfde bekende vervalsnelheden."
+        }
+      ]
+    },
+    {
+      "id": "12-026",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een vroege insluiting wordt geschat op 4567,4 miljoen jaar en een basaltfragment op 4563,8 miljoen jaar. Hoeveel miljoen jaar later ontstond het basaltfragment volgens de centrale waarden? Rond af op één decimaal.",
+      "answer": 3.6,
+      "solution": [
+        "Trek 4563,8 van 4567,4 af en krijg 3,6 miljoen jaar."
+      ],
+      "unit": "miljoen jaar",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": -3.6,
+          "message": "De vraag gebruikt tijd vooruit vanaf de oudste insluiting. Die verstreken tijd is positief."
+        }
+      ],
+      "hints": [
+        "Neem het verschil tussen de grootste en de kleinste ouderdom."
+      ]
+    },
+    {
+      "id": "12-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Twee korrels hebben gerapporteerde ouderdommen van 4567,2 ± 0,3 en 4567,0 ± 0,4 miljoen jaar. Welke uitspraak past bij de intervallen?",
+      "answer": "Beide bereiken overlappen. Hun vormingsvolgorde blijft open.",
+      "solution": [
+        "De berekende intervallen 4566,9–4567,5 en 4566,6–4567,4 miljoen jaar overlappen."
+      ],
+      "choices": [
+        "Beide bereiken overlappen. Hun vormingsvolgorde blijft open.",
+        "De eerste korrel is precies 0,2 miljoen jaar ouder.",
+        "De tweede korrel is zeker ouder, omdat haar onzekerheid groter is.",
+        "De beste schatting van beide ouderdommen is exact gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerste korrel is precies 0,2 miljoen jaar ouder.",
+          "message": "Het verschil van de middelste waarden is 0,2 miljoen jaar. De onzekerheden zijn groter dan dat verschil."
+        }
+      ]
+    },
+    {
+      "id": "12-028",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een meteoriet bevat een presolaire korrel en een calcium-aluminiumrijk insluitsel dat in de jonge zonneschijf ontstond. Waarom is het insluitsel een beter nulpunt voor het zonnestelsel?",
+      "answer": "De presolaire korrel werd aangevoerd in de materie waaruit ons stelsel vormde en komt uit een oudere omgeving. Het insluitsel legt een vroeg proces in onze eigen schijf vast.",
+      "solution": [
+        "De presolaire korrel werd aangevoerd in de materie waaruit ons stelsel vormde en komt uit een oudere omgeving. Het insluitsel legt een vroeg proces in onze eigen schijf vast."
+      ],
+      "min_length": 50
+    },
+    {
+      "id": "12-029",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "sun"
+      ],
+      "question": "Een neutrinoanalyse vindt 2 miljoen elektron-neutrino’s en 5 miljoen actieve neutrino’s in totaal per cm² per seconde. Hoeveel procent vormt de elektroncomponent? Rond af op één decimaal.",
+      "answer": 40,
+      "solution": [
+        "Deel 2 door 5 en vermenigvuldig de fractie 0,4 met 100 procent."
+      ],
+      "unit": "procent",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Zestig procent hoort bij de overige actieve smaken."
+        }
+      ],
+      "hints": [
+        "De elektroncomponent zit al in het totaal."
+      ]
+    },
+    {
+      "id": "12-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "topics": [
+        "sun",
+        "solar-system-formation",
+        "radiometric-dating"
+      ],
+      "question": "Zet de publicatiemomenten van vroeg naar laat. Kants model verscheen in 1755. Pattersons artikel verscheen in 1956. Sudbury publiceerde een neutrinoresultaat in 2002. De meetreeks van Connelly en collega’s verscheen in 2012.",
+      "answer": [
+        "Kants mechanische oorsprongsmodel",
+        "Pattersons looddatering",
+        "Sudbury meet actieve neutrino’s",
+        "Connelly dateert CAI’s en chondrulen"
+      ],
+      "solution": [
+        "De jaartallen lopen op van 1755 via 1956 en 2002 naar 2012."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Kants mechanische oorsprongsmodel",
+            "Sudbury meet actieve neutrino’s",
+            "Pattersons looddatering",
+            "Connelly dateert CAI’s en chondrulen"
+          ],
+          "message": "Pattersons werk uit 1956 is ouder dan het neutrinoresultaat uit 2002."
+        }
+      ]
+    },
+    {
+      "id": "12-031",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een referentie-insluitsel is 4567,8 miljoen jaar oud. Een chondrule heeft een gemelde ouderdom van 4565,0 ± 0,3 miljoen jaar. Zet de referentie vast op het nulpunt. Wat is de laatst mogelijke positie van de chondrule binnen het gemelde bereik? Rond af op één decimaal.",
+      "answer": 3.1,
+      "solution": [
+        "De laatste vorming hoort bij het kleinste getal in jaren geleden. Trek 4564,7 af van 4567,8."
+      ],
+      "unit": "miljoen jaar na nul",
+      "tolerance": 1e-05,
+      "feedback": [
+        {
+          "answer": 2.5,
+          "message": "Een hogere ouderdom in jaren geleden ligt eerder op de vooruitlopende tijdlijn."
+        }
+      ],
+      "hints": [
+        "Kies eerst de jongste uiterste gemelde ouderdom."
+      ]
+    },
+    {
+      "id": "12-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "radiometric-dating"
+      ],
+      "question": "Een aluminium-magnesiumklok en een loodklok geven hetzelfde tijdsverschil tussen twee vroege korrels. Hoe maakt die overeenstemming het resultaat sterker, en welke fout kan toch beide beïnvloeden?",
+      "answer": "De klokken met verschillende isotopen geven afzonderlijke steun voor het tijdsverschil. Dezelfde verhitting kan beide systemen heropenen. Dan dateren beide bijvoorbeeld de latere afkoeling in plaats van de eerste kristallisatie.",
+      "solution": [
+        "De klokken met verschillende isotopen geven afzonderlijke steun voor het tijdsverschil. Dezelfde verhitting kan beide systemen heropenen. Dan dateren beide bijvoorbeeld de latere afkoeling in plaats van de eerste kristallisatie."
+      ],
+      "min_length": 50
+    },
+    {
+      "id": "12-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "topics": [
+        "solar-system-formation"
+      ],
+      "question": "Een schijf geeft op 30 AE een relatieve helderheid van 0,80 en op 40 AE van 1,00. Bij 35 AE meet je 0,54. Neem het gemiddelde van de twee buitenste waarden als referentie. Hoeveel procent lager ligt de middelste waarde? Rond af op hele procenten.",
+      "answer": 40,
+      "solution": [
+        "Het gemiddelde is 0,90. Deel de afname 0,36 door 0,90 en vermenigvuldig met 100 procent."
+      ],
+      "unit": "procent",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "0,36 is de absolute afname in de gegeven relatieve meeteenheid. Deel nog door de referentiewaarde 0,90."
+        }
+      ],
+      "hints": [
+        "Vergelijk ten opzichte van het gemiddelde van de buitenste twee waarden."
+      ]
+    }
+  ]
+}

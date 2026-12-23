@@ -1,0 +1,726 @@
+{
+  "exercises": [
+    {
+      "id": "13-001",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Na verwijdering van eigenbeweging verschilt de sterpositie tussen haar twee jaarlijkse uitersten met 120 mas. Bereken de parallax en rond af op hele mas.",
+      "answer": 60,
+      "solution": [
+        "De parallax is de halve uitslag van 120 mas, dus 60 mas."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "unit": "mas",
+      "hints": [
+        "Gebruik de helft van de basislijn."
+      ],
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "Tussen de twee uitersten meet je de volledige uitslag."
+        }
+      ]
+    },
+    {
+      "id": "13-002",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Waarom kiest een waarnemer voor parallaxmetingen die over verschillende delen van de aardbaan verspreid zijn?",
+      "answer": "De waarnemingsrichting verandert dan meetbaar.",
+      "solution": [
+        "De plaats van de waarnemer verandert. Dat levert een periodiek verschil in richting naar dezelfde ster."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "choices": [
+        "De ster licht dan sterker op.",
+        "De waarnemingsrichting verandert dan meetbaar.",
+        "De ster houdt dan op met bewegen."
+      ],
+      "feedback": [
+        {
+          "answer": "De ster houdt dan op met bewegen.",
+          "message": "Eigenbeweging kan gewoon doorgaan bovenop de jaarlijkse parallaxterm."
+        }
+      ]
+    },
+    {
+      "id": "13-003",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een ster heeft een parallax van 25 mas. Gebruik 1000 gedeeld door de parallax in mas en rond af op hele parsecs.",
+      "answer": 40,
+      "solution": [
+        "1000 gedeeld door 25 geeft 40 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "unit": "pc",
+      "hints": [
+        "Werk met mas en houd 1000 in de teller."
+      ],
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "Het antwoord is een afstand. Bereken het omgekeerde van de hoek in boogseconden."
+        }
+      ]
+    },
+    {
+      "id": "13-004",
+      "type": "decimal",
+      "difficulty": 1,
+      "question": "Een ster staat op 12 pc. Gebruik 3,26 lichtjaar per parsec. Hoeveel lichtjaar is dat, afgerond op één decimaal?",
+      "answer": 39.1,
+      "solution": [
+        "12 maal 3,26 geeft 39,12 lichtjaar. Afgerond is dat 39,1."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "lichtjaar",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 3.7,
+          "message": "Vermenigvuldig met lichtjaren per parsec. De getalswaarde in lichtjaren is dan groter."
+        }
+      ]
+    },
+    {
+      "id": "13-005",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Een dichtbije ster heeft een parallax van 200 mas. Gebruik 1000 gedeeld door de parallax in mas en geef de afstand in hele parsecs.",
+      "answer": 5,
+      "solution": [
+        "De afstand is 1000 gedeeld door 200, dus 5 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "unit": "pc",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De omrekening naar parsecs vraagt om een deling: 1000 gedeeld door 200."
+        }
+      ]
+    },
+    {
+      "id": "13-006",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "De parallax is 12 ± 2 mas. Welke afstand krijg je bij de kleinste hoek, met 1000 gedeeld door de hoek in mas? Rond af op hele parsecs.",
+      "answer": 100,
+      "solution": [
+        "Bij 10 mas volgt 1000 gedeeld door 10, dus 100 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "unit": "pc",
+      "feedback": [
+        {
+          "answer": 71,
+          "message": "Dat volgt ongeveer uit de grootste hoek. De kleinste hoek geeft de grootste afstand."
+        }
+      ]
+    },
+    {
+      "id": "13-007",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de vier sterren op volgorde van kleinste naar grootste afstand op basis van hun parallax.",
+      "answer": [
+        "Ster S: 125 mas",
+        "Ster T: 50 mas",
+        "Ster R: 20 mas",
+        "Ster U: 10 mas"
+      ],
+      "solution": [
+        "De afstanden zijn achtereenvolgens 8, 20, 50 en 100 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "guided",
+      "feedback": [
+        {
+          "answer": [
+            "Ster U: 10 mas",
+            "Ster R: 20 mas",
+            "Ster T: 50 mas",
+            "Ster S: 125 mas"
+          ],
+          "message": "Een kleinere hoek hoort bij een grotere afstand."
+        }
+      ]
+    },
+    {
+      "id": "13-008",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Twee sterren hebben dezelfde lichtkracht en liggen op 10 en 30 pc. Verwaarloos stof. Hoeveel keer zo groot is de flux van de nabije ster? Rond af op een gehele factor.",
+      "answer": 9,
+      "solution": [
+        "De afstandsfactor 3 geeft een fluxfactor van 3 in het kwadraat, dus 9."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "keer zo groot",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Het boloppervlak groeit met het kwadraat van de afstand."
+        }
+      ]
+    },
+    {
+      "id": "13-009",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Twee sterren hebben dezelfde lichtkracht en stof speelt geen rol. De ster op 18 pc levert vier keer zoveel flux als de verre ster. Rond de afstand van de verre ster af op hele parsecs.",
+      "answer": 36,
+      "solution": [
+        "De afstandsfactor is de wortel van 4, dus 2. Vermenigvuldig 18 pc met 2."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "pc",
+      "feedback": [
+        {
+          "answer": 72,
+          "message": "Neem de wortel van de fluxfactor voordat je die op afstand toepast."
+        }
+      ]
+    },
+    {
+      "id": "13-010",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een ster staat op 100 pc en heeft in dezelfde meetband een absolute magnitude van 4. Stof is verwaarloosbaar. Per factor tien extra afstand stijgt de magnitude met 5. Bereken de schijnbare magnitude als geheel getal.",
+      "answer": 9,
+      "solution": [
+        "De afstand is tien keer de referentie van 10 pc, dus tel 5 op bij 4."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "mag",
+      "feedback": [
+        {
+          "answer": -1,
+          "message": "Een zwakker object krijgt een grotere magnitude."
+        }
+      ]
+    },
+    {
+      "id": "13-011",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Wat vergelijkt de absolute magnitude van twee sterren in dezelfde meetband?",
+      "answer": "De flux op 10 pc zonder uitdoving.",
+      "solution": [
+        "De standaardafstand en meetband zijn voor beide sterren gelijk."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "choices": [
+        "De flux op 10 pc zonder uitdoving.",
+        "De totale flux buiten die meetband, ongeacht afstand.",
+        "De flux op hun werkelijke verschillende afstanden."
+      ],
+      "feedback": [
+        {
+          "answer": "De flux op hun werkelijke verschillende afstanden.",
+          "message": "De flux vanuit onze eigen standplaats bepaalt de schijnbare magnitude."
+        }
+      ]
+    },
+    {
+      "id": "13-012",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een ster heeft schijnbare magnitude 12 en absolute magnitude 2. Uitdoving voegt 5 magnitudes toe. Elke factor tien afstand voorbij 10 pc voegt 5 magnitudes toe. Rond de afstand af op hele parsecs.",
+      "answer": 100,
+      "solution": [
+        "Van het verschil van 10 magnitudes blijft na stofcorrectie 5 over. De afstand is 10 maal 10 pc."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "pc",
+      "feedback": [
+        {
+          "answer": 1000,
+          "message": "Een deel van het verschil in magnitude komt door de opgegeven uitdoving."
+        }
+      ]
+    },
+    {
+      "id": "13-013",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Ster X op 20 pc levert een flux van 1,0 in gekozen eenheden. Ster Y op 60 pc levert in dezelfde band 0,5. Verwaarloos stof. Hoeveel keer de lichtkracht van X heeft Y? Rond af op één decimaal.",
+      "answer": 4.5,
+      "solution": [
+        "De afstandsfactor is 3 en de fluxverhouding 0,5. De lichtkrachtverhouding is 0,5 maal 9."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "unit": "verhouding Y/X",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1.5,
+          "message": "Gebruik de afstandsfactor in het kwadraat."
+        }
+      ]
+    },
+    {
+      "id": "13-014",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Zet de meetstappen in volgorde, van een eerste geometrische ankerafstand tot een schatting voor een verre ster.",
+      "answer": [
+        "Afstanden van nabije cepheïden meten",
+        "Hun lichtkrachten uit de fluxen afleiden",
+        "Verband tussen periode en lichtkracht ijken",
+        "Verre cepheïde met haar flux en periode plaatsen"
+      ],
+      "solution": [
+        "De ijking vereist bekende afstanden en bijbehorende lichtkrachten. Daarna kun je de lichtkracht elders uit de periode schatten."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided"
+    },
+    {
+      "id": "13-015",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "De parallaxen van alle sterren in een ijksteekproef zijn systematisch te groot. Wat gebeurt er met hun afgeleide lichtkrachten bij gelijkblijvende flux en verwaarloosbare uitdoving?",
+      "answer": "Ze zijn systematisch te klein.",
+      "solution": [
+        "Een te grote parallax geeft een te kleine afstand. De afgeleide lichtkracht is evenredig met het kwadraat van die afstand."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "guided",
+      "choices": [
+        "Ze zijn systematisch te groot.",
+        "Ze zijn gemiddeld exact juist.",
+        "Ze zijn systematisch te klein."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze zijn gemiddeld exact juist.",
+          "message": "Een gedeelde fout gaat niet weg door de sterren te middelen."
+        }
+      ]
+    },
+    {
+      "id": "13-016",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Het gecorrigeerde continuüm van een ster heeft een maximum bij 580 nm. Gebruik 2.900.000 nm K voor de constante van Wien en rond af op hele kelvin.",
+      "answer": 5000,
+      "solution": [
+        "2.900.000 gedeeld door 580 geeft 5000 K."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "K",
+      "feedback": [
+        {
+          "answer": 580,
+          "message": "580 nm is de golflengte. Deel de constante door die golflengte."
+        }
+      ]
+    },
+    {
+      "id": "13-017",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Twee sterren volgen het zwartestralermodel. De piek van ster A ligt op 400 nm en die van ster B op 800 nm. Hoeveel keer zo hoog is de temperatuur van A als die van B? Rond af op een gehele factor.",
+      "answer": 2,
+      "solution": [
+        "Temperatuur is omgekeerd evenredig met piekgolflengte. Deel 800 door 400."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "keer zo hoog"
+    },
+    {
+      "id": "13-018",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een heet, dicht lichtgevend gebied staat achter koeler natriumgas. Wat verwacht je bij de sterke natriumgolflengten in het doorgelaten licht?",
+      "answer": "Een dal onder het continuüm.",
+      "solution": [
+        "Het koelere gas kan de betreffende fotonen uit de doorgaande bundel opnemen."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "Een verhoging boven het continuüm.",
+        "Een dal onder het continuüm.",
+        "Een verschuiving van het hele continuüm."
+      ],
+      "feedback": [
+        {
+          "answer": "Een verhoging boven het continuüm.",
+          "message": "Een ijl gas kan emissie geven tegen een zwakke achtergrond. Hier kijk je naar doorgelaten licht."
+        }
+      ]
+    },
+    {
+      "id": "13-019",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke controle maakt een voorlopige identificatie van neutraal natrium in een sterspectrum sterker?",
+      "answer": "Toets het patroon van meerdere natriumlijnen.",
+      "solution": [
+        "Een passend patroon helpt toevallige overlap bij één golflengte uitsluiten."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "De hele ster moet er in kleur ongeveer geel uitzien.",
+        "Een naburige ster moet helderder lijken.",
+        "Toets het patroon van meerdere natriumlijnen."
+      ],
+      "feedback": [
+        {
+          "answer": "De hele ster moet er in kleur ongeveer geel uitzien.",
+          "message": "De waargenomen kleur wordt vooral door het brede continuüm bepaald."
+        }
+      ]
+    },
+    {
+      "id": "13-020",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Twee natriumlijnen zijn opgegeven bij 589,0 en 589,6 nm. Bereken hun onderlinge afstand op de golflengteschaal, afgerond op één decimaal.",
+      "answer": 0.6,
+      "solution": [
+        "589,6 min 589,0 is 0,6 nm."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "nm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "De afstand tussen de lijnen volgt uit één aftrekking."
+        }
+      ]
+    },
+    {
+      "id": "13-021",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "In twee sterren met dezelfde hoeveelheid waterstof blijkt één ster veel zwakkere zichtbare Balmerlijnen te hebben. Welke verklaring is natuurkundig mogelijk?",
+      "answer": "Temperatuur beïnvloedt de bezetting van energieniveaus.",
+      "solution": [
+        "Excitatie en ionisatie bepalen hoeveel atomen een bepaalde overgang vanuit het juiste niveau kunnen maken."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "Temperatuur beïnvloedt de bezetting van energieniveaus.",
+        "Een grotere afstand verandert de atomaire energieniveaus.",
+        "De Balmerlijnen vergelijken de grootte van de aardbaan."
+      ],
+      "feedback": [
+        {
+          "answer": "Een grotere afstand verandert de atomaire energieniveaus.",
+          "message": "Afstand maakt het spectrum zwakker, maar verandert de overgangen van het gas niet."
+        }
+      ]
+    },
+    {
+      "id": "13-022",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "De rustgolflengte is 500,00 nm en de gemeten golflengte 499,75 nm. Bereken de verschuiving gemeten min rust en rond af op twee decimalen.",
+      "answer": -0.25,
+      "solution": [
+        "499,75 min 500,00 is −0,25 nm."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "nm",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.25,
+          "message": "Het teken is negatief doordat de gemeten golflengte korter is."
+        }
+      ]
+    },
+    {
+      "id": "13-023",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Eén sterlijn is 0,05 nm naar rood verschoven bij 500 nm, een tweede 0,07 nm bij 700 nm. Wat ondersteunt de vergelijking?",
+      "answer": "Allebei een gelijke relatieve verschuiving.",
+      "solution": [
+        "Beide verschuivingen zijn één tienduizendste van hun rustgolflengte."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "Allebei een gelijke verschuiving in nanometer.",
+        "Allebei een gelijke relatieve verschuiving.",
+        "Een verschil in de richting van de beweging."
+      ],
+      "feedback": [
+        {
+          "answer": "Allebei een gelijke verschuiving in nanometer.",
+          "message": "De verschuivingen in nm verschillen. Deel ze elk door hun rustgolflengte."
+        }
+      ]
+    },
+    {
+      "id": "13-024",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een lijn met rustgolflengte 500,00 nm is gemeten bij 500,10 nm. Gebruik $v_r=300\\,000\\,\\Delta\\lambda/\\lambda_0$ in km/s. Rond de radiale snelheid af op hele km/s.",
+      "answer": 60,
+      "solution": [
+        "0,10 gedeeld door 500,00 maal 300.000 geeft +60 km/s."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "km/s",
+      "feedback": [
+        {
+          "answer": -60,
+          "message": "De gemeten golflengte is groter dan de rustgolflengte."
+        }
+      ]
+    },
+    {
+      "id": "13-025",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Je herkent een lijn met rustgolflengte 600,00 nm op 599,94 nm. Gebruik $v_r=300\\,000\\,\\Delta\\lambda/\\lambda_0$ in km/s. Geef de radiale snelheid met teken, afgerond op hele km/s.",
+      "answer": -30,
+      "solution": [
+        "Het verschil is −0,06 nm. Delen door 600 en vermenigvuldigen met 300.000 geeft −30 km/s."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "unit": "km/s",
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "De verschuiving naar kortere golflengte krijgt een negatief teken."
+        }
+      ]
+    },
+    {
+      "id": "13-026",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Voor een ster meet je veel eigenbeweging en nauwelijks Dopplerverschuiving. Welke beweging past daarbij?",
+      "answer": "Grotendeels dwars op de gezichtslijn.",
+      "solution": [
+        "Een dwarse beweging verandert vooral de richting waar je de ster ziet."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "Grotendeels naar ons toe.",
+        "Grotendeels van ons weg.",
+        "Grotendeels dwars op de gezichtslijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Grotendeels naar ons toe.",
+          "message": "Nadering langs de gezichtslijn veroorzaakt vooral een negatieve Dopplerverschuiving."
+        }
+      ]
+    },
+    {
+      "id": "13-027",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Je meet een rode lijnverschuiving op twee verschillende nachten. Leg uit waarom je vóór een vergelijking dezelfde snelheidsreferentie voor beide nachten wilt gebruiken.",
+      "answer": "De snelheid van de waarnemer verandert. Corrigeer beide spectra naar één referentie.",
+      "solution": [
+        "De beweging van de aarde kan langs de gezichtslijn op beide nachten verschillend zijn. Een correctie naar dezelfde referentie houdt de Dopplerbijdrage van de waarnemer uit de vergelijking."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent"
+    },
+    {
+      "id": "13-028",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Bessels eerste schatting voor 61 Cygni was 0,3136 boogseconde. Gebruik het omgekeerde van de hoek in boogseconden voor de afstand in parsec. Rond af op twee decimalen.",
+      "answer": 3.19,
+      "solution": [
+        "1 gedeeld door 0,3136 is ongeveer 3,1888 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "independent",
+      "unit": "pc",
+      "tolerance": 0.005
+    },
+    {
+      "id": "13-029",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "In een laboratorium zie je heldere gele lijnen uit een natriumvlam. Welke vervolgproef legt het verband met donkere lijnen op dezelfde golflengten in het zonnespectrum?",
+      "answer": "Meet wit licht door koeler natriumgas.",
+      "solution": [
+        "Je onderzoekt of natrium de golflengten waarop het zelf kan uitstralen ook uit de doorgaande bundel opneemt."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "independent",
+      "choices": [
+        "Vergelijk de vlamkleur op twee afstanden van je oog.",
+        "Meet wit licht door koeler natriumgas.",
+        "Verander de basislijn en meet een hoekverschil."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk de vlamkleur op twee afstanden van je oog.",
+          "message": "Een verandering van afstand test hier helderheid, geen absorptie op specifieke golflengten."
+        }
+      ]
+    },
+    {
+      "id": "13-030",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Een bron heeft een parallax van 8 ± 6 mas. Gebruik 1000 gedeeld door de hoek in mas. Hoe groot wordt de afstand als je rekent met de kleinste opgegeven hoek? Rond af op hele parsecs.",
+      "answer": 500,
+      "solution": [
+        "De kleinste opgegeven hoek is 2 mas. Daarmee krijg je 500 pc."
+      ],
+      "topics": [
+        "parallax"
+      ],
+      "mode": "challenge",
+      "unit": "pc",
+      "feedback": [
+        {
+          "answer": 125,
+          "message": "Dat is de uitkomst bij de nominale hoek. Trek eerst de onzekerheid van de hoek af."
+        }
+      ]
+    },
+    {
+      "id": "13-031",
+      "type": "decimal",
+      "difficulty": 3,
+      "question": "Ster K op 40 pc levert een flux van 1,0 in gekozen eenheden. Ster L op 160 pc levert een flux van 0,10. Verwaarloos stof. Bereken de verhouding van de lichtkracht van L tot die van K, afgerond op één decimaal.",
+      "answer": 1.6,
+      "solution": [
+        "De afstandsfactor 4 wordt gekwadrateerd. Vermenigvuldig 16 met 0,10."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "challenge",
+      "unit": "verhouding L/K",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "De flux schaalt met de inverse kwadratenwet. Gebruik dus 16 als compensatiefactor."
+        }
+      ]
+    },
+    {
+      "id": "13-032",
+      "type": "numeric",
+      "difficulty": 4,
+      "question": "Twee lijnen van een ster hebben rustgolflengten 450,00 en 600,00 nm. Ze liggen op 450,09 en 600,12 nm in de gecorrigeerde opname. Bereken met beide lijnen $v_r=300\\,000\\,\\Delta\\lambda/\\lambda_0$ en geef de gemeenschappelijke uitkomst in hele km/s.",
+      "answer": 60,
+      "solution": [
+        "0,09 gedeeld door 450 en 0,12 gedeeld door 600 geven allebei 0,0002. Dat komt overeen met +60 km/s."
+      ],
+      "topics": [
+        "stellar-spectra"
+      ],
+      "mode": "challenge",
+      "unit": "km/s",
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "Beide lijnen schatten dezelfde snelheid. Gebruik hun overeenkomst in plaats van ze op te tellen."
+        }
+      ]
+    },
+    {
+      "id": "13-033",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Een zwakke ster met een rode continuümpiek kan koel zijn of rood lijken door stof. Formuleer een vervolgmeting en noem welk resultaat jouw voorkeur zou veranderen.",
+      "answer": "Vergelijk meer banden of lijnindicatoren en leg vast wat op stof of temperatuur zou wijzen.",
+      "solution": [
+        "Meet het continuüm in extra zichtbare en infrarode banden en vergelijk de kleur met een temperatuurschatting uit gevoelig gekozen lijnen. Als de lijnen een hogere temperatuur aangeven en het tekort vooral op korte golflengten zit, krijgt stof als verklaring meer gewicht."
+      ],
+      "topics": [
+        "stellar-distance"
+      ],
+      "mode": "independent"
+    }
+  ]
+}

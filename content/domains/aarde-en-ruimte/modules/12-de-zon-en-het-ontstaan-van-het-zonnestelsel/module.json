@@ -3,10 +3,10 @@
   "slug": "de-zon-en-het-ontstaan-van-het-zonnestelsel",
   "title": "De zon en het ontstaan van het zonnestelsel",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Twintigste eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 240,
   "prerequisites": [
     4,
     10,
@@ -18,6 +18,141 @@
     "radiometric-dating"
   ],
   "core_question": "Hoe oud is het zonnestelsel, en hoe ontstond het uit een wolk van gas en stof?",
-  "summary": "De energiebron van de zon, de nevelhypothese, meteorieten als oudste materiaal en de datering van het zonnestelsel op ongeveer 4,57 miljard jaar.",
-  "lessons": []
+  "summary": "Van de energiebron van de zon en groei in een draaiende schijf tot loodisotopen in meteorieten die een ouderdom van ongeveer 4,57 miljard jaar aangeven.",
+  "learning_goals": [
+    "Je kunt uit gemeten instraling een lichtkracht schatten en verklaren waarom kernfusie en neutrino’s bij het gemeten vermogen passen.",
+    "Je kunt met impulsmoment redeneren over een krimpende gaswolk, een schijf en gelijkgerichte planeetbanen.",
+    "Je kunt uitleggen hoe temperatuur, gas en zwaartekracht samen de groei van vaste deeltjes en planeten beïnvloeden.",
+    "Je kunt met halfwaardetijden en ouderdomsintervallen rekenen en verklaren wat de datering van de oudste vaste stoffen vastlegt.",
+    "Je kunt een patroon in de helderheid van een jonge schijf koppelen aan verschillende verklaringen en een onderscheidende meting voorstellen."
+  ],
+  "glossary": [
+    {
+      "term": "Lichtkracht",
+      "definition": "Het totale vermogen dat een bron uitstraalt, uitgedrukt in watt."
+    },
+    {
+      "term": "Kernfusie",
+      "definition": "Omzetting waarbij lichte kernen samen zwaardere kernen vormen en in de zon energie vrijmaken."
+    },
+    {
+      "term": "Neutrino",
+      "definition": "Een licht elementair deeltje dat zwak met gewone materie wisselwerkt en onder meer bij kernreacties in de zon ontstaat."
+    },
+    {
+      "term": "Impulsmoment",
+      "definition": "Grootheid voor draaiende beweging die behouden blijft wanneer het netto externe draaimoment nul is."
+    },
+    {
+      "term": "Protoplanetaire schijf",
+      "definition": "Draaiende schijf van gas en vaste deeltjes rond een jonge ster waaruit planeten kunnen groeien."
+    },
+    {
+      "term": "Sneeuwlijn",
+      "definition": "Overgangsgebied in een schijf waar een vluchtige stof zoals water in vaste vorm stabiel kan worden."
+    },
+    {
+      "term": "Planetesimaal",
+      "definition": "Een gebonden vast lichaam uit een vroege fase van planeetgroei."
+    },
+    {
+      "term": "CAI",
+      "definition": "Calcium-aluminiumrijk insluitsel in een meteoriet. Vroege insluitsels geven een ijkpunt voor de ouderdom van de zonneschijf."
+    },
+    {
+      "term": "Radiometrische datering",
+      "definition": "Datering aan de hand van isotoopverhoudingen en bekende vervalsnelheden."
+    },
+    {
+      "term": "Halfwaardetijd",
+      "definition": "Tijd waarin gemiddeld de helft van de aanwezige atomen van een radioactieve isotoop vervalt."
+    },
+    {
+      "term": "Sluiting",
+      "definition": "Het moment waarop verlies en aanvoer van de voor een datering relevante isotopen verwaarloosbaar worden."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Lichtkracht uit instraling",
+      "latex": "L=4\\pi r^2 F",
+      "usage": "Schat bij ongeveer gelijkmatige uitstraling het totale vermogen uit gemeten instraling en afstand.",
+      "origin": "Het vermogen gaat door een boloppervlak van 4π maal het kwadraat van de straal."
+    },
+    {
+      "name": "Impulsmoment per kilogram",
+      "latex": "j=rv_\\perp",
+      "usage": "Verbind afstand tot de draaias met de tangentiële snelheid bij gegeven impulsmoment.",
+      "origin": "Voor een baan is het impulsmoment per massa het product van de straal en de snelheidscomponent dwars op de straal."
+    },
+    {
+      "name": "Resterende moederisotoop",
+      "latex": "N/N_0=2^{-t/h}",
+      "usage": "Bereken de resterende fractie na verstreken tijd t bij een halfwaardetijd h.",
+      "origin": "Bij iedere halfwaardetijd halveert de verwachte resterende voorraad."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "het-nulpunt-in-een-meteoriet",
+      "title": "Het nulpunt in een meteoriet",
+      "file": "01-het-nulpunt-in-een-meteoriet.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "hoe-lang-kan-de-zon-stralen",
+      "title": "Hoe lang kan de zon stralen?",
+      "file": "02-hoe-lang-kan-de-zon-stralen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-wolk-naar-draaiende-schijf",
+      "title": "Van wolk naar draaiende schijf",
+      "file": "03-van-wolk-naar-draaiende-schijf.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-stof-tot-planeten",
+      "title": "Van stof tot planeten",
+      "file": "04-van-stof-tot-planeten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "een-klok-in-een-korrel",
+      "title": "Een klok in een korrel",
+      "file": "05-een-klok-in-een-korrel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-nevelhypothese-naar-metingen",
+      "title": "Van nevelhypothese naar metingen",
+      "file": "06-van-nevelhypothese-naar-metingen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-twee-klokken-en-een-ring",
+      "title": "Practicum met twee klokken en een ring",
+      "file": "07-practicum-twee-klokken-en-een-ring.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting-en-toets",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting-en-toets.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "kant-nevelhypothese-1755",
+    "laplace-nevelhypothese-1796",
+    "patterson-leeftijd-aarde",
+    "sudbury-neutrinos-2002",
+    "connelly-cai-datering-2012",
+    "alma-hl-tauri-2014"
+  ],
+  "people": [
+    "kant",
+    "laplace",
+    "patterson"
+  ]
 }
