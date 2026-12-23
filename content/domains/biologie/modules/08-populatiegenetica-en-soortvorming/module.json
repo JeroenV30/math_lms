@@ -3,10 +3,10 @@
   "slug": "populatiegenetica-en-soortvorming",
   "title": "Populatiegenetica en soortvorming",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "20e eeuw",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 190,
   "prerequisites": [
     5,
     7
@@ -14,9 +14,168 @@
   "topics": [
     "population-genetics",
     "speciation",
-    "hardy-weinberg"
+    "hardy-weinberg",
+    "natural-selection",
+    "scientific-method"
   ],
   "core_question": "Hoe verandert een populatie van generatie op generatie, en wanneer ontstaat daaruit een nieuwe soort?",
-  "summary": "De moderne synthese, Hardy-Weinberg, genetische drift, genenstroom en isolatie; rekenen met allelfrequenties en soortbegrippen.",
-  "lessons": []
+  "summary": "Je telt allelen, bouwt verwachtingen op met Hardy-Weinberg en vergelijkt verklaringen voor veranderingen in populaties. Onderzoek naar rotsbewonende slakken laat zien hoe voortplantingsbarrières kunnen ontstaan.",
+  "learning_goals": [
+    "Je berekent genotype- en allelfrequenties uit een genotypetabel en legt uit wat een fenotypetelling kan verbergen.",
+    "Je berekent verwachte genotypen met Hardy-Weinberg en beoordeelt een afwijking met oog voor de aannames.",
+    "Je onderscheidt drift, genenstroom en selectie met waarnemingen en kunt een eenvoudige genenstroom berekenen.",
+    "Je gebruikt voortplantingsgegevens om prezygotische en postzygotische barrières te onderscheiden.",
+    "Je vergelijkt verklaringen voor divergentie van populaties en beoordeelt welke veldwaarnemingen het onderscheid ondersteunen."
+  ],
+  "glossary": [
+    {
+      "term": "Locus",
+      "definition": "Plaats in het erfelijk materiaal waar je varianten onderscheidt."
+    },
+    {
+      "term": "Allel",
+      "definition": "Een van de mogelijke erfelijke varianten op een locus."
+    },
+    {
+      "term": "Genotype",
+      "definition": "De combinatie van allelen van een individu op de onderzochte locus."
+    },
+    {
+      "term": "Genotypefrequentie",
+      "definition": "Aandeel van de individuen met een bepaald genotype."
+    },
+    {
+      "term": "Allelfrequentie",
+      "definition": "Aandeel van de kopieën op een locus dat tot een bepaald allel behoort."
+    },
+    {
+      "term": "Hardy-Weinberg-model",
+      "definition": "Verwachting voor genotypefrequenties onder willekeurige combinatie bij gegeven allelfrequenties."
+    },
+    {
+      "term": "Genetische drift",
+      "definition": "Verandering in allelfrequenties door toeval in het doorgeven van kopieën."
+    },
+    {
+      "term": "Flessenhals",
+      "definition": "Tijdelijke sterke verkleining van een populatie die de samenstelling van erfelijke variatie kan veranderen."
+    },
+    {
+      "term": "Stichtereffect",
+      "definition": "Verandering in de verdeling van erfelijke variatie wanneer een kleine groep een nieuwe populatie vormt."
+    },
+    {
+      "term": "Genenstroom",
+      "definition": "Overdracht van erfelijke varianten tussen populaties door voortplanting."
+    },
+    {
+      "term": "Natuurlijke selectie",
+      "definition": "Verandering door verschillen in voortplantingssucces die samenhangen met erfelijke variatie."
+    },
+    {
+      "term": "Ecotype",
+      "definition": "Vorm binnen een soort die samenhangt met een bepaald leefmilieu."
+    },
+    {
+      "term": "Reproductieve isolatie",
+      "definition": "Beperking van de uitwisseling van erfelijk materiaal via voortplanting tussen groepen."
+    },
+    {
+      "term": "Prezygotische barrière",
+      "definition": "Een beperking van de voortplanting die werkt vóór de vorming van een zygote."
+    },
+    {
+      "term": "Postzygotische barrière",
+      "definition": "Een beperking van de voortplanting die werkt nadat een zygote is ontstaan."
+    },
+    {
+      "term": "Hybridezone",
+      "definition": "Contactgebied waarin nakomelingen met voorouders uit beide groepen voorkomen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Frequentie van een allel",
+      "latex": "p=\\frac{2N_{AA}+N_{Aa}}{2N}",
+      "usage": "Bereken het aandeel A uit genotypetellingen van diploïde individuen."
+    },
+    {
+      "name": "Som van allelfrequenties",
+      "latex": "p+q=1",
+      "usage": "Bereken de frequentie van het overige allel bij een locus met twee varianten."
+    },
+    {
+      "name": "Verwachte verdeling over genotypen",
+      "latex": "p^2+2pq+q^2=1",
+      "usage": "De termen geven de verwachte aandelen AA, Aa en aa na willekeurige combinatie.",
+      "origin": "Onafhankelijk afgeleid door Hardy en Weinberg in 1908."
+    },
+    {
+      "name": "Mengfrequentie bij genenstroom",
+      "latex": "p_{\\text{nieuw}}=(1-m)p_{\\text{lokaal}}+mp_{\\text{bron}}",
+      "usage": "Weeg de twee frequenties met hun aandelen in de bijdragende kopieën, met m als aandeel uit de bron."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "de-brief-van-hardy",
+      "title": "De brief van Hardy",
+      "file": "01-de-brief-van-hardy.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "allelen-tellen",
+      "title": "Allelen tellen",
+      "file": "02-allelen-tellen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "hardy-weinberg",
+      "title": "Het Hardy-Weinberg-model",
+      "file": "03-hardy-weinberg.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "drift-en-genenstroom",
+      "title": "Drift en genenstroom",
+      "file": "04-drift-en-genenstroom.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "selectie-en-verklaringen",
+      "title": "Selectie en alternatieve verklaringen",
+      "file": "05-selectie-en-verklaringen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "soortvorming",
+      "title": "Soortvorming en reproductieve barrières",
+      "file": "06-soortvorming.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "07-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "hardy-weinberg-1908",
+    "fisher-mendeliaanse-verwantschap-1918",
+    "dobzhansky-genetics-origin-species-1937",
+    "johannesson-alikruiken-isolatie-2010"
+  ],
+  "people": [
+    "godfrey-harold-hardy",
+    "wilhelm-weinberg",
+    "fisher",
+    "theodosius-dobzhansky"
+  ]
 }

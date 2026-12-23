@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 93 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 90 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 15 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 12 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **93** |
+| | **Totaal** | **90** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 07–09, het deel *Evolutie*.
+De volgende batch is Biologie 10–12, het deel *Het menselijk lichaam*.
+
+## Afgerond · Evolutie
+
+Biologie 07–09 tellen samen 24 lessen, 96 oefeningen, 45 toetsvragen, vier diagrammen, twee historische afbeeldingen en een interactieve grafiek.
+
+- 07 · [Darwin en natuurlijke selectie](../content/domains/biologie/modules/07-darwin-en-natuurlijke-selectie/module.json). Je leest Darwins uitvouwplaat uit 1859 en toetst verklaringen voor de veranderingen bij vinken en de peper-en-zoutvlinder.
+- 08 · [Populatiegenetica en soortvorming](../content/domains/biologie/modules/08-populatiegenetica-en-soortvorming/module.json). Je onderzoekt de verwachtingen van Hardy en Weinberg met een interactieve grafiek en onderscheidt drift, selectie en genenstroom.
+- 09 · [Stamboom van het leven](../content/domains/biologie/modules/09-fylogenie-en-geschiedenis-van-het-leven/module.json). Je leest vertakkingen vanaf Darwins schets uit 1837 en vergelijkt wat fossielen, homologe kenmerken en een moleculaire klok over verwantschap vertellen.
 
 ## Afgerond · Erfelijkheid en DNA
 

@@ -1,0 +1,863 @@
+{
+  "exercises": [
+    {
+      "type": "numeric",
+      "question": "Hoeveel kopieën van $A$ zijn er in deze fictieve steekproef?",
+      "answer": 44,
+      "solution": [
+        "Elk van de 12 homozygoten $AA$ levert twee kopieën van $A$. Elk van de 20 heterozygoten levert er één. Samen zijn dat 44 kopieën."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 1,
+      "unit": "kopieën",
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "Je hebt het aantal dragers geteld. De homozygote dragers leveren elk twee kopieën."
+        }
+      ],
+      "context": "| Genotype | Aantal dieren |\n|---|---:|\n| $AA$ | 12 |\n| $Aa$ | 20 |\n| $aa$ | 8 |",
+      "id": "08-001",
+      "mode": "guided",
+      "hints": [
+        "Begin bij de twee genotypen die dit allel dragen."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Welk aandeel gebruik je voor de genotypefrequentie van $Aa$ in deze groep?",
+      "answer": "$12/30$",
+      "solution": [
+        "Er zijn 12 heterozygoten op in totaal 30 individuen. Een genotypefrequentie heeft individuen in de noemer."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 1,
+      "choices": [
+        "$18/60$",
+        "$12/60$",
+        "$12/30$",
+        "$18/30$"
+      ],
+      "feedback": [
+        {
+          "answer": "$12/60$",
+          "message": "Een genotypefrequentie deelt door het totaal aantal dieren."
+        }
+      ],
+      "context": "| Genotype | Aantal dieren |\n|---|---:|\n| $AA$ | 6 |\n| $Aa$ | 12 |\n| $aa$ | 12 |",
+      "id": "08-002",
+      "mode": "guided",
+      "hints": [
+        "Tel eerst het totale aantal individuen."
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Zet de stappen om $p$ uit een genotypetabel te berekenen in volgorde, van het lezen van de tabel tot de uitkomst.",
+      "answer": [
+        "Lees de aantallen $AA$, $Aa$ en $aa$ af.",
+        "Vermenigvuldig het aantal $AA$ met twee.",
+        "Tel daarbij het aantal $Aa$ één keer op.",
+        "Deel het resultaat door het dubbele van het aantal dieren."
+      ],
+      "solution": [
+        "Eerst lees je de rijen af. Vervolgens bouw je de teller voor $A$ op en druk je die uit als aandeel van alle kopieën."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "feedback": [
+        {
+          "answer": [
+            "Lees de aantallen $AA$, $Aa$ en $aa$ af.",
+            "Vermenigvuldig het aantal $AA$ met twee.",
+            "Deel het resultaat door het dubbele van het aantal dieren.",
+            "Tel daarbij het aantal $Aa$ één keer op."
+          ],
+          "message": "Stel eerst de teller samen. Pas daarna kun je hem delen door het totaal."
+        }
+      ],
+      "id": "08-003",
+      "mode": "guided",
+      "hints": [
+        "In de teller staat het aantal kopieën van één allel."
+      ]
+    },
+    {
+      "type": "numeric",
+      "question": "Wat is de frequentie van $A$ in deze fictieve telling, uitgedrukt als percentage van de kopieën?",
+      "answer": 25,
+      "solution": [
+        "Je telt 20 kopieën uit de $AA$-dieren en 20 uit de $Aa$-dieren. Het totaal is 40 op 160 kopieën, dus 25%."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "40 is het aantal kopieën van het allel. De vraag vraagt om het percentage."
+        }
+      ],
+      "context": "| Genotype | Aantal dieren |\n|---|---:|\n| $AA$ | 10 |\n| $Aa$ | 20 |\n| $aa$ | 50 |",
+      "id": "08-004",
+      "mode": "guided",
+      "hints": [
+        "Elk dier levert twee kopieën aan de noemer."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "In een model is een schelp donker bij $AA$ en $Aa$. Welke informatie ontbreekt in een tabel met alleen lichte en donkere dieren?",
+      "answer": "Hoeveel donkere dieren ook $a$ dragen.",
+      "solution": [
+        "De klasse donker voegt $AA$ en $Aa$ samen. Daardoor weet je niet hoeveel $a$ in die klasse zit."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "Of de donkere dieren een $A$ dragen.",
+        "Hoeveel lichte dieren zijn geteld.",
+        "Of een dier met $aa$ licht is.",
+        "Hoeveel donkere dieren ook $a$ dragen."
+      ],
+      "feedback": [
+        {
+          "answer": "Of de donkere dieren een $A$ dragen.",
+          "message": "Elke donkere slak heeft in dit model minstens één $A$. Het tweede allel kan verschillen."
+        }
+      ],
+      "id": "08-005",
+      "mode": "guided",
+      "hints": [
+        "Splits denkbeeldig de donkere klasse in twee genotypen."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Welke conclusie over de steekproeven ligt het meest voor de hand?",
+      "answer": "Het verschil kan met vindbaarheid samenhangen.",
+      "solution": [
+        "Als lichte dieren bij zon lastig te zien zijn, kan hun aandeel in de telling dalen zonder een echte afname in de onderzochte groep."
+      ],
+      "topics": [
+        "population-genetics",
+        "scientific-method"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "Het verschil kan met vindbaarheid samenhangen.",
+        "In het voorjaar is een nieuw allel ontstaan.",
+        "Het voorjaar heeft natuurlijke selectie versneld.",
+        "Alle donkere dieren hebben zich verplaatst."
+      ],
+      "feedback": [
+        {
+          "answer": "Het voorjaar heeft natuurlijke selectie versneld.",
+          "message": "De waarnemingen verschillen in omstandigheden. Daarmee is een verschil in voortplantingssucces nog niet gemeten."
+        }
+      ],
+      "context": "Bij een voorjaarstelling in de zon zijn lichte dieren lastig te zien. Een tweede telling op dezelfde plek is bij bewolking gedaan. Daarbij zijn relatief meer lichte dieren geteld.",
+      "id": "08-006",
+      "mode": "guided",
+      "hints": [
+        "Vraag welke dieren de waarnemer kan missen."
+      ]
+    },
+    {
+      "type": "numeric",
+      "question": "Hoeveel dieren met genotype $AA$ verwacht je volgens Hardy-Weinberg in de nieuwe generatie?",
+      "answer": 64,
+      "solution": [
+        "De verwachte frequentie is $0{,}40^2=0{,}16$. Van 400 individuen verwacht je er 64 met dit genotype."
+      ],
+      "topics": [
+        "hardy-weinberg"
+      ],
+      "difficulty": 1,
+      "unit": "dieren",
+      "feedback": [
+        {
+          "answer": 160,
+          "message": "Dat gebruikt $p$ in plaats van $p^2$. Voor $AA$ moeten beide bijdragen $A$ zijn."
+        }
+      ],
+      "context": "De frequentie van $A$ is 0,40 in beide ouderlijke bijdragen. De modelgeneratie telt 400 dieren.",
+      "id": "08-007",
+      "mode": "guided",
+      "hints": [
+        "Eén $A$ is hier onvoldoende."
+      ]
+    },
+    {
+      "type": "order",
+      "question": "Zet de stappen om het verwachte aantal heterozygoten te vinden in volgorde, van modelinvoer tot verwacht aantal.",
+      "answer": [
+        "Neem de gegeven allelfrequentie $p$.",
+        "Bepaal $q$ door $p$ van 1 af te trekken.",
+        "Bereken $pq$ voor één volgorde van bijdragen.",
+        "Verdubbel die kans voor beide volgorden.",
+        "Vermenigvuldig de kans met het aantal dieren."
+      ],
+      "solution": [
+        "Uit beide frequenties volgt eerst één kans. Met twee routes krijg je $2pq$ en daarna kun je het verwachte aantal bepalen."
+      ],
+      "topics": [
+        "hardy-weinberg"
+      ],
+      "difficulty": 2,
+      "feedback": [
+        {
+          "answer": [
+            "Neem de gegeven allelfrequentie $p$.",
+            "Bepaal $q$ door $p$ van 1 af te trekken.",
+            "Verdubbel die kans voor beide volgorden.",
+            "Bereken $pq$ voor één volgorde van bijdragen.",
+            "Vermenigvuldig de kans met het aantal dieren."
+          ],
+          "message": "Voor de verdubbeling moet je eerst weten hoe groot de kans $pq$ voor één volgorde is."
+        }
+      ],
+      "id": "08-008",
+      "mode": "guided",
+      "hints": [
+        "Een heterozygoot kan via twee volgorden ontstaan."
+      ]
+    },
+    {
+      "type": "numeric",
+      "question": "Welk percentage van de nieuwe generatie verwacht je volgens Hardy-Weinberg met genotype $Aa$?",
+      "answer": 32,
+      "solution": [
+        "Met $p=0{,}20$ en $q=0{,}80$ is $pq=0{,}16$. Beide volgorden samen geven $2pq=0{,}32$."
+      ],
+      "topics": [
+        "hardy-weinberg"
+      ],
+      "difficulty": 2,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Je hebt één route naar de heterozygoot meegenomen. Tel ook de andere volgorde."
+        }
+      ],
+      "context": "De frequentie van $A$ is 0,20 in beide ouderlijke bijdragen en er is willekeurige combinatie.",
+      "id": "08-009",
+      "mode": "guided",
+      "hints": [
+        "Tel beide volgorden voor het gemengde genotype."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Hoe veranderen de frequenties na één generatie willekeurige combinatie in dit model, zonder selectie, genenstroom, mutatie of drift?",
+      "answer": "Alleen de genotypefrequenties veranderen.",
+      "solution": [
+        "De begintabel heeft geen $Aa$. Door willekeurige combinatie ontstaat een verwacht aandeel van 50% $Aa$, terwijl $p$ op 0,50 blijft."
+      ],
+      "topics": [
+        "hardy-weinberg"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "De genotypen blijven gelijk en de allelen verschuiven.",
+        "Alleen de genotypefrequenties veranderen.",
+        "Alle frequenties blijven gelijk.",
+        "Zowel de genotypen als de allelen veranderen van frequentie."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle frequenties blijven gelijk.",
+          "message": "In de uitgangsgroep zitten geen heterozygoten. Willekeurige combinatie kan ze in de nieuwe generatie laten ontstaan."
+        }
+      ],
+      "context": "Een modelpopulatie bestaat voor de helft uit $AA$ en voor de helft uit $aa$. De frequenties in beide ouderlijke bijdragen zijn gelijk.",
+      "id": "08-010",
+      "mode": "guided",
+      "hints": [
+        "Bereken eerst welke kans twee verschillende bijdragen hebben."
+      ]
+    },
+    {
+      "type": "numeric",
+      "question": "Hoeveel heterozygoten minder zijn er waargenomen dan verwacht op basis van Hardy-Weinberg?",
+      "answer": 18,
+      "solution": [
+        "De tabel bevat 80 dieren en 80 kopieën van $A$ op 160. Bij $p=0{,}50$ verwacht je 40 heterozygoten. Waargenomen zijn er 22. Het verschil is 18."
+      ],
+      "topics": [
+        "hardy-weinberg"
+      ],
+      "difficulty": 3,
+      "unit": "dieren",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Dat is het verwachte aantal. Trek het waargenomen aantal heterozygoten ervan af."
+        }
+      ],
+      "context": "| Genotype | Aantal dieren |\n|---|---:|\n| $AA$ | 29 |\n| $Aa$ | 22 |\n| $aa$ | 29 |",
+      "id": "08-011",
+      "mode": "guided",
+      "hints": [
+        "Begin met de allelfrequentie in de waargenomen tabel."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Welke verklaring kun je beter beoordelen door voor elk van de twee plekken apart een genotypetabel te maken?",
+      "answer": "Een schijnbaar tekort na optelling van beide groepen.",
+      "solution": [
+        "Bij samenvoegen van groepen met verschillende allelfrequenties kan een heterozygotentekort zichtbaar worden. Per plek vergelijken helpt deze mogelijkheid te beoordelen."
+      ],
+      "topics": [
+        "hardy-weinberg",
+        "scientific-method"
+      ],
+      "difficulty": 3,
+      "choices": [
+        "Een hoger mutatietempo tijdens de voortplanting.",
+        "Een verschil in meetfout tussen jonge en oude dieren.",
+        "Een schijnbaar tekort na optelling van beide groepen.",
+        "Selectie op overleving binnen elk van beide plekken."
+      ],
+      "feedback": [
+        {
+          "answer": "Selectie op overleving binnen elk van beide plekken.",
+          "message": "Selectie op overleving onderzoek je gerichter door leeftijdsklassen of levensstadia te vergelijken."
+        }
+      ],
+      "context": "Twee kustplekken bevatten elk veel slakken. Een onderzoeker analyseert één gezamenlijke tabel en ziet minder heterozygoten dan verwacht.",
+      "id": "08-012",
+      "mode": "guided",
+      "hints": [
+        "Vraag welk patroon door de samengevoegde tabel kan ontstaan."
+      ]
+    },
+    {
+      "type": "choice",
+      "question": "Welk patroon past het best bij sterkere drift in kleine populaties?",
+      "answer": "In kleine groepen zie je grotere, uiteenlopende schommelingen.",
+      "solution": [
+        "Bij drift zorgen toevalsverschillen voor een grotere spreiding als weinig kopieën worden doorgegeven. De richting kan per groep verschillen."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "Alle kleine groepen verliezen binnen één generatie alle variatie.",
+        "Hetzelfde allel neemt bij alle kleine groepen toe.",
+        "Alleen de grote groepen veranderen van samenstelling.",
+        "In kleine groepen zie je grotere, uiteenlopende schommelingen."
+      ],
+      "feedback": [
+        {
+          "answer": "Hetzelfde allel neemt bij alle kleine groepen toe.",
+          "message": "Een consequent gelijke richting vraagt een aanvullende verklaring, bijvoorbeeld selectie onder gedeelde omstandigheden."
+        }
+      ],
+      "id": "08-013",
+      "mode": "independent"
+    },
+    {
+      "type": "order",
+      "question": "Orden het ontstaan van een stichtereffect, van de bronpopulatie naar het eerste gevolg in de nieuwe populatie.",
+      "answer": [
+        "De bronpopulatie bevat meerdere allelen.",
+        "Een kleine groep bereikt een nieuwe leefplek.",
+        "De aangekomen groep draagt bij aan voortplanting.",
+        "De nieuwe groep begint met een eigen allelfrequentie."
+      ],
+      "solution": [
+        "De afsplitsing is een beperkte steekproef uit de bron. De kopieën van de voortplantende stichters bepalen de start van de nieuwe populatie."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "feedback": [
+        {
+          "answer": [
+            "De bronpopulatie bevat meerdere allelen.",
+            "De aangekomen groep draagt bij aan voortplanting.",
+            "Een kleine groep bereikt een nieuwe leefplek.",
+            "De nieuwe groep begint met een eigen allelfrequentie."
+          ],
+          "message": "Een deelgroep moet eerst de nieuwe plek bereiken om daar nakomelingen te krijgen."
+        }
+      ],
+      "id": "08-014",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke gebeurtenis heet hier een flessenhals?",
+      "answer": "Een overstroming laat weinig voortplantende dieren over.",
+      "solution": [
+        "Een flessenhals verkleint tijdelijk het aantal voortplantende individuen in een bestaande populatie."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 1,
+      "choices": [
+        "Een overstroming laat weinig voortplantende dieren over.",
+        "Een populatie groeit snel na jaren met dezelfde frequenties.",
+        "Jonge dieren verspreiden zich tussen bestaande locaties.",
+        "Twee populaties krijgen opnieuw contact na scheiding."
+      ],
+      "feedback": [
+        {
+          "answer": "Een populatie groeit snel na jaren met dezelfde frequenties.",
+          "message": "Een groei kan volgen op een flessenhals. Het bedoelde verschijnsel is de voorafgaande sterke daling."
+        }
+      ],
+      "id": "08-015",
+      "mode": "independent"
+    },
+    {
+      "type": "numeric",
+      "question": "Wat is de nieuwe frequentie van $A$ volgens dit mengmodel? Geef je antwoord in procenten.",
+      "answer": 50,
+      "solution": [
+        "Lokaal levert $0{,}75\\cdot0{,}40=0{,}30$. Van buiten komt $0{,}25\\cdot0{,}80=0{,}20$. Samen is dat 50%."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Een ongewogen gemiddelde gebruikt gelijke bijdragen. Hier komt driekwart van de kopieën uit de lokale groep."
+        }
+      ],
+      "context": "Van de kopieën komt 25% uit een groep met 80% $A$. De overige 75% komt uit een lokale groep met 40% $A$.",
+      "id": "08-016",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke waarneming levert het meest directe bewijs voor genenstroom?",
+      "answer": "Jonge dieren blijken allelen uit beide groepen te erven.",
+      "solution": [
+        "Gemengde afstamming geeft aan dat er daadwerkelijk erfelijk materiaal tussen de groepen is doorgegeven."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "Er verschijnen nieuwe dieren in een stroomafwaartse groep.",
+        "Jonge dieren blijken allelen uit beide groepen te erven.",
+        "Dezelfde schelpvorm komt in twee verschillende groepen voor.",
+        "Een neutraal allel daalt in beide groepen in frequentie."
+      ],
+      "feedback": [
+        {
+          "answer": "Er verschijnen nieuwe dieren in een stroomafwaartse groep.",
+          "message": "De aankomst van dieren kan aan genenstroom voorafgaan. Kijk of de dieren ook bijdragen aan nakomelingen."
+        }
+      ],
+      "id": "08-017",
+      "mode": "independent"
+    },
+    {
+      "type": "order",
+      "question": "Orden de berekening van een gewogen allelfrequentie, van de bijdragen aflezen tot de uitkomst. De lokaal afkomstige bijdrage komt als eerste in de berekening.",
+      "answer": [
+        "Lees beide aandelen in de nieuwe generatie af.",
+        "Vermenigvuldig het lokale aandeel met zijn allelfrequentie.",
+        "Vermenigvuldig het inkomende aandeel met zijn allelfrequentie.",
+        "Tel de twee gewogen frequenties bij elkaar op."
+      ],
+      "solution": [
+        "Gebruik per bron het aandeel bijdragende kopieën als gewicht. De som geeft het nieuwe aandeel van het allel."
+      ],
+      "topics": [
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "feedback": [
+        {
+          "answer": [
+            "Lees beide aandelen in de nieuwe generatie af.",
+            "Vermenigvuldig het lokale aandeel met zijn allelfrequentie.",
+            "Tel de twee gewogen frequenties bij elkaar op.",
+            "Vermenigvuldig het inkomende aandeel met zijn allelfrequentie."
+          ],
+          "message": "Bereken beide gewogen termen voordat je ze optelt."
+        }
+      ],
+      "id": "08-018",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke conclusie sluit direct aan bij deze waarneming?",
+      "answer": "Overlevenden hebben een hoger aandeel $A$.",
+      "solution": [
+        "De twee waarden beschrijven het begin en de overlevenden van dezelfde onderzochte groep. Een voorspelling voor pasgeborenen vraagt voortplantingsgegevens."
+      ],
+      "topics": [
+        "natural-selection",
+        "population-genetics"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "De groep zal zich splitsen in twee soorten.",
+        "Het allel $A$ is door mutatie ontstaan.",
+        "Overlevenden hebben een hoger aandeel $A$.",
+        "Bij de pasgeborenen ligt de frequentie nu op 65%."
+      ],
+      "feedback": [
+        {
+          "answer": "Bij de pasgeborenen ligt de frequentie nu op 65%.",
+          "message": "De laatste telling omvat overlevenden. Hun bijdrage aan pasgeboren dieren kan verschillen."
+        }
+      ],
+      "context": "Vóór een koude periode was de frequentie van $A$ 55%. In de overlevende dieren van dezelfde groep is ze 65%.",
+      "id": "08-019",
+      "mode": "independent"
+    },
+    {
+      "type": "order",
+      "question": "Orden de stappen van een evolutionaire verklaring, van aanwezige variatie naar een gemeten verandering over generaties.",
+      "answer": [
+        "De populatie bevat een erfelijk verschil in schelpvorm.",
+        "Dieren komen in een bepaalde omgeving terecht.",
+        "In die omgeving hangt de bouw samen met overlevingskansen.",
+        "De erfelijke bijdragen aan nakomelingen verschillen.",
+        "De allelfrequentie wordt in de nieuwe generatie vergeleken."
+      ],
+      "solution": [
+        "Een verschil in overleving wordt evolutionair relevant als het doorwerkt in de erfelijke bijdragen aan de volgende generatie."
+      ],
+      "topics": [
+        "natural-selection",
+        "population-genetics"
+      ],
+      "difficulty": 3,
+      "feedback": [
+        {
+          "answer": [
+            "De populatie bevat een erfelijk verschil in schelpvorm.",
+            "Dieren komen in een bepaalde omgeving terecht.",
+            "In die omgeving hangt de bouw samen met overlevingskansen.",
+            "De allelfrequentie wordt in de nieuwe generatie vergeleken.",
+            "De erfelijke bijdragen aan nakomelingen verschillen."
+          ],
+          "message": "De erfelijke bijdragen ontstaan bij de voortplanting. Daarna kun je de verdeling onder de nakomelingen meten."
+        }
+      ],
+      "id": "08-020",
+      "mode": "independent"
+    },
+    {
+      "type": "numeric",
+      "question": "Wat is de frequentie van $A$ onder de volwassen dieren, uitgedrukt in procenten?",
+      "answer": 70,
+      "solution": [
+        "De 20 dieren met $AA$ leveren 40 kopieën van $A$. Met 16 uit $Aa$ kom je op 56 van de 80 kopieën. Dat is 70%."
+      ],
+      "topics": [
+        "population-genetics",
+        "natural-selection"
+      ],
+      "difficulty": 2,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 90,
+          "message": "90% is het aandeel dieren dat minstens één kopie van A draagt."
+        }
+      ],
+      "context": "| Genotype | Aantal dieren |\n|---|---:|\n| $AA$ | 20 |\n| $Aa$ | 16 |\n| $aa$ | 4 |",
+      "id": "08-021",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welk gegeven helpt erfelijke variatie te onderscheiden van een reactie op de omgeving tijdens groei?",
+      "answer": "Bij gelijk milieu hangt kleur samen met afstamming.",
+      "solution": [
+        "Bij vergelijkbare omstandigheden wordt een consistente relatie met afstamming een aanwijzing voor een erfelijke bijdrage."
+      ],
+      "topics": [
+        "natural-selection",
+        "scientific-method"
+      ],
+      "difficulty": 3,
+      "choices": [
+        "De kleur komt vaker voor op de grootste onderzoekslocatie.",
+        "De kleur wordt het vaakst gemeld na grote stormen.",
+        "De kleuren verschillen in warmteopname tijdens zonlicht.",
+        "Bij gelijk milieu hangt kleur samen met afstamming."
+      ],
+      "feedback": [
+        {
+          "answer": "De kleuren verschillen in warmteopname tijdens zonlicht.",
+          "message": "Verschil in warmteopname gaat over de werking van kleur. Uit die meting volgt weinig over de overerving ervan."
+        }
+      ],
+      "id": "08-022",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke waarneming past het best bij selectie in meerdere onafhankelijke groepen?",
+      "answer": "In elk van die groepen laat dezelfde erfelijke variant gemiddeld meer nakomelingen na.",
+      "solution": [
+        "Een terugkerende samenhang tussen hetzelfde erfelijke verschil en de bijdrage aan nakomelingen past bij selectie in de gedeelde omgeving."
+      ],
+      "topics": [
+        "natural-selection"
+      ],
+      "difficulty": 3,
+      "choices": [
+        "In elk van die groepen laat dezelfde erfelijke variant gemiddeld meer nakomelingen na.",
+        "In kleine groepen verandert een allelfrequentie telkens sterk in een andere richting.",
+        "In een kuststrook worden na een storm toevallig minder schelpen gevonden.",
+        "Een afwijkende vorm wordt op één plek even vaak aangetroffen in twee jaren."
+      ],
+      "feedback": [
+        {
+          "answer": "In kleine groepen verandert een allelfrequentie telkens sterk in een andere richting.",
+          "message": "Sterke, wisselende verschuivingen in kleine groepen passen ook bij drift."
+        }
+      ],
+      "id": "08-023",
+      "mode": "independent"
+    },
+    {
+      "type": "text",
+      "question": "Formuleer een verklaring op het niveau van het organisme en een toetsbare voorspelling op populatieniveau.",
+      "answer": "De bouw van de voet hangt samen met vasthouden. Bij erfelijke verschillen verwacht je onder sterke golfslag meer bijdragende nakomelingen uit de groep die zich beter vasthoudt.",
+      "solution": [
+        "Een brede voet kan veel contact met de rots geven. Een evolutionaire voorspelling vraagt een erfelijke basis en een gemiddelde bijdrage aan de volgende generatie onder sterke golfslag."
+      ],
+      "topics": [
+        "natural-selection",
+        "scientific-method"
+      ],
+      "difficulty": 4,
+      "min_length": 80,
+      "context": "In een fictief veldarchief worden op open rotsen vaak dieren met een relatief brede voet aangetroffen. Deze dieren raken onder vergelijkbare omstandigheden minder vaak los.",
+      "id": "08-024",
+      "mode": "challenge"
+    },
+    {
+      "type": "choice",
+      "question": "Welke barrière werkt bij deze waarneming vóór het ontstaan van een zygote?",
+      "answer": "De voortplantingsperioden overlappen weinig.",
+      "solution": [
+        "Als ouders in verschillende perioden paren, is de kans op vorming van een gemengde zygote klein."
+      ],
+      "topics": [
+        "speciation"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "De hybride nakomelingen blijven klein.",
+        "De voortplantingsperioden overlappen weinig.",
+        "Uit hybride eieren komen minder jongen.",
+        "De volwassen hybriden hebben een lage vruchtbaarheid."
+      ],
+      "feedback": [
+        {
+          "answer": "Uit hybride eieren komen minder jongen.",
+          "message": "Een hybride ei is na bevruchting ontstaan. Zijn verdere ontwikkeling valt onder postzygotische isolatie."
+        }
+      ],
+      "id": "08-025",
+      "mode": "independent"
+    },
+    {
+      "type": "order",
+      "question": "Orden de stappen waarmee een geografische scheiding tot aanwijzingen voor soortvorming kan leiden. Begin bij de gemeenschappelijke populatie en eindig met de waarneming bij hernieuwd contact.",
+      "answer": [
+        "Er is één verbonden populatie.",
+        "Een ruimtelijke barrière beperkt verplaatsing.",
+        "Allelfrequenties gaan in beide groepen uiteenlopen.",
+        "Na hernieuwd contact komen beide groepen weer naast elkaar voor.",
+        "Natuurlijke voortplanting tussen de groepen blijkt beperkt."
+      ],
+      "solution": [
+        "Ruimtelijke scheiding kan divergentie mogelijk maken. Waarnemingen bij hernieuwd contact laten zien of voortplanting beperkt blijft."
+      ],
+      "topics": [
+        "speciation"
+      ],
+      "difficulty": 3,
+      "feedback": [
+        {
+          "answer": [
+            "Er is één verbonden populatie.",
+            "Een ruimtelijke barrière beperkt verplaatsing.",
+            "Allelfrequenties gaan in beide groepen uiteenlopen.",
+            "Natuurlijke voortplanting tussen de groepen blijkt beperkt.",
+            "Na hernieuwd contact komen beide groepen weer naast elkaar voor."
+          ],
+          "message": "Voor waarnemingen van voortplanting na contact moeten de groepen elkaar eerst opnieuw kunnen ontmoeten."
+        }
+      ],
+      "id": "08-026",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke conclusie volgt het directst uit de aanwezigheid van enkele vruchtbare hybriden?",
+      "answer": "Een deel van de uitwisseling kan via hybride nakomelingen lopen.",
+      "solution": [
+        "Vruchtbare hybriden kunnen erfelijk materiaal doorgeven. Voor de omvang en richting van uitwisseling zijn extra gegevens nodig."
+      ],
+      "topics": [
+        "speciation",
+        "population-genetics"
+      ],
+      "difficulty": 3,
+      "choices": [
+        "De schelpvormen zijn volledig door milieuverschillen ontstaan.",
+        "De genenstroom is in beide richtingen even sterk.",
+        "Een deel van de uitwisseling kan via hybride nakomelingen lopen.",
+        "De populaties hebben nooit geografisch gescheiden geleefd."
+      ],
+      "feedback": [
+        {
+          "answer": "De genenstroom is in beide richtingen even sterk.",
+          "message": "Een aantal hybriden geeft weinig informatie over de richting waarin hun nakomelingen zich later voortplanten."
+        }
+      ],
+      "id": "08-027",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welk soortbegrip kun je het meest direct toepassen als alleen goed bewaarde fossiele schelpen beschikbaar zijn?",
+      "answer": "Morfologisch, via herhaalde verschillen in de bouw.",
+      "solution": [
+        "Met de bewaarde schelpen kun je vormkenmerken beoordelen. De gegevens over voortplanting ontbreken."
+      ],
+      "topics": [
+        "speciation"
+      ],
+      "difficulty": 2,
+      "choices": [
+        "Biologisch, via de feitelijke vruchtbaarheid van hybriden.",
+        "Biologisch, via de natuurlijke keuze van partners.",
+        "Fylogenetisch, via DNA dat in de beschrijving ontbreekt.",
+        "Morfologisch, via herhaalde verschillen in de bouw."
+      ],
+      "feedback": [
+        {
+          "answer": "Biologisch, via de feitelijke vruchtbaarheid van hybriden.",
+          "message": "De vruchtbaarheid van hybriden is met alleen de genoemde schelpen niet waar te nemen."
+        }
+      ],
+      "id": "08-028",
+      "mode": "independent"
+    },
+    {
+      "type": "choice",
+      "question": "Welke aanvulling helpt een prezygotische en een postzygotische verklaring uit elkaar te houden?",
+      "answer": "Vergelijk het aandeel hybriden na bevruchting en op volwassen leeftijd.",
+      "solution": [
+        "Een lage frequentie vanaf de bevruchting kan passen bij een vroege beperking. Een afname gedurende het leven wijst op een later stadium."
+      ],
+      "topics": [
+        "speciation",
+        "scientific-method"
+      ],
+      "difficulty": 3,
+      "choices": [
+        "Vergelijk het aandeel hybriden na bevruchting en op volwassen leeftijd.",
+        "Vergelijk de kleur van volwassen dieren op een zonnige en een bewolkte dag.",
+        "Meet de gemiddelde breedte van volwassen hybriden op één plek.",
+        "Tel alle dieren in het deel met de hoogste dichtheid."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet de gemiddelde breedte van volwassen hybriden op één plek.",
+          "message": "De breedte van volwassenen zegt weinig over hoeveel gemengde zygoten eerder tot stand kwamen."
+        }
+      ],
+      "context": "In één groep jonge én volwassen slakken kunnen onderzoekers de afkomst afleiden. Van de volwassenen heeft slechts een klein deel gemengde afkomst.",
+      "id": "08-029",
+      "mode": "independent"
+    },
+    {
+      "type": "text",
+      "question": "Noem twee verklaringen voor de huidige contactzone en geef bij één verklaring een toetsbare voorspelling.",
+      "answer": "Lokale divergentie of eerder geografisch gescheiden afstamming met hernieuwd contact. Bij recente lokale divergentie verwacht ik dat veel loci vooral verwantschap binnen een baai laten zien.",
+      "solution": [
+        "Een zone waar beide vormen voorkomen kan na divergentie ter plekke of na hernieuwd contact zijn ontstaan. Aanwijzingen uit afstamming over meerdere baaien helpen de voorspellingen vergelijken."
+      ],
+      "topics": [
+        "speciation",
+        "scientific-method"
+      ],
+      "difficulty": 4,
+      "min_length": 80,
+      "context": "Op verschillende plekken komen twee kustvormen in een smalle zone naast elkaar voor. Er zijn verder geen gegevens over de leeftijd van de groepen.",
+      "id": "08-030",
+      "mode": "challenge"
+    },
+    {
+      "type": "choice",
+      "question": "Welke vergelijking helpt vooral beoordelen of habitat samenhangt met het genetische verschil?",
+      "answer": "Vergelijk gelijke afstanden binnen en tussen habitats.",
+      "solution": [
+        "Bij vergelijkbare afstand helpt het contrast tussen wel en geen habitatgrens de rol van habitattype te beoordelen."
+      ],
+      "topics": [
+        "scientific-method",
+        "speciation"
+      ],
+      "difficulty": 4,
+      "choices": [
+        "Vergelijk bij alle vindplaatsen het hoogste genotype-aantal.",
+        "Vergelijk gelijke afstanden binnen en tussen habitats.",
+        "Vergelijk de oudste met de jongste schelpen op één golfplek.",
+        "Vergelijk grote dieren uit alle baaien met kleine dieren uit één baai."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk de oudste met de jongste schelpen op één golfplek.",
+          "message": "Het contrast op één plek betreft leeftijd. In deze vergelijking gaat het om het effect van een grens op dezelfde afstand."
+        }
+      ],
+      "id": "08-031",
+      "mode": "independent"
+    },
+    {
+      "type": "text",
+      "question": "Leg in twee zinnen uit waarom je een latere uitwisseling van allelen in je conclusie moet laten meewegen.",
+      "answer": "Genenstroom na hernieuwd contact kan oude verschillen bij veel loci verkleinen. Het huidige patroon kan daardoor op lokale divergentie lijken zonder te bewijzen dat de vormen altijd naast elkaar leefden.",
+      "solution": [
+        "Beschrijf de mogelijkheid van eerdere scheiding gevolgd door uitwisseling. Sommige vroegere verschillen kunnen daardoor smaller zijn geworden terwijl andere herkenbaar bleven."
+      ],
+      "topics": [
+        "speciation",
+        "population-genetics",
+        "scientific-method"
+      ],
+      "difficulty": 5,
+      "min_length": 80,
+      "context": "Bij veel loci lijken twee ecotypen uit dezelfde baai op elkaar. Bij enkele loci lijken populaties van hetzelfde ecotype over meerdere baaien op elkaar.",
+      "id": "08-032",
+      "mode": "challenge"
+    }
+  ]
+}
