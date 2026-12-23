@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 105 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 102 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 27 |
+| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 24 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **105** |
+| | **Totaal** | **102** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Aarde & ruimte 09, het slot van *Water, klimaat en weer*.
+De volgende batch is Aarde & ruimte 12, het slot van *Het zonnestelsel*.
+
+## Afgerond · Klimaat, planeetbanen en kraters
+
+Aarde & ruimte 09–11 tellen samen 24 lessen, 101 oefeningen, 45 toetsvragen, zes diagrammen, een Marsfoto en twee interactieve modellen. Het deel *Water, klimaat en weer* is compleet.
+
+- 09 · [Klimaat en klimaatverandering](../content/domains/aarde-en-ruimte/modules/09-klimaat-en-klimaatverandering/module.json). Je vergelijkt tijdvakken in de wereldwijde temperatuurreeks van NASA, leest ijskernen en onderzoekt wat je nodig hebt om een oorzaak aan te wijzen.
+- 10 · [Planeetbanen en de wetten van Kepler](../content/domains/aarde-en-ruimte/modules/10-planeetbanen-en-de-wetten-van-kepler/module.json). Je reconstrueert een baan uit kijkrichtingen en vergelijkt de hoeken die een planeet in gelijke tijden rond de zon aflegt.
+- 11 · [Planeten, manen en kraters](../content/domains/aarde-en-ruimte/modules/11-planeten-manen-en-kraters/module.json). Je leest een Marsopname van Mariner 4 en gebruikt gestandaardiseerde kratertellingen om de ouderdom van twee oppervlakken te vergelijken.
 
 ## Afgerond · Bevingen, oceanen en weer
 

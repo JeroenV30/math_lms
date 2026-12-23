@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 394" role="img" aria-labelledby="title description">
+  <title id="title">Stralingsstromen aan de bovengrens</title>
+  <desc id="description">Een pijl van de zon kruist de grens met de ruimte naar beneden. Gereflecteerd zonlicht en uitgestraald infrarood kruisen die grens naar boven. Infrarood tussen atmosfeer en oppervlak blijft binnen de grens.</desc>
+  <defs>
+    <marker id="solar-arrow" viewBox="0 0 12 12" markerWidth="11" markerHeight="11" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#9c6b30"/>
+    </marker>
+    <marker id="infrared-arrow" viewBox="0 0 12 12" markerWidth="11" markerHeight="11" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L11 6L1 11Z" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="392" rx="20" fill="#fff" stroke="#1f2933"/>
+  <path d="M20 155H580V336H20Z" fill="#eef2ff"/>
+  <path d="M20 336H580V374H20Z" fill="#e8ecdf"/>
+  <path d="M20 155H580" fill="none" stroke="#1f2933" stroke-width="2" stroke-dasharray="8 6"/>
+  <path d="M20 336H580" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="21">
+    <text x="35" y="43">Ruimte</text>
+    <text x="36" y="144">Bovengrens</text>
+    <text x="36" y="207">Atmosfeer</text>
+    <text x="36" y="362">Aardoppervlak</text>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="20" text-anchor="middle">
+    <text x="163" y="55"><tspan x="163">Inkomend</tspan><tspan x="163" dy="24">zonlicht</tspan></text>
+    <text x="302" y="55"><tspan x="302">Gereflecteerd</tspan><tspan x="302" dy="24">zonlicht</tspan></text>
+    <text x="468" y="55"><tspan x="468">Uitgaand</tspan><tspan x="468" dy="24">infrarood</tspan></text>
+    <text x="322" y="268"><tspan x="322">Infrarood binnen</tspan><tspan x="322" dy="24">de atmosfeer</tspan></text>
+  </g>
+  <g fill="none" stroke-width="5" stroke-linecap="round">
+    <path d="M163 94V329" stroke="#9c6b30" marker-end="url(#solar-arrow)"/>
+    <path d="M302 221V95" stroke="#9c6b30" marker-end="url(#solar-arrow)"/>
+    <path d="M468 231V95" stroke="#3b5bdb" marker-end="url(#infrared-arrow)"/>
+    <path d="M217 326V229" stroke="#3b5bdb" stroke-dasharray="7 6" marker-end="url(#infrared-arrow)"/>
+    <path d="M424 229V326" stroke="#3b5bdb" stroke-dasharray="7 6" marker-end="url(#infrared-arrow)"/>
+  </g>
+</svg>

@@ -1,0 +1,760 @@
+{
+  "exercises": [
+    {
+      "id": "09-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De gemiddelde CO₂-concentratie op een station is in september van het eerste jaar 321 ppm en in september van het laatste jaar 363 ppm. Hoeveel ppm is de concentratie gestegen?",
+      "answer": 42,
+      "solution": [
+        "363 min 321 geeft een stijging van 42 ppm."
+      ],
+      "unit": "ppm",
+      "hints": [
+        "Neem de latere waarde min de vroegere waarde."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": -42,
+          "message": "Trek het begingetal af van het eindgetal om de stijging te berekenen."
+        }
+      ]
+    },
+    {
+      "id": "09-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoe onderzoek je of de CO₂-stijging op een bergstation ook op grotere schaal optreedt?",
+      "answer": "Vergelijk met andere achtergrondstations.",
+      "solution": [
+        "Met andere achtergrondstations kun je de geografische reikwijdte van de stijging beoordelen."
+      ],
+      "choices": [
+        "Tel meer uren op de berg per dag.",
+        "Vergelijk met andere achtergrondstations.",
+        "Vervang maandwaarden door dagwaarden.",
+        "Verwijder alle metingen uit de winter."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "Tel meer uren op de berg per dag.",
+          "message": "Vaker op dezelfde plek meten vergroot de dekking in tijd. De vraag gaat over dekking in de ruimte."
+        }
+      ]
+    },
+    {
+      "id": "09-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke bevinding ondersteunt dat een gemeten temperatuursprong door een stationsverhuizing komt?",
+      "answer": "De sprong blijft beperkt tot het station dat verhuisde.",
+      "solution": [
+        "Een lokale sprong precies rond de verhuizing is aanwijzing voor een verandering in de meetlocatie."
+      ],
+      "choices": [
+        "De sprong valt samen met een sprong bij naburige stations.",
+        "Dezelfde uitschieter komt bij veel andere stations voor.",
+        "Alle stations hebben tijdens de winter meer koude nachten.",
+        "De sprong blijft beperkt tot het station dat verhuisde."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "De sprong valt samen met een sprong bij naburige stations.",
+          "message": "Een gelijktijdige sprong bij naburige stations wijst juist op een gedeeld signaal."
+        }
+      ]
+    },
+    {
+      "id": "09-004",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een stad krijgt één uitzonderlijk koude winter. Leg uit welke statistiek je zou onderzoeken om te toetsen of koude winters er vaker zijn geworden.",
+      "answer": "Vergelijk de frequentie van winters onder een vaste drempel in langere perioden voor dezelfde stad.",
+      "solution": [
+        "Je kunt voor twee dertigjarige perioden tellen hoeveel wintergemiddelden onder één vaste grens liggen. Een gelijke definitie, vergelijkbare metingen en een onzekerheidsmarge maken de uitkomsten interpreteerbaar."
+      ],
+      "topics": [
+        "climate"
+      ]
+    },
+    {
+      "id": "09-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een kuststation meet voor juli 17,8 °C. Het juligemiddelde voor de gekozen referentieperiode is 18,6 °C. Wat is de getekende temperatuurafwijking? Rond af op één decimaal.",
+      "answer": -0.8,
+      "solution": [
+        "17,8 min 18,6 geeft −0,8 °C."
+      ],
+      "unit": "°C",
+      "hints": [
+        "Trek de normaal af van de meting."
+      ],
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.8,
+          "message": "De gemeten juli is kouder dan de referentie. De afwijking krijgt dus een minteken."
+        }
+      ]
+    },
+    {
+      "id": "09-006",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een jaar heeft een afwijking van +0,35 °C ten opzichte van referentie A. Referentie B is 0,50 °C warmer dan A. Welke afwijking krijgt het jaar met referentie B? Rond af op twee decimalen.",
+      "answer": -0.15,
+      "solution": [
+        "0,35 min 0,50 geeft −0,15 °C."
+      ],
+      "unit": "°C",
+      "hints": [
+        "Dezelfde temperatuur wordt vergeleken met een hogere referentie."
+      ],
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.85,
+          "message": "Een hogere referentietemperatuur verschuift de anomalie naar beneden."
+        }
+      ]
+    },
+    {
+      "id": "09-007",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een modelplaneet bestaat voor 25% uit land met een anomalie van +1,6 °C en voor 75% uit oceaan met +0,4 °C. Hoe groot is de oppervlaktegewogen anomalie? Rond af op één decimaal.",
+      "answer": 0.7,
+      "solution": [
+        "Land draagt 0,25 × 1,6 = 0,4 °C bij. De oceaan draagt 0,75 × 0,4 = 0,3 °C bij. Samen is dat 0,7 °C."
+      ],
+      "unit": "°C",
+      "hints": [
+        "Vermenigvuldig elke afwijking met haar oppervlaktefractie."
+      ],
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Een gemiddelde met gelijke gewichten geeft de kleine landfractie te veel invloed."
+        }
+      ]
+    },
+    {
+      "id": "09-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom geef je temperatuurvakken van evenveel breedte- en lengtegraden op een wereldkaart verschillende gewichten?",
+      "answer": "De oppervlakte van de vakken varieert met de breedtegraad.",
+      "solution": [
+        "Meridianen lopen naar de polen toe naar elkaar, waardoor een vak op hoge breedte minder oppervlakte beslaat."
+      ],
+      "choices": [
+        "De oppervlakte van de vakken varieert met de breedtegraad.",
+        "De gemeten luchttemperatuur varieert met de hoogte.",
+        "De meetstations gebruiken uiteenlopende instrumenten.",
+        "De anomalieën hebben per land een ander seizoen."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "De gemeten luchttemperatuur varieert met de hoogte.",
+          "message": "Het gaat om de geometrie van het raster. Een vak dicht bij de pool beslaat minder oppervlakte."
+        }
+      ]
+    },
+    {
+      "id": "09-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Aan de bovenkant van een modelatmosfeer valt 320 W per vierkante meter aan zonlicht in. Daarvan wordt 25% gereflecteerd. Hoeveel kortgolvig vermogen per vierkante meter absorbeert de planeet?",
+      "answer": 240,
+      "solution": [
+        "Het systeem neemt 75% van 320 op. Dat is 240 W/m²."
+      ],
+      "unit": "W/m²",
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": 80,
+          "message": "80 W/m² is het gereflecteerde deel. Geabsorbeerd wordt de overige 75%."
+        }
+      ]
+    },
+    {
+      "id": "09-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een planeet absorbeert netto 243 W/m² aan zonlicht en zendt 245 W/m² infrarood uit naar de ruimte. Wat is het getekende netto stralingssaldo van de planeet?",
+      "answer": -2,
+      "solution": [
+        "243 min 245 geeft −2 W/m². Het systeem verliest energie."
+      ],
+      "unit": "W/m²",
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Positief is een energieoverschot. Hier verlaat meer energie het systeem dan erin blijft."
+        }
+      ]
+    },
+    {
+      "id": "09-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een regionaal energiebudget houdt per vierkante meter gedurende 30 seconden constant 0,8 joule per seconde over. Hoeveel energie per vierkante meter wordt er in die tijd toegevoegd?",
+      "answer": 24,
+      "solution": [
+        "Per seconde komt er 0,8 J/m² bij. Over 30 seconden is dat 24 J/m²."
+      ],
+      "unit": "J/m²",
+      "hints": [
+        "Een watt is een joule per seconde."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": 0.8,
+          "message": "0,8 is de snelheid per seconde. Vermenigvuldig met het aantal seconden."
+        }
+      ]
+    },
+    {
+      "id": "09-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij een deel van het infraroodspectrum verschuift de hoogte van waaruit straling ontsnapt naar een koudere laag. Wat verandert er aanvankelijk bij die golflengten?",
+      "answer": "Er ontsnapt minder infrarood.",
+      "solution": [
+        "Een koudere laag straalt bij die golflengten minder uit."
+      ],
+      "choices": [
+        "Er ontsnapt meer infrarood.",
+        "Het zonlicht wordt sterker.",
+        "Er ontsnapt minder infrarood.",
+        "Er komt minder zonlicht binnen."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": "Er ontsnapt meer infrarood.",
+          "message": "De emissie hangt samen met de temperatuur van de stralende laag. Hier wordt die laag kouder."
+        }
+      ]
+    },
+    {
+      "id": "09-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke keten beschrijft een positieve terugkoppeling van waterdamp bij een eerste opwarming?",
+      "answer": "Opwarming, extra waterdamp, sterker broeikaseffect.",
+      "solution": [
+        "Meer waterdamp kan de oorspronkelijke opwarming versterken door zelf het infraroodverlies te beïnvloeden."
+      ],
+      "choices": [
+        "Opwarming, extra waterdamp, meer ontsnappend infrarood.",
+        "Opwarming, extra waterdamp, sterker broeikaseffect.",
+        "Opwarming, minder waterdamp, sterker broeikaseffect.",
+        "Afkoeling, meer waterdamp, zwakker broeikaseffect."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": "Opwarming, extra waterdamp, meer ontsnappend infrarood.",
+          "message": "Meer ontsnappend infrarood zou energieverlies opleveren en de eerste opwarming eerder afremmen."
+        }
+      ]
+    },
+    {
+      "id": "09-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk paar bevat een analyse van oude lucht, gevolgd door een proxy voor plaatselijke temperatuur?",
+      "answer": "CO₂ in luchtbellen, zuurstofisotopen in het ijs.",
+      "solution": [
+        "De luchtbellen bevatten lucht uit het verleden. De verhouding van zuurstofisotopen in het ijs geeft indirect temperatuurinformatie."
+      ],
+      "choices": [
+        "Pollen in sediment, methaan in ingesloten bellen.",
+        "Bellenvolume in ijs, omvang van een ijskap.",
+        "Laagdikte in de kern, zuurstof in droge lucht.",
+        "CO₂ in luchtbellen, zuurstofisotopen in het ijs."
+      ],
+      "topics": [
+        "ice-ages"
+      ],
+      "feedback": [
+        {
+          "answer": "Pollen in sediment, methaan in ingesloten bellen.",
+          "message": "Pollen zitten in een archief van vegetatie. Methaan in ingesloten bellen is een grootheid die je aan de oude lucht meet."
+        }
+      ]
+    },
+    {
+      "id": "09-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een laag ijs is 7800 jaar oud. De luchtbellen in die ijslaag sloten 420 jaar nadat de sneeuw viel. Hoeveel jaar oud is de ingesloten lucht?",
+      "answer": 7380,
+      "solution": [
+        "7800 min 420 geeft 7380 jaar."
+      ],
+      "unit": "jaar",
+      "topics": [
+        "ice-ages"
+      ],
+      "feedback": [
+        {
+          "answer": 8220,
+          "message": "Het gas werd later opgesloten. Zijn leeftijd in jaren vóór vandaag is kleiner."
+        }
+      ]
+    },
+    {
+      "id": "09-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ijslaag is precies 6200 jaar oud. De insluiting van de lucht vond 200 tot 500 jaar na de sneeuwval plaats. Wat is de jongste mogelijke leeftijd van de lucht?",
+      "answer": 5700,
+      "solution": [
+        "De jongste lucht volgt uit de langste vertraging. 6200 min 500 geeft 5700 jaar."
+      ],
+      "unit": "jaar",
+      "topics": [
+        "ice-ages"
+      ],
+      "feedback": [
+        {
+          "answer": 6000,
+          "message": "6000 is hier de oudste leeftijd. Een langere vertraging betekent jongere lucht."
+        }
+      ]
+    },
+    {
+      "id": "09-017",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meerkern bevat een verandering in pollen rond het einde van een droge periode. Leg uit hoe je kunt onderzoeken of de pollen een verandering in neerslag of temperatuur weerspiegelen.",
+      "answer": "Kies aanvullende indicatoren en vergelijk waar mogelijk met recente omstandigheden en archieven.",
+      "solution": [
+        "Vergelijk de recente pollen met gelijktijdige neerslag en temperatuur en zoek een tweede aanwijzing voor waterbeschikbaarheid, bijvoorbeeld oude waterstandsveranderingen. Controleer of brongebied, ouderdom en tijdsresolutie passen."
+      ],
+      "topics": [
+        "ice-ages"
+      ]
+    },
+    {
+      "id": "09-018",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze tijdschalen van kort naar lang. Neem de gegeven typische duren.",
+      "answer": [
+        "Hittegolf van een week",
+        "Vergelijking over 30 jaar",
+        "Reeks van 3000 jaar",
+        "IJstijdcyclus van circa 100.000 jaar"
+      ],
+      "solution": [
+        "Een week duurt minder dan een jaar. De veeljarige voorbeelden volgen als 30, 3000 en circa 100.000 jaar."
+      ],
+      "topics": [
+        "ice-ages"
+      ]
+    },
+    {
+      "id": "09-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke eerste stap verbindt een verandering in de aardbaan met veranderingen van grote noordelijke ijskappen?",
+      "answer": "Een verandering in het zomerse zonlicht op hoge breedte.",
+      "solution": [
+        "Hoeveel zonlicht een zomer op hoge breedte krijgt beïnvloedt hoeveel sneeuw uit de winter overblijft."
+      ],
+      "choices": [
+        "Een plotselinge toename van het oceaanzout.",
+        "Een onmiddellijke stijging van alle wereldtemperaturen.",
+        "Een verandering in het zomerse zonlicht op hoge breedte.",
+        "Een grotere aanvoer van koolstof uit vulkanen."
+      ],
+      "topics": [
+        "ice-ages"
+      ],
+      "feedback": [
+        {
+          "answer": "Een onmiddellijke stijging van alle wereldtemperaturen.",
+          "message": "De verdeling naar seizoen en breedtegraad is essentieel voor de smelt van sneeuw en ijs."
+        }
+      ]
+    },
+    {
+      "id": "09-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een onderzoeker vindt een trend die zelden in simulaties met alleen interne variatie voorkomt. Welk onderzoek volgt om te bepalen of extra broeikasgassen aan de trend hebben bijgedragen?",
+      "answer": "Vergelijk patronen bij verschillende opgelegde invloeden.",
+      "solution": [
+        "Vergelijk het waargenomen patroon met simulaties onder natuurlijke en menselijke invloeden en interne variatie."
+      ],
+      "choices": [
+        "Vergelijk patronen bij verschillende opgelegde invloeden.",
+        "Verkort de meetreeks tot de jaren met de grootste groei.",
+        "Bepaal alleen een nieuw normaal voor dezelfde reeks.",
+        "Bereken uitsluitend de afwijking in het laatste jaar."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "Bepaal alleen een nieuw normaal voor dezelfde reeks.",
+          "message": "Een nieuw nulpunt verandert de vermelde afwijkingen. Voor attributie toets je verwachte gevolgen van verschillende oorzaken."
+        }
+      ]
+    },
+    {
+      "id": "09-021",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je wilt extra zonnestraling onderscheiden van extra absorptie van uitgaand infrarood. Welke twee waarnemingen combineer je en hoe helpt die combinatie?",
+      "answer": "Vergelijk invallend zonlicht met uitgaand infrarood per golflengte.",
+      "solution": [
+        "Een toename van de aanvoer vanuit de zon moet in een langlopende zonnestralingsreeks op de juiste tijdschaal zichtbaar zijn. Bij extra absorptie onderzoek je veranderingen in het uitgaande spectrum op de golflengten die het gas absorbeert en houd je rekening met temperatuurreacties."
+      ],
+      "topics": [
+        "climate"
+      ]
+    },
+    {
+      "id": "09-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een model is de broeikasgasbijdrage +1,7 °C en de bijdrage van andere menselijke invloeden −0,5 °C. Hoe groot is de netto menselijke bijdrage in dit model? Rond af op één decimaal.",
+      "answer": 1.2,
+      "solution": [
+        "1,7 plus −0,5 geeft 1,2 °C."
+      ],
+      "unit": "°C",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 2.2,
+          "message": "De overige menselijke bijdrage koelt in dit voorbeeld af. Zij verlaagt de optelsom."
+        }
+      ]
+    },
+    {
+      "id": "09-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een oefenmodel heeft een netto menselijke bijdrage van +1,20 °C, een natuurlijke invloed van −0,15 °C en interne variatie van +0,05 °C. Schat de totale modelreactie door bijdragen op te tellen. Rond af op twee decimalen.",
+      "answer": 1.1,
+      "solution": [
+        "1,20 min 0,15 plus 0,05 geeft 1,10 °C."
+      ],
+      "unit": "°C",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 1.4,
+          "message": "Neem ook het minteken van de natuurlijke bijdrage mee."
+        }
+      ]
+    },
+    {
+      "id": "09-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een rapport geeft een waargenomen afwijking voor 2011–2020 en een geschatte menselijke bijdrage voor 2010–2019, beide ten opzichte van 1850–1900. Wat doe je vóór je een residu interpreteert?",
+      "answer": "Breng uitkomst en bijdrage op dezelfde perioden.",
+      "solution": [
+        "De basisperiode en de doelperiode moeten voor beide grootheden voldoende vergelijkbaar zijn."
+      ],
+      "choices": [
+        "Zet beide resultaten om van °C naar kelvin.",
+        "Gebruik alleen de cijfers met twee decimalen.",
+        "Verander alleen het nulpunt van de waarneming.",
+        "Breng uitkomst en bijdrage op dezelfde perioden."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "Zet beide resultaten om van °C naar kelvin.",
+          "message": "Een verschil van één graad Celsius is even groot als een verschil van één kelvin. De vergelijking vraagt om overeenkomende perioden."
+        }
+      ]
+    },
+    {
+      "id": "09-025",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "In een modelstudie blijkt een wereldtrend met meerdere combinaties van aerosolkoeling en broeikasgasopwarming te verenigen. Welke extra gegevens helpen om de mogelijke combinaties te beperken?",
+      "answer": "Gebruik waarnemingen die verschillend reageren op aerosolen en broeikasgassen.",
+      "solution": [
+        "Je kunt metingen van gereflecteerd zonlicht boven gebieden met veel aerosolen combineren met spectrale metingen van uitgaand infrarood en gegevens over wolken. Die waarnemingen helpen oorzaken te onderscheiden die in een gemiddelde oppervlaktetrend ongeveer op hetzelfde uitkomen."
+      ],
+      "topics": [
+        "climate"
+      ]
+    },
+    {
+      "id": "09-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Plaats deze onderzoekstappen in historische volgorde, de oudste eerst.",
+      "answer": [
+        "Fourier beschrijft de invloed van de atmosfeer",
+        "Foote vergelijkt verwarmde cilinders",
+        "Tyndall publiceert zijn absorptiemetingen",
+        "Arrhenius berekent een klimaateffect",
+        "Keeling start op Mauna Loa"
+      ],
+      "solution": [
+        "Fouriers eerste beschouwing is van 1824, Foote publiceerde in 1856, de bedoelde publicatie van Tyndall is van 1861, Arrhenius publiceerde in 1896 en Keelings meetreeks begon in 1958."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ]
+    },
+    {
+      "id": "09-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke proef kan verschillen in absorptie van langgolvige straling tussen afzonderlijke gassen rechtstreeks meten?",
+      "answer": "Meet infraroodtransmissie door dezelfde buis met verschillende gassen.",
+      "solution": [
+        "Een vaste buis en bron maken het verschil in doorgelaten infrarood bij wisselen van het gas zichtbaar."
+      ],
+      "choices": [
+        "Bepaal de gemiddelde temperatuur van twee buitenstations.",
+        "Meet infraroodtransmissie door dezelfde buis met verschillende gassen.",
+        "Tel de wintermaanden waarin twee glazen cilinders even warm zijn.",
+        "Vergelijk verschillen in het zonlicht dat op twee erven valt."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ],
+      "feedback": [
+        {
+          "answer": "Tel de wintermaanden waarin twee glazen cilinders even warm zijn.",
+          "message": "Temperatuur hangt in zo’n opstelling ook af van uitwisseling van warmte met de omgeving."
+        }
+      ]
+    },
+    {
+      "id": "09-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een historische analyse rapporteert voor een oefenvoorbeeld een verandering van 0,004 °C per jaar. Hoeveel is dat per decennium als het tempo constant is? Rond af op twee decimalen.",
+      "answer": 0.04,
+      "solution": [
+        "Vermenigvuldig 0,004 °C per jaar met tien jaar. Dat geeft 0,04 °C."
+      ],
+      "unit": "°C per decennium",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Een decennium telt tien jaar. De aangehouden omrekenfactor is tien."
+        }
+      ]
+    },
+    {
+      "id": "09-029",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetvenster bevat jaarafwijkingen van −0,3, −0,1 en +0,1 °C. Wat is hun ongewogen gemiddelde? Rond af op twee decimalen.",
+      "answer": -0.1,
+      "solution": [
+        "De som is −0,3 °C. Met drie jaren is het gemiddelde −0,10 °C."
+      ],
+      "unit": "°C",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": -0.3,
+          "message": "−0,3 °C is hier de som. Deel ook nog door drie."
+        }
+      ]
+    },
+    {
+      "id": "09-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De gemiddelde afwijking van een venster is −0,10 °C ten opzichte van referentie R. Referentie S ligt 0,25 °C hoger. Wat wordt de afwijking ten opzichte van S? Rond af op twee decimalen.",
+      "answer": -0.35,
+      "solution": [
+        "−0,10 min 0,25 geeft −0,35 °C."
+      ],
+      "unit": "°C",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.15,
+          "message": "Trek de verschuiving in de referentie af. Er is vergeleken met een warmere basis."
+        }
+      ]
+    },
+    {
+      "id": "09-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee vensters hebben middeljaren die 30 jaar uit elkaar liggen. Het verschil in gemiddelde temperatuur tussen de vensters is +0,53 °C. Wat is het stijgingstempo uit deze twee gemiddelden? Rond af op twee decimalen.",
+      "answer": 0.18,
+      "solution": [
+        "Dertig jaar is drie decennia. 0,53 gedeeld door drie is afgerond 0,18 °C per decennium."
+      ],
+      "unit": "°C per decennium",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.02,
+          "message": "Dit is ongeveer het verschil per jaar. Voor een verschil per decennium deel je door drie."
+        }
+      ]
+    },
+    {
+      "id": "09-032",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een vroeg venster heeft een gemiddelde van −0,10 °C. In het late venster zijn de waarden +0,3, +0,6 en +0,4 °C. Hoe groot is het temperatuurverschil tussen de vensters als je +0,6 °C weglaat? Rond af op twee decimalen.",
+      "answer": 0.45,
+      "solution": [
+        "Na het weglaten is het late gemiddelde 0,35 °C. Trek −0,10 °C af. Dat geeft +0,45 °C."
+      ],
+      "unit": "°C",
+      "tolerance": 1e-06,
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": 0.35,
+          "message": "0,35 °C is het nieuwe late gemiddelde. Trek vervolgens ook het vroege gemiddelde af."
+        }
+      ]
+    },
+    {
+      "id": "09-033",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een leerling schat opwarming met twee driejaarsvensters en rapporteert daarna ook de uitkomst met één jaar minder. Wat heeft deze tweede schatting onderzocht?",
+      "answer": "Hoe gevoelig de schatting is voor de vensterkeuze.",
+      "solution": [
+        "Door één jaar weg te laten zie je hoe sterk de schatting afhangt van dat jaar in het korte venster."
+      ],
+      "choices": [
+        "Of de aardbaan veranderde.",
+        "Of de ijking overal gelijk was.",
+        "Hoe gevoelig de schatting is voor de vensterkeuze.",
+        "Hoe nauwkeurig de satelliet de aarde observeerde."
+      ],
+      "topics": [
+        "climate"
+      ],
+      "feedback": [
+        {
+          "answer": "Of de ijking overal gelijk was.",
+          "message": "Een controle op ijking vraagt om referentiemetingen. Hier verandert alleen de keuze van jaren."
+        }
+      ]
+    },
+    {
+      "id": "09-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Zes jaartemperaturen en zes CO₂-metingen geven in elk van beide reeksen een stijging. Bedenk één meting die kan helpen onderscheid te maken tussen extra zonne-energie en versterkte absorptie van infrarood. Benoem wat je verwacht.",
+      "answer": "Meet bijvoorbeeld invallend zonlicht en vergelijk de ontwikkeling met de sterkte van het veronderstelde effect.",
+      "solution": [
+        "Als een toename van de zon de opwarming aandrijft, moet met het oog op de benodigde hoeveelheid energie een passende stijging in de gemeten zonnestraling zichtbaar zijn. Je kunt daarnaast onderzoeken of het uitgaande infraroodspectrum verandert op de golflengten waar CO₂ absorbeert. De zes jaargetallen zelf beschrijven veranderingen in de twee reeksen."
+      ],
+      "topics": [
+        "greenhouse-effect"
+      ]
+    }
+  ]
+}

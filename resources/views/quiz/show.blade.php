@@ -60,7 +60,7 @@
                         @elseif ($question->isMultiple())
                             <div class="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2">
                                 @foreach ($question->parts() as $i => $part)
-                                    <div class="flex items-center gap-2">
+                                    <div class="flex max-w-full flex-wrap items-center gap-2">
                                         <label for="q-{{ $question->id }}-{{ $i }}" class="font-serif text-ink">{{ $part['label'] }} =</label>
                                         <input id="q-{{ $question->id }}-{{ $i }}" type="text" name="answers[{{ $question->id }}][{{ $part['label'] }}]"
                                                inputmode="{{ $question->inputMode($part['type'] ?? 'numeric') }}" autocomplete="off" spellcheck="false"
@@ -72,7 +72,7 @@
                                 @endforeach
                             </div>
                         @else
-                        <div class="mt-4 flex items-center gap-2">
+                        <div class="mt-4 flex flex-wrap items-center gap-2">
                             @if ($question->unit === '€')
                                 <span class="text-muted">€</span>
                             @endif

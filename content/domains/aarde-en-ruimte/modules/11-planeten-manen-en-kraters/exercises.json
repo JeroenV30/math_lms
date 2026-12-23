@@ -1,0 +1,807 @@
+{
+  "exercises": [
+    {
+      "id": "11-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een proefcamera brengt op Mars een rechthoek van 200 km bij 300 km in beeld. Hoe groot is de beeldvoetafdruk in dit model?",
+      "answer": 60000,
+      "solution": [
+        "Vermenigvuldig de twee lengtes. De oppervlakte is 60.000 km²."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "km²",
+      "hints": [
+        "Welke eenheid ontstaat als je km met km vermenigvuldigt?"
+      ],
+      "feedback": [
+        {
+          "answer": 500,
+          "message": "Je telt de zijden op. Voor een oppervlakte vermenigvuldig je lengte en breedte."
+        }
+      ]
+    },
+    {
+      "id": "11-002",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een opname beslaat 72.000 km² van een modelplaneet met een totale oppervlakte van 144 miljoen km². Hoeveel procent is in beeld? Rond af op twee decimalen.",
+      "answer": 0.05,
+      "solution": [
+        "Deel de beeldvoetafdruk door het totaal en vermenigvuldig met 100. Dat geeft 0,05 procent."
+      ],
+      "topics": [
+        "scale",
+        "observation"
+      ],
+      "unit": "%",
+      "tolerance": 0.00001,
+      "hints": [
+        "Bereken eerst welk deel van het geheel de opname laat zien."
+      ],
+      "feedback": [
+        {
+          "answer": 0.0005,
+          "message": "Dit is de fractie van het geheel. Vermenigvuldig de fractie met 100 voor procenten."
+        }
+      ]
+    },
+    {
+      "id": "11-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een sonde heeft kraters gefotografeerd in een korte strook op de evenaar. Welke conclusie volgt rechtstreeks?",
+      "answer": "Kraters komen voor in het gefotografeerde deel.",
+      "solution": [
+        "De beelden documenteren lokale kraters. Voor uitspraken over andere breedten heb je beeldgegevens van die gebieden nodig."
+      ],
+      "topics": [
+        "craters",
+        "observation"
+      ],
+      "choices": [
+        "Kraters komen voor in het gefotografeerde deel.",
+        "Op hogere breedte liggen evenveel kraters per km².",
+        "De gefotografeerde kraters zijn gevormd in één periode.",
+        "Van de evenaar kun je de hele planeet dateren."
+      ],
+      "feedback": [
+        {
+          "answer": "Op hogere breedte liggen evenveel kraters per km².",
+          "message": "De strook geeft geen informatie over het aantal kraters op hogere breedten."
+        }
+      ]
+    },
+    {
+      "id": "11-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een modelplaneet heeft driemaal de straal van een andere bolvormige planeet. Hoeveel keer zo groot is het volume?",
+      "answer": 27,
+      "solution": [
+        "De straalverhouding komt drie keer in het volume voor. Drie tot de derde macht is 27."
+      ],
+      "topics": [
+        "planets",
+        "scale"
+      ],
+      "unit": "keer",
+      "hints": [
+        "Reken met de derde macht van de straalverhouding."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Negen is de factor voor een oppervlak. Een volume heeft drie afmetingen."
+        }
+      ]
+    },
+    {
+      "id": "11-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bolvormige planeet heeft tweemaal de straal en tienmaal de massa van een vergelijkingsplaneet. Hoe groot is haar gemiddelde dichtheid gedeeld door die van de vergelijkingsplaneet? Rond af op twee decimalen.",
+      "answer": 1.25,
+      "solution": [
+        "Het volume wordt acht keer zo groot. Deel de massaverhouding 10 door 8. De dichtheidsverhouding is 1,25."
+      ],
+      "topics": [
+        "planets",
+        "bulk-density"
+      ],
+      "unit": "keer",
+      "tolerance": 0.00001,
+      "hints": [
+        "Reken eerst uit hoeveel keer zo groot het volume is."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Je deelt hier door de verhouding van de stralen. De dichtheid is massa gedeeld door volume."
+        }
+      ]
+    },
+    {
+      "id": "11-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee sondes bewegen op cirkels met gelijke straal, elk rond een andere planeet. Hun baanperioden zijn 6 uur en 18 uur. Hoeveel keer zo groot is de massa van de planeet rond de kortste baanperiode? Verwaarloos de sondemassa’s.",
+      "answer": 9,
+      "solution": [
+        "De sonde met de kleinste periode gaat driemaal zo snel. Bij gelijke baanstraal is de vereiste versnelling negenmaal zo groot. Hetzelfde geldt voor de planeetmassa."
+      ],
+      "topics": [
+        "planets",
+        "scale"
+      ],
+      "unit": "keer",
+      "hints": [
+        "Vergelijk de versnelling bij gelijke baanstraal."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie is de snelheidsfactor. De versnelling op de cirkelbaan hangt af van het kwadraat van de snelheid."
+        }
+      ]
+    },
+    {
+      "id": "11-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een proefmodel heeft een massa van 9 miljard kg en een volume van 3 miljoen m³. Wat is de gemiddelde dichtheid?",
+      "answer": 3000,
+      "solution": [
+        "Deel 9.000.000.000 kg door 3.000.000 m³. Dat geeft 3000 kg/m³."
+      ],
+      "topics": [
+        "bulk-density",
+        "scale"
+      ],
+      "unit": "kg/m³",
+      "hints": [
+        "Schrijf miljard en miljoen als veelvouden van duizend."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Bij het schrappen van de miljoenen blijft er nog een factor duizend over."
+        }
+      ]
+    },
+    {
+      "id": "11-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Twee modellen leveren dezelfde massa en buitenstraal voor een planeet. Het eerste model heeft een compacte kern. Welke nieuwe meting helpt direct om de verdeling van massa te toetsen?",
+      "answer": "Afwijkingen in de baan van een sonde rond de planeet.",
+      "solution": [
+        "Afwijkingen van een eenvoudig zwaartekrachtsveld geven informatie over de verdeling van massa."
+      ],
+      "topics": [
+        "bulk-density",
+        "planets"
+      ],
+      "choices": [
+        "Een tweede bepaling van de totale massa.",
+        "Een schatting van het aantal zichtbare stormen.",
+        "Afwijkingen in de baan van een sonde rond de planeet.",
+        "De helderheid van één wolkenband op één tijdstip."
+      ],
+      "feedback": [
+        {
+          "answer": "Een tweede bepaling van de totale massa.",
+          "message": "De totale massa is in beide modellen gelijk. Zoek een meting die verandert als massa anders is verdeeld."
+        }
+      ]
+    },
+    {
+      "id": "11-009",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Drie bolvormige modelwerelden hebben dezelfde massa en een verschillende straal. Zet ze op volgorde van gemiddelde dichtheid, met de hoogste dichtheid eerst.",
+      "answer": [
+        "Straal 1000 km",
+        "Straal 1500 km",
+        "Straal 2000 km"
+      ],
+      "solution": [
+        "Bij gelijke massa heeft de kleinste bol het kleinste volume en daarmee de hoogste dichtheid."
+      ],
+      "topics": [
+        "bulk-density",
+        "scale"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Straal 2000 km",
+            "Straal 1500 km",
+            "Straal 1000 km"
+          ],
+          "message": "Bij dezelfde massa verlaagt een groter volume de dichtheid."
+        }
+      ]
+    },
+    {
+      "id": "11-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Gebruik voor een model van Io een omlooptijd van 1,8 dagen. Hoeveel dagen duren vier omlopen? Rond af op één decimaal.",
+      "answer": 7.2,
+      "solution": [
+        "Vermenigvuldig één omlooptijd met vier. De vier omlopen duren 7,2 dagen."
+      ],
+      "topics": [
+        "planetary-moons",
+        "orbits"
+      ],
+      "unit": "dagen",
+      "tolerance": 0.00001,
+      "hints": [
+        "Vermenigvuldig het aantal omlopen met de duur van één omloop."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier is het aantal omlopen. Elke omloop duurt 1,8 dagen."
+        }
+      ]
+    },
+    {
+      "id": "11-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een binnenmaan doet in een model 2 dagen over één omloop en een buitenmaan 8 dagen. Hoeveel banen legt de binnenmaan af tijdens drie omlopen van de buitenmaan?",
+      "answer": 12,
+      "solution": [
+        "Drie omlopen van de buitenmaan duren 24 dagen. Deel die tijd door 2 dagen per omloop van de binnenmaan."
+      ],
+      "topics": [
+        "planetary-moons",
+        "orbits"
+      ],
+      "unit": "omlopen",
+      "hints": [
+        "Bereken eerst de verstreken tijd."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier binnenomlopen horen bij één buitenomloop. De buitenmaan legt hier drie omlopen af."
+        }
+      ]
+    },
+    {
+      "id": "11-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke omstandigheid draagt bij aan voortdurende getijdenverwarming op Io?",
+      "answer": "Variërende vervorming tijdens de omloop om Jupiter.",
+      "solution": [
+        "De variatie in de getijdenvervorming geeft iedere cyclus gelegenheid om bewegingsenergie als warmte af te geven."
+      ],
+      "topics": [
+        "planetary-moons",
+        "tides"
+      ],
+      "choices": [
+        "Een magneetveld zonder verandering in de tijd.",
+        "Een perfect cirkelvormige baan met een vast getijdenpatroon.",
+        "Het verdwijnen van de invloed van naburige manen.",
+        "Variërende vervorming tijdens de omloop om Jupiter."
+      ],
+      "feedback": [
+        {
+          "answer": "Een perfect cirkelvormige baan met een vast getijdenpatroon.",
+          "message": "Een vervorming die in het eenvoudige model op dezelfde plaats en even groot blijft, levert die cyclische afgifte niet op."
+        }
+      ]
+    },
+    {
+      "id": "11-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Op dag 18 ligt de rand van een lava-afzetting 24 km verder dan op dag 10. Hoe groot is de gemiddelde netto uitbreiding van de rand per dag?",
+      "answer": 3,
+      "solution": [
+        "Tussen dag 10 en dag 18 liggen acht dagen. Deel 24 km door acht dagen."
+      ],
+      "topics": [
+        "planetary-moons",
+        "observation"
+      ],
+      "unit": "km per dag",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Acht is het tijdsverschil in dagen. Voor de uitbreiding per dag deel je de afstand door die tijd."
+        }
+      ]
+    },
+    {
+      "id": "11-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Welke eigenschap van een laag onder het ijs is het meest direct relevant voor een geïnduceerde magnetische respons bij Europa?",
+      "answer": "Het elektrisch geleidingsvermogen.",
+      "solution": [
+        "Een veranderend extern magneetveld kan stromen opwekken in geleidend materiaal. Die stromen dragen bij aan het gemeten veld."
+      ],
+      "topics": [
+        "planetary-moons",
+        "observation"
+      ],
+      "choices": [
+        "De zichtbare kleur van de laag.",
+        "Het elektrisch geleidingsvermogen.",
+        "De hoeveelheid kraters op de laag.",
+        "De helderheid van Europa aan de hemel."
+      ],
+      "feedback": [
+        {
+          "answer": "De hoeveelheid kraters op de laag.",
+          "message": "Een kratertelling beschrijft de buitenkant. Een geïnduceerd veld hangt af van elektrische stromen in een geleidende laag."
+        }
+      ]
+    },
+    {
+      "id": "11-015",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een magnetische meting bij een ijsmaan past bij een geleidende laag. Leg uit waarom een meting van de vormverandering tijdens de baan de interpretatie kan aanscherpen.",
+      "answer": "Onafhankelijke meting, vervorming en mechanische ontkoppeling.",
+      "solution": [
+        "Een vloeibare laag kan het buitenste ijs mechanisch anders laten reageren op getijden dan een geheel vaste ondergrond. Een meting van die vervorming toetst een tweede gevolg van het oceaanmodel. Zo helpt zij magnetische modellen onderscheiden die een vergelijkbaar signaal geven."
+      ],
+      "topics": [
+        "planetary-moons",
+        "observation"
+      ]
+    },
+    {
+      "id": "11-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een maan ligt een groep kleine kommen in een rij binnen een afzetting die vanuit een grote verse krater loopt. Welke herkomst is het meest aannemelijk?",
+      "answer": "Secundaire inslagen uit dezelfde hoofdinslag.",
+      "solution": [
+        "De ligging in een keten en het verband met de afzetting passen bij materiaal dat bij de grotere inslag werd weggeslingerd."
+      ],
+      "topics": [
+        "craters",
+        "observation"
+      ],
+      "choices": [
+        "Plaatselijke inzakkingen door ijsverlies.",
+        "Afzonderlijke primaire inslagen verspreid over lange tijd.",
+        "Secundaire inslagen uit dezelfde hoofdinslag.",
+        "Oude vulkanische openingen die ongeveer rond zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Afzonderlijke primaire inslagen verspreid over lange tijd.",
+          "message": "Onafhankelijke inslagen geven minder reden om een rij te verwachten die met het materiaal van één grote krater samenvalt."
+        }
+      ]
+    },
+    {
+      "id": "11-017",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de geologische gebeurtenissen in volgorde, oudste eerst.",
+      "answer": [
+        "Vorming van de grote krater",
+        "Afzetting van de lavalaag",
+        "Vorming van de kleine krater"
+      ],
+      "solution": [
+        "De lava bedekt de grote kraterrand. De kleine krater doorsnijdt de lava en kwam als laatste."
+      ],
+      "topics": [
+        "craters",
+        "stratigraphy"
+      ],
+      "context": "Een lavalaag bedekt de rand van een grote krater. Een kleine krater doorsnijdt die laag.",
+      "feedback": [
+        {
+          "answer": [
+            "Afzetting van de lavalaag",
+            "Vorming van de grote krater",
+            "Vorming van de kleine krater"
+          ],
+          "message": "De lavalaag kan de kraterrand pas bedekken nadat die rand is gevormd."
+        }
+      ]
+    },
+    {
+      "id": "11-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een vlak terrein meet je een schaduw van 480 m vanaf een kraterrand. De zon staat 45° hoog en tan(45°) is 1. Hoe hoog steekt de rand uit boven het uiteinde van de schaduw?",
+      "answer": 480,
+      "solution": [
+        "Vermenigvuldig de horizontale lengte met de tangens van de zonshoogte. De hoogte is hier even groot als de schaduwlengte."
+      ],
+      "topics": [
+        "craters",
+        "scale"
+      ],
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Bij 45° zijn de twee rechthoekszijden even lang. De hoogte is gelijk aan de schaduwlengte."
+        }
+      ]
+    },
+    {
+      "id": "11-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een modelbeeld is een krater 36 pixels breed. Eén pixel komt ter plaatse overeen met 125 m. Hoe groot is de diameter?",
+      "answer": 4500,
+      "solution": [
+        "Vermenigvuldig 36 pixels met 125 m per pixel."
+      ],
+      "topics": [
+        "craters",
+        "scale"
+      ],
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 3000,
+          "message": "Controleer welke schaal per pixel in de vraag staat. Vermenigvuldig de schaal met alle 36 pixels."
+        }
+      ]
+    },
+    {
+      "id": "11-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Krater C snijdt door rand A. Lavavlakte B bedekt rand A op een andere plek. C en B raken elkaar nergens. Welke conclusie is zeker?",
+      "answer": "A is ouder dan B en C.",
+      "solution": [
+        "A bestond bij de vorming van C en bij het afzetten van B. De volgorde tussen B en C blijft open."
+      ],
+      "topics": [
+        "craters",
+        "stratigraphy"
+      ],
+      "choices": [
+        "A is ouder dan B en C.",
+        "B is ouder dan A en C.",
+        "A en C zijn even oud.",
+        "B en C ontstonden gelijktijdig."
+      ],
+      "feedback": [
+        {
+          "answer": "B en C ontstonden gelijktijdig.",
+          "message": "Een ontbrekend contact betekent dat de onderlinge volgorde open is. Gelijktijdigheid vraagt eigen bewijs."
+        }
+      ]
+    },
+    {
+      "id": "11-021",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een maanstructuur lijkt bij hoge zon donker en rond. Bedenk twee aanvullende waarnemingen om te onderzoeken of zij een inslagkrater is.",
+      "answer": "Hoogteprofiel of strijklicht, en patroon van uitgeworpen materiaal.",
+      "solution": [
+        "Meet of de structuur een kom en verhoogde rand heeft, bijvoorbeeld met een hoogteprofiel of een opname met strijklicht. Zoek naar een samenhangende afzetting die vanaf de vermoedelijke rand naar buiten loopt."
+      ],
+      "topics": [
+        "craters",
+        "observation"
+      ]
+    },
+    {
+      "id": "11-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetvak van 36.000 km² bevat 108 kraters die aan je diameterdrempel voldoen. Hoeveel zijn er per 1000 km²?",
+      "answer": 3,
+      "solution": [
+        "Het vak bevat 36 delen van 1000 km². Deel 108 door 36."
+      ],
+      "topics": [
+        "craters",
+        "crater-dating"
+      ],
+      "unit": "per 1000 km²",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "36 is het aantal eenheden van 1000 km². Deel het totale aantal kraters door die 36."
+        }
+      ]
+    },
+    {
+      "id": "11-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Je telt in terrein X 54 kraters op 9000 km² en in terrein Y 45 op 15.000 km², met hetzelfde criterium. Hoe groot is de dichtheid van X gedeeld door de dichtheid van Y? Rond af op één decimaal.",
+      "answer": 2,
+      "solution": [
+        "X telt 6 kraters per 1000 km² en Y telt er 3. De dichtheidsverhouding is 2,0."
+      ],
+      "topics": [
+        "craters",
+        "crater-dating"
+      ],
+      "unit": "keer",
+      "tolerance": 0.00001,
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "Dit is de verhouding tussen de ruwe aantallen. De terreinen hebben verschillende oppervlakten."
+        }
+      ]
+    },
+    {
+      "id": "11-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetvak bevat 25 kraters en een tweede even groot vak bevat er 30. Schat de relatieve telspreiding van het eerste vak als de wortel van het aantal gedeeld door het aantal zelf. Geef het antwoord als percentage, op één decimaal.",
+      "answer": 20,
+      "solution": [
+        "De wortel van 25 is 5. Deel 5 door 25 en vermenigvuldig met 100. Dat geeft 20,0 procent."
+      ],
+      "topics": [
+        "craters",
+        "crater-dating"
+      ],
+      "unit": "%",
+      "tolerance": 0.00001,
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Vijf is de orde van grootte van de spreiding in kraters. Deel die nog door het aantal en zet om naar procenten."
+        }
+      ]
+    },
+    {
+      "id": "11-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Eén kaart geeft betrouwbare diameters vanaf 1 km. Een tweede kaart geeft die pas vanaf 4 km. Welke vergelijking gebruikt beide kaarten verantwoord?",
+      "answer": "Tel vanaf 4 km in beide gebieden.",
+      "solution": [
+        "Vanaf 4 km is de detectie op beide kaarten betrouwbaar en gebruik je één vaste drempel."
+      ],
+      "topics": [
+        "crater-dating",
+        "observation"
+      ],
+      "choices": [
+        "Tel vanaf 1 km in beide gebieden.",
+        "Tel vanaf 1 km in het scherpe en vanaf 4 km in het grove beeld.",
+        "Tel in beide gebieden zonder ondergrens.",
+        "Tel vanaf 4 km in beide gebieden."
+      ],
+      "feedback": [
+        {
+          "answer": "Tel vanaf 1 km in het scherpe en vanaf 4 km in het grove beeld.",
+          "message": "Verschillende ondergrenzen tellen verschillende populaties. Kies de ondergrens die op beide beelden betrouwbaar wordt bereikt."
+        }
+      ]
+    },
+    {
+      "id": "11-026",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Een referentieterrein van 600 miljoen jaar oud heeft 12 kraters per 1000 km² boven een vaste drempel. Een vergelijkbaar terrein heeft 7 per 1000 km². Hoeveel miljoen jaar oud is het tweede terrein in een model met constante vormingssnelheid en volledig behoud?",
+      "answer": 350,
+      "solution": [
+        "Elke krater per 1000 km² staat in dit model voor 50 miljoen jaar. Zeven zulke eenheden komen overeen met 350 miljoen jaar."
+      ],
+      "topics": [
+        "crater-dating",
+        "radiometric-dating"
+      ],
+      "unit": "miljoen jaar",
+      "feedback": [
+        {
+          "answer": 700,
+          "message": "Het ijkpunt geeft 600 gedeeld door 12, dus 50 miljoen jaar per dichtheidseenheid."
+        }
+      ]
+    },
+    {
+      "id": "11-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een laboratorium dateert een losse steen op een gladde basaltvlakte. Welke bevinding maakt de datum het meest geschikt als ijkpunt voor de telling op die vlakte?",
+      "answer": "De steen komt petrologisch overeen met het basalt van de gekarteerde laag.",
+      "solution": [
+        "De overeenkomst helpt de herkomst van de steen aan de laag koppelen. Dan kan de laboratoriumdatum informatie geven over het begin van de telling op die eenheid."
+      ],
+      "topics": [
+        "crater-dating",
+        "radiometric-dating"
+      ],
+      "choices": [
+        "De steen is zwaarder dan het meeste andere materiaal.",
+        "De steen komt petrologisch overeen met het basalt van de gekarteerde laag.",
+        "De vindplaats ligt ver van de rand van het meetvak.",
+        "Een oudere krater is vanaf de vindplaats goed zichtbaar."
+      ],
+      "feedback": [
+        {
+          "answer": "De vindplaats ligt ver van de rand van het meetvak.",
+          "message": "De positie binnen het meetvak sluit een aanvoer van elders niet uit. De geologische herkomst is doorslaggevend."
+        }
+      ]
+    },
+    {
+      "id": "11-028",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Zet de gebeurtenissen chronologisch, de vroegste eerst.",
+      "answer": [
+        "Mariner 4 passeert Mars",
+        "Mariner 9 bereikt een baan rond Mars",
+        "Voyager 1 fotografeert actieve pluimen bij Io"
+      ],
+      "solution": [
+        "De betrokken jaren zijn 1965, 1971 en 1979."
+      ],
+      "topics": [
+        "observation",
+        "planets"
+      ],
+      "context": "Mariner 9 ging in 1971 in een baan rond Mars. Voyager 1 bezocht Jupiter in 1979. Mariner 4 fotografeerde Mars in 1965.",
+      "feedback": [
+        {
+          "answer": [
+            "Mariner 9 bereikt een baan rond Mars",
+            "Mariner 4 passeert Mars",
+            "Voyager 1 fotografeert actieve pluimen bij Io"
+          ],
+          "message": "De eerste Marsbeelden van Mariner 4 stammen uit 1965. Mariner 9 volgde in 1971."
+        }
+      ]
+    },
+    {
+      "id": "11-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een orbiter brengt 75 procent van een oppervlak van 144 miljoen km² in kaart. Hoe groot is het gekarteerde oppervlak?",
+      "answer": 108,
+      "solution": [
+        "Bereken drie vierde van 144 miljoen km². De uitkomst is 108 miljoen km²."
+      ],
+      "topics": [
+        "observation",
+        "scale"
+      ],
+      "unit": "miljoen km²",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "36 miljoen km² is het ongekarteerde kwart. Er is drie keer zoveel in kaart gebracht."
+        }
+      ]
+    },
+    {
+      "id": "11-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetvak van 50 km bij 30 km bevat 6 kraters van 4 km of groter. Hoe groot is hun dichtheid per 1000 km²? Rond af op één decimaal.",
+      "answer": 4,
+      "solution": [
+        "Het vak beslaat 1500 km². Deel 6 door 1,5, het aantal blokken van 1000 km²."
+      ],
+      "topics": [
+        "crater-dating",
+        "scale"
+      ],
+      "unit": "per 1000 km²",
+      "tolerance": 0.00001,
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes is het aantal in het werkelijke meetvak. Normaliseer naar 1000 km²."
+        }
+      ]
+    },
+    {
+      "id": "11-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een modelkaart bevat op 2500 km² vijf grote kraters. Je verwerpt één twijfelgeval. Hoe groot is de dichtheid van de overblijvende grote kraters per 1000 km²? Rond af op één decimaal.",
+      "answer": 1.6,
+      "solution": [
+        "Na het weglaten van één kandidaat blijven vier kraters over. Vier gedeeld door 2,5 geeft 1,6."
+      ],
+      "topics": [
+        "crater-dating",
+        "scale"
+      ],
+      "unit": "per 1000 km²",
+      "tolerance": 0.00001,
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Twee is de dichtheid voordat je het twijfelgeval weglaat."
+        }
+      ]
+    },
+    {
+      "id": "11-032",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een tekort aan kleine kraters valt precies samen met een strook slecht belichte opnamen. Welk onderzoek toetst het meest direct of het tekort door de detectie komt?",
+      "answer": "Neem dezelfde strook opnieuw op met geschikte verlichting en resolutie.",
+      "solution": [
+        "Een beter beeld van dezelfde plaats houdt het terrein vast terwijl de herkenbaarheid verandert. Zo toets je of kraters eerder werden gemist."
+      ],
+      "topics": [
+        "crater-dating",
+        "observation"
+      ],
+      "choices": [
+        "Meet alleen de oppervlakte van die strook opnieuw.",
+        "Kies tien grotere kraters op een andere maan.",
+        "Neem dezelfde strook opnieuw op met geschikte verlichting en resolutie.",
+        "Dateer een steen uit een willekeurige krater elders."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet alleen de oppervlakte van die strook opnieuw.",
+          "message": "De oppervlaktemeting kan de noemer verbeteren. Je moet juist de herkenbaarheid van de kraters onder andere omstandigheden vergelijken."
+        }
+      ]
+    },
+    {
+      "id": "11-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een nieuw beeld laat zien dat een gladde bodem een oude kraterrand overdekt en zelf weinig kleine kraters bevat. Formuleer een testbare vervolgvraag over wat het lage aantal veroorzaakt.",
+      "answer": "Bedekking, verborgen kleine kraters of detectie, gecontroleerde waarneming.",
+      "solution": [
+        "Vraag bijvoorbeeld of het tekort ook zichtbaar blijft op beter belichte beelden met een resolutie waarop beide terreinen dezelfde minimumdiameter halen. Een scherp contact dat de laag over oudere kleine kraters heen volgt, geeft afzonderlijke steun aan bedekking."
+      ],
+      "topics": [
+        "crater-dating",
+        "stratigraphy"
+      ]
+    }
+  ]
+}

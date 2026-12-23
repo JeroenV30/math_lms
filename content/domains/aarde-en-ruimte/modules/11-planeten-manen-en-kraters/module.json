@@ -3,19 +3,147 @@
   "slug": "planeten-manen-en-kraters",
   "title": "Planeten, manen en kraters",
   "part": 4,
-  "status": "planned",
-  "historical_period": "Zeventiende eeuw tot heden",
+  "status": "available",
+  "historical_period": "Ruimtevaart sinds 1965",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 185,
   "prerequisites": [
     10
   ],
   "topics": [
     "planets",
     "craters",
-    "scale"
+    "scale",
+    "bulk-density",
+    "planetary-moons",
+    "crater-dating"
   ],
   "core_question": "Wat vertellen de kraters op een oppervlak over zijn leeftijd?",
-  "summary": "De terrestrische planeten en gasreuzen, manen en ruimtemissies, en de datering van oppervlakken door kratertelling.",
-  "lessons": []
+  "summary": "Van de eerste scherpe Marsbeelden tot de oceaan onder het ijs van Europa. Je leest sporen van inslagen, vergelijkt kratertellingen en onderzoekt wanneer ze als geologische klok werken.",
+  "learning_goals": [
+    "Je kunt de oppervlakte van een beeldveld schatten en aangeven voor welk gebied een waarneming geldt.",
+    "Je kunt uit massa en straal een gemiddelde dichtheid berekenen en uitleggen wat die over de samenstelling van een planeet vertelt.",
+    "Je kunt getijdenverwarming op Io verklaren en de magnetische aanwijzing voor een oceaan onder Europa duiden.",
+    "Je kunt uit kratervormen, ejecta en doorsnijdingen een relatieve geologische volgorde afleiden.",
+    "Je kunt kratertellingen per oppervlakte bij een gedeelde diameterdrempel vergelijken en uitleggen wanneer een telling een geijkte leeftijd oplevert."
+  ],
+  "glossary": [
+    {
+      "term": "Rotsplaneet",
+      "definition": "Planeet met een vast oppervlak en een groot aandeel gesteente en metaal."
+    },
+    {
+      "term": "Gasreus",
+      "definition": "Grote planeet met omvangrijke lagen die vooral uit waterstof en helium bestaan."
+    },
+    {
+      "term": "IJsreus",
+      "definition": "Grote planeet met volgens inwendige modellen relatief veel stoffen zoals water, ammoniak en methaan."
+    },
+    {
+      "term": "Gemiddelde dichtheid",
+      "definition": "Totale massa gedeeld door het volume binnen de afgesproken begrenzing."
+    },
+    {
+      "term": "Baanresonantie",
+      "definition": "Terugkerende samenhang tussen banen waarbij een combinatie van baanhoeken binnen een beperkt bereik blijft."
+    },
+    {
+      "term": "Getijdenverwarming",
+      "definition": "Warmteproductie door energieverlies tijdens herhaalde getijdenvervorming van een lichaam."
+    },
+    {
+      "term": "Ejecta",
+      "definition": "Materiaal dat bij een inslag uit de krater wordt weggeworpen."
+    },
+    {
+      "term": "Secundaire krater",
+      "definition": "Krater die ontstaat als uitgeworpen materiaal afkomstig van een eerdere inslag opnieuw inslaat."
+    },
+    {
+      "term": "Cumulatieve kraterdichtheid",
+      "definition": "Aantal zichtbare kraters vanaf een gekozen diameter per onderzochte oppervlakte."
+    },
+    {
+      "term": "Verzadiging",
+      "definition": "Toestand waarin nieuwe inslagen bestaande kraters vaak uitwissen en de dichtheid nauwelijks meer stijgt."
+    },
+    {
+      "term": "Kalibratie van een kratertelling",
+      "definition": "Verbinding van een gemeten kraterdichtheid met een onafhankelijk vastgestelde leeftijd."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Gemiddelde dichtheid in een bolmodel",
+      "latex": "\\rho = \\frac{M}{V},\\quad V=\\frac{4}{3}\\pi r^3",
+      "usage": "Schat met massa en volumetrische straal de gemiddelde dichtheid van een hemellichaam."
+    },
+    {
+      "name": "Hoogte uit schaduw",
+      "latex": "h=L\\tan(\\alpha)",
+      "usage": "Gebruik horizontale schaduwlengte en zonshoogte om een lokaal hoogteverschil te schatten."
+    },
+    {
+      "name": "Kratertelling als klok",
+      "latex": "n=\\frac{N}{A},\\quad t=\\frac{n}{f}",
+      "usage": "Deel de telling door het meetoppervlak. Gebruik de tweede formule uitsluitend bij een constante productie en volledig behoud boven dezelfde diameterdrempel."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "een-marsfoto-met-kraters",
+      "title": "Een foto van Mars",
+      "file": "01-een-marsfoto-met-kraters.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "massa-straal-en-samenstelling",
+      "title": "Massa, straal en samenstelling",
+      "file": "02-massa-straal-en-samenstelling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "wat-manen-van-binnen-doen",
+      "title": "Wat manen van binnen doen",
+      "file": "03-wat-manen-van-binnen-doen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "een-inslag-in-het-landschap",
+      "title": "Een inslag in het landschap",
+      "file": "04-een-inslag-in-het-landschap.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-kratertelling-naar-leeftijd",
+      "title": "Van kratertelling naar leeftijd",
+      "file": "05-van-kratertelling-naar-leeftijd.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-passage-naar-kaart",
+      "title": "Van passage naar kaart",
+      "file": "06-van-passage-naar-kaart.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-welk-terrein-is-jonger",
+      "title": "Practicum: welk terrein is jonger?",
+      "file": "07-practicum-welk-terrein-is-jonger.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting-en-toets",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting-en-toets.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "mariner-4-mars-1965",
+    "mariner-9-marsbaan-1971",
+    "voyager-1-io-vulkanisme-1979"
+  ],
+  "people": []
 }

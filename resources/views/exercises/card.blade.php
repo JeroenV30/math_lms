@@ -66,7 +66,7 @@
                 <x-order-list :items="$exercise->shuffledItems()" :uid="$uid" />
             @elseif ($exercise->isMultiple())
                 @foreach ($exercise->parts() as $i => $part)
-                    <div class="flex items-center gap-2">
+                    <div class="flex max-w-full flex-wrap items-center gap-2">
                         <label for="{{ $uid }}-input-{{ $i }}" class="font-serif text-ink">{{ $part['label'] }} =</label>
                         <input id="{{ $uid }}-input-{{ $i }}" type="text" inputmode="{{ $exercise->inputMode($part['type'] ?? 'numeric') }}" autocomplete="off" spellcheck="false"
                                class="input {{ $exercise->inputWidth($part['type'] ?? 'numeric') === 'w-56' ? 'w-44' : 'w-28' }} font-sans tabular-nums" placeholder="{{ $exercise->placeholder($part['type'] ?? 'numeric') }}"
@@ -79,7 +79,7 @@
                 @endforeach
             @else
                 <label for="{{ $uid }}-input" class="sr-only">Jouw antwoord</label>
-                <div class="flex items-center gap-2">
+                <div class="flex max-w-full flex-wrap items-center gap-2">
                     @if ($exercise->unit === '€')
                         <span class="text-muted">€</span>
                     @endif

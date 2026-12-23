@@ -3,10 +3,10 @@
   "slug": "klimaat-en-klimaatverandering",
   "title": "Klimaat en klimaatverandering",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende eeuw tot heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     4,
     8
@@ -17,6 +17,135 @@
     "ice-ages"
   ],
   "core_question": "Hoe weten we dat het klimaat verandert, en wat zeggen sporen uit het verleden over de oorzaak?",
-  "summary": "Het broeikaseffect van Fourier tot Arrhenius, ijskernen en andere klimaatarchieven, ijstijden en de metingen van de huidige opwarming.",
-  "lessons": []
+  "summary": "Klimaatnormalen en meetreeksen, broeikaseffect en stralingsbalans, ijskernen en ijstijden, en de waarnemingen waarmee oorzaken van de opwarming worden getoetst.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een meetreeks begint op Mauna Loa",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "waarnemen",
+      "title": "Van meetstation naar mondiale trend",
+      "file": "02-waarnemen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "stralingsbalans",
+      "title": "Straling en het broeikaseffect",
+      "file": "03-stralingsbalans.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "klimaatarchieven",
+      "title": "Klimaatarchieven en ijstijden",
+      "file": "04-klimaatarchieven.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "attributie",
+      "title": "De oorzaken van de waargenomen opwarming",
+      "file": "05-attributie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van Fourier tot de lange meetreeks",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Practicum: vergelijk twee tijdvensters",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt temperatuurafwijkingen berekenen en interpreteren met verschillende referentieperioden.",
+    "Je kunt afleiden wat een mondiaal stralingsoverschot betekent en verklaren waarom broeikasgassen het infraroodverlies beïnvloeden.",
+    "Je kunt bewijs uit ijskernen en andere klimaatarchieven beoordelen, met aandacht voor ouderdom en tijdschaal.",
+    "Je kunt beschrijven hoe veranderingen in de verdeling van zonlicht en terugkoppelingen bijdragen aan cycli van ijstijden.",
+    "Je kunt afzonderlijke waarnemingen onderscheiden van attributie en uitleggen hoe concurrerende verklaringen worden getoetst.",
+    "Je kunt uitleggen welke onderzoeksvragen historische proeven, berekeningen en meetreeksen beantwoorden."
+  ],
+  "glossary": [
+    {
+      "term": "Klimaatnormaal",
+      "definition": "Gemiddelde of een andere statistische beschrijving van het weer tijdens een vastgelegde, meestal dertigjarige periode."
+    },
+    {
+      "term": "Temperatuuranomalie",
+      "definition": "Verschil tussen een temperatuur en het bijbehorende gemiddelde over een gekozen referentieperiode."
+    },
+    {
+      "term": "Stralingsbalans",
+      "definition": "Het netto verschil tussen inkomende, gereflecteerde en uitgaande straling aan een gekozen grens."
+    },
+    {
+      "term": "Broeikaseffect",
+      "definition": "Opwarming van het oppervlak en de lagere atmosfeer door gassen die infrarood absorberen en uitzenden en zo de afvoer van energie naar de ruimte beïnvloeden."
+    },
+    {
+      "term": "Forcering",
+      "definition": "Externe verstoring van de energiebalans van het klimaatsysteem, bijvoorbeeld door verandering in de hoeveelheid CO₂."
+    },
+    {
+      "term": "Terugkoppeling",
+      "definition": "Een reactie op een eerste verandering die die verandering vervolgens versterkt of afzwakt."
+    },
+    {
+      "term": "Proxy",
+      "definition": "Indirecte aanwijzing voor een gezochte grootheid, bijvoorbeeld een isotopenverhouding als aanwijzing voor vroegere temperatuur."
+    },
+    {
+      "term": "Firn",
+      "definition": "Poreuze laag van oude sneeuw die geleidelijk tot ijs verdicht."
+    },
+    {
+      "term": "Detectie",
+      "definition": "Bepalen of een waargenomen verandering voldoende opvalt ten opzichte van verwachte interne schommelingen."
+    },
+    {
+      "term": "Attributie",
+      "definition": "Onderzoeken in welke mate verschillende invloeden een waargenomen verandering verklaren."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Temperatuurafwijking",
+      "latex": "\\Delta T = T - T_{\\mathrm{ref}}",
+      "usage": "Vergelijk een waarde met een bij haar gebied en tijdschaal horend referentiegemiddelde.",
+      "origin": "Definitie van een afwijking ten opzichte van een gekozen nulpunt."
+    },
+    {
+      "name": "Stralingssaldo",
+      "latex": "N = S - R - I",
+      "usage": "Trek gereflecteerd zonlicht R en uitgaand infrarood I af van inkomend zonlicht S, in watt per vierkante meter.",
+      "origin": "Behoud van energie aan de bovenkant van het klimaatsysteem."
+    }
+  ],
+  "timeline": [
+    "fourier-aardtemperatuur-1824",
+    "foote-gasproeven-1856",
+    "tyndall-infraroodabsorptie-1861",
+    "arrhenius-co2-aardtemperatuur-1896",
+    "callendar-co2-temperatuur-1938",
+    "keelingcurve-mauna-loa-1958"
+  ],
+  "people": [
+    "joseph-fourier",
+    "eunice-foote",
+    "john-tyndall",
+    "svante-arrhenius",
+    "guy-stewart-callendar",
+    "charles-david-keeling"
+  ]
 }

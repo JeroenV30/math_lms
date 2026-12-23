@@ -3,7 +3,7 @@
   "slug": "planeetbanen-en-de-wetten-van-kepler",
   "title": "Planeetbanen en de wetten van Kepler",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zestiende en zeventiende eeuw",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
@@ -17,5 +17,155 @@
   ],
   "core_question": "Hoe leidde Kepler uit Tycho Brahes waarnemingen af dat planeten ellipsen beschrijven?",
   "summary": "Van Ptolemaeus en Copernicus naar Keplers drie wetten, en Newtons verklaring met de zwaartekracht.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "acht-boogminuten",
+      "title": "Acht boogminuten",
+      "file": "01-acht-boogminuten.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "van-kijkrichting-naar-baan",
+      "title": "Van kijkrichting naar baan",
+      "file": "02-van-kijkrichting-naar-baan.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "een-ellips-om-de-zon",
+      "title": "Een ellips om de zon",
+      "file": "03-een-ellips-om-de-zon.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "de-perkenwet",
+      "title": "De perkenwet",
+      "file": "04-de-perkenwet.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "baanmaat-en-omlooptijd",
+      "title": "Baanmaat en omlooptijd",
+      "file": "05-baanmaat-en-omlooptijd.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-cirkels-naar-baanwetten",
+      "title": "Van cirkels naar baanwetten",
+      "file": "06-van-cirkels-naar-baanwetten.md",
+      "kind": "history"
+    },
+    {
+      "slug": "redeneerpracticum",
+      "title": "Redeneerpracticum",
+      "file": "07-redeneerpracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt uitleggen hoe waarnemingen van Mars vanaf een bewegende aarde een baanmodel toetsen.",
+    "Je kunt uit de uiterste afstanden de halve lange as en de excentriciteit van een ellipsbaan berekenen.",
+    "Je kunt met de perkenwet de duur van een beweging of de snelheden op twee uiterste posities vergelijken.",
+    "Je kunt met de derde wet een omlooptijd, baanmaat of centrale massa berekenen en uitleggen welke aannames nodig zijn.",
+    "Je kunt uitleggen hoe Tycho, Kepler en Newton bijdroegen en hoe meetonzekerheid een vergelijking tussen modellen beïnvloedt."
+  ],
+  "glossary": [
+    {
+      "term": "Boogminuut",
+      "definition": "Een zestigste van een graad. Een eenheid voor een hoek."
+    },
+    {
+      "term": "Retrograde beweging",
+      "definition": "Tijdelijke schijnbare beweging van een planeet in omgekeerde richting tegen de achtergrond van sterren."
+    },
+    {
+      "term": "Oppositie",
+      "definition": "Stand waarin een buitenplaneet in ecliptische lengte tegenover de zon staat, gezien vanaf de aarde."
+    },
+    {
+      "term": "Siderische periode",
+      "definition": "Omlooptijd gemeten ten opzichte van de verre sterren."
+    },
+    {
+      "term": "Synodische periode",
+      "definition": "Tijd waarin dezelfde onderlinge stand van twee bewegende lichamen terugkeert."
+    },
+    {
+      "term": "Residu",
+      "definition": "Verschil tussen een waargenomen en de bijbehorende voorspelde waarde."
+    },
+    {
+      "term": "Ellips",
+      "definition": "Gesloten kromme waarvan elk punt dezelfde som van afstanden heeft tot twee brandpunten."
+    },
+    {
+      "term": "Halve lange as",
+      "definition": "De helft van de langste doorsnede van een ellips."
+    },
+    {
+      "term": "Excentriciteit",
+      "definition": "Verhouding van de afstand van middelpunt tot brandpunt en de halve lange as."
+    },
+    {
+      "term": "Perihelium",
+      "definition": "Punt van de baan waarin een object het dichtst bij de zon staat."
+    },
+    {
+      "term": "Aphelium",
+      "definition": "Punt van de baan waarin een object het verst van de zon staat."
+    },
+    {
+      "term": "Perkenwet",
+      "definition": "De lijn van zon naar planeet bestrijkt in gelijke tijden gelijke oppervlakten."
+    },
+    {
+      "term": "Astronomische eenheid",
+      "definition": "Lengtemaat die exact 149.597.870.700 m bedraagt en ongeveer de halve lange as van de aardbaan is."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Halve lange as",
+      "latex": "a = \\frac{r_{\\min}+r_{\\max}}{2}",
+      "usage": "Bereken de baanmaat uit beide uiterste afstanden.",
+      "origin": "Meetkunde van de ellips."
+    },
+    {
+      "name": "Excentriciteit",
+      "latex": "e=\\frac{r_{\\max}-r_{\\min}}{r_{\\max}+r_{\\min}}",
+      "usage": "Bepaal de baanvorm onafhankelijk van de schaal.",
+      "origin": "Verhouding tussen brandpuntsafstand tot het midden en halve lange as."
+    },
+    {
+      "name": "Derde wet van Kepler",
+      "latex": "\\frac{T_1^2}{T_2^2}=\\frac{a_1^3}{a_2^3}",
+      "usage": "Vergelijk twee lichte planeten rond dezelfde ster.",
+      "origin": "Johannes Kepler, Harmonices mundi, 1619."
+    },
+    {
+      "name": "Newtons versie van de derde wet",
+      "latex": "T^2=\\frac{4\\pi^2 a^3}{G(M+m)}",
+      "usage": "Verbind periode en baanmaat met de totale massa van het tweelichamensysteem.",
+      "origin": "Newtons zwaartekracht voor twee lichamen."
+    }
+  ],
+  "timeline": [
+    "copernicus-de-revolutionibus",
+    "kepler-astronomia-nova",
+    "kepler-harmonices-mundi",
+    "kepler-tabulae-rudolphinae",
+    "newton-principia"
+  ],
+  "people": [
+    "ptolemaeus",
+    "copernicus",
+    "tycho-brahe",
+    "kepler",
+    "newton"
+  ]
 }
