@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 57 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 54 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 57 |
-| | **Totaal** | **57** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 54 |
+| | **Totaal** | **54** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Taal & communicatie 11–13, het deel *Argumenteren en retorica*.
+De volgende batch is Taal & communicatie 14–15, het begin van *Talen van de wereld*.
+
+## Afgerond · Argumenteren en retorica
+
+Taal & communicatie 11–13 tellen samen 24 lessen, 101 oefeningen, 45 toetsvragen, 3 diagrammen en een historisch affiche van Charles Edward Chambers.
+
+- 11 · [Klassieke retorica](../content/domains/taal-en-communicatie/modules/11-klassieke-retorica/module.json). Je analyseert een rede van Cicero en onderscheidt de voorbereiding van een betoog van de opbouw van de rede zelf.
+- 12 · [Argumentatie en drogredenen](../content/domains/taal-en-communicatie/modules/12-argumentatie-en-drogredenen/module.json). Je reconstrueert een betoog, onderzoekt welke regel de stap van gegeven naar standpunt ondersteunt en toetst een mogelijke drogreden aan de context.
+- 13 · [Overtuigen in het massatijdperk](../content/domains/taal-en-communicatie/modules/13-overtuigen-in-het-massatijdperk/module.json). Je vergelijkt het beoogde effect van reclame en propaganda met het bewijs voor wat mensen na het zien van een boodschap doen.
 
 ## Afgerond · Lezen en schrijven
 

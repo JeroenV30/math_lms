@@ -8,8 +8,8 @@ Dit script voegt die samen en verwijdert daarna de additions.json.
     python scripts/merge_additions.py geschiedenis --dry-run  # alleen tonen
     python scripts/merge_additions.py geschiedenis --modules 02 03  # alleen deze batch
 
-Bestaande id's worden niet overschreven: een dubbel id wordt gemeld en overgeslagen,
-behalve dat de lijst `modules` van een bestaand item wordt aangevuld.
+Bij een bestaand id blijft de tekst behouden. Verwijzingen naar modules, personen
+en tijdlijngebeurtenissen uit de nieuwe bijdrage worden toegevoegd zonder dubbels.
 
 Daarna krijgt elke gebeurtenis en persoon waarnaar een module.json verwijst (timeline,
 people) die module in haar lijst `modules`, ook als er geen additions.json was.
@@ -42,11 +42,16 @@ def merge_items(existing: list, new: list, kind: str, source: str) -> int:
             by_id[item['id']] = item
             added += 1
             continue
-        extra = [m for m in item.get('modules', []) if m not in current.get('modules', [])]
-        if extra:
-            current['modules'] = sorted(current.get('modules', []) + extra)
-            print(f'  {kind} {item["id"]}: modules aangevuld met {extra} ({source})')
-        else:
+        updated = False
+        for field in ('modules', 'timeline' if kind == 'persoon' else 'people'):
+            links = current.get(field, [])
+            extra = [v for v in dict.fromkeys(item.get(field, [])) if v not in links]
+            if not extra:
+                continue
+            current[field] = sorted(links + extra) if field == 'modules' else links + extra
+            print(f'  {kind} {item["id"]}: {field} aangevuld met {extra} ({source})')
+            updated = True
+        if not updated:
             print(f'  {kind} {item["id"]} bestaat al, overgeslagen ({source})')
     return added
 

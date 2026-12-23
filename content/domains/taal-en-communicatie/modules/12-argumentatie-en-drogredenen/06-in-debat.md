@@ -1,0 +1,40 @@
+## Aristoteles en de schijn van weerlegging
+
+In de vierde eeuw v.Chr. behandelt Aristoteles in *Over sofistische weerleggingen* de vraag waarom sommige weerleggingen slechts overtuigend lijken. In een vraaggesprek brengt de een een bewering naar voren en probeert de ander die uit eerder toegegeven uitspraken te weerleggen. Het is dan van belang dat de gevolgtrekking de bewering werkelijk treft, met dezelfde betekenis van de termen en onder dezelfde voorwaarden. Een antwoord kan bij een overgang tussen betekenissen van toepassing lijken op een punt dat de gesprekspartner nooit heeft erkend.
+
+Een korte Nederlandse illustratie gebruikt *licht* voor gewicht en voor helderheid. Wie instemt met *die stoel is licht* omdat hij de stoel makkelijk kan tillen, heeft daarmee niets toegegeven over de kleur. Dezelfde vorm heeft twee betekenissen. De fout ontstaat wanneer de volgende spreker de ene concessie behandelt als bewijs voor de andere. Bij Aristoteles staat die talige mogelijkheid naast problemen die je niet oplost door de woorden alleen te verduidelijken. Ook een fout in de gevolgtrekking kan tot een schijnweerlegging leiden.
+
+:::example Wat een gesprekspartner werkelijk heeft toegegeven
+In een nagebouwd vraaggesprek zegt iemand: *Sluiten jullie de studieplek om tien uur?* De beheerder zegt ja. Daarop volgt: *Jullie sluiten dus alle studieplekken om tien uur.* Het enkelvoud *de studieplek* verwees in het eerste gesprek naar één bepaalde zaal. De tweede spreker doet een uitspraak over de hele instelling. Vraag welke eerdere concessie die vergroting van bereik rechtvaardigt. De beheerders van andere locaties hebben mogelijk andere tijden. De diagnose raakt daarmee het beroep op een vermeende instemming.
+:::
+
+## Een rede uit New Delhi
+
+Voor Ambedkar diende argumentatie een politieke opgave. Op 25 november 1949 moest hij in de grondwetgevende vergadering een ontwerp toelichten en op kritiek reageren. Aan het einde van zijn toespraak noemt hij risico's voor het voortbestaan van democratie. Hij legt uit wat hij met sociale democratie bedoelt en wijst op de spanning tussen gelijk stemrecht en sociale en economische ongelijkheid. Het verslag geeft ons de gelegenheid deze verbanden te volgen. Een debatverslag legt een argumentatieve handeling vast, ook wanneer de spreker haar in de vorm van een waarschuwing en retorische vragen heeft gegoten.
+
+Met Toulmin kun je achteraf in zijn betoog onderscheiden wat ter plaatse als gegeven werd aangeboden en welke regel de verwachtingen met die beschrijving verbond. Het gegeven is dat gelijke politieke rechten zouden samengaan met bestaande vormen van ongelijkheid. Een mogelijke verbindingsregel is dat duurzame structurele uitsluiting het draagvlak voor instellingen aantast. Die verwoording is een reconstructie. De passage zelf contrasteert politieke en maatschappelijke gelijkheid, spreekt over gevaar en roept de vergadering op tot handelen. Houd bij het reconstrueren zichtbaar welke formulering van de spreker zelf komt en welke de lezer nodig heeft om het beroep op de redenen uit te leggen.
+
+Het is ook mogelijk om de woorden als een conceptueel argument te lezen. Als democratie een manier van samenleven is, is er alle reden om te vragen of de politieke structuur haar doel vervult zolang vrijheid en gelijkheid in het dagelijks leven ongelijk zijn verdeeld. Bij deze lezing gaat het minder over het voorspellen van een concreet moment waarop een stelsel instort en meer over wat democratie voor dit betoog betekent. Beide lezingen doen recht aan verschillende passages. Een lezer kan bij de één kennis over historische mechanismen zoeken en bij de ander de gekozen opvatting van democratie onderzoeken.
+
+## Toulmin en de eisen van het vakgebied
+
+In 1958 publiceerde Stephen Toulmin *The Uses of Argument*. In het hoofdstuk over de bouw van argumenten onderzoekt hij hoe je meer zichtbaar kunt maken dan het verschil tussen premissen en conclusie. Zijn onderscheid tussen gegevens en verbindingsregels laat zien waarom een meetgegeven in een rapport, een wetstekst in een pleidooi en een betrouwbare observatie in een gesprek verschillende vormen van verantwoording vragen. Het vakgebied bepaalt mede op welke onderbouwing je in een bepaald geval mag vertrouwen.
+
+Dat betekent dat een criticus op meer dan één niveau kan werken. Als een school een leerling vrijstelling wil verlenen omdat die aantoonbaar een passende cursus heeft gevolgd, kunnen de bewijsstukken en de vrijstellingsregels afzonderlijk bevraagd worden. Een verantwoord besluit laat zien welke documenten zijn gebruikt, welke regel geldt en welke onderdelen van de vroegere cursus overeenkomen. Voor een lezer die andere gevallen moet beoordelen, is die uitgesproken verbindingsregel vaak het bruikbaarste deel.
+
+Een formeel-logische lezing vraagt of de conclusie onder de voorgestelde premissen onvermijdelijk volgt. Die vraag blijft zinvol bij een vaste en duidelijk geformuleerde regel. Toulmins model helpt vooral waar een alledaagse uitspraak rekening houdt met uitzonderingen of waar moet worden vastgesteld welke regel in een vakgebied überhaupt een aanvaardbare grond biedt. Hetzelfde schoolvoorbeeld kan dus worden nagegaan als een gevolgtrekking onder een regel en als een besluit waarvoor documenten, criteria en interpretatie nodig zijn.
+
+## Van Eemeren en Grootendorst kijken naar het gesprek
+
+Frans H. van Eemeren en Rob Grootendorst beschrijven in *A Systematic Theory of Argumentation* uit 2004 een ideaalmodel voor kritische discussie. Zij vragen hoe deelnemers een verschil van mening redelijk kunnen onderzoeken. Een weigering om een verdedigd standpunt te onderbouwen is in dat perspectief belangrijk, zelfs als ze is verpakt in vloeiend taalgebruik. Het probleem zit dan in de beurt waarmee de ene deelnemer de ander de mogelijkheid ontneemt een toetsbare reden te vragen.
+
+Pas deze vraag toe op een verkort verslag van een vergadering. Als de tekst alleen het betoog van één afgevaardigde bevat, kun je daarin argumenten en tegenwerpingen reconstrueren. Voor een uitspraak over wie daadwerkelijk gelegenheid kreeg te reageren, zijn ook de beurtverdeling en de omringende passages van belang. De historische bron en het analysemodel hebben zo elk een eigen rol. De bron laat bepaalde handelingen zien en het model helpt beoordelen in hoeverre ze een kritisch onderzoek mogelijk maken.
+
+Aristoteles, Toulmin en de pragma-dialectici leggen het zwaartepunt op verschillende aspecten van redeneren. Een dubbelzinnig woord kan bij elk als aandachtspunt terugkomen. Je kunt onderzoeken of de gevolgtrekking met gelijkblijvende betekenissen zou slagen, of een relevante verbindingsregel ontbreekt, en of een respons iemands werkelijke standpunt heeft getroffen. De drie vragen leveren verschillende beschrijvingen op van één gebeurtenis.
+
+## Bronnen
+
+- Aristoteles, [*On Sophistical Refutations*](https://classics.mit.edu/Aristotle/sophist_refut.html), Engelse vertaling van W.A. Pickard-Cambridge. Zie in het bijzonder hoofdstukken 1–4 voor schijnweerleggingen en dubbelzinnigheid.
+- Bhimrao Ramji Ambedkar, bijdrage op 25 november 1949, [*Constituent Assembly Debates*, deel XI, officieel verslag](https://eparlib.sansad.in/bitstream/123456789/763285/1/cad_25-11-1949.pdf), vooral bladzijden 978–980. De [doorzoekbare transcriptie](https://www.constitutionofindia.net/debates/25-nov-1949/) plaatst de passage in de beraadslaging van die dag.
+- Stephen Toulmin, [*The Layout of Arguments*](https://www.cambridge.org/core/books/abs/uses-of-argument/layout-of-arguments/0CF09834F2802518330E754858CC0655), hoofdstuk III uit *The Uses of Argument*. De [catalogus van de eerste uitgave](https://books.google.com/books/about/The_Uses_of_Argument.html?id=1vfWAAAAMAAJ) vermeldt 1958.
+- Frans H. van Eemeren en Rob Grootendorst, [*A Systematic Theory of Argumentation*](https://www.cambridge.org/core/books/systematic-theory-of-argumentation/C3A069AB7E067D451BE58744A444B570), Cambridge University Press, 2004. De hoofdstukken over kritische discussie en discussieregels lichten het model toe.

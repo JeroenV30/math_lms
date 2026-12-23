@@ -43,6 +43,22 @@ class MergeAdditionsTest(unittest.TestCase):
         self.assertEqual(merge.load(people, {})['people'][0]['modules'], [1, 2])
         self.assertFalse(list(self.course.glob('modules/*/additions.json')))
 
+    def test_tweede_module_verrijkt_bestaande_koppelingen_zonder_tekst_te_vervangen(self):
+        people = self.course / 'history/people.json'
+        timeline = self.course / 'history/timeline.json'
+        merge.save(people, {'people': [{'id': 'a', 'bio': 'Eerste tekst', 'timeline': ['e1']}]})
+        merge.save(timeline, {'events': [{'id': 'e1', 'people': ['a']}]})
+        merge.save(self.course / 'modules/02-les/additions.json', {
+            'people': [{'id': 'a', 'bio': 'Nieuwe tekst', 'timeline': ['e1', 'e2', 'e2']},
+                       {'id': 'b', 'timeline': ['e1']}],
+            'events': [{'id': 'e1', 'people': ['b', 'a']}, {'id': 'e2', 'people': ['a']}],
+        })
+        self.assertEqual(self.run_merge('--modules', '02'), 0)
+        person = merge.load(people, {})['people'][0]
+        self.assertEqual(person['timeline'], ['e1', 'e2'])
+        self.assertEqual(person['bio'], 'Eerste tekst')
+        self.assertEqual(merge.load(timeline, {})['events'][0]['people'], ['a', 'b'])
+
     def test_dry_run_en_onbekend_nummer_veranderen_niets(self):
         def snapshot():
             return {p: p.read_bytes() for p in self.course.rglob('*.json')}
