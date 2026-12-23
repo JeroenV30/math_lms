@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 6 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 3 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 6 |
-| | **Totaal** | **6** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 3 |
+| | **Totaal** | **3** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Kunst & cultuur 15–17, het deel *Theater en dans*.
+De volgende batch is Kunst & cultuur 18–20, het laatste deel *Architectuur*.
+
+## Afgerond · Theater, dans en film
+
+Kunst & cultuur 15–17 tellen samen 24 lessen, 101 oefeningen, 45 toetsvragen, 4 diagrammen en vier historische afbeeldingen. In een proef kies je een stoel in het theater en onderzoek je welke zichtlijnen een scherm onderbreekt.
+
+- 15 · [Theater van Athene tot Shakespeare](../content/domains/kunst-en-cultuur/modules/15-theater-van-athene-tot-shakespeare/module.json). Je vergelijkt het publiek bij een Griekse tragedie, een middeleeuws wagenspel en een opvoering in een Londens theater.
+- 16 · [Modern theater](../content/domains/kunst-en-cultuur/modules/16-modern-theater/module.json). Je onderzoekt de rol van Nora aan de hand van Ibsens tekst en het portret van Betty Hennings en vergelijkt verschillende manieren om een scène te spelen.
+- 17 · [Dans en film als bewegend beeld](../content/domains/kunst-en-cultuur/modules/17-dans-en-film/module.json). Je analyseert hoe beweging zichtbaar wordt in dans, kadrering en montage.
 
 ## Afgerond · Literatuur
 
