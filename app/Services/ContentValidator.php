@@ -209,7 +209,8 @@ class ContentValidator
                 continue;
             }
 
-            $markdown = file_get_contents($file);
+            $markdown = preg_replace(MarkdownRenderer::CODE_FENCE, '', file_get_contents($file));
+            $this->expect(! preg_match('/^ {0,3}```/m', $markdown), "{$where}/{$lesson->file}: controleer de afbakening van het codeblok.");
             $this->validateCallouts($markdown, "{$where}/{$lesson->file}");
 
             preg_match_all('/\{\{\s*exercises?\s*:\s*([^}]*)\}\}/', $markdown, $m);

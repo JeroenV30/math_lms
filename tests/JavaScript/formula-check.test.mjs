@@ -1,6 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { hasBrokenCommand } from '../../scripts/formula-check.mjs';
+import { hasBrokenCommand, withoutCodeBlocks } from '../../scripts/formula-check.mjs';
+
+test('Dollartekens in codeblokken zijn geen formules', () => {
+    for (const nl of ['\n', '\r\n']) {
+        const source = ['$x$', '```python', 'print("$a$")', '```', '$y$'].join(nl);
+        assert.deepEqual(withoutCodeBlocks(source).trim().split(/\s+/), ['$x$', '$y$']);
+    }
+});
 
 test('Ontbrekende backslashes in rekenstappen vallen op, ook bij geldig KaTeX', () => {
     for (const formula of ['6\times4', '10 \text{m}', '\bar a', '\frac{1}{2}', '2{,}23pm0{,}05',

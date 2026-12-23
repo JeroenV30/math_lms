@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import katex from 'katex';
-import { hasBrokenCommand } from './formula-check.mjs';
+import { hasBrokenCommand, withoutCodeBlocks } from './formula-check.mjs';
 
 const domainsRoot = path.resolve(import.meta.dirname, '..', 'content', 'domains');
 const only = process.argv[2];
@@ -15,7 +15,7 @@ let count = 0;
 function formulas(text) {
     const out = [];
     const display = /\$\$([\s\S]+?)\$\$/g;
-    const rest = String(text).replace(display, (_, f) => { out.push([f, true]); return ' '; });
+    const rest = withoutCodeBlocks(String(text)).replace(display, (_, f) => { out.push([f, true]); return ' '; });
     for (const m of rest.matchAll(/(?<![\\$])\$(?!\s)([^$\n]+?)(?<![\s\\])\$/g)) out.push([m[1], false]);
     return out;
 }

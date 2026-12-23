@@ -22,6 +22,27 @@ class MarkdownRendererTest extends TestCase
         $this->assertStringNotContainsString('<em>', $html);
     }
 
+    public function test_fenced_code_keeps_its_indentation_and_literal_course_syntax(): void
+    {
+        $source = <<<'MD'
+:::example
+```python
+if a < b:
+    print("$a$ en $b$")
+{{ quiz }}
+```
+:::
+
+Daarna komt $x$.
+MD;
+        $html = $this->markdown->renderDocument($source, fn () => 'vervangen')['html'];
+        $this->assertStringContainsString('<pre><code class="language-python">if a &lt; b:', $html);
+        $this->assertStringContainsString('    print("$a$ en $b$")', html_entity_decode($html));
+        $this->assertStringContainsString('{{ quiz }}', $html);
+        $this->assertStringContainsString('<span class="math math-inline">x</span>', $html);
+        $this->assertStringNotContainsString('vervangen', $html);
+    }
+
     public function test_display_math_becomes_a_block(): void
     {
         $html = $this->markdown->render("Tekst\n\n$$\n\\begin{array}{r} 1 \\\\ 2 \\end{array}\n$$\n");

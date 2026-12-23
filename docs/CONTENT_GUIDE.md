@@ -154,6 +154,15 @@ overschrijven. Houd afbeeldingen klein (max. ~1200 px breed, < 400 kB). Voor det
 kun je naast het kleine lesbeeld het origineel lokaal opslaan. Link ernaar vanuit de
 les en vermeld het pad als `original` naast `file` in dezelfde bronvermelding.
 
+### Codevoorbeelden
+
+Zet een codeblok tussen twee regels met drie backticks. Schrijf direct achter de
+eerste drie de taal, bijvoorbeeld `python` voor een uitvoerbaar Python 3-voorbeeld
+of `text` voor pseudocode. Laat elk Python-blok zelfstandig werken en houd de regels
+kort. De Python-tests controleren de syntaxis van ieder blok zonder het uit te voeren.
+Controleer de uitkomsten en randgevallen daarnaast zelf. Dollartekens en directieven
+blijven in een codeblok letterlijk staan.
+
 ### Directieven (op een eigen regel)
 
 | Directief | Resultaat |

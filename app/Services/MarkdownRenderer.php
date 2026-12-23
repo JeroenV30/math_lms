@@ -18,6 +18,9 @@ use League\CommonMark\GithubFlavoredMarkdownConverter;
  */
 class MarkdownRenderer
 {
+    // Codeblokken op een eigen regel, ook binnen een uitgewerkt voorbeeld.
+    public const CODE_FENCE = '/^ {0,3}```[^`\r\n]*\r?\n.*?^ {0,3}```[ \t]*\r?$/ms';
+
     public const CALLOUTS = [
         'history' => 'Historisch kader',
         'definition' => 'Definitie',
@@ -64,6 +67,11 @@ class MarkdownRenderer
 
         try {
             $markdown = str_replace(["\r\n", "\r"], "\n", $markdown);
+            $markdown = preg_replace_callback(
+                self::CODE_FENCE,
+                fn (array $match) => $this->blockToken((string) $this->converter->convert($match[0])),
+                $markdown
+            );
             $markdown = $this->extractMath($markdown);
             $markdown = $this->extractDirectives($markdown, $directives);
             $markdown = $this->extractCallouts($markdown);
