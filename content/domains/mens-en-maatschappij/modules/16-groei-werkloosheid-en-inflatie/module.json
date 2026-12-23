@@ -3,19 +3,153 @@
   "slug": "groei-werkloosheid-en-inflatie",
   "title": "Groei, werkloosheid en inflatie",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Twintigste eeuw – heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     14
   ],
   "topics": [
     "macroeconomics",
     "economic-indicators",
-    "statistics-basics"
+    "statistics-basics",
+    "validity",
+    "causation"
   ],
   "core_question": "Wat zeggen macro-economische cijfers over het welzijn van mensen?",
-  "summary": "Bruto binnenlands product, werkloosheid en inflatie als indicatoren, hoe ze worden gemeten en waar ze tekortschieten.",
-  "lessons": []
+  "summary": "Je leert hoe bbp-groei, werkloosheid en inflatie worden gemeten. Met Nederlandse cijfers en fictieve onderzoeken beoordeel je wat deze indicatoren zeggen over koopkracht, werk en welzijn.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Wat drie percentages tellen",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "productie-en-groei",
+      "title": "Productie en economische groei",
+      "file": "02-productie-en-groei.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "werkloosheid-en-deelname",
+      "title": "Werkloosheid en deelname",
+      "file": "03-werkloosheid-en-deelname.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "prijsniveau-en-koopkracht",
+      "title": "Prijsniveau en koopkracht",
+      "file": "04-prijsniveau-en-koopkracht.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "verklaren-en-vergelijken",
+      "title": "Macro-economische ontwikkelingen verklaren",
+      "file": "05-verklaren-en-vergelijken.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "06-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "onderzoek-beoordelen",
+      "title": "Onderzoek beoordelen",
+      "file": "07-onderzoek-beoordelen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt toegevoegde waarde en reële bbp-groei berekenen en groei per inwoner interpreteren.",
+    "Je kunt de werkloosheidsgraad en nettoarbeidsparticipatie uitrekenen en veranderingen met arbeidsmarktstromen verbinden.",
+    "Je kunt prijsindexen, inflatie en de ontwikkeling van reëel inkomen berekenen en uit elkaar houden.",
+    "Je kunt beoordelen of definities, meetmethoden en vergelijkingsperioden bij een onderzoeksvraag passen.",
+    "Je kunt een verandering beschrijven, concurrerende verklaringen onderzoeken en een conclusie formuleren over werk, prijzen of economische welvaart."
+  ],
+  "glossary": [
+    {
+      "term": "Bruto binnenlands product (bbp)",
+      "definition": "De waarde van binnenlandse productie over een periode, berekend uit bruto toegevoegde waarde plus productgebonden belastingen min productgebonden subsidies."
+    },
+    {
+      "term": "Toegevoegde waarde",
+      "definition": "De productiewaarde verminderd met de waarde van tijdens de productie verbruikte goederen en diensten."
+    },
+    {
+      "term": "Reële bbp-groei",
+      "definition": "Procentuele verandering in het volume van de binnenlandse productie, gecorrigeerd voor prijsveranderingen."
+    },
+    {
+      "term": "Beroepsbevolking",
+      "definition": "Werkenden en werklozen samen, binnen de gekozen onderzoekspopulatie."
+    },
+    {
+      "term": "Werkloosheidspercentage",
+      "definition": "Het aandeel van de beroepsbevolking zonder betaald werk dat recent werk zocht en direct beschikbaar is."
+    },
+    {
+      "term": "Nettoarbeidsparticipatie",
+      "definition": "Het aandeel werkenden in de totale afgebakende onderzoekspopulatie."
+    },
+    {
+      "term": "Consumentenprijsindex (CPI)",
+      "definition": "Een gewogen index van prijzen van consumptiegoederen en -diensten."
+    },
+    {
+      "term": "Inflatie",
+      "definition": "Stijging van het algemene prijsniveau. Het inflatiepercentage geeft het tempo van verandering tussen perioden."
+    },
+    {
+      "term": "Desinflatie",
+      "definition": "Vertraging van de prijsstijging bij nog positieve inflatie."
+    },
+    {
+      "term": "Reëel inkomen",
+      "definition": "Inkomen omgerekend naar de hoeveelheid goederen en diensten die ermee kan worden gekocht bij een passend prijspeil."
+    },
+    {
+      "term": "Tegenfeitelijk verloop",
+      "definition": "De ontwikkeling die zou zijn opgetreden zonder de gebeurtenis of interventie waarvan je het effect onderzoekt."
+    },
+    {
+      "term": "Brede welvaart",
+      "definition": "Kwaliteit van leven hier en nu, bezien in samenhang met gevolgen voor mensen later en elders."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Verandering in procenten",
+      "latex": "100 \\cdot \\frac{\\text{nieuw} - \\text{oud}}{\\text{oud}}",
+      "usage": "Voor de verandering van een index of van een omvang tussen twee perioden."
+    },
+    {
+      "name": "Werkloosheidspercentage",
+      "latex": "u = 100 \\cdot \\frac{W}{B}",
+      "usage": "W is het aantal werklozen en B het aantal personen in de beroepsbevolking."
+    },
+    {
+      "name": "Reële inkomensfactor",
+      "latex": "f_{\\text{reëel}} = \\frac{f_{\\text{inkomen}}}{f_{\\text{prijzen}}}",
+      "usage": "Deel de nominale inkomensfactor door de factor waarmee het bijpassende prijspeil verandert."
+    }
+  ],
+  "timeline": [
+    "phillips-werkloosheid-en-loongroei-1958",
+    "friedman-role-of-monetary-policy-1968",
+    "cbs-methode-energieprijzen-cpi-2023"
+  ],
+  "people": [
+    "william-phillips",
+    "milton-friedman"
+  ]
 }

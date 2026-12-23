@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 69 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 66 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 69 |
-| | **Totaal** | **69** |
+| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 66 |
+| | **Totaal** | **66** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Mens & maatschappij 14–16, het deel *Economie*.
+De volgende batch is Mens & maatschappij 17–18, het deel *Burgerschap*.
+
+## Afgerond · Economie
+
+Mens & maatschappij 14–16 tellen samen 24 lessen, 102 oefeningen, 45 toetsvragen, vier diagrammen en een interactief marktmodel.
+
+- 14 · [Schaarste, markt en prijs](../content/domains/mens-en-maatschappij/modules/14-schaarste-markt-en-prijs/module.json). Je verschuift vraag en aanbod op een fictieve krattenmarkt en onderzoekt waarom de prijs soms gelijk blijft terwijl de verkoop stijgt.
+- 15 · [Keuzegedrag en gedragseconomie](../content/domains/mens-en-maatschappij/modules/15-keuzegedrag-en-gedragseconomie/module.json). Je vergelijkt beslissingen bij gelijke uitkomsten en onderzoekt hoe formulering en standaardkeuze het gedrag beïnvloeden.
+- 16 · [Groei, werkloosheid en inflatie](../content/domains/mens-en-maatschappij/modules/16-groei-werkloosheid-en-inflatie/module.json). Je onderscheidt prijsstijgingen van productiegroei en gaat na wat werkloosheidscijfers over deelname aan de arbeidsmarkt zeggen.
 
 ## Afgerond · Recht en rechtsstaat
 

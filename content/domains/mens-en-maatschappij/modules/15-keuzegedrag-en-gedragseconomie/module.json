@@ -3,7 +3,7 @@
   "slug": "keuzegedrag-en-gedragseconomie",
   "title": "Keuzegedrag en gedragseconomie",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Twintigste eeuw – heden",
   "estimated_difficulty": 4,
   "estimated_minutes": 180,
@@ -14,9 +14,146 @@
   "topics": [
     "decision-making",
     "behavioural-economics",
-    "bias"
+    "bias",
+    "economic-models",
+    "statistics-basics",
+    "causation",
+    "replication",
+    "validity",
+    "research-ethics"
   ],
   "core_question": "Handelen mensen rationeel, en wat betekent dat eigenlijk?",
-  "summary": "Rationele keuze als model, afwijkingen daarvan in experimenten van Kahneman en Tversky, en de discussie over hoe robuust die uitkomsten zijn.",
-  "lessons": []
+  "summary": "Je vergelijkt het model van rationele keuze met experimenten over beslissen, framing en standaardopties. Je onderzoekt hoe onderzoeksopzet, interpretatie en herhaalbaarheid de conclusies begrenzen.",
+  "learning_goals": [
+    "Je kunt rationele keuze, transitiviteit en invariantie uitleggen en een voorspelling van het keuzemodel toetsen.",
+    "Je kunt verwachte geldwaarde berekenen en die onderscheiden van verwacht nut bij een keuze onder risico.",
+    "Je kunt bij schattingen een anker, beschikbaarheidsheuristiek of basisfrequentie herkennen en de bijbehorende noemer kiezen.",
+    "Je kunt een referentiepunt, verliesaversie en een beslissingsgewicht gebruiken om voorspellingen van prospecttheorie te duiden.",
+    "Je kunt keuzearchitectuur en standaardopties operationaliseren en groepsverschillen in procentpunten vergelijken.",
+    "Je kunt experimentele gegevens, veldonderzoek en herhalingen wegen en gemeten effecten onderscheiden van een normatieve beslissing."
+  ],
+  "glossary": [
+    {
+      "term": "Rationele keuze",
+      "definition": "Een model waarin iemand uit de haalbare alternatieven de hoogst gerangschikte optie kiest volgens diens voorkeuren."
+    },
+    {
+      "term": "Transitiviteit",
+      "definition": "Als A strikt boven B staat en B strikt boven C, dan staat A strikt boven C."
+    },
+    {
+      "term": "Invariantie",
+      "definition": "De rangorde blijft gelijk bij gelijkwaardige beschrijvingen van gevolgen en kansen."
+    },
+    {
+      "term": "Verwachte geldwaarde",
+      "definition": "De som van alle mogelijke geldbedragen, ieder vermenigvuldigd met zijn kans."
+    },
+    {
+      "term": "Verwacht nut",
+      "definition": "De som van de waardering van elke mogelijke uitkomst, gewogen met haar kans."
+    },
+    {
+      "term": "Beperkte rationaliteit",
+      "definition": "Kiezen en zoeken onder beperkingen aan tijd, informatie en rekencapaciteit."
+    },
+    {
+      "term": "Heuristiek",
+      "definition": "Een procedure die een ingewikkeld oordeel terugbrengt tot een eenvoudiger taak."
+    },
+    {
+      "term": "Anker",
+      "definition": "Een beginwaarde die latere schattingen naar die waarde kan verschuiven."
+    },
+    {
+      "term": "Basisfrequentie",
+      "definition": "Het aandeel van een categorie vóór selectie op een bijkomend kenmerk."
+    },
+    {
+      "term": "Referentiepunt",
+      "definition": "De uitgangssituatie ten opzichte waarvan een uitkomst als winst of verlies geldt."
+    },
+    {
+      "term": "Verliesaversie",
+      "definition": "Het sterker waarderen van een verlies dan een even grote winst rond hetzelfde referentiepunt."
+    },
+    {
+      "term": "Beslissingsgewicht",
+      "definition": "De bijdrage van een kans aan de keuze in een model zoals prospecttheorie."
+    },
+    {
+      "term": "Frame",
+      "definition": "De manier waarop de gevolgen en kansen van een keuze worden gepresenteerd."
+    },
+    {
+      "term": "Standaardoptie",
+      "definition": "De optie die geldt wanneer de gebruiker de instelling ongemoeid laat."
+    },
+    {
+      "term": "Keuzearchitectuur",
+      "definition": "De inrichting van een keuzesituatie, waaronder de presentatie, volgorde en benodigde handelingen."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Dezelfde gevolgen, andere keuze",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "rationele-keuze",
+      "title": "Rationele keuze onder risico",
+      "file": "02-rationele-keuze.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "heuristieken",
+      "title": "Heuristieken en basisfrequenties",
+      "file": "03-heuristieken.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "prospecttheorie",
+      "title": "Prospecttheorie en framing",
+      "file": "04-prospecttheorie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "keuzearchitectuur",
+      "title": "Standaardopties en keuzearchitectuur",
+      "file": "05-keuzearchitectuur.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat",
+      "file": "06-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "onderzoek-beoordelen",
+      "title": "Onderzoek naar een standaardoptie beoordelen",
+      "file": "07-onderzoek-beoordelen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "simon-rationele-keuze-1955",
+    "kahneman-tversky-heuristieken-1974",
+    "kahneman-tversky-prospecttheorie-1979",
+    "tversky-kahneman-framing-1981",
+    "madrian-shea-inschrijving-2001"
+  ],
+  "people": [
+    "herbert-simon",
+    "daniel-kahneman",
+    "amos-tversky"
+  ]
 }

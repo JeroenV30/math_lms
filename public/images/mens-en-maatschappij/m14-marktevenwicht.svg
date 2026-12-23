@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 336" role="img" aria-labelledby="title description">
+  <title id="title">Marktevenwicht voor kratten appels</title>
+  <desc id="description">Een dalende vraaglijn en een stijgende aanbodlijn snijden elkaar bij 70 kratten per woensdag en een prijs van 7 euro per krat.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0 0L6 3L0 6Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="600" height="336" rx="12" fill="#fff"/>
+  <g stroke="#d4dae4" stroke-width="1">
+    <path d="M70 58H518M70 102H518M70 146H518M70 190H518"/>
+    <path d="M230 46V278M310 46V278M390 46V278M470 46V278"/>
+  </g>
+  <g fill="none" stroke="#1f2933" stroke-width="2.5">
+    <path d="M70 278V40" marker-end="url(#arrow)"/>
+    <path d="M70 278H526" marker-end="url(#arrow)"/>
+  </g>
+  <path d="M230 58L470 190" fill="none" stroke="#3b5bdb" stroke-width="4" stroke-linecap="round"/>
+  <path d="M230 190L470 58" fill="none" stroke="#1f2933" stroke-width="4" stroke-linecap="round"/>
+  <path d="M70 124H350V278" fill="none" stroke="#9c6b30" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="350" cy="124" r="6" fill="#9c6b30" stroke="#fff" stroke-width="1.5"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#1f2933">
+    <text x="19" y="26" font-weight="600">Prijs per krat (€)</text>
+    <text x="522" y="327" font-weight="600" text-anchor="end">Kratten per woensdag</text>
+    <text x="57" y="64" text-anchor="end">10</text>
+    <text x="57" y="108" text-anchor="end">8</text>
+    <text x="57" y="130" text-anchor="end" fill="#875c2a" font-weight="700">7</text>
+    <text x="57" y="152" text-anchor="end">6</text>
+    <text x="57" y="196" text-anchor="end">4</text>
+    <text x="57" y="280" text-anchor="end">0</text>
+    <text x="230" y="303" text-anchor="middle">40</text>
+    <text x="310" y="303" text-anchor="middle">60</text>
+    <text x="350" y="303" text-anchor="middle" fill="#875c2a" font-weight="700">70</text>
+    <text x="390" y="303" text-anchor="middle">80</text>
+    <text x="470" y="303" text-anchor="middle">100</text>
+    <text x="482" y="193" font-weight="600" fill="#3b5bdb">Vraag</text>
+    <text x="482" y="61" font-weight="600">Aanbod</text>
+    <text x="369" y="130" font-weight="600" fill="#875c2a">Evenwicht</text>
+  </g>
+</svg>

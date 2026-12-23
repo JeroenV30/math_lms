@@ -1,0 +1,945 @@
+{
+  "exercises": [
+    {
+      "mode": "guided",
+      "id": "15-001",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke uitspraak volgt rechtstreeks uit de gerapporteerde percentages?",
+      "topics": [
+        "decision-making",
+        "bias"
+      ],
+      "context": "In de opgave van Tversky en Kahneman (1981) koos in de overlevingsversie 72% voor de zekere uitkomst en in de sterfteversie 22%. Twee groepen kregen elk één versie.",
+      "solution": [
+        "De gerapporteerde percentages beschrijven de keuzes van twee groepen."
+      ],
+      "choices": [
+        "De meeste deelnemers veranderden na het lezen van de tweede versie.",
+        "Het aandeel zekere keuzes was hoger in de overlevingsversie.",
+        "De zekere optie zorgde in de overlevingsversie voor meer overlevenden.",
+        "Een bestuurder zou bij echte sterfte de risicovolle aanpak kiezen."
+      ],
+      "answer": "Het aandeel zekere keuzes was hoger in de overlevingsversie.",
+      "feedback": [
+        {
+          "answer": "De meeste deelnemers veranderden na het lezen van de tweede versie.",
+          "message": "De groepen kregen elk één versie, dus je kunt individuele wissels niet uit de percentages aflezen."
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-002",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Wat beschrijft invariantie bij keuze?",
+      "topics": [
+        "decision-making"
+      ],
+      "context": "Een fictief onderzoek toont dezelfde twee reistijden afwisselend in minuten of in uren en minuten. Beide versies bieden hetzelfde vertrekpunt en dezelfde route.",
+      "solution": [
+        "Het model voorspelt dat een gelijkwaardige vertaling de voorkeur van een individu intact laat."
+      ],
+      "choices": [
+        "Gelijke gevolgen en kansen houden dezelfde rangorde.",
+        "Alle reizigers rangschikken de twee routes onderling gelijk.",
+        "Elke route wordt even vaak gekozen als eenheden wisselen.",
+        "Een rationele reiziger weegt uitsluitend de reistijd."
+      ],
+      "answer": "Gelijke gevolgen en kansen houden dezelfde rangorde.",
+      "feedback": [
+        {
+          "answer": "Alle reizigers rangschikken de twee routes onderling gelijk.",
+          "message": "Personen mogen verschillende doelen hebben. Invariantie betreft de rangorde van een persoon bij twee gelijkwaardige beschrijvingen."
+        }
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-003",
+      "type": "text",
+      "difficulty": 2,
+      "question": "Beschrijf een meting om na te gaan of gebruikers de getoonde keuze hebben opgemerkt.",
+      "topics": [
+        "decision-making",
+        "validity"
+      ],
+      "context": "Een fictief onderzoek registreert vaak bevestiging van een vooraf aangevinkte taalinstelling.",
+      "solution": [
+        "Vraag direct na de keuze welke instelling was geselecteerd en bied ook een antwoord aan voor wie het zich niet herinnert. Vergelijk dat antwoord met wat werkelijk op het scherm stond. Stel de vraag na de keuze om aandacht vooraf zo min mogelijk te sturen."
+      ],
+      "answer": "Laat gebruikers na bevestiging aangeven welke taalinstelling ze zagen.",
+      "min_length": 45
+    },
+    {
+      "mode": "guided",
+      "id": "15-004",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke conclusie volgt uit een strikt transitieve rangorde?",
+      "topics": [
+        "decision-making"
+      ],
+      "context": "Een fictieve student verkiest de fiets boven de bus en de bus boven de tram, met gelijkblijvende omstandigheden.",
+      "solution": [
+        "Transitiviteit geeft fiets boven tram."
+      ],
+      "choices": [
+        "De tram en de fiets hebben dezelfde plaats.",
+        "De tram staat boven de fiets door de busvergelijking.",
+        "De student kiest de bus uit de volledige verzameling.",
+        "De fiets staat boven de tram."
+      ],
+      "answer": "De fiets staat boven de tram.",
+      "feedback": [
+        {
+          "answer": "De student kiest de bus uit de volledige verzameling.",
+          "message": "De fiets staat boven de bus en daarom kan de bus hier niet bovenaan staan."
+        }
+      ],
+      "hints": [
+        "Combineer beide paren."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-005",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de stappen voor een voorspelling uit een eenvoudig keuzemodel, van afbakenen tot toetsen.",
+      "topics": [
+        "decision-making",
+        "economic-models"
+      ],
+      "context": "Een fictief onderzoek wil voorspellen welk vervoermiddel iemand onder gegeven reisvoorwaarden zal kiezen.",
+      "solution": [
+        "Een voorspelling komt voort uit een rangorde binnen de haalbare verzameling."
+      ],
+      "answer": [
+        "Grenzen van de reis vastleggen",
+        "Haalbare alternatieven bepalen",
+        "Haalbare alternatieven rangschikken",
+        "Hoogste optie voorspellen",
+        "Voorspelling met keuze vergelijken"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Grenzen van de reis vastleggen",
+            "Haalbare alternatieven rangschikken",
+            "Haalbare alternatieven bepalen",
+            "Hoogste optie voorspellen",
+            "Voorspelling met keuze vergelijken"
+          ],
+          "message": "Bepaal eerst welke alternatieven haalbaar zijn voordat je die groep rangschikt."
+        }
+      ],
+      "hints": [
+        "Een onhaalbare optie hoeft niet gerangschikt te worden."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-006",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel euro bedraagt de verwachte uitbetaling?",
+      "topics": [
+        "decision-making",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. Een optie betaalt bij kans 30% € 90 en bij de overige kans € 10.",
+      "solution": [
+        "De twee kansen zijn 30% en 70%. $0{,}3 \\times 90 = 27$.",
+        "$0{,}7 \\times 10 = 7$. Optellen geeft € 34."
+      ],
+      "answer": 34,
+      "unit": "€",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "Je hebt de twee bedragen gemiddeld alsof ze even waarschijnlijk zijn."
+        }
+      ],
+      "hints": [
+        "De tweede kans is 70%."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-007",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke aanname kan de keuze voor zekerheid in dit model verklaren?",
+      "topics": [
+        "decision-making",
+        "economic-models"
+      ],
+      "context": "Een fictieve proef biedt € 30 zeker tegenover 50% kans op € 60 en anders € 0. De deelnemer kiest zekerheid.",
+      "solution": [
+        "Afnemend extra nut geeft het zekere bedrag meer verwacht nut dan de risicovolle optie met dezelfde verwachte geldwaarde."
+      ],
+      "choices": [
+        "Elke extra euro voegt evenveel nut toe.",
+        "De deelnemer kent beide kansen pas na het kiezen.",
+        "De extra nutswaarde per euro neemt af.",
+        "De verwachte uitbetaling van de zekere optie is lager."
+      ],
+      "answer": "De extra nutswaarde per euro neemt af.",
+      "feedback": [
+        {
+          "answer": "Elke extra euro voegt evenveel nut toe.",
+          "message": "Bij constante extra waardering per euro maken de gelijke gemiddelde bedragen de twee opties gelijkwaardig."
+        }
+      ],
+      "hints": [
+        "Beide opties hebben gemiddeld € 30."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-008",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden deze stappen in een toets van een vooraf geformuleerde voorspelling. Begin vóór de dataverzameling.",
+      "topics": [
+        "decision-making",
+        "validity",
+        "causation"
+      ],
+      "context": "Een fictief experiment vergelijkt één keuze beschreven in aantallen en percentages.",
+      "solution": [
+        "De voorspelling stuurt de meting en de vergelijking volgt na registratie."
+      ],
+      "answer": [
+        "Versies met dezelfde gevolgen uitwerken",
+        "Verwacht keuzeaandeel vooraf vastleggen",
+        "Deelnemers door loting indelen",
+        "Keuzes per deelnemer registreren",
+        "Aandelen met voorspelling vergelijken"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Versies met dezelfde gevolgen uitwerken",
+            "Deelnemers door loting indelen",
+            "Keuzes per deelnemer registreren",
+            "Verwacht keuzeaandeel vooraf vastleggen",
+            "Aandelen met voorspelling vergelijken"
+          ],
+          "message": "De inhoudelijke voorspelling is vooraf nodig. Achteraf gekozen verwachtingen zijn makkelijker aan de uitkomst aan te passen."
+        }
+      ],
+      "hints": [
+        "Een voorspelling wordt vóór de keuzegegevens vastgelegd."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-009",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke verandering toetst specifiek een vaste stopregel bij zoeken?",
+      "topics": [
+        "decision-making",
+        "economic-models"
+      ],
+      "context": "Een fictieve inkoper zou altijd stoppen bij de eerste leverancier die aan de vaste kwaliteitseis en prijsgrens voldoet.",
+      "solution": [
+        "Met een andere volgorde kan een andere passende aanbieding als eerste verschijnen."
+      ],
+      "choices": [
+        "De voorraad van alle leveranciers verdubbelen.",
+        "Dezelfde aanbiedingen in een gelote volgorde tonen.",
+        "De prijsgrens gelijktijdig met de kwaliteitseis wijzigen.",
+        "De inkoper achteraf naar haar favoriete merk vragen."
+      ],
+      "answer": "Dezelfde aanbiedingen in een gelote volgorde tonen.",
+      "feedback": [
+        {
+          "answer": "De prijsgrens gelijktijdig met de kwaliteitseis wijzigen.",
+          "message": "Door twee criteria te wijzigen kun je de uitkomst minder goed aan de zoekvolgorde toeschrijven."
+        }
+      ],
+      "hints": [
+        "Zorg dat de set aanbiedingen gelijk blijft."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-010",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke vergelijking is het meest geschikt om een ankereffect te meten?",
+      "topics": [
+        "bias"
+      ],
+      "context": "Een fictief onderzoek laat mensen het aantal boeken in een kast schatten.",
+      "solution": [
+        "Door alleen het vergelijkingsgetal toevallig te variëren, kun je een verschuiving in de schattingen aan die taakvariant koppelen."
+      ],
+      "choices": [
+        "Vaste kast en door loting een hoog of laag vergelijkingsgetal.",
+        "Twee kasten en voor elke kast hetzelfde willekeurige getal.",
+        "Vaste kast en een bekwaamheidsverschil tussen de twee groepen.",
+        "Twee kasten vergelijken vóór en na een telinstructie."
+      ],
+      "answer": "Vaste kast en door loting een hoog of laag vergelijkingsgetal.",
+      "feedback": [
+        {
+          "answer": "Twee kasten en voor elke kast hetzelfde willekeurige getal.",
+          "message": "Het aantal boeken kan tussen de kasten verschillen. Dan is ook een verschillende schatting redelijk."
+        }
+      ],
+      "hints": [
+        "Welke groep heeft inhoudelijk dezelfde informatie?"
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-011",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de stappen van voorbereiding naar een conclusie over een mogelijk ankereffect.",
+      "topics": [
+        "bias",
+        "validity",
+        "causation"
+      ],
+      "context": "Een fictief museum laat aantallen bezoekers schatten nadat deelnemers met een toevallig hoog of laag getal vergelijken.",
+      "solution": [
+        "De analyse vergelijkt de schattingen onder verschillende vergelijkingsgetallen bij dezelfde doelgrootheid."
+      ],
+      "answer": [
+        "Doelgrootheid definiëren",
+        "Vergelijkingsgetallen vastleggen",
+        "Versies door loting verdelen",
+        "Schattingen verzamelen",
+        "Schattingen per groep vergelijken"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Doelgrootheid definiëren",
+            "Vergelijkingsgetallen vastleggen",
+            "Schattingen verzamelen",
+            "Versies door loting verdelen",
+            "Schattingen per groep vergelijken"
+          ],
+          "message": "Wijs de taakversie toe voordat een deelnemer een schatting geeft."
+        }
+      ],
+      "hints": [
+        "De taakversie gaat aan de meting vooraf."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-012",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke uitkomst past het directst bij de beschikbaarheidsheuristiek?",
+      "topics": [
+        "bias"
+      ],
+      "context": "In een fictief onderzoek krijgen beide groepen gelijke jaarcijfers over pakketverlies. Eén groep leest ook een beeldend verhaal over één verloren pakket.",
+      "solution": [
+        "Het verhaal kan een verliesgeval gemakkelijker oproepbaar maken en zo de schatting verschuiven."
+      ],
+      "choices": [
+        "De groepen weten even weinig van het jaarcijfer als dat niet wordt getoond.",
+        "De verdeling van pakketverlies verandert in het jaar na de proef.",
+        "De groep met het verhaal leest in de proef minder lang.",
+        "De groep met het verhaal schat pakketverlies hoger in."
+      ],
+      "answer": "De groep met het verhaal schat pakketverlies hoger in.",
+      "feedback": [
+        {
+          "answer": "De verdeling van pakketverlies verandert in het jaar na de proef.",
+          "message": "De hypothese gaat over schattingen op grond van oproepbare voorbeelden. Werkelijk toekomstig pakketverlies is een andere uitkomst."
+        }
+      ],
+      "hints": [
+        "De theorie voorspelt hier iets over het oordeel."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-013",
+      "type": "decimal",
+      "difficulty": 2,
+      "question": "Hoeveel procent van de dossiers met een waarschuwing bevat een fout? Rond af op één decimaal.",
+      "topics": [
+        "bias",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. Van de 180 dossiers met een waarschuwing bevatten er 55 een administratieve fout.",
+      "solution": [
+        "Deel 55 door 180.",
+        "$55 / 180 \\times 100 \\approx 30{,}6$."
+      ],
+      "answer": 30.6,
+      "unit": "%",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 55,
+          "message": "Dat is een aantal dossiers. Deel dit getal door alle dossiers met een waarschuwing."
+        }
+      ],
+      "hints": [
+        "De noemer is het aantal waarschuwingen."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-014",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel procent van de onderzochte pakketten vertoont vóór selectie op de melding transportschade?",
+      "topics": [
+        "bias",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. Van 800 onderzochte pakketten zijn er 64 beschadigd. Dertig van de beschadigde pakketten krijgen een melding.",
+      "solution": [
+        "$64 / 800 = 0{,}08$.",
+        "De basisfrequentie is 8%."
+      ],
+      "answer": 8,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 47,
+          "message": "De verhouding 30 op 64 beschrijft meldingen onder beschadigde pakketten."
+        }
+      ],
+      "hints": [
+        "Gebruik alle onderzochte pakketten."
+      ]
+    },
+    {
+      "mode": "guided",
+      "id": "15-015",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Formuleer een ontwerp waarmee je kunt nagaan of de presentatie invloed heeft op de rekenfout.",
+      "topics": [
+        "bias",
+        "validity",
+        "causation"
+      ],
+      "context": "Een fictieve enquête laat deelnemers bij een waarschuwing schatten hoe waarschijnlijk een defect is. Sommige deelnemers gebruiken een verkeerde noemer.",
+      "solution": [
+        "Gebruik twee gelijkwaardige versies, bijvoorbeeld percentages en aantallen per honderd. Loot de versies, stel dezelfde controlevraag over de noemer en vergelijk het aandeel correcte antwoorden. Noteer vooraf welke berekening inhoudelijk juist is."
+      ],
+      "answer": "Loot twee presentaties met dezelfde gegevens en vergelijk het aandeel correcte noemers.",
+      "min_length": 45
+    },
+    {
+      "mode": "independent",
+      "id": "15-016",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Wat gebruikt de onderzoeker hier als kandidaat voor het referentiepunt?",
+      "topics": [
+        "behavioural-economics",
+        "decision-making"
+      ],
+      "context": "Een fictieve onderzoeker vraagt vooraf hoeveel studiepunten deelnemers verwachten en vergelijkt die verwachting bij afloop met het feitelijke aantal.",
+      "solution": [
+        "De vergelijking meet een uitkomst als winst of verlies ten opzichte van de eigen verwachting."
+      ],
+      "choices": [
+        "Het hoogste aantal punten in de steekproef.",
+        "Het gemiddelde aantal gerealiseerde punten.",
+        "Het vooraf verwachte aantal punten.",
+        "De mate van tevredenheid op de schaal."
+      ],
+      "answer": "Het vooraf verwachte aantal punten.",
+      "feedback": [
+        {
+          "answer": "Het gemiddelde aantal gerealiseerde punten.",
+          "message": "Een gemiddelde uitkomst over deelnemers is hier geen maat voor de vooraf gemeten verwachting van een deelnemer."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-017",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de stappen van het instellen van een verwachting tot het vergelijken van de groepen.",
+      "topics": [
+        "behavioural-economics",
+        "validity",
+        "causation"
+      ],
+      "context": "In een fictieve proef krijgen deelnemers door loting een hoge of lage voorlopige score, en later exact dezelfde eindscore.",
+      "solution": [
+        "Met een vooraf gemeten verwachting blijft de interpretatie van het referentiepunt toetsbaar."
+      ],
+      "answer": [
+        "Groepen door loting indelen",
+        "Voorlopige score tonen",
+        "Verwachte uitkomst navragen",
+        "Gelijke eindscore geven",
+        "Waardering tussen groepen vergelijken"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Groepen door loting indelen",
+            "Voorlopige score tonen",
+            "Gelijke eindscore geven",
+            "Verwachte uitkomst navragen",
+            "Waardering tussen groepen vergelijken"
+          ],
+          "message": "Vraag de verwachting vóór de eindscore om te meten welk uitgangspunt mensen toen gebruikten."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-018",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke vergelijking is het meest direct relevant voor verliesaversie?",
+      "topics": [
+        "behavioural-economics"
+      ],
+      "context": "In een fictief experiment wordt het referentiepunt op de beginstand van een score gelegd.",
+      "solution": [
+        "Rond hetzelfde referentiepunt vergelijk je een winst en verlies van dezelfde omvang."
+      ],
+      "choices": [
+        "Een verlies van 8 punten tegenover een winst van 8 punten.",
+        "Een winst van 3 punten tegenover een winst van 15 punten.",
+        "Twee even grote verliezen met verschillende kansen.",
+        "Deelnemers met hoge en lage beginstanden zonder verandering."
+      ],
+      "answer": "Een verlies van 8 punten tegenover een winst van 8 punten.",
+      "feedback": [
+        {
+          "answer": "Een winst van 3 punten tegenover een winst van 15 punten.",
+          "message": "Een serie positieve uitkomsten kan gevoeligheid aan de winstkant laten zien. Verliesaversie vergelijkt ook de verlieskant."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-019",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welk onderscheid maakt dit experiment zichtbaar?",
+      "topics": [
+        "behavioural-economics",
+        "decision-making"
+      ],
+      "context": "Deelnemers in een fictief onderzoek lezen de kans op een uitkomst goed af, maar kiezen op een manier die past bij een grotere bijdrage van de kans dan haar nominale grootte.",
+      "solution": [
+        "De kans kan correct worden gerapporteerd en in een keuzemodel een afwijkend beslissingsgewicht krijgen."
+      ],
+      "choices": [
+        "Het verschil tussen risico en een zekere uitkomst.",
+        "Het verschil tussen het eerst getoonde getal en het gekozen referentiepunt.",
+        "Het verschil tussen steekproefomvang en standaardoptie.",
+        "Het verschil tussen gerapporteerde kans en beslissingsgewicht."
+      ],
+      "answer": "Het verschil tussen gerapporteerde kans en beslissingsgewicht.",
+      "feedback": [
+        {
+          "answer": "Het verschil tussen risico en een zekere uitkomst.",
+          "message": "De vergelijking gaat over hoe een bekende kans in een beslissing meetelt."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-020",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoe groot is het verschil tussen de hogere en lagere percentages zekere keuzes in procentpunten?",
+      "topics": [
+        "behavioural-economics",
+        "bias",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. In het winstframe kiest 81 van de 150 deelnemers zekerheid. In het verliesframe zijn dat 62 van de 200.",
+      "solution": [
+        "De winstgroep heeft 54% zekere keuzes. De verliesgroep heeft 31%.",
+        "Het verschil is 23 procentpunten."
+      ],
+      "answer": 23,
+      "unit": "procentpunt",
+      "feedback": [
+        {
+          "answer": 19,
+          "message": "Het verschil in aantallen houdt geen rekening met de ongelijke groepsgroottes."
+        }
+      ]
+    },
+    {
+      "mode": "challenge",
+      "id": "15-021",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Ontwerp een vervolgproef die test of een effect afhangt van hoeveel einduitkomsten expliciet worden genoemd.",
+      "topics": [
+        "behavioural-economics",
+        "validity",
+        "causation"
+      ],
+      "context": "Een fictieve proef vindt verschillende aandelen zekere keuzes bij een winstframe en een verliesframe.",
+      "solution": [
+        "Gebruik vier versies. Combineer binnen elk frame een volledige met een korte opsomming, en houd de objectieve kansen en objectieve uitkomsten gelijk. Vergelijk het verschil tussen de frames binnen elke mate van volledigheid."
+      ],
+      "answer": "Loot onafhankelijk het frame en de mate van volledigheid en vergelijk beide frame-effecten.",
+      "min_length": 45
+    },
+    {
+      "mode": "independent",
+      "id": "15-022",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Welke betekenis heeft de standaardoptie in dit scherm?",
+      "topics": [
+        "behavioural-economics"
+      ],
+      "context": "Een fictieve muziekdienst toont taalinstellingen met Nederlands vooraf geselecteerd.",
+      "solution": [
+        "Het ontwerp bepaalt welke instelling geldt als de gebruiker die ongemoeid laat."
+      ],
+      "choices": [
+        "De instelling die door de meeste klanten wordt verkozen.",
+        "De instelling die geldt zonder wijziging.",
+        "De enige instelling waarvoor een bevestiging is vereist.",
+        "De instelling die geldt na elk toekomstig bezoek."
+      ],
+      "answer": "De instelling die geldt zonder wijziging.",
+      "feedback": [
+        {
+          "answer": "De instelling die door de meeste klanten wordt verkozen.",
+          "message": "De standaard kan veel gekozen worden, maar dat gedrag is geen onderdeel van de definitie."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-023",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Orden de analyseroute van toewijzing tot vergelijking van aandelen.",
+      "topics": [
+        "behavioural-economics",
+        "statistics-basics",
+        "causation"
+      ],
+      "context": "Een fictieve proef vergelijkt twee willekeurig toegewezen schermen op het aandeel gebruikers dat een melding activeert.",
+      "solution": [
+        "Het effect in procentpunten volgt uit het verschil tussen de twee aandelen."
+      ],
+      "answer": [
+        "Scherm volgens loting tonen",
+        "Instelling na bevestigen registreren",
+        "Per groep tellen hoeveel activeren",
+        "Delen door het groepstotaal",
+        "De aandelen van elkaar aftrekken"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Scherm volgens loting tonen",
+            "Instelling na bevestigen registreren",
+            "Per groep tellen hoeveel activeren",
+            "De aandelen van elkaar aftrekken",
+            "Delen door het groepstotaal"
+          ],
+          "message": "Bereken eerst in elke groep het aandeel, zodat verschillende groepsgroottes correct meewegen."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-024",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Hoeveel procentpunt verschil is er tussen de grotere en kleinere aandelen meldingen aan?",
+      "topics": [
+        "behavioural-economics",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. Bij vooraf aan heeft 96 van de 120 gebruikers meldingen aan na registratie. Bij vooraf uit heeft 72 van de 160 gebruikers meldingen aan.",
+      "solution": [
+        "De aandelen zijn 80% en 45%. Het verschil is 35 procentpunten."
+      ],
+      "answer": 35,
+      "unit": "procentpunt",
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Dit is het verschil in aantallen. De groepsgroottes verschillen."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-025",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Waardoor kan de stijging moeilijk aan de standaardoptie alleen worden toegeschreven?",
+      "topics": [
+        "behavioural-economics",
+        "causation"
+      ],
+      "context": "Een fictieve inschrijfregeling verandert op dezelfde dag naar automatische deelname en verlaagt de minimumleeftijd voor deelname.",
+      "solution": [
+        "Een gelijktijdige verandering in toegang kan het aandeel deelnemers beïnvloeden."
+      ],
+      "choices": [
+        "De meting gebruikt registraties en geen vragenlijst.",
+        "De onderzoekers rapporteren twee meetmomenten.",
+        "Twee wijzigingen vallen samen in de tijd.",
+        "De groepen hebben door de wijziging andere deelnamepercentages."
+      ],
+      "answer": "Twee wijzigingen vallen samen in de tijd.",
+      "feedback": [
+        {
+          "answer": "De meting gebruikt registraties en geen vragenlijst.",
+          "message": "Registraties zijn geschikt voor werkelijk inschrijfgedrag. De oorzaak volgt uit de vergelijking die je kunt maken."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-026",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke uitspraak over de beoordeling van het nieuwe ontwerp gaat verder dan het meten van gedrag?",
+      "topics": [
+        "behavioural-economics",
+        "research-ethics"
+      ],
+      "context": "In een fictief onderzoek vergroot een standaardscherm de digitale deelname en mogen gebruikers wisselen.",
+      "solution": [
+        "Voor die conclusie moet je verschillende waarden tegen elkaar afwegen."
+      ],
+      "choices": [
+        "De inschrijfkeuze is in het systeem vastgelegd.",
+        "Het aandeel digitale deelnemers is hoger in de proefgroep.",
+        "Het aantal benodigde klikken om te wisselen is telbaar.",
+        "De extra deelname weegt op tegen verlies van privacy."
+      ],
+      "answer": "De extra deelname weegt op tegen verlies van privacy.",
+      "feedback": [
+        {
+          "answer": "Het aandeel digitale deelnemers is hoger in de proefgroep.",
+          "message": "Een verschil in deelname is een empirische uitkomst. Of dat verschil wenselijk is vraagt een afweging."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-027",
+      "type": "text",
+      "difficulty": 3,
+      "question": "Noem twee meetbare kenmerken waarmee je kunt beoordelen of gebruikers kunnen afwijken van de standaardoptie.",
+      "topics": [
+        "behavioural-economics",
+        "research-ethics",
+        "validity"
+      ],
+      "context": "Een fictieve dienst kiest digitale bezorging vooraf, met papieren post als alternatief.",
+      "solution": [
+        "Laat gebruikers een wijzigingstaak uitvoeren. Tel bij hoeveel mensen het lukt zonder aanwijzing en meet hoeveel handelingen succesvolle wijzigingen kosten. Rapporteer ook voor welke groep en welk apparaat de meting geldt."
+      ],
+      "answer": "Registreer het aandeel gebruikers dat papieren post zelfstandig vindt en de benodigde handelingen.",
+      "min_length": 45
+    },
+    {
+      "mode": "independent",
+      "id": "15-028",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Welke meting sluit het best aan bij Simons vraag hoe iemand met beperkte middelen zoekt?",
+      "topics": [
+        "decision-making",
+        "economic-models"
+      ],
+      "context": "Een fictief onderzoek vergelijkt zoekgedrag van aanvragers van werkplekken.",
+      "solution": [
+        "De meetreeks koppelt de stopregel aan werkelijk zoekgedrag."
+      ],
+      "choices": [
+        "Vastleggen in welke volgorde ze opties bekijken en wanneer ze stoppen.",
+        "Alleen het uiteindelijke tarief van de werkplek noteren.",
+        "Het gemiddelde tarief van alle werkplekken publiceren.",
+        "Vragen of ze achteraf tevreden zijn met de gekozen ruimte."
+      ],
+      "answer": "Vastleggen in welke volgorde ze opties bekijken en wanneer ze stoppen.",
+      "feedback": [
+        {
+          "answer": "Alleen het uiteindelijke tarief van de werkplek noteren.",
+          "message": "Het gekozen tarief is een uitkomst. De zoekstappen vertellen of iemand eerst aanvullende opties bekijkt."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-029",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welk doel heeft deze proef vooral?",
+      "topics": [
+        "replication",
+        "causation"
+      ],
+      "context": "Een fictief team gebruikt hetzelfde protocol, analyseplan en een vergelijkbare groep als in een eerder framingexperiment.",
+      "solution": [
+        "Een nauwe herhaling toetst de herhaalbaarheid onder vergelijkbare omstandigheden."
+      ],
+      "choices": [
+        "Het meten van een mechanisme achter het effect met een nieuwe ingreep.",
+        "Het vaststellen van hetzelfde effect in alle bevolkingsgroepen.",
+        "Het toetsen of het patroon in een vergelijkbare proef terugkomt.",
+        "Het onderzoeken of andere woordkeuzes de omvang wijzigen."
+      ],
+      "answer": "Het toetsen of het patroon in een vergelijkbare proef terugkomt.",
+      "feedback": [
+        {
+          "answer": "Het onderzoeken of andere woordkeuzes de omvang wijzigen.",
+          "message": "Dat vraagt een bewuste wijziging aan de woordkeuze. Deze proef volgt hetzelfde protocol."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-030",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke uitkomst hoort rechtstreeks bij deze proef?",
+      "topics": [
+        "behavioural-economics",
+        "validity",
+        "causation"
+      ],
+      "context": "In een fictief gerandomiseerd onderzoek kiest elke gebruiker op één van twee versies een tijdstip. Onderzoekers slaan het tijdstip bij bevestigen op.",
+      "solution": [
+        "Het bevestigde tijdstip is een rechtstreeks gemeten gedragsuitkomst van het scherm."
+      ],
+      "choices": [
+        "Het aandeel berichten dat mensen binnen een uur lezen.",
+        "Het aandeel gebruikers dat de ochtend bevestigt.",
+        "De waardering voor het tijdstip een week later.",
+        "De daling van het aantal gemiste reserveringen na een maand."
+      ],
+      "answer": "Het aandeel gebruikers dat de ochtend bevestigt.",
+      "feedback": [
+        {
+          "answer": "Het aandeel berichten dat mensen binnen een uur lezen.",
+          "message": "De opgeslagen instelling geeft geen informatie over werkelijk openen van een bericht."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-031",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "Hoe groot is het geobserveerde verschil voor ochtendkeuze in procentpunten?",
+      "topics": [
+        "behavioural-economics",
+        "causation",
+        "statistics-basics"
+      ],
+      "context": "Fictief onderzoek. Vóór een wijziging kiezen 110 van 250 gebruikers de ochtend. Daarna kiezen 175 van 250 gebruikers de ochtend.",
+      "solution": [
+        "Vóór de wijziging is het aandeel 44%. Daarna is het 70%. Het verschil bedraagt 26 procentpunten."
+      ],
+      "answer": 26,
+      "unit": "procentpunt",
+      "feedback": [
+        {
+          "answer": 65,
+          "message": "Dat is het verschil in aantallen. Gevraagd wordt het verschil tussen de twee percentages."
+        }
+      ]
+    },
+    {
+      "mode": "independent",
+      "id": "15-032",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Welke conclusie blijft beperkt tot wie heeft geantwoord?",
+      "topics": [
+        "validity",
+        "causation"
+      ],
+      "context": "In een fictief onderzoek ontvangt een groep een vrijwillige vragenlijst. Er komen 40 reacties binnen, waarvan 28 planning als reden voor de instelling noemen.",
+      "solution": [
+        "28 gedeeld door 40 is 70%. Dat aandeel beschrijft de ontvangen reacties."
+      ],
+      "choices": [
+        "Onder alle huurders vindt 70% de gekozen tijd het meest passend.",
+        "Driekwart van de gebruikers die een herinnering krijgt, leest die op tijd.",
+        "De gekozen tijd verbetert bij de meeste gebruikers hun dagplanning.",
+        "Van de respondenten noemt 70% planning als reden."
+      ],
+      "answer": "Van de respondenten noemt 70% planning als reden.",
+      "feedback": [
+        {
+          "answer": "Onder alle huurders vindt 70% de gekozen tijd het meest passend.",
+          "message": "Respons kan selectief zijn. Het gerapporteerde aandeel is berekend met de veertig reacties als noemer."
+        }
+      ]
+    },
+    {
+      "mode": "challenge",
+      "id": "15-033",
+      "type": "text",
+      "difficulty": 4,
+      "question": "Herformuleer het persbericht met een voorzichtige feitelijke conclusie en formuleer één extra uitkomst voor de beleidsafweging.",
+      "topics": [
+        "behavioural-economics",
+        "research-ethics",
+        "causation"
+      ],
+      "context": "In een fictief onderzoek stijgt na een nieuw reserveringsscherm het aantal ochtendkeuzes. Tegelijk verruimt de organisatie de openingstijden. Het persbericht schrijft het hele verschil toe aan het scherm en noemt de verandering gunstig voor iedereen.",
+      "solution": [
+        "Na de twee wijzigingen steeg het aandeel ochtendkeuzes. De bijdrage van elk van beide wijzigingen is in deze vergelijking niet afzonderlijk geschat. Gebruik bijvoorbeeld de tevredenheid met het tijdstip na één week als aanvullende uitkomst en bekijk die ook bij gebruikers die eerder op de dag niet beschikbaar zijn."
+      ],
+      "answer": "Er is een stijging tijdens twee wijzigingen. Meet bijvoorbeeld tevredenheid over de gekozen tijd per type gebruiker.",
+      "min_length": 45
+    },
+    {
+      "mode": "challenge",
+      "id": "15-034",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "Welke proef kan het best toetsen of wijzigingsmoeite het aandeel ochtendkeuzes beïnvloedt?",
+      "topics": [
+        "behavioural-economics",
+        "validity",
+        "causation"
+      ],
+      "context": "Een fictief platform toont altijd de ochtend als standaard en wil weten of meer handelingen om naar de avond te wisselen het gedrag veranderen.",
+      "solution": [
+        "De standaard blijft gelijk en alleen de wijzigingsinspanning varieert door loting."
+      ],
+      "choices": [
+        "Behoud de ochtendstandaard en loot één of drie vereiste handelingen.",
+        "Wissel naar de avondstandaard en verhoog tegelijk het aantal handelingen.",
+        "Vergelijk uitsluitend mensen die al voor de avond wilden kiezen.",
+        "Vraag mensen achteraf hoe zeker ze van hun tijdsvoorkeur waren."
+      ],
+      "answer": "Behoud de ochtendstandaard en loot één of drie vereiste handelingen.",
+      "feedback": [
+        {
+          "answer": "Wissel naar de avondstandaard en verhoog tegelijk het aantal handelingen.",
+          "message": "Hier veranderen twee ontwerpkenmerken tegelijk. Het aandeel kan door beide kenmerken verschuiven."
+        }
+      ]
+    }
+  ]
+}

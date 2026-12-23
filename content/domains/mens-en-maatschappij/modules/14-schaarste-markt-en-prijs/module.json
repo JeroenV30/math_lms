@@ -3,8 +3,8 @@
   "slug": "schaarste-markt-en-prijs",
   "title": "Schaarste, markt en prijs",
   "part": 5,
-  "status": "planned",
-  "historical_period": "Achttiende eeuw – heden",
+  "status": "available",
+  "historical_period": "Negentiende eeuw – heden",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
   "prerequisites": [
@@ -13,9 +13,151 @@
   "topics": [
     "scarcity",
     "market",
-    "economic-models"
+    "economic-models",
+    "research-methods",
+    "social-measurement",
+    "causation"
   ],
-  "core_question": "Hoe komt een prijs tot stand, en wat gaat er mis als hij niet kan bewegen?",
-  "summary": "Vraag en aanbod, elasticiteit en marktfalen als eenvoudige modellen, en de vraag welke aannames erin zitten en wanneer ze niet kloppen.",
-  "lessons": []
+  "core_question": "Hoe komt een prijs tot stand en wat gebeurt er als die prijs niet mee kan bewegen?",
+  "summary": "Onderzoek hoe schaarste, vraag, aanbod en marktregels koop- en verkoopplannen beïnvloeden. Reken met evenwicht en elasticiteit en beoordeel welke conclusies marktgegevens toelaten.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Wat maakt een goed schaars?",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "vraag-en-aanbod",
+      "title": "Vraag en aanbod onderscheiden",
+      "file": "02-vraag-en-aanbod.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "marktevenwicht",
+      "title": "Van koopplan naar marktevenwicht",
+      "file": "03-marktevenwicht.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "elasticiteit",
+      "title": "Hoe gevoelig is de vraag?",
+      "file": "04-elasticiteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "marktregels-en-marktfalen",
+      "title": "Marktregels en marktfalen",
+      "file": "05-marktregels-en-marktfalen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderzoekers-in-debat",
+      "title": "Onderzoekers in debat over prijsvorming",
+      "file": "06-onderzoekers-in-debat.md",
+      "kind": "history"
+    },
+    {
+      "slug": "onderzoek-beoordelen",
+      "title": "Prijsonderzoek beoordelen",
+      "file": "07-onderzoek-beoordelen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je legt met haalbare alternatieven uit waarom een middel schaars is en wat een keuze kost.",
+    "Je onderscheidt transacties, bewegingen langs een curve en verschuivingen van vraag of aanbod.",
+    "Je bepaalt marktevenwicht en legt uit wat een vraagverschuiving of bindende prijsgrens kan veranderen.",
+    "Je rekent een prijselasticiteit uit met de middelpuntsmethode en duidt de uitkomst voor het gekozen traject.",
+    "Je onderzoekt hoe regels, externe effecten, marktmacht en informatie de uitkomst beïnvloeden.",
+    "Je beoordeelt een prijsstudie aan de hand van meting, vergelijkingsgroep, alternatieve verklaringen en bereik."
+  ],
+  "glossary": [
+    {
+      "term": "Schaarste",
+      "definition": "De verhouding waarbij beschikbare middelen onvoldoende zijn voor alle gewenste toepassingen."
+    },
+    {
+      "term": "Opportuniteitskosten",
+      "definition": "De waarde van het beste haalbare alternatief dat door een keuze vervalt."
+    },
+    {
+      "term": "Vraag",
+      "definition": "De relatie tussen mogelijke prijzen en hoeveelheden die kopers per afgebakende periode willen en kunnen kopen."
+    },
+    {
+      "term": "Aanbod",
+      "definition": "De relatie tussen mogelijke prijzen en hoeveelheden die verkopers per afgebakende periode willen en kunnen aanbieden."
+    },
+    {
+      "term": "Marktevenwicht",
+      "definition": "De prijs en hoeveelheid waarbij de gevraagde en aangeboden hoeveelheid samenvallen."
+    },
+    {
+      "term": "Vraagoverschot",
+      "definition": "Het verschil waarmee de gevraagde hoeveelheid de aangeboden hoeveelheid tegen dezelfde prijs overtreft."
+    },
+    {
+      "term": "Aanbodoverschot",
+      "definition": "Het verschil waarmee de aangeboden hoeveelheid de gevraagde hoeveelheid tegen dezelfde prijs overtreft."
+    },
+    {
+      "term": "Prijselasticiteit",
+      "definition": "De procentuele verandering van een hoeveelheid gedeeld door de procentuele verandering van de prijs."
+    },
+    {
+      "term": "Bindende maximumprijs",
+      "definition": "Een bovengrens die lager ligt dan de prijs die zonder die grens het marktevenwicht zou vormen."
+    },
+    {
+      "term": "Extern effect",
+      "definition": "Een gevolg voor derden dat niet volledig in een transactie wordt verrekend."
+    },
+    {
+      "term": "Marktmacht",
+      "definition": "Het vermogen van een partij om prijs of andere marktvoorwaarden in eigen voordeel te beïnvloeden."
+    },
+    {
+      "term": "Informatieasymmetrie",
+      "definition": "Een verschil tussen handelspartijen in hoeveel relevante informatie zij hebben."
+    },
+    {
+      "term": "Averechtse selectie",
+      "definition": "Verschuiving in de samenstelling van de markt doordat partijen vooraf ongelijke informatie hebben."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Marktevenwicht",
+      "latex": "Q_v(p) = Q_a(p)",
+      "usage": "Zoek de prijs waarbij de koop- en verkoopplannen overeenkomen.",
+      "origin": "Marktmodel van vraag en aanbod"
+    },
+    {
+      "name": "Middelpuntselasticiteit",
+      "latex": "E_v = \\frac{\\Delta Q/\\bar Q}{\\Delta p/\\bar p}",
+      "usage": "Deel de relatieve verandering van de vraaghoeveelheid door de relatieve verandering in prijs, beide ten opzichte van hun midden.",
+      "origin": "Middelpuntsmethode"
+    }
+  ],
+  "timeline": [
+    "marshall-principles-economics-1890",
+    "hayek-knowledge-in-society-1945",
+    "chamberlin-marktexperiment-1948",
+    "vernon-smith-marktexperiment-1962",
+    "akerlof-market-for-lemons-1970"
+  ],
+  "people": [
+    "alfred-marshall",
+    "friedrich-hayek",
+    "edward-chamberlin",
+    "vernon-smith",
+    "george-akerlof"
+  ]
 }

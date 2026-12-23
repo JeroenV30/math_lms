@@ -343,6 +343,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `lorenz-curve` | Geen | Verander de verdeling van het totale inkomen over vijf huishoudens en lees de Lorenzcurve en de Gini-coëfficiënt af. |
 | `district-seats` | Geen | Varieer de spreiding van stemmen bij gelijkblijvende landelijke aantallen en vergelijk twee zetelverdelingen. |
 | `group-composition` | low, high en reference (0–100) | Vergelijk twee gewogen gemiddelden met dezelfde deelpercentages en een verschillend aandeel van deelgroep 2. Het aandeel in B is reference. |
+| `market-shift` | intercept (10–100 maal slope), slope (1–100), beide geheel | Verschuif de vraag- en aanbodlijn en volg de evenwichtsprijs en de verhandelde hoeveelheid. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |
