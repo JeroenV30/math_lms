@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 45 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 42 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 45 |
-| | **Totaal** | **45** |
+| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 42 |
+| | **Totaal** | **42** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 06–08, het deel *Kennistheorie*.
+De volgende batch is Filosofie 09–11, het deel *Ethiek*.
+
+## Afgerond · Kennistheorie
+
+Filosofie 06–08 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen, 3 diagrammen en een interactieve proef met drietallen.
+
+- 06 · [Rationalisme en empirisme](../content/domains/filosofie/modules/06-rationalisme-en-empirisme/module.json). Je vergelijkt redenen om op het denken of de ervaring te vertrouwen en onderzoekt waarom eerdere successen geen sluitend bewijs voor de volgende voorspelling leveren.
+- 07 · [Kant en de grenzen van de rede](../content/domains/filosofie/modules/07-kant-en-de-grenzen-van-de-rede/module.json). Je reconstrueert Kants antwoord op Hume en vraagt wat de voorwaarden voor ervaring zeggen over de grenzen van kennis.
+- 08 · [Wetenschapsfilosofie: kennis, bewijs en revolutie](../content/domains/filosofie/modules/08-wetenschapsfilosofie/module.json). Je vergelijkt de opvattingen van Popper en Kuhn en bedenkt in een variant op Wasons proef welke waarneming twee verklaringen uit elkaar kan houden.
 
 ## Afgerond · Logica en argumentatie
 

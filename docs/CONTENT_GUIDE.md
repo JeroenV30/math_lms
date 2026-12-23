@@ -355,6 +355,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `revision` | text (brontekst tussen dubbele aanhalingstekens, maximaal 400 tekens) | Herschrijf een tekst en vergelijk beide versies. De markeringen tonen geschrapte en toegevoegde woorden en leestekens. |
 | `binary-entropy` | Geen | Varieer de kansen van twee mogelijke berichten en lees de gemiddelde informatie per bericht af. |
 | `inference-table` | Geen | Kies twee premissen en een conclusie. Onderzoek alle vier waarderingen van P en Q en herken tegenvoorbeelden. |
+| `rule-test` | solution (uitleg van de regel na afloop) | Toets drietallen gehele getallen op strikt stijgende volgorde en vergelijk de uitkomsten met je voorspellingen. |
 | `distance-scale` | `d` (afstanden groter dan 0 tot en met 2 Mpc), `v` (radiale snelheden van −300 tot 1200 km/s), reeksen gescheiden door `;` | Verander de afstandsschaal van een puntenwolk en volg de helling van de kleinste-kwadratenlijn door de oorsprong. |
 | `seismic-map` | `a`, `b`, `c` (per station oost in km, noord in km en S-P-tijdsverschil in s, gescheiden door `;`), `factor` (km per seconde tijdsverschil) | Onderzoek hoe een derde station en de foutmarges het zoekgebied voor een ondiepe beving veranderen. |
 | `climate-window` | `first` (eerste jaar), `values` (30–200 jaarlijkse temperatuurafwijkingen in °C, gescheiden door `;`) | Verschuif een tijdvak van 1, 10 of 30 jaar en vergelijk de gemiddelden. Noem de bron, referentieperiode en eenheid bij de grafiek. |

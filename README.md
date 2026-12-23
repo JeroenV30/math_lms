@@ -26,11 +26,11 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 | Aarde & ruimte | 17 van 17 | 136 | 566 | 255 | 72 | 57 |
 | Mens & maatschappij | 18 van 18 | 144 | 602 | 270 | 73 | 48 |
 | Taal & communicatie | 20 van 20 | 160 | 668 | 300 | 70 | 50 |
-| Filosofie | 5 van 18 | 40 | 164 | 75 | 19 | 24 |
+| Filosofie | 8 van 18 | 64 | 264 | 120 | 25 | 30 |
 | Technologie & informatica | 3 van 18 | 24 | 101 | 45 | 15 | 11 |
 | Kunst & cultuur | 3 van 20 | 24 | 101 | 45 | 10 | 4 |
 
-Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de drie kennisdomeinen in opbouw staan nog 45 modules in het cursusplan.
+Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de drie kennisdomeinen in opbouw staan nog 42 modules in het cursusplan.
 Het [bouwplan voor de kennisdomeinen](docs/BOUWPLAN.md) beschrijft de volgorde en de afgeronde onderdelen.
 
 ### Toepassingen
