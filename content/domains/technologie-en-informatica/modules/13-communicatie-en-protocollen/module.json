@@ -3,10 +3,10 @@
   "slug": "communicatie-en-protocollen",
   "title": "Communicatie en protocollen",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "19e – 20e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 195,
   "prerequisites": [
     7
   ],
@@ -17,5 +17,49 @@
   ],
   "core_question": "Hoe kunnen twee apparaten die elkaar niet kennen toch betrouwbaar informatie uitwisselen?",
   "summary": "Telegraaf, Shannon en pakketschakeling; lagenmodel, adressering, foutafhandeling en het idee van een protocol.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt een communicatiesysteem ontleden in bron, signaal, kanaal, ontvanger en terugkoppeling.",
+    "Je kunt de verzendtijd, looptijd en verhouding tussen lading en totale pakketlengte berekenen.",
+    "Je kunt uitleggen hoe pakketschakeling capaciteit deelt en waarom adressering en volgorde per taak verschillen.",
+    "Je kunt gegevens volgen door een lagenmodel en aanwijzen waar protocolvelden gelezen worden.",
+    "Je kunt voor een fictieve dienst afspraken over verlies, herhaling en bevestiging ontwerpen en met scenario's controleren.",
+    "Je kunt historische bijdragen aan telegrafie, communicatietheorie en pakketschakeling plaatsen bij het probleem waarop ze een antwoord gaven."
+  ],
+  "glossary": [
+    { "term": "Protocol", "definition": "Afspraken over welke vorm berichten hebben, wanneer een deelnemer ze verstuurt en hoe een ontvanger erop reageert." },
+    { "term": "Kanaal", "definition": "Het pad waarlangs een signaal van zender naar ontvanger gaat en onderweg kan veranderen." },
+    { "term": "Bitsnelheid", "definition": "Het aantal bits dat in een seconde wordt verzonden." },
+    { "term": "Verzendtijd", "definition": "De tijd die nodig is om alle bits van een overdracht op de verbinding te zetten." },
+    { "term": "Looptijd", "definition": "De tijd die een deel van het signaal nodig heeft om de verbinding af te leggen." },
+    { "term": "Pakketschakeling", "definition": "Overdracht waarbij gegevens in pakketten worden verstuurd die afzonderlijk een beurt op een verbinding krijgen." },
+    { "term": "Lading", "definition": "De gegevens die een pakket voor de volgende behandeling meeneemt. In het rekenmodel is dit een deel van de oorspronkelijke inhoud." },
+    { "term": "Header", "definition": "Afgesproken velden die aan de lading worden toegevoegd om het pakket te behandelen, zoals een adres of nummer." },
+    { "term": "Inkapseling", "definition": "Het toevoegen van gegevens van een laag rond informatie die van een hogere laag komt." },
+    { "term": "Time-out", "definition": "Het verstrijken van een afgesproken wachttijd, waarna een deelnemer bijvoorbeeld herhaalt of een onzekere uitkomst meldt." }
+  ],
+  "formulas": [
+    { "name": "Verzendtijd", "latex": "t_{\\text{v}}=L/R", "usage": "Deel de lengte in bit door de constante snelheid in bit/s." },
+    { "name": "Looptijd", "latex": "t_{\\text{l}}=d/v", "usage": "Deel de afstand door de voortplantingssnelheid van het signaal." },
+    { "name": "Totaal aantal verzonden bytes", "latex": "B=M+nH", "usage": "Tel bij M bytes inhoud n headers van ieder H byte, zonder opvulling." },
+    { "name": "Nuttig aandeel", "latex": "M/B", "usage": "Deel het aantal bytes inhoud door het totale aantal verzonden bytes." }
+  ],
+  "lessons": [
+    { "slug": "introductie", "title": "Een telegraaf op een postzegel", "file": "01-introductie.md", "kind": "intro" },
+    { "slug": "signaal-en-verzendtijd", "title": "Signaal, kanaal en verzendtijd", "file": "02-signaal-en-verzendtijd.md", "kind": "theory" },
+    { "slug": "pakketten-en-wachtrijen", "title": "Pakketten en wachtrijen", "file": "03-pakketten-en-wachtrijen.md", "kind": "theory" },
+    { "slug": "lagen-en-adressen", "title": "Lagen, adressen en diensten", "file": "04-lagen-en-adressen.md", "kind": "theory" },
+    { "slug": "verlies-en-bevestiging", "title": "Verlies, bevestiging en herhaling", "file": "05-verlies-en-bevestiging.md", "kind": "theory" },
+    { "slug": "van-telegraaf-naar-pakket", "title": "Van telegraaf naar pakket", "file": "06-van-telegraaf-naar-pakket.md", "kind": "history" },
+    { "slug": "ontwerppracticum", "title": "Ontwerppracticum aan de werkplaatsbalie", "file": "07-ontwerppracticum.md", "kind": "practice" },
+    { "slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary" }
+  ],
+  "timeline": [
+    "morse-washington-baltimore-1844",
+    "zheng-guanying-telegraafcode-1881",
+    "shannon-mathematical-theory-communication-1948",
+    "baran-distributed-communications-1964",
+    "davies-voorstel-pakketnetwerk-1965",
+    "arpanet-eerste-bericht-1969"
+  ],
+  "people": ["samuel-morse", "zheng-guanying", "claude-shannon"]
 }

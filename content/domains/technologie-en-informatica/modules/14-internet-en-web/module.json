@@ -3,7 +3,7 @@
   "slug": "internet-en-web",
   "title": "Internet en web",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1969 – heden",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
@@ -17,6 +17,130 @@
     "routing"
   ],
   "core_question": "Wat gebeurt er precies wanneer je een webadres intypt?",
-  "summary": "ARPANET, TCP/IP, DNS en HTTP; routering, clients en servers, en de ontwikkeling van de web-infrastructuur.",
-  "lessons": []
+  "summary": "Volg een bezoek van naamopzoeking tot webpagina, van het eerste ARPANET-bericht tot een eigen ontwerp voor een toegankelijke publicatiedienst.",
+  "learning_goals": [
+    "Je kunt beschrijven hoe ARPANET, TCP/IP en het web op verschillende momenten bijdroegen aan communicatie tussen computers.",
+    "Je kunt verklaren hoe routers IP-pakketten doorsturen en hoe TCP aan de uiteinden een geordende bytestroom levert.",
+    "Je kunt onderscheiden welke taak DNS, een webadres en de HTTP-uitwisseling tussen client en server vervullen.",
+    "Je kunt tijden en gegevensomvang berekenen en uitleggen hoe geldigheid van caches, doorvoer en opeenvolgende vragen de uitkomst veranderen.",
+    "Je kunt ontwerpen vergelijken op wachttijd en actualiteit en de gekozen variant aan de eisen toetsen."
+  ],
+  "glossary": [
+    {
+      "term": "Internet",
+      "definition": "Netwerk van gekoppelde netwerken waarin IP-pakketten kunnen reizen."
+    },
+    {
+      "term": "Web",
+      "definition": "Toepassing met adresseerbare bronnen die via links verbonden en bijvoorbeeld met HTTP opgevraagd kunnen worden."
+    },
+    {
+      "term": "IP",
+      "definition": "Internetprotocol dat adressen in pakketten gebruikt om overdracht tussen netwerken mogelijk te maken."
+    },
+    {
+      "term": "Routering",
+      "definition": "Het bepalen van routes waarmee een pakket zijn volgende stappen naar de bestemming kan vinden."
+    },
+    {
+      "term": "TCP",
+      "definition": "Transportprotocol dat twee eindpunten een geordende bytestroom biedt en onder andere ontvangst bevestigt en ontbrekende gegevens opnieuw kan sturen."
+    },
+    {
+      "term": "DNS",
+      "definition": "Hiërarchisch systeem dat gegevens bij namen levert, zoals een adresrecord."
+    },
+    {
+      "term": "Resolver",
+      "definition": "Software die een DNS-vraag aanneemt en een antwoord uit de cache levert of helpt opzoeken."
+    },
+    {
+      "term": "TTL",
+      "definition": "Tijd dat een vers ontvangen DNS-antwoord in het leermodel in de cache bruikbaar blijft."
+    },
+    {
+      "term": "HTTP",
+      "definition": "Uitwisselingsprotocol met verzoeken van clients en antwoorden van servers, bijvoorbeeld om webinhoud op te vragen."
+    },
+    {
+      "term": "Rondreistijd",
+      "definition": "Tijd voor een signaal heen en een antwoord terug volgens een gedefinieerde meting."
+    },
+    {
+      "term": "Nuttige doorvoer",
+      "definition": "Aantal bits van de gevraagde gegevens dat per seconde aankomt."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Overdrachtstijd",
+      "latex": "t = \\frac{8S}{R}",
+      "usage": "Reken bij een constante nuttige doorvoer R in bit/s en een gegevensomvang S in bytes de tijd in seconden uit.",
+      "origin": "Zet het aantal bytes om naar bits en deel het resultaat door de nuttige doorvoer."
+    },
+    {
+      "name": "Opeenvolgende stappen",
+      "latex": "t_{\\text{totaal}} = t_{\\text{vast}} + t_{\\text{overdracht}}",
+      "usage": "Tel de vaste wachttijden en de tijden voor het versturen van inhoud op in een model met opeenvolgende stappen.",
+      "origin": "Voor stappen die achter elkaar plaatsvinden, zijn de afzonderlijke verlopen tijden optelbaar."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "van-voorstel-naar-web",
+      "title": "Van voorstel naar web",
+      "file": "01-van-voorstel-naar-web.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "pakketten-en-routes",
+      "title": "Pakketten en routes",
+      "file": "02-pakketten-en-routes.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "namen-en-dns",
+      "title": "Namen en DNS",
+      "file": "03-namen-en-dns.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "het-http-gesprek",
+      "title": "Het HTTP-gesprek",
+      "file": "04-het-http-gesprek.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "vertraging-en-doorvoer",
+      "title": "Vertraging en doorvoer",
+      "file": "05-vertraging-en-doorvoer.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-arpanet-naar-web",
+      "title": "Van ARPANET naar web",
+      "file": "06-van-arpanet-naar-web.md",
+      "kind": "history"
+    },
+    {
+      "slug": "een-dienst-ontwerpen",
+      "title": "Een dienst ontwerpen",
+      "file": "07-een-dienst-ontwerpen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "arpanet-eerste-bericht-1969",
+    "sdn-seoul-gumi-1982",
+    "berners-lee-information-management-proposal-1989"
+  ],
+  "people": [
+    "tim-berners-lee"
+  ]
 }

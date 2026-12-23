@@ -1,0 +1,844 @@
+{
+  "exercises": [
+    {
+      "id": "15-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een lezer opent met zijn eigen account een openbare catalogus. Welke functie bepaalt of het account ook een specifieke uitlening mag zien?",
+      "choices": [
+        "De dienstnaamcontrole van de browser",
+        "De rollencontrole in de bibliotheekapplicatie",
+        "De tijdscontrole van het TLS-certificaat",
+        "De hashcontrole van de catalogus"
+      ],
+      "answer": "De rollencontrole in de bibliotheekapplicatie",
+      "feedback": [
+        {
+          "answer": "De dienstnaamcontrole van de browser",
+          "message": "De dienstnaamcontrole gaat over de identiteit van de webserver. De applicatie beslist over de gevraagde gegevens."
+        }
+      ],
+      "solution": [
+        "De applicatie past voor de uitlening de autorisatieregel toe."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De catalogus van een wijkbibliotheek moet voor iedereen zichtbaar zijn. Welk doel hoort bij de eis dat zoekresultaten tijdens openingstijden worden geladen?",
+      "choices": [
+        "Integriteit van de catalogus",
+        "Authenticatie van medewerkers",
+        "Vertrouwelijkheid van leengegevens",
+        "Beschikbaarheid van de catalogus"
+      ],
+      "answer": "Beschikbaarheid van de catalogus",
+      "feedback": [
+        {
+          "answer": "Integriteit van de catalogus",
+          "message": "Integriteit gaat over de toestand van de gegevens. Deze eis gaat over de momenten waarop je erbij moet kunnen."
+        }
+      ],
+      "solution": [
+        "De afgesproken toegang tijdens openingstijden is een beschikbaarheidseis."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een leeszaal wil bij 48 balieapparaten een nieuwe versie bevestigen. Op 39 apparaten is de nieuwe versie bevestigd. Hoeveel apparaten moeten nog worden gecontroleerd of bijgewerkt?",
+      "answer": 9,
+      "unit": "apparaten",
+      "feedback": [
+        {
+          "answer": 39,
+          "message": "39 apparaten zijn al bevestigd. Gevraagd is het aantal dat nog opvolging vraagt."
+        }
+      ],
+      "solution": [
+        "Trek 39 bevestigde apparaten af van het totaal van 48. Er blijven 9 apparaten over."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een verkeerd ingevoerde retourdatum wordt opgemerkt bij de controle tegen een afgiftebewijs. Welk beveiligingsdoel staat bij deze controle voorop?",
+      "choices": [
+        "Integriteit van de retourdatum",
+        "Vertrouwelijkheid van het lidnummer",
+        "Beschikbaarheid van het portaal",
+        "Authenticatie van de webserver"
+      ],
+      "answer": "Integriteit van de retourdatum",
+      "feedback": [
+        {
+          "answer": "Vertrouwelijkheid van het lidnummer",
+          "message": "Vertrouwelijkheid beperkt wie iets mag lezen. De controle gaat hier over de juistheid van de datum."
+        }
+      ],
+      "solution": [
+        "De controle gaat over de juistheid van een opgeslagen gegeven en dus over integriteit."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een ledenapplicatie hoeft bij het verwerken van een uitlening alleen boeknummer, lidnummer en retourdatum te registreren. Welke keuze ondersteunt vertrouwelijkheid van de uitleeninformatie rechtstreeks?",
+      "choices": [
+        "Stuur de volledige uitleenlijst naar alle filialen",
+        "Bewaar iedere uitlening gedurende dezelfde periode",
+        "Geef alleen bevoegde rollen inzage in uitleningen",
+        "Bereken aan het eind van elk kwartaal een weektotaal"
+      ],
+      "answer": "Geef alleen bevoegde rollen inzage in uitleningen",
+      "feedback": [
+        {
+          "answer": "Bewaar iedere uitlening gedurende dezelfde periode",
+          "message": "Een bewaartermijn stuurt de levensduur. Toegangsrechten sturen wie het gegeven mag lezen."
+        }
+      ],
+      "solution": [
+        "De inzageregel beperkt welke rollen bij de uitleeninformatie mogen komen."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een beheerteam wil een back-up tijdens opslag vertrouwelijk houden en na een incident bruikbaar terugzetten. Welk ontwerp sluit aan op beide doelen?",
+      "choices": [
+        "Een openbare hash naast iedere kopie plaatsen",
+        "De kopie versleutelen en bevoegde sleuteltoegang regelen",
+        "Alleen de bestandsnaam van de kopie ondertekenen",
+        "Leerlingen een controlewaarde van de kopie laten bewaren"
+      ],
+      "answer": "De kopie versleutelen en bevoegde sleuteltoegang regelen",
+      "feedback": [
+        {
+          "answer": "Een openbare hash naast iedere kopie plaatsen",
+          "message": "Een hash is een controlewaarde. Hij biedt geen vertrouwelijke opslag van de gegevens waaruit hij is berekend."
+        }
+      ],
+      "solution": [
+        "De versleuteling beschermt de inhoud tijdens opslag. De afgesproken sleuteltoegang is nodig voor herstel."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een bibliotheek vergelijkt van twee kopieën de hashwaarden. Beide hashes zijn met dezelfde functie op de opgeslagen bytes berekend. De waarden verschillen. Welke conclusie volgt?",
+      "choices": [
+        "Een van beide kopieën is digitaal ondertekend",
+        "De kopieën hebben verschillende uitgevers",
+        "De exemplaren hebben dezelfde inhoud",
+        "De opgeslagen bytes komen niet overeen"
+      ],
+      "answer": "De opgeslagen bytes komen niet overeen",
+      "feedback": [
+        {
+          "answer": "De kopieën hebben verschillende uitgevers",
+          "message": "Verschillende hashes tonen een verschil in invoer aan. De herkomst vereist afzonderlijke informatie."
+        }
+      ],
+      "solution": [
+        "Identieke bytes leveren met dezelfde functie dezelfde waarde. Bij een verschil in uitkomst zijn de invoerbytes verschillend."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een openbare kopie van een reglement en de bijbehorende hash staan samen op een voor het wijkcentrum onbekende website. Welke stap geeft een passende basis om de kopie te beoordelen?",
+      "choices": [
+        "Haal een referentiewaarde via het vertrouwde publicatiekanaal op",
+        "Neem aan dat de site van de uitgever is als de hash overeenkomt",
+        "Vraag naar het bestandsformaat dat de website gebruikt",
+        "Gebruik de waarde als sleutel om het reglement te ontsleutelen"
+      ],
+      "answer": "Haal een referentiewaarde via het vertrouwde publicatiekanaal op",
+      "feedback": [
+        {
+          "answer": "Neem aan dat de site van de uitgever is als de hash overeenkomt",
+          "message": "Een overeenstemmende controlewaarde uit diezelfde onbekende bron bevestigt de uitgever niet."
+        }
+      ],
+      "solution": [
+        "Een referentie uit een vertrouwd kanaal legt het nodige verband met de bedoelde uitgave."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Vijf volledige back-ups van een oefendatabank nemen elk 14 GB in. Hoeveel GB vragen ze samen als er geen extra opslagposten zijn?",
+      "answer": 70,
+      "unit": "GB",
+      "feedback": [
+        {
+          "answer": 19,
+          "message": "Kopieën en GB per kopie zijn verschillende grootheden. Vermenigvuldigen geeft hier de totale ruimte in GB."
+        }
+      ],
+      "solution": [
+        "Vermenigvuldig 5 met 14 GB per kopie. Dat geeft 70 GB."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een filiaal reserveert 90 GB voor volledige back-ups en 10 GB daarvan moet vrij blijven. Elke kopie neemt exact 20 GB in. Hoeveel hele kopieën passen in de beschikbare ruimte?",
+      "answer": 4,
+      "unit": "kopieën",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Vijf kopieën kosten 100 GB. In dit ontwerp is 80 GB voor de kopieën beschikbaar."
+        }
+      ],
+      "solution": [
+        "Er is 90 − 10 = 80 GB beschikbaar. Deel 80 GB door 20 GB per kopie. Dat geeft 4 kopieën."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Tijdens overstap staan zes volledige kopieën van elk 8 GB tegelijk in de opslag. Het team voegt één nieuwe volledige kopie van 8 GB toe voordat het iets opruimt. Hoeveel GB nemen de zeven kopieën samen in?",
+      "answer": 56,
+      "unit": "GB",
+      "feedback": [
+        {
+          "answer": 48,
+          "message": "48 GB is de ruimte vóór het toevoegen. Tel de extra kopie van 8 GB mee."
+        }
+      ],
+      "solution": [
+        "Vermenigvuldig zeven kopieën met 8 GB per kopie. Dat geeft 56 GB."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke sleutel gebruikt een ontvanger om de digitale handtekening van een bekende uitgever te controleren?",
+      "choices": [
+        "De private tekensleutel van de uitgever",
+        "De publieke sleutel van de ontvanger",
+        "De publieke tekensleutel van de uitgever",
+        "De private sleutel van de ontvanger"
+      ],
+      "answer": "De publieke tekensleutel van de uitgever",
+      "feedback": [
+        {
+          "answer": "De private tekensleutel van de uitgever",
+          "message": "De private tekensleutel hoort bij de ondertekenaar te blijven. De publieke sleutel is bestemd voor verificatie."
+        }
+      ],
+      "solution": [
+        "De uitgever tekent met de private tekensleutel. De ontvanger verifieert met de bijbehorende publieke sleutel."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een archief wil dat bezoekers een openbaar reglement kunnen lezen en controleren of de verantwoordelijke uitgever het document ondertekende. Welke maatregel past?",
+      "choices": [
+        "Versleutel het reglement alleen voor de bezoekers van vandaag",
+        "Publiceer de privésleutel van de uitgever samen met de tekst",
+        "Bewaar het document uitsluitend bij de beheerder",
+        "Publiceer de ondertekende tekst en een betrouwbare publieke sleutel"
+      ],
+      "answer": "Publiceer de ondertekende tekst en een betrouwbare publieke sleutel",
+      "feedback": [
+        {
+          "answer": "Versleutel het reglement alleen voor de bezoekers van vandaag",
+          "message": "Versleuteling voor specifieke ontvangers ondersteunt vertrouwelijkheid. Hier is controle van een openbaar document gevraagd."
+        }
+      ],
+      "solution": [
+        "De tekst blijft openbaar en de bezoekers kunnen de digitale handtekening tegen de betrouwbare publieke sleutel controleren."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-014",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de publicatie van een bibliotheekreglement in procesvolgorde. De controle vindt plaats bij de ontvanger na levering. Begin bij de voorbereiding door de uitgever.",
+      "answer": [
+        "Stel de definitieve tekst vast",
+        "Onderteken de definitieve gegevens",
+        "Lever tekst en handtekening aan",
+        "Verifieer met de bekende publieke sleutel"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Onderteken de definitieve gegevens",
+            "Stel de definitieve tekst vast",
+            "Lever tekst en handtekening aan",
+            "Verifieer met de bekende publieke sleutel"
+          ],
+          "message": "De definitieve tekst ligt vast vóór het ondertekenen."
+        }
+      ],
+      "solution": [
+        "De tekst moet definitief zijn vóór de uitgever ondertekent. Pas na levering kan de ontvanger beide gegevens gebruiken."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een controleprogramma geeft een geldige digitale handtekening voor een rooster van het afgelopen jaar. De publieke sleutel is betrouwbaar gekoppeld aan de uitgever. Wat kan de roostermaker hieruit afleiden?",
+      "choices": [
+        "De handtekening bevestigt de uitgever en intacte ondertekende inhoud",
+        "De handtekening maakt het rooster vertrouwelijk voor lezers",
+        "De handtekening geeft het geldende rooster voor dit jaar aan",
+        "De handtekening controleert de capaciteit van het planningssysteem"
+      ],
+      "answer": "De handtekening bevestigt de uitgever en intacte ondertekende inhoud",
+      "feedback": [
+        {
+          "answer": "De handtekening geeft het geldende rooster voor dit jaar aan",
+          "message": "Ook een ouder rooster kan een geldige handtekening hebben. Controleer daarnaast welke uitgave van toepassing is."
+        }
+      ],
+      "solution": [
+        "De controle ondersteunt herkomst en integriteit van deze uitgave. De gebruiksperiode volgt uit versie- en beheerafspraken."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-016",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke vergelijking is bij een gewone HTTPS-verbinding van betekenis voor de controle op de identiteit van de server?",
+      "choices": [
+        "Het lidnummer tegenover het personeelsrooster",
+        "De verwachte dienstnaam tegenover de certificaatidentiteit",
+        "Het rapporttotaal tegenover de bestandsgrootte",
+        "Het publieke bereik tegenover de openingstijden"
+      ],
+      "answer": "De verwachte dienstnaam tegenover de certificaatidentiteit",
+      "feedback": [
+        {
+          "answer": "Het lidnummer tegenover het personeelsrooster",
+          "message": "Een lidnummer kan tussen gebruiker en toepassing een rol spelen. De certificaatcontrole gaat over de server."
+        }
+      ],
+      "solution": [
+        "De browser controleert of de verwachte naam past bij een identiteit in het certificaat."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-017",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een documentencentrum volgt in totaal 80 apparaten. Op 68 apparaten is de vereiste softwareversie bevestigd. Hoe groot is de bevestigde dekking in procent?",
+      "answer": 85,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "15 % is het aandeel zonder bevestiging. Gevraagd is het bevestigde aandeel."
+        }
+      ],
+      "solution": [
+        "68 gedeeld door 80 is 0,85. Uitgedrukt in procent is dat 85 %."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-018",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij 70 van de 75 tafelschermen is de nieuwe bibliotheeksoftware bevestigd. Voor hoeveel tafelschermen is bevestiging nog nodig?",
+      "answer": 5,
+      "unit": "schermen",
+      "feedback": [
+        {
+          "answer": 70,
+          "message": "70 is het bevestigde aantal. Trek dat af van het totaal."
+        }
+      ],
+      "solution": [
+        "Van 75 schermen zijn er 70 bevestigd. Er blijven er 5 over."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een baliemedewerker is correct aangemeld en wil tijdens een uitlening een rol aan een collega toewijzen. Welke beslissing bepaalt of die nieuwe handeling is toegestaan?",
+      "choices": [
+        "De geldigheidstijd van het TLS-certificaat",
+        "De aanmeldcontrole van het baliemiddel",
+        "De berekening van het aantal open uitleningen",
+        "De autorisatieregel voor roltoewijzing"
+      ],
+      "answer": "De autorisatieregel voor roltoewijzing",
+      "feedback": [
+        {
+          "answer": "De aanmeldcontrole van het baliemiddel",
+          "message": "De aanmeldcontrole bevestigt een account. Rechten worden voor de gewenste handeling toegepast."
+        }
+      ],
+      "solution": [
+        "Het toewijzen van een rol is een afzonderlijke handeling die door de autorisatieregels wordt beoordeeld."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke combinatie gebruikt bewijs uit twee verschillende factorcategorieën?",
+      "choices": [
+        "Een wachtwoord en een tweede wachtwoord",
+        "Een wachtwoord en een gekoppelde fysieke beveiligingssleutel",
+        "Een wachtwoord en een onthouden pincode",
+        "Twee geregistreerde fysieke beveiligingssleutels"
+      ],
+      "answer": "Een wachtwoord en een gekoppelde fysieke beveiligingssleutel",
+      "feedback": [
+        {
+          "answer": "Een wachtwoord en een onthouden pincode",
+          "message": "Een pincode die als afzonderlijk geheim wordt gevraagd en een wachtwoord zijn beide kennisfactoren."
+        }
+      ],
+      "solution": [
+        "Het wachtwoord is iets wat je weet. De fysieke beveiligingssleutel is iets wat je hebt."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij 54 van de 60 medewerkers is de voorgeschreven meerfactorauthenticatie ingericht. Hoe groot is de bevestigde dekking?",
+      "answer": 90,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "10 % is het resterende aandeel medewerkers. De vraag gaat over de bevestigde dekking."
+        }
+      ],
+      "solution": [
+        "54 gedeeld door 60 is 0,9. Vermenigvuldig met 100 % voor 90 %."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-022",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bibliotheekmedewerker verliest het enige gekoppelde middel. Het herstelbeleid schrijft voor na identiteitscontrole het verloren middel ongeldig te maken vóór koppeling van de vervanger en de gebruiker na de nieuwe koppeling te informeren. Begin zodra het verzoek binnenkomt.",
+      "answer": [
+        "Controleer de identiteit volgens de afspraak",
+        "Maak het verloren middel ongeldig",
+        "Koppel het passende vervangende middel",
+        "Meld de wijziging via het bekende kanaal"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Maak het verloren middel ongeldig",
+            "Controleer de identiteit volgens de afspraak",
+            "Koppel het passende vervangende middel",
+            "Meld de wijziging via het bekende kanaal"
+          ],
+          "message": "De afgesproken identiteitscontrole komt als eerste na ontvangst van het verzoek."
+        }
+      ],
+      "solution": [
+        "De identiteitscontrole gaat vooraf aan beide accountwijzigingen. De melding volgt op de koppeling."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een archivaris kan een week geen gebruikmaken van haar gewone aanmeldmiddel. De dienst past passende aanmeldregels toe voor haar rol. Wat kan ze vooraf regelen om volledig accountherstel zo mogelijk te vermijden?",
+      "choices": [
+        "Een toegestaan reservemiddel aan haar account koppelen",
+        "Op de dag van uitval de rol van een collega aanvragen",
+        "De bewaartermijn van haar aanmeldhistorie verdubbelen",
+        "Een nieuwe helpdesk voor elk aanmeldmiddel openen"
+      ],
+      "answer": "Een toegestaan reservemiddel aan haar account koppelen",
+      "feedback": [
+        {
+          "answer": "Op de dag van uitval de rol van een collega aanvragen",
+          "message": "De eigen accounttoegang hoort bij de eigen geautoriseerde rol. Een reservemiddel ondersteunt die bestaande toegang."
+        }
+      ],
+      "solution": [
+        "Een vooraf gekoppeld toegestaan middel kan de reguliere aanmelding met passend bewijs mogelijk maken."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een leeszaallid krijgt onverwacht een bericht waarin diens account dezelfde dag zou worden gesloten. Het bericht vraagt een bevestiging via een meegestuurde link. Wat is een passende eerste reactie?",
+      "choices": [
+        "Vergelijk alleen het logo en de naam met een eerder ontvangen bericht",
+        "Klik door zodra het bericht de juiste naam vermeldt",
+        "Open het bekende portaal of bel het vertrouwde nummer",
+        "Vraag om bewijs door op het ontvangen bericht te antwoorden"
+      ],
+      "answer": "Open het bekende portaal of bel het vertrouwde nummer",
+      "feedback": [
+        {
+          "answer": "Vergelijk alleen het logo en de naam met een eerder ontvangen bericht",
+          "message": "Een logo is uiterlijk herkenbaar, maar geeft geen zekerheid over de afzender. Kies zelf een bekend kanaal."
+        }
+      ],
+      "solution": [
+        "Breng zelf contact tot stand via bestaande, vertrouwde contactgegevens en volg zo nodig de meldinstructie."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Van de 125 uitleenapparaten staan er 117 op de bevestigde nieuwe versie. Hoeveel apparaten vallen nog buiten de bevestigde groep?",
+      "answer": 8,
+      "unit": "apparaten",
+      "feedback": [
+        {
+          "answer": 117,
+          "message": "117 apparaten zijn al bevestigd. De vraag telt de rest."
+        }
+      ],
+      "solution": [
+        "125 − 117 = 8 apparaten."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-026",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een afdeling heeft 32 ondersteunde werkstations. Op 30 werkstations is een update bevestigd. Geef de bevestigde dekking in procent.",
+      "answer": 93.75,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 6.25,
+          "message": "6,25 % is het deel zonder bevestiging. Gevraagd is het omgekeerde aandeel."
+        }
+      ],
+      "solution": [
+        "30 gedeeld door 32 is 0,9375. De dekking is 93,75 %."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De leesdienst valt om 9:30 uur uit. Na terugzetten en controles geeft de beheerder de dienst om 12:10 uur weer vrij. Hoeveel minuten duurde herstel gemeten vanaf de storing?",
+      "answer": 160,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "120 min brengt je tot 11:30 uur. Tel de resterende 40 min tot vrijgave mee."
+        }
+      ],
+      "solution": [
+        "Van 9:30 tot 11:30 is 120 min en van 11:30 tot 12:10 is 40 min. Samen 160 min."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een uitleenpost houdt 10 volledige daggroepen met tijdelijke reserveringen in de actieve administratie. Iedere daggroep telt 22 records en oudere daggroepen zijn opgeruimd. Hoeveel tijdelijke records staan er in de administratie?",
+      "answer": 220,
+      "unit": "records",
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "Tel het aantal records uit elke daggroep mee. Vermenigvuldig 10 met 22."
+        }
+      ],
+      "solution": [
+        "10 daggroepen met elk 22 records leveren 220 records op."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor de maandrapportage volstaat het aantal reserveringen per vestiging. Welke export past bij het gevraagde doel?",
+      "choices": [
+        "De naam, geboortedatum en teller van elk lid",
+        "Het lidnummer en de boektitel van elke reservering",
+        "De volledige lijst reserveringen op datum en tijd",
+        "Het maandtotaal van reserveringen per vestiging"
+      ],
+      "answer": "Het maandtotaal van reserveringen per vestiging",
+      "feedback": [
+        {
+          "answer": "Het lidnummer en de boektitel van elke reservering",
+          "message": "De rapportage vraagt om totalen per vestiging. Een boek- of lidverwijzing is daarvoor overbodig."
+        }
+      ],
+      "solution": [
+        "Het rapport kan met geaggregeerde totalen zijn doel bereiken."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De beschikbaarheidsmeting van een archief omvat 20 afgesproken uren. De dienst was daarbinnen 45 min niet bereikbaar. Wat was de beschikbaarheid in die meetperiode, uitgedrukt in procent?",
+      "answer": 96.25,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 3.75,
+          "message": "3,75 % is de uitval. Het beschikbare aandeel is 100 % min dat percentage."
+        }
+      ],
+      "solution": [
+        "20 uur is 1.200 min. Daarvan waren 1.155 min beschikbaar. Deel 1.155 door 1.200 en druk uit in procent."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-031",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Rangschik de volgende vier historische publicaties of objecten van oud naar recent. Gebruik het jaartal in de naam.",
+      "answer": [
+        "Enigma-exemplaar 1934",
+        "TLS 1.0-publicatie 1999",
+        "Japanse CRYPTREC-lijst 2003",
+        "TLS 1.3-publicatie 2018"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "TLS 1.0-publicatie 1999",
+            "Enigma-exemplaar 1934",
+            "Japanse CRYPTREC-lijst 2003",
+            "TLS 1.3-publicatie 2018"
+          ],
+          "message": "Het Enigma-exemplaar uit 1934 gaat vooraf aan de internetstandaard uit 1999."
+        }
+      ],
+      "solution": [
+        "De jaren lopen van 1934 via 1999 en 2003 naar 2018."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-032",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor vier volledige kopieën van elk 17 GB wil een onderwijsbibliotheek ook 8 GB vrije ruimte reserveren. Hoeveel GB zijn in het eenvoudige opslagmodel minimaal vereist?",
+      "answer": 76,
+      "unit": "GB",
+      "feedback": [
+        {
+          "answer": 68,
+          "message": "68 GB is de ruimte voor de kopieën. Tel de beloofde vrije ruimte erbij op."
+        }
+      ],
+      "solution": [
+        "Vier kopieën kosten 68 GB. Samen met 8 GB ruimte is 76 GB nodig."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een uitleendienst wil een weektelling van reserveringen maken, een open reservering tonen aan het betreffende lid en verlopen reserveringen na een korte termijn verwijderen. Ontwerp een gegevensstroom met een aparte uitvoer voor telling en ledenscherm.",
+      "answer": "Maak een geaggregeerd weektotaal voor de telling en beperk het ledenscherm tot actuele eigen reserveringen. Gebruik een verwijderregel met een duidelijk startmoment.",
+      "solution": [
+        "Gebruik de verwijzing naar het lid voor het tonen van de eigen open reservering. Laat de rapportage uitmonden in een weektotaal zonder lidnummers. Leg vanaf verval een bewaartermijn voor het tijdelijke record vast en beschrijf wanneer het uit de actieve administratie verdwijnt."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-034",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een bibliotheek zet voor herstel een oude kopie terug waarin inmiddels verlopen reserveringsrecords staan. Wat hoort bij het vrijgaveproces als de afgesproken bewaartermijn verstreken is?",
+      "choices": [
+        "Verleng automatisch de levensduur van alle teruggezette gegevens",
+        "Pas het opruimbeleid toe op de teruggezette administratie",
+        "Neem de oude records blijvend op in het maandrapport",
+        "Zet alle oude leengegevens open voor de herstelmedewerkers"
+      ],
+      "answer": "Pas het opruimbeleid toe op de teruggezette administratie",
+      "feedback": [
+        {
+          "answer": "Verleng automatisch de levensduur van alle teruggezette gegevens",
+          "message": "De bewaartermijn begint bij het afgesproken gebeurtenismoment. Terugzetten maakt geen nieuw doel voor de oude gegevens."
+        }
+      ],
+      "solution": [
+        "De herstelprocedure past het bewaarbeleid toe voordat de actieve administratie weer wordt gebruikt."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-035",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een filiaal wil maximaal 90 min aan recente registraties verliezen. De storing begint om 11:45 uur, de laatste bruikbare kopie is van 10:30 uur en de dienst wordt om 14:00 uur heropend. Hoeveel minuten marge heeft het filiaal binnen de afspraak over maximaal gegevensverlies?",
+      "answer": 15,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 45,
+          "message": "De heropeningstijd hoort bij het meten van de hersteltijd. Vergelijk voor gegevensverlies de kopietijd met het begin van de storing."
+        }
+      ],
+      "solution": [
+        "Tussen 10:30 en 11:45 zit 75 min. De marge binnen 90 min is 15 min."
+      ],
+      "topics": [
+        "security"
+      ]
+    }
+  ]
+}

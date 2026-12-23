@@ -1,0 +1,421 @@
+{
+  "title": "Hoofdstuktoets – Communicatie en protocollen",
+  "intro": "15 vragen over signalen, pakketten, lagen en herstel in fictieve netwerken.",
+  "questions": [
+    {
+      "id": "13-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke afspraak hoort bij een communicatieprotocol?",
+      "answer": "Bij welke boodschap een ontvangstbewijs volgt",
+      "hints": [
+        "Denk aan reacties die partijen onderling verwachten."
+      ],
+      "solution": [
+        "Het protocol bepaalt welke reacties passen bij de ontvangen boodschap."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Hoe lang de kabel op voorraad blijft",
+        "Bij welke boodschap een ontvangstbewijs volgt",
+        "Welke locatie het magazijn jaarlijks kiest",
+        "Hoeveel toepassingen een gebruiker installeert"
+      ],
+      "feedback": [
+        {
+          "answer": "Hoe lang de kabel op voorraad blijft",
+          "message": "Voorraadbeheer van de kabel is een lokale bedrijfsbeslissing."
+        }
+      ]
+    },
+    {
+      "id": "13-T02",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een zender stuurt 150 byte aaneengesloten over een lijn van 6000 bit/s. Bereken alleen de tijd waarin hij alle bits op de lijn zet, in seconden.",
+      "answer": 0.2,
+      "hints": [
+        "Zet byte om naar bit."
+      ],
+      "solution": [
+        "150 × 8 = 1200 bit. 1200 / 6000 = 0,2 s."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 0.025,
+          "message": "Dit deelt bytes door bit/s. Vermenigvuldig de lengte eerst met acht."
+        }
+      ]
+    },
+    {
+      "id": "13-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Wat was het doel van de uitbreiding en ordening van het Chinese telegraafcodeboek door Zheng Guanying in 1881?",
+      "answer": "Chinese karakters bruikbaar maken voor de telegrafie",
+      "hints": [
+        "Het codeboek hoort bij de representatie."
+      ],
+      "solution": [
+        "De telegraaf verstuurde cijfers waarmee aan beide uiteinden karakters konden worden opgezocht."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "choices": [
+        "Het vervoer van signalen over twee routes mogelijk maken",
+        "Een plaats kiezen voor een nieuwe Amerikaanse lijn",
+        "Een constante bitsnelheid op iedere route vaststellen",
+        "Chinese karakters bruikbaar maken voor de telegrafie"
+      ],
+      "feedback": [
+        {
+          "answer": "Een constante bitsnelheid op iedere route vaststellen",
+          "message": "Het codeboek ordent de omzetting van karakters en cijfers. De transmissiesnelheid is een ander ontwerpgegeven."
+        }
+      ]
+    },
+    {
+      "id": "13-T04",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Rangschik deze ontvangststappen in een eenvoudig lagenmodel. Begin zodra het hele pakket bij het bedoelde eindapparaat aankomt.",
+      "answer": [
+        "Omslag van de laatste etappe lezen",
+        "Netwerkbestemming controleren",
+        "Dienstnummer verwerken",
+        "Inhoud als aanvraag lezen"
+      ],
+      "hints": [
+        "Begin bij de informatie voor de verbinding."
+      ],
+      "solution": [
+        "De lezer opent van buiten naar binnen: laatste etappe, netwerkbestemming, dienstnummer en inhoud."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Netwerkbestemming controleren",
+            "Omslag van de laatste etappe lezen",
+            "Dienstnummer verwerken",
+            "Inhoud als aanvraag lezen"
+          ],
+          "message": "De volgorde begint met ‘Omslag van de laatste etappe lezen’. ‘Netwerkbestemming controleren’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-T05",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bericht van 715 byte wordt verdeeld over pakketten die hoogstens 180 byte lading dragen. Elk pakket heeft 15 byte header en het laatste pakket wordt niet opgevuld. Hoeveel bytes gaan over de verbinding?",
+      "answer": 775,
+      "hints": [
+        "Aantal headers volgt uit het aantal pakketten."
+      ],
+      "solution": [
+        "Vier pakketten kunnen samen 720 byte lading dragen. Bij 715 byte inhoud komen vier headers van 15 byte, samen dus 775 byte."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 760,
+          "message": "Voor 715 byte zijn vier pakketten nodig: drie pakketten vervoeren hoogstens 540 byte."
+        }
+      ]
+    },
+    {
+      "id": "13-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een pakket voor dienst 7 in gebouw P reisde via verdeelpunt M. Een ander gebouw heeft ook een dienst 7. Welk gegeven vertelt het tussenstation M welk gebouw het pakket moet krijgen?",
+      "answer": "Het netwerkadres van gebouw P",
+      "hints": [
+        "Zoek het kenmerk dat voor bestemmingen over meer dan één etappe geldt."
+      ],
+      "solution": [
+        "Het netwerkadres bereikt zijn eigen eindbestemming. Het dienstnummer krijgt betekenis binnen die bestemming."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Het netwerkadres van gebouw P",
+        "Dienstnummer 7",
+        "De aanduiding van vorige halte M",
+        "Het volgnummer"
+      ],
+      "feedback": [
+        {
+          "answer": "Dienstnummer 7",
+          "message": "Hetzelfde dienstnummer komt hier in twee gebouwen voor en duidt afzonderlijk geen gebouw aan."
+        }
+      ]
+    },
+    {
+      "id": "13-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor een fictieve lijn met 14 ms looptijd doet een zender 47 ms over de uitzending van het pakket. De ontvanger meldt het pakket zodra ook de laatste bit aankomt. Er is geen verwerkingstijd. Bereken de tijd tussen het begin van de uitzending en de melding.",
+      "answer": 61,
+      "hints": [
+        "Ook de laatste bit moet reizen."
+      ],
+      "solution": [
+        "47 ms verzendtijd + 14 ms looptijd = 61 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 33,
+          "message": "De looptijd van de laatste bit komt na zijn vertrek en moet bij de verzendtijd worden opgeteld."
+        }
+      ]
+    },
+    {
+      "id": "13-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een vijfbitspakket met even pariteit wordt geraakt door twee omgeklapte bits. Wat doet de controle op het aantal enen?",
+      "answer": "Ze accepteert de gewijzigde groep",
+      "hints": [
+        "Volg wat iedere omslag doet met even of oneven."
+      ],
+      "solution": [
+        "Twee omslagen veranderen een even telling in oneven en daarna terug in even."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Ze lokaliseert het eerste veranderde bit",
+        "Ze kan het oorspronkelijke bericht herstellen",
+        "Ze accepteert de gewijzigde groep",
+        "Ze leidt af dat er precies twee bits veranderden"
+      ],
+      "feedback": [
+        {
+          "answer": "Ze leidt af dat er precies twee bits veranderden",
+          "message": "Een even eindtelling kan ook betekenen dat geen enkel bit gewijzigd is."
+        }
+      ]
+    },
+    {
+      "id": "13-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de gebeurtenissen bij stop-en-wacht als alleen de eerste bevestiging zoekraakt, beginnend met de eerste daadwerkelijke vastlegging bij de ontvanger.",
+      "answer": [
+        "Ontvanger legt de aanvraag vast",
+        "Eerste bevestiging gaat verloren",
+        "Time-out bij de zender verstrijkt",
+        "Zender herhaalt de aanvraag",
+        "Ontvanger herkent het eerdere kenmerk"
+      ],
+      "hints": [
+        "De bevestiging vertelt dat de aanvraag al is vastgelegd."
+      ],
+      "solution": [
+        "De eerste bevestiging volgt op vastlegging. Haar verlies leidt tot een time-out en herhaling, die de ontvanger moet herkennen."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Eerste bevestiging gaat verloren",
+            "Ontvanger legt de aanvraag vast",
+            "Time-out bij de zender verstrijkt",
+            "Zender herhaalt de aanvraag",
+            "Ontvanger herkent het eerdere kenmerk"
+          ],
+          "message": "De volgorde begint met ‘Ontvanger legt de aanvraag vast’. ‘Eerste bevestiging gaat verloren’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een fictief buurtnetwerk levert videopakketten en korte bedieningsverzoeken via één uitgang. Er wacht hoogstens één pakket. Welke wijziging begrenst de wachttijd door een videopakket dat al wordt uitgezonden?",
+      "answer": "De maximale lading en daarmee de duur van een videopakket verlagen",
+      "hints": [
+        "De uitgang maakt een begonnen beurt eerst af."
+      ],
+      "solution": [
+        "Kortere videopakketten verkorten de maximale duur van één lopende beurt. De lijn kan daarna een bedieningsverzoek sturen."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "choices": [
+        "De dienstnummers van de verzoeken verlengen",
+        "De maximale lading en daarmee de duur van een videopakket verlagen",
+        "Ontvangen bevestigingen langer bewaren",
+        "Video en bediening bij aankomst samen verwerken"
+      ],
+      "feedback": [
+        {
+          "answer": "De dienstnummers van de verzoeken verlengen",
+          "message": "Een veld in het wachtende verzoek verandert de lengte van het lopende videopakket niet."
+        }
+      ]
+    },
+    {
+      "id": "13-T11",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een aanvraag heeft 60 byte totaal en de bevestiging heeft 20 byte. De twee richtingen gebruiken 8000 bit/s. De looptijd is 10 ms per richting en verwerking duurt 15 ms na ontvangst. Zonder wachtrijen, hoeveel milliseconden na het begin van de aanvraag is de volledige bevestiging ontvangen?",
+      "answer": 115,
+      "hints": [
+        "Bij 8000 bit/s kost een byte één milliseconde om te verzenden."
+      ],
+      "solution": [
+        "60 + 10 + 15 + 20 + 10 = 115 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 105,
+          "message": "De bevestiging reist nog 10 ms nadat zij op de verbinding is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een tuinlamp rapporteert elke seconde opnieuw hoe licht de tuin is. Af en toe gaat één rapport verloren. Alleen de recentste beschikbare waarde is gewenst. Welke werkwijze past hierbij?",
+      "answer": "De volgende verse waarde gebruiken zodra die aankomt",
+      "hints": [
+        "Denk aan de waarde van de oude meting na ontvangst van een nieuwe."
+      ],
+      "solution": [
+        "De nieuwste meting vervangt een oudere waarde. Met deze eis kan de zender verder zonder op herstel van elke oude meting te wachten."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Volgende waarden opsparen",
+        "Na een herstart opnieuw meten",
+        "Voor ieder rapport steeds een vaste dubbele verzending uitvoeren",
+        "De volgende verse waarde gebruiken zodra die aankomt"
+      ],
+      "feedback": [
+        {
+          "answer": "Volgende waarden opsparen",
+          "message": "Opsparen vertraagt verse metingen om een oudere waarde te herstellen die al vervangen mag worden."
+        }
+      ]
+    },
+    {
+      "id": "13-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een etappe geldt een maximum van 160 byte per volledig pakket. Verbindings-, netwerk- en transportvelden kosten respectievelijk 10, 14 en 6 byte. Een bericht van 300 byte wordt zonder opvulling in zo weinig mogelijk pakketten verdeeld. Hoeveel bytes gaan er in totaal over deze etappe?",
+      "answer": 390,
+      "hints": [
+        "Trek eerst de drie soorten velden van de maximale pakketlengte af."
+      ],
+      "solution": [
+        "De lading per pakket is maximaal 130 byte. Er zijn drie pakketten en dus drie extra blokken van 30 byte. Samen 390 byte."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 360,
+          "message": "Het pakketmaximum bevat de 30 byte aan velden. Twee pakketten kunnen daardoor samen hoogstens 260 byte inhoud dragen."
+        }
+      ]
+    },
+    {
+      "id": "13-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een balie doet twee pogingen en ontvangt geen bevestiging. Welke status van de uitvoering mag zij met uitsluitend haar eigen log melden?",
+      "answer": "Uitvoering onbekend",
+      "hints": [
+        "Een ontvangstbewijs kan ook zelf zoekraken."
+      ],
+      "solution": [
+        "De voorraadkamer kan het verzoek hebben uitgevoerd terwijl beide antwoorden verloren gingen. Uit stilte volgt alleen dat de afloop voor de balie onbekend is."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Uitvoering onbekend",
+        "Uitvoering uitgesteld tot de volgende werkdag",
+        "Aanvraag definitief niet verwerkt",
+        "Aanvraag uiteindelijk voltooid dankzij de herhaling"
+      ],
+      "feedback": [
+        {
+          "answer": "Uitvoering uitgesteld tot de volgende werkdag",
+          "message": "Twee verlopen wachttijden sluiten uit dat een bevestiging op tijd aankwam. Ze zeggen niet waardoor dat gebeurde."
+        }
+      ]
+    },
+    {
+      "id": "13-T15",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een balie verstuurt aanvraag A bij 0 ms en B bij 30 ms. Per aanvraag geldt vanaf vertrek een eigen time-out van 140 ms. B wordt op tijd bevestigd. Voor A raakt alleen de eerste bevestiging zoek. Onmiddellijk na de time-out herhaalt de balie A. De volledige bevestiging daarvan arriveert 85 ms na vertrek van die herhaling. Op welk tijdstip arriveert de bevestiging van A?",
+      "answer": 225,
+      "hints": [
+        "De verzending van B verandert geen tijdstip voor A."
+      ],
+      "solution": [
+        "De time-out voor A treedt bij 140 ms op. De herhaling leidt na 85 ms tot bevestiging, dus bij 225 ms."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 255,
+          "message": "De 30 ms is het vertrek van B. De wachttijd voor A is bij 0 ms gestart."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+  <title id="title">Twee pakketroutes tussen A en D</title>
+  <desc id="desc">Van A naar D via B bovenlangs, of via C onderlangs. De pijlen wijzen naar D.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L12 6 L0 12 Z" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <rect x="5" y="5" width="630" height="310" rx="18" fill="#ffffff" stroke="#d5dbe5" stroke-width="2"/>
+  <g fill="none" stroke="#3b5bdb" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M166 135 L244 86"/>
+    <path d="M396 86 L474 135"/>
+    <path d="M166 185 L244 234"/>
+    <path d="M396 234 L474 185"/>
+  </g>
+  <g fill="#f2f5ff" stroke="#1f2933" stroke-width="2">
+    <rect x="19" y="115" width="143" height="90" rx="10"/>
+    <rect x="248" y="35" width="144" height="90" rx="10"/>
+    <rect x="248" y="195" width="144" height="90" rx="10"/>
+    <rect x="478" y="115" width="143" height="90" rx="10"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="21" text-anchor="middle">
+    <text x="90" y="151" font-weight="bold">A</text>
+    <text x="90" y="179">Verzender</text>
+    <text x="320" y="71" font-weight="bold">B</text>
+    <text x="320" y="99">Tussenstation</text>
+    <text x="320" y="231" font-weight="bold">C</text>
+    <text x="320" y="259">Tussenstation</text>
+    <text x="550" y="151" font-weight="bold">D</text>
+    <text x="550" y="179">Ontvanger</text>
+  </g>
+</svg>

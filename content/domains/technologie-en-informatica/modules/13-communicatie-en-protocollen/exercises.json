@@ -1,0 +1,858 @@
+{
+  "exercises": [
+    {
+      "id": "13-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat regelt een protocol bij twee lampkastjes die elkaar seinen?",
+      "answer": "Wat een sein betekent en wanneer antwoord volgt",
+      "hints": [
+        "Denk aan wat de kastjes van elkaar moeten weten."
+      ],
+      "solution": [
+        "De betekenis, volgorde en reactie zijn afspraken tussen de deelnemers."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "De plaats waar ieder kastje stroom haalt",
+        "De betekenis van de gebruikte draadkleur",
+        "Wat een sein betekent en wanneer antwoord volgt",
+        "Welke handelingen de gebruiker na afloop uitvoert"
+      ],
+      "feedback": [
+        {
+          "answer": "De betekenis van de gebruikte draadkleur",
+          "message": "De draadkleur kan lokaal vaststaan terwijl beide kastjes dezelfde seinen blijven herkennen."
+        }
+      ]
+    },
+    {
+      "id": "13-002",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Rangschik de hoofdstappen vanaf de gekozen tekst tot de lezer bij een telegraafmodel.",
+      "answer": [
+        "Bron kiest de tekst",
+        "Zender maakt elektrische seinen",
+        "Lijn voert het signaal over",
+        "Ontvanger reconstrueert tekens"
+      ],
+      "hints": [
+        "De zender heeft een gekozen tekst nodig."
+      ],
+      "solution": [
+        "Uit de tekst volgt een signaal. De overdracht gaat vooraf aan ontvangst."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Zender maakt elektrische seinen",
+            "Bron kiest de tekst",
+            "Lijn voert het signaal over",
+            "Ontvanger reconstrueert tekens"
+          ],
+          "message": "De volgorde begint met ‘Bron kiest de tekst’. ‘Zender maakt elektrische seinen’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-003",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een modelzender verzendt alle 72 byte aaneengesloten met 2400 bit/s. Bereken de verzendtijd in seconden.",
+      "answer": 0.24,
+      "hints": [
+        "Werk met bits en bit/s."
+      ],
+      "solution": [
+        "72 byte is 576 bit. De tijd is 576 / 2400 = 0,24 s."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 0.03,
+          "message": "72 / 2400 deelt bytes door een snelheid in bit/s. Reken bytes eerst om naar bits."
+        }
+      ]
+    },
+    {
+      "id": "13-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een modelpuls duurt 3 s. De zender zet in die tijd gegevens op de lijn met 1600 bit/s. Hoeveel bits worden uitgezonden?",
+      "answer": 4800,
+      "hints": [
+        "De verzending loopt gedurende alle drie seconden."
+      ],
+      "solution": [
+        "1600 bit/s × 3 s = 4800 bit."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "bit",
+      "feedback": [
+        {
+          "answer": 1600,
+          "message": "Dat is het aantal bits van één seconde. Vermenigvuldig met drie."
+        }
+      ]
+    },
+    {
+      "id": "13-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een modelzender doet 25 ms over de uitzending en het signaal is 8 ms onderweg. Er is geen verdere vertraging. Na hoeveel milliseconden vanaf de eerste uitgezonden bit is alles ontvangen?",
+      "answer": 33,
+      "hints": [
+        "Volg de laatste bit."
+      ],
+      "solution": [
+        "De laatste bit vertrekt bij 25 ms en reist 8 ms. Hij arriveert bij 33 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 25,
+          "message": "De laatste bit is bij 25 ms uitgezonden. Hij moet dan nog 8 ms reizen."
+        }
+      ]
+    },
+    {
+      "id": "13-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Van een signaal op een lange lijn duurt de reistijd 30 ms en de uitzending 10 ms. Welke maatregel verkort de reistijd?",
+      "answer": "De fysieke afstand tussen de twee eindpunten verkleinen",
+      "hints": [
+        "De reistijd is de tijd voor één stuk signaal onderweg."
+      ],
+      "solution": [
+        "Bij dezelfde voortplantingssnelheid verkort een kortere verbinding de looptijd."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "choices": [
+        "De fysieke afstand tussen de twee eindpunten verkleinen",
+        "Een hogere bitsnelheid instellen",
+        "De meegestuurde velden inkorten",
+        "De twee berichten na elkaar in plaats van tegelijk aanbieden"
+      ],
+      "feedback": [
+        {
+          "answer": "Een hogere bitsnelheid instellen",
+          "message": "Een hogere bitsnelheid verkort de tijd waarin de zender alle bits op de lijn zet."
+        }
+      ]
+    },
+    {
+      "id": "13-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ontvanger leest exact de verzonden bits. De zender schrijft elk teken in 4 bits, de ontvanger leest groepen van 8 bits. Op welke afspraak moet je beide apparaten afstemmen?",
+      "answer": "De grootte van een teken",
+      "hints": [
+        "De bits zelf zijn correct ontvangen."
+      ],
+      "solution": [
+        "De ontvanger moet de grenzen van de tekens op dezelfde plaats lezen als de zender."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "choices": [
+        "De snelheid per seconde",
+        "De grootte van een teken",
+        "De voortplantingssnelheid van de lijn",
+        "De gewenste tijd tussen twee berichten"
+      ],
+      "feedback": [
+        {
+          "answer": "De snelheid per seconde",
+          "message": "Het verschil in bitgroepering blijft bestaan als je meer bits per seconde verstuurt."
+        }
+      ]
+    },
+    {
+      "id": "13-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een bericht van 805 byte gaat in pakketten die elk maximaal 200 byte lading hebben. Hoeveel pakketten zijn nodig?",
+      "answer": 5,
+      "hints": [
+        "Denk ook aan de laatste vijf bytes."
+      ],
+      "solution": [
+        "Vier volle pakketten vervoeren samen 800 byte. De resterende 5 byte vraagt een vijfde pakket."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "pakketten",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Na vier pakketten moet je de overgebleven 5 byte nog meenemen."
+        }
+      ]
+    },
+    {
+      "id": "13-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bericht van 730 byte wordt zonder opvulling verdeeld over pakketten met maximaal 250 byte lading en telkens 16 byte header. Hoeveel bytes worden in totaal verstuurd?",
+      "answer": 778,
+      "hints": [
+        "Reken eerst uit hoeveel headers meegaan."
+      ],
+      "solution": [
+        "Drie pakketten dragen 730 byte en samen 48 byte header. De totale lengte is 778 byte."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 746,
+          "message": "Voeg 16 byte toe bij ieder pakket, ook bij het laatste pakket dat niet vol is."
+        }
+      ]
+    },
+    {
+      "id": "13-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Van de 250 verzonden bytes zijn 225 byte inhoud. Hoe groot is het aandeel inhoud in procenten?",
+      "answer": 90,
+      "hints": [
+        "Deel de inhoud door het totaal."
+      ],
+      "solution": [
+        "225 / 250 = 0,90, dus 90%."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "Dat is het aandeel overige gegevens. De vraag vraagt het aandeel inhoud."
+        }
+      ]
+    },
+    {
+      "id": "13-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Pakket 1 en 2 hebben elk twee etappes naar D. Pakket 1 wacht lang bij B en pakket 2 gaat zonder wachten via C. Wat kan de ontvanger merken?",
+      "answer": "Pakket 2 kan vóór pakket 1 aankomen",
+      "hints": [
+        "Vergelijk de totale vertragingen, inclusief wachten."
+      ],
+      "solution": [
+        "Een wachtrij kan het eerder vertrokken pakket genoeg vertragen om de aankomstvolgorde om te draaien."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "choices": [
+        "Beide komen tegelijk aan",
+        "Pakket 1 verliest lading",
+        "C hernummert pakket 2 onderweg",
+        "Pakket 2 kan vóór pakket 1 aankomen"
+      ],
+      "feedback": [
+        {
+          "answer": "Beide komen tegelijk aan",
+          "message": "Twee etappes kunnen een verschillende totale tijd kosten, bijvoorbeeld door wachten."
+        }
+      ]
+    },
+    {
+      "id": "13-012",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen in volgorde, vanaf het opstellen van twee stukken bij de zender tot het herstellen van het bericht bij de ontvanger. In dit model krijgen beide stukken een volgnummer vóór verzending.",
+      "answer": [
+        "Bericht splitsen",
+        "Stukjes nummeren",
+        "Pakketten doorsturen",
+        "Bericht volgens nummers opbouwen"
+      ],
+      "hints": [
+        "De zender moet eerst weten welke stukken hij gaat nummeren."
+      ],
+      "solution": [
+        "Splitsing en nummering gaan aan de overdracht vooraf. De nummers maken reconstructie mogelijk."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Stukjes nummeren",
+            "Bericht splitsen",
+            "Pakketten doorsturen",
+            "Bericht volgens nummers opbouwen"
+          ],
+          "message": "De volgorde begint met ‘Bericht splitsen’. ‘Stukjes nummeren’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een verbinding maakt elk pakket eerst af voordat een ander pakket mag beginnen. Waarom kan een kleinere maximale pakketlengte helpen bij korte urgente verzoeken?",
+      "answer": "De lopende beurt neemt maximaal minder tijd in beslag",
+      "hints": [
+        "Kijk hoe lang een enkel maximaal gevuld pakket de lijn bezet."
+      ],
+      "solution": [
+        "Met dezelfde snelheid kost een kleiner pakket minder tijd op de lijn. Daardoor kan zijn beurt eerder eindigen."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "choices": [
+        "De lopende beurt neemt maximaal minder tijd in beslag",
+        "Het signaal beweegt sneller",
+        "Het aandeel nuttige bytes stijgt",
+        "Het aantal concurrerende zenders wordt kleiner"
+      ],
+      "feedback": [
+        {
+          "answer": "Het aandeel nuttige bytes stijgt",
+          "message": "Bij een even grote header daalt het nuttige aandeel van een kleiner vol pakket."
+        }
+      ]
+    },
+    {
+      "id": "13-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een pakket gaat van A via B naar D. Welke waarde moet in de omslag voor alleen de eerste etappe staan?",
+      "answer": "Aanduiding van buur B",
+      "hints": [
+        "De etappe eindigt bij de eerste buur."
+      ],
+      "solution": [
+        "De omslag van de verbinding is geadresseerd aan B. De binnenste netwerkheader wijst naar D."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Netwerkbestemming D",
+        "Dienstnummer bij D",
+        "Boodschapnummer in A",
+        "Aanduiding van buur B"
+      ],
+      "feedback": [
+        {
+          "answer": "Netwerkbestemming D",
+          "message": "D is de eindbestemming van het pakket. De buitenomslag moet de eerste buur aanwijzen."
+        }
+      ]
+    },
+    {
+      "id": "13-015",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze stappen in een vierlagenmodel aan de verzendende kant, beginnend bij de inhoud van de toepassing.",
+      "answer": [
+        "Inhoud opstellen",
+        "Transportvelden toevoegen",
+        "Netwerkadres toevoegen",
+        "Omslag voor eerste etappe toevoegen"
+      ],
+      "hints": [
+        "De eerste etappe staat op de buitenste omslag."
+      ],
+      "solution": [
+        "De transportinformatie gaat om de inhoud, het netwerkadres komt daaromheen, daarna de omslag voor de verbinding."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Transportvelden toevoegen",
+            "Inhoud opstellen",
+            "Netwerkadres toevoegen",
+            "Omslag voor eerste etappe toevoegen"
+          ],
+          "message": "De volgorde begint met ‘Inhoud opstellen’. ‘Transportvelden toevoegen’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een pakket draagt 68 byte inhoud en krijgt 6 byte transportvelden, 12 byte netwerkvelden en 4 byte verbindingsgegevens. Hoeveel bytes gaan op de verbinding?",
+      "answer": 90,
+      "hints": [
+        "Tel ook de buitenste gegevens mee."
+      ],
+      "solution": [
+        "68 + 6 + 12 + 4 = 90 byte."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 86,
+          "message": "De gegevens van de verbindingslaag tellen op de lijn ook mee."
+        }
+      ]
+    },
+    {
+      "id": "13-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een reserveringsdienst gebruikt een netwerk waarvan één etappe verandert van een draad naar een lichtverbinding. De doorgegeven dienst en adressering zijn gelijk. Welke afspraak kan voor die verandering opnieuw worden gekozen?",
+      "answer": "De gebruikte signalen op die etappe",
+      "hints": [
+        "De verandering zit op één traject."
+      ],
+      "solution": [
+        "De deelnemers aan die etappe moeten passende signalen gebruiken. Het reserveringsbericht kan dezelfde vorm houden."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "De betekenis van de gereserveerde tijden",
+        "De gebruikte signalen op die etappe",
+        "Het dienstnummer van de uitgiftebalie",
+        "De betekenis van eerder verstuurde reserveringen"
+      ],
+      "feedback": [
+        {
+          "answer": "Het dienstnummer van de uitgiftebalie",
+          "message": "Het dienstnummer geldt bij aankomst bij de eindbestemming en hoeft om deze etappe niet te wijzigen."
+        }
+      ]
+    },
+    {
+      "id": "13-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een verbinding laat per pakket maximaal 96 byte totaal toe. Ieder pakket bevat 22 byte aan verplichte headers. Hoeveel byte lading past er maximaal in één pakket?",
+      "answer": 74,
+      "hints": [
+        "Het maximum is inclusief de verplichte velden."
+      ],
+      "solution": [
+        "96 − 22 = 74 byte lading."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 96,
+          "message": "Dat is de hele ruimte op de verbinding. Trek de ruimte voor de headers af."
+        }
+      ]
+    },
+    {
+      "id": "13-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ontvanger gebruikt even pariteit en telt vijf enen in de ontvangen groep inclusief het controlebit. Wat volgt uit deze telling?",
+      "answer": "De groep voldoet niet aan de afspraak",
+      "hints": [
+        "Vijf is oneven."
+      ],
+      "solution": [
+        "De groep heeft een oneven aantal enen en is dus afwijkend. De telling lokaliseert de fout niet."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Het controlebit zelf is omgeklapt",
+        "Precies twee gegevensbits zijn veranderd",
+        "De groep voldoet niet aan de afspraak",
+        "De gegevens kunnen meteen worden hersteld"
+      ],
+      "feedback": [
+        {
+          "answer": "Het controlebit zelf is omgeklapt",
+          "message": "Een veranderd gegevensbit kan dezelfde oneven telling veroorzaken."
+        }
+      ]
+    },
+    {
+      "id": "13-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een fictieve zender stuurt 9 groepen van 7 gegevensbits. Aan elke groep voegt hij één pariteitsbit toe. Hoeveel bits worden in totaal verzonden?",
+      "answer": 72,
+      "hints": [
+        "Elke groep krijgt een eigen extra bit."
+      ],
+      "solution": [
+        "Per groep gaan 8 bits mee. In totaal is dat 9 × 8 = 72 bit."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "unit": "bit",
+      "feedback": [
+        {
+          "answer": 64,
+          "message": "Na 63 gegevensbits komt er per groep een bit bij, dus in totaal 9 extra bits."
+        }
+      ]
+    },
+    {
+      "id": "13-021",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Rangschik de stappen van een geslaagde overdracht met stop-en-wacht, vanaf het eerste verzoek tot de vrijgave van het volgende pakket.",
+      "answer": [
+        "Zender verstuurt verzoek",
+        "Ontvanger legt verzoek vast",
+        "Ontvanger verstuurt bevestiging",
+        "Zender geeft volgend pakket vrij"
+      ],
+      "hints": [
+        "De zender geeft pas na de bevestiging de volgende verzending vrij."
+      ],
+      "solution": [
+        "In dit model bevestigt de ontvanger de vastlegging en reageert daarna de zender."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Ontvanger legt verzoek vast",
+            "Zender verstuurt verzoek",
+            "Ontvanger verstuurt bevestiging",
+            "Zender geeft volgend pakket vrij"
+          ],
+          "message": "De volgorde begint met ‘Zender verstuurt verzoek’. ‘Ontvanger legt verzoek vast’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een voorraadkamer heeft verzoek X3 al verwerkt. Na verlies van de bevestiging komt X3 geldig opnieuw binnen. Wat moet de voorraadkamer doen om de balie verder te laten gaan en één voorraadboeking te houden?",
+      "answer": "Opnieuw bevestigen en de boeking behouden",
+      "hints": [
+        "Er zijn afspraken voor een herkend kenmerk."
+      ],
+      "solution": [
+        "De aanvraag is al verwerkt. Door opnieuw te bevestigen kan de balie de openstaande aanvraag sluiten."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Opnieuw bevestigen en de boeking behouden",
+        "Opnieuw boeken en de balie waarschuwen",
+        "Een nieuw nummer geven aan X3",
+        "Het pakket wegleggen om later nog te boeken"
+      ],
+      "feedback": [
+        {
+          "answer": "Opnieuw boeken en de balie waarschuwen",
+          "message": "Een tweede boeking voert hetzelfde verzoek nog eens uit."
+        }
+      ]
+    },
+    {
+      "id": "13-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een verzoek duurt 22 ms om te verzenden, en de bevestiging 6 ms. De looptijd is 12 ms per richting en verwerking duurt 4 ms na volledige ontvangst. Geen wachtrijen. Hoeveel milliseconden verstrijken vanaf het begin van verzending tot volledige ontvangst van de bevestiging?",
+      "answer": 56,
+      "hints": [
+        "Neem de looptijd tweemaal mee."
+      ],
+      "solution": [
+        "22 + 12 + 4 + 6 + 12 = 56 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 44,
+          "message": "Hierin ontbreekt een looptijd. Het antwoord reist ook van de ontvanger terug naar de zender."
+        }
+      ]
+    },
+    {
+      "id": "13-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model verstuurt eerst een pakket van 100 byte en na volledige ontvangst een bevestiging van 15 byte. Beide richtingen gebruiken 4000 bit/s. De looptijd is 0,75 ms per richting. Verwerking is onmiddellijk. Hoeveel milliseconden verstrijken vanaf het begin van de verzending tot volledige ontvangst van de bevestiging?",
+      "answer": 231.5,
+      "hints": [
+        "Bereken eerst de verzendtijd van beide reeksen in milliseconden."
+      ],
+      "solution": [
+        "115 byte = 920 bit. Bij 4000 bit/s duurt uitzenden 230 ms. De looptijd voegt 1,5 ms toe, dus de totale tijd is 231,5 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 230.75,
+          "message": "Een pakket gaat heen en de bevestiging neemt ook een looptijd voor de terugweg."
+        }
+      ]
+    },
+    {
+      "id": "13-025",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de gebeurtenissen over telegrafie en computernetwerken op volgorde, met de oudste eerst.",
+      "answer": [
+        "Demonstratie Washington–Baltimore",
+        "Zheng breidt het Chinese codeboek uit",
+        "Shannons artikel over communicatie",
+        "Davies stelt een pakketnetwerk voor"
+      ],
+      "hints": [
+        "Morse en Vail demonstreerden hun lijn in het midden van de 19e eeuw."
+      ],
+      "solution": [
+        "De jaartallen zijn 1844, 1881, 1948 en 1965."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Zheng breidt het Chinese codeboek uit",
+            "Demonstratie Washington–Baltimore",
+            "Shannons artikel over communicatie",
+            "Davies stelt een pakketnetwerk voor"
+          ],
+          "message": "De volgorde begint met ‘Demonstratie Washington–Baltimore’. ‘Zheng breidt het Chinese codeboek uit’ veronderstelt dat deze stap al is gezet."
+        }
+      ]
+    },
+    {
+      "id": "13-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een onderzoekscentrum ontwerpt een gedeeld netwerk voor meerdere computers. De gebruikers sturen korte verzoeken tussen lange stille perioden. Welke wens past het best bij het onderzoek van Davies?",
+      "answer": "Actieve stromen snel aan bod laten komen",
+      "hints": [
+        "Kijk naar het wisselende aanbod van verzoeken."
+      ],
+      "solution": [
+        "Pakketten van actieve stromen kunnen beurten nemen zodra er gegevens zijn om te versturen."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "choices": [
+        "Elke computer voortdurend evenveel zendruimte geven",
+        "De inhoud aan één nationaal alfabet binden",
+        "Voor iedere gebruiker een eigen vaste lijn trekken",
+        "Actieve stromen snel aan bod laten komen"
+      ],
+      "feedback": [
+        {
+          "answer": "Elke computer voortdurend evenveel zendruimte geven",
+          "message": "Vaste ruimte voor stille gebruikers kan onbenut blijven, terwijl actieve gebruikers op hun beurt wachten."
+        }
+      ]
+    },
+    {
+      "id": "13-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een fictief verzoek van 50 byte krijgt na volledige ontvangst een bevestiging van 20 byte. Beide richtingen zenden met 8000 bit/s. De looptijd per richting is 6 ms en de verwerking duurt 9 ms. Er zijn geen wachtrijen. Bereken de totale tijd vanaf de eerste bit van het verzoek tot de laatste bit van de bevestiging.",
+      "answer": 91,
+      "hints": [
+        "Bij deze snelheid kost één byte één milliseconde."
+      ],
+      "solution": [
+        "De 70 byte kosten 70 ms. De twee looptijden kosten 12 ms en verwerking 9 ms. Totaal 91 ms."
+      ],
+      "topics": [
+        "communication"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 85,
+          "message": "Alleen de heenreis meetellen geeft 85 ms. De terugreis voegt 6 ms toe."
+        }
+      ]
+    },
+    {
+      "id": "13-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een modelaanvraag van 44 byte wordt eenmaal normaal ontvangen. De bijbehorende bevestiging van 12 byte raakt onderweg zoek. Daarna volgt één herhaling van de aanvraag en één nieuwe bevestiging van dezelfde lengte. Hoeveel bytes zijn in totaal uitgezonden, inclusief verloren bytes?",
+      "answer": 112,
+      "hints": [
+        "Tel alle vier uitzendingen."
+      ],
+      "solution": [
+        "Twee aanvragen kosten samen 88 byte, twee bevestigingen samen 24 byte. Totaal 112 byte."
+      ],
+      "topics": [
+        "packet-switching"
+      ],
+      "unit": "byte",
+      "feedback": [
+        {
+          "answer": 100,
+          "message": "Het verloren antwoord kostte ook 12 byte om uit te zenden."
+        }
+      ]
+    },
+    {
+      "id": "13-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een voorraadkamer moet testbaar aantonen dat een herhaald verzoek maar één voorraadhandeling uitvoert. Welk bewijs is daarvoor direct bruikbaar?",
+      "answer": "Eén geregistreerde voorraadboeking bij het bijbehorende kenmerk",
+      "hints": [
+        "Zoek een waarneming op de plaats van de handeling."
+      ],
+      "solution": [
+        "De kamer kan precies één boeking per kenmerk terugvinden en aantonen."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "choices": [
+        "Twee leesbare bevestigingen bij de balie",
+        "Eén geregistreerde voorraadboeking bij het bijbehorende kenmerk",
+        "Een korte heenreis",
+        "Een gelijk aantal uitgezonden controlebits"
+      ],
+      "feedback": [
+        {
+          "answer": "Twee leesbare bevestigingen bij de balie",
+          "message": "Ontvangstbewijzen kunnen meermaals volgen terwijl het aantal handelingen één of meer is."
+        }
+      ]
+    },
+    {
+      "id": "13-030",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een balie krijgt na twee pogingen geen ontvangstbewijs. Ontwerp twee papierproeven die tot deze status leiden, maar bij de voorraadkamer tot een verschillend aantal boekingen.",
+      "answer": "Verlies beide verzoeken of verlies beide ontvangstbewijzen terwijl de verzoeken worden verwerkt met herkenning van herhaling.",
+      "hints": [
+        "Laat in de ene proef alleen de heenweg en in de andere alleen de terugweg falen."
+      ],
+      "solution": [
+        "Houd beide verzoeken tegen. De voorraadkamer boekt nul keer. Lever beide verzoeken af en houd beide bevestigingen tegen. Met een herkenbaar verzoekkenmerk boekt de voorraadkamer één keer. De balie geeft in beide gevallen onbekend aan."
+      ],
+      "topics": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "13-031",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een modelbalie verzendt vanaf 0 ms. Zij herhaalt precies één keer als na 125 ms nog geen bevestiging is aangekomen. De eerste bevestiging gaat verloren. Een geslaagde overdracht duurt vanaf het begin van de betreffende poging 90 ms. Op welk tijdstip ontvangt de balie de volledige tweede bevestiging?",
+      "answer": 215,
+      "hints": [
+        "Markeer het vertrek van de tweede poging op een eigen tijdlijn."
+      ],
+      "solution": [
+        "De tweede poging start bij 125 ms. De bevestiging komt bij 125 + 90 = 215 ms."
+      ],
+      "topics": [
+        "protocols"
+      ],
+      "unit": "ms",
+      "feedback": [
+        {
+          "answer": 250,
+          "message": "Dat is het tijdstip waarop ook de tweede wachttijd zou aflopen. De bevestiging arriveert eerder."
+        }
+      ]
+    },
+    {
+      "id": "13-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Een fictief voorraadprotocol mag twee aanvragen tegelijk openhouden. Ontwerp een administratie die een bevestiging aan de juiste aanvraag koppelt als de bevestiging van de tweede aanvraag het eerst aankomt en die van de eerste verloren gaat.",
+      "answer": "Bewaar per aanvraag een uniek kenmerk, een status en het tijdstip van de time-out. Laat ieder antwoord zijn kenmerk teruggeven.",
+      "hints": [
+        "Schrijf op welke regel in het log verandert door iedere bevestiging."
+      ],
+      "solution": [
+        "De balie bewaart E1 en E2 met elk een eigen wachttijd. Ontvangst van E2 sluit alleen E2. Na het aflopen van de wachttijd gaat de kopie van E1 opnieuw naar de kamer. Daar blijft één boeking op E1 staan als de eerste poging al was verwerkt. De kamer geeft opnieuw aan dat E1 is ontvangen."
+      ],
+      "topics": [
+        "protocols"
+      ]
+    }
+  ]
+}

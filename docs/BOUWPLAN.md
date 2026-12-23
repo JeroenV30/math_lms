@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 23 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 20 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 23 |
-| | **Totaal** | **23** |
+| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 20 |
+| | **Totaal** | **20** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Technologie & informatica 13–15, het deel *Netwerken en internet*.
+De volgende batch is Technologie & informatica 16–18, het deel *Data en kunstmatige intelligentie*.
+
+## Afgerond · Netwerken en internet
+
+Technologie & informatica 13–15 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen, 3 diagrammen en een Amerikaanse herdenkingspostzegel voor de telegraaf uit 1944.
+
+- 13 · [Communicatie en protocollen](../content/domains/technologie-en-informatica/modules/13-communicatie-en-protocollen/module.json). Je legt met kaarten een reserveringsprotocol op tafel en onderzoekt wat er gebeurt als een bevestiging uitblijft.
+- 14 · [Internet en web](../content/domains/technologie-en-informatica/modules/14-internet-en-web/module.json). Je volgt een webverzoek vanaf het intypen van een adres via DNS en routering tot aan het antwoord van de webserver.
+- 15 · [Beveiliging en cryptografie](../content/domains/technologie-en-informatica/modules/15-beveiliging-en-cryptografie/module.json). Je ontwerpt de toegang tot een bibliotheekdienst en onderzoekt wat een versleutelde verbinding, een certificaat en een herstelprocedure elk bijdragen.
 
 ## Afgerond · Algoritmen en programmeren
 

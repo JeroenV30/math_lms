@@ -1,0 +1,377 @@
+{
+  "questions": [
+    {
+      "id": "15-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een ledenadministratie wil een herstelkopie vertrouwelijk op een opslagmedium bewaren. Welke maatregel is specifiek gericht op vertrouwelijkheid van de inhoud?",
+      "choices": [
+        "Een openbare digitale handtekening toevoegen",
+        "Het aantal bestanden per kopie rapporteren",
+        "De inhoud met passend sleutelbeheer versleutelen",
+        "Een hashwaarde van de kopie vergelijken"
+      ],
+      "answer": "De inhoud met passend sleutelbeheer versleutelen",
+      "feedback": [
+        {
+          "answer": "Een hashwaarde van de kopie vergelijken",
+          "message": "Hashvergelijking levert een controle van de inhoud op. Vertrouwelijke opslag vraagt om een maatregel die inzage beperkt."
+        }
+      ],
+      "solution": [
+        "Versleuteling in combinatie met beheerde toegang tot sleutels beschermt de leesbaarheid van de inhoud."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een uitgever wil dat medewerkers de herkomst en integriteit van een openbaar protocol kunnen verifiëren. Welke combinatie dient dat doel?",
+      "choices": [
+        "Onderteken het protocol en verstrek de betrouwbare publieke sleutel",
+        "Het protocol versleutelen met een voor alle medewerkers gedeelde sleutel",
+        "Het protocol en een hash laten spiegelen door een onbekende website",
+        "Het protocol opslaan met de publicatiedatum in de bestandsnaam"
+      ],
+      "answer": "Onderteken het protocol en verstrek de betrouwbare publieke sleutel",
+      "feedback": [
+        {
+          "answer": "Het protocol en een hash laten spiegelen door een onbekende website",
+          "message": "Een hash van een onbekende bron bevestigt geen herkomst. Het vertrouwde verband tussen uitgever en sleutel is nodig."
+        }
+      ],
+      "solution": [
+        "De uitgever ondertekent de inhoud. Medewerkers verifiëren met de publieke sleutel die ze aan de uitgever kunnen koppelen."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een lezer is in het archief via het officiële portaal correct aangemeld. Welke component moet bepalen of deze lezer het zoekdossier van een ander mag openen?",
+      "choices": [
+        "De dienstnaamcontrole van de browser",
+        "De back-updienst van de bibliotheek",
+        "De sleutelcontrole bij het opbouwen van TLS",
+        "De autorisatieregel van de archiefapplicatie"
+      ],
+      "answer": "De autorisatieregel van de archiefapplicatie",
+      "feedback": [
+        {
+          "answer": "De sleutelcontrole bij het opbouwen van TLS",
+          "message": "De kanaalcontrole gaat over verbinding en serveridentiteit. Het gebruiksrecht voor een dossier ligt bij de applicatie."
+        }
+      ],
+      "solution": [
+        "De applicatie past het recht op dit specifieke dossier toe op het aangemelde account."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een archief wil voor alle 96 werkplekken installatie van nieuwe ondersteunde software bevestigen. Dat is bij 78 werkplekken gebeurd. Hoeveel werkplekken vragen nog opvolging?",
+      "answer": 18,
+      "unit": "werkplekken",
+      "feedback": [
+        {
+          "answer": 78,
+          "message": "78 werkplekken voldoen al aan de bevestigingsvoorwaarde. Trek dit aantal af van het totaal."
+        }
+      ],
+      "solution": [
+        "96 − 78 = 18 werkplekken."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bezoeker gebruikt een vertrouwde bladwijzer om zijn persoonlijke uitslagen op te vragen. Bij een gewone certificaatgebaseerde HTTPS-verbinding wil hij weten welke rol het certificaat daarbij heeft. Welke uitleg klopt?",
+      "choices": [
+        "Het certificeert dat de gegevens in de database juist zijn",
+        "Het helpt de verwachte dienstnaam aan een publieke sleutel te koppelen",
+        "Het bepaalt voor welke uitslagen de bezoeker toegangsrechten heeft",
+        "Het bewijst dat alle documenten op de site zijn ondertekend"
+      ],
+      "answer": "Het helpt de verwachte dienstnaam aan een publieke sleutel te koppelen",
+      "feedback": [
+        {
+          "answer": "Het bepaalt voor welke uitslagen de bezoeker toegangsrechten heeft",
+          "message": "Toegang tot uitslagen hangt af van de rechten die de applicatie toepast."
+        }
+      ],
+      "solution": [
+        "Het certificaat draagt de verklaring over dienstnaam en publieke sleutel. De browser valideert die relatie met de verwachte dienstnaam."
+      ],
+      "topics": [
+        "cryptography"
+      ]
+    },
+    {
+      "id": "15-T06",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een buurtvoorziening heeft 80 personeelsaccounts. Voor 62 accounts is de vereiste meerfactorauthenticatie ingericht. Wat is de bevestigde dekking in procent?",
+      "answer": 77.5,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 22.5,
+          "message": "22,5 % beschrijft het aandeel zonder bevestigde dekking. Gevraagd is het aandeel met bevestiging."
+        }
+      ],
+      "solution": [
+        "62 gedeeld door 80 is 0,775. Uitgedrukt in procent is dat 77,5 %."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een medewerker krijgt een onverwacht verzoek om wegens een dringende roosterwijziging een aanmeldcode te delen. Welke reactie past bij herkenning en controle van phishing?",
+      "choices": [
+        "Gebruik het nummer in het bericht om het verzoek te verifiëren",
+        "Deel de code als het verzoek is ondertekend met een voornaam",
+        "Hang op en raadpleeg het bekende interne contactpunt",
+        "Stuur de code alleen tijdens de gebruikelijke kantooruren"
+      ],
+      "answer": "Hang op en raadpleeg het bekende interne contactpunt",
+      "feedback": [
+        {
+          "answer": "Gebruik het nummer in het bericht om het verzoek te verifiëren",
+          "message": "Een nummer uit het verdachte verzoek biedt geen onafhankelijke controle. Gebruik de contactgegevens die je al kent."
+        }
+      ],
+      "solution": [
+        "Onderbreek het contact, kies zelf het vertrouwde contactpunt en meld het verdachte verzoek volgens de werkafspraak."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T08",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een technische dienst wil de dekking van een update rapporteren. Het plan schrijft voor eerst de in-scope apparaten te registreren, de installatie vervolgens uit te voeren en elk resultaat te bevestigen vóór rapportage. Zet de stappen in de uitvoeringsvolgorde.",
+      "answer": [
+        "Leg de betrokken apparaten vast",
+        "Installeer de gekozen update",
+        "Controleer per apparaat de actieve versie",
+        "Rapporteer de bevestigde dekking"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Installeer de gekozen update",
+            "Leg de betrokken apparaten vast",
+            "Controleer per apparaat de actieve versie",
+            "Rapporteer de bevestigde dekking"
+          ],
+          "message": "Registratie van de apparaten bepaalt vóór de installatie waarop de onderhoudsafspraak van toepassing is."
+        }
+      ],
+      "solution": [
+        "Eerst ligt de noemer vast. Daarna volgt uitvoering en verificatie. De bevestigde resultaten vormen de teller van de rapportage."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ledenportaal moet open reserveringen tonen en per maand uitsluitend het totale aantal vervallen reserveringen rapporteren. Welke keuze ondersteunt beide doelen met passende gegevens?",
+      "choices": [
+        "Bewaar de volledige leengeschiedenis voor de maandrapportage",
+        "Bewaar open records voor de ledentaak en verwerk vervallen aantallen als totaal",
+        "Stuur contactgegevens en boektitels mee in iedere maandtelling",
+        "Verleng bij elke maandtelling de bewaartermijn van verlopen records"
+      ],
+      "answer": "Bewaar open records voor de ledentaak en verwerk vervallen aantallen als totaal",
+      "feedback": [
+        {
+          "answer": "Bewaar de volledige leengeschiedenis voor de maandrapportage",
+          "message": "Een volledige leengeschiedenis geeft meer detail dan de maandtelling nodig heeft."
+        }
+      ],
+      "solution": [
+        "Open gegevens dragen bij aan de ledentaak. Het maanddoel kan met de geaggregeerde uitkomst bereikt worden."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-T10",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een wijkkantoor meet beschikbaarheid over precies 32 uur. Daarvan lagen 48 min binnen een storing. Geef de beschikbare tijd als percentage van de meetperiode.",
+      "answer": 97.5,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 2.5,
+          "message": "2,5 % is de tijd die de dienst niet beschikbaar was. Neem het complement daarvan."
+        }
+      ],
+      "solution": [
+        "De periode telt 1.920 min. Daarvan zijn 1.872 min beschikbaar. Deel 1.872 door 1.920 en druk uit in procent."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T11",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een leeszaal wil een fictieve gegevenskopie terugzetten. De procedure schrijft voor dat de bevoegde beheerder eerst de kopie kiest, in een aparte oefenomgeving terugzet en verwachte records verifieert vóór de resultaten worden vrijgegeven. Zet de stappen in de afgesproken volgorde.",
+      "answer": [
+        "Selecteer de bedoelde herstelkopie",
+        "Zet de kopie terug in de oefenomgeving",
+        "Controleer de verwachte records",
+        "Geef het gecontroleerde resultaat vrij"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Zet de kopie terug in de oefenomgeving",
+            "Selecteer de bedoelde herstelkopie",
+            "Controleer de verwachte records",
+            "Geef het gecontroleerde resultaat vrij"
+          ],
+          "message": "Er moet een kopie zijn geselecteerd voordat die in de oefenomgeving wordt teruggezet."
+        }
+      ],
+      "solution": [
+        "De terugzetactie vereist een gekozen kopie. Verificatie van de uitkomst vereist een teruggezette administratie en gaat aan vrijgave vooraf."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een archief eist phishingbestendige aanmelding voor portaalbeheerders en een herstelroute die ook werkt als één aanmeldmiddel zoekraakt. Welke variant bedient beide eisen?",
+      "choices": [
+        "WebAuthn met een toegestaan reservemiddel en gecontroleerde koppeling",
+        "Een wachtwoord met twee kennisvragen voor iedere aanmelding",
+        "Eén WebAuthn-middel per beheerder zonder gemaakte herstelafspraak",
+        "Een gedeeld beheerdersaccount met herstel via een centraal telefoonnummer"
+      ],
+      "answer": "WebAuthn met een toegestaan reservemiddel en gecontroleerde koppeling",
+      "feedback": [
+        {
+          "answer": "Eén WebAuthn-middel per beheerder zonder gemaakte herstelafspraak",
+          "message": "De aanmeldmethode kan zo een goede factor zijn, maar de variant heeft nog een voorziening nodig voor verlies van het middel."
+        }
+      ],
+      "solution": [
+        "Passende WebAuthn-aanmelding is phishingbestendig. Een toegestaan reservemiddel en gecontroleerde koppeling ondersteunen behoud en herstel van toegang."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Voor een overgang moeten vier volledige kopieën van elk 21 GB én twee aanvullende archiefkopieën van elk 9 GB passen. Verder moet 13 GB vrij blijven. Hoeveel opslagruimte is minimaal nodig zonder andere opslagposten?",
+      "answer": 115,
+      "unit": "GB",
+      "feedback": [
+        {
+          "answer": 102,
+          "message": "102 GB is de omvang van de zes kopieën. Tel de vrije ruimte als aparte eis erbij op."
+        }
+      ],
+      "solution": [
+        "4 × 21 GB = 84 GB en 2 × 9 GB = 18 GB. Met 13 GB vrij is 84 + 18 + 13 = 115 GB nodig."
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "15-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een bibliotheek herstelt een ledenportaal uit een oudere kopie. Daarna moet het ledenscherm kloppen en mag het maandrapport alleen aantallen tonen. Welke vrijgavecontrole behandelt beide eisen?",
+      "choices": [
+        "Vergelijk de omvang van de reservekopie en genereer daarna de standaardrapportage",
+        "Verwijder alle actieve reserveringen zodat alleen maandtotalen en accountgegevens resteren",
+        "Controleer de lijst met beheeraccounts en publiceer daarna de herstelde database",
+        "Controleer actieve records, pas vervalregels toe en bekijk de maandtotalen"
+      ],
+      "answer": "Controleer actieve records, pas vervalregels toe en bekijk de maandtotalen",
+      "feedback": [
+        {
+          "answer": "Vergelijk de omvang van de reservekopie en genereer daarna de standaardrapportage",
+          "message": "Bestandsgrootte vertelt niet welke records zichtbaar zijn en ook niet of de rapportage uitsluitend totalen bevat."
+        }
+      ],
+      "solution": [
+        "De voorgestelde vrijgave controleert het relevante gebruikersscherm, de bewaareisen en het doel van de rapportage."
+      ],
+      "topics": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "15-T15",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een archief wil uitval binnen 210 min opheffen en maximaal 60 min aan recente registraties verliezen. De uitval begint om 10:10 uur en de laatst bruikbare kopie is van 9:25 uur. De dienst is om 13:15 uur weer beschikbaar. Hoeveel minuten marge heeft het archief voor de hersteltijd binnen de grens van 210 min?",
+      "answer": 25,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "15 min is de marge voor gegevensverlies. Vergelijk bij de hersteltijd de vrijgave met het begin van de storing."
+        }
+      ],
+      "solution": [
+        "Van 10:10 tot 13:15 verstrijken 185 min. De marge is 210 − 185 = 25 min. De losstaande gegevensgrens wordt met 45 min sinds de kopie eveneens gehaald."
+      ],
+      "topics": [
+        "security"
+      ]
+    }
+  ]
+}

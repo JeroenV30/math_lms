@@ -1,0 +1,352 @@
+{
+  "title": "Hoofdstuktoets – Internet en web",
+  "intro": "15 vragen. Je werkt met fictieve adresgegevens en modellen op papier.",
+  "questions": [
+    {
+      "id": "14-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Wat is de verhouding tussen het internet en het web?",
+      "answer": "Het web gebruikt het internet voor toegang tot gekoppelde bronnen.",
+      "choices": [
+        "Het web gebruikt het internet voor toegang tot gekoppelde bronnen.",
+        "Het internet gebruikt links om vast te stellen waar pakketten heen moeten.",
+        "Het web is een lijst met adressen voor alle internettoepassingen.",
+        "Het internet is de opslagplaats voor bestanden die HTTP oplevert."
+      ],
+      "solution": [
+        "Het internet biedt infrastructuur voor meerdere diensten. Het web gebruikt die infrastructuur voor het opvragen van bronnen."
+      ],
+      "feedback": [
+        {
+          "answer": "Het internet gebruikt links om vast te stellen waar pakketten heen moeten.",
+          "message": "Routers gebruiken IP-bestemmingen. Links leggen op toepassingsniveau verbanden tussen bronnen."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke situatie beschrijft de eerste host-tot-hostuitwisseling via het ARPANET op 29 oktober 1969?",
+      "answer": "Een aanmeldpoging van UCLA naar SRI begon met de letters L en O.",
+      "choices": [
+        "CERN probeerde een link tussen twee webdocumenten uit.",
+        "Een aanmeldpoging van UCLA naar SRI begon met de letters L en O.",
+        "Twee Koreaanse locaties gebruikten TCP/IP over een gehuurde lijn.",
+        "De beheerders van ARPANET voerden een geplande overstap van NCP naar TCP/IP uit."
+      ],
+      "solution": [
+        "De eerste poging van UCLA naar SRI viel na de eerste twee letters stil. Een latere poging lukte."
+      ],
+      "feedback": [
+        {
+          "answer": "De beheerders van ARPANET voerden een geplande overstap van NCP naar TCP/IP uit.",
+          "message": "De overgang naar TCP/IP was ruim een decennium later gepland, voor 1983."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-T03",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de stappen voor het ophalen van één pagina in een model zonder caches en omleidingen. Neem aan dat de browser wacht op het adres voordat hij verbinding maakt en pas na ontvangst het antwoord toont.",
+      "answer": [
+        "Browser krijgt een IP-adres via de resolver",
+        "Browser maakt de verbinding met de dienst",
+        "Browser vraagt de bron met GET",
+        "Browser toont het ontvangen document"
+      ],
+      "solution": [
+        "Eerst is de bestemming nodig. Na het maken van de verbinding kan het HTTP-verzoek vertrekken en komt er een representatie terug."
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een digitaal bord krijgt een antwoord van 75 kB. Gebruik 1 kB = 1.000 bytes. De verbinding heeft een constante nuttige doorvoer van 2,4 Mbit/s. Hoeveel milliseconden is nodig voor de gegevensoverdracht zonder andere wachttijden?",
+      "answer": 250,
+      "unit": "ms",
+      "solution": [
+        "75 kB is 600 kbit. Bij 2.400 kbit/s duurt dat 0,25 s of 250 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 31.25,
+          "message": "Bij zo'n uitkomst zijn de bytes behandeld alsof het bits waren. Vermenigvuldig de omvang in bytes met acht."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-T05",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een leraar verhuist `https://les.example/agenda` naar een andere server en houdt URL en inhoud gelijk. Wat moet in het leermodel bijgewerkt worden om nieuwe adresopzoekingen naar de andere server te sturen?",
+      "answer": "Het DNS-record dat het adres levert",
+      "choices": [
+        "Het pad dat de browser in GET vraagt",
+        "De bytes die TCP verwacht bij aankomst",
+        "Het DNS-record dat het adres levert",
+        "De statuscode die HTML-documenten begeleidt"
+      ],
+      "solution": [
+        "Het adresrecord levert aan een resolver het netwerkadres van de dienst. De URL en de bron kunnen gelijk blijven."
+      ],
+      "feedback": [
+        {
+          "answer": "Het pad dat de browser in GET vraagt",
+          "message": "Het pad kiest een bron bij een webdienst. De verhuizing gaat hier om het bereiken van de dienst zelf."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-T06",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor één pakket kost het pad door twee verbindingen 27 ms en daarna 11 ms. Het alternatieve pad kost achtereenvolgens 8 ms, 12 ms en 9 ms. De tijden bevatten alle vertraging. Hoeveel milliseconden is het snelste pad korter?",
+      "answer": 9,
+      "unit": "ms",
+      "solution": [
+        "Het eerste pad duurt 38 ms en het tweede 29 ms. Het verschil is 9 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 29,
+          "message": "Je hebt de tijd van het snelste pad zelf berekend. Gevraagd wordt naar het verschil."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een pad van een museumwebsite is permanent verhuisd. Welk HTTP-antwoord kan een browser gebruiken om automatisch door te gaan naar de nieuwe plaats?",
+      "answer": "301 met een Location-veld",
+      "choices": [
+        "200 met een tekst waarin beide paden staan",
+        "404 met een verwijzing in de foutpagina",
+        "200 met de oude pagina in de antwoordinhoud",
+        "301 met een Location-veld"
+      ],
+      "solution": [
+        "De 301 duidt een permanente verhuizing aan en het Location-veld vertelt waarheen de browser kan gaan."
+      ],
+      "feedback": [
+        {
+          "answer": "404 met een verwijzing in de foutpagina",
+          "message": "De 404 signaleert een ontbrekende bron. Een link in de foutpagina kan de lezer helpen, maar beschrijft geen automatische HTTP-omleiding."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-T08",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een resolver bewaart een adresrecord op tijdstip 0 s met een TTL van 180 s. Het autoritatieve antwoord verandert op tijdstip 50 s. Hoeveel seconden blijven vanaf de wijziging over waarin het opgeslagen antwoord in dit model geldig is?",
+      "answer": 130,
+      "unit": "s",
+      "solution": [
+        "Op het moment van wijzigen is het antwoord al 50 s oud. Van de 180 s blijven 130 s over."
+      ],
+      "feedback": [
+        {
+          "answer": 180,
+          "message": "De wijziging start geen nieuwe bewaartijd voor het oude antwoord."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de gebeurtenissen bij een ontbrekend stukje van een TCP-stroom volgens dit scenario. Het eindpunt heeft het begin al gekregen en ontvangt een later stuk vóór het ontbrekende stuk. Het ontbrekende stuk komt na herverzending binnen.",
+      "answer": [
+        "Later stuk arriveert",
+        "Ontvanger bewaart het latere stuk tijdelijk",
+        "Ontbrekend stuk arriveert na herverzending",
+        "Ontvanger levert de aangevulde reeks op volgorde"
+      ],
+      "solution": [
+        "De ontvanger ontdekt het gat doordat een later stuk arriveert. Met het ontbrekende stuk erbij kan hij de reeks op volgorde aanleveren."
+      ],
+      "topics": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "14-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een route verandert halverwege een overdracht en pakketten komen in een andere volgorde aan. Welke ontwerpkeuze laat een browser in het model toch verder lezen met de oorspronkelijke volgorde van de bytes?",
+      "answer": "De TCP-eindpunten gebruiken posities in de bytevolgorde.",
+      "choices": [
+        "De TCP-eindpunten gebruiken posities in de bytevolgorde.",
+        "De resolver zoekt de naam op na iedere pakketwissel.",
+        "Iedere tussenrouter heeft een lijst met HTML-koppen.",
+        "De server plaatst een HTTP-status in ieder los IP-pakket."
+      ],
+      "solution": [
+        "Transport ordent de stroom aan de uiteinden met de posities uit TCP. Het pad hoeft de inhoudsvolgorde niet af te dwingen."
+      ],
+      "feedback": [
+        {
+          "answer": "De resolver zoekt de naam op na iedere pakketwissel.",
+          "message": "Een nieuwe DNS-opzoeking helpt nergens bij het bepalen van de plaats van een byte in de stroom."
+        }
+      ],
+      "topics": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "14-T11",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een browser moet een antwoord van 50 kB ontvangen en ontdekt daarin het adres van een tweede antwoord van 25 kB. De antwoorden komen na elkaar. Voor begin van het eerste wacht hij 140 ms, voor begin van het tweede nog 60 ms. Nuttige doorvoer blijft 4 Mbit/s en 1 kB = 1.000 bytes. Hoeveel milliseconden tot beide antwoorden compleet zijn?",
+      "answer": 350,
+      "unit": "ms",
+      "solution": [
+        "75 kB is 600 kbit en duurt 150 ms bij 4.000 kbit/s. Samen met 140 en 60 ms wachten geeft dit 350 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 290,
+          "message": "Je rekende met de eerste wachttijd en het totale aantal bytes. Voeg de wachttijd van het tweede antwoord toe."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een agenda moet binnen 500 ms zichtbaar zijn en maximaal 60 s oude zaalgegevens tonen. Een zuinige pagina laadt in 280 ms en bewaart de zaalgegevens maximaal 50 s. Een rijkere pagina laadt in 470 ms en bewaart de zaalgegevens maximaal 30 s. De cijfers omvatten in het model alle relevante tijden. Op drukke dagen voegt drukte 80 ms toe aan beide laadtijden. Welke keuze volgt als ook op die dagen beide eisen gelden?",
+      "answer": "De zuinige pagina voldoet",
+      "choices": [
+        "Beide pagina's voldoen",
+        "De zuinige pagina voldoet",
+        "De rijkere pagina voldoet",
+        "Geen van beide pagina's voldoet"
+      ],
+      "solution": [
+        "De zuinige pagina komt op 360 ms en 50 s. De rijkere pagina komt op 550 ms en overschrijdt de laadtijdgrens."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide pagina's voldoen",
+          "message": "Tel de extra laadtijd voor beide pagina's op voordat je hun prestaties vergelijkt met 500 ms."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een lesrooster moet binnen 400 ms volledig zichtbaar zijn. Voor DNS en de eerste wachttijd samen begroot je 160 ms. Een verplichte omleiding kost daarna 80 ms extra. De nuttige doorvoer voor de tekst is 1,2 Mbit/s, en 1 kB = 1.000 bytes. Hoeveel kB tekst past maximaal in de resterende tijd?",
+      "answer": 24,
+      "unit": "kB",
+      "solution": [
+        "Na 160 en 80 ms vaste wachttijd blijft 160 ms over. Dat geeft 192 kbit, dus 24 kB."
+      ],
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Controleer de resterende tijd na beide wachttijden. Gebruik vervolgens 1.200 kbit/s."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een gemeente wil een zaalwijziging sneller zichtbaar maken voor bezoekers van `agenda.example`. Het domeinadres blijft gelijk. Analyse op papier toont dat de meeste oude informatie komt uit een geldig bewaard pagina-antwoord. Welke gerichte ingreep past?",
+      "answer": "Pagina-antwoorden korter laten bewaren.",
+      "choices": [
+        "Kies een korter routepad voor het adres.",
+        "Laat de resolver vaker adressen ophalen.",
+        "Pagina-antwoorden korter laten bewaren.",
+        "Lever het stijlblad met een lagere gegevensomvang."
+      ],
+      "solution": [
+        "De oude weergave komt uit de HTTP-cache. Een lagere toegestane bewaartijd voor toekomstige antwoorden beperkt de duur daarvan."
+      ],
+      "feedback": [
+        {
+          "answer": "Laat de resolver vaker adressen ophalen.",
+          "message": "Dit ververst naamgegevens. De oorzaak ligt in hergebruik van een oudere webrepresentatie."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-T15",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij een verbinding van 1 Mbit/s wacht variant A eerst 160 ms en levert 45 kB zelfstandige tekst. Variant B heeft ook 160 ms vaste wachttijd, een sjabloon van 8 kB, daarna 60 ms extra wachten en een gegevensantwoord van 14 kB. De vaste delen en de overdrachtstijden komen na elkaar en 1 kB = 1.000 bytes. Hoeveel milliseconden eerder heeft de snelste variant alle vereiste inhoud?",
+      "answer": 124,
+      "unit": "ms",
+      "solution": [
+        "A kost 160 + 360 = 520 ms. B kost 160 + 64 + 60 + 112 = 396 ms. B is 124 ms eerder klaar."
+      ],
+      "feedback": [
+        {
+          "answer": 184,
+          "message": "Dit is het verschil in overdrachtstijd. Variant B heeft nog 60 ms extra vaste wachttijd."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    }
+  ]
+}

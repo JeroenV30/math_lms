@@ -3,10 +3,10 @@
   "slug": "beveiliging-en-cryptografie",
   "title": "Beveiliging en cryptografie",
   "part": 5,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Oudheid – heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     7,
     13,
@@ -17,7 +17,144 @@
     "security",
     "privacy"
   ],
-  "core_question": "Hoe kun je een geheim delen met iemand die je nooit hebt ontmoet?",
-  "summary": "Van Caesarcijfer en Enigma tot publieke sleutels; hashing, certificaten, veelvoorkomende aanvallen en de afweging tussen gemak, veiligheid en privacy.",
-  "lessons": []
+  "core_question": "Hoe richt je een digitale dienst zo in dat de juiste mensen toegang houden tot de juiste gegevens?",
+  "summary": "Je onderzoekt hoe versleuteling, hashes, handtekeningen en certificaten verschillende beveiligingsdoelen dienen. In een fictieve bibliotheek ontwerp je veilige toegang, herstel en zuinige omgang met persoonsgegevens.",
+  "learning_goals": [
+    "Je kunt vertrouwelijkheid, integriteit en beschikbaarheid vertalen naar concrete eisen voor een digitale dienst.",
+    "Je kunt uitleggen wanneer versleuteling, een hash of een digitale handtekening een passend hulpmiddel is en welke rollen publieke en private sleutels spelen.",
+    "Je kunt uitleggen hoe een browser de identiteit van een webdienst controleert en hoe de dienst afzonderlijk aanmelding en bevoegdheden controleert.",
+    "Je kunt een bruikbare aanmeld- en herstelroute ontwerpen en via een vertrouwd kanaal reageren op een verdacht bericht.",
+    "Je kunt dekking, herstelduur, beschikbare tijd en back-upcapaciteit uit beheergegevens bepalen en de aannames benoemen.",
+    "Je kunt voor een fictieve bibliotheek bepalen welke persoonsgegevens per taak nodig zijn en hoe verwijdering na herstel wordt toegepast."
+  ],
+  "glossary": [
+    {
+      "term": "Vertrouwelijkheid",
+      "definition": "Alleen bevoegde personen of systemen kunnen gegevens inzien."
+    },
+    {
+      "term": "Integriteit",
+      "definition": "Bescherming van gegevens tegen ongewenste wijziging en de mogelijkheid om relevante veranderingen vast te stellen."
+    },
+    {
+      "term": "Beschikbaarheid",
+      "definition": "Bevoegde gebruikers kunnen gegevens of een dienst op het afgesproken moment gebruiken."
+    },
+    {
+      "term": "Versleuteling",
+      "definition": "Cryptografische omzetting die gegevens onleesbaar maakt voor wie niet over de passende informatie voor ontsleuteling beschikt."
+    },
+    {
+      "term": "Hash",
+      "definition": "Controlewaarde met een vaste lengte voor de gebruikte hashfunctie, berekend uit de bytes van gegevens."
+    },
+    {
+      "term": "Publieke sleutel",
+      "definition": "De deelbare sleutel uit een asymmetrisch sleutelpaar."
+    },
+    {
+      "term": "Private sleutel",
+      "definition": "De sleutel uit een asymmetrisch sleutelpaar die onder controle van de houder blijft."
+    },
+    {
+      "term": "Digitale handtekening",
+      "definition": "Cryptografische uitkomst waarmee de ontvanger met de passende publieke sleutel de integriteit en herkomst van de ondertekende gegevens kan controleren."
+    },
+    {
+      "term": "Certificaat",
+      "definition": "Digitaal ondertekende verklaring die bij TLS een dienstidentiteit aan een publieke sleutel koppelt."
+    },
+    {
+      "term": "TLS",
+      "definition": "Protocol waarmee client en server een beschermd kanaal voor de uitwisseling van gegevens opzetten."
+    },
+    {
+      "term": "Authenticatie",
+      "definition": "Controle van de opgegeven identiteit, bijvoorbeeld door bewijs van controle over een geregistreerd aanmeldmiddel."
+    },
+    {
+      "term": "Autorisatie",
+      "definition": "Beslissing over welke gegevens of handelingen voor een account of rol zijn toegestaan."
+    },
+    {
+      "term": "Meerfactorauthenticatie",
+      "definition": "Aanmelding op basis van bewijs uit ten minste twee verschillende factorcategorieën."
+    },
+    {
+      "term": "Accountherstel",
+      "definition": "Vooraf geregeld proces om een bevoegde gebruiker weer toegang tot diens account te geven."
+    },
+    {
+      "term": "Phishing",
+      "definition": "Misleiding via bijvoorbeeld berichten of telefoongesprekken om iemand vertrouwelijke gegevens of een ongewenste handeling te ontlokken."
+    },
+    {
+      "term": "Back-up",
+      "definition": "Kopie die bewaard wordt om gegevens vanuit een eerdere toestand te kunnen herstellen."
+    },
+    {
+      "term": "Dataminimalisatie",
+      "definition": "Gegevens beperken tot wat nodig is voor een gespecificeerd doel."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een beschermd kanaal",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "vertrouwelijkheid-en-integriteit",
+      "title": "Beveiligingsdoelen, versleuteling en hashes",
+      "file": "02-vertrouwelijkheid-en-integriteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "publieke-sleutels-en-certificaten",
+      "title": "Publieke sleutels, handtekeningen en certificaten",
+      "file": "03-publieke-sleutels-en-certificaten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "aanmelding-en-accountherstel",
+      "title": "Aanmelding, herstel en phishing",
+      "file": "04-aanmelding-en-accountherstel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onderhoud-herstel-en-privacy",
+      "title": "Onderhoud, herstel en privacy",
+      "file": "05-onderhoud-herstel-en-privacy.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-briefgeheim-naar-internetstandaard",
+      "title": "Van briefgeheim naar internetstandaard",
+      "file": "06-van-briefgeheim-naar-internetstandaard.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum: bibliotheek Waterweide",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "enigma-octrooi-1918",
+    "rfc-2246-tls-10-1999",
+    "cryptrec-japan-e-overheid-2003",
+    "rfc-8446-tls-13-2018",
+    "rfc-9846-tls-13-2026"
+  ],
+  "people": [
+    "arthur-scherbius"
+  ]
 }

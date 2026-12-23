@@ -1,0 +1,740 @@
+{
+  "exercises": [
+    {
+      "id": "14-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een pakket bereikt de bestemming via opeenvolgende verbindingen van 7 ms, 9 ms en 6 ms. Hoeveel milliseconden duurt de reis zonder extra wachttijd?",
+      "answer": 22,
+      "unit": "ms",
+      "solution": [
+        "Tel 7, 9 en 6 ms op. Samen duren de verbindingen 22 ms."
+      ],
+      "hints": [
+        "Tel de tijden langs het volledige pad op."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Je hebt alleen de traagste verbinding gerekend. Het pakket gaat over alle drie de verbindingen."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke informatie gebruikt een router in het leermodel om de volgende stap te kiezen?",
+      "answer": "Het doeladres in het IP-pakket",
+      "choices": [
+        "Het doeladres in het IP-pakket",
+        "De naam van het gevraagde document",
+        "Het volgnummer van het TCP-segment",
+        "De statuscode uit het HTTP-antwoord"
+      ],
+      "solution": [
+        "De router gebruikt het bestemmingsadres om in de doorstuurtabel te zoeken."
+      ],
+      "feedback": [
+        {
+          "answer": "Het volgnummer van het TCP-segment",
+          "message": "Volgnummers helpen eindpunten hun bytestroom te ordenen. Bij routering staat de bestemming centraal."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een pakket kan een directe verbinding van 19 ms nemen of achtereenvolgens verbindingen van 6 ms en 8 ms. Het snelste pad wordt gekozen. Er is geen extra wachttijd. Hoeveel milliseconden bespaart de omweg tegenover de directe verbinding?",
+      "answer": 5,
+      "unit": "ms",
+      "solution": [
+        "De omweg kost 14 ms. Het verschil met 19 ms is 5 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Je hebt de tijd van de omweg zelf gevonden. Trek die nog af van de directe tijd."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Voor een bestemmingsadres zijn een brede adresgroep en een daarbinnen gelegen, kleinere adresgroep in de doorstuurtabel van toepassing. Welke regel krijgt voorrang?",
+      "answer": "De regel van de specifiekere groep",
+      "choices": [
+        "De regel van de grootste groep",
+        "De kortste notatie in de tabel",
+        "De regel van de specifiekere groep",
+        "De regel die als eerste is toegevoegd"
+      ],
+      "solution": [
+        "Een specifiekere passende groep legt meer adresbits vast en krijgt voorrang."
+      ],
+      "feedback": [
+        {
+          "answer": "De regel van de grootste groep",
+          "message": "De brede regel geldt als er geen specifiekere passende regel is."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-005",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen voor het doorsturen van een IP-pakket via één router in tijdsvolgorde, van aankomst bij de router tot vertrek.",
+      "answer": [
+        "Router ontvangt het pakket",
+        "Router leest het doeladres",
+        "Router zoekt de passende tabelregel",
+        "Router geeft het pakket door"
+      ],
+      "solution": [
+        "Eerst komt het pakket binnen. Het doeladres bepaalt welke regel past en die regel wijst de volgende stap aan."
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een IPv4-adres heeft 32 bits. Hoeveel adreswaarden bevat een blok waarin de eerste 27 bits vaststaan?",
+      "answer": 32,
+      "unit": "adressen",
+      "solution": [
+        "Er blijven 5 bits vrij. Elk van de 32 combinaties van die 5 bits telt als één adreswaarde."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Vijf is het aantal vrije bits. Ieder van die bits verdubbelt het aantal mogelijkheden."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een TCP-leermodel komen na elkaar 120 bytes vanaf positie 0 en 120 bytes vanaf positie 240 aan. Het deel vanaf positie 120 ontbreekt. Hoe lang is de ontvangen ononderbroken reeks vanaf het begin in bytes?",
+      "answer": 120,
+      "unit": "B",
+      "solution": [
+        "De eerste ontvangen reeks loopt van positie 0 tot en met 119. Daarna komt een gat."
+      ],
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Er zijn 240 verschillende bytes ontvangen. Een deel daarvan ligt achter een gat in de stroom."
+        }
+      ],
+      "topics": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "14-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een pakket met bytes uit een TCP-stroom komt aan bij een tussenrouter. Waar worden bytes uiteindelijk op hun plek in de stroom gezet?",
+      "answer": "Aan het ontvangende uiteinde",
+      "choices": [
+        "In de eerste router langs het pad",
+        "Aan het ontvangende uiteinde",
+        "Bij de recursieve DNS-resolver",
+        "In iedere router vóór het doorsturen"
+      ],
+      "solution": [
+        "De TCP-software aan de ontvangende kant ordent de stroom volgens byteposities."
+      ],
+      "feedback": [
+        {
+          "answer": "In iedere router vóór het doorsturen",
+          "message": "Een tussenrouter kan doorsturen op basis van het IP-adres. Het bijhouden van de stroom hoort aan de uiteinden."
+        }
+      ],
+      "topics": [
+        "protocols"
+      ]
+    },
+    {
+      "id": "14-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welk onderdeel van `https://agenda.example/rooster` geeft de browser bij een gewone adresopzoeking aan DNS door als naam?",
+      "answer": "`agenda.example`",
+      "choices": [
+        "Het pad `/rooster`",
+        "Het schema `https`",
+        "Het gehele webadres",
+        "`agenda.example`"
+      ],
+      "solution": [
+        "DNS geeft records bij een naam. Het pad wordt door de webdienst verwerkt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het gehele webadres",
+          "message": "DNS hoeft alleen de hostnaam voor de adresvraag te kennen."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-010",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen van een vereenvoudigde DNS-opzoeking vanaf een apparaat met lege caches. In dit model verwijst de wortelserver direct naar de autoritatieve server van de voorbeeldzone.",
+      "answer": [
+        "Apparaat stelt de vraag aan de resolver",
+        "Resolver krijgt een verwijzing van de wortel",
+        "Autoritatieve server levert het adresrecord",
+        "Resolver geeft het resultaat aan het apparaat"
+      ],
+      "solution": [
+        "De resolver werkt voor het apparaat, gebruikt de verwijzing en geeft het gevonden adres terug."
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een resolver ontvangt om 12:00:20 een adresrecord met een TTL van 100 s. Om 12:00:45 verandert het record bij de autoritatieve server. Hoeveel seconden na die wijziging kan de resolver het oude record nog uit de cache leveren als hij tot het verlopen van de TTL wacht?",
+      "answer": 75,
+      "unit": "s",
+      "solution": [
+        "Op het moment van wijzigen is het antwoord 25 s oud. Er blijft 100 − 25 = 75 s over."
+      ],
+      "feedback": [
+        {
+          "answer": 100,
+          "message": "Die 100 s tellen vanaf het ontvangen van het oude antwoord. Er zijn daarvan al 25 s voorbij."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Binnen tien minuten krijgt een resolver 80 adresvragen. Voor 56 vragen levert zijn cache het hele antwoord. Iedere andere vraag leidt tot één nieuwe zoekactie. Hoeveel nieuwe zoekacties zijn nodig?",
+      "answer": 24,
+      "unit": "zoekacties",
+      "solution": [
+        "Trek 56 cache-antwoorden af van de 80 vragen. Er blijven 24 zoekacties over."
+      ],
+      "feedback": [
+        {
+          "answer": 56,
+          "message": "Je telt de vragen die zonder een nieuwe zoekactie zijn beantwoord."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een beheerder verlaagt ruim vóór een geplande adreswijziging de DNS-TTL. Welk effect heeft een kortere TTL voor resolvers die daarna een vers antwoord ophalen?",
+      "answer": "Ze moeten het antwoord eerder verversen.",
+      "choices": [
+        "Ze moeten het antwoord eerder verversen.",
+        "Ze sturen HTTP-verzoeken naar een ander pad.",
+        "Ze gebruiken automatisch een andere route.",
+        "Ze kunnen het oude adres na een verhuizing langer bewaren."
+      ],
+      "solution": [
+        "Na een vers antwoord loopt het nieuwe, kortere bewaarvenster. Verouderde antwoorden verlopen dan eerder."
+      ],
+      "feedback": [
+        {
+          "answer": "Ze kunnen het oude adres na een verhuizing langer bewaren.",
+          "message": "De steeds kortere bewaartijd verkleint de periode waarin een vers ontvangen antwoord nog uit de cache mag komen."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke server kan in een vereenvoudigd DNS-model een gezaghebbend adresrecord voor een naam leveren?",
+      "answer": "De autoritatieve server van de zone",
+      "choices": [
+        "Iedere router met een route naar het adres",
+        "De eerste server waarvan het apparaat een antwoord kreeg",
+        "De autoritatieve server van de zone",
+        "De webserver die er een document publiceert"
+      ],
+      "solution": [
+        "De autoritatieve server heeft volgens de configuratie het gezag over de gegevens van de zone."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerste server waarvan het apparaat een antwoord kreeg",
+          "message": "Een recursieve resolver kan een antwoord uit de cache leveren. Het gezag over de zone ligt elders."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-015",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een resolver ontvangt op tijdstip 0 s een adresantwoord dat 40 s geldig blijft. Bij een vraag vanaf 40 s ververst hij het antwoord onmiddellijk voor opnieuw 40 s. Daarna komen vragen op 12 s, 39 s, 40 s, 52 s en 81 s. Hoeveel nieuwe zoekacties voert hij uit tijdens die vijf vragen?",
+      "answer": 2,
+      "unit": "zoekacties",
+      "solution": [
+        "De resolver moet op 40 s opnieuw zoeken. Dan is het antwoord tot 80 s geldig, dus op 81 s volgt de tweede zoekactie."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "De vraag op 39 s valt binnen het eerste venster. Op 40 s is dat venster precies afgelopen."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor een webdienst wordt een agenda als inhoud opgevraagd. Welke HTTP-methode past bij dit verzoek om een representatie?",
+      "answer": "GET",
+      "choices": [
+        "POST",
+        "GET",
+        "CONNECT",
+        "PUT"
+      ],
+      "solution": [
+        "GET vraagt een representatie van de bron op, bijvoorbeeld de HTML voor de agenda."
+      ],
+      "feedback": [
+        {
+          "answer": "POST",
+          "message": "POST wordt gebruikt om door de client aangeleverde gegevens te laten verwerken. Deze vraag gaat om het raadplegen van de agenda."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een browser ontvangt 404 nadat hij `https://buurthuis.example/kaart` heeft opgevraagd. Welke conclusie past bij de informatie in die statuscode?",
+      "answer": "De webserver meldt dat de bron ontbreekt of niet kenbaar is.",
+      "choices": [
+        "De webserver heeft de browser gevraagd een tweede verzoek te sturen naar een nieuw pad.",
+        "Het netwerk heeft tijdens de naamopzoeking geen antwoord geleverd.",
+        "Het antwoord moet nog op de bestemming aankomen.",
+        "De webserver meldt dat de bron ontbreekt of niet kenbaar is."
+      ],
+      "solution": [
+        "De 404 is een ontvangen HTTP-antwoord over de bron. Een mislukte naamopzoeking levert op zichzelf geen HTTP-status van de webserver."
+      ],
+      "feedback": [
+        {
+          "answer": "Het netwerk heeft tijdens de naamopzoeking geen antwoord geleverd.",
+          "message": "Een HTTP-status kan de client pas lezen nadat een HTTP-antwoord is aangekomen."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-018",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de stappen van een browser die bij het oude pad een permanente omleiding krijgt en die meteen volgt. Begin bij de vraag aan de server.",
+      "answer": [
+        "GET voor het oude pad",
+        "Antwoord met 301 en het nieuwe adres",
+        "GET voor het nieuwe pad",
+        "Antwoord met 200 en het document"
+      ],
+      "solution": [
+        "Eerst vraagt de browser het oude pad. De omleiding geeft hem vervolgens de informatie voor een nieuwe GET."
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bezoeker opent vier keer een documentkoppeling. Bij iedere opening volgt eerst één 301 en vervolgens één 200 nadat de browser de omleiding volgt. Caches zijn uitgeschakeld. Hoeveel HTTP-antwoorden ontvangt de browser in totaal?",
+      "answer": 8,
+      "unit": "antwoorden",
+      "solution": [
+        "Elke opening levert twee antwoorden op. Vier openingen geven 8 antwoorden."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Je telt alleen het eerste antwoord of alleen het eindantwoord. Beide tellen per opening mee."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een buurtpagina vraagt 18 kB HTML, 16 kB opmaak en 46 kB kaartinhoud. Opmaak en kaart mogen bij het volgende bezoek uit de cache komen. Hoeveel kB antwoordinhoud hoeft het volgende bezoek dankzij hergebruik niet op te halen?",
+      "answer": 62,
+      "unit": "kB",
+      "solution": [
+        "De opmaak van 16 kB en kaart van 46 kB worden bewaard. Samen besparen ze 62 kB."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Dit is de inhoud die wél opnieuw wordt opgehaald."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bezoeker ziet een oudere agenda terwijl de hostnaam al naar het juiste IP-adres wijst. Welk onderdeel kan dit in het model rechtstreeks verklaren?",
+      "answer": "De browser hergebruikt een geldig HTTP-cacheantwoord.",
+      "choices": [
+        "De browser hergebruikt een geldig HTTP-cacheantwoord.",
+        "TCP wacht tot het de ontbrekende bytes van deze webrepresentatie ontvangen heeft.",
+        "Een router kiest de uitweg volgens het doeladres.",
+        "DNS hergebruikt het juiste IP-adres uit de cache."
+      ],
+      "solution": [
+        "Een nog bruikbaar HTTP-antwoord kan een oudere representatie bevatten. Een adresrecord bevat geen agenda."
+      ],
+      "feedback": [
+        {
+          "answer": "DNS hergebruikt het juiste IP-adres uit de cache.",
+          "message": "Het DNS-antwoord wijst al naar het juiste adres. De versie van de agenda wordt door hergebruik van webinhoud bepaald."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-022",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een fietser wil op een fictieve webpagina snel één afsluiting kunnen lezen. Er is ook een grote routekaart. Leg uit hoe je de informatie over twee antwoorden kunt verdelen, en welke stap je als eerste meet.",
+      "answer": "Zet de huidige afsluiting in een klein zelfstandig antwoord en laat de kaart apart volgen.",
+      "solution": [
+        "Schrijf de wegafsluiting in een zelfstandig bruikbare tekst. Verwijs vanuit die pagina naar de kaart of laad die pas daarna. Meet eerst de tijd tot de tekst zichtbaar is. Meet de kaart apart voor bezoekers die haar nodig hebben."
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bericht omvat 90 kB. Gebruik 1 kB = 1.000 bytes. De verbinding levert constant 3 Mbit/s nuttige doorvoer. Er is geen vaste wachttijd. Hoeveel milliseconden duurt de overdracht?",
+      "answer": 240,
+      "unit": "ms",
+      "solution": [
+        "90 kB komt overeen met 720 kbit. Bij 3.000 kbit/s duurt dat 0,24 s = 240 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 30,
+          "message": "Bij 30 ms zijn de bytes behandeld alsof het bits waren. Er zijn acht bits per byte."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De heenreis van een signaal duurt 24 ms en het directe antwoord doet er op de terugweg 38 ms over. Verwerking kost in dit model geen tijd. Wat is de rondreistijd in milliseconden?",
+      "answer": 62,
+      "unit": "ms",
+      "solution": [
+        "De rondreis omvat de heen- en terugweg. Tel 24 en 38 ms op."
+      ],
+      "feedback": [
+        {
+          "answer": 48,
+          "message": "De terugweg duurt 38 ms. Hij hoeft niet even lang te zijn als de heenweg."
+        }
+      ],
+      "topics": [
+        "internet"
+      ]
+    },
+    {
+      "id": "14-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een continue stroom gebruikt achtereenvolgens verbindingen van 2, 10 en 6 Mbit/s. Aangenomen is dat de verbindingen gelijktijdig aan opeenvolgende pakketten werken. Welke waarde begrenst de langdurige nuttige doorvoer?",
+      "answer": "2 Mbit/s",
+      "choices": [
+        "6 Mbit/s",
+        "18 Mbit/s",
+        "2 Mbit/s",
+        "10 Mbit/s"
+      ],
+      "solution": [
+        "De verbinding van 2 Mbit/s verwerkt op termijn de minste bits per seconde. Zij bepaalt de bovengrens."
+      ],
+      "feedback": [
+        {
+          "answer": "18 Mbit/s",
+          "message": "De capaciteiten staan achter elkaar. De volledige stroom moet ook door de langzaamste schakel."
+        }
+      ],
+      "topics": [
+        "routing"
+      ]
+    },
+    {
+      "id": "14-026",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een webverzoek wacht 40 ms op DNS, vervolgens 130 ms op andere vaste stappen en vervoert 100 kB bij 5 Mbit/s nuttige doorvoer. Alles gebeurt na elkaar. Met 1 kB = 1.000 bytes, hoeveel milliseconden kost de hele keten?",
+      "answer": 330,
+      "unit": "ms",
+      "solution": [
+        "100 kB is 800 kbit. Het vervoer duurt 160 ms. Dat geeft totaal 40 + 130 + 160 = 330 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 170,
+          "message": "Je hebt alleen de vaste delen opgeteld. De nuttige inhoud kost ook tijd om te vervoeren."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bron antwoordt na een vaste wachttijd van 180 ms en draagt zijn gegevens in 90 ms over. Een wijziging schrapt 40 ms van de vaste wachttijd en halveert de gegevensomvang bij gelijkblijvende doorvoer. Hoe hoog is de totale tijd na beide wijzigingen?",
+      "answer": 185,
+      "unit": "ms",
+      "solution": [
+        "De nieuwe vaste wachttijd is 140 ms, de overdracht duurt 45 ms. Samen duurt het 185 ms."
+      ],
+      "feedback": [
+        {
+          "answer": 230,
+          "message": "Met 230 ms is alleen de vaste periode ingekort. De overdracht halveert ook."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke aanname moet je toevoegen om de wachttijden van twee webverzoeken in een eenvoudig model rechtstreeks te kunnen optellen voor de eerste bruikbare weergave?",
+      "answer": "Het tweede verzoek hangt af van het eerste antwoord.",
+      "choices": [
+        "Beide verzoeken gebruiken 1 kB = 1.000 bytes.",
+        "De twee paden eindigen bij dezelfde server.",
+        "De resolver heeft beide namen in de cache.",
+        "Het tweede verzoek hangt af van het eerste antwoord."
+      ],
+      "solution": [
+        "De afhankelijkheid maakt de wachttijden opeenvolgend. Bij gelijktijdige verzoeken kan wachten deels samenvallen."
+      ],
+      "feedback": [
+        {
+          "answer": "De twee paden eindigen bij dezelfde server.",
+          "message": "Een gedeelde server zegt niets over de onderlinge volgorde van de verzoeken."
+        }
+      ],
+      "topics": [
+        "web"
+      ]
+    },
+    {
+      "id": "14-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ontwerp mag binnen 420 ms werkende tekst tonen. Voor de vaste stappen trek je 100 ms uit. De verbinding levert 2 Mbit/s nuttige doorvoer, 1 kB = 1.000 bytes. Hoeveel kB inhoud past maximaal in de resterende tijd?",
+      "answer": 80,
+      "unit": "kB",
+      "solution": [
+        "Na 100 ms volgt 320 ms voor de inhoud. Bij 2 Mbit/s geeft dat 640 kbit of 80 kB."
+      ],
+      "feedback": [
+        {
+          "answer": 640,
+          "message": "640 is het aantal kilobits. Deel door acht om kilobytes te krijgen."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-030",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een beheerder wijzigt de zaalgegevens op de server. Het adres en het pad blijven gelijk. Welke maatregel verkort in dit model de maximale tijd dat een opgeslagen oude versie opnieuw wordt getoond?",
+      "answer": "Agenda-antwoorden korter laten bewaren.",
+      "choices": [
+        "De naam bij een andere resolver op dezelfde waarde instellen.",
+        "Agenda-antwoorden korter laten bewaren.",
+        "De routebeschrijving in een groter bestand verpakken.",
+        "De IP-adressen in het namenregister langer bewaren."
+      ],
+      "solution": [
+        "De bewaartijd voor HTTP-antwoorden bepaalt onder de modelaannames wanneer opnieuw inhoud wordt gevraagd."
+      ],
+      "feedback": [
+        {
+          "answer": "De IP-adressen in het namenregister langer bewaren.",
+          "message": "Een geldig IP-adres geeft de locatie van een webdienst aan. De versie van een document hangt af van de HTTP-cache."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-031",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een club vergelijkt op papier twee zelfstandige startpagina's. De eerste laadt in 280 ms en bewaart zaalgegevens maximaal 40 s. De tweede laadt in 210 ms en bewaart zaalgegevens maximaal 90 s. Het ontwerp eist zichtbaarheid binnen 300 ms en actualiteit binnen 60 s. Beide cijfers omvatten in het model de volledige relevante tijden. Verdedig je keuze.",
+      "answer": "De eerste variant voldoet aan beide eisen.",
+      "solution": [
+        "De eerste variant blijft met 280 ms onder de grens voor het laden en met 40 s onder de maximale ouderdom. De tweede variant is sneller, maar kan nog een oude versie tonen nadat 60 s voorbij zijn. De actualiteit is hier een eis en kan dus niet door een korte laadtijd worden gecompenseerd."
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-032",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een browser heeft achtereenvolgens twee antwoorden nodig. Vóór het eerste antwoord wacht hij 110 ms. Vóór het tweede wacht hij nog eens 70 ms. De totale omvang van beide antwoorden is 30 kB. Bij 0,8 Mbit/s constante nuttige doorvoer en 1 kB = 1.000 bytes, hoeveel milliseconden duurt het hele traject?",
+      "answer": 480,
+      "unit": "ms",
+      "solution": [
+        "30 kB is 240 kbit. Bij 800 kbit/s duurt het vervoer 300 ms. Tel de vaste 110 ms en 70 ms daarbij op."
+      ],
+      "feedback": [
+        {
+          "answer": 410,
+          "message": "Je hebt de wachttijd voor het tweede antwoord niet meegeteld."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    },
+    {
+      "id": "14-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Een ontwerp mag 550 ms vragen tot de zichtbare openingsinformatie. Een koude naamstap kost 70 ms en twee achtereenvolgende antwoorden kosten elk 80 ms vaste wachttijd. De nuttige doorvoer is constant 0,6 Mbit/s en 1 kB = 1.000 bytes. Hoeveel kB gegevens past maximaal in het resterende tijdsbudget?",
+      "answer": 24,
+      "unit": "kB",
+      "solution": [
+        "De vaste tijd is 230 ms. Er blijven 320 ms over. Bij 600 kbit/s zijn dat 192 kbit, dus 24 kB."
+      ],
+      "feedback": [
+        {
+          "answer": 192,
+          "message": "Dit is het bitbudget in kbit. Gebruik acht bits per byte voor de omzetting."
+        }
+      ],
+      "topics": [
+        "design"
+      ]
+    }
+  ]
+}
