@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 15 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 13 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 15 |
-| | **Totaal** | **15** |
+| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 13 |
+| | **Totaal** | **13** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Kunst & cultuur 06–07, de tweede helft van *Kunstgeschiedenis*.
+De volgende batch is Kunst & cultuur 08–09, de eerste helft van *Muziek*.
+
+## Afgerond · Van de barok tot hedendaagse kunst
+
+Kunst & cultuur 06–07 tellen samen 16 lessen, 68 oefeningen, 30 toetsvragen, 2 diagrammen en vier reproducties uit het Rijksmuseum en The Met.
+
+- 06 · [Barok, Gouden Eeuw en Verlichting](../content/domains/kunst-en-cultuur/modules/06-barok-gouden-eeuw-en-verlichting/module.json). Je onderzoekt wie een portret bestelde en vergelijkt hoe Mignon en Chardin het verstrijken van tijd laten zien.
+- 07 · [Moderne en hedendaagse kunst](../content/domains/kunst-en-cultuur/modules/07-moderne-en-hedendaagse-kunst/module.json). Je volgt Seurats penseelstreken in een olieverfstudie en vergelijkt het ritme van Mondriaans geschilderde banen met dat van El Anatsui’s metaalwerk.
 
 ## Afgerond · Kunst van de oudheid tot de Renaissance
 
