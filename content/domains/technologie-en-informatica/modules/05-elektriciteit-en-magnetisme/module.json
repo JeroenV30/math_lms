@@ -3,10 +3,10 @@
   "slug": "elektriciteit-en-magnetisme",
   "title": "Elektriciteit en magnetisme",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "18e – 19e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 240,
   "prerequisites": [
     1,
     4
@@ -17,6 +17,123 @@
     "motors"
   ],
   "core_question": "Hoe zet je een stroom om in beweging, en beweging om in stroom?",
-  "summary": "Volta, Ørsted en Faraday; spanning, stroom en weerstand (wet van Ohm), elektromotor en generator, en het elektriciteitsnet.",
-  "lessons": []
+  "summary": "Van Faradays inductiering naar elektrische kringen, motoren, generatoren en transformatoren. Je berekent de energiestromen en vergelijkt twee ontwerpen voor een handgenerator.",
+  "learning_goals": [
+    "Je kunt spanning, stroom en weerstand onderscheiden en een eenvoudige elektrische kring met de wet van Ohm analyseren.",
+    "Je kunt elektrisch vermogen, omgezette energie en leidingverliezen berekenen en de vermogensbalans controleren.",
+    "Je kunt verklaren hoe een stroom een magneetveld veroorzaakt en hoe magnetische krachten een motor koppel geven.",
+    "Je kunt uit een fluxverandering een inductiespanning berekenen en de opwekking van elektrisch vermogen door een generator verklaren.",
+    "Je kunt met de wikkelverhouding een transformator doorrekenen en uitleggen hoe transportspanning de leidingverliezen beïnvloedt.",
+    "Je kunt een ontwerpvariant kiezen op basis van eisen aan het ingangs- en uitgangsvermogen en die keuze met een test onder belasting beoordelen."
+  ],
+  "glossary": [
+    {
+      "term": "Spanning",
+      "definition": "Verschil in elektrisch potentiaal tussen twee plaatsen, uitgedrukt in volt."
+    },
+    {
+      "term": "Stroomsterkte",
+      "definition": "Hoeveelheid netto lading die per seconde door een doorsnede gaat, uitgedrukt in ampère."
+    },
+    {
+      "term": "Weerstand",
+      "definition": "Verhouding van spanning tot stroomsterkte, uitgedrukt in ohm. Bij een ohmse component blijft deze verhouding binnen de geldende omstandigheden constant."
+    },
+    {
+      "term": "Elektrisch vermogen",
+      "definition": "Energie per tijd die een bron afgeeft of een belasting opneemt, uitgedrukt in watt."
+    },
+    {
+      "term": "Magneetveld",
+      "definition": "Ruimtelijk veld dat magnetische krachten en hun richting helpt beschrijven. De fluxdichtheid wordt uitgedrukt in tesla."
+    },
+    {
+      "term": "Magnetische flux",
+      "definition": "Maat voor de component van het magneetveld door een oppervlak, uitgedrukt in weber."
+    },
+    {
+      "term": "Inductie",
+      "definition": "Het opwekken van een spanning rond een kring doordat de magnetische flux erdoor verandert."
+    },
+    {
+      "term": "Koppel",
+      "definition": "Draaiwerking van krachten om een as, uitgedrukt in newtonmeter."
+    },
+    {
+      "term": "Tegen-EMK",
+      "definition": "Door de rotatie van een motor opgewekte elektrische spanning die de opgelegde voeding tegenwerkt."
+    },
+    {
+      "term": "Transformator",
+      "definition": "Apparaat dat een wisselend spanningsniveau aanpast met twee of meer magnetisch gekoppelde wikkelingen."
+    },
+    {
+      "term": "Rendement",
+      "definition": "Het nuttige vermogen gedeeld door het opgenomen vermogen, als breuk of percentage."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "De inductiering van Faraday",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "spanning-stroom-en-weerstand",
+      "title": "Spanning, stroom en weerstand",
+      "file": "02-spanning-stroom-en-weerstand.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "magneetvelden-en-motoren",
+      "title": "Magneetvelden en motoren",
+      "file": "03-magneetvelden-en-motoren.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "inductie-en-generatoren",
+      "title": "Inductie en generatoren",
+      "file": "04-inductie-en-generatoren.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "transformator-en-elektriciteitsnet",
+      "title": "Transformator en elektriciteitsnet",
+      "file": "05-transformator-en-elektriciteitsnet.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Techniek door de eeuwen",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "volta-zuil-1800",
+    "oersted-stroom-kompas-1820",
+    "ohm-galvanische-kette-1827",
+    "faraday-elektromagnetische-inductie-1831",
+    "bose-korte-radiogolven-1897"
+  ],
+  "people": [
+    "alessandro-volta",
+    "hans-christian-oersted",
+    "georg-simon-ohm",
+    "michael-faraday",
+    "jagadish-chandra-bose"
+  ]
 }

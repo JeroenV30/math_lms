@@ -1,0 +1,42 @@
+## Water uit het mijnbedrijf
+
+De eerste bekende machine van Newcomen werd in 1712 bij Dudley in de Engelse Midlands geplaatst. Het Black Country Living Museum in Dudley heeft een reconstructie op ware grootte. Het exemplaar dat het Science Museum in Londen tentoonstelt is een latere machine volgens het atmosferische principe. Samen bieden zulke installaties een manier om een getekende verbinding te vergelijken met de afmetingen en plaats van de onderdelen. Bij het latere museumstuk is de balans van gietijzer. Eerdere machines gebruikten volgens het museum een houten balk met ijzeren onderdelen. Een afbeelding uit een handboek hoeft dus geen opname van de installatie uit het jaar 1712 te zijn.
+
+De vraag in de mijn was hoeveel water men betrouwbaar kon wegpompen. Met aanhoudende instroom had stilstand directe gevolgen voor welk deel van de mijn bereikbaar bleef. Een ketel en een op een vaste plek gebouwde machine vroegen om bouwmateriaal, personeel en een brandstofvoorraad. Op een kolenmijn lag die brandstof dicht bij de machine. De hoge brandstofvraag woog daar anders dan bij een installatie waar kolen over afstand moesten worden aangevoerd. In beide gevallen moest het koelwater beschikbaar blijven. De kosten van het ontwerp liepen dus via verschillende stromen, zelfs wanneer de geleverde pomparbeid gelijk was.
+
+Voor de mechanische koppeling was het nuttig dat de pomp zelf heen en weer moest bewegen. Een balans met een stang kon rechtstreeks op dat gebruik aansluiten. Voor een werktuig dat gelijkmatig moet ronddraaien, zoals een fabriekstransmissie, moesten ontwerpers de heen-en-weergaande beweging eerst in een draaiende beweging omzetten en de snelheid onder belasting beheersen. De vraag naar een betere machine veranderde daarmee ook van inhoud. Een efficiëntere warmteomzetting was maar één van de voorwaarden waaronder een plaatselijke pomptechniek bruikbaar werd voor andere soorten arbeid.
+
+## Een koude ruimte naast een warme cilinder
+
+In januari 1769 kreeg James Watt octrooi op een methode om het verbruik van stoom en brandstof terug te dringen. Zijn specificatie is bewaard in de Powerhouse-collectie. Bij de atmosferische machine koelde het injectiewater ook de werkcilinder af. Komt er vervolgens verse stoom binnen, dan staat een deel ervan energie af aan de koude wand. Een deel van die stoom kan al condenseren tijdens het vullen. De ketel moet dit bij iedere herhaling weer goedmaken. Watt bracht de condensor onder in een afzonderlijk, gekoeld vat, verbonden met de werkcilinder. Die cilinder kon hij warm houden terwijl de machine toch warmte aan de koude kant afstond.
+
+Lees die verbetering als een verandering van functies. De cilinder moet de beweging van de zuiger geleiden en zo veel mogelijk bruikbare arbeid helpen leveren. De condensor moet damp afkoelen en condensaat afvoeren. Door verschillende onderdelen in te zetten kunnen de wandtemperaturen ieder bij hun taak passen. De oplossing brengt op haar beurt extra aansluitingen, kleppen en onderhoudspunten mee. Dat je een idee in een octrooi nauwkeurig kunt omschrijven, betekent ook dat je vervolgens nog een betrouwbare machine moet bouwen. Het Science Museum bewaart proefmodellen die laten zien dat ontwikkeling en beproeving aan de industriële toepassing voorafgingen.
+
+Bij een mijn met goedkope brandstof kon brandstofbesparing minder zwaar wegen dan eenvoud of de inzetbaarheid van een vertrouwde machine. In een fabriek die brandstof moest inkopen en dagelijks voor lange periodes aandrijving nodig had, kon dezelfde besparing meer betekenen. Voor wie de brandstof won en vervoerde veranderde met opschaling ook de vraag naar arbeid, materiaal en transport. De technische winst laat zich voor deze betrokkenen dus via andere maatstaven beschrijven dan het rendement van de motor op zichzelf.
+
+## Metaal gieten in Han-China
+
+Een heel ander gebruik van waterkracht staat in de biografie van Du Shi, die in 31 n.Chr. bestuurder van Nanyang werd, in het huidige Henan. De biografie, besproken door techniekhistoricus Donald B. Wagner, schrijft hem een door water aangedreven blaasinrichting toe voor het gieten van landbouwwerktuigen. De luchttoevoer ondersteunt de verbranding in een oven en helpt zo bij het op temperatuur houden van het proces. Er zijn archeologische sporen van ijzergieterijen uit de Han-periode in Nanyang, maar die vertellen ons niet precies hoe de blaasinrichting van Du Shi was gebouwd. Het jaartal verwijst naar zijn aanstelling. De constructie zelf heeft in de tekst geen afzonderlijk jaartal.
+
+Volg in deze toepassing de richting van de overdrachten. De beweging van het water levert via het mechanisme arbeid aan de blaasinrichting. De luchttoevoer helpt de oven zijn thermische taak uit te voeren. Het systeem heeft dus zowel een mechanische als een thermische energiestroom. In de pomp van Newcomen zoekt de ontwerper juist een manier om met toevoer en afvoer van warmte een mechanische last te bewegen. Beide geschiedenissen vertellen iets over de manier waarop mensen een beschikbare stroom aan een lokaal gewenst resultaat koppelden. Om de twee systemen goed te vergelijken, moet je eerst uittekenen welke functie de beweging en welke functie de warmte elk heeft.
+
+De biografie vertelt ook dat de installatie arbeid bespaarde en de productie bevorderde. Zo'n oordeel kan een aanwijzing geven waarom de techniek werd gewaardeerd. Het levert nog geen gemeten rendement of een reproduceerbare doorvoer per uur op. Een beschrijving van een gieterij geeft je weer andere informatie dan een bestuurlijke levensbeschrijving. Beide vragen om kritisch lezen als je wilt reconstrueren wat het ontwerp ongeveer kon.
+
+{{ exercises: 04-025 }}
+
+## Van een concrete machine naar een algemene grens
+
+Sadi Carnot publiceerde in 1824 in Parijs *Réflexions sur la puissance motrice du feu*. Zijn vraag betrof wat in beginsel aan mechanische opbrengst uit warmtetoevoer en -afvoer mogelijk was. Hij vergeleek een echte machine met een gedachteproces waarin de richting teruggedraaid kan worden. Je krijgt zo een grens die als referentie kan dienen voor uiteenlopende machines bij dezelfde reservoirtemperaturen. Dat maakt het mogelijk om een merkbaar technisch verlies te bespreken zonder iedere constructie tot een verbeterde versie van één eerdere machine te verklaren.
+
+Carnot redeneerde nog vanuit een toenmalige warmteleer waarin warmte als een behouden stof werd opgevat. De moderne energiebalans en de beschrijving met entropie zijn latere formuleringen. Daardoor kun je zijn centrale vraag behouden en de uitleg tegelijk aanpassen aan wat we nu over energieoverdracht weten. Kijk je terug naar het octrooi van Watt, dan zie je tegelijk het verschil tussen twee soorten bewijs. Een constructietekening laat zien waar je een koud vat kunt plaatsen. Een ideaal model legt een bovengrens op aan elke werkende variant binnen dezelfde voorwaarden. Om de werkelijke opbrengst te kennen blijft een meting aan de machine nodig.
+
+{{ exercises: 04-026 }}
+
+## Bronnen
+
+- Thomas Tredgold, *The Steam Engine*, Londen, 1827. [Digitale editie](https://books.google.com/books/about/The_Steam_Engine.html?id=MywKAAAAIAAJ), [editievermelding met plaats en jaar](https://ci.nii.ac.jp/ncid/BA7770885X), [figuur 4 op Wikimedia Commons](https://commons.wikimedia.org/wiki/File:NewcomenEngColrTredgold.jpg).
+- Science Museum Group, [Newcomen Atmospheric Engine](https://collection.sciencemuseumgroup.org.uk/objects/co50900/newcomen-atmospheric-engine), en Black Country Living Museum, [reconstructie in Dudley](https://bclm.com/plan-your-visit/trails/industrial-enthusiasts/).
+- Science Museum, [James Watt and the separate condenser](https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/), en Powerhouse Collection, [specificatie van het octrooi uit 1769](https://collection.powerhouse.com.au/object/119115).
+- Donald B. Wagner, *Science and Civilisation in China*, deel 5, band 11, *Ferrous Metallurgy*, pp. 239–240. [Bespreking van blaasinrichtingen in de Han-periode](https://donwagner.dk/SCC36cx.pdf#page=300).
+- Sadi Carnot, [*Réflexions sur la puissance motrice du feu*](https://donum.uliege.be/handle/2268.1/13610?locale=fr), Parijs, 1824. MacTutor, [biografie en context van de warmteleer](https://mathshistory.st-andrews.ac.uk/Biographies/Carnot_Sadi/).
+- OpenStax, *University Physics Volume 2*, [The Carnot Cycle](https://openstax.org/books/university-physics-volume-2/pages/4-5-the-carnot-cycle).

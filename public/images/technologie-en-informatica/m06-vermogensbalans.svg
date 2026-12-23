@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 490" role="img" aria-labelledby="title description">
+  <title id="title">Vermogensbalans in één tijdvak</title>
+  <desc id="description">Een net ontvangt vermogen uit opwekking, invoer en ontladen. Het levert vermogen voor de vraag, uitvoer en laden. Verliezen staan aan de afnamezijde.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1L7 4L1 7" fill="none" stroke="#3b5bdb" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="488" rx="20" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" text-anchor="middle">
+    <text x="320" y="49" font-size="29" font-weight="650">Vermogensbalans</text>
+    <text x="122" y="104" font-size="25" font-weight="650">Toevoer</text>
+    <text x="518" y="104" font-size="25" font-weight="650">Afname</text>
+    <g fill="#f3f6fa" stroke="#1f2933" stroke-width="1.5">
+      <rect x="28" y="124" width="188" height="56" rx="8"/>
+      <rect x="28" y="198" width="188" height="56" rx="8"/>
+      <rect x="28" y="272" width="188" height="56" rx="8"/>
+      <rect x="424" y="124" width="188" height="56" rx="8"/>
+      <rect x="424" y="198" width="188" height="56" rx="8"/>
+      <rect x="424" y="272" width="188" height="56" rx="8"/>
+      <rect x="424" y="346" width="188" height="56" rx="8"/>
+      <rect x="272" y="213" width="96" height="92" rx="12" fill="#eef2ff"/>
+    </g>
+    <g font-size="24" dominant-baseline="central">
+      <text x="122" y="152">Opwekking</text>
+      <text x="122" y="226">Invoer</text>
+      <text x="122" y="300">Ontladen</text>
+      <text x="518" y="152">Vraag</text>
+      <text x="518" y="226">Uitvoer</text>
+      <text x="518" y="300">Laden</text>
+      <text x="518" y="374">Netverliezen</text>
+      <text x="320" y="259" font-weight="650">Net</text>
+    </g>
+    <text x="320" y="451" font-size="21">In balans is de totale toevoer gelijk aan de afname.</text>
+  </g>
+  <g fill="none" stroke="#3b5bdb" stroke-width="2.4" marker-end="url(#arrow)">
+    <path d="M220 152H238V226H267"/>
+    <path d="M220 226H230V252H267"/>
+    <path d="M220 300H244V280H267"/>
+    <path d="M372 225H390V152H420"/>
+    <path d="M372 248H405V226H420"/>
+    <path d="M372 272H405V300H420"/>
+    <path d="M372 295H390V374H420"/>
+  </g>
+</svg>

@@ -3,10 +3,10 @@
   "slug": "energievoorziening-en-duurzaamheid",
   "title": "Energievoorziening en duurzaamheid",
   "part": 2,
-  "status": "planned",
+  "status": "available",
   "historical_period": "19e eeuw – heden",
   "estimated_difficulty": 4,
-  "estimated_minutes": 180,
+  "estimated_minutes": 240,
   "prerequisites": [
     4,
     5
@@ -18,5 +18,42 @@
   ],
   "core_question": "Welke afwegingen bepalen hoe een land zijn energie opwekt, opslaat en verdeelt?",
   "summary": "Fossiele brandstoffen, kernenergie, wind en zon; vermogen, energiedichtheid, opslag en netbalans, en de maatschappelijke kosten en baten van elke keuze.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt elektrisch vermogen en energie onderscheiden, eenheden omrekenen en verbruik of opbrengst over verschillende tijdvakken uitrekenen.",
+    "Je kunt per tijdvak een vermogensbalans opstellen, een opslag- of transportlimiet toetsen en een tekort in MW en MWh uitdrukken.",
+    "Je kunt bij energieopslag de interne voorraad en de bruikbare afgifte berekenen met de opgegeven laad- en ontlaadrendementen.",
+    "Je kunt opwekkingsbronnen vergelijken op beschikbaarheid, leveringszekerheid, milieu-impact en infrastructuur, met een verklaarde systeemgrens.",
+    "Je kunt een ontwerp met opwekking, invoer, opslag of vraagverschuiving toetsen aan harde eisen en nagaan wat er bij een verstoring verandert."
+  ],
+  "glossary": [
+    { "term": "Energie", "definition": "Overgedragen of opgeslagen hoeveelheid, uitgedrukt in bijvoorbeeld joule of kilowattuur." },
+    { "term": "Vermogen", "definition": "Overgedragen of omgezette energie per tijdseenheid, uitgedrukt in watt of een veelvoud daarvan." },
+    { "term": "Energiedichtheid", "definition": "Hoeveelheid energie per massa of per volume. Vermeld vooraf welke grootte en welke systeemgrens je gebruikt." },
+    { "term": "Capaciteitsfactor", "definition": "Werkelijk geleverde energie gedeeld door de energie die bij onafgebroken nominaal vermogen in dezelfde periode zou zijn geleverd." },
+    { "term": "Vermogensbalans", "definition": "Vergelijking van toegevoerde en afgenomen vermogens binnen een afgebakend systeem en tijdvak." },
+    { "term": "Cyclusrendement", "definition": "Elektrische afgifte gedeeld door elektrische invoer over een volledige opslagcyclus met gelijke begin- en eindvoorraad." },
+    { "term": "Vraagverschuiving", "definition": "Verplaatsing van afname naar een ander tijdvak, waarbij de gevraagde dienst behouden blijft." },
+    { "term": "Afregeling", "definition": "Het bewust beperken van beschikbare opwekking, bijvoorbeeld wanneer het net een tijdelijk productieoverschot niet kan verwerken." },
+    { "term": "Levenscyclusuitstoot", "definition": "Uitstoot die aan een systeem wordt toegerekend over fasen zoals bouw, exploitatie, brandstofketen en ontmanteling." }
+  ],
+  "formulas": [
+    { "name": "Energie uit vermogen en tijd", "latex": "E=P\\,\\Delta t", "usage": "Gebruik constant of gemiddeld vermogen in het onderzochte tijdvak." },
+    { "name": "Vermogenssaldo", "latex": "P_\\mathrm{saldo}=P_\\mathrm{toe}-P_\\mathrm{af}", "usage": "Een negatief saldo betekent dat vermogen ontbreekt binnen de gekozen systeemgrens." },
+    { "name": "Cyclusrendement van energieopslag", "latex": "\\eta_\\mathrm{cyclus}=E_\\mathrm{uit}/E_\\mathrm{in}", "usage": "Meet invoer en afgifte aan de netzijde bij gelijke begin- en eindvoorraad." }
+  ],
+  "lessons": [
+    { "slug": "introductie", "title": "Een Europees net in twee delen", "file": "01-introductie.md", "kind": "intro" },
+    { "slug": "energie-en-vermogen", "title": "Energie en vermogen meten", "file": "02-energie-en-vermogen.md", "kind": "theory" },
+    { "slug": "netbalans", "title": "De vermogensbalans van het elektriciteitsnet", "file": "03-netbalans.md", "kind": "theory" },
+    { "slug": "energieopslag", "title": "Energie opslaan en later leveren", "file": "04-energieopslag.md", "kind": "theory" },
+    { "slug": "opwekkingsbronnen-en-afwegingen", "title": "Opwekkingsbronnen en afwegingen", "file": "05-opwekkingsbronnen-en-afwegingen.md", "kind": "theory" },
+    { "slug": "techniek-door-de-eeuwen", "title": "Van waterkracht tot gekoppelde netten", "file": "06-techniek-door-de-eeuwen.md", "kind": "history" },
+    { "slug": "ontwerppracticum", "title": "Ontwerp een leveringsplan voor een bedrijventerrein", "file": "07-ontwerppracticum.md", "kind": "practice" },
+    { "slug": "samenvatting", "title": "Van jaarproductie naar levering per tijdvak", "file": "08-samenvatting.md", "kind": "summary" }
+  ],
+  "timeline": [
+    "khopoli-waterkrachtcentrale",
+    "itaipu-eerste-generator",
+    "europees-elektriciteitsnet-splitst-2021"
+  ]
 }

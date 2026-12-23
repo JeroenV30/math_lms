@@ -1,0 +1,366 @@
+{
+  "title": "Hoofdstuktoets – Elektriciteit en magnetisme",
+  "intro": "15 vragen over elektrische kringen, motoren, inductie, transport en het toetsen van ontwerpkeuzes.",
+  "questions": [
+    {
+      "id": "05-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke grootheid geeft aan hoeveel netto elektrische lading per seconde door een doorsnede gaat?",
+      "answer": "Stroomsterkte.",
+      "solution": [
+        "Stroomsterkte is lading per tijd. Eén ampère is één coulomb per seconde."
+      ],
+      "topics": [
+        "electricity"
+      ],
+      "choices": [
+        "Weerstand.",
+        "Spanning.",
+        "Stroomsterkte.",
+        "Elektrisch vermogen."
+      ],
+      "feedback": [
+        {
+          "answer": "Spanning.",
+          "message": "Spanning geeft een energieverschil per eenheid lading."
+        }
+      ]
+    },
+    {
+      "id": "05-T02",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "In een model staat 15 V over een ohmse belasting van 50 Ω. Hoeveel gelijkstroom loopt door de belasting?",
+      "answer": 0.3,
+      "solution": [
+        "Deel 15 V door 50 Ω om 0,3 A te vinden."
+      ],
+      "topics": [
+        "electricity"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 750,
+          "message": "Voor de stroom deel je spanning door weerstand."
+        }
+      ]
+    },
+    {
+      "id": "05-T03",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een constante elektrische belasting neemt 0,8 A op bij 25 V gelijkspanning. Bereken het opgenomen vermogen.",
+      "answer": 20,
+      "solution": [
+        "Vermenigvuldig 25 V met 0,8 A. Dat levert 20 W."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 31.25,
+          "message": "Deel spanning door stroom om weerstand te berekenen. Vermogen is het product."
+        }
+      ]
+    },
+    {
+      "id": "05-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk bewijs geeft Bedells getekende afbeelding uit 1896 van Faradays inductiering rechtstreeks?",
+      "answer": "Hoe draadwindingen aan twee kanten van de ring zijn afgebeeld.",
+      "solution": [
+        "De tekening toont een opstelling. De proefbeschrijving is vereist om meetresultaten en tijdsverloop te reconstrueren."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Hoe draadwindingen aan twee kanten van de ring zijn afgebeeld.",
+        "De volgorde van de uitslagen aan de secundaire zijde.",
+        "Hoe snel Faraday de eerste stroomkring in 1831 verbrak.",
+        "De veldsterkte in de ring tijdens het sluiten van de eerste kring."
+      ],
+      "feedback": [
+        {
+          "answer": "De volgorde van de uitslagen aan de secundaire zijde.",
+          "message": "De uitslagen hebben een tijdsvolgorde. Daarvoor heb je de proefwaarnemingen nodig."
+        }
+      ]
+    },
+    {
+      "id": "05-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gelijkspanningsbron wordt ingeschakeld bij een spoel met een gedeelde kern en een tweede spoel. Orden de gebeurtenissen vanaf het ingrijpen bij de bron tot het meetbare elektrische effect in de tweede spoel.",
+      "answer": [
+        "De schakelaar in de bronkring sluit.",
+        "De stroom in de primaire spoel begint te stijgen.",
+        "De magnetische flux door de secundaire windingen neemt toe.",
+        "De tweede spoel vertoont een inductiespanning."
+      ],
+      "solution": [
+        "Door het sluiten kan de eerste stroom opbouwen. De veranderende stroom en flux veroorzaken spanning in de tweede kring."
+      ],
+      "topics": [
+        "electricity",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "05-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een rechte stroomdraad ligt loodrecht op het veld van een vaste externe magneet. Je keert alleen de stroom om. Wat gebeurt met de magnetische kracht door dat veld op de draad?",
+      "answer": "Zij keert om bij gelijke grootte.",
+      "solution": [
+        "De grootte hangt af van veldsterkte, lengte en de grootte van de stroom. De richting hangt ook af van de stroomrichting."
+      ],
+      "topics": [
+        "magnetism",
+        "motors"
+      ],
+      "choices": [
+        "Zij verdubbelt bij dezelfde richting.",
+        "Zij blijft gelijk in grootte en richting.",
+        "Zij neemt een richting aan langs de draad.",
+        "Zij keert om bij gelijke grootte."
+      ],
+      "feedback": [
+        {
+          "answer": "Zij blijft gelijk in grootte en richting.",
+          "message": "De grootte blijft gelijk, terwijl de richting bij omkeren van de stroom wel verandert."
+        }
+      ]
+    },
+    {
+      "id": "05-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een generator verandert de flux per winding met 0,002 Wb in 0,08 s. Alle 240 windingen ondervinden diezelfde verandering. Bereken de grootte van de gemiddelde inductiespanning.",
+      "answer": 6,
+      "solution": [
+        "Deel 240 maal 0,002 Wb door 0,08 s om 6 V te vinden."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 0.025,
+          "message": "De spanning per winding telt mee over alle 240 windingen."
+        }
+      ]
+    },
+    {
+      "id": "05-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een demonstratiemodel draait een generator met hetzelfde toerental in twee proeven. Alleen in de tweede proef voorziet hij een ventilator van vermogen. Welke verandering verwacht je aan de aandrijfas als overige verliezen gelijk blijven?",
+      "answer": "Het benodigde koppel stijgt.",
+      "solution": [
+        "Bij hetzelfde toerental vraagt het extra geleverde vermogen een hoger aandrijfkoppel."
+      ],
+      "topics": [
+        "motors",
+        "work-energy"
+      ],
+      "choices": [
+        "Het benodigde koppel neemt af door de ventilator.",
+        "Het benodigde koppel stijgt.",
+        "Het koppel blijft gelijk doordat het toerental gelijk is.",
+        "Het koppel keert van richting om."
+      ],
+      "feedback": [
+        {
+          "answer": "Het koppel blijft gelijk doordat het toerental gelijk is.",
+          "message": "Koppel en toerental kunnen onafhankelijk van elkaar veranderen. Een constant toerental sluit extra koppel niet uit."
+        }
+      ]
+    },
+    {
+      "id": "05-T09",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideale transformator verhoogt de effectieve spanning van 8 V naar 32 V. De ingang voert 2,4 A effectief en de uitgang voedt een ohmse last. Bereken de effectieve uitgangsstroom.",
+      "answer": 0.6,
+      "solution": [
+        "Het vermogen is aan beide zijden 19,2 W. Bij 32 V betekent dat 0,6 A."
+      ],
+      "topics": [
+        "electricity",
+        "magnetism"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 9.6,
+          "message": "Bij viermaal de spanning daalt de stroom tot een kwart wanneer het vermogen gelijk blijft."
+        }
+      ]
+    },
+    {
+      "id": "05-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen voor het vergelijken van twee leidingontwerpen met ideale omzetters, vanaf het vastleggen van wat de last nodig heeft tot het beoordelen van verlieskosten. Ga uit van een ohmse last en bekende leidingweerstanden.",
+      "answer": [
+        "Leg het benodigde vermogen bij de last vast.",
+        "Noteer voor beide ontwerpen de ontvangstspanning aan het lijneinde.",
+        "Bereken per ontwerp de leidingstroom.",
+        "Bereken per ontwerp het ohmse leidingverlies.",
+        "Vergelijk bij dezelfde gebruiksduur de verloren energie."
+      ],
+      "solution": [
+        "Het benodigde vermogen en de spanning geven de stroom. Daarmee vind je het verliesvermogen. Bij gelijke tijd vergelijkt de verloren energie dezelfde bedrijfsduur."
+      ],
+      "topics": [
+        "electricity",
+        "design"
+      ]
+    },
+    {
+      "id": "05-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een automatisch hek trekt in stilstand meetbaar stroom doordat de motor zijn positie vasthoudt. De as draait niet. Wat kun je besluiten over het mechanische vermogen aan de as op dit moment?",
+      "answer": "Het is nul zolang de as stilstaat.",
+      "solution": [
+        "Mechanisch vermogen bij rotatie is koppel maal hoeksnelheid. In stilstand is dat product nul."
+      ],
+      "topics": [
+        "motors",
+        "work-energy"
+      ],
+      "choices": [
+        "Het is gelijk aan het elektrisch opgenomen vermogen.",
+        "Het hangt alleen af van de gemeten stroom.",
+        "Het is nul zolang de as stilstaat.",
+        "Het is maximaal door het aanwezige koppel."
+      ],
+      "feedback": [
+        {
+          "answer": "Het is maximaal door het aanwezige koppel.",
+          "message": "Koppel kan aanwezig zijn zonder beweging. Voor mechanisch vermogen aan de as moet er ook draaiing zijn."
+        }
+      ]
+    },
+    {
+      "id": "05-T12",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gelijkspanningsleiding levert 360 W aan een last bij 90 V ontvangstspanning. Het gehele leidingpad heeft 0,75 Ω weerstand. Hoeveel vermogen moet aan het begin van de leiding worden geleverd?",
+      "answer": 372,
+      "solution": [
+        "De stroom is 4 A. In 0,75 Ω verliest de leiding 12 W. De bron levert 360 W plus 12 W."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 360,
+          "message": "360 W bereikt de last. Tel het verliesvermogen in de leiding erbij."
+        }
+      ]
+    },
+    {
+      "id": "05-T13",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een keuze voor een hoger spanningsniveau levert in een korte modelleiding een kleine besparing op warmteverlies. Welke extra gegevens zijn het meest relevant om te bepalen of de ingreep economisch gunstig is?",
+      "answer": "Omzettingsverliezen, kosten van apparatuur en bedrijfsduur.",
+      "solution": [
+        "Op korte lijnen kan de besparing klein zijn. Je kunt de ingreep pas vergelijken met haar kosten door ook de omzetting, voorzieningen en bedrijfstijd mee te rekenen."
+      ],
+      "topics": [
+        "design",
+        "electricity"
+      ],
+      "choices": [
+        "Omzettingsverliezen, kosten van apparatuur en bedrijfsduur.",
+        "Het open toerental van een onbelaste motor bij dezelfde technologie.",
+        "De totale lengte van de leiding zonder gegevens over verbruik.",
+        "De maximale klemspanning zonder aangesloten omzetters en ontvangers."
+      ],
+      "feedback": [
+        {
+          "answer": "De totale lengte van de leiding zonder gegevens over verbruik.",
+          "message": "De lengte helpt bij het bepalen van weerstand. Op zichzelf vertelt ze weinig over kosten, energieverlies per jaar of het effect van omzetting."
+        }
+      ]
+    },
+    {
+      "id": "05-T14",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een demonstratiemodel mag 10 W mechanisch opnemen. De generator levert 75% van de invoer elektrisch. De omzetter daarna levert 80% van het generatorvermogen aan de lampvoeding. Hoeveel watt is maximaal bij de lampvoeding beschikbaar?",
+      "answer": 6,
+      "solution": [
+        "Van 10 W blijft eerst 7,5 W over en daarna 0,80 maal 7,5 W, dus 6 W."
+      ],
+      "topics": [
+        "design",
+        "motors",
+        "efficiency"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 7.75,
+          "message": "Ieder rendement werkt op de eigen invoer. Vermenigvuldig de twee rendementen in plaats van ze te middelen."
+        }
+      ]
+    },
+    {
+      "id": "05-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij 6 W aan de handgreep leveren ontwerp A en B respectievelijk 3,1 W en 3,4 W aan een modelbelasting. De grens is minstens 3 W bij 5 W aan de handgreep. Naar welke extra test vraag je om te bepalen welk ontwerp die grens haalt?",
+      "answer": "Meet het lampvermogen bij 5 W mechanische invoer.",
+      "solution": [
+        "De eis noemt een specifiek werkpunt. De ketenrendementen en het gedrag van de voeding kunnen tussen 5 W en 6 W veranderen."
+      ],
+      "topics": [
+        "design",
+        "motors",
+        "efficiency"
+      ],
+      "choices": [
+        "Meet per ontwerp alleen de hoogste onbelaste spanning bij 6 W invoer.",
+        "Meet het lampvermogen bij 5 W mechanische invoer.",
+        "Vergelijk alleen de vermogensmarges boven 3 W bij 6 W invoer.",
+        "Meet per ontwerp alleen de inwendige weerstand van de generator."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk alleen de vermogensmarges boven 3 W bij 6 W invoer.",
+          "message": "De marge bij 6 W beschrijft alleen het geteste werkpunt. Je moet weten hoe de belaste uitgang zich bij 5 W gedraagt."
+        }
+      ]
+    }
+  ]
+}

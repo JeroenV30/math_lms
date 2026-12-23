@@ -1,0 +1,787 @@
+{
+  "exercises": [
+    {
+      "id": "05-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat neem je rechtstreeks waar in een getekende ring met twee afzonderlijke wikkelingen?",
+      "answer": "Windingen en uitstekende draadeinden.",
+      "solution": [
+        "De tekening toont de vorm en plaats van onderdelen. Voor een verandering heb je een beschrijving of registratie van het tijdsverloop nodig."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Een magnetische flux die afneemt.",
+        "Windingen en uitstekende draadeinden.",
+        "Een stroompuls bij het verbreken van de kring.",
+        "De weerstand van het materiaal in ohm."
+      ],
+      "feedback": [
+        {
+          "answer": "Een stroompuls bij het verbreken van de kring.",
+          "message": "Een eenmalige uitslag kun je niet rechtstreeks zien in deze stilstaande afbeelding."
+        }
+      ]
+    },
+    {
+      "id": "05-002",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een eerste wikkeling om een ijzeren ring wordt kort op een bron aangesloten. In een elektrisch gescheiden meetkring met de tweede wikkeling treedt een puls op. Formuleer een voorspelling voor de meetkring nadat de stroom in de eerste wikkeling stabiel geworden is.",
+      "answer": "De puls verdwijnt zodra de flux in de kern niet meer verandert. Ook bij aanwezige stabiele primaire stroom is er na het inschakelverschijnsel geen inductiespanning in de tweede wikkeling.",
+      "solution": [
+        "De puls verdwijnt zodra de flux in de kern niet meer verandert. Ook bij aanwezige stabiele primaire stroom is er na het inschakelverschijnsel geen inductiespanning in de tweede wikkeling."
+      ],
+      "topics": [
+        "systems",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "05-003",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "In 4 s gaat netto 6 C door de doorsnede van een draad. Bereken de gemiddelde stroomsterkte.",
+      "answer": 1.5,
+      "solution": [
+        "Deel 6 C door 4 s om 1,5 A te krijgen."
+      ],
+      "topics": [
+        "electricity"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Stroom is de lading per tijd, dus delen door 4 s."
+        }
+      ]
+    },
+    {
+      "id": "05-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "In een model staan een ideale bron, een open schakelaar en een ohmse weerstand in serie. Waar staat de volledige bronspanning?",
+      "answer": "Over de opening in de schakelaar.",
+      "solution": [
+        "Er loopt geen stroom. De ideale draad en weerstand hebben dus geen spanningsval. De spanningsval die de bron compenseert ligt over de opening."
+      ],
+      "topics": [
+        "electricity",
+        "circuits"
+      ],
+      "choices": [
+        "Over de ohmse weerstand.",
+        "Over de draad naar de bron.",
+        "Gelijk verdeeld over schakelaar en weerstand.",
+        "Over de opening in de schakelaar."
+      ],
+      "feedback": [
+        {
+          "answer": "Over de ohmse weerstand.",
+          "message": "Zonder stroom volgt uit de wet van Ohm een spanningsval van nul over de weerstand."
+        }
+      ]
+    },
+    {
+      "id": "05-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een ideale bron van 9 V is aangesloten op een ohmse belasting van 30 Ω. Hoe groot is de stroom?",
+      "answer": 0.3,
+      "solution": [
+        "9 V gedeeld door 30 Ω is 0,3 A."
+      ],
+      "topics": [
+        "electricity"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 270,
+          "message": "Vermenigvuldigen geeft hier niet de eenheid ampère. Deel spanning door weerstand."
+        }
+      ]
+    },
+    {
+      "id": "05-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ohmse belasting voert 0,4 A bij 8 V. Bereken de weerstand bij dezelfde temperatuur.",
+      "answer": 20,
+      "solution": [
+        "De verhouding 8 V gedeeld door 0,4 A is 20 Ω."
+      ],
+      "topics": [
+        "electricity"
+      ],
+      "unit": "Ω",
+      "feedback": [
+        {
+          "answer": 3.2,
+          "message": "Het product van spanning en stroom geeft vermogen. Voor weerstand gebruik je het quotiënt."
+        }
+      ]
+    },
+    {
+      "id": "05-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een gelijkspanningslast gebruikt 1,5 A bij 12 V. Bereken het opgenomen elektrisch vermogen.",
+      "answer": 18,
+      "solution": [
+        "Het product van 1,5 A en 12 V is 18 W."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Deel spanning door stroom om weerstand te vinden, vermenigvuldig ze voor vermogen."
+        }
+      ]
+    },
+    {
+      "id": "05-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lamp ontvangt gedurende 35 s constant 4 W. Hoeveel elektrische energie ontvangt zij in die tijd?",
+      "answer": 140,
+      "solution": [
+        "Vermenigvuldig 4 W met 35 s om 140 J te krijgen."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "J",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "4 W is de energie per seconde. Neem ook de duur van 35 s mee."
+        }
+      ]
+    },
+    {
+      "id": "05-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een leiding met een vaste totale weerstand van 0,5 Ω voert 6 A gelijkstroom. Hoeveel elektrisch vermogen wordt in de leiding warmte?",
+      "answer": 18,
+      "solution": [
+        "Het warmtevermogen is het kwadraat van 6 A maal 0,5 Ω, dus 18 W."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Stroom maal weerstand geeft de spanningsval. Vermenigvuldig die nog met de stroom."
+        }
+      ]
+    },
+    {
+      "id": "05-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale 12 V-bron voedt twee parallelle ohmse weerstanden van 6 Ω en 12 Ω. Bereken de stroom door de gemeenschappelijke bronleiding.",
+      "answer": 3,
+      "solution": [
+        "Over elke tak staat 12 V. De takken voeren 2 A en 1 A. Bij de bron komen die samen tot 3 A."
+      ],
+      "topics": [
+        "electricity",
+        "circuits"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Met 1 A heb je de stroom door de tak met 12 Ω. Tel ook de andere tak mee."
+        }
+      ]
+    },
+    {
+      "id": "05-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij een lamp wil je weten of zij tijdens bedrijf de voorgeschreven spanning krijgt. Wat is het beste meetpunt?",
+      "answer": "Tussen de twee klemmen van de brandende lamp.",
+      "solution": [
+        "De meting aan de lamp geeft de spanning over de last tijdens bedrijf en neemt de effecten van eventuele spanningsval in de leiding mee."
+      ],
+      "topics": [
+        "electricity",
+        "circuits"
+      ],
+      "choices": [
+        "Tussen de twee klemmen van de brandende lamp.",
+        "Tussen de klemmen van de bron terwijl de lamp uit is.",
+        "Tussen twee punten op de voedingsdraad.",
+        "Tussen de bronklemmen bij een brandende lamp."
+      ],
+      "feedback": [
+        {
+          "answer": "Tussen de bronklemmen bij een brandende lamp.",
+          "message": "De bronspanning kan afwijken van de spanning aan de lampklemmen, bijvoorbeeld door leidingweerstand."
+        }
+      ]
+    },
+    {
+      "id": "05-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Hoe lopen de veldlijnen in het ideale model rond een lange rechte stroomdraad?",
+      "answer": "In cirkels om de draad.",
+      "solution": [
+        "Op elke cirkel rond de draad loopt het veld tangentieel. De rechterhandregel geeft de omlopende richting."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Parallel aan de draad.",
+        "In rechte lijnen naar buiten vanaf de draad.",
+        "In cirkels om de draad.",
+        "In ellipsen die de draadas kruisen."
+      ],
+      "feedback": [
+        {
+          "answer": "Parallel aan de draad.",
+          "message": "De omloop van het veld staat hier loodrecht op de richting van de draad."
+        }
+      ]
+    },
+    {
+      "id": "05-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een veldsensor blijft op dezelfde plaats naast een lange rechte draad. Wat gebeurt met het veld van de draad als alleen de richting van de stroom omkeert?",
+      "answer": "De richting keert om en de grootte blijft gelijk.",
+      "solution": [
+        "De rechterhandregel geeft de tegengestelde omlooprichting bij gelijke grootte van de stroom."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "De richting blijft gelijk en het veld wordt zwakker.",
+        "De richting keert om en de grootte blijft gelijk.",
+        "Het veld verdwijnt tot je de sensor verplaatst.",
+        "Het veld draait een kwartslag rond de draad."
+      ],
+      "feedback": [
+        {
+          "answer": "Het veld verdwijnt tot je de sensor verplaatst.",
+          "message": "Bij een blijvende stroom blijft een veld aanwezig. De stroomrichting bepaalt de richting van het veld."
+        }
+      ]
+    },
+    {
+      "id": "05-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Je voegt even dikke draad toe aan de windingen van een spoel met vaste voedingsspanning. Welk effect moet je meenemen om de magnetische uitkomst te voorspellen?",
+      "answer": "De grotere draadweerstand kan de stroom verlagen.",
+      "solution": [
+        "Het veld hangt mede af van het aantal windingen én de stroom. Een vaste spanning kan bij meer draad een kleinere stroom opleveren."
+      ],
+      "topics": [
+        "magnetism",
+        "electricity",
+        "design"
+      ],
+      "choices": [
+        "De bron verhoogt de spanning naarmate het aantal windingen stijgt.",
+        "De stroom neemt automatisch toe met het aantal windingen.",
+        "De lengte van de draad beïnvloedt alleen het gewicht.",
+        "De grotere draadweerstand kan de stroom verlagen."
+      ],
+      "feedback": [
+        {
+          "answer": "De stroom neemt automatisch toe met het aantal windingen.",
+          "message": "Een bron die de spanning vasthoudt, compenseert de grotere weerstand niet met een grotere stroom."
+        }
+      ]
+    },
+    {
+      "id": "05-015",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Vergelijk een elektromagneet met een permanente magneet voor een denkbeeldige grendel die vaak moet schakelen. Noem voor beide principes een ontwerpeigenschap die voor deze functie telt.",
+      "answer": "Bij de elektromagneet kan een besturingssignaal via de spoelstroom de magnetische werking regelen, maar de spoel vraagt vermogen terwijl zij aantrekt en kan warm worden. Een permanente magneet geeft zonder elektrische voeding een veld. De grendel moet dan bijvoorbeeld mechanisch afstand maken om los te komen.",
+      "solution": [
+        "Bij de elektromagneet kan een besturingssignaal via de spoelstroom de magnetische werking regelen, maar de spoel vraagt vermogen terwijl zij aantrekt en kan warm worden. Een permanente magneet geeft zonder elektrische voeding een veld. De grendel moet dan bijvoorbeeld mechanisch afstand maken om los te komen."
+      ],
+      "topics": [
+        "magnetism",
+        "design"
+      ]
+    },
+    {
+      "id": "05-016",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een recht actief stuk draad van 0,25 m ligt loodrecht op een uniform uitwendig magneetveld van 0,40 T. Er loopt 3 A. Bereken de grootte van de magnetische kracht.",
+      "answer": 0.3,
+      "solution": [
+        "Vermenigvuldig 0,40 T, 3 A en 0,25 m om 0,30 N te krijgen."
+      ],
+      "topics": [
+        "magnetism",
+        "motors"
+      ],
+      "unit": "N",
+      "feedback": [
+        {
+          "answer": 1.2,
+          "message": "Je hebt het product van veldsterkte en stroom berekend. Vermenigvuldig ook met de actieve lengte."
+        }
+      ]
+    },
+    {
+      "id": "05-017",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee krachten van elk 0,4 N draaien een spoel in dezelfde richting. Voor elke kracht is de loodrechte afstand tot de as 0,05 m. Hoe groot is het totale koppel?",
+      "answer": 0.04,
+      "solution": [
+        "Elke kracht zorgt voor 0,4 maal 0,05 N·m en beide bijdragen tellen op tot 0,04 N·m."
+      ],
+      "topics": [
+        "motors"
+      ],
+      "unit": "N·m",
+      "feedback": [
+        {
+          "answer": 0.02,
+          "message": "Dat is het koppel van één kracht. Tel de tweede bijdrage erbij."
+        }
+      ]
+    },
+    {
+      "id": "05-018",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen van elektrische oorzaak naar het op gang komen van een eenvoudige borstelmotor met een al aanwezig magneetveld en een lichte last.",
+      "answer": [
+        "De voeding drijft stroom door de rotorspoel.",
+        "Het statorveld oefent krachten uit op de stroomvoerende wikkeling.",
+        "De krachten geven samen een koppel rond de as.",
+        "De rotor begint onder invloed van het nettokoppel te draaien."
+      ],
+      "solution": [
+        "De wikkelstroom in het veld maakt krachten mogelijk. Hun ligging ten opzichte van de as geeft een koppel en door een nettokoppel ontstaat verandering in draaiing."
+      ],
+      "topics": [
+        "motors",
+        "systems"
+      ]
+    },
+    {
+      "id": "05-019",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Waarom kan een motor op vaste gelijkspanning extra warm worden als zijn as geblokkeerd is?",
+      "answer": "De tegen-EMK valt weg en de stroom kan toenemen.",
+      "solution": [
+        "Een geblokkeerde as levert geen mechanisch vermogen aan de last. Door de lage tegen-EMK en de weerstand van de wikkelingen kan veel warmte ontstaan."
+      ],
+      "topics": [
+        "motors",
+        "electricity"
+      ],
+      "choices": [
+        "De tegen-EMK groeit bij een geblokkeerde as.",
+        "De tegen-EMK valt weg en de stroom kan toenemen.",
+        "Het koppel neemt alle elektrisch geleverde energie op.",
+        "De opgelegde gelijkspanning wordt dan vanzelf gehalveerd."
+      ],
+      "feedback": [
+        {
+          "answer": "De tegen-EMK groeit bij een geblokkeerde as.",
+          "message": "De tegen-EMK door rotatie volgt het toerental en is bij stilstand nul."
+        }
+      ]
+    },
+    {
+      "id": "05-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een spoel draait in een uniform, constant veld. Wanneer blijft haar flux gelijk tijdens het draaien?",
+      "answer": "Als zij om een as draait die evenwijdig is aan het veld.",
+      "solution": [
+        "Bij rotatie om een as evenwijdig aan het veld verandert de hoek met de loodlijn op het oppervlak niet."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "choices": [
+        "Als het vlak voortdurend door verschillende hoeken met het veld gaat.",
+        "Als de spoel twee keer zo snel draait als eerst.",
+        "Als zij om een as draait die evenwijdig is aan het veld.",
+        "Als de flux in de startstand haar grootste waarde heeft."
+      ],
+      "feedback": [
+        {
+          "answer": "Als de flux in de startstand haar grootste waarde heeft.",
+          "message": "Die stand heeft de grootste flux in dat ene moment. Bij een veranderende hoek verandert de flux daarna."
+        }
+      ]
+    },
+    {
+      "id": "05-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De flux per winding van een spoel met 80 windingen verandert met 0,003 Wb in 0,12 s. Neem dezelfde fluxverandering voor alle windingen. Bereken de grootte van de gemiddelde inductiespanning.",
+      "answer": 2,
+      "solution": [
+        "Deel 80 maal 0,003 Wb door 0,12 s. De uitkomst is 2 V."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 0.025,
+          "message": "Dat is de waarde voor één winding. Alle 80 windingen dragen bij."
+        }
+      ]
+    },
+    {
+      "id": "05-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een verandering van 0,004 Wb per winding vindt plaats in een spoel met 150 windingen. De grootte van de gemiddelde inductiespanning is 4 V. Neem dezelfde fluxverandering voor alle windingen. Hoe lang duurt de verandering?",
+      "answer": 0.15,
+      "solution": [
+        "De totale verandering gekoppeld aan de windingen is 0,60 Wb. Deel door 4 V om 0,15 s te krijgen."
+      ],
+      "topics": [
+        "magnetism"
+      ],
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 2.4,
+          "message": "Je vindt de tijd door de fluxverandering voor alle windingen door de spanning te delen."
+        }
+      ]
+    },
+    {
+      "id": "05-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een generator draait met vast toerental. Een ohmse last wordt aangesloten en ontvangt elektrisch vermogen. Wat merkt een ideale aandrijver bij gelijkblijvende eigen verliezen?",
+      "answer": "Er is meer vermogen aan de as nodig.",
+      "solution": [
+        "De geïnduceerde stroom geeft een tegenwerkende reactie. Het extra asvermogen komt in dit model overeen met het afgenomen elektrische vermogen."
+      ],
+      "topics": [
+        "motors",
+        "work-energy"
+      ],
+      "choices": [
+        "Er is meer vermogen aan de as nodig.",
+        "Het benodigde asvermogen blijft gelijk.",
+        "De benodigde kracht verdwijnt zodra er stroom loopt.",
+        "Het asvermogen daalt doordat de last energie opneemt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het benodigde asvermogen blijft gelijk.",
+          "message": "Gelijk toerental houdt de snelheid vast. Het mechanisch vermogen stijgt door het grotere benodigde koppel."
+        }
+      ]
+    },
+    {
+      "id": "05-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een generator levert bij een vast werkpunt 27 W nuttig elektrisch uitgangsvermogen uit 36 W mechanisch ingangsvermogen. Bereken zijn rendement in procent.",
+      "answer": 75,
+      "solution": [
+        "Het rendement is 27 gedeeld door 36, dus 0,75 of 75%."
+      ],
+      "topics": [
+        "motors",
+        "efficiency"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Die 9 W is het verliesvermogen. Deel nuttig vermogen door invoervermogen en zet de breuk om in procenten."
+        }
+      ]
+    },
+    {
+      "id": "05-025",
+      "type": "order",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Orden de stappen van door beweging veranderde flux tot de mechanische reactie bij een modelgenerator met een gesloten ohmse last.",
+      "answer": [
+        "Een as draait een spoel zodat de flux verandert.",
+        "De fluxverandering wekt spanning in de spoel op.",
+        "De spanning drijft stroom door de aangesloten last.",
+        "De stroom in het uitwendige veld geeft een tegenwerkend koppel."
+      ],
+      "solution": [
+        "De fluxverandering veroorzaakt de inductiespanning. In een gesloten kring ontstaat stroom. De magnetische werking van die stroom geeft een koppel dat de aandrijving tegenwerkt."
+      ],
+      "topics": [
+        "motors",
+        "systems"
+      ]
+    },
+    {
+      "id": "05-026",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ideale transformator krijgt 18 V effectieve wisselspanning. De primaire wikkeling telt 360 windingen en de secundaire 120. Bereken de effectieve secundaire spanning.",
+      "answer": 6,
+      "solution": [
+        "De secundaire heeft een derde van de primaire windingen. Vermenigvuldig 18 V met 120/360 om 6 V te vinden."
+      ],
+      "topics": [
+        "magnetism",
+        "electricity"
+      ],
+      "unit": "V",
+      "feedback": [
+        {
+          "answer": 54,
+          "message": "De wikkeling met minder windingen heeft de lagere spanning. Gebruik secundair gedeeld door primair."
+        }
+      ]
+    },
+    {
+      "id": "05-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een ideale transformator krijgt 60 V effectieve wisselspanning met een effectieve primaire stroom van 0,5 A. Aan de uitgang staat 15 V effectief over een ohmse last. Bereken de effectieve secundaire stroom.",
+      "answer": 2,
+      "solution": [
+        "Primair en secundair zijn de vermogens beide 30 W. Deel 30 W door 15 V om 2 A te krijgen."
+      ],
+      "topics": [
+        "electricity",
+        "magnetism"
+      ],
+      "unit": "A",
+      "feedback": [
+        {
+          "answer": 0.125,
+          "message": "De secundaire spanning is viermaal kleiner. Bij gelijk vermogen is de stroom daar viermaal groter."
+        }
+      ]
+    },
+    {
+      "id": "05-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een modelleiding van in totaal 1 Ω levert 240 W aan de ontvangstkant bij 60 V gelijkspanning. Hoeveel vermogen gaat als warmte verloren in de leiding?",
+      "answer": 16,
+      "solution": [
+        "De leidingstroom is 240 W gedeeld door 60 V, dus 4 A. In 1 Ω geeft dat 16 W warmte."
+      ],
+      "topics": [
+        "electricity",
+        "work-energy"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Die 4 A is de tussenuitkomst. Kwadrateer de stroom en vermenigvuldig met de lijnweerstand."
+        }
+      ]
+    },
+    {
+      "id": "05-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Dezelfde kabel voedt in twee modellen hetzelfde vermogen bij de ontvanger. In model B is de ontvangstspanning tweemaal zo groot als in A. Welk deel van het oorspronkelijke verliesvermogen resteert in B bij gelijke leidingweerstand?",
+      "answer": "Een kwart.",
+      "solution": [
+        "De stroom bij de verdubbelde ontvangstspanning is bij gelijk vermogen de helft. Het leidingverlies volgt het kwadraat van de stroom."
+      ],
+      "topics": [
+        "electricity",
+        "design"
+      ],
+      "choices": [
+        "Tweemaal zoveel.",
+        "De helft.",
+        "Evenveel.",
+        "Een kwart."
+      ],
+      "feedback": [
+        {
+          "answer": "De helft.",
+          "message": "Het is de stroom die halveert. De warmteontwikkeling wordt met het kwadraat kleiner."
+        }
+      ]
+    },
+    {
+      "id": "05-030",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Vergelijk een dikkere geleider met een hogere transportspanning als manieren om het ohmse verlies van een verbinding te verlagen. Noem voor elke aanpak een technisch effect of een kostenpost die in de keuze hoort.",
+      "answer": "Een dikkere geleider van gelijk materiaal verlaagt de weerstand op eenzelfde lengte en vraagt meer materiaal en mogelijk zwaardere dragers. Een hogere spanning verlaagt bij gelijk geleverd vermogen de stroom, maar stelt andere eisen aan isolatie en apparatuur voor omzetting en beveiliging.",
+      "solution": [
+        "Een dikkere geleider van gelijk materiaal verlaagt de weerstand op eenzelfde lengte en vraagt meer materiaal en mogelijk zwaardere dragers. Een hogere spanning verlaagt bij gelijk geleverd vermogen de stroom, maar stelt andere eisen aan isolatie en apparatuur voor omzetting en beveiliging."
+      ],
+      "topics": [
+        "electricity",
+        "design"
+      ]
+    },
+    {
+      "id": "05-031",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de historische voorbeelden op jaar, met de oudste eerst.",
+      "answer": [
+        "Volta beschrijft zijn zuil.",
+        "Ørsted publiceert het effect van stroom op een kompas.",
+        "Ohm publiceert Die galvanische Kette.",
+        "Faraday toont inductie met een ijzeren ring.",
+        "Bose presenteert onderzoek naar korte radiogolven in Londen."
+      ],
+      "solution": [
+        "De betrokken jaartallen zijn achtereenvolgens 1800, 1820, 1827, 1831 en 1897."
+      ],
+      "topics": [
+        "electricity",
+        "magnetism"
+      ]
+    },
+    {
+      "id": "05-032",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een generator levert 5 W bij 8 W mechanische invoer. Een omzetter levert 80% van het generatorvermogen aan de lampvoeding. Hoeveel vermogen is bij die lampvoeding beschikbaar?",
+      "answer": 4,
+      "solution": [
+        "De omzetter krijgt 5 W aan zijn ingang en levert daarvan 0,80 maal 5 W, dus 4 W."
+      ],
+      "topics": [
+        "motors",
+        "design"
+      ],
+      "unit": "W",
+      "feedback": [
+        {
+          "answer": 6.4,
+          "message": "De omzetter ontvangt 5 W uit de generator. De 8 W bij de aandrijving doorloopt eerst de omzetting in de generator."
+        }
+      ]
+    },
+    {
+      "id": "05-033",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee generatoren geven onbelaste spanningen van 10 V en 14 V. Je wilt er een lichtinstallatie mee voeden die een bepaald vermogen nodig heeft. Welke vergelijking geeft de beste beslisinformatie?",
+      "answer": "Het vermogen bij gelijke belasting en invoer.",
+      "solution": [
+        "Gebruik een belaste situatie en houd de invoer vergelijkbaar. Zo onderzoek je welke generator bij het gekozen gebruikspunt voldoende vermogen levert."
+      ],
+      "topics": [
+        "design",
+        "electricity"
+      ],
+      "choices": [
+        "De verhouding tussen de twee onbelaste spanningen.",
+        "Het grootste onbelaste toerental per generator.",
+        "Het vermogen bij gelijke belasting en invoer.",
+        "De stroomwaarde van elke generator met de last losgekoppeld."
+      ],
+      "feedback": [
+        {
+          "answer": "De verhouding tussen de twee onbelaste spanningen.",
+          "message": "De open spanning geeft geen elektrisch uitgangsvermogen onder belasting."
+        }
+      ]
+    },
+    {
+      "id": "05-034",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een rekenmodel van een handgenerator levert net genoeg vermogen bij rustig draaien. Bedenk twee extra scenario’s om het bruikbare bereik te toetsen en zeg welke grootheid je daarbij vergelijkt met de gebruikseis.",
+      "answer": "Neem een lage draaisnelheid om het minimaal beschikbare vermogen onder belasting te toetsen. Neem daarnaast een hoge snelheid om de spanning aan de lampvoeding met haar toegestane bereik te vergelijken. Leg bij elk punt ook het mechanische ingangsvermogen vast.",
+      "solution": [
+        "Neem een lage draaisnelheid om het minimaal beschikbare vermogen onder belasting te toetsen. Neem daarnaast een hoge snelheid om de spanning aan de lampvoeding met haar toegestane bereik te vergelijken. Leg bij elk punt ook het mechanische ingangsvermogen vast."
+      ],
+      "topics": [
+        "design",
+        "motors"
+      ]
+    },
+    {
+      "id": "05-035",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een aangedreven modelsysteem mag maximaal 7,5 W mechanisch opnemen. De aangesloten lamp heeft minstens 4,5 W beschikbaar elektrisch vermogen nodig. Welk ketenrendement in procent is minimaal nodig?",
+      "answer": 60,
+      "solution": [
+        "Deel de vereiste 4,5 W door maximaal 7,5 W en vermenigvuldig de breuk met 100."
+      ],
+      "topics": [
+        "design",
+        "efficiency"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "40% van de invoer mag maximaal verloren gaan. Het vereiste rendement is het nuttige aandeel."
+        }
+      ]
+    }
+  ]
+}

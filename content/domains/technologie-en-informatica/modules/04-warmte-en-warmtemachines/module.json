@@ -3,19 +3,58 @@
   "slug": "warmte-en-warmtemachines",
   "title": "Warmte en warmtemachines",
   "part": 2,
-  "status": "planned",
-  "historical_period": "18e – 19e eeuw",
+  "status": "available",
+  "historical_period": "1e eeuw en 18e–19e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 195,
   "prerequisites": [
     1
   ],
   "topics": [
     "heat",
     "thermodynamics",
-    "engines"
+    "engines",
+    "design"
   ],
-  "core_question": "Waarom kun je warmte nooit volledig in arbeid omzetten?",
-  "summary": "Van Newcomen en Watt naar Carnot; temperatuur, warmte en arbeid, de eerste twee hoofdwetten, en het maximale rendement van een motor.",
-  "lessons": []
+  "core_question": "Waarom kan een cyclisch werkende warmtemachine warmte uit één reservoir niet volledig in netto arbeid omzetten als dat haar enige verdere effect zou zijn?",
+  "summary": "Volg de energie in een warmtemachine, bereken het maximale rendement tussen twee temperaturen en ontwerp een proef om restwarmte voor een pomp te benutten.",
+  "learning_goals": [
+    "Je kunt temperatuur, warmte, inwendige energie en arbeid onderscheiden en warmteoverdracht bij temperatuurverandering berekenen.",
+    "Je kunt aan de hand van de eerste hoofdwet de energieverandering, netto arbeid, het rendement of vermogen berekenen.",
+    "Je kunt met de tweede hoofdwet uitleggen waarom een herhaalde warmtemachine warmte afvoert.",
+    "Je kunt met de twee absolute reservoirtemperaturen het maximaal haalbare rendement bepalen en een ontwerpvoorstel aan die grens toetsen.",
+    "Je kunt toelichten wat condensatie bij Newcomen doet en waarom Watt warmteafvoer en arbeidsslag in afzonderlijke onderdelen onderbracht.",
+    "Je kunt varianten voor benutting van restwarmte op ontwerpeisen vergelijken en een proef voor netto arbeid en warmteafvoer opstellen."
+  ],
+  "glossary": [
+    { "term": "Temperatuur", "definition": "Toestandsgrootheid die de richting van spontane warmteoverdracht bij thermisch contact bepaalt." },
+    { "term": "Inwendige energie", "definition": "Energie behorend bij de microscopische toestand van een systeem." },
+    { "term": "Warmte", "definition": "Energie die een systeemgrens passeert vanwege een temperatuurverschil." },
+    { "term": "Arbeid", "definition": "Energieoverdracht door bijvoorbeeld een kracht die haar aangrijpingspunt verplaatst." },
+    { "term": "Cyclus", "definition": "Reeks veranderingen waarbij het werkende systeem terugkeert in zijn begintoestand." },
+    { "term": "Condensor", "definition": "Onderdeel waarin damp warmte afstaat en in vloeistof overgaat." },
+    { "term": "Warmtereservoir", "definition": "Een geïdealiseerde warmtebron of warmteafvoer die tijdens uitwisseling op praktisch constante temperatuur blijft." },
+    { "term": "Warmterendement", "definition": "De netto geleverde arbeid gedeeld door de toegevoerde warmte over dezelfde cyclus." },
+    { "term": "Entropie", "definition": "Toestandsgrootheid waarvan de totale waarde voor een geïsoleerd systeem behouden blijft bij een omkeerbaar proces en toeneemt bij een onomkeerbaar proces." },
+    { "term": "Carnotgrens", "definition": "Hoogst mogelijke warmterendement voor een cyclische warmtemachine tussen twee reservoirs op vaste temperatuur." }
+  ],
+  "formulas": [
+    { "name": "Warmte bij temperatuurverandering", "latex": "Q=mc\\Delta T", "usage": "Bij constante soortelijke warmte en zonder faseovergang." },
+    { "name": "Eerste hoofdwet", "latex": "\\Delta U=Q-W", "usage": "Voor een gesloten systeem zonder verandering van snelheid of hoogte als geheel." },
+    { "name": "Netto arbeid per cyclus", "latex": "W_{\\text{net}}=Q_h-Q_c", "usage": "Bij warmte-invoer en warmteafvoer als positieve hoeveelheden." },
+    { "name": "Warmterendement", "latex": "\\eta=\\frac{W_{\\text{net}}}{Q_h}", "usage": "Voor een warmte-invoer en netto arbeid bij dezelfde grens en cyclus." },
+    { "name": "Carnotgrens", "latex": "\\eta_{\\max}=1-\\frac{T_c}{T_h}", "usage": "Bij warmte-uitwisseling met twee reservoirs, met beide temperaturen in kelvin." }
+  ],
+  "lessons": [
+    { "slug": "introductie", "title": "De pomp van Newcomen", "file": "01-introductie.md", "kind": "intro" },
+    { "slug": "temperatuur-warmte-en-arbeid", "title": "Temperatuur, warmte en arbeid", "file": "02-temperatuur-warmte-en-arbeid.md", "kind": "theory" },
+    { "slug": "eerste-hoofdwet-en-cyclus", "title": "Energiebehoud in een cyclus", "file": "03-eerste-hoofdwet-en-cyclus.md", "kind": "theory" },
+    { "slug": "tweede-hoofdwet-en-warmtemachines", "title": "Warmteafvoer en de tweede hoofdwet", "file": "04-tweede-hoofdwet-en-warmtemachines.md", "kind": "theory" },
+    { "slug": "het-maximale-rendement", "title": "Het maximale rendement", "file": "05-het-maximale-rendement.md", "kind": "theory" },
+    { "slug": "techniek-door-de-eeuwen", "title": "Van mijnpomp naar Carnots grens", "file": "06-techniek-door-de-eeuwen.md", "kind": "history" },
+    { "slug": "ontwerppracticum", "title": "Ontwerppracticum · Een pomp op restwarmte", "file": "07-ontwerppracticum.md", "kind": "practice" },
+    { "slug": "samenvatting", "title": "Samenvatting en toets", "file": "08-samenvatting.md", "kind": "summary" }
+  ],
+  "timeline": ["du-shi-nanyang-31", "newcomen-stoommachine", "watt-condensor", "carnot-reflexions-1824"],
+  "people": ["du-shi", "thomas-newcomen", "james-watt", "sadi-carnot"]
 }

@@ -1,0 +1,352 @@
+{
+  "title": "Hoofdstuktoets – Warmte en warmtemachines",
+  "intro": "Vergelijk warmte, arbeid en rendement. Toets welke ontwerpen onder de gegeven voorwaarden kunnen werken.",
+  "questions": [
+    {
+      "id": "04-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een sensor meet 40 °C in een warmwaterleiding. Wat meet die sensor rechtstreeks?",
+      "answer": "Temperatuur.",
+      "feedback": [
+        {
+          "answer": "Inwendige energie.",
+          "message": "Denk aan een kop en een volle pan water, beide op 40 °C. Ze geven dezelfde sensorwaarde terwijl de hoeveelheden water verschillen."
+        }
+      ],
+      "solution": [
+        "De thermometer meet temperatuur. Voor overdracht en energie zijn meer gegevens nodig."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "choices": [
+        "Temperatuur.",
+        "Inwendige energie.",
+        "Warmteoverdracht.",
+        "Mechanisch vermogen."
+      ]
+    },
+    {
+      "id": "04-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een vloeibare watermassa van 2 kg koelt 15 K af. Gebruik c = 4,2 kJ/(kg·K). Verwaarloos arbeid en energieuitwisseling met het vat. Hoeveel warmte (als positieve hoeveelheid) geeft het water af?",
+      "answer": 126,
+      "feedback": [
+        {
+          "answer": 63,
+          "message": "Dit is de warmte die één kilogram water bij deze afkoeling afgeeft. Hoeveel kilogram koelt er af?"
+        }
+      ],
+      "solution": [
+        "Vermenigvuldig 2 kg met 4,2 kJ/(kg·K) en 15 K om 126 kJ te vinden."
+      ],
+      "topics": [
+        "heat"
+      ],
+      "unit": "kJ"
+    },
+    {
+      "id": "04-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een gas ontvangt warmte via een wand, zet uit tegen een zuiger en duwt zo buiten het systeem een last omhoog. Wat passeert de systeemgrens aan de bewegende zuiger?",
+      "answer": "Uitgaande mechanische arbeid.",
+      "feedback": [
+        {
+          "answer": "Alleen warmtetoevoer.",
+          "message": "Let op de plaats van de overdracht. Aan de zuiger werkt het gas met een kracht over een afstand. Via welke wand komt de warmte binnen?"
+        }
+      ],
+      "solution": [
+        "De beweging van de zuiger onder invloed van een kracht draagt arbeid over aan de last."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "choices": [
+        "Alleen warmtetoevoer.",
+        "De toegevoerde massa.",
+        "Uitgaande mechanische arbeid.",
+        "Inwendige energie die binnenblijft."
+      ]
+    },
+    {
+      "id": "04-T04",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Rangschik de gebeurtenissen van de arbeidsslag van Newcomens machine, vanaf het inspuiten van koelwater in de afgesloten met stoom gevulde cilinder tot de beweging van de pompstang.",
+      "answer": [
+        "De stoom condenseert in de cilinder.",
+        "De druk onder de zuiger daalt.",
+        "De buitenlucht drukt de zuiger omlaag.",
+        "De balansarm heft de pompstang."
+      ],
+      "solution": [
+        "De condensatie maakt een drukverschil. De zuigerbeweging wordt dan via de balansarm doorgegeven."
+      ],
+      "topics": [
+        "engines"
+      ]
+    },
+    {
+      "id": "04-T05",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gesloten machinecyclus ontvangt 670 kJ uit het hete reservoir en geeft 390 kJ af aan het koude reservoir. Er is buiten die warmte en de asarbeid geen overige energieoverdracht. Wat is de netto asarbeid per cyclus?",
+      "answer": 280,
+      "feedback": [
+        {
+          "answer": 1060,
+          "message": "De warmte die de machine afgeeft, verlaat het systeem. Teken een pijl naar binnen en een pijl naar buiten voordat je de energiebalans opstelt."
+        }
+      ],
+      "solution": [
+        "Na de cyclus is de netto opslag nul. 670 − 390 = 280 kJ."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "unit": "kJ"
+    },
+    {
+      "id": "04-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ontwerper belooft dat een apparaat steeds in dezelfde toestand terugkeert en tegelijk warmte uit één reservoir als enig verder effect volledig in netto arbeid omzet. Welke beoordeling klopt?",
+      "answer": "De tweede hoofdwet sluit die werking uit.",
+      "solution": [
+        "De energiehoeveelheden zijn gelijk, maar de tweede hoofdwet staat deze cyclische werking met één reservoir niet toe."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "choices": [
+        "De eerste hoofdwet sluit de energiebalans uit.",
+        "De tweede hoofdwet sluit die werking uit.",
+        "Het werkt altijd bij een wrijvingsloze as.",
+        "Het werkt als de bron koud genoeg is."
+      ],
+      "feedback": [
+        {
+          "answer": "De eerste hoofdwet sluit de energiebalans uit.",
+          "message": "Bij gelijke in- en uitvoer sluit de boekhouding wel. Het probleem is de richting van de omzetting bij een volledig herhaalde cyclus."
+        }
+      ]
+    },
+    {
+      "id": "04-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een omkeerbare motor draait cyclisch tussen 750 K en 300 K. Hoe hoog is zijn rendement als percentage?",
+      "answer": 60,
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Je hebt de verhouding van de koude en de hete temperatuur berekend. Welk deel van de toegevoerde warmte blijft er dan voor arbeid over?"
+        }
+      ],
+      "solution": [
+        "De afgevoerde fractie is 300/750 = 0,40. Dan resteert 60 % als netto arbeid."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "04-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een museum laat twee motoren zien. Bij de ene krijgt de werkcilinder koelwater, bij de andere staat de condensor in verbinding met de werkcilinder maar ontvangt hij afzonderlijk koelwater. Welke ontwerpwinst verklaart het verschil?",
+      "answer": "De werkcilinder verliest per cyclus minder warmte aan het koelwater.",
+      "feedback": [
+        {
+          "answer": "De koeling verplaatst de mechanische last naar de condensor.",
+          "message": "De last blijft aan de bewegende delen gekoppeld. Ga na waar de stoom condenseert en welk onderdeel daardoor minder afkoelt."
+        }
+      ],
+      "solution": [
+        "De warmteafvoer gebeurt in een eigen koud vat. De werkcilinder hoeft na de condensatie minder warmte op te nemen om terug op temperatuur te komen."
+      ],
+      "topics": [
+        "engines"
+      ],
+      "choices": [
+        "Koeling door de condensor maakt atmosferische druk onmogelijk.",
+        "De stoom condenseert daar doordat hij een hogere temperatuur heeft.",
+        "De koeling verplaatst de mechanische last naar de condensor.",
+        "De werkcilinder verliest per cyclus minder warmte aan het koelwater."
+      ]
+    },
+    {
+      "id": "04-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de controle van een stationaire cyclische motor in volgorde. Je meet warmte-invoer en warmteafvoer. Begin met de tijdsafbakening, eindig met het vergelijken van de arbeid met de Carnotgrens.",
+      "answer": [
+        "Kies een geheel aantal volledige cycli na de opwarmfase.",
+        "Meet de warmte-invoer en -afvoer over die periode.",
+        "Bepaal de netto arbeid met de eerste hoofdwet.",
+        "Vergelijk die arbeid met het maximum voor de reservoirtemperaturen."
+      ],
+      "solution": [
+        "Kies eerst een tijdvenster zonder netto opslag, en leid uit de gemeten warmte de arbeid af. De temperatuurscontrole komt daarna."
+      ],
+      "topics": [
+        "thermodynamics"
+      ]
+    },
+    {
+      "id": "04-T10",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een machine krijgt 960 kJ warmte per cyclus van een bron op 640 K en staat warmte af aan een reservoir op 360 K. Hoeveel netto arbeid kan ze per cyclus hoogstens leveren?",
+      "answer": 420,
+      "feedback": [
+        {
+          "answer": 540,
+          "message": "Deze hoeveelheid gaat in het ideale geval naar het koude reservoir. Hoeveel van de toevoer blijft dan beschikbaar als arbeid?"
+        }
+      ],
+      "solution": [
+        "Er moet minstens $360/640$ van 960 kJ worden afgevoerd, dus 540 kJ. De rest is maximaal 420 kJ arbeid."
+      ],
+      "topics": [
+        "engines"
+      ],
+      "unit": "kJ"
+    },
+    {
+      "id": "04-T11",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een werkplaats krijgt twee typeplaatjes voor motoren met dezelfde warmtetoevoer per cyclus. Bij motor A staat 600 K en 300 K, bij B 900 K en 600 K. Welke conclusie volgt voor de maximale netto arbeid?",
+      "answer": "A heeft de hoogste bovengrens.",
+      "solution": [
+        "Bij A is de afgevoerde fractie minstens 300/600 = 0,50. Bij B is dat 600/900, ongeveer 0,67. Uit dezelfde toevoer kan A dus in beginsel meer netto arbeid leveren."
+      ],
+      "topics": [
+        "thermodynamics"
+      ],
+      "choices": [
+        "A heeft de hoogste bovengrens.",
+        "B heeft de hoogste bovengrens.",
+        "De bovengrenzen zijn precies gelijk.",
+        "Het maximum volgt alleen uit de asmetingen."
+      ],
+      "feedback": [
+        {
+          "answer": "De bovengrenzen zijn precies gelijk.",
+          "message": "Bij beide is het verschil 300 K. Voor de Carnotgrens gaat het om de verhouding van de temperaturen."
+        }
+      ]
+    },
+    {
+      "id": "04-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een nieuwe warmtewisselaar leidt ertoe dat een motor dezelfde warmtetoevoer per cyclus behoudt, maar meer tijd per cyclus nodig heeft. Het gemeten rendement wordt hoger. Welke vergelijking is pas mogelijk als je ook beide cyclustijden kent?",
+      "answer": "Welke motor het hoogste gemiddelde vermogen levert.",
+      "feedback": [
+        {
+          "answer": "Welke motor meer arbeid per cyclus levert.",
+          "message": "De toevoer per cyclus is gelijk. Je kunt dus al uit de rendementen afleiden welke motor per cyclus meer arbeid levert."
+        }
+      ],
+      "solution": [
+        "Bij gelijke warmtetoevoer en hoger rendement stijgt de arbeid per cyclus. Het gemiddelde vermogen volgt pas wanneer je de arbeid door de duur deelt."
+      ],
+      "topics": [
+        "engines"
+      ],
+      "choices": [
+        "Welke motor meer arbeid per cyclus levert.",
+        "Welke motor tijdens een cyclus warmte opneemt.",
+        "Welke motor het hoogste gemiddelde vermogen levert.",
+        "Welke motor de grootste arbeidsfractie haalt."
+      ]
+    },
+    {
+      "id": "04-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een motor op een restwarmtestroom ontvangt 850 kJ per cyclus en levert 28 % daarvan aan de as. Een ventilator krijgt 13 kJ per cyclus uit de as. Hoeveel arbeid blijft voor de pomp over?",
+      "answer": 225,
+      "feedback": [
+        {
+          "answer": 238,
+          "message": "Dit is de volledige asarbeid. De ventilator en de pomp delen die opbrengst."
+        }
+      ],
+      "solution": [
+        "De arbeid aan de motoras is $0{,}28\\cdot850=238$ kJ. Trek 13 kJ af en je houdt 225 kJ over."
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "kJ"
+    },
+    {
+      "id": "04-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een ontwerp moet in warme omstandigheden ten minste 220 kJ per cyclus leveren. Voor dezelfde bedrijfstoestand ligt de mogelijke pomparbeid na aftrek van de hulpvraag volgens de proef tussen 216 en 236 kJ. Welke ingreep test rechtstreeks de doorslaggevende eis?",
+      "answer": "Verklein de onzekerheid van de meting van netto arbeid in de warme proef.",
+      "feedback": [
+        {
+          "answer": "Meet uitsluitend het rendement van de motor bij lagere buitentemperatuur.",
+          "message": "De eis gaat over de netto arbeid bij warmte. Het is juist in die omstandigheden dat het meetinterval de grens van 220 kJ omvat."
+        }
+      ],
+      "solution": [
+        "De onderkant van de meetband moet minimaal op 220 kJ uitkomen. Daarvoor heb je een scherpere meting in de beoogde conditie nodig, eventueel na verbetering van de machine."
+      ],
+      "topics": [
+        "design"
+      ],
+      "choices": [
+        "Meet uitsluitend het rendement van de motor bij lagere buitentemperatuur.",
+        "Verklein de onzekerheid van de meting van netto arbeid in de warme proef.",
+        "Vergelijk de constructiekosten met die van een luchtgekoelde motor.",
+        "Verhoog de berekende Carnotgrens door de koude meetwaarde te vervangen."
+      ]
+    },
+    {
+      "id": "04-T15",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Bij een machine met twee reservoirs is de koude kant 360 K. De warmtetoevoer is 840 kJ per cyclus. De as moet 315 kJ leveren voor de pomp en daarnaast 21 kJ voor de hulpapparatuur. Hoe hoog moet de temperatuur van het hete reservoir minimaal zijn bij een ideale omkeerbare cyclus?",
+      "answer": 600,
+      "feedback": [
+        {
+          "answer": 576,
+          "message": "Deze temperatuur zou in het ideale geval precies genoeg zijn voor de pomp. Welke tweede verbruiker vraagt ook arbeid van de as?"
+        }
+      ],
+      "solution": [
+        "De motor moet per cyclus 336 kJ aan de as leveren. De benodigde ideale fractie is 336/840 = 0,40. Dan is $T_c/T_h$ maximaal 0,60. De gevraagde hete temperatuur is minstens $360/0{,}60=600$ K."
+      ],
+      "topics": [
+        "design"
+      ],
+      "unit": "K"
+    }
+  ]
+}

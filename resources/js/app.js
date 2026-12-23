@@ -52,6 +52,7 @@ import { searchSteps } from './visualisations/search-steps';
 import { pulseGroups } from './visualisations/pulse-groups';
 import { fullAdder } from './visualisations/full-adder';
 import { thresholdTable } from './visualisations/threshold-table';
+import { supplyGap } from './visualisations/supply-gap';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -124,6 +125,7 @@ Alpine.data('searchSteps', searchSteps);
 Alpine.data('pulseGroups', pulseGroups);
 Alpine.data('fullAdder', fullAdder);
 Alpine.data('thresholdTable', thresholdTable);
+Alpine.data('supplyGap', supplyGap);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

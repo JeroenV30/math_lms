@@ -1,0 +1,404 @@
+{
+  "title": "Hoofdstuktoets – Energievoorziening en duurzaamheid",
+  "intro": "Reken met energie, vermogen en opslag. Onderzoek welke ontwerpen per tijdvak aan de opgegeven eisen voldoen.",
+  "questions": [
+    {
+      "id": "06-T01",
+      "difficulty": 1,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een elektrisch fornuis neemt gedurende twee uur constant 2,5 kW op. Hoeveel energie registreert de meter voor deze periode?",
+      "type": "numeric",
+      "answer": 5,
+      "unit": "kWh",
+      "hints": [
+        "Vermogen maal tijd geeft energie."
+      ],
+      "feedback": [
+        {
+          "answer": 2.5,
+          "message": "2,5 kW is het tempo. Neem de twee gebruiksuren mee voor de energie."
+        }
+      ],
+      "solution": [
+        "2,5 kW maal 2 uur levert 5 kWh."
+      ]
+    },
+    {
+      "id": "06-T02",
+      "difficulty": 1,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Voor welk gegeven gebruik je de eenheid MWh?",
+      "type": "choice",
+      "choices": [
+        "Het vermogen dat ontladen op één moment vraagt.",
+        "De hoogste vermogenspiek van een zonnepark.",
+        "De cumulatieve productie gedurende een dag.",
+        "De capaciteitsfactor van een centrale."
+      ],
+      "answer": "De cumulatieve productie gedurende een dag.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "De hoogste vermogenspiek van een zonnepark.",
+          "message": "Een piekvermogen druk je uit in MW, zonder de tijdsfactor."
+        }
+      ],
+      "solution": [
+        "MWh meet elektrische energie, zoals de productie die over een dag wordt opgeteld."
+      ]
+    },
+    {
+      "id": "06-T03",
+      "difficulty": 2,
+      "topics": [
+        "energy-storage"
+      ],
+      "question": "Zet de energiestromen van een laad- en ontlaadcyclus van een batterij in tijdsvolgorde. Begin bij het elektrische overschot en eindig bij de avondvraag.",
+      "type": "order",
+      "answer": [
+        "Overschot is voor de batterijingang beschikbaar",
+        "Elektrische invoer wordt omgezet bij laden",
+        "De interne energie wordt tijdelijk bewaard",
+        "Ontladen voedt de avondaansluiting"
+      ],
+      "hints": [
+        "Zoek de stap die nodig is voordat je met de volgende kunt beginnen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Elektrische invoer wordt omgezet bij laden",
+            "Overschot is voor de batterijingang beschikbaar",
+            "De interne energie wordt tijdelijk bewaard",
+            "Ontladen voedt de avondaansluiting"
+          ],
+          "message": "Een batterij kan in dit model geen invoer omzetten voordat de elektriciteit aan de ingang beschikbaar is."
+        }
+      ],
+      "solution": [
+        "De netinvoer wordt eerst bij laden omgezet. Bewaren ligt tussen laden en terugleveren."
+      ]
+    },
+    {
+      "id": "06-T04",
+      "difficulty": 2,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een lokaal net heeft 9 MW eigen productie, 4 MW invoer, 11 MW afname, 1 MW netverlies en 3 MW uitvoer. Er zijn verder geen stromen. Hoeveel MW komt het lokale net tekort?",
+      "type": "numeric",
+      "answer": 2,
+      "unit": "MW",
+      "hints": [
+        "Tel invoer en opwekking op en vergelijk de som met alle afname."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Neem ook het opgegeven netverlies van 1 MW aan de afnamezijde mee."
+        }
+      ],
+      "solution": [
+        "De aanvoer van 13 MW is 2 MW kleiner dan de totale afname van 15 MW."
+      ]
+    },
+    {
+      "id": "06-T05",
+      "difficulty": 2,
+      "topics": [
+        "sustainability"
+      ],
+      "question": "Een nieuw zonnepark en een nieuwe kerncentrale leveren in een model evenveel elektriciteit per jaar. De regio wil weten welk project bijdraagt aan de leveringszekerheid in een winterse week. Welk aanvullend gegeven is eerst nodig?",
+      "type": "choice",
+      "choices": [
+        "De gemiddelde jaaropbrengst van een derde bron.",
+        "Het beschikbare vermogen per tijdvak in die week.",
+        "De massa grondstoffen van beide installaties.",
+        "De levenscyclusuitstoot van beide projecten."
+      ],
+      "answer": "Het beschikbare vermogen per tijdvak in die week.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "De levenscyclusuitstoot van beide projecten.",
+          "message": "Uitstoot beantwoordt een milieuvraag. Een tekort in de winterweek vraagt tijdgebonden leveringsgegevens."
+        }
+      ],
+      "solution": [
+        "Het beschikbare vermogen in de relevante uren kun je naast het vraagprofiel zetten om de bijdrage aan leveringszekerheid te beoordelen."
+      ]
+    },
+    {
+      "id": "06-T06",
+      "difficulty": 2,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een noodgenerator heeft 15 kg van een fictieve brandstof met 24 MJ chemische energie per kg. Hij levert 30 % daarvan als elektriciteit. Hoeveel elektrische energie levert de volle voorraad in kWh? Gebruik 1 kWh = 3,6 MJ.",
+      "type": "numeric",
+      "answer": 30,
+      "unit": "kWh",
+      "hints": [
+        "Bepaal chemische energie, pas het rendement toe en reken de eenheid om."
+      ],
+      "feedback": [
+        {
+          "answer": 108,
+          "message": "108 is de elektrische energie in MJ. Deel door 3,6 om naar kWh om te rekenen."
+        }
+      ],
+      "solution": [
+        "De voorraad bevat 360 MJ, ofwel 100 kWh chemische energie. Bij 30 % rendement wordt 30 kWh elektrisch geleverd."
+      ]
+    },
+    {
+      "id": "06-T07",
+      "difficulty": 2,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Orden de ontwerpanalyse voor een net dat met gemiddelde vermogens per tijdvak wordt doorgerekend. Gebruik de volgorde waarin je een energietekort vaststelt en daar een passende reserve aan koppelt.",
+      "type": "order",
+      "answer": [
+        "Teken het gebied met in- en uitvoer",
+        "Vergelijk toevoer en afname per tijdvak",
+        "Bereken energie in ieder tekortvak",
+        "Toets een reserve aan vermogen en energie"
+      ],
+      "hints": [
+        "Zoek de stap die nodig is voordat je met de volgende kunt beginnen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Teken het gebied met in- en uitvoer",
+            "Bereken energie in ieder tekortvak",
+            "Vergelijk toevoer en afname per tijdvak",
+            "Toets een reserve aan vermogen en energie"
+          ],
+          "message": "Je moet eerst weten hoeveel vermogen per tijdvak ontbreekt voordat je het energietekort kunt bepalen."
+        }
+      ],
+      "solution": [
+        "De systeemgrens bepaalt de stromen. Met de balans bepaal je het tekort in MW en via de duur het tekort in MWh. Dan toets je de reserve."
+      ]
+    },
+    {
+      "id": "06-T08",
+      "difficulty": 3,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een provincie heeft netto precies genoeg opwekking om haar vraag te dekken. Toch krijgen aanvragen voor een nieuw, groot verbruik in één straat geen directe aansluiting vanwege de lokale transformator. Welke conclusie is juist?",
+      "type": "choice",
+      "choices": [
+        "Een lokaal knelpunt kan samengaan met een regionaal sluitende balans.",
+        "Het regionale saldo moet negatief zijn geweest.",
+        "De provincie heeft vooral jaarlijkse energieopbrengst nodig.",
+        "Meer vermogen opwekken op een willekeurige locatie lost de grens op."
+      ],
+      "answer": "Een lokaal knelpunt kan samengaan met een regionaal sluitende balans.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "Meer vermogen opwekken op een willekeurige locatie lost de grens op.",
+          "message": "De locatie van opwekking en verbruik bepaalt via welke transformator het vermogen loopt."
+        }
+      ],
+      "solution": [
+        "De transformator kan lokaal te zwaar worden belast ondanks een sluitende provinciale balans."
+      ]
+    },
+    {
+      "id": "06-T09",
+      "difficulty": 3,
+      "topics": [
+        "energy-storage"
+      ],
+      "question": "Een batterij begint met 3 MWh interne energie. Zij neemt 8 MWh aan de ingang op met 75 % laadrendement. Vervolgens levert zij netto 4 MWh bij 80 % ontlaadrendement. De capaciteit en vermogens zijn toereikend. Wat blijft intern over?",
+      "type": "numeric",
+      "answer": 4,
+      "unit": "MWh",
+      "hints": [
+        "Maak een interne voorraadboekhouding."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "5 MWh is de onttrekking tijdens ontladen. Trek die hoeveelheid nog af van de voorraad na laden."
+        }
+      ],
+      "solution": [
+        "Laden brengt de voorraad naar 9 MWh. Voor 4 MWh levering is 5 MWh intern nodig. Er blijft 4 MWh over."
+      ]
+    },
+    {
+      "id": "06-T10",
+      "difficulty": 3,
+      "topics": [
+        "sustainability"
+      ],
+      "question": "Een windproject krijgt in scenario A een bepaalde hoeveelheid levenscyclusuitstoot per MWh toegerekend. In scenario B blijft de totale levenscyclusuitstoot gelijk en halveert de verwachte totale productie. Hoe verandert de uitstoot per MWh in scenario B?",
+      "type": "choice",
+      "choices": [
+        "De totale toegerekende uitstoot halveert.",
+        "De uitstoot per MWh blijft gelijk.",
+        "De uitstoot per MWh halveert.",
+        "De uitstoot per MWh verdubbelt."
+      ],
+      "answer": "De uitstoot per MWh verdubbelt.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "De uitstoot per MWh blijft gelijk.",
+          "message": "De totale uitstoot blijft gelijk onder de aanname, maar wordt verdeeld over minder elektriciteit."
+        }
+      ],
+      "solution": [
+        "Een gelijkblijvende teller gedeeld door een half zo grote noemer levert een tweemaal zo hoge intensiteit op."
+      ]
+    },
+    {
+      "id": "06-T11",
+      "difficulty": 3,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een net heeft eerst twee uur 2 MW tekort en daarna één uur 7 MW tekort. Een reserve kan in elk blok maximaal 5 MW leveren. De benodigde brandstof is beschikbaar. Hoeveel energie blijft na inzet van de reserve ongeleverd?",
+      "type": "numeric",
+      "answer": 2,
+      "unit": "MWh",
+      "hints": [
+        "Controleer voor beide tijdvakken afzonderlijk of 5 MW genoeg is."
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "Het mogelijke reservevermogen in de eerste uren kan zonder opslag niet naar het laatste uur worden verschoven."
+        }
+      ],
+      "solution": [
+        "De reserve dekt het eerste tekort volledig. In het tweede blok ontbreekt 2 MW voor één uur, dus 2 MWh."
+      ]
+    },
+    {
+      "id": "06-T12",
+      "difficulty": 4,
+      "topics": [
+        "sustainability"
+      ],
+      "question": "Een dal wil stroom uit een reservoir ontvangen. De centrale mag in droge weken minder water afvoeren om stroomafwaartse gebruikers te beschermen. De regio vraagt om een nieuwe investering voor leveringszekerheid juist in droge weken. Welke onderzoeksvraag helpt de varianten passend te vergelijken?",
+      "type": "choice",
+      "choices": [
+        "Hoe vaak bereikt de turbine haar optimale technische rendement?",
+        "Hoe groot is het reservoir bij de hoogst gemeten waterstand?",
+        "Welk vermogen blijft beschikbaar bij de toegestane droge afvoer?",
+        "Hoeveel energie is in het natste jaar aan het net gegeven?"
+      ],
+      "answer": "Welk vermogen blijft beschikbaar bij de toegestane droge afvoer?",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "Hoeveel energie is in het natste jaar aan het net gegeven?",
+          "message": "De opbrengst van een nat jaar geeft geen garantie over vermogen onder de droge afvoerbeperking."
+        }
+      ],
+      "solution": [
+        "De beperkende voorwaarden gelden in droge weken. Het daaruit volgende vermogen en de duur bepalen wat het reservoir in die weken kan leveren."
+      ]
+    },
+    {
+      "id": "06-T13",
+      "difficulty": 4,
+      "topics": [
+        "energy-storage"
+      ],
+      "question": "Een netbeheerder overweegt een batterij met 75 % cyclusrendement. Extra laadstroom heeft dezelfde uitstoot per MWh als de opwekking die ontladen verdringt. De uitstoot per MWh is groter dan nul. Overige effecten blijven gelijk. Wat doet die inzet met de uitstoot?",
+      "type": "choice",
+      "choices": [
+        "De uitstoot stijgt door de grotere hoeveelheid benodigde laadstroom.",
+        "De uitstoot blijft gelijk bij gelijke uitstootintensiteit.",
+        "De uitstoot daalt evenredig met de omzettingsverliezen.",
+        "De uitstoot hangt alleen af van de batterijcapaciteit."
+      ],
+      "answer": "De uitstoot stijgt door de grotere hoeveelheid benodigde laadstroom.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "De uitstoot blijft gelijk bij gelijke uitstootintensiteit.",
+          "message": "Gelijke intensiteit per MWh leidt alleen tot gelijke totale uitstoot als ook de productiehoeveelheden gelijk zijn."
+        }
+      ],
+      "solution": [
+        "Voor elke uitgegeven MWh ontstaat meer dan één MWh extra laadproductie met dezelfde uitstootintensiteit."
+      ]
+    },
+    {
+      "id": "06-T14",
+      "difficulty": 4,
+      "topics": [
+        "energy-storage"
+      ],
+      "question": "Een lege opslag kan twee uur laden uit een overschot van 6 MW. Het laadvermogen is maximaal 4 MW, het cyclusrendement 75 % en de capaciteit is groot genoeg. Later is er drie uur lang een tekort van 3 MW. De opslag kan maximaal 3 MW ontladen. Hoeveel energie blijft na optimale inzet van de opslag ongeleverd?",
+      "type": "numeric",
+      "answer": 3,
+      "unit": "MWh",
+      "hints": [
+        "Controleer eerst de laadlimiet voor de berekening van de uitvoer."
+      ],
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "Het hele overschot zou genoeg zijn, maar de inlaat begrenst de energie die tijdens de twee laaduren wordt opgenomen."
+        }
+      ],
+      "solution": [
+        "De opslag neemt 8 MWh op en geeft 6 MWh terug. Het tekort bedraagt 9 MWh vóór inzet. Er blijft 3 MWh over."
+      ]
+    },
+    {
+      "id": "06-T15",
+      "difficulty": 5,
+      "topics": [
+        "energy-supply"
+      ],
+      "question": "Een gebied heeft twee uur lang 4 MW overschot en daarna twee uur lang 5 MW tekort. Een lege batterij kan maximaal 4 MW laden, 4 MW ontladen en heeft 75 % cyclusrendement. De interne capaciteit is toereikend. In het tweede blok kan 2 MW worden ingevoerd. Voorstel A verplaatst 1 MW vraag gedurende de twee tekorturen naar de twee overschoturen. Voorstel B laat de vraag staan en verlaagt haar tijdens de tekorturen met een half MW via besparing. Welke conclusie volgt bij gelijkmatige inzet?",
+      "type": "choice",
+      "choices": [
+        "Alleen voorstel A dekt na inzet van de batterij de hele vraag.",
+        "Beide voorstellen dekken na inzet van de batterij de hele vraag.",
+        "Alleen voorstel B dekt na inzet van de batterij de hele vraag.",
+        "Bij beide voorstellen blijft na invoer en opslag een tekort."
+      ],
+      "answer": "Beide voorstellen dekken na inzet van de batterij de hele vraag.",
+      "hints": [
+        "Bepaal welke hoeveelheid, grens of afspraak in de vraag de doorslag geeft."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen voorstel A dekt na inzet van de batterij de hele vraag.",
+          "message": "In B kan de batterij door het behoud van het volledige overschot meer laden en het resterende gat van 5 MWh afdekken."
+        }
+      ],
+      "solution": [
+        "Bij A daalt het overschot tot 3 MW, goed voor 4,5 MWh bruikbare opslag. Na 2 MW invoer resteert 2 MW of 4 MWh vraag, dus A voldoet. Bij B geeft 8 MWh laadenergie 6 MWh afgifte. Na de besparing en 2 MW invoer resteert 2,5 MW of 5 MWh. B voldoet ook. Het gevraagde ontlaadvermogen blijft in beide onder de limiet van 4 MW."
+      ]
+    }
+  ]
+}
