@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules) en de tien toepassingen zijn beschikbaar. Ook in de drie overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 35 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 32 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij en Taal & communicatie zijn compleet. De vervolgdelen van Filosofie, Technologie & informatica en Kunst & cultuur invullen | 35 |
-| | **Totaal** | **35** |
+| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 32 |
+| | **Totaal** | **32** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Filosofie 16–18, het deel *Politieke filosofie*.
+De volgende batch is Technologie & informatica 04–06, het deel *Energie en techniek*.
+
+## Afgerond · Politieke filosofie en afronding van Filosofie
+
+Filosofie 16–18 tellen samen 24 lessen, 98 oefeningen, 45 toetsvragen, 3 diagrammen en een historische prent uit Hobbes’ *Leviathan*.
+
+- 16 · [Het sociaal contract](../content/domains/filosofie/modules/16-sociaal-contract/module.json). Op het titelblad van Hobbes’ *Leviathan* zie je hoe vele mensen één lichaam vormen. Je vergelijkt drie argumenten voor de legitimiteit van gezag.
+- 17 · [Rechtvaardigheid: Rawls en zijn critici](../content/domains/filosofie/modules/17-rechtvaardigheid/module.json). Je beoordeelt de verdeling van nachtbussen met de argumenten van Rawls, Nozick en Sen en vergelijkt de positie van de minst bevoordeelden in twee verdelingen.
+- 18 · [Vrijheid, macht en erkenning](../content/domains/filosofie/modules/18-vrijheid-macht-en-erkenning/module.json). Je onderzoekt hoe regels, toezicht en de mogelijkheid om mee te beslissen de vrijheid van gebruikers van een gedeelde werkplaats beïnvloeden.
 
 ## Afgerond · Filosofie van de geest
 
