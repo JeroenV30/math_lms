@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="420" viewBox="0 0 510 420" role="img" aria-labelledby="title description">
+  <title id="title">Van voorstel tot uitkomst</title>
+  <desc id="description">Een voorstel gaat via registratie en behandeling naar een mogelijke uitvoering. Bij registratie kan een voorstel buiten de agenda blijven. Een genomen besluit kan nog zonder uitvoering blijven.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="branch" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#9c6b30"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="508" height="418" rx="14" fill="#ffffff" stroke="#d8e1eb"/>
+  <g fill="#f3f5ff" stroke="#1f2933" stroke-width="1.5">
+    <rect x="24" y="18" width="226" height="72" rx="10"/>
+    <rect x="24" y="122" width="226" height="72" rx="10"/>
+    <rect x="24" y="226" width="226" height="72" rx="10"/>
+    <rect x="24" y="330" width="226" height="72" rx="10"/>
+  </g>
+  <g fill="#fff7ec" stroke="#9c6b30" stroke-width="1.5">
+    <rect x="304" y="122" width="182" height="72" rx="10"/>
+    <rect x="304" y="226" width="182" height="72" rx="10"/>
+  </g>
+  <g fill="none" stroke="#3b5bdb" stroke-width="2.5" marker-end="url(#arrow)">
+    <path d="M137 90V118"/>
+    <path d="M137 194V222"/>
+    <path d="M137 298V326"/>
+  </g>
+  <g fill="none" stroke="#9c6b30" stroke-width="2" marker-end="url(#branch)">
+    <path d="M250 158H300"/>
+    <path d="M250 262H300"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" text-anchor="middle" font-size="17">
+    <text x="137" y="48" font-weight="650" font-size="20">Voorstel</text>
+    <text x="137" y="73">Wie dient iets in?</text>
+    <text x="137" y="152" font-weight="650" font-size="20">Registratie</text>
+    <text x="137" y="177">Wat haalt de agenda?</text>
+    <text x="137" y="256" font-weight="650" font-size="20">Behandeling</text>
+    <text x="137" y="281">Wat wordt besloten?</text>
+    <text x="137" y="360" font-weight="650" font-size="20">Uitvoering</text>
+    <text x="137" y="385">Wat gebeurt er?</text>
+    <text x="395" y="152">Blijft buiten</text>
+    <text x="395" y="175">de agenda</text>
+    <text x="395" y="256">Krijgt geen</text>
+    <text x="395" y="279">uitvoering</text>
+  </g>
+</svg>

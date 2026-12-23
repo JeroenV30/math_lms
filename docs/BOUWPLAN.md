@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 75 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 72 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 75 |
-| | **Totaal** | **75** |
+| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 72 |
+| | **Totaal** | **72** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Mens & maatschappij 08–10, het deel *Politiek en democratie*.
+De volgende batch is Mens & maatschappij 11–13, het deel *Recht en rechtsstaat*.
+
+## Afgerond · Politiek en democratie
+
+Mens & maatschappij 08–10 tellen samen 24 lessen, 98 oefeningen, 45 toetsvragen, drie diagrammen en een interactieve zetelverdeling.
+
+- 08 · [Macht en de staat](../content/domains/mens-en-maatschappij/modules/08-macht-en-de-staat/module.json). Je onderscheidt macht, gezag en legitimiteit en onderzoekt wie invloed heeft op de agenda en de uitvoering van besluiten.
+- 09 · [Democratie en verkiezingssystemen](../content/domains/mens-en-maatschappij/modules/09-democratie-en-verkiezingen/module.json). Je varieert de spreiding van stemmen over vijf districten en vergelijkt de zetelverdeling met de landelijke evenredige uitslag.
+- 10 · [Politiek gedrag en publieke opinie](../content/domains/mens-en-maatschappij/modules/10-politiek-gedrag-en-publieke-opinie/module.json). Je beoordeelt peilingen aan de hand van de steekproef, de vraagstelling en de onzekerheid van de uitkomst.
 
 ## Afgerond · Sociologie
 
