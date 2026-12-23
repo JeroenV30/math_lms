@@ -1,3 +1,5 @@
+import { audioPlayer } from './audio-player.js';
+
 export function pulsePattern(group) {
     return Array.from({ length: 12 }, (_, i) => ({
         index: i,
@@ -22,52 +24,16 @@ export function schedulePulses(context, pattern, tempo) {
         sound.start(at);
         sound.stop(at + 0.15);
     }
-    return { start, interval };
+    return { start, interval, length: pattern.length };
 }
 
 export function pulseGroups() {
-    // Audioknooppunten buiten de reactieve Alpine-proxy houden.
-    let active = null;
-    let frame = null;
     return {
         group: 3,
         tempo: 120,
-        running: false,
-        current: -1,
-        failed: false,
         get pattern() { return pulsePattern(this.group); },
-        async play() {
-            if (this.running) return;
-            this.failed = false;
-            this.running = true;
-            let context;
-            try {
-                context = new (window.AudioContext || window.webkitAudioContext)();
-                active = context;
-                await context.resume();
-                if (context !== active) return;
-                const { start, interval } = schedulePulses(context, this.pattern, this.tempo);
-                const tick = () => {
-                    const index = Math.floor((context.currentTime - start) / interval);
-                    if (index >= 12) return this.stop();
-                    this.current = index;
-                    frame = requestAnimationFrame(tick);
-                };
-                tick();
-            } catch {
-                if (context && context !== active) return;
-                this.stop();
-                this.failed = true;
-            }
-        },
-        stop() {
-            if (frame !== null) cancelAnimationFrame(frame);
-            frame = null;
-            active?.close().catch(() => {});
-            active = null;
-            this.running = false;
-            this.current = -1;
-        },
-        destroy() { this.stop(); },
+        ...audioPlayer(function (context) {
+            return schedulePulses(context, this.pattern, this.tempo);
+        }),
     };
 }

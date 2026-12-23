@@ -373,6 +373,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `byte-view` | Geen | Schakel acht bits om en lees de waarde binair, decimaal, hexadecimaal en als ASCII-teken. |
 | `search-steps` | Geen | Doorzoek een oplopende lijst lineair en binair en vergelijk per stap de bekeken getallen. |
 | `pulse-groups` | Geen | Beluister twaalf gelijke pulsen met een accent om de twee, drie of vier pulsen. Het tempo is instelbaar. |
+| `voice-entries` | Geen | Volg dezelfde melodie alleen, met een gelijktijdige octaafverdubbeling en met een tweede stem die twee tellen later inzet. |
 | `full-adder` | Geen | Stel twee invoerbits en de inkomende overdracht in en lees sombit, uitgaande overdracht en decimale som af. |
 | `threshold-table` | scores en labels, elk met puntkomma’s gescheiden. Gehele scores 0–100 en labels 0 of 1 | Varieer de beslisgrens en vergelijk fouten, precisie en recall. |
 | `supply-gap` | demand en wind (MW), hours (uur), store (leverbare MWh) en limits (MW invoer), de laatste twee als drie getallen gescheiden door puntkomma’s | Vergelijk de vermogensbalans en het energietekort van drie varianten bij verschillende windsituaties. |
