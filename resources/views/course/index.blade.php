@@ -10,7 +10,9 @@
             <li class="flex items-center gap-2"><x-status-icon status="started" /> bezig</li>
             <li class="flex items-center gap-2"><x-status-icon status="not_started" /> niet gestart</li>
             <li class="flex items-center gap-2"><x-status-icon status="mastered" /> beheerst</li>
-            <li class="flex items-center gap-2"><x-status-icon :planned="true" /> in voorbereiding</li>
+            @if ($course->availableModules()->count() < $course->modules()->count())
+                <li class="flex items-center gap-2"><x-status-icon :planned="true" /> in voorbereiding</li>
+            @endif
         </ul>
     </x-page-header>
 

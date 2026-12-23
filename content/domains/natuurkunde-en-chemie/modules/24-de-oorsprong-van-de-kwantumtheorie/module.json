@@ -3,10 +3,10 @@
   "slug": "de-oorsprong-van-de-kwantumtheorie",
   "title": "De oorsprong van de kwantumtheorie",
   "part": 8,
-  "status": "planned",
+  "status": "available",
   "historical_period": "1900 – 1927",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     10,
     22
@@ -18,5 +18,159 @@
   ],
   "core_question": "Waarom kon de klassieke natuurkunde de straling van een gloeiend voorwerp niet verklaren?",
   "summary": "Planck, Einstein en het foto-elektrisch effect, het atoommodel van Bohr en De Broglies materiegolven als antwoord op metingen die klassiek onbegrijpelijk waren.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt de piek van een zwartlichaamspectrum aan temperatuur koppelen en verklaren waarom Rayleigh en Jeans bij korte golflengten afwijken.",
+    "Je kunt fotonenergie, uittree-energie en remspanning verbinden en het effect van lichtintensiteit van dat van frequentie onderscheiden.",
+    "Je kunt met Bohrs energieniveaus een golflengte van het waterstofspectrum berekenen.",
+    "Je kunt een materiegolflengte uit een impuls of versnelspanning afleiden en vergelijken met een diffractiemeting.",
+    "Je kunt een lineair verband toetsen aan meetwaarden en hun onzekerheden, en een helling interpreteren in fysische eenheden.",
+    "Je kunt voorstellen en experimentele toetsen uit de vroege kwantumtheorie in hun historische volgorde plaatsen."
+  ],
+  "glossary": [
+    {
+      "term": "Zwart lichaam",
+      "definition": "Ideale absorber waarvan het spectrum van temperatuurstraling alleen afhangt van de absolute temperatuur."
+    },
+    {
+      "term": "Spectrale verdeling",
+      "definition": "Weergave van hoeveel vermogen of energie bij verschillende frequenties of golflengten hoort, per eenheid langs de gekozen schaal."
+    },
+    {
+      "term": "Ultravioletcatastrofe",
+      "definition": "Divergentie van de klassieke benadering van temperatuurstraling bij hoge frequenties."
+    },
+    {
+      "term": "Planckconstante",
+      "definition": "Natuurconstante $h$ die energie aan frequentie en impuls aan golflengte koppelt."
+    },
+    {
+      "term": "Foton",
+      "definition": "Lichtkwantum met een energie gelijk aan de Planckconstante maal de frequentie."
+    },
+    {
+      "term": "Uittree-energie",
+      "definition": "Minimale energie die nodig is om een elektron uit een bepaald materiaaloppervlak vrij te maken."
+    },
+    {
+      "term": "Remspanning",
+      "definition": "Grootte van het tegenwerkende potentiaalverschil waarbij ook de snelste foto-elektronen de verzamelelektrode juist niet meer bereiken."
+    },
+    {
+      "term": "Energieniveau",
+      "definition": "Toegestane energie van een gebonden kwantumtoestand."
+    },
+    {
+      "term": "De Broglie-golflengte",
+      "definition": "Golflengte die volgens $\\lambda=h/p$ hoort bij een impuls $p$."
+    },
+    {
+      "term": "Diffractie",
+      "definition": "Buiging en interferentie die tot een karakteristieke verdeling over richtingen kunnen leiden."
+    },
+    {
+      "term": "Elektronvolt",
+      "definition": "Energie die overeenkomt met de verandering bij het doorlopen van één volt door één elementaire lading."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Verschuivingswet van Wien",
+      "latex": "\\lambda_{\\mathrm{max}}T=b",
+      "usage": "Leid de temperatuur af uit de piek van een zwartlichaamspectrum per eenheid golflengte.",
+      "origin": "Wilhelm Wien, temperatuurstraling."
+    },
+    {
+      "name": "Fotonenergie",
+      "latex": "E_\\gamma=hf=\\frac{hc}{\\lambda}",
+      "usage": "Bepaal de wijze waarop de energie afhangt van frequentie of vacuümgolflengte.",
+      "origin": "De kwantumconstante van Planck en Einsteins lichtkwantum."
+    },
+    {
+      "name": "Foto-elektrische energiebalans",
+      "latex": "K_{\\mathrm{max}}=hf-\\phi=eU_{\\mathrm s}",
+      "usage": "Gebruik deze bovengrens wanneer het foton voldoende energie heeft om emissie te veroorzaken.",
+      "origin": "Einsteins foto-elektrische vergelijking en de elektrische remmeting."
+    },
+    {
+      "name": "Waterstofniveaus",
+      "latex": "E_n=-\\frac{13{,}6\\ \\text{eV}}{n^2}",
+      "usage": "Bereken op basis van een energieverschil een fotonenergie of ionisatiedrempel.",
+      "origin": "Bohrs model van waterstof, afgeronde hoofdstructuur."
+    },
+    {
+      "name": "Materiegolflengte",
+      "latex": "\\lambda=\\frac{h}{p}",
+      "usage": "Verbind de impuls van een elektron met zijn golflengte.",
+      "origin": "Louis de Broglies materiegolven."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een merkwaardig spectrum",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "temperatuurstraling",
+      "title": "Planck en temperatuurstraling",
+      "file": "02-temperatuurstraling.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "foto-elektrisch-effect",
+      "title": "Einstein en het foto-elektrisch effect",
+      "file": "03-foto-elektrisch-effect.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "bohr-en-spectra",
+      "title": "Bohr en het waterstofspectrum",
+      "file": "04-bohr-en-spectra.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "materiegolven",
+      "title": "De Broglie en golven van materie",
+      "file": "05-materiegolven.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van afleiding naar experiment",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "datapracticum",
+      "title": "Datapracticum met remspanningen",
+      "file": "07-datapracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "balmer-waterstoflijnen-1885",
+    "planck-energiekwanta-1900",
+    "einstein-lichtkwantum-1905",
+    "bohr-atoommodel-1913",
+    "millikan-foto-elektrisch-1916",
+    "de-broglie-materiegolven-1924",
+    "davisson-germer-elektronendiffractie-1927"
+  ],
+  "people": [
+    "johann-jakob-balmer",
+    "max-planck",
+    "albert-einstein",
+    "niels-bohr",
+    "robert-andrews-millikan",
+    "louis-de-broglie",
+    "clinton-davisson",
+    "lester-germer"
+  ]
 }

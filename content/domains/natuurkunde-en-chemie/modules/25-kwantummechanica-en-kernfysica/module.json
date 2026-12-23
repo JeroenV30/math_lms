@@ -3,10 +3,10 @@
   "slug": "kwantummechanica-en-kernfysica",
   "title": "Kwantummechanica en kernfysica",
   "part": 8,
-  "status": "planned",
-  "historical_period": "1925 – heden",
+  "status": "available",
+  "historical_period": "1903 – heden",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 240,
   "prerequisites": [
     23,
     24
@@ -17,7 +17,163 @@
     "nuclear-physics",
     "radioactivity"
   ],
-  "core_question": "Wat betekent het dat een deeltje niet tegelijk een scherpe plaats en snelheid heeft, en wat zit er in de atoomkern?",
-  "summary": "De golffunctie, de onzekerheidsrelatie van Heisenberg, radioactief verval en de bindingsenergie van kernen.",
-  "lessons": []
+  "core_question": "Hoe voorspel je met kwantumtoestanden wat je meet aan deeltjes, en hoe verklaar je binding en verval in een atoomkern?",
+  "summary": "Met de golffunctie en de onzekerheidsrelatie voorspel je uitkomsten van metingen aan één deeltje. Voor kernen bereken je de bindingsenergie en toets je een vervalmodel aan gesimuleerde tellingen.",
+  "learning_goals": [
+    "Je kunt uit een golffunctie een plaatskans afleiden en met de randvoorwaarden van een ideale doos energieniveaus vergelijken.",
+    "Je kunt de onzekerheidsrelatie gebruiken als ondergrens voor de gezamenlijke spreiding van plaats en impuls.",
+    "Je kunt uit nuclidenotatie de kernsamenstelling aflezen en uit consistente massa's de totale bindingsenergie en de binding per nucleon berekenen.",
+    "Je kunt alfa-, bètamin- en gammaverval onderscheiden en de dochterkern bepalen met een passende rekening voor lading en nucleonen.",
+    "Je kunt aantallen en activiteit met een exponentieel vervalmodel berekenen en de halveringstijd uit gesimuleerde tellingen schatten.",
+    "Je kunt met achtergrond en telonzekerheid twee modelvoorspellingen beoordelen en historische conclusies aan hun waarnemingen koppelen."
+  ],
+  "glossary": [
+    {
+      "term": "Golffunctie",
+      "definition": "Amplitude als functie van plaats die samen met de meetregel een kwantumtoestand beschrijft."
+    },
+    {
+      "term": "Kansdichtheid",
+      "definition": "Kans per lengte-eenheid in een eendimensionale plaatsverdeling. De oppervlakte boven een interval geeft de kans daar."
+    },
+    {
+      "term": "Randvoorwaarde",
+      "definition": "Eis aan een oplossing op de rand van het gebied waarin je het model toepast."
+    },
+    {
+      "term": "Energieniveau",
+      "definition": "Toegestane waarde van de energie bij een stationaire toestand."
+    },
+    {
+      "term": "Onzekerheidsrelatie",
+      "definition": "Ondergrens voor het product van de standaardafwijkingen van plaats en impuls in dezelfde richting."
+    },
+    {
+      "term": "Nuclide",
+      "definition": "Soort atoomkern met een bepaald protonental en neutronental, en zo nodig een bepaalde energietoestand."
+    },
+    {
+      "term": "Massadefect",
+      "definition": "Verschil tussen de totale rustmassa van de losse nucleonen en de rustmassa van de gebonden kern."
+    },
+    {
+      "term": "Bindingsenergie",
+      "definition": "Energie die je nodig hebt om een kern uiteen te halen in vrije nucleonen."
+    },
+    {
+      "term": "Halveringstijd",
+      "definition": "Tijd waarin het verwachte aantal moederkernen bij één constante vervalconstante halveert."
+    },
+    {
+      "term": "Activiteit",
+      "definition": "Verwacht aantal vervallen kernen per seconde, uitgedrukt in becquerel."
+    },
+    {
+      "term": "Achtergrondtelling",
+      "definition": "Registraties die niet van de onderzochte populatie afkomstig zijn."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Kansdichtheid",
+      "latex": "\\rho(x)=|\\psi(x)|^2",
+      "usage": "Bepaal daarna de oppervlakte onder de dichtheid over het gekozen interval.",
+      "origin": "De kansinterpretatie die Max Born in 1926 met verstrooiing verbond."
+    },
+    {
+      "name": "Energieniveaus in een ideale doos",
+      "latex": "E_n=\\frac{n^2h^2}{8mL^2}",
+      "usage": "Voor een niet-relativistisch deeltje tussen twee oneindig hoge wanden.",
+      "origin": "De randvoorwaarden selecteren golflengten en daarmee energieën."
+    },
+    {
+      "name": "Onzekerheidsrelatie",
+      "latex": "\\Delta x\\,\\Delta p_x\\geq\\frac{\\hbar}{2}",
+      "usage": "Gebruik standaardafwijkingen voor dezelfde richting en voorbereiding.",
+      "origin": "De kwantummechanica stelt een ondergrens aan het spreidingsproduct."
+    },
+    {
+      "name": "Bindingsenergie",
+      "latex": "E_{\\mathrm b}=\\Delta m\\,c^2",
+      "usage": "Gebruik het verschil tussen de massa's van de losse nucleonen en de kernmassa.",
+      "origin": "De massabalans als verschil tussen twee rustenergieën."
+    },
+    {
+      "name": "Radioactief verval",
+      "latex": "N(t)=N_0\\,2^{-t/T_{1/2}}",
+      "usage": "De tijd en halveringstijd hebben dezelfde eenheid.",
+      "origin": "Eenzelfde overlevingskans per gelijke tijdstap geeft een exponentiële wet."
+    },
+    {
+      "name": "Activiteit",
+      "latex": "\\mathcal A=\\lambda N",
+      "usage": "Vervalconstante in inverse seconde en activiteit in becquerel.",
+      "origin": "Het verwachte vervaltempo is evenredig met het aanwezige aantal moederkernen."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een publicatie uit Zürich",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "golffunctie-en-energieniveaus",
+      "title": "Van golffunctie naar energieniveaus",
+      "file": "02-golffunctie-en-energieniveaus.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "onzekerheidsrelatie",
+      "title": "Spreiding van plaats en impuls",
+      "file": "03-onzekerheidsrelatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "kernmassa-en-bindingsenergie",
+      "title": "Kernmassa en bindingsenergie",
+      "file": "04-kernmassa-en-bindingsenergie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "verval-en-activiteit",
+      "title": "Radioactief verval en activiteit",
+      "file": "05-verval-en-activiteit.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van activiteit en golven naar een kernmodel",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum",
+      "title": "Practicum met gesimuleerde tellingen",
+      "file": "07-practicum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Kernbegrippen en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "rutherford-soddy-radioactieve-verandering-1903",
+    "schrodinger-eigenwaarden-1926",
+    "born-kansinterpretatie-1926",
+    "heisenberg-onzekerheid-1927",
+    "chadwick-neutron-1932"
+  ],
+  "people": [
+    "ernest-rutherford",
+    "frederick-soddy",
+    "erwin-schrodinger",
+    "max-born",
+    "werner-heisenberg",
+    "james-chadwick"
+  ]
 }

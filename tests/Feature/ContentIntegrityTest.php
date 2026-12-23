@@ -36,6 +36,28 @@ class ContentIntegrityTest extends TestCase
         $this->assertSame([], app(ContentValidator::class)->validate()['errors']);
     }
 
+    public function test_broken_callout_markers_are_reported_with_their_line_numbers(): void
+    {
+        $copy = sys_get_temp_dir().'/lms-callouts-'.uniqid();
+        File::copyDirectory(__DIR__.'/../Fixtures/content', $copy);
+
+        try {
+            $file = $copy.'/domains/wiskunde/modules/01-tellen/02-theorie.md';
+            $markers = ":::example Titel\r\nTekst\r\n:::tip Tip\r\n:::  \r\n:::\r\n:::fout\r\n";
+            File::put($file, $markers.File::get($file)."\n:::example Zonder einde\n");
+            config(['course.content_path' => $copy]);
+            $this->app->forgetInstance(CourseRegistry::class);
+
+            $errors = implode("\n", app(ContentValidator::class)->validate()['errors']);
+            $this->assertStringContainsString('02-theorie.md: kader op regel 1 niet afgesloten voor regel 3.', $errors);
+            $this->assertStringContainsString('afsluiting zonder kader op regel 5.', $errors);
+            $this->assertStringContainsString('onbekend kader op regel 6.', $errors);
+            $this->assertMatchesRegularExpression('/kader op regel \d+ niet afgesloten\./', $errors);
+        } finally {
+            File::deleteDirectory($copy);
+        }
+    }
+
     public function test_choice_feedback_must_match_an_option_the_learner_can_select(): void
     {
         $copy = sys_get_temp_dir().'/lms-feedback-'.uniqid();

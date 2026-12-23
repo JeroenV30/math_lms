@@ -5,8 +5,8 @@
 <a href="{{ $domainService->url($domain) }}" {{ $attributes->class(['card group flex h-full gap-4 p-5 transition-colors hover:border-line-strong']) }}>
     <x-domain-monogram :domain="$domain" size="lg" />
     <span class="min-w-0 flex-1">
-        <span class="flex items-baseline justify-between gap-3">
-            <span class="font-serif text-lg font-semibold text-ink group-hover:underline">{{ $domain['name'] }}</span>
+        <span class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+            <span class="min-w-0 font-serif text-lg font-semibold text-ink [overflow-wrap:anywhere] group-hover:underline">{{ $domain['name'] }}</span>
             <x-domain-status :domain="$domain" />
         </span>
         <span class="mt-0.5 block text-xs tracking-wide text-muted">{{ implode(' · ', $domain['tagline'] ?? []) }}</span>

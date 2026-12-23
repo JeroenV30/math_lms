@@ -17,7 +17,7 @@
                         @endif
                     </div>
                 @endif
-                <ul class="grid gap-3 sm:grid-cols-2">
+                <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2">
                     @foreach ($group['domains'] as $domain)
                         <li><x-domain-card :domain="$domain" /></li>
                     @endforeach

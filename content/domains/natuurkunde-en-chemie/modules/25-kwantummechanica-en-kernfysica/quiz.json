@@ -1,0 +1,409 @@
+{
+  "title": "Hoofdstuktoets – Kwantummechanica en kernfysica",
+  "intro": "15 vragen over kwantumtoestanden, kernmassa en radioactief verval. Rond af zoals in de vraag staat.",
+  "questions": [
+    {
+      "id": "25-T01",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een genormaliseerde golffunctie heeft een knoop in het midden van een doos. Wat gebeurt er met de kansdichtheid op die plaats?",
+      "type": "choice",
+      "answer": "Die is daar nul.",
+      "choices": [
+        "Die bereikt noodzakelijk haar maximum.",
+        "Die is daar nul.",
+        "Die is daar negatief.",
+        "Die is daar gelijk aan één."
+      ],
+      "feedback": [
+        {
+          "answer": "Die bereikt noodzakelijk haar maximum.",
+          "message": "Een knoop heeft amplitude nul."
+        },
+        {
+          "answer": "Die is daar negatief.",
+          "message": "Een kansdichtheid is een absoluut kwadraat."
+        },
+        {
+          "answer": "Die is daar gelijk aan één.",
+          "message": "Eén is de totale kans over alle plaatsen."
+        }
+      ],
+      "solution": [
+        "Amplitude nul geeft een absoluut kwadraat van nul."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-T02",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Hoeveel neutronen heeft de nuclide $\\,{}^{26}_{12}\\mathrm{Mg}$? Geef het aantal neutronen.",
+      "type": "numeric",
+      "answer": 14,
+      "unit": "neutronen",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Dit is het protonental."
+        }
+      ],
+      "solution": [
+        "Trek 12 protonen af van 26 nucleonen."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-T03",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een ideale doos geldt $E_n=n^2 E_1$. De grondtoestand heeft $0{,}16\\ \\text{eV}$. Bereken het verschil tussen niveau 3 en niveau 1 in eV tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 1.28,
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.44,
+          "message": "Je hebt de energie van niveau 3 uitgerekend. Neem het verschil."
+        }
+      ],
+      "solution": [
+        "Niveau 3 heeft negenmaal de grondtoestandsenergie. Het verschil is $8\\times0{,}16\\ \\text{eV}$."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-T04",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een dochterkern bevat hetzelfde aantal nucleonen als de moederkern, maar één proton meer. Wat is een passende vervalwijze?",
+      "type": "choice",
+      "answer": "Bètaminverval.",
+      "choices": [
+        "Alfaverval.",
+        "Gammaovergang.",
+        "Emissie van een neutron.",
+        "Bètaminverval."
+      ],
+      "feedback": [
+        {
+          "answer": "Alfaverval.",
+          "message": "Met een alfadeeltje vertrekken vier nucleonen."
+        },
+        {
+          "answer": "Gammaovergang.",
+          "message": "De protonen veranderen bij een gammaovergang niet in aantal."
+        },
+        {
+          "answer": "Emissie van een neutron.",
+          "message": "Een neutron minder betekent een lager massagetal."
+        }
+      ],
+      "solution": [
+        "Een neutron verandert in een proton. Er komen een elektron en elektron-antineutrino vrij."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T05",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee geïdealiseerde voorbereidingen verschillen alleen in de plaatsstandaardafwijking. Voorbereiding B heeft een kleinere plaatsstandaardafwijking dan A. Wat staat daardoor vast?",
+      "type": "choice",
+      "answer": "Voor B is de ondergrens voor de impulsspreiding hoger.",
+      "choices": [
+        "Voor B is de ondergrens voor de impulsspreiding hoger.",
+        "Voor A en B moeten de impulsspreidingen hetzelfde zijn.",
+        "Voor B is de werkelijk gemeten impulsspreiding altijd hoger.",
+        "Voor B kan de impulsspreiding nul zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Voor A en B moeten de impulsspreidingen hetzelfde zijn.",
+          "message": "De twee ondergrenzen verschillen."
+        },
+        {
+          "answer": "Voor B is de werkelijk gemeten impulsspreiding altijd hoger.",
+          "message": "Een hogere ondergrens is geen volledige specificatie van de spreiding."
+        },
+        {
+          "answer": "Voor B kan de impulsspreiding nul zijn.",
+          "message": "Met een eindige plaatsstandaardafwijking blijft de ondergrens positief."
+        }
+      ],
+      "solution": [
+        "De ondergrens is omgekeerd evenredig met de plaatsstandaardafwijking. De werkelijke spreidingen kunnen beide boven hun ondergrens liggen."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ]
+    },
+    {
+      "id": "25-T06",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Rangschik de volgende publicaties in chronologische volgorde, de oudste eerst.",
+      "type": "order",
+      "answer": [
+        "Rutherfords en Soddy's onderzoek naar radioactieve verandering.",
+        "Borns kansinterpretatie voor de golffunctie bij botsingen.",
+        "Heisenbergs artikel over kwantummechanische onzekerheid.",
+        "Chadwicks brief over het bestaan van het neutron."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Borns kansinterpretatie voor de golffunctie bij botsingen.",
+            "Rutherfords en Soddy's onderzoek naar radioactieve verandering.",
+            "Heisenbergs artikel over kwantummechanische onzekerheid.",
+            "Chadwicks brief over het bestaan van het neutron."
+          ],
+          "message": "Het onderzoek naar spontane verandering van elementen kwam eerst."
+        }
+      ],
+      "solution": [
+        "Deze bijdragen verschenen in 1903, 1926, 1927 en 1932."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T07",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gesimuleerde populatie begint met 1440 moederkernen. De halveringstijd is $7\\ \\text{min}$. Hoeveel kernen verwacht het model na $21\\ \\text{min}$? Geef het aantal moederkernen.",
+      "type": "numeric",
+      "answer": 180,
+      "unit": "kernen",
+      "feedback": [
+        {
+          "answer": 480,
+          "message": "De factor drie is het aantal halveringen, niet de deler voor het aantal kernen."
+        }
+      ],
+      "solution": [
+        "Na drie opeenvolgende halveringen verwacht je $1440/8=180$ moederkernen."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T08",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor een toestand is $\\Delta x=0{,}25\\ \\text{nm}$. Gebruik $\\hbar/2=5{,}27\\times10^{-35}\\ \\text{J·s}$. Geef de minimumwaarde van $\\Delta p_x$ in eenheden van $10^{-25}\\ \\text{kg·m/s}$ tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 2.11,
+      "unit": "10⁻²⁵ kg·m/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.211,
+          "message": "Controleer de omzetting van 0,25 nm naar meter."
+        }
+      ],
+      "solution": [
+        "Deel $5{,}27\\times10^{-35}\\ \\text{J·s}$ door $2{,}5\\times10^{-10}\\ \\text{m}$."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ]
+    },
+    {
+      "id": "25-T09",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Gelijke meetvensters geven netto 880 en 110 registraties, bij een tijdsverschil van $24\\ \\text{min}$. Veronderstel één exponentiële component. Bereken de halveringstijd in minuten.",
+      "type": "numeric",
+      "answer": 8,
+      "unit": "min",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie is het aantal halveringen. Je zoekt de duur van één halvering."
+        }
+      ],
+      "solution": [
+        "De verhouding is $110/880=1/8$. Er zijn drie halveringen in 24 minuten."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T10",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Kern P heeft $A=4$ en $28\\ \\text{MeV}$ bindingsenergie. Kern Q heeft $A=6$ en $36\\ \\text{MeV}$. Welke vergelijking is juist?",
+      "type": "choice",
+      "answer": "P heeft de hoogste gemiddelde binding. Q heeft de hoogste totale binding.",
+      "choices": [
+        "Q heeft de hoogste gemiddelde binding en hoogste totale binding.",
+        "P heeft de hoogste totale binding en hoogste gemiddelde binding.",
+        "P heeft de hoogste gemiddelde binding. Q heeft de hoogste totale binding.",
+        "Beide hebben dezelfde gemiddelde binding."
+      ],
+      "feedback": [
+        {
+          "answer": "Q heeft de hoogste gemiddelde binding en hoogste totale binding.",
+          "message": "Deel elk totaal door het eigen massagetal."
+        },
+        {
+          "answer": "P heeft de hoogste totale binding en hoogste gemiddelde binding.",
+          "message": "Het totaal van Q ligt boven dat van P."
+        },
+        {
+          "answer": "Beide hebben dezelfde gemiddelde binding.",
+          "message": "De delingen door vier en zes geven verschillende gemiddelden."
+        }
+      ],
+      "solution": [
+        "Per nucleon geeft P $7\\ \\text{MeV}$ en Q $6\\ \\text{MeV}$. De totale binding van Q is $36\\ \\text{MeV}$ en ligt hoger."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-T11",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zes losse nucleonen hebben samen massa $6{,}0480\\ \\mathrm u$. De kale kern heeft massa $6{,}0120\\ \\mathrm u$. Gebruik $1\\ \\mathrm u\\,c^2\\approx931{,}5\\ \\text{MeV}$. Bereken de bindingsenergie per nucleon in MeV per nucleon tot op één decimaal.",
+      "type": "decimal",
+      "answer": 5.6,
+      "unit": "MeV per nucleon",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 33.5,
+          "message": "Dat is ongeveer de totale bindingsenergie. Deel daarna door zes."
+        }
+      ],
+      "solution": [
+        "Het defect is $0{,}0360\\ \\mathrm u$ en de totale binding ongeveer $33{,}53\\ \\text{MeV}$. Deel door zes voor circa $5{,}6\\ \\text{MeV}$ per nucleon."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-T12",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een gesimuleerd venster bevat 79 registraties. Voor negen even lange achtergrondvensters samen meet je 81. Neem de tellingen onafhankelijk en gebruik de poissonbenadering. Bereken de standaardonzekerheid van de nettotelling in registraties, tot op één decimaal.",
+      "type": "decimal",
+      "answer": 8.9,
+      "unit": "registraties",
+      "tolerance": 0.051,
+      "feedback": [
+        {
+          "answer": 12.6,
+          "message": "Je gebruikte het achtergrondtotaal als variantie van één achtergrondgemiddelde. Deel die variantie door 9²."
+        }
+      ],
+      "solution": [
+        "De ruwe variantie is ongeveer 79. Voor het achtergrondgemiddelde is zij $81/9^2=1$. De standaardonzekerheid is dus $\\sqrt{80}\\approx8{,}9$ registraties."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T13",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Orden de stappen om met de golfvorm in een ideale doos een mogelijke lijnenergie te voorspellen, van de ruimtelijke voorwaarden naar de voorspelling.",
+      "type": "order",
+      "answer": [
+        "Leg vast bij welke posities de golfvorm nul is.",
+        "Selecteer de golflengten die bij beide randvoorwaarden passen.",
+        "Bereken de energieën van de twee gekozen toestanden.",
+        "Neem het verschil tussen beide energieën."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Selecteer de golflengten die bij beide randvoorwaarden passen.",
+            "Leg vast bij welke posities de golfvorm nul is.",
+            "Bereken de energieën van de twee gekozen toestanden.",
+            "Neem het verschil tussen beide energieën."
+          ],
+          "message": "Je bepaalt eerst welke voorwaarden alle toegestane vormen moeten volgen."
+        }
+      ],
+      "solution": [
+        "De twee randen bepalen de mogelijke golflengten. De energie volgt per toestand, waarna het verschil een lijnenergie kan geven."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-T14",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Twee vervalmodellen voorspellen bij hetzelfde meetvenster 246 en 293 nettoregistraties. Je meet netto $241\\pm12$. De onzekerheid van de voorspellingen is verwaarloosbaar. Welke beoordeling klopt?",
+      "type": "choice",
+      "answer": "Het eerste model ligt binnen één opgegeven standaardonzekerheid.",
+      "choices": [
+        "Het tweede model past beter door zijn hogere voorspelling.",
+        "Het eerste model ligt binnen één opgegeven standaardonzekerheid.",
+        "Beide modellen liggen binnen één opgegeven standaardonzekerheid.",
+        "Het eerste model moet exact 241 voorspellen om te kunnen passen."
+      ],
+      "feedback": [
+        {
+          "answer": "Het tweede model past beter door zijn hogere voorspelling.",
+          "message": "Een hogere voorspelling geeft hier een grotere afwijking."
+        },
+        {
+          "answer": "Beide modellen liggen binnen één opgegeven standaardonzekerheid.",
+          "message": "Voor 293 is de afwijking 52 registraties."
+        },
+        {
+          "answer": "Het eerste model moet exact 241 voorspellen om te kunnen passen.",
+          "message": "Een toevalsmeting mag rond de voorspelling schommelen."
+        }
+      ],
+      "solution": [
+        "Het eerste verschil is vijf registraties. Het tweede verschil is 52 registraties en daarmee ruim vier standaardonzekerheden."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-T15",
+      "mode": "independent",
+      "difficulty": 5,
+      "question": "Een model van één exponentiële component met constante achtergrond geeft bij twee even lange vensters, $6\\ \\text{min}$ uit elkaar, ruwe tellingen van 540 en 165. De onafhankelijke achtergrondschatting is 40 per venster. Voorspel de ruwe telling nog eens $6\\ \\text{min}$ later, afgerond op een hele registratie.",
+      "type": "decimal",
+      "answer": 71,
+      "unit": "registraties",
+      "tolerance": 0.5,
+      "feedback": [
+        {
+          "answer": 31,
+          "message": "Dat is het afgeronde nettosignaal. Tel de achtergrond erbij op."
+        }
+      ],
+      "solution": [
+        "Netto geeft dit 500 en 125. De factor per tijdstap is 0,25. Verwacht vervolgens netto 31,25 en inclusief achtergrond 71,25 registraties."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    }
+  ]
+}

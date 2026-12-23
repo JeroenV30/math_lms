@@ -330,6 +330,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `ph-comparison` | Geen | Vergelijk de waterstofionactiviteit van twee monsters bij instelbare pH-waarden van 0 tot 14. |
 | `resistor-network` | Geen | Schakel twee ideale weerstanden (100–1000 Ω) in serie of parallel aan een instelbare ideale spanningsbron (1–12 V). |
 | `standing-wave` | Geen | Volg de som van twee tegengesteld lopende golven op een zelfgekozen plaats en tijd. Elke deelgolf heeft een amplitude van 1 cm. |
+| `light-clock` | Geen | Vergelijk een tik van een lichtklok in het ruststelsel van de klok en in het lab. Snelheden van 0 tot 0,95 c, een volledige tik duurt in het klokstelsel 2 ns. |
 | `ionisation` | `pairs` (acht paren zoals `Li,5.39,Na,5.14` gescheiden door `;`, in groepsvolgorde) | Vergelijk de eerste ionisatie-energie in eV van de elementen in periode 2 en 3. |
 | `stats` | `values` (bv. `"4; 6; 6; 7; 9"`) | Stippendiagram met gemiddelde, mediaan, modus en spreidingsbreedte; waarden toevoegen/verwijderen |
 | `powers` | `base`, `max` | Tabel van machten met groeibalken |

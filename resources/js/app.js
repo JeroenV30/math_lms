@@ -21,6 +21,7 @@ import { ionisation } from './visualisations/ionisation';
 import { phComparison } from './visualisations/ph-comparison';
 import { resistorNetwork } from './visualisations/resistor-network';
 import { standingWave } from './visualisations/standing-wave';
+import { lightClock } from './visualisations/light-clock';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -62,6 +63,7 @@ Alpine.data('ionisation', ionisation);
 Alpine.data('phComparison', phComparison);
 Alpine.data('resistorNetwork', resistorNetwork);
 Alpine.data('standingWave', standingWave);
+Alpine.data('lightClock', lightClock);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

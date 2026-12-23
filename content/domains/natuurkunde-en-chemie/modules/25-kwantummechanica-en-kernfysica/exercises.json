@@ -1,0 +1,932 @@
+{
+  "exercises": [
+    {
+      "id": "25-001",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een emissielijn heeft in een model een golflengte van $400\\ \\text{nm}$. Gebruik $hc\\approx1\\,240\\ \\text{eV·nm}$. Bereken de fotonenergie in eV, tot op één decimaal.",
+      "type": "decimal",
+      "answer": 3.1,
+      "unit": "eV",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.32,
+          "message": "Je hebt de deling omgekeerd. De energie neemt toe bij een kleinere golflengte."
+        }
+      ],
+      "solution": [
+        "De fotonenergie is $hc/\\lambda_\\mathrm{g}=1\\,240/400=3{,}1\\ \\text{eV}$."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ],
+      "hints": [
+        "De nanometers verdwijnen bij de deling."
+      ]
+    },
+    {
+      "id": "25-002",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Wat kun je rechtstreeks bepalen uit één gemeten emissielijn van een atoom?",
+      "type": "choice",
+      "answer": "Het energieverschil van twee niveaus.",
+      "choices": [
+        "De rustmassa van de kern.",
+        "De absolute energie van de begintoestand.",
+        "Het energieverschil van twee niveaus.",
+        "De afstand van het elektron tot de kern."
+      ],
+      "feedback": [
+        {
+          "answer": "De rustmassa van de kern.",
+          "message": "Een optische lijn koppelt het foton aan een energiekloof."
+        },
+        {
+          "answer": "De absolute energie van de begintoestand.",
+          "message": "De eindtoestand bepaalt mee hoe groot de kloof is."
+        },
+        {
+          "answer": "De afstand van het elektron tot de kern.",
+          "message": "Een spectrum geeft energieverschillen."
+        }
+      ],
+      "solution": [
+        "Een foton voert het verschil tussen de twee energieniveaus af."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-003",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "In een doos van $3{,}0\\ \\text{nm}$ passen drie halve golflengten naast elkaar. Bereken de bijbehorende golflengte in nm.",
+      "type": "decimal",
+      "answer": 2,
+      "unit": "nm",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Eén nanometer is de lengte van een halve golf."
+        }
+      ],
+      "solution": [
+        "Drie halve golven beslaan $3{,}0\\ \\text{nm}$. Eén volledige golf beslaat $2{,}0\\ \\text{nm}$."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ],
+      "hints": [
+        "Maak eerst de lengte van één halve golf."
+      ]
+    },
+    {
+      "id": "25-004",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke bewerking geeft de kansdichtheid bij een bekende golffunctie?",
+      "type": "choice",
+      "answer": "De absolute waarde van de amplitude kwadrateren.",
+      "choices": [
+        "De amplitude met het teken behouden.",
+        "De absolute waarde van de amplitude nemen.",
+        "De afgeleide van de amplitude nemen.",
+        "De absolute waarde van de amplitude kwadrateren."
+      ],
+      "feedback": [
+        {
+          "answer": "De amplitude met het teken behouden.",
+          "message": "Een amplitude kan ook negatief zijn."
+        },
+        {
+          "answer": "De absolute waarde van de amplitude nemen.",
+          "message": "Na de absolute waarde volgt nog het kwadraat."
+        },
+        {
+          "answer": "De afgeleide van de amplitude nemen.",
+          "message": "De afgeleide beschrijft de plaatselijke verandering."
+        }
+      ],
+      "solution": [
+        "Het absolute kwadraat is de kansdichtheid. De oppervlakte onder de kansdichtheid over het interval geeft de kans."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-005",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee intervallen in een plaatsverdeling hebben elk een kans van 20%. Het tweede interval is drie keer zo breed als het eerste. Hoe verhouden hun gemiddelde kansdichtheden zich?",
+      "type": "choice",
+      "answer": "In het eerste interval is die driemaal zo groot.",
+      "choices": [
+        "In het eerste interval is die driemaal zo groot.",
+        "In beide intervallen zijn ze even groot.",
+        "In het tweede interval is die driemaal zo groot.",
+        "De verhouding volgt uit de piekhoogten alleen."
+      ],
+      "feedback": [
+        {
+          "answer": "In beide intervallen zijn ze even groot.",
+          "message": "Gelijke kansen betekenen gelijke oppervlakten."
+        },
+        {
+          "answer": "In het tweede interval is die driemaal zo groot.",
+          "message": "Het bredere interval heeft dezelfde oppervlakte."
+        },
+        {
+          "answer": "De verhouding volgt uit de piekhoogten alleen.",
+          "message": "De gemiddelde dichtheid volgt uit kans gedeeld door breedte."
+        }
+      ],
+      "solution": [
+        "Kans is de oppervlakte onder de dichtheid. Voor dezelfde oppervlakte bij een derde van de breedte moet de gemiddelde hoogte driemaal zo groot zijn."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-006",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideaal deeltje in een doos heeft $E_1=0{,}28\\ \\text{eV}$ en $E_n=n^2E_1$. Bereken de energie van niveau 4 in eV, tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 4.48,
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.12,
+          "message": "De niveau-index komt in het kwadraat voor."
+        }
+      ],
+      "solution": [
+        "$4^2=16$. Vermenigvuldig $0{,}28\\ \\text{eV}$ met 16."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ],
+      "hints": [
+        "Bereken eerst het kwadraat van vier."
+      ]
+    },
+    {
+      "id": "25-007",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een doos geldt $E_n=n^2E_1$. Bij $E_1=0{,}540\\ \\text{eV}$ daalt het deeltje van niveau 4 naar niveau 3. Bereken het verschil in eV tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 3.78,
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 8.64,
+          "message": "Dat is de energie van het beginniveau. Trek ook de energie van het eindniveau af."
+        }
+      ],
+      "solution": [
+        "De niveaus zijn $16E_1$ en $9E_1$. Trek af. Het verschil is $7\\times0{,}540\\ \\text{eV}$."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ],
+      "hints": [
+        "Vergelijk de kwadraten van beide niveau-indices."
+      ]
+    },
+    {
+      "id": "25-008",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een deeltje heeft in een ideale doos bij breedte $L$ een grondtoestandsenergie van $0{,}81\\ \\text{eV}$. De breedte wordt $3L$ en de massa blijft gelijk. Bereken de nieuwe grondtoestandsenergie in eV tot op twee decimalen. Gebruik $E_1\\propto1/L^2$.",
+      "type": "decimal",
+      "answer": 0.09,
+      "unit": "eV",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.27,
+          "message": "Je hebt alleen door de breedtefactor gedeeld. Gebruik het kwadraat."
+        }
+      ],
+      "solution": [
+        "Het kwadraat van de breedte stijgt met factor 9. Deel $0{,}81\\ \\text{eV}$ door 9."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ],
+      "hints": [
+        "Bepaal eerst de verandering van de noemer."
+      ]
+    },
+    {
+      "id": "25-009",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de stappen voor het bepalen van een plaatskans uit een ongenormaliseerde golfvorm. Begin bij de bewerking van de amplitude en eindig met de kans voor het doelgebied.",
+      "type": "order",
+      "answer": [
+        "Neem het absolute kwadraat.",
+        "Bepaal de totale oppervlakte.",
+        "Deel de dichtheid door die totale oppervlakte.",
+        "Meet de oppervlakte in het doelgebied."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bepaal de totale oppervlakte.",
+            "Neem het absolute kwadraat.",
+            "Deel de dichtheid door die totale oppervlakte.",
+            "Meet de oppervlakte in het doelgebied."
+          ],
+          "message": "De oppervlakte voor de normalisatie hoort bij het absolute kwadraat van de amplitude."
+        }
+      ],
+      "solution": [
+        "Vorm eerst de dichtheid. Normaliseer daarna met de totale oppervlakte. De oppervlakte in het doelgebied is dan een kans."
+      ],
+      "topics": [
+        "quantum-mechanics"
+      ]
+    },
+    {
+      "id": "25-010",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij $\\Delta x=0{,}50\\ \\text{nm}$ geldt $\\Delta p_x\\geq\\hbar/(2\\Delta x)$. Neem $\\hbar/2=5{,}27\\times10^{-35}\\ \\text{J·s}$. Bereken de ondergrens in eenheden van $10^{-25}\\ \\text{kg·m/s}$, tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 1.05,
+      "unit": "10⁻²⁵ kg·m/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 2.11,
+          "message": "Je hebt met de volle waarde van ℏ gerekend."
+        }
+      ],
+      "solution": [
+        "Vervang $0{,}50\\ \\text{nm}$ door $5{,}0\\times10^{-10}\\ \\text{m}$. De deling geeft $1{,}054\\times10^{-25}\\ \\text{kg·m/s}$."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ],
+      "hints": [
+        "De opgegeven teller bevat de factor twee al."
+      ]
+    },
+    {
+      "id": "25-011",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Dezelfde voorbereiding levert bij een fijn afgestelde positiesensor een breed histogram op. Welke verdeling verdient onderzoek voordat je de breedte als toestandskenmerk uitlegt?",
+      "type": "choice",
+      "answer": "De positierespons van de sensor.",
+      "choices": [
+        "De verdeling van vervaltijden.",
+        "De positierespons van de sensor.",
+        "De verdeling van de totale massa.",
+        "De kansen die alle metingen optellen tot één."
+      ],
+      "feedback": [
+        {
+          "answer": "De verdeling van vervaltijden.",
+          "message": "Vervaltijden zijn hier geen verklaring voor de ruimtelijke resolutie."
+        },
+        {
+          "answer": "De verdeling van de totale massa.",
+          "message": "De totale massa kan gelijk zijn bij heel andere plaatsverdelingen."
+        },
+        {
+          "answer": "De kansen die alle metingen optellen tot één.",
+          "message": "Normalisatie blijft nodig maar bepaalt de resolutie van het apparaat niet."
+        }
+      ],
+      "solution": [
+        "De positierespons helpt bepalen welk deel van de gemeten breedte aan de registratie ligt."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ]
+    },
+    {
+      "id": "25-012",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Van een kwantumtoestand wordt de plaatsspreiding driemaal zo groot. De oude ondergrens voor de impulsspreiding was $2{,}70\\times10^{-25}\\ \\text{kg·m/s}$. Bereken de nieuwe ondergrens in eenheden van $10^{-25}\\ \\text{kg·m/s}$ tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 0.9,
+      "unit": "10⁻²⁵ kg·m/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 8.1,
+          "message": "Een bredere plaatsverdeling maakt de ondergrens lager."
+        }
+      ],
+      "solution": [
+        "De ondergrens varieert omgekeerd evenredig met de plaatsspreiding. Deel $2{,}70$ door drie."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ],
+      "hints": [
+        "Houd het minimale product constant."
+      ]
+    },
+    {
+      "id": "25-013",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Voor een toestand vind je $\\Delta x\\Delta p_x=1{,}1\\times10^{-34}\\ \\text{J·s}$. De ondergrens is $5{,}27\\times10^{-35}\\ \\text{J·s}$. Welk oordeel is juist?",
+      "type": "choice",
+      "answer": "Het product doorstaat de toets aan de ondergrens.",
+      "choices": [
+        "Het paar is onmogelijk door een te klein product.",
+        "De twee spreidingen moeten exact even groot zijn.",
+        "De meting bewijst dat alle voorspelde verdelingen kloppen.",
+        "Het product doorstaat de toets aan de ondergrens."
+      ],
+      "feedback": [
+        {
+          "answer": "Het paar is onmogelijk door een te klein product.",
+          "message": "Zet beide getallen op dezelfde macht van tien."
+        },
+        {
+          "answer": "De twee spreidingen moeten exact even groot zijn.",
+          "message": "De spreidingen hebben verschillende eenheden."
+        },
+        {
+          "answer": "De meting bewijst dat alle voorspelde verdelingen kloppen.",
+          "message": "De vergelijking toetst slechts één eigenschap van de verdelingen."
+        }
+      ],
+      "solution": [
+        "De waarneming geeft ruim tweemaal de ondergrens. Daarmee is aan deze ene noodzakelijke voorwaarde voldaan."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ]
+    },
+    {
+      "id": "25-014",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Beschrijf hoe je in een simulatie onderscheid maakt tussen een grof positierooster en een intrinsiek breed plaatsprofiel.",
+      "type": "text",
+      "answer": "Houd afwisselend de voorbereiding en het positiesysteem vast. Vergelijk de histogrammen.",
+      "min_length": 60,
+      "solution": [
+        "Gebruik één vaste toestand met een fijn en grof rooster om het effect van resolutie te isoleren. Varieer vervolgens de toestand bij een fijn rooster. Een spreiding die ook bij ideale resolutie in de verdeling zit, hoort bij de voorbereiding."
+      ],
+      "topics": [
+        "uncertainty-principle"
+      ]
+    },
+    {
+      "id": "25-015",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Bepaal het aantal neutronen in de nuclide $\\,{}^{37}_{17}\\mathrm{Cl}$. Geef het aantal neutronen.",
+      "type": "numeric",
+      "answer": 20,
+      "unit": "neutronen",
+      "feedback": [
+        {
+          "answer": 17,
+          "message": "17 is hier het aantal protonen."
+        }
+      ],
+      "solution": [
+        "$A$ telt protonen plus neutronen. Trek 17 af van 37."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ],
+      "hints": [
+        "Lees eerst het massagetal en het protonental."
+      ]
+    },
+    {
+      "id": "25-016",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke grootheid moet gelijk zijn voor twee isotopen van hetzelfde element?",
+      "type": "choice",
+      "answer": "Hun aantal protonen.",
+      "choices": [
+        "Hun aantal protonen.",
+        "Hun aantal nucleonen.",
+        "Hun totale bindingsenergie.",
+        "Hun aantal neutronen."
+      ],
+      "feedback": [
+        {
+          "answer": "Hun aantal nucleonen.",
+          "message": "Het verschil in neutronen kan het massagetal veranderen."
+        },
+        {
+          "answer": "Hun totale bindingsenergie.",
+          "message": "De totale bindingsenergie kan verschillen."
+        },
+        {
+          "answer": "Hun aantal neutronen.",
+          "message": "Isotopen van één element verschillen juist in het neutronental."
+        }
+      ],
+      "solution": [
+        "De plaats in het periodiek systeem wordt bepaald door het aantal protonen."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-017",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor een kern is de som van de losse nucleonenmassa's $4{,}032\\ \\mathrm u$. De kale kernmassa is $4{,}002\\ \\mathrm u$. Geef het massadefect in u tot op drie decimalen.",
+      "type": "decimal",
+      "answer": 0.03,
+      "unit": "u",
+      "tolerance": 0.0005,
+      "feedback": [
+        {
+          "answer": -0.03,
+          "message": "Trek de gebonden kernmassa af van de som voor de vrije nucleonen."
+        }
+      ],
+      "solution": [
+        "Het verschil is $4{,}032\\ \\mathrm u-4{,}002\\ \\mathrm u=0{,}030\\ \\mathrm u$."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ],
+      "hints": [
+        "Een gebonden kern heeft een lagere rustmassa."
+      ]
+    },
+    {
+      "id": "25-018",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kern heeft een massadefect van $0{,}0100\\ \\mathrm u$. Gebruik $1\\ \\mathrm u\\,c^2\\approx931{,}5\\ \\text{MeV}$. Bereken de bindingsenergie in MeV tot op twee decimalen.",
+      "type": "decimal",
+      "answer": 9.32,
+      "unit": "MeV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 93.15,
+          "message": "Je rekende met een tiende u. Controleer de nullen in het massadefect."
+        }
+      ],
+      "solution": [
+        "Vermenigvuldig $0{,}0100$ met $931{,}5\\ \\text{MeV}$. Dat geeft $9{,}315\\ \\text{MeV}$ vóór afronding."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ],
+      "hints": [
+        "De factor 931,5 zet een massa in u om naar rustenergie in MeV."
+      ]
+    },
+    {
+      "id": "25-019",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je telt de massa's van vrije protonen en neutronen op en trekt de massa van het neutrale atoom af. Waarom kan dat een fout geven bij het zoeken van een massadefect?",
+      "type": "choice",
+      "answer": "Je hebt het aantal elektronen in begin- en eindtoestand ongelijk gemaakt.",
+      "choices": [
+        "De neutronmassa verandert als je de eenheid u gebruikt.",
+        "Kernmassa's moeten altijd in kilogram worden opgegeven.",
+        "Je hebt het aantal elektronen in begin- en eindtoestand ongelijk gemaakt.",
+        "De atoommassa bevat het protonental in plaats van een massa."
+      ],
+      "feedback": [
+        {
+          "answer": "De neutronmassa verandert als je de eenheid u gebruikt.",
+          "message": "Omgerekende massa's vertegenwoordigen dezelfde fysieke grootheid."
+        },
+        {
+          "answer": "Kernmassa's moeten altijd in kilogram worden opgegeven.",
+          "message": "Je kunt kernmassa's rechtstreeks in u gebruiken."
+        },
+        {
+          "answer": "De atoommassa bevat het protonental in plaats van een massa.",
+          "message": "Een atoommassa representeert een rustmassa."
+        }
+      ],
+      "solution": [
+        "Voor een consistente massabalans moet je atoommassa's met bijbehorende elektronen of uitsluitend kale kernmassa's gebruiken."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-020",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een modelkern met $A=9$ heeft een totale bindingsenergie van $58{,}5\\ \\text{MeV}$. Bereken de bindingsenergie per nucleon in MeV per nucleon tot op één decimaal.",
+      "type": "decimal",
+      "answer": 6.5,
+      "unit": "MeV per nucleon",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 58.5,
+          "message": "Dit is de totale bindingsenergie, vóór de deling door het massagetal."
+        }
+      ],
+      "solution": [
+        "Deel $58{,}5\\ \\text{MeV}$ door negen nucleonen."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ],
+      "hints": [
+        "Gebruik alle nucleonen in de noemer."
+      ]
+    },
+    {
+      "id": "25-021",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een datablad geeft alleen de bindingsenergie per nucleon. Leg uit welke aanvullende gegevens je nodig hebt voor de energie om precies één neutron van een bepaalde kern los te maken.",
+      "type": "text",
+      "answer": "Vergelijk de beginkern met de specifieke restkern en een vrij neutron.",
+      "min_length": 60,
+      "solution": [
+        "De gemiddelde bindingsenergie geeft geen direct verschil voor verwijdering van één neutron. Gebruik de rustmassa van de beginkern, de rustmassa van de overblijvende kern en de rustmassa van een neutron. Bereken het verschil in rustenergie tussen de eind- en begintoestand."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-022",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kern met 88 protonen ondergaat één alfaverval. Geef het protonental van de dochterkern in protonen.",
+      "type": "numeric",
+      "answer": 86,
+      "unit": "protonen",
+      "feedback": [
+        {
+          "answer": 84,
+          "message": "Vier is het aantal uitgezonden nucleonen. Daarvan zijn er twee protonen."
+        }
+      ],
+      "solution": [
+        "De alfakern voert twee van de oorspronkelijke protonen af."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Een alfadeeltje heeft twee protonen en twee neutronen."
+      ]
+    },
+    {
+      "id": "25-023",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kern begint in een aangeslagen toestand en eindigt na emissie met hetzelfde massagetal en protonental. Welke emissie past bij deze terugval?",
+      "type": "choice",
+      "answer": "Een gammafoton.",
+      "choices": [
+        "Een alfadeeltje.",
+        "Een gammafoton.",
+        "Een bètamin-deeltje plus antineutrino.",
+        "Een vrij neutron."
+      ],
+      "feedback": [
+        {
+          "answer": "Een alfadeeltje.",
+          "message": "Alfaverval voert vier nucleonen af."
+        },
+        {
+          "answer": "Een bètamin-deeltje plus antineutrino.",
+          "message": "Bètaminverval verhoogt het protonental met één."
+        },
+        {
+          "answer": "Een vrij neutron.",
+          "message": "Neutronemissie verlaagt het massagetal met één."
+        }
+      ],
+      "solution": [
+        "Bij een gammaovergang verlaat een foton de kern, waardoor de interne energie daalt."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-024",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een simulatiewaarde begint op 720 moederkernen met een halveringstijd van $3\\ \\text{min}$. Hoeveel moederkernen verwacht je na $9\\ \\text{min}$? Geef het aantal kernen.",
+      "type": "numeric",
+      "answer": 90,
+      "unit": "kernen",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Delen door drie geeft niet drie opeenvolgende halveringen."
+        }
+      ],
+      "solution": [
+        "Negen minuten zijn drie halveringstijden. De reeks verwachte aantallen is $720, 360, 180, 90$."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Halveer bij iedere volledige halveringstijd."
+      ]
+    },
+    {
+      "id": "25-025",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een populatie behoudt volgens het exponentiële model na $18\\ \\text{h}$ precies $12{,}5\\%$ van de moederkernen. Geef de halveringstijd in uren.",
+      "type": "numeric",
+      "answer": 6,
+      "unit": "h",
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Na twee halveringen blijft 25% over."
+        }
+      ],
+      "solution": [
+        "Na drie halveringen resteert $1/8=12{,}5\\%$. Deel 18 uur door drie."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Druk het resterende deel als een macht van een half uit."
+      ]
+    },
+    {
+      "id": "25-026",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een simulatie geeft $600\\ \\text{Bq}$ bij de start en kent één halveringstijd van $8{,}0\\ \\text{min}$. Bereken de verwachte activiteit na $4{,}0\\ \\text{min}$ in Bq, afgerond op een hele Bq.",
+      "type": "decimal",
+      "answer": 424,
+      "unit": "Bq",
+      "tolerance": 0.5,
+      "feedback": [
+        {
+          "answer": 450,
+          "message": "Door lineair te interpoleren krijg je 450 Bq. Het model is exponentieel."
+        }
+      ],
+      "solution": [
+        "Vier minuten is een halve halveringstijd. Vermenigvuldig $600\\ \\text{Bq}$ met $1/\\sqrt 2$."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Gebruik een exponent van −0,5."
+      ]
+    },
+    {
+      "id": "25-027",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je meet bij gelijke vensters ruwe totalen 260, 140 en 80. Bij elke meting is de geschatte achtergrond 20. Welke uitleg past het best?",
+      "type": "choice",
+      "answer": "Het nettosignaal halveert per tijdstap.",
+      "choices": [
+        "Het signaal daalt netto telkens met 120.",
+        "De activiteit is constant gebleven.",
+        "Het nettosignaal halveert per tijdstap.",
+        "Het halveringsmodel geldt direct voor het ruwe totaal."
+      ],
+      "feedback": [
+        {
+          "answer": "Het signaal daalt netto telkens met 120.",
+          "message": "De nettoafname wordt kleiner met de tijd."
+        },
+        {
+          "answer": "De activiteit is constant gebleven.",
+          "message": "Ook na aftrek van de vaste achtergrond daalt het tempo."
+        },
+        {
+          "answer": "Het halveringsmodel geldt direct voor het ruwe totaal.",
+          "message": "De vaste achtergrond moet je eerst aftrekken."
+        }
+      ],
+      "solution": [
+        "De gecorrigeerde reeks is 240, 120, 60. De verhouding tussen opeenvolgende termen is een half."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-028",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet vier bijdragen in historische volgorde, de oudste eerst.",
+      "type": "order",
+      "answer": [
+        "Rutherford en Soddy publiceren over radioactieve verandering.",
+        "Schrödinger publiceert over kwantisering als eigenwaardeprobleem.",
+        "Heisenberg bespreekt plaats- en impulsonzekerheid.",
+        "Chadwick stelt het neutron voor."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schrödinger publiceert over kwantisering als eigenwaardeprobleem.",
+            "Rutherford en Soddy publiceren over radioactieve verandering.",
+            "Heisenberg bespreekt plaats- en impulsonzekerheid.",
+            "Chadwick stelt het neutron voor."
+          ],
+          "message": "Het onderzoek naar radioactieve verandering ging vooraf aan de golfmechanica."
+        }
+      ],
+      "solution": [
+        "De bijdragen dateren uit 1903, 1926, 1927 en 1932."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-029",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk bewijs ondersteunde in 1932 Chadwicks neutrale-deeltjesmodel?",
+      "type": "choice",
+      "answer": "Botsingsenergieën pasten beter bij overdracht door een neutraal deeltje.",
+      "choices": [
+        "Elke kern had evenveel protonen als neutronen.",
+        "De lijnen van waterstof versprongen door het nieuwe model.",
+        "De plaatsverdeling van elektronen bleek exact scherp.",
+        "Botsingsenergieën pasten beter bij overdracht door een neutraal deeltje."
+      ],
+      "feedback": [
+        {
+          "answer": "Elke kern had evenveel protonen als neutronen.",
+          "message": "Kernen kunnen verschillende proton- en neutronentallen hebben."
+        },
+        {
+          "answer": "De lijnen van waterstof versprongen door het nieuwe model.",
+          "message": "De doorslaggevende waarnemingen kwamen uit botsingen."
+        },
+        {
+          "answer": "De plaatsverdeling van elektronen bleek exact scherp.",
+          "message": "De ontdekking ging over een kernbestanddeel."
+        }
+      ],
+      "solution": [
+        "Een model met neutrale deeltjes van ongeveer de protonmassa paste samen met behoud van energie en impuls bij de botsingswaarnemingen."
+      ],
+      "topics": [
+        "nuclear-physics"
+      ]
+    },
+    {
+      "id": "25-030",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een willekeurig hoofdvenster levert 186 registraties. In 12 even lange achtergrondvensters tel je samen 300 registraties. Bereken het netto aantal registraties voor het hoofdvenster.",
+      "type": "numeric",
+      "answer": 161,
+      "unit": "registraties",
+      "feedback": [
+        {
+          "answer": 186,
+          "message": "Dit is de ruwe telling, met achtergrond."
+        }
+      ],
+      "solution": [
+        "De achtergrondschatting per venster is 25. Trek die af van 186."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Zet eerst de totale achtergrond om naar één venster."
+      ]
+    },
+    {
+      "id": "25-031",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gesimuleerd venster geeft $144$ registraties. Bij een poissonbenadering schat je de standaardonzekerheid van de ruwe telling met de wortel van de telling. Geef die standaardonzekerheid in registraties.",
+      "type": "numeric",
+      "answer": 12,
+      "unit": "registraties",
+      "feedback": [
+        {
+          "answer": 144,
+          "message": "De telling benadert de variantie. Neem de vierkantswortel voor de standaardonzekerheid."
+        }
+      ],
+      "solution": [
+        "$\\sqrt{144}=12$. Dit is de schatting voor één standaardonzekerheid."
+      ],
+      "topics": [
+        "radioactivity"
+      ],
+      "hints": [
+        "Welk kwadraat geeft 144?"
+      ]
+    },
+    {
+      "id": "25-032",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een nettotelling bij late tijden schommelt rond nul. Welke aanpak houdt rekening met de achtergrond en vermijdt dat je selectief alleen positieve schommelingen gebruikt?",
+      "type": "choice",
+      "answer": "Vergelijk de ruwe tellingen met voorspellingen inclusief achtergrond.",
+      "choices": [
+        "Vergelijk de ruwe tellingen met voorspellingen inclusief achtergrond.",
+        "Fit alleen de positieve nettotellingen op een logaritmische schaal.",
+        "Beschouw elk negatief nettoresultaat als exact nul verval.",
+        "Verhoog de achtergrondschatting totdat alle punten negatief zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Fit alleen de positieve nettotellingen op een logaritmische schaal.",
+          "message": "Verwijdering van de andere uitkomsten vertekent het late signaal."
+        },
+        {
+          "answer": "Beschouw elk negatief nettoresultaat als exact nul verval.",
+          "message": "Een achtergrondcorrectie kan toevallig onder nul uitkomen."
+        },
+        {
+          "answer": "Verhoog de achtergrondschatting totdat alle punten negatief zijn.",
+          "message": "Schat de achtergrond onafhankelijk."
+        }
+      ],
+      "solution": [
+        "Een voorspelling voor de ruwe telling kan direct aan alle punten worden getoetst."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-033",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Orden de analyse van één achtergrondgecorrigeerd meetpunt. Begin bij de beschikbare aparte achtergrondreeks en eindig met de vergelijking van meting en model.",
+      "type": "order",
+      "answer": [
+        "Schat de achtergrond per venster.",
+        "Trek de schatting van de ruwe hoofdtelling af.",
+        "Bereken de standaardonzekerheid van het nettoresultaat.",
+        "Vergelijk het resultaat en de onzekerheid met de voorspelling."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Trek de schatting van de ruwe hoofdtelling af.",
+            "Schat de achtergrond per venster.",
+            "Bereken de standaardonzekerheid van het nettoresultaat.",
+            "Vergelijk het resultaat en de onzekerheid met de voorspelling."
+          ],
+          "message": "Je hebt de achtergrondschatting nodig vóór je haar kunt aftrekken."
+        }
+      ],
+      "solution": [
+        "De achtergrond is een invoer voor de nettotelling. Na berekening van de onzekerheid kun je het verschil met het model beoordelen."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    },
+    {
+      "id": "25-034",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Hoe zou je in een simulatie bij lagere signaaltellingen de precisie van een schatting van de halveringstijd verbeteren? Benoem wat je aanpast en hoe telruis meespeelt.",
+      "type": "text",
+      "answer": "Simuleer herhaalde onafhankelijke reeksen of langere vensters en vergelijk voorspelde nettotellingen inclusief onzekerheid.",
+      "min_length": 60,
+      "solution": [
+        "Met onafhankelijke herhalingen groeit de totale telling sneller dan haar standaardonzekerheid, die ongeveer met de wortel groeit. Vergelijk de twee modellen over het hele tijdsbereik. Bij langere vensters gebruik je voor elk van de modellen de verwachte telling over het hele venster."
+      ],
+      "topics": [
+        "radioactivity"
+      ]
+    }
+  ]
+}

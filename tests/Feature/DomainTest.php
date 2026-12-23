@@ -151,12 +151,20 @@ class DomainTest extends TestCase
 
         $this->assertSame('available', $domains->stage($domains->find('wiskunde')));
         $this->assertSame('available', $domains->stage($domains->find('geschiedenis')));
+        $this->assertSame('available', $domains->stage($domains->find('natuurkunde-en-chemie')));
         $this->assertSame('building', $domains->stage($domains->find('biologie')));
         $this->assertSame('planned', $domains->stage(['id' => 'x', 'status' => 'planned']));
 
         // Controleer de kaart en de zijbalk ook als er meer modules verschijnen.
         $page = $this->get('/kaart')->assertOk()->assertSee('>in opbouw</span>', false)->assertDontSee('in voorbereiding');
         foreach ($domains->inSection('kennis') as $domain) {
+            if ($domains->isAvailable($domain)) {
+                $course = app(CourseRegistry::class)->for($domain['id']);
+                $this->assertNotEmpty($course->modules()->all());
+                $this->assertCount($course->modules()->count(), $course->availableModules(), $domain['id']);
+                $this->assertNull($domains->progressLabel($domain));
+            }
+
             if ($domains->stage($domain) !== 'building') {
                 continue;
             }

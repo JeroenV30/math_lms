@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 264" role="img" aria-labelledby="titel beschrijving">
+  <title id="titel">Eén tik van een lichtklok</title>
+  <desc id="beschrijving">De wagonploeg tekent een verticale retourweg. De baanploeg tekent dezelfde tik als twee schuine segmenten.</desc>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path fill="#3b5bdb" d="M0 0 10 5 0 10z"/></marker>
+    <marker id="as-pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path fill="#1f2933" d="M0 0 10 5 0 10z"/></marker>
+  </defs>
+  <rect x="1" y="1" width="598" height="262" rx="14" fill="#f7f9fc" stroke="#d7dee8"/>
+  <g font-family="system-ui, sans-serif" font-size="17" fill="#1f2933">
+
+    <text x="145" y="38" text-anchor="middle" font-weight="650">Wagonstelsel</text>
+    <text x="445" y="38" text-anchor="middle" font-weight="650">Baanstelsel</text>
+    <path d="M300 24V239" stroke="#d7dee8"/>
+    <g fill="none" stroke-width="3">
+      <path d="M138 169V85" stroke="#3b5bdb" marker-end="url(#pijl)"/>
+      <path d="M152 85V169" stroke="#3b5bdb" marker-end="url(#pijl)"/>
+      <path d="M340 173 434 79" stroke="#3b5bdb" marker-end="url(#pijl)"/>
+      <path d="M445 79 537 171" stroke="#3b5bdb" marker-end="url(#pijl)"/>
+      <path d="M342 224H548" stroke="#3b5bdb" marker-end="url(#pijl)"/>
+      <path d="M121 77h48m-48 103h48m250-108h42M319 180h42m157 0h42" stroke="#1f2933" stroke-width="5"/>
+      <path d="M175 79v99m265-95v94" stroke="#9c6b30" stroke-dasharray="4 5"/>
+    </g>
+    <text x="184" y="132">h</text>
+    <text x="450" y="132">h</text>
+    <text x="145" y="228" text-anchor="middle">Puls heen en terug</text>
+    <text x="340" y="204" text-anchor="middle">Vertrek</text>
+    <text x="540" y="204" text-anchor="middle">Terugkeer</text>
+    <text x="445" y="249" text-anchor="middle">Rijrichting</text>
+
+  </g>
+</svg>

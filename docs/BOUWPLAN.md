@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 114 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 111 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 36 |
+| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 33 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **114** |
+| | **Totaal** | **111** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 23–25, *Moderne natuurkunde*.
+De volgende batch is Aarde & ruimte 03–04, het begin van *Gesteenten en platentektoniek*.
+
+## Afgerond · Moderne natuurkunde
+
+Natuurkunde & chemie 23–25 tellen samen 24 lessen, 102 oefeningen, 45 toetsvragen en negen diagrammen. Alle 25 modules van het domein zijn nu beschikbaar.
+
+- 23 · [Speciale relativiteitstheorie](../content/domains/natuurkunde-en-chemie/modules/23-speciale-relativiteitstheorie/module.json). Met een interactieve lichtklok vergelijk je dezelfde tik in twee referentiestelsels. Je toetst tijdsdilatatie aan tellingen van muonen op twee hoogten.
+- 24 · [De oorsprong van de kwantumtheorie](../content/domains/natuurkunde-en-chemie/modules/24-de-oorsprong-van-de-kwantumtheorie/module.json). Je onderzoekt waarom de klassieke stralingstheorie tekortschiet en gebruikt de remspanning bij verschillende lichtfrequenties om de constante van Planck te schatten.
+- 25 · [Kwantummechanica en kernfysica](../content/domains/natuurkunde-en-chemie/modules/25-kwantummechanica-en-kernfysica/module.json). Je verbindt de golffunctie met de kans op een meetuitkomst en onderzoekt wat je uit radioactief verval en de bindingsenergie van kernen kunt afleiden.
 
 ## Afgerond · Licht en golven
 

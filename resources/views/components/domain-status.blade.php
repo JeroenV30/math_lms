@@ -8,5 +8,5 @@
 <span {{ $attributes->class([
     'badge',
     'border-success/30 text-success' => $stage === 'available',
-    'border-accent/30 text-accent' => $stage === 'starter',
+    'border-accent/30 text-accent' => $stage === 'building',
 ]) }}>{{ mb_strtolower($domains->stageLabel($domain)) }}</span>

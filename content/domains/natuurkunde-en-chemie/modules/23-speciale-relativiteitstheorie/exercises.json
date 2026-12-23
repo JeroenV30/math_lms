@@ -1,0 +1,874 @@
+{
+  "exercises": [
+    {
+      "id": "23-001",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een lichtgolf in vacuüm heeft golflengte $450\\ \\text{nm}$. Gebruik $c=3{,}00\\times10^8\\ \\text{m/s}$. Bereken de periode in femtoseconden, waarbij $1\\ \\text{fs}=10^{-15}\\ \\text{s}$.",
+      "solution": [
+        "Deel $4{,}50\\times10^{-7}\\ \\text{m}$ door $3{,}00\\times10^8\\ \\text{m/s}$.",
+        "De uitkomst $1{,}50\\times10^{-15}\\ \\text{s}$ komt overeen met $1{,}50\\ \\text{fs}$."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": 1.5,
+      "unit": "fs",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Voor één periode gebruik je één golflengte. Er is hier geen heen-en-terugweg."
+        }
+      ],
+      "tolerance": 0.01
+    },
+    {
+      "id": "23-002",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een interferometer vergelijkt twee coherente lichtbundels. Welke waarneming wijst rechtstreeks op een veranderd faseverschil tussen de bundels?",
+      "solution": [
+        "Een relatieve faseverandering verplaatst de plaatsen waar de bundels elkaar versterken of verzwakken."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": "Het streeppatroon verschuift.",
+      "choices": [
+        "Beide spiegels bewegen om dezelfde as.",
+        "Het streeppatroon verschuift.",
+        "De lichtbron wordt helderder.",
+        "De ontvanger telt de retourpulsen."
+      ],
+      "feedback": [
+        {
+          "answer": "Beide spiegels bewegen om dezelfde as.",
+          "message": "Dat beschrijft de draaiing van het instrument. Het effect op de fasen moet je nog meten."
+        },
+        {
+          "answer": "De lichtbron wordt helderder.",
+          "message": "Meer intensiteit kan de helderheid van alle strepen veranderen."
+        },
+        {
+          "answer": "De ontvanger telt de retourpulsen.",
+          "message": "Een telling van terugkerende pulsen geeft op zichzelf geen faseverschil."
+        }
+      ]
+    },
+    {
+      "id": "23-003",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een ethermodel voorspelt na rotatie vier tienden van een streepafstand verschuiving. De gemeten verschuiving blijft onder twee honderdsten. Welke conclusie past bij een instrument dat twee honderdsten kan onderscheiden?",
+      "solution": [
+        "De voorspelling ligt ruim boven de meetgrens en komt niet in de gegevens voor. Dat beperkt dit model met de gemaakte aannames."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": "De meting spreekt tegen het voorspelde effect van dit model.",
+      "choices": [
+        "De resolutie is te grof om de voorspelde verschuiving te zien.",
+        "De meting bepaalt de looptijd van licht voor één heenweg.",
+        "Elke theorie met een kleine richtingafwijking is uitgesloten.",
+        "De meting spreekt tegen het voorspelde effect van dit model."
+      ],
+      "feedback": [
+        {
+          "answer": "De resolutie is te grof om de voorspelde verschuiving te zien.",
+          "message": "De voorspelde verschuiving is twintig keer zo groot als de genoemde resolutie."
+        },
+        {
+          "answer": "De meting bepaalt de looptijd van licht voor één heenweg.",
+          "message": "Het instrument vergelijkt retourpaden."
+        },
+        {
+          "answer": "Elke theorie met een kleine richtingafwijking is uitgesloten.",
+          "message": "Afwijkingen onder de resolutie kunnen onzichtbaar blijven."
+        }
+      ]
+    },
+    {
+      "id": "23-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Tussen uitzending op klok A en ontvangst op klok B lees je $19\\ \\text{ns}$ verschil af. Klok B staat $3\\ \\text{ns}$ vóór op de gesynchroniseerde tijd. Wat is de gecorrigeerde looptijd in nanoseconden?",
+      "solution": [
+        "Breng de te hoge ontvangsttijd $3\\ \\text{ns}$ terug. Dan blijft $19\\ \\text{ns}-3\\ \\text{ns}=16\\ \\text{ns}$ over."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": 16,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 22,
+          "message": "De ontvangende klok staat voor. Een correctie verlaagt haar tijdstempel."
+        }
+      ]
+    },
+    {
+      "id": "23-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een lichtbron beweegt gelijkmatig naar rechts door een vacuüm en zendt naar rechts. Welke snelheid registreert een gesynchroniseerd meetsysteem dat links van de oorsprong stilstaat en de puls bij twee punten volgt?",
+      "solution": [
+        "Bij inertiale metingen in vacuüm is de snelheid van het licht onafhankelijk van de beweging van de bron."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": "De vacuümlichtsnelheid.",
+      "choices": [
+        "De vacuümlichtsnelheid.",
+        "De vacuümlichtsnelheid plus de bronsnelheid.",
+        "De vacuümlichtsnelheid min de bronsnelheid.",
+        "De bronsnelheid zonder enige verdere bijdrage."
+      ],
+      "feedback": [
+        {
+          "answer": "De vacuümlichtsnelheid plus de bronsnelheid.",
+          "message": "Deze optelling gebruikt de klassieke aanname over tijd."
+        },
+        {
+          "answer": "De vacuümlichtsnelheid min de bronsnelheid.",
+          "message": "De snelheid in vacuüm hangt volgens het postulaat niet van de bronsnelheid af."
+        },
+        {
+          "answer": "De bronsnelheid zonder enige verdere bijdrage.",
+          "message": "De bron geeft een referentie voor beweging. De uitgezonden puls plant zich voort met de vacuümlichtsnelheid."
+        }
+      ]
+    },
+    {
+      "id": "23-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee vast opgestelde detectoren in vacuüm staan $7{,}50\\ \\text{m}$ uiteen. De klok bij de tweede registreert ontvangst nadat de eerste een puls zendt. Gebruik $c=0{,}300\\ \\text{m/ns}$. Wat is de eenrichtingslooptijd in nanoseconden bij gesynchroniseerde klokken?",
+      "solution": [
+        "Deel $7{,}50\\ \\text{m}$ door $0{,}300\\ \\text{m/ns}$. Dat geeft $25{,}0\\ \\text{ns}$."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": 25,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 50,
+          "message": "De vraag betreft één traject van zender naar ontvanger."
+        }
+      ]
+    },
+    {
+      "id": "23-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een puls vertrekt bij A op $12\\ \\text{ns}$ en keert na directe reflectie bij een ten opzichte van A rustende spiegel terug op $70\\ \\text{ns}$. Op welke tijd in nanoseconden zet je de klok bij de spiegel voor het moment van reflectie?",
+      "solution": [
+        "De halve looptijd is $(70-12)\\ \\text{ns}/2=29\\ \\text{ns}$. Tel die op bij $12\\ \\text{ns}$ en krijg $41\\ \\text{ns}$."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": 41,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 29,
+          "message": "Je vindt de halve looptijd. Het resultaat moet een tijdstip op de klok zijn."
+        }
+      ]
+    },
+    {
+      "id": "23-008",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een echometing in vacuüm geeft een tijdsverschil van $210\\ \\text{ns}$ tussen uitzending en terugkeer. De spiegel staat stil en reflecteert direct. Hoe groot is de afstand in meters? Gebruik $c=0{,}300\\ \\text{m/ns}$.",
+      "solution": [
+        "Een enkele reis kost $105\\ \\text{ns}$. Dat geeft $105\\ \\text{ns}\\times0{,}300\\ \\text{m/ns}=31{,}5\\ \\text{m}$."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": 31.5,
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 63,
+          "message": "Bij een echo hebben de heenweg en terugweg beide bijgedragen aan de gemeten tijd."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "23-009",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet de stappen van het gelijkzetten van klok B door een echo bij klok A in de volgorde: van de eerste lokale registratie bij A tot de laatste verwerking. Beide klokken zijn in hetzelfde inertiaalstelsel op een vaste plaats.",
+      "solution": [
+        "A heeft beide tijdstempels nodig voordat het reflectietijdstip als midden kan worden berekend."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": [
+        "Noteer de uitzendtijd bij A.",
+        "Laat de puls direct bij B reflecteren.",
+        "Noteer de ontvangsttijd bij A.",
+        "Ken B het gemiddelde van beide tijdstippen toe."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Noteer de uitzendtijd bij A.",
+            "Noteer de ontvangsttijd bij A.",
+            "Laat de puls direct bij B reflecteren.",
+            "Ken B het gemiddelde van beide tijdstippen toe."
+          ],
+          "message": "De puls moet bij B weerkaatsen voordat hij bij A terugkeert."
+        }
+      ]
+    },
+    {
+      "id": "23-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Twee spiegels van een lichtklok staan $1{,}20\\ \\text{m}$ uit elkaar. Gebruik $c=0{,}300\\ \\text{m/ns}$. Wat is de duur in nanoseconden van één retourtik in het ruststelsel van de klok?",
+      "solution": [
+        "De totale afgelegde afstand is $2{,}40\\ \\text{m}$. Delen door $0{,}300\\ \\text{m/ns}$ geeft $8{,}00\\ \\text{ns}$."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": 8,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De puls gaat naar de andere spiegel en keert terug."
+        }
+      ]
+    },
+    {
+      "id": "23-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een sonde beweegt met $0{,}800c$. Bereken de lorentzfactor zonder eenheid, afgerond op twee decimalen.",
+      "solution": [
+        "De wortel van $1-0{,}800^2$ is $0{,}600$. Het omgekeerde is ongeveer $1{,}67$."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": 1.67,
+      "unit": "eenheidsloos",
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "De wortel staat in de noemer van de lorentzfactor."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "23-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bewegende klok bij een detector meet zelf $24{,}0\\ \\text{ns}$ tussen twee tikken. Snelheid van de detector ten opzichte van het lab is $0{,}600c$. Hoeveel nanoseconden kent het lab aan het interval toe?",
+      "solution": [
+        "Bij $0{,}600c$ is $\\gamma=1{,}250$. Vermenigvuldig de eigentijd met deze factor en vind $30{,}0\\ \\text{ns}$."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": 30,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 19.2,
+          "message": "Het lab meet de langere duur. Deel een labduur door de factor om de eigentijd terug te vinden."
+        }
+      ]
+    },
+    {
+      "id": "23-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bewegend zendertje gaat met constante snelheid door een lab. Waarnemers vergelijken het uitzenden van twee signalen bij de zender zelf. Welke registratie levert direct de eigentijd van dit paar?",
+      "solution": [
+        "Beide uitzendingen vinden op dezelfde plaats in het zenderstelsel plaats."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": "Twee lokale aflezingen van de zenderklok.",
+      "choices": [
+        "De ontvangsttijden op één vaste labdetector.",
+        "Twee tijden van gesynchroniseerde labklokken.",
+        "Twee lokale aflezingen van de zenderklok.",
+        "Een verschil tussen de afstanden naar de ontvanger."
+      ],
+      "feedback": [
+        {
+          "answer": "De ontvangsttijden op één vaste labdetector.",
+          "message": "Ontvangst op afstand geeft een ander paar gebeurtenissen."
+        },
+        {
+          "answer": "Twee tijden van gesynchroniseerde labklokken.",
+          "message": "De labklokken staan bij verschillende zenderposities."
+        },
+        {
+          "answer": "Een verschil tussen de afstanden naar de ontvanger.",
+          "message": "Dat verschil helpt de signaalvertraging bepalen."
+        }
+      ]
+    },
+    {
+      "id": "23-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Volgens een station duurt elke etappe van een heen-en-terugreis $5{,}00\\ \\text{jaar}$. De reiziger beweegt op beide etappes met snelheidsgrootte $0{,}600c$, omkeertijd verwaarloosd. Hoeveel jaar verstrijkt er bij de reiziger over de gehele reis?",
+      "solution": [
+        "De reiziger telt per etappe $5{,}00\\ \\text{jaar}\\times0{,}800=4{,}00\\ \\text{jaar}$. Voor twee etappes volgt $8{,}00\\ \\text{jaar}$."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": 8,
+      "unit": "jaar",
+      "feedback": [
+        {
+          "answer": 12.5,
+          "message": "Per etappe telt de bewegende klok minder dan de stationsklokken."
+        }
+      ]
+    },
+    {
+      "id": "23-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Twee klokken blijven op gelijke hoogte. Volgens de eerste klok beweegt de tweede gedurende een uur met $300\\ \\text{m/s}$. Welk tijdverschil past bij een schatting van het snelheidseffect?",
+      "solution": [
+        "$\\beta\\approx10^{-6}$ geeft over $3600\\ \\text{s}$ een correctie van ongeveer $1{,}8\\ \\text{ns}$."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": "Enkele nanoseconden.",
+      "choices": [
+        "Enkele milliseconden.",
+        "Enkele nanoseconden.",
+        "Ongeveer één seconde.",
+        "Precies nul doordat de snelheid constant is."
+      ],
+      "feedback": [
+        {
+          "answer": "Enkele milliseconden.",
+          "message": "Met een snelheid van ongeveer een miljoenste van $c$ is de relatieve correctie van de orde $10^{-12}$."
+        },
+        {
+          "answer": "Ongeveer één seconde.",
+          "message": "Een uur maal de kleine relatieve correctie geeft een veel kleiner getal."
+        },
+        {
+          "answer": "Precies nul doordat de snelheid constant is.",
+          "message": "Ook bij een constante snelheid kan het verschil tussen klokbanen meetbaar zijn."
+        }
+      ]
+    },
+    {
+      "id": "23-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een staaf met eigenlengte $50{,}0\\ \\text{m}$ beweegt met $0{,}800c$ evenwijdig aan haar lengte. Welke lengte meten gelijktijdige positiesensoren van de proefbaan in meters?",
+      "solution": [
+        "Vermenigvuldig $50{,}0\\ \\text{m}$ met $\\sqrt{1-0{,}800^2}=0{,}600$. De gemeten lengte is $30{,}0\\ \\text{m}$."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": 30,
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 83.3,
+          "message": "De eigenlengte behoort aan de stilstaande staaf. Delen door de lorentzfactor maakt de gemeten lengte kleiner."
+        }
+      ]
+    },
+    {
+      "id": "23-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een vaste sensor registreert een bewegend object met een tijdsverschil van $80{,}0\\ \\text{ns}$ tussen voor- en achterzijde. Gebruik $v=0{,}180\\ \\text{m/ns}$. Hoe groot is de lengte in het sensorstelsel in meters?",
+      "solution": [
+        "Vermenigvuldig $0{,}180\\ \\text{m/ns}$ met $80{,}0\\ \\text{ns}$ om $14{,}4\\ \\text{m}$ af te leiden."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": 14.4,
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Dat is de overeenkomstige eigenlengte. De vraag vraagt om de lengte ten opzichte van de vaste sensor."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "23-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor twee gebeurtenissen A en B geldt in het baanstelsel $t_B-t_A=0$ en $x_B-x_A=16{,}0\\ \\text{m}$. Een wagonstelsel beweegt langs $+x$ met $0{,}600c$. Gebruik $c=0{,}300\\ \\text{m/ns}$. Hoe groot is $t_B^\\prime-t_A^\\prime$ in nanoseconden?",
+      "solution": [
+        "De term $v\\Delta x/c^2=0{,}600(16{,}0\\ \\text{m})/(0{,}300\\ \\text{m/ns})=32{,}0\\ \\text{ns}$.",
+        "Vermenigvuldig $-32{,}0\\ \\text{ns}$ met $1{,}250$ voor $-40{,}0\\ \\text{ns}$."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": -40,
+      "unit": "ns",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Bij positieve snelheid en positief plaatsverschil telt de plaatsafhankelijke term met een minteken."
+        }
+      ]
+    },
+    {
+      "id": "23-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetploeg wil in haar eigen stelsel de lengte van een passerende staaf bepalen. Welke registratie voldoet direct aan de meetdefinitie?",
+      "solution": [
+        "Het verschil van de eindposities op één meettijd is de lengte."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": "Gelijktijdige plaatsen van de uiteinden in het meetstelsel.",
+      "choices": [
+        "Tijdstempels in het ruststelsel van de staaf.",
+        "Eén foto vanaf een willekeurige kijkhoek.",
+        "Plaatsen op willekeurige tijdstippen met dezelfde klok.",
+        "Gelijktijdige plaatsen van de uiteinden in het meetstelsel."
+      ],
+      "feedback": [
+        {
+          "answer": "Tijdstempels in het ruststelsel van de staaf.",
+          "message": "Gelijktijdigheid hoort bij het stelsel waarin de lengte wordt gemeten."
+        },
+        {
+          "answer": "Eén foto vanaf een willekeurige kijkhoek.",
+          "message": "De lichtlooptijden naar de camera kunnen per uiteinde verschillen."
+        },
+        {
+          "answer": "Plaatsen op willekeurige tijdstippen met dezelfde klok.",
+          "message": "Met een bewegende staaf kun je dan ook verplaatsing tussen beide tijdstippen meten."
+        }
+      ]
+    },
+    {
+      "id": "23-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee flitsen staan $12\\ \\text{m}$ uit elkaar en liggen $20\\ \\text{ns}$ uiteen volgens één meetnet. Gebruik $c=0{,}300\\ \\text{m/ns}$. Welke uitspraak is juist?",
+      "solution": [
+        "$c|\\Delta t|=6\\ \\text{m}$ blijft onder $|\\Delta x|=12\\ \\text{m}$. Het ruimtetijdinterval is negatief volgens $I=(c\\Delta t)^2-(\\Delta x)^2$."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": "Hun volgorde kan in een ander inertiaalstelsel omkeren.",
+      "choices": [
+        "Hun volgorde kan in een ander inertiaalstelsel omkeren.",
+        "Een lichtsignaal kan precies het paar verbinden.",
+        "Een trager signaal kan in die tijd de afstand afleggen.",
+        "De volgorde is dezelfde omdat beide flitsen een tijdstempel hebben."
+      ],
+      "feedback": [
+        {
+          "answer": "Een lichtsignaal kan precies het paar verbinden.",
+          "message": "In die tijd legt licht $6\\ \\text{m}$ af. Voor precies dit paar ontbreekt nog $6\\ \\text{m}$."
+        },
+        {
+          "answer": "Een trager signaal kan in die tijd de afstand afleggen.",
+          "message": "Zelfs licht komt maar tot $6\\ \\text{m}$."
+        },
+        {
+          "answer": "De volgorde is dezelfde omdat beide flitsen een tijdstempel hebben.",
+          "message": "Het verschil tussen beide tijdstempels verandert als de gebeurtenissen op verschillende plaatsen liggen."
+        }
+      ]
+    },
+    {
+      "id": "23-021",
+      "type": "order",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een staaf met bekende eigenlengte beweegt met $0{,}600c$ vlak langs één labdetector. Zet de berekeningsstappen voor de tijd tussen het passeren van de voor- en achterkant in werkvolgorde: van grootheid aanwijzen tot uitkomst in nanoseconden.",
+      "solution": [
+        "De passerende lengte bij de detector is gecontraheerd. De detector leest de tijd bij twee passages op één plek af."
+      ],
+      "topics": [
+        "spacetime"
+      ],
+      "answer": [
+        "Wijs de eigenlengte toe aan het ruststelsel van de staaf.",
+        "Bepaal de lorentzfactor van de relatieve snelheid.",
+        "Reken de eigenlengte om naar de lengte in het lab.",
+        "Deel de lablengte door de snelheid in meter per nanoseconde."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Wijs de eigenlengte toe aan het ruststelsel van de staaf.",
+            "Bepaal de lorentzfactor van de relatieve snelheid.",
+            "Deel de lablengte door de snelheid in meter per nanoseconde.",
+            "Reken de eigenlengte om naar de lengte in het lab."
+          ],
+          "message": "Gebruik bij delen door de snelheid eerst de lengte die bij de labdetector hoort."
+        }
+      ]
+    },
+    {
+      "id": "23-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een stilstaand systeem bewaart $1800\\ \\text{J}$ aan toegevoegde energie. Gebruik $c=3{,}00\\times10^8\\ \\text{m/s}$. Wat is de toename van de rustmassa in picogram? Neem $1\\ \\text{pg}=10^{-15}\\ \\text{kg}$.",
+      "solution": [
+        "Deel $1800\\ \\text{J}$ door $9{,}00\\times10^{16}\\ \\text{m}^2/\\text{s}^2$. De massa neemt toe met $2{,}00\\times10^{-14}\\ \\text{kg}$ of $20{,}0\\ \\text{pg}$."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": 20,
+      "unit": "pg",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Bij de omzetting van kilogram naar picogram vermenigvuldig je met $10^{15}$."
+        }
+      ]
+    },
+    {
+      "id": "23-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een geïsoleerde capsule ontlaadt een accu zich via een weerstand. Alle energie blijft binnen en de capsule blijft in rust. Wat gebeurt met de rustmassa van de hele capsule?",
+      "solution": [
+        "De totale energie van het geïsoleerde systeem in rust blijft gelijk."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": "De rustmassa blijft gelijk.",
+      "choices": [
+        "De massa groeit doordat de temperatuur stijgt.",
+        "De massa daalt door ontlading van de accu.",
+        "De rustmassa blijft gelijk.",
+        "De massa wordt pas bepaald als de capsule afkoelt."
+      ],
+      "feedback": [
+        {
+          "answer": "De massa groeit doordat de temperatuur stijgt.",
+          "message": "De chemisch opgeslagen energie neemt af met de hoeveelheid energie die als warmte achterblijft."
+        },
+        {
+          "answer": "De massa daalt door ontlading van de accu.",
+          "message": "Kijk naar de accu en warmte samen binnen de systeemgrens."
+        },
+        {
+          "answer": "De massa wordt pas bepaald als de capsule afkoelt.",
+          "message": "Ook in de warmere toestand kun je de totale rustenergie bepalen."
+        }
+      ]
+    },
+    {
+      "id": "23-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een deeltje met $E_0=320\\ \\text{MeV}$ beweegt met $0{,}600c$. Wat is zijn kinetische energie in MeV?",
+      "solution": [
+        "De lorentzfactor is $1{,}250$. Beweging voegt $(1{,}250-1)\\,320\\ \\text{MeV}=80\\ \\text{MeV}$ toe."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": 80,
+      "unit": "MeV",
+      "feedback": [
+        {
+          "answer": 400,
+          "message": "Dit is de totale energie. Trek de rustenergie af om de bewegingsenergie te vinden."
+        }
+      ]
+    },
+    {
+      "id": "23-025",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor een deeltje is $E_0=250\\ \\text{MeV}$ en $v=0{,}600c$. Bereken hoeveel MeV de klassieke formule $\\tfrac12(v/c)^2E_0$ lager uitkomt dan de relativistische bewegingsenergie.",
+      "solution": [
+        "Relativistisch volgt $0{,}250\\times250\\ \\text{MeV}=62{,}5\\ \\text{MeV}$. Klassiek volgt $0{,}180\\times250\\ \\text{MeV}=45{,}0\\ \\text{MeV}$.",
+        "Het verschil is $17{,}5\\ \\text{MeV}$."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": 17.5,
+      "unit": "MeV",
+      "feedback": [
+        {
+          "answer": 45,
+          "message": "Dit is de klassieke waarde zelf. Gevraagd is het verschil tussen de twee modellen."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "23-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat gebeurt er met de energie die een massief deeltje nodig heeft om verder te versnellen wanneer zijn snelheid steeds dichter bij de vacuümlichtsnelheid komt?",
+      "solution": [
+        "Bij een positieve massa heeft de kinetische energie dezelfde onbegrensde groei als de lorentzfactor."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": "De bewegingsenergie die bij de snelheid hoort groeit zonder bovengrens.",
+      "choices": [
+        "De bewegingsenergie vlakt af zodra de snelheid weinig verandert.",
+        "De bewegingsenergie die bij de snelheid hoort groeit zonder bovengrens.",
+        "De bewegingsenergie verdwijnt omdat de rustmassa naar nul gaat.",
+        "De rustenergie neemt toe en de bewegingsenergie blijft begrensd."
+      ],
+      "feedback": [
+        {
+          "answer": "De bewegingsenergie vlakt af zodra de snelheid weinig verandert.",
+          "message": "De noemer van de lorentzfactor kan steeds kleiner worden."
+        },
+        {
+          "answer": "De bewegingsenergie verdwijnt omdat de rustmassa naar nul gaat.",
+          "message": "De rustmassa blijft in dit model gelijk tijdens de versnelling."
+        },
+        {
+          "answer": "De rustenergie neemt toe en de bewegingsenergie blijft begrensd.",
+          "message": "De rustenergie is vast. De lorentzfactor vergroot de bewegingsenergie."
+        }
+      ]
+    },
+    {
+      "id": "23-027",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een gesloten capsule geeft bij afkoelen $450\\ \\text{J}$ af aan de omgeving. Een balans toont een afname van $0{,}01\\ \\text{g}$. Gebruik $c^2\\approx9\\times10^{16}\\ \\text{m}^2/\\text{s}^2$. Beoordeel of de afname door de energieoverdracht kan worden verklaard.",
+      "solution": [
+        "Het verwachte verschil is ongeveer $5\\times10^{-15}\\ \\text{kg}$, of $5\\times10^{-12}\\ \\text{g}$.",
+        "Een verandering van een honderdste gram is ongeveer twee miljard keer groter. Bij de massameting spelen dus andere effecten, bijvoorbeeld de invloed van temperatuur op de balans of luchtstroming."
+      ],
+      "topics": [
+        "energy"
+      ],
+      "answer": "Het energie-equivalent is veel kleiner dan de afname op de balans."
+    },
+    {
+      "id": "23-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een interferometerproef voorspelt $0{,}40$ streepafstand verschuiving na een kwartslag. Een meting begrenst de verschuiving op hoogstens een twintigste van die voorspelling. Geef de bovengrens in streepafstanden.",
+      "solution": [
+        "Bereken $0{,}40/20=0{,}020$ streepafstand."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": 0.02,
+      "unit": "streepafstand",
+      "feedback": [
+        {
+          "answer": 0.2,
+          "message": "Een twintigste betekent delen door twintig."
+        }
+      ],
+      "tolerance": 0.001
+    },
+    {
+      "id": "23-029",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet deze publicaties op jaar, met de oudste eerst.",
+      "solution": [
+        "De publicatiejaren zijn achtereenvolgens 1865, 1887, 1905 en 1963."
+      ],
+      "topics": [
+        "speed-of-light"
+      ],
+      "answer": [
+        "Maxwells dynamische veldtheorie",
+        "Interferometerproef van Michelson en Morley",
+        "Einsteins artikel over bewegende lichamen",
+        "Muontellingen van Frisch en Smith"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Interferometerproef van Michelson en Morley",
+            "Maxwells dynamische veldtheorie",
+            "Einsteins artikel over bewegende lichamen",
+            "Muontellingen van Frisch en Smith"
+          ],
+          "message": "Maxwells veldtheorie verscheen in 1865. De proef in Cleveland werd in 1887 gepubliceerd."
+        }
+      ]
+    },
+    {
+      "id": "23-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Muonen leggen $1800\\ \\text{m}$ af met een snelheid die je mag benaderen door $3{,}00\\times10^8\\ \\text{m/s}$. Welke looptijd geeft het aardse model in microseconden?",
+      "solution": [
+        "Deel $1800\\ \\text{m}$ door $3{,}00\\times10^8\\ \\text{m/s}$. De looptijd $6{,}00\\times10^{-6}\\ \\text{s}$ is $6{,}00\\ \\mu\\text{s}$."
+      ],
+      "topics": [
+        "special-relativity"
+      ],
+      "answer": 6,
+      "unit": "µs",
+      "feedback": [
+        {
+          "answer": 0,
+          "message": "De looptijd ligt op microsecondeschaal. Een afronding op gehele seconden verliest het resultaat."
+        }
+      ]
+    },
+    {
+      "id": "23-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een model voorspelt een overlevingsfractie $\\exp(-t/\\tau_0)$. Gebruik $t=4{,}40\\ \\mu\\text{s}$ en $\\tau_0=2{,}20\\ \\mu\\text{s}$. Hoeveel procent overleeft volgens het model? Rond af op één decimaal.",
+      "solution": [
+        "Bereken $\\exp(-2{,}00)\\approx 0{,}1353$. Dat is ongeveer $13{,}5\\%$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": 13.5,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 0.135,
+          "message": "Dat is een fractie. Voor een percentage vermenigvuldig je met honderd."
+        }
+      ],
+      "tolerance": 0.051
+    },
+    {
+      "id": "23-032",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoe groot is het netto aandeel muonen onderaan als percentage van bovenaan? Gebruik de oefengegevens in de tabel en rond af op één decimaal.",
+      "solution": [
+        "Netto blijven $450$ en $333$ tellingen per uur. De verhouding is $333/450=0{,}740$, dus $74{,}0\\%$."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": 74,
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 75,
+          "message": "Een verhouding van bruto tellingen laat de twee achtergrondbijdragen staan."
+        }
+      ],
+      "tolerance": 0.051,
+      "context": "| Locatie | Bruto per uur | Achtergrond per uur |\n|---|---:|---:|\n| Boven | 460 | 10 |\n| Onder | 345 | 12 |"
+    },
+    {
+      "id": "23-033",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een overlevingsfractie luidt $0{,}68\\pm0{,}03$. Een relativistisch model voorspelt $0{,}66$ en een model zonder tijdsdilatatie $0{,}08$. Welke uitspraak past bij deze gegevens?",
+      "solution": [
+        "De voorspelling van het relativistische model ligt dicht bij het centrum van de gemeten fractie. De andere waarde ligt ver buiten de opgegeven marge."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": "Binnen de genoemde marge past het relativistische model.",
+      "choices": [
+        "De marge omvat beide modeluitkomsten.",
+        "De onzekerheid sluit de relativistische waarde uit.",
+        "De meting bepaalt de werkelijke fractie precies.",
+        "Binnen de genoemde marge past het relativistische model."
+      ],
+      "feedback": [
+        {
+          "answer": "De marge omvat beide modeluitkomsten.",
+          "message": "De ondergrens van deze marge is $0{,}65$."
+        },
+        {
+          "answer": "De onzekerheid sluit de relativistische waarde uit.",
+          "message": "De voorspelling $0{,}66$ valt tussen $0{,}65$ en $0{,}71$."
+        },
+        {
+          "answer": "De meting bepaalt de werkelijke fractie precies.",
+          "message": "De meetwaarde heeft een expliciete marge."
+        }
+      ]
+    },
+    {
+      "id": "23-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Je beschikt over muontellingen van twee hoogten, uitgevoerd op verschillende dagen. Leg uit welke aanvullende gegevens je nodig hebt om een verschuivende detectorgevoeligheid te onderscheiden van een verschil in overleving.",
+      "solution": [
+        "Gebruik een stabiel en bekend kalibratiesignaal per reeks om te achterhalen of eenzelfde ingangssignaal anders wordt geregistreerd. Achtergrondmetingen en snelheidsselectie helpen de aantallen vergelijkbaar maken. Door metingen af te wisselen per hoogte kun je zoeken naar een tijdstrend die anders met de hoogte verward zou worden."
+      ],
+      "topics": [
+        "uncertainty"
+      ],
+      "answer": "Vergelijk kalibraties, achtergrondmetingen, meetduren, geselecteerde snelheden en herhaalde metingen per locatie."
+    }
+  ]
+}

@@ -3,10 +3,10 @@
   "slug": "speciale-relativiteitstheorie",
   "title": "Speciale relativiteitstheorie",
   "part": 8,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende en twintigste eeuw",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 205,
   "prerequisites": [
     6,
     22
@@ -16,7 +16,153 @@
     "spacetime",
     "speed-of-light"
   ],
-  "core_question": "Waarom moeten tijd en lengte opnieuw worden gedefinieerd als de lichtsnelheid voor iedereen gelijk is?",
-  "summary": "Het experiment van Michelson en Morley, de postulaten van Einstein, tijdsdilatatie, lengtecontractie en de equivalentie van massa en energie.",
-  "lessons": []
+  "core_question": "Hoe meten bewegende waarnemers tijd, lengte en energie als zij voor licht in vacuüm dezelfde snelheid vinden?",
+  "summary": "Van de interferometer van Michelson en Morley en Einsteins postulaten naar tijdsdilatatie, lengtecontractie, ruimtetijd en het verband tussen massa en energie.",
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Twee lichtpaden in Cleveland",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "referentiestelsels-en-postulaten",
+      "title": "Referentiestelsels en postulaten",
+      "file": "02-referentiestelsels-en-postulaten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "tijdsdilatatie",
+      "title": "Tijdsdilatatie",
+      "file": "03-tijdsdilatatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lengte-en-ruimtetijd",
+      "title": "Lengte en ruimtetijd",
+      "file": "04-lengte-en-ruimtetijd.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "massa-en-energie",
+      "title": "Massa en energie",
+      "file": "05-massa-en-energie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis",
+      "title": "Van interferometer naar deeltjesklok",
+      "file": "06-geschiedenis.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-muonen",
+      "title": "Datapracticum met muonen",
+      "file": "07-practicum-muonen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je legt uit welk richtingseffect Michelson en Morley zochten en wat hun interferentiemeting over dat model zegt.",
+    "Je kent gebeurtenissen coördinaten toe in een inertiaalstelsel en legt uit wat Einsteins postulaten voor klok- en lichtmetingen betekenen.",
+    "Je berekent tijdsdilatatie en lengtecontractie en wijst aan welk stelsel de eigentijd of eigenlengte meet.",
+    "Je beoordeelt gelijktijdigheid en mogelijke causale verbanden aan de hand van plaats- en tijdverschillen.",
+    "Je rekent met rustenergie en bewegingsenergie en controleert wanneer de klassieke energieberekening volstaat.",
+    "Je gebruikt muontellingen en meetonzekerheden om modelvoorspellingen met een experimentele overlevingsfractie te vergelijken."
+  ],
+  "glossary": [
+    {
+      "term": "Inertiaalstelsel",
+      "definition": "Referentiestelsel waarin een vrij testvoorwerp in rust blijft of rechtlijnig met constante snelheid beweegt."
+    },
+    {
+      "term": "Gebeurtenis",
+      "definition": "Iets dat op een bepaalde plaats en tijd plaatsvindt, zoals de registratie van een lichtpuls."
+    },
+    {
+      "term": "Wereldlijn",
+      "definition": "Het traject van een voorwerp of lichtpuls in de ruimtetijd."
+    },
+    {
+      "term": "Eigentijd",
+      "definition": "Tijd gemeten door één klok die langs beide gebeurtenissen gaat."
+    },
+    {
+      "term": "Eigenlengte",
+      "definition": "Lengte gemeten in het ruststelsel van het voorwerp."
+    },
+    {
+      "term": "Lorentzfactor",
+      "definition": "Dimensieloze factor $\\gamma=1/\\sqrt{1-v^2/c^2}$ voor een relatieve snelheid $v$."
+    },
+    {
+      "term": "Tijdsdilatatie",
+      "definition": "Een meetnet waarin een klok beweegt kent een langere duur toe aan een interval tussen twee tikken van die klok."
+    },
+    {
+      "term": "Lengtecontractie",
+      "definition": "Een gelijktijdige lengtemeting langs de bewegingsrichting geeft een kleinere lengte dan de eigenlengte."
+    },
+    {
+      "term": "Ruimtetijdinterval",
+      "definition": "Combinatie van plaats- en tijdverschil die bij een overstap tussen inertiaalstelsels gelijk blijft. In één ruimterichting gebruiken we $I=(c\\Delta t)^2-(\\Delta x)^2$."
+    },
+    {
+      "term": "Rustenergie",
+      "definition": "De totale energie $E_0=mc^2$ van een systeem gemeten in zijn ruststelsel."
+    },
+    {
+      "term": "Muon",
+      "definition": "Instabiel elementair deeltje dat onder andere ontstaat in de atmosfeer bij reacties van kosmische straling."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Lorentzfactor",
+      "latex": "\\gamma=\\frac{1}{\\sqrt{1-(v/c)^2}}",
+      "usage": "Bepaal de factor voor een gegeven relatieve snelheid.",
+      "origin": "Verschijnt bij de omzetting van plaats- en tijdmetingen tussen twee inertiaalstelsels."
+    },
+    {
+      "name": "Tijdsdilatatie",
+      "latex": "\\Delta t=\\gamma\\Delta\\tau",
+      "usage": "Vergelijk de duur tussen dezelfde twee tikken in het meetnet en op de klok.",
+      "origin": "Volgt bijvoorbeeld uit de schets van een lichtklok."
+    },
+    {
+      "name": "Lengtecontractie",
+      "latex": "L=\\frac{L_0}{\\gamma}",
+      "usage": "Meet de uiteinden langs de bewegingsrichting gelijktijdig in het meetstelsel.",
+      "origin": "Volgt uit de lorentztransformatie van de gelijktijdige plaatsmetingen."
+    },
+    {
+      "name": "Rustenergie",
+      "latex": "E_0=mc^2",
+      "usage": "Koppel de massa van een systeem aan zijn energie in rust.",
+      "origin": "In 1905 onderzocht Einstein de massa-afname van een voorwerp dat energie verliest."
+    },
+    {
+      "name": "Relativistische bewegingsenergie",
+      "latex": "K=(\\gamma-1)mc^2",
+      "usage": "Trek de rustenergie af van de totale relativistische energie.",
+      "origin": "De klassieke energie volgt als benadering voor kleine snelheid."
+    }
+  ],
+  "timeline": [
+    "michelson-morley-interferometer-1887",
+    "einstein-speciale-relativiteit-1905",
+    "einstein-massa-energie-1905",
+    "frisch-smith-muonen-1963"
+  ],
+  "people": [
+    "albert-michelson",
+    "edward-morley",
+    "albert-einstein"
+  ]
 }

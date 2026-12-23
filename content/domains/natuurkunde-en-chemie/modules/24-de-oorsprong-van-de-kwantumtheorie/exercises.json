@@ -1,0 +1,981 @@
+{
+  "exercises": [
+    {
+      "id": "24-001",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een kanaal van een spectrometer meet $8{,}4\\ \\text{mW}$ tussen 530 en 544 nm. Bereken het gemiddelde vermogen per golflengte-eenheid in mW/nm.",
+      "answer": 0.6,
+      "hints": [
+        "Bereken eerst hoe breed het meetkanaal is."
+      ],
+      "solution": [
+        "Het interval is $14\\ \\text{nm}$. Dan is $(8{,}4\\ \\text{mW})/(14\\ \\text{nm})=0{,}60\\ \\text{mW/nm}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "mW/nm",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 8.4,
+          "message": "Dit is het totale vermogen in het kanaal. Deel het door de breedte."
+        }
+      ]
+    },
+    {
+      "id": "24-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een spectrum lijkt aan de kortegolflengtezijde snel te dalen. Welke controle maakt onderscheid tussen een zwak bronsignaal en een detector die daar weinig gevoelig is?",
+      "answer": "Meet hoe de detector daar reageert op een bekende bron.",
+      "hints": [
+        "Welke reactie verwacht je op een bron waarvan je het signaal al kent?"
+      ],
+      "solution": [
+        "Met een referentiebron met bekende spectrale verdeling kun je de respons per golflengte bepalen."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "choices": [
+        "Verhoog de temperatuur en neem de hoogste waarde.",
+        "Meet met dezelfde instelling langer aan de onbekende bron.",
+        "Meet hoe de detector daar reageert op een bekende bron.",
+        "Schuif de meetpunten naar grotere golflengten."
+      ],
+      "feedback": [
+        {
+          "answer": "Verhoog de temperatuur en neem de hoogste waarde.",
+          "message": "Een andere temperatuur verandert zelf het spectrum van de bron."
+        },
+        {
+          "answer": "Meet met dezelfde instelling langer aan de onbekende bron.",
+          "message": "Langer meten kan ruis helpen verminderen, maar corrigeert de spectrale gevoeligheid niet."
+        },
+        {
+          "answer": "Schuif de meetpunten naar grotere golflengten.",
+          "message": "De golflengteschaal veranderen zegt niets over het rendement van de registratie."
+        }
+      ]
+    },
+    {
+      "id": "24-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Waarom benadert de kleine opening van een holte een zwart lichaam voor straling die van buiten invalt?",
+      "answer": "Binnenkomende straling treft herhaaldelijk de holtewand en ontsnapt zelden.",
+      "hints": [
+        "Volg een bundel die via het gat naar binnen gaat."
+      ],
+      "solution": [
+        "Bij herhaalde ontmoetingen met de wand neemt de kans op absorptie toe."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "choices": [
+        "De opening laat alleen infrarode straling door.",
+        "De opening wordt warmer dan de wand rond de opening.",
+        "Binnenkomende straling wordt meteen aan de rand teruggekaatst.",
+        "Binnenkomende straling treft herhaaldelijk de holtewand en ontsnapt zelden."
+      ],
+      "feedback": [
+        {
+          "answer": "De opening laat alleen infrarode straling door.",
+          "message": "Een klein gat in dit model werkt niet als een infraroodfilter."
+        },
+        {
+          "answer": "De opening wordt warmer dan de wand rond de opening.",
+          "message": "De benadering berust op absorptie in de holte. Een gat heeft geen eigen temperatuur."
+        },
+        {
+          "answer": "Binnenkomende straling wordt meteen aan de rand teruggekaatst.",
+          "message": "Sterke terugkaatsing naar buiten zou de opname van invallend licht juist beperken."
+        }
+      ]
+    },
+    {
+      "id": "24-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een zwart lichaam heeft $T=2500\\ \\text{K}$. Bereken de piekgolflengte in µm met $b=2898\\ \\mu\\text{m·K}$.",
+      "answer": 1.16,
+      "hints": [
+        "Deel de constante van Wien door de temperatuur."
+      ],
+      "solution": [
+        "$\\lambda_{\\mathrm{max}}=(2898\\ \\mu\\text{m·K})/(2500\\ \\text{K})\\approx1{,}16\\ \\mu\\text{m}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "µm",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 1159,
+          "message": "Dit getal is ongeveer de waarde in nm. Geef de gevraagde waarde in µm."
+        }
+      ]
+    },
+    {
+      "id": "24-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een ideale holte heeft een piekgolflengte van $966\\ \\text{nm}$ per eenheid golflengte. Gebruik $b=2{,}898\\times10^6\\ \\text{nm·K}$. Bereken $T$ in K.",
+      "answer": 3000,
+      "hints": [
+        "Herschrijf eerst de betrekking van Wien."
+      ],
+      "solution": [
+        "$T=b/\\lambda_{\\mathrm{max}}$. Neem $(2{,}898\\times10^6\\ \\text{nm·K})/(966\\ \\text{nm})=3000\\ \\text{K}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "K",
+      "tolerance": 1,
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Controleer het voorvoegsel bij de golflengte. De opgegeven constante gebruikt nanometers."
+        }
+      ]
+    },
+    {
+      "id": "24-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een gebruikte detector meet tussen 400 en 850 nm. Een zwart lichaam heeft $T=2000\\ \\text{K}$. Gebruik $b=2898\\ \\mu\\text{m·K}$. Waar ligt het maximum per eenheid golflengte?",
+      "answer": "Boven het bereik, bij ongeveer 1450 nm.",
+      "hints": [
+        "Reken eerst de piekpositie uit en vergelijk getallen met dezelfde eenheid."
+      ],
+      "solution": [
+        "$2898/2000=1{,}449$ in µm. Dat is $1449\\ \\text{nm}$, meer dan $850\\ \\text{nm}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "choices": [
+        "Binnen het bereik, dicht bij 725 nm.",
+        "Onder het bereik, bij ongeveer 1,45 nm.",
+        "Boven het bereik, bij ongeveer 1450 nm.",
+        "Bij 850 nm, omdat de hoogste uitlezing daar valt."
+      ],
+      "feedback": [
+        {
+          "answer": "Binnen het bereik, dicht bij 725 nm.",
+          "message": "Met dezelfde Wienconstante geeft 4000 K een piek rond 725 nm."
+        },
+        {
+          "answer": "Onder het bereik, bij ongeveer 1,45 nm.",
+          "message": "De uitkomst 1,45 staat in µm. Vermenigvuldig met duizend voor nm."
+        },
+        {
+          "answer": "Bij 850 nm, omdat de hoogste uitlezing daar valt.",
+          "message": "De grootste uitlezing binnen het bereik kan op de rand liggen terwijl de echte piek erbuiten ligt."
+        }
+      ]
+    },
+    {
+      "id": "24-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke waarneming spreekt de klassieke extrapolatie van Rayleigh en Jeans direct tegen?",
+      "answer": "De spectrale verdeling neemt naar zeer korte golflengten af.",
+      "hints": [
+        "Kies een uitspraak over het bereik waarin de modellen sterk van elkaar verschillen."
+      ],
+      "solution": [
+        "De klassieke verdeling stijgt daar sterk. De meting toont juist een daling."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "choices": [
+        "Een warmer zwart lichaam straalt in totaal meer uit.",
+        "Een langegolflengtemeting ligt dicht bij de klassieke voorspelling.",
+        "De meting geeft eenmaal een signaal bij een zichtbare golflengte.",
+        "De spectrale verdeling neemt naar zeer korte golflengten af."
+      ],
+      "feedback": [
+        {
+          "answer": "Een warmer zwart lichaam straalt in totaal meer uit.",
+          "message": "De richting van dit temperatuurverband toont de divergentie aan korte golflengten niet aan."
+        },
+        {
+          "answer": "Een langegolflengtemeting ligt dicht bij de klassieke voorspelling.",
+          "message": "Goede overeenstemming bij lange golflengten past bij de klassieke benadering daar."
+        },
+        {
+          "answer": "De meting geeft eenmaal een signaal bij een zichtbare golflengte.",
+          "message": "Een signaal op één golflengte toont de vorm aan de korte kant niet aan."
+        }
+      ]
+    },
+    {
+      "id": "24-008",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een resonator in Plancks model heeft frequentie $3{,}00\\times10^{14}\\ \\text{Hz}$. Gebruik $h=4{,}136\\times10^{-15}\\ \\text{eV·s}$. Bereken de energieafstand tussen opeenvolgende treden in eV.",
+      "answer": 1.24,
+      "hints": [
+        "De afstand tussen aangrenzende niveaus is één kwantum."
+      ],
+      "solution": [
+        "$\\Delta E=hf$ geeft ongeveer $1{,}24\\ \\text{eV}$. De seconden vallen weg tegen de hertz."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "eV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 2.48,
+          "message": "Dit komt overeen met twee energietreden. Tussen opeenvolgende niveaus telt één trede."
+        }
+      ]
+    },
+    {
+      "id": "24-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Monochromatisch licht boven de drempel valt op een fotobuis. Wat verwacht je bij meer lichtintensiteit en een geschikt ingestelde verzamelspanning in het enkel-fotonregime?",
+      "answer": "De fotostroom stijgt en de maximale elektronenenergie blijft gelijk.",
+      "hints": [
+        "Houd het aantal fotonen en de energie per foton uit elkaar."
+      ],
+      "solution": [
+        "Per seconde kunnen meer fotonen worden geabsorbeerd. Voor iedere absorptie blijft dezelfde fotonenergie beschikbaar."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "choices": [
+        "De fotostroom blijft gelijk en de maximale energie stijgt.",
+        "De fotostroom stijgt en de maximale elektronenenergie blijft gelijk.",
+        "Zowel de maximale energie als de fotostroom dalen.",
+        "Zowel de maximale energie als de fotostroom stijgen."
+      ],
+      "feedback": [
+        {
+          "answer": "De fotostroom blijft gelijk en de maximale energie stijgt.",
+          "message": "Elk foton heeft nog dezelfde frequentie. De energie per foton stijgt hierdoor niet."
+        },
+        {
+          "answer": "Zowel de maximale energie als de fotostroom dalen.",
+          "message": "Bij gelijke frequentie en geschikte verzamelspanning is een grotere fotonenflux geen reden voor deze afnamen."
+        },
+        {
+          "answer": "Zowel de maximale energie als de fotostroom stijgen.",
+          "message": "Een grotere fotonenflux zorgt voor meer mogelijke emissies. De energiebalans per elektron behoudt dezelfde bovengrens."
+        }
+      ]
+    },
+    {
+      "id": "24-010",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je wilt voor één belicht oppervlak de invloed van de frequentie op de remspanning meten. Welke omstandigheden houd je gelijk en welke uitlezing registreer je bij iedere frequentie?",
+      "answer": "Gebruik hetzelfde oppervlak en dezelfde geometrie. Bepaal de remspanning per frequentie met dezelfde stroomdrempel na achtergrondcorrectie.",
+      "hints": [
+        "Maak duidelijk wat je in het model wilt variëren en wat je wilt meten."
+      ],
+      "solution": [
+        "Verander de frequentie systematisch. Houd de toestand van het oppervlak en de geometrie gelijk, registreer de intensiteit en zorg voor voldoende signaal. Bepaal telkens de remspanning uit een stroom-spanningsreeks op dezelfde manier, met correctie voor donkere achtergrondstroom."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ]
+    },
+    {
+      "id": "24-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een foton heeft vacuümgolflengte $400\\ \\text{nm}$. Bereken de energie in eV met $hc=1240\\ \\text{eV·nm}$.",
+      "answer": 3.1,
+      "hints": [
+        "Controleer welke deling de eenheid eV geeft."
+      ],
+      "solution": [
+        "$E_\\gamma=hc/\\lambda=(1240\\ \\text{eV·nm})/(400\\ \\text{nm})=3{,}10\\ \\text{eV}$."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "unit": "eV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 0.323,
+          "message": "Je hebt de verhouding omgekeerd. Deel de gegeven energie-golflengtefactor door de golflengte."
+        }
+      ]
+    },
+    {
+      "id": "24-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Licht heeft frequentie $7{,}50\\times10^{14}\\ \\text{Hz}$. Gebruik $h=6{,}626\\times10^{-34}\\ \\text{J·s}$. Bereken de energie per foton in aJ, met $1\\ \\text{aJ}=10^{-18}\\ \\text{J}$.",
+      "answer": 0.497,
+      "hints": [
+        "Zet het energieproduct om van joule naar attojoule."
+      ],
+      "solution": [
+        "$hf=4{,}9695\\times10^{-19}\\ \\text{J}$, dus ongeveer $0{,}497\\ \\text{aJ}$."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "unit": "aJ",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 4.97,
+          "message": "De exponent hoort bij joule. Herleid eerst naar een veelvoud van tien tot de macht min achttien joule."
+        }
+      ]
+    },
+    {
+      "id": "24-013",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een foton van $3{,}55\\ \\text{eV}$ valt op een oppervlak met $\\phi=2{,}15\\ \\text{eV}$. Bereken de maximale kinetische energie van de elektronen in eV in het enkel-fotonmodel.",
+      "answer": 1.4,
+      "hints": [
+        "Welk deel van de energie is voor het verlaten van het oppervlak nodig?"
+      ],
+      "solution": [
+        "De fotonenergie betaalt eerst de uittree-energie. $K_{\\mathrm{max}}=(3{,}55-2{,}15)\\ \\text{eV}=1{,}40\\ \\text{eV}$."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "unit": "eV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 5.7,
+          "message": "De uittree-energie gaat van de beschikbare energie af."
+        }
+      ]
+    },
+    {
+      "id": "24-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Licht van $620\\ \\text{nm}$ valt op een metaal met uittree-energie $2{,}30\\ \\text{eV}$. Gebruik $hc=1240\\ \\text{eV·nm}$. Wat voorspelt het enkel-fotonmodel bij een verdubbeling van de intensiteit?",
+      "answer": "Er blijven te weinig eV per foton beschikbaar voor foto-emissie.",
+      "hints": [
+        "Bereken wat één foton bij de gekozen golflengte bijdraagt."
+      ],
+      "solution": [
+        "$1240/620=2{,}00$ in eV. Dat ligt onder $2{,}30\\ \\text{eV}$ en blijft gelijk bij hogere intensiteit."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "choices": [
+        "De maximale kinetische energie wordt 1,70 eV.",
+        "De negatieve kinetische energie blijft 0,30 eV groot.",
+        "Er blijven te weinig eV per foton beschikbaar voor foto-emissie.",
+        "Bij voldoende meettijd ontstaat een stroom met 0,30 eV per elektron."
+      ],
+      "feedback": [
+        {
+          "answer": "De maximale kinetische energie wordt 1,70 eV.",
+          "message": "Je hebt tweemaal de fotonenergie gebruikt. Verdubbelde intensiteit bij dezelfde frequentie geeft geen dubbele fotonenergie."
+        },
+        {
+          "answer": "De negatieve kinetische energie blijft 0,30 eV groot.",
+          "message": "Een negatief resultaat in de energiebalans betekent hier dat emissie uitblijft."
+        },
+        {
+          "answer": "Bij voldoende meettijd ontstaat een stroom met 0,30 eV per elektron.",
+          "message": "De benodigde energie ontbreekt bij iedere afzonderlijke absorptie in dit model."
+        }
+      ]
+    },
+    {
+      "id": "24-015",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Je wilt de maximale kinetische energie uit een gemeten stroom-spanningskromme bepalen. Zet de handelingen in volgorde van uitvoering, waarbij je eerst de donkere achtergrond bepaalt.",
+      "answer": [
+        "Meet de donkere achtergrondstroom.",
+        "Meet de stroom bij verschillende remspanningen met licht.",
+        "Bepaal waar het signaal de donkere achtergrond bereikt.",
+        "Vermenigvuldig de bijbehorende spanningsgrootte met de elementaire lading."
+      ],
+      "hints": [
+        "Welke uitlezing levert de spanningswaarde die je kunt omrekenen?"
+      ],
+      "solution": [
+        "De achtergrond is het referentieniveau. Zoek bij belichting waar dit niveau wordt bereikt en zet die remspanning om in energie."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Meet de donkere achtergrondstroom.",
+            "Bepaal waar het signaal de donkere achtergrond bereikt.",
+            "Meet de stroom bij verschillende remspanningen met licht.",
+            "Vermenigvuldig de bijbehorende spanningsgrootte met de elementaire lading."
+          ],
+          "message": "Je kunt pas een remspanning aflezen als de stroommetingen bij verschillende spanningen zijn gedaan."
+        }
+      ]
+    },
+    {
+      "id": "24-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een spectrum van verdund waterstof toont een rode en een violette emissielijn. Welke uitspraak geldt ongeacht welke lijn in totaal meer energie per seconde draagt?",
+      "answer": "Een foton uit de violette lijn heeft de grootste energie.",
+      "hints": [
+        "Gebruik de kleur om de frequenties te vergelijken."
+      ],
+      "solution": [
+        "De kortere golflengte van violet geeft een hogere frequentie en dus een hogere fotonenergie."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "choices": [
+        "Een foton uit de violette lijn heeft de grootste energie.",
+        "Een foton uit de rode lijn heeft de grootste energie.",
+        "De energie per foton is in beide lijnen gelijk.",
+        "De helderste lijn levert altijd de energierijkste fotonen."
+      ],
+      "feedback": [
+        {
+          "answer": "Een foton uit de rode lijn heeft de grootste energie.",
+          "message": "Rood heeft een langere golflengte en dus een lagere frequentie."
+        },
+        {
+          "answer": "De energie per foton is in beide lijnen gelijk.",
+          "message": "De lijnen komen van hetzelfde element, maar hun verschillende frequenties geven verschillende fotonenergieën."
+        },
+        {
+          "answer": "De helderste lijn levert altijd de energierijkste fotonen.",
+          "message": "De hoeveelheid ontvangen licht hangt ook af van het aantal fotonen."
+        }
+      ]
+    },
+    {
+      "id": "24-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een waterstoflijn heeft vacuümgolflengte $434\\ \\text{nm}$. Bereken het verschil tussen de betrokken niveaus in eV met $hc=1240\\ \\text{eV·nm}$.",
+      "answer": 2.86,
+      "hints": [
+        "De lijnpositie bepaalt de fotonenergie."
+      ],
+      "solution": [
+        "De fotonenergie is het niveauverschil in het gebruikte model. Deel $1240\\ \\text{eV·nm}$ door $434\\ \\text{nm}$ voor ongeveer $2{,}86\\ \\text{eV}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "eV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 0.35,
+          "message": "Je hebt de verhouding omgedraaid. De berekening moet energie als eenheid hebben."
+        }
+      ]
+    },
+    {
+      "id": "24-018",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voor waterstof geldt in het Bohrmodel $E_n=-13{,}6\\ \\text{eV}/n^2$. De ionisatiegrens is $0\\ \\text{eV}$. Hoeveel energie is minimaal nodig voor ionisatie uit $n=3$? Geef het antwoord in eV.",
+      "answer": 1.51,
+      "hints": [
+        "Neem het verschil tussen de vrije en de gebonden toestand."
+      ],
+      "solution": [
+        "$E_3\\approx-1{,}51\\ \\text{eV}$. Trek de beginenergie af van $0\\ \\text{eV}$ om ongeveer $1{,}51\\ \\text{eV}$ te vinden."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "eV",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": -1.51,
+          "message": "Dit is de energie van de gebonden toestand ten opzichte van de grens. De toe te voegen energie is positief."
+        }
+      ]
+    },
+    {
+      "id": "24-019",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waterstof gaat van $E_4=-0{,}850\\ \\text{eV}$ naar $E_2=-3{,}40\\ \\text{eV}$. Bereken de vacuümgolflengte van het uitgezonden foton in nm met $hc=1240\\ \\text{eV·nm}$.",
+      "answer": 486,
+      "hints": [
+        "Bereken eerst een positief verschil tussen de energieniveaus."
+      ],
+      "solution": [
+        "Het energieverschil is $2{,}55\\ \\text{eV}$. Deel $1240\\ \\text{eV·nm}$ door dat verschil en vind ongeveer $486\\ \\text{nm}$."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "unit": "nm",
+      "tolerance": 0.6,
+      "feedback": [
+        {
+          "answer": -486,
+          "message": "Het foton krijgt een positieve energie. Neem het hogere niveau min het lagere."
+        }
+      ]
+    },
+    {
+      "id": "24-020",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Waterstof heeft niveaus $E_n=-13{,}6\\ \\text{eV}/n^2$. Orden de emissieovergangen van kortste naar langste vacuümgolflengte.",
+      "answer": [
+        "$n=5$ naar $n=2$",
+        "$n=4$ naar $n=2$",
+        "$n=3$ naar $n=2$",
+        "$n=4$ naar $n=3$"
+      ],
+      "hints": [
+        "Orden eerst op energieverschil en vertaal dat naar golflengte."
+      ],
+      "solution": [
+        "De energieverschillen zijn respectievelijk ongeveer 2,86 eV, 2,55 eV, 1,89 eV en 0,66 eV. De kortste golflengte hoort bij het grootste verschil."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "$n=4$ naar $n=3$",
+            "$n=3$ naar $n=2$",
+            "$n=4$ naar $n=2$",
+            "$n=5$ naar $n=2$"
+          ],
+          "message": "Deze volgorde loopt van lang naar kort. Een groter niveauverschil geeft een kortere golflengte."
+        }
+      ]
+    },
+    {
+      "id": "24-021",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een losse emissielijn wordt gemeten bij $(655\\pm4)\\ \\text{nm}$. De voorspelde rode Balmerlijn ligt bij $656\\ \\text{nm}$. Geef een conclusie met de onzekerheid en beschrijf één extra controle voor identificatie van waterstof.",
+      "answer": "656 nm valt in de meetmarge. Zoek ook naar voorspelde andere Balmerlijnen in hetzelfde spectrum.",
+      "hints": [
+        "Vergelijk eerst de voorspelling met de hele opgegeven meetmarge."
+      ],
+      "solution": [
+        "De marge loopt van $651\\ \\text{nm}$ tot $659\\ \\text{nm}$. Daar ligt de berekende lijn in. De waarneming is verenigbaar met waterstof. Controleer of andere karakteristieke lijnen, zoals rond $486\\ \\text{nm}$, op de juiste plek aanwezig zijn en of je instrument daar gevoelig is."
+      ],
+      "topics": [
+        "quantum-origins"
+      ]
+    },
+    {
+      "id": "24-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een elektron heeft impuls $4{,}00\\times10^{-24}\\ \\text{kg·m/s}$. Bereken zijn de Broglie-golflengte in nm. Gebruik $h=6{,}626\\times10^{-34}\\ \\text{J·s}$.",
+      "answer": 0.166,
+      "hints": [
+        "Controleer na de deling de omzetting van meter naar nanometer."
+      ],
+      "solution": [
+        "$h/p\\approx1{,}66\\times10^{-10}\\ \\text{m}=0{,}166\\ \\text{nm}$. Gebruik $\\text{J·s}=\\text{kg·m}^2/\\text{s}$."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "unit": "nm",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 1.66,
+          "message": "Deze waarde is tienmaal te groot. Eén nanometer is tien tot de macht min negen meter."
+        }
+      ]
+    },
+    {
+      "id": "24-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De impuls van een elektron wordt driemaal zo groot. Wat gebeurt er met zijn de Broglie-golflengte?",
+      "answer": "De golflengte wordt driemaal zo klein.",
+      "hints": [
+        "Controleer wat er in de noemer van de vergelijking staat."
+      ],
+      "solution": [
+        "Volgens $\\lambda=h/p$ is de golflengte omgekeerd evenredig met de impuls."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "choices": [
+        "De golflengte wordt driemaal zo groot.",
+        "De golflengte daalt met een factor negen.",
+        "De golflengte blijft gelijk doordat de massa gelijk blijft.",
+        "De golflengte wordt driemaal zo klein."
+      ],
+      "feedback": [
+        {
+          "answer": "De golflengte wordt driemaal zo groot.",
+          "message": "De impuls staat in de noemer van de golflengterelatie."
+        },
+        {
+          "answer": "De golflengte daalt met een factor negen.",
+          "message": "Een kwadraat komt voor in de niet-relativistische uitdrukking voor kinetische energie. De golflengterelatie zelf gebruikt de eerste macht van de impuls."
+        },
+        {
+          "answer": "De golflengte blijft gelijk doordat de massa gelijk blijft.",
+          "message": "De golflengte hangt af van de impuls. Die kan veranderen bij gelijkblijvende massa."
+        }
+      ]
+    },
+    {
+      "id": "24-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een elektron versnelt vanuit rust door $36{,}0\\ \\text{V}$. Bereken zijn niet-relativistische de Broglie-golflengte in nm. Gebruik $e=1{,}602\\times10^{-19}\\ \\text{C}$, $m_{\\mathrm e}=9{,}11\\times10^{-31}\\ \\text{kg}$ en $h=6{,}626\\times10^{-34}\\ \\text{J·s}$.",
+      "answer": 0.204,
+      "hints": [
+        "Zet spanning om in energie en gebruik die om de impuls te berekenen."
+      ],
+      "solution": [
+        "$K=eU\\approx5{,}77\\times10^{-18}\\ \\text{J}$. Neem $p=\\sqrt{2m_{\\mathrm e}K}\\approx3{,}24\\times10^{-24}\\ \\text{kg·m/s}$. Dan is $h/p\\approx2{,}04\\times10^{-10}\\ \\text{m}=0{,}204\\ \\text{nm}$."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "unit": "nm",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 0.289,
+          "message": "Controleer de factor twee in de relatie tussen kinetische energie en het kwadraat van de impuls."
+        }
+      ]
+    },
+    {
+      "id": "24-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een opstelling stijgt de versnelspanning van de elektronenbundel van 20 V naar 80 V. Hoe verandert zijn de Broglie-golflengte in de niet-relativistische benadering?",
+      "answer": "De golflengte halveert, want de impuls verdubbelt.",
+      "hints": [
+        "Schets de keten van spanning naar energie, impuls en golflengte."
+      ],
+      "solution": [
+        "De kinetische energie groeit met een factor vier. De impuls groeit met een factor twee en de golflengte daalt met een factor twee."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "choices": [
+        "De golflengte wordt een kwart, want de impuls verviervoudigt.",
+        "De golflengte halveert, want de impuls verdubbelt.",
+        "De golflengte verdubbelt, want de impuls verdubbelt.",
+        "De golflengte blijft gelijk, want de massa blijft gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De golflengte wordt een kwart, want de impuls verviervoudigt.",
+          "message": "De energie verviervoudigt. De impuls groeit met de wortel van de energie."
+        },
+        {
+          "answer": "De golflengte verdubbelt, want de impuls verdubbelt.",
+          "message": "De golflengte verandert in omgekeerde richting van de impuls."
+        },
+        {
+          "answer": "De golflengte blijft gelijk, want de massa blijft gelijk.",
+          "message": "De snelheid en de impuls stijgen bij een grotere versnelspanning."
+        }
+      ]
+    },
+    {
+      "id": "24-026",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een eerste-ordemaximum treedt op bij $\\theta=30^\\circ$ ten opzichte van kristalvlakken met $d=0{,}240\\ \\text{nm}$. Gebruik $\\lambda=2d\\sin\\theta$. Bereken $\\lambda$ in nm.",
+      "answer": 0.24,
+      "hints": [
+        "De sinus is dimensieloos. De golflengte krijgt de eenheid van d."
+      ],
+      "solution": [
+        "$\\sin 30^\\circ=0{,}5$ en dus $\\lambda=2(0{,}240\\ \\text{nm})(0{,}5)=0{,}240\\ \\text{nm}$."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "unit": "nm",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 0.12,
+          "message": "Neem tweemaal de afstand tussen de vlakken. De bundel uit het tweede vlak legt extra afstand af op de heenweg en terugweg."
+        }
+      ]
+    },
+    {
+      "id": "24-027",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Je verwacht $\\lambda=0{,}150\\ \\text{nm}$ voor een elektronenbundel. De afstand tussen de relevante kristalvlakken is $0{,}250\\ \\text{nm}$. Bereken bij welke hoek in graden er volgens $\\lambda=2d\\sin\\theta$ in eerste orde een maximum is. Meet de hoek ten opzichte van de kristalvlakken.",
+      "answer": 17.5,
+      "hints": [
+        "Deel eerst door tweemaal de afstand en draai de sinusfunctie om."
+      ],
+      "solution": [
+        "$\\sin\\theta=(0{,}150\\ \\text{nm})/(0{,}500\\ \\text{nm})=0{,}300$. Neem de inverse sinus in graden. Dat geeft ongeveer $17{,}5^\\circ$."
+      ],
+      "topics": [
+        "wave-particle-duality"
+      ],
+      "unit": "°",
+      "tolerance": 0.1,
+      "feedback": [
+        {
+          "answer": 0.305,
+          "message": "Dit is ongeveer de hoek in radialen. Geef het antwoord in graden."
+        }
+      ]
+    },
+    {
+      "id": "24-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Millikan mat voor meerdere lichtfrequenties een remspanning. Wat vormde een kwantitatieve toets van Einsteins verklaring?",
+      "answer": "De meetpunten vormden een lijn met de door h/e verwachte helling.",
+      "hints": [
+        "Wat voorspelt de vergelijking over de toename per extra hertz?"
+      ],
+      "solution": [
+        "De helling koppelt een verandering van frequentie aan een verandering van remspanning en levert zo een waarde voor h."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "choices": [
+        "De meetpunten vormden een lijn met de door h/e verwachte helling.",
+        "Bij een hogere verzamelspanning werden meer elektronen gedetecteerd.",
+        "Het snijpunt met de verticale as was voor ieder materiaal gelijk.",
+        "Elk meetpunt vertoonde ook een elektronenstroom in het donker."
+      ],
+      "feedback": [
+        {
+          "answer": "Bij een hogere verzamelspanning werden meer elektronen gedetecteerd.",
+          "message": "Dat kan iets over de verzameling van elektronen vertellen. Voor deze toets moet juist de remspanning bij verschillende frequenties worden vergeleken."
+        },
+        {
+          "answer": "Het snijpunt met de verticale as was voor ieder materiaal gelijk.",
+          "message": "De uittree-energie kan tussen materialen of oppervlaktetoestanden verschillen. Het model verwacht een gemeenschappelijke helling."
+        },
+        {
+          "answer": "Elk meetpunt vertoonde ook een elektronenstroom in het donker.",
+          "message": "Een donkere stroom moet je voor de bepaling van remspanning als achtergrond behandelen."
+        }
+      ]
+    },
+    {
+      "id": "24-029",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Leg uit hoe een onderzoeker in twee verschillende typen experimenten Plancks constante kan toetsen en waarom overeenstemming tussen de resultaten informatief is.",
+      "answer": "Gebruik de vorm van een zwartlichaamspectrum bij bekende temperatuur en de helling van een foto-elektrische remspanningsgrafiek. Vergelijk de resultaten met hun onzekerheden.",
+      "hints": [
+        "Zoek voor beide proeven de meetbare grootheid waarin h voorkomt."
+      ],
+      "solution": [
+        "De vorm van temperatuurstraling hangt via de verhouding van $hf$ tot de thermische schaal van $h$ af. Bij foto-emissie geef je frequentie en remspanning weer en bepaal je de helling $h/e$. Overeenkomst binnen de marges toetst dat dezelfde constante in twee verschillende meetprocessen optreedt. Systematische fouten in elk experiment kunnen verschillend zijn."
+      ],
+      "topics": [
+        "quantum-origins"
+      ]
+    },
+    {
+      "id": "24-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de publicaties en voorstellen van de vroege kwantumtheorie in chronologische volgorde, de oudste eerst.",
+      "answer": [
+        "Planck behandelt het spectrum van een holte.",
+        "Einstein stelt lichtkwanta voor.",
+        "Bohr publiceert zijn model van waterstof.",
+        "Millikan publiceert zijn foto-elektrische bepaling van h.",
+        "De Broglie verdedigt zijn proefschrift over materiegolven."
+      ],
+      "hints": [
+        "Houd het voorstel van Einstein en de latere meting van Millikan uit elkaar."
+      ],
+      "solution": [
+        "De jaren zijn achtereenvolgens 1900, 1905, 1913, 1916 en 1924."
+      ],
+      "topics": [
+        "quantum-origins"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Planck behandelt het spectrum van een holte.",
+            "Einstein stelt lichtkwanta voor.",
+            "Millikan publiceert zijn foto-elektrische bepaling van h.",
+            "Bohr publiceert zijn model van waterstof.",
+            "De Broglie verdedigt zijn proefschrift over materiegolven."
+          ],
+          "message": "De publicatie van Bohr uit 1913 gaat vooraf aan Millikans publicatie uit 1916."
+        }
+      ]
+    },
+    {
+      "id": "24-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model neemt een recht verband aan tussen de frequentie en de remspanning. Bereken met de twee meetpunten in de tabel de verwachte remspanning bij $6{,}35\\times10^{14}\\ \\text{Hz}$ in V.",
+      "answer": 0.56,
+      "hints": [
+        "Kijk op welke afstand de gevraagde frequentie van beide eindpunten ligt."
+      ],
+      "solution": [
+        "$6{,}35\\times10^{14}\\ \\text{Hz}$ ligt in het midden. Het gemiddelde van de eindspanningen is $(0{,}25+0{,}87)\\ \\text{V}/2=0{,}56\\ \\text{V}$."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "unit": "V",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 0.31,
+          "message": "Dit is de stijging halverwege. Tel daarbij de beginwaarde op."
+        }
+      ],
+      "context": "Synthetische gegevens uit een fotobuis.\n\n| Frequentie (in 10¹⁴ Hz) | Remspanning (V) |\n| ---: | ---: |\n| 5,60 | 0,25 |\n| 7,10 | 0,87 |"
+    },
+    {
+      "id": "24-032",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De hoge remspanning is $(0{,}90\\pm0{,}03)\\ \\text{V}$ en de lage remspanning $(0{,}28\\pm0{,}02)\\ \\text{V}$. De frequenties verschillen exact $1{,}50\\times10^{14}\\ \\text{Hz}$. Geef de kleinste helling die bij deze eindpunten past, in eenheden van $10^{-15}\\ \\text{V·s}$.",
+      "answer": 3.8,
+      "hints": [
+        "Kies in elk van beide spanningsmarges het uiterste dat het verschil verkleint."
+      ],
+      "solution": [
+        "Neem $0{,}87\\ \\text{V}$ en $0{,}30\\ \\text{V}$. Deel hun verschil $0{,}57\\ \\text{V}$ door $1{,}50\\times10^{14}\\ \\text{Hz}$. De helling is $3{,}80\\times10^{-15}\\ \\text{V·s}$."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "unit": "10⁻¹⁵ V·s",
+      "tolerance": 0.006,
+      "feedback": [
+        {
+          "answer": 4.13,
+          "message": "Dit komt ongeveer uit met de centrale spanningen. Gebruik de uiterste waarden voor de kleinste helling."
+        }
+      ]
+    },
+    {
+      "id": "24-033",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "De remspanningen bij alle frequenties worden door een contactpotentiaal 0,10 V groter uitgelezen. Wat verandert in de onbewerkte grafiek?",
+      "answer": "De helling blijft gelijk en het snijpunt met de spanningsas verschuift.",
+      "hints": [
+        "Vergelijk de spanningstoename tussen twee frequenties vóór en na de verschuiving."
+      ],
+      "solution": [
+        "Een constante verticale verschuiving verandert de richtingscoëfficiënt niet. Ze verandert wel het intercept en daardoor een eventuele drempelschatting via het nulpunt."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ],
+      "choices": [
+        "De helling neemt toe en het snijpunt blijft vast.",
+        "De helling blijft gelijk en het snijpunt met de spanningsas verschuift.",
+        "Beide blijven gelijk doordat iedere uitlezing op dezelfde manier wijzigt.",
+        "De helling wordt nul en het snijpunt verschuift omhoog."
+      ],
+      "feedback": [
+        {
+          "answer": "De helling neemt toe en het snijpunt blijft vast.",
+          "message": "Het spanningsverschil tussen ieder paar punten blijft gelijk."
+        },
+        {
+          "answer": "Beide blijven gelijk doordat iedere uitlezing op dezelfde manier wijzigt.",
+          "message": "Het toevoegen van een constante verschuift alle meetpunten verticaal en daarmee het snijpunt."
+        },
+        {
+          "answer": "De helling wordt nul en het snijpunt verschuift omhoog.",
+          "message": "De verschillen tussen de remspanningen blijven bestaan."
+        }
+      ]
+    },
+    {
+      "id": "24-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een vergelijking van twee foto-elektrische stroom-spanningskrommen bij dezelfde frequentie en verschillende lichtintensiteiten. Benoem de twee onafhankelijke conclusies over stroom en remspanning en leg uit hoe je achtergrondsignaal van fotostroom onderscheidt.",
+      "answer": "Meet de donkere stroom, doe beide reeksen met dezelfde opstelling, vergelijk bij verzamelspanning de stroom en bepaal per reeks de remspanning met haar onzekerheid.",
+      "hints": [
+        "Beschrijf per grafiek zowel de hoogte bij verzamelen als de positie van het nulpunt."
+      ],
+      "solution": [
+        "Houd frequentie, metaal en geometrie gelijk. Meet zonder licht de donkerstroom over het spanningsbereik. Bij een geschikte verzamelspanning hoort bij hogere intensiteit in dit model meer fotostroom. Bepaal per reeks bij welke remspanning de gecorrigeerde stroom wegvalt. Vergelijk de remspanningen met hun marges, en vergroot bij een zwakke reeks zo nodig de meettijd of de onzekerheidsmarge."
+      ],
+      "topics": [
+        "photoelectric-effect"
+      ]
+    }
+  ]
+}

@@ -210,6 +210,7 @@ class ContentValidator
             }
 
             $markdown = file_get_contents($file);
+            $this->validateCallouts($markdown, "{$where}/{$lesson->file}");
 
             preg_match_all('/\{\{\s*exercises?\s*:\s*([^}]*)\}\}/', $markdown, $m);
             foreach ($m[1] as $list) {
@@ -235,6 +236,28 @@ class ContentValidator
         }
 
         return $placed;
+    }
+
+    private function validateCallouts(string $markdown, string $where): void
+    {
+        $open = null;
+        foreach (explode("\n", $markdown) as $index => $line) {
+            if (! str_starts_with($line, ':::')) {
+                continue;
+            }
+
+            $number = $index + 1;
+            if (rtrim($line) === ':::') {
+                $this->expect($open !== null, "{$where}: afsluiting zonder kader op regel {$number}.");
+                $open = null;
+            } elseif (preg_match('/^:::([a-z]+)(?:\s|$)/', $line, $match) && isset(MarkdownRenderer::CALLOUTS[$match[1]])) {
+                $this->expect($open === null, "{$where}: kader op regel {$open} niet afgesloten voor regel {$number}.");
+                $open = $number;
+            } else {
+                $this->errors[] = "{$where}: onbekend kader op regel {$number}.";
+            }
+        }
+        $this->expect($open === null, "{$where}: kader op regel {$open} niet afgesloten.");
     }
 
     private function validateExercise(Exercise $exercise, Module $module, array $topics): void
