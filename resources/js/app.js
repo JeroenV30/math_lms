@@ -38,6 +38,7 @@ import { lorenzCurve } from './visualisations/lorenz-curve';
 import { districtSeats } from './visualisations/district-seats';
 import { groupComposition } from './visualisations/group-composition';
 import { marketShift } from './visualisations/market-shift';
+import { responseBounds } from './visualisations/response-bounds';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -96,6 +97,7 @@ Alpine.data('lorenzCurve', lorenzCurve);
 Alpine.data('districtSeats', districtSeats);
 Alpine.data('groupComposition', groupComposition);
 Alpine.data('marketShift', marketShift);
+Alpine.data('responseBounds', responseBounds);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

@@ -5,7 +5,7 @@ Een lokaal draaiende, interactieve leeromgeving met twee ingangen.
 - **Kennis door de Eeuwen**: tien kennisdomeinen, van wiskunde en natuurkunde tot
   geschiedenis, filosofie en kunst. Elk domein is een eigen cursus die van een
   toegankelijk begin opbouwt tot het niveau van een eerste studiejaar, met de
-  geschiedenis van het denken als leidraad. Wiskunde, Geschiedenis, Natuurkunde & chemie, Aarde & ruimte en Biologie zijn volledig uitgewerkt.
+  geschiedenis van het denken als leidraad. Wiskunde, Geschiedenis, Natuurkunde & chemie, Aarde & ruimte, Biologie en Mens & maatschappij zijn volledig uitgewerkt.
 - **Toepassingen**: tien korte cursussen in de groepen SubCode en Persoonlijk.
   De groep Persoonlijk kun je verbergen in de instellingen.
 
@@ -24,13 +24,13 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 | Natuurkunde & chemie | 25 van 25 | 200 | 838 | 375 | 86 | 71 |
 | Biologie | 21 van 21 | 168 | 693 | 315 | 99 | 80 |
 | Aarde & ruimte | 17 van 17 | 136 | 566 | 255 | 72 | 57 |
-| Mens & maatschappij | 16 van 18 | 128 | 534 | 240 | 67 | 43 |
+| Mens & maatschappij | 18 van 18 | 144 | 602 | 270 | 73 | 48 |
 | Taal & communicatie | 3 van 20 | 24 | 103 | 45 | 15 | 7 |
 | Filosofie | 3 van 18 | 24 | 100 | 45 | 14 | 20 |
 | Technologie & informatica | 3 van 18 | 24 | 101 | 45 | 15 | 11 |
 | Kunst & cultuur | 3 van 20 | 24 | 101 | 45 | 10 | 4 |
 
-Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de vijf kennisdomeinen in opbouw staan nog 66 modules in het cursusplan.
+Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de vier kennisdomeinen in opbouw staan nog 64 modules in het cursusplan.
 Het [bouwplan voor de kennisdomeinen](docs/BOUWPLAN.md) beschrijft de volgorde en de afgeronde onderdelen.
 
 ### Toepassingen

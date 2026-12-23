@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 66 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de vier overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 64 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,19 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 66 |
-| | **Totaal** | **66** |
+| 4 | Mens & maatschappij is compleet. De vervolgdelen van Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 64 |
+| | **Totaal** | **64** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Mens & maatschappij 17–18, het deel *Burgerschap*.
+De volgende batch is Taal & communicatie 04–05, het begin van *Hoe taal werkt*.
+
+## Afgerond · Mens & maatschappij is compleet
+
+Mens & maatschappij 17–18 tellen samen 16 lessen, 68 oefeningen, 30 toetsvragen, 3 diagrammen en een interactieve enquête.
+
+- 17 · [Burgerschap en identiteit](../content/domains/mens-en-maatschappij/modules/17-burgerschap-en-identiteit/module.json). Je onderzoekt wie rechten heeft, wie in de praktijk meedoet en met welke groepen mensen zich verbonden voelen.
+- 18 · [Vertrouwen, participatie en de publieke ruimte](../content/domains/mens-en-maatschappij/modules/18-vertrouwen-participatie-en-publieke-ruimte/module.json). Je berekent hoe ontbrekende antwoorden een enquête kunnen vertekenen en vergelijkt de mogelijkheden om aan een publiek debat deel te nemen.
 
 ## Afgerond · Economie
 
