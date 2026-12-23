@@ -43,7 +43,7 @@ Twee doelmaterialen geven lijnen van hetzelfde type met golflengten $0{,}180 \ \
 - Science Museum, uitleg en foto van de tijdschriftafdruk uit 1869. [150 years of the Periodic Table](https://blog.sciencemuseum.org.uk/150-years-of-the-periodic-table/)
 - Royal Society of Chemistry, voorgeschiedenis van de tabel. [Development of the periodic table](https://periodic-table.rsc.org/about)
 - Science History Institute, Mendelejev, Meyer en de totstandkoming van hun ordeningen. [Meyer and Mendeleev](https://www.sciencehistory.org/education/scientific-biographies/julius-lothar-meyer-and-dmitri-ivanovich-mendeleev/)
-- Royal Society of Chemistry, vergelijking van eka-silicium met germanium. [The Periodic Law, tabel 2](https://web.archive.org/web/20241230181351/https://www.rsc.org/images/23_The_Periodic_Law_tcm18-30005.pdf)
+- Purdue University, [voorspelde eigenschappen van eka-silicium en gemeten eigenschappen van germanium, tabel 7.4](https://chemed.chem.purdue.edu/genchem/history/mendeleeff.html).
 - NIST, reconstructie van de metingen en analyse van Moseley. [Henry Moseley and the Periodic Table of the Elements](https://www.nist.gov/news-events/news/2024/02/henry-moseley-and-periodic-table-elements)
 - Henry Moseley, oorspronkelijke golflengtetabel voor onder meer kobalt en nikkel. [The High-Frequency Spectra of the Elements, deel II](https://web.mit.edu/8.13/www/pdf_files/moseley-1913-high-freq-spectra-elements-part2.pdf)
 - B. Cordero en collega's (2008), covalente stralen en spreidingsmaten afgeleid uit bindingslengten. [Covalent radii revisited](https://doi.org/10.1039/B801115J)

@@ -8,6 +8,7 @@ Vervangbestand: { "09-T01": { "oude foute tekst": "nieuwe foute tekst" } }
 Het juiste antwoord wordt nooit gewijzigd; feedback op een vervangen alternatief verhuist mee.
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -15,9 +16,16 @@ ROOT = Path(__file__).resolve().parent.parent / 'content' / 'domains'
 LIMIT = 0.40
 
 
-def load(path):
-    data = json.loads(path.read_text(encoding='utf-8'))
+def questions(data):
     return data if isinstance(data, list) else data.get('exercises') or data.get('questions') or []
+
+
+def load(path):
+    return questions(json.loads(path.read_text(encoding='utf-8')))
+
+
+def normalize(text):
+    return ' '.join(text.split()).lower()
 
 
 def files(domain, modules=None):
@@ -30,8 +38,9 @@ def files(domain, modules=None):
 
 
 def longest(item):
-    others = [len(c) for c in item['choices'] if c != item['answer']]
-    return len(item['answer']) > max(others)
+    correct = normalize(item['answer'])
+    choices = [normalize(c) for c in item['choices']]
+    return len(correct) > max(len(c) for c in choices if c != correct)
 
 
 def report(domains):
@@ -57,13 +66,13 @@ def show(domain, modules):
                     print(f"[{item['context'][:400]}]")
                 print(f"{item['id']} {item['question']}\n  GOED ({len(item['answer'])}): {item['answer']}")
                 for choice in item['choices']:
-                    if choice != item['answer']:
+                    if normalize(choice) != normalize(item['answer']):
                         print(f'  fout ({len(choice)}): {choice}')
 
 
 def span(text, item):
     """Begin en eind van de vraag in de JSON-tekst, waar "id" ook in het object staat."""
-    start = text.index(json.dumps(item['id']))
+    start = re.search(r'"id"\s*:\s*' + re.escape(json.dumps(item['id'])), text).start()
     while True:
         start = text.rindex('{', 0, start)
         try:
@@ -74,34 +83,73 @@ def span(text, item):
             return start, end
 
 
+def update_question(part, item, swaps):
+    if item['type'] != 'choice' or not isinstance(swaps, dict) or not swaps:
+        raise ValueError('verwacht een keuzevraag en een lijst vervangingen')
+    if any(old not in item['choices'] or normalize(old) == normalize(item['answer']) for old in swaps):
+        raise ValueError('onbekende keuze of juist antwoord')
+    if any(not isinstance(new, str) or not normalize(new) for new in swaps.values()):
+        raise ValueError('leeg of ongeldig alternatief')
+
+    choices = [swaps.get(c, c) for c in item['choices']]
+    if len(set(map(normalize, choices))) != len(choices):
+        raise ValueError('dubbel alternatief')
+
+    # Behoud inspringing, regeleinden en ongewijzigde JSON-teksten. Vervang
+    # per veld in één keer, zodat bij A → B en B → C de nieuwe B blijft staan.
+    by_answer = {normalize(old): new for old, new in swaps.items()}
+
+    def replace_token(match):
+        old = json.loads(match['value'])
+        new = by_answer.get(normalize(old))
+        return match[0] if new is None else match['prefix'] + json.dumps(new, ensure_ascii=False)
+
+    expected = {**item, 'choices': choices}
+    if 'feedback' in item:
+        expected['feedback'] = [
+            {**rule, 'answer': by_answer.get(normalize(rule['answer']), rule['answer'])}
+            for rule in item['feedback']
+        ]
+    for field, prefix in [('choices', ''), ('feedback', r'"answer"\s*:\s*')]:
+        if not item.get(field):
+            continue
+        start = re.search(rf'"{field}"\s*:\s*', part).end()
+        _, end = json.JSONDecoder().raw_decode(part, start)
+        pattern = rf'(?P<prefix>{prefix})(?P<value>"(?:\\.|[^"\\])*")'
+        part = part[:start] + re.sub(pattern, replace_token, part[start:end]) + part[end:]
+    if json.loads(part) != expected:
+        raise ValueError('onverwachte wijziging buiten de keuzes en feedbackantwoorden')
+    return part
+
+
 def replace(domain, source):
     todo = json.loads(Path(source).read_text(encoding='utf-8'))
-    errors, done = [], 0
+    if not isinstance(todo, dict):
+        sys.exit('Verwacht een JSON-object met vraag-id’s.')
+    errors, pending, done = [], {}, 0
     for path in files(domain):
-        text = path.read_bytes().decode('utf-8')
-        items = load(path)
-        for index, item in enumerate(items):
-            swaps = todo.pop(item['id'], None) if item['id'] in todo else None
-            if not swaps:
+        original = text = path.read_bytes().decode('utf-8')
+        for item in questions(json.loads(text)):
+            if item['id'] not in todo:
                 continue
-            choices = [swaps.get(c, c) for c in item['choices']]
-            missing = [old for old in swaps if old not in item['choices']]
-            if item['type'] != 'choice' or missing or item['answer'] in swaps or len({c.strip().lower() for c in choices}) != len(choices):
-                errors.append(f"{item['id']}: onbekende tekst, juist antwoord of dubbel alternatief {missing}")
-                continue
+            swaps = todo.pop(item['id'])
             start, end = span(text, item)
-            part = text[start:end]
-            for old, new in swaps.items():
-                part = part.replace(json.dumps(old, ensure_ascii=False), json.dumps(new, ensure_ascii=False))
-            text = text[:start] + part + text[end:]
-            after = json.loads(text)
-            after = after if isinstance(after, list) else after.get('exercises') or after.get('questions')
-            if after[index]['choices'] != choices or after[index]['answer'] != item['answer']:
-                sys.exit(f"{item['id']}: vervangen mislukt, {path} niet opgeslagen")
-            done += 1
-        path.write_bytes(text.encode('utf-8'))
+            try:
+                part = update_question(text[start:end], item, swaps)
+            except ValueError as error:
+                errors.append(f"{item['id']}: {error}")
+                continue
+            if part != text[start:end]:
+                text = text[:start] + part + text[end:]
+                done += 1
+        if text != original:
+            pending[path] = text
     errors += [f'{key}: id niet gevonden' for key in todo]
-    print(f'{done} vragen aangepast', *errors, sep='\n')
+    if errors:
+        sys.exit('\n'.join([*errors, 'Geen bestanden aangepast.']))
+    for path, text in pending.items():
+        path.write_bytes(text.encode('utf-8'))
+    print(f'{done} vragen aangepast')
 
 
 if __name__ == '__main__':

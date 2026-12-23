@@ -40,5 +40,5 @@ In de 20e eeuw kreeg Borobudur te maken met omvangrijk herstel, onder meer in de
 - [UNESCO Urban Heritage Atlas, de stad Djenné](https://whc.unesco.org/en/urban-heritage-atlas/djenne/)
 - [UNESCO, herstel en periodieke bepleistering van de Grote Moskee van Djenné](https://whc.unesco.org/en/news/574)
 - [UNESCO, rapportage over de Grote Moskee van Djenné](https://whc.unesco.org/document/120171#page=29)
-- [Erfgoeddossier over het werk van Frank Lloyd Wright, sectie over Fallingwater](https://web.archive.org/web/20241128033251/https://franklloydwright.org/wp-content/uploads/2018/12/The-20th-Century-Architecture-of-Frank-Lloyd-Wright-2019_reduced.pdf#page=101)
+- [Erfgoeddossier over het werk van Frank Lloyd Wright, sectie over Fallingwater](https://web.archive.org/web/20241128033251id_/https://franklloydwright.org/wp-content/uploads/2018/12/The-20th-Century-Architecture-of-Frank-Lloyd-Wright-2019_reduced.pdf#page=101)
 - [Frank Lloyd Wright Foundation, Fallingwater als buitenverblijf en museum](https://franklloydwright.org/site/fallingwater/)

@@ -13,7 +13,7 @@ class ChoiceChecker implements AnswerChecker
 {
     public function check(mixed $givenAnswer, mixed $expectedAnswer, array $options = []): AnswerResult
     {
-        $given = $this->normalize((string) $givenAnswer);
+        $given = self::normalize((string) $givenAnswer);
 
         if ($given === '') {
             return AnswerResult::invalid('Kies een van de antwoorden.');
@@ -21,12 +21,12 @@ class ChoiceChecker implements AnswerChecker
 
         $shown = trim((string) $givenAnswer);
 
-        return $given === $this->normalize((string) $expectedAnswer)
+        return $given === self::normalize((string) $expectedAnswer)
             ? AnswerResult::correct($shown)
             : AnswerResult::incorrect($shown);
     }
 
-    private function normalize(string $value): string
+    public static function normalize(string $value): string
     {
         return mb_strtolower(trim(preg_replace('/\s+/u', ' ', $value)));
     }

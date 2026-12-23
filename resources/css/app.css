@@ -774,8 +774,43 @@
     }
 
     /* Op de lijn van .timeline-rail: de li begint pas na diens pl-8 (2rem), het bolletje is 0,875rem breed. */
-    .timeline-dot {
+    .timeline-dot,
+    .timeline-events > li::before {
         @apply absolute -left-[2.4375rem] mt-1 h-3.5 w-3.5 rounded-full border-2 border-history bg-paper;
+    }
+
+    /* Gedeelde opmaak houdt de HTML van de volledige tijdlijn compact. */
+    .timeline-events > li {
+        @apply relative;
+    }
+
+    .timeline-events > li::before {
+        content: "";
+        border-color: var(--event-color);
+    }
+
+    .timeline-events header {
+        @apply flex flex-wrap items-baseline gap-x-2 text-sm;
+    }
+
+    .timeline-events header span {
+        @apply font-semibold text-history tabular-nums;
+    }
+
+    .timeline-events header a {
+        @apply text-xs font-medium;
+    }
+
+    .timeline-events a:hover {
+        @apply underline;
+    }
+
+    .timeline-events h3 {
+        @apply mt-0.5 font-serif text-lg font-semibold text-ink;
+    }
+
+    .timeline-events p {
+        @apply mt-1 font-serif text-ink-soft;
     }
 
     /* ---------- Voorlezen ---------- */

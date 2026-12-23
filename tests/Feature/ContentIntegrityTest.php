@@ -58,7 +58,7 @@ class ContentIntegrityTest extends TestCase
         }
     }
 
-    public function test_choice_feedback_must_match_an_option_the_learner_can_select(): void
+    public function test_choices_and_feedback_are_validated_as_the_checker_reads_them(): void
     {
         $copy = sys_get_temp_dir().'/lms-feedback-'.uniqid();
         File::copyDirectory(__DIR__.'/../Fixtures/content', $copy);
@@ -66,6 +66,8 @@ class ContentIntegrityTest extends TestCase
         try {
             $path = $copy.'/domains/geschiedenis/modules/01-bronnen/exercises.json';
             $data = json_decode(File::get($path), true);
+            $data['exercises'][1]['choices'][] = "Een\tRECENTE website";
+            $data['exercises'][1]['choices'][] = " \t ";
             $data['exercises'][1]['feedback'] = [
                 ['answer' => 'EEN RECENTE WEBSITE', 'message' => 'Kijk naar de datum.'],
                 ['answer' => 'Een vervallen optie', 'message' => 'Deze uitleg krijgt niemand.'],
@@ -75,7 +77,11 @@ class ContentIntegrityTest extends TestCase
             $this->app->forgetInstance(CourseRegistry::class);
 
             $this->assertSame(
-                ["01-002: feedback-antwoord 'Een vervallen optie' staat niet tussen de keuzes."],
+                [
+                    '01-002: lege keuze.',
+                    '01-002: dubbele keuzes.',
+                    "01-002: feedback-antwoord 'Een vervallen optie' staat niet tussen de keuzes.",
+                ],
                 app(ContentValidator::class)->validate()['errors'],
             );
         } finally {

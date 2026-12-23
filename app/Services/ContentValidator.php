@@ -3,6 +3,7 @@
 namespace App\Services;
 
 use App\Services\AnswerCheckers\AnswerCheckerFactory;
+use App\Services\AnswerCheckers\ChoiceChecker;
 use App\ValueObjects\Exercise;
 use App\ValueObjects\Module;
 use Throwable;
@@ -295,10 +296,11 @@ class ContentValidator
         };
 
         if ($exercise->isChoice()) {
-            $choices = array_map(fn (string $c) => mb_strtolower(trim($c)), $exercise->choices);
+            $choices = array_map(ChoiceChecker::normalize(...), $exercise->choices);
             $this->expect(count($choices) >= 2, "{$id}: meerkeuze heeft minstens twee keuzes nodig.");
+            $this->expect(! in_array('', $choices, true), "{$id}: lege keuze.");
             $this->expect(count($choices) === count(array_unique($choices)), "{$id}: dubbele keuzes.");
-            $this->expect(in_array(mb_strtolower(trim((string) $exercise->answer)), $choices, true), "{$id}: het antwoord staat niet tussen de keuzes.");
+            $this->expect(in_array(ChoiceChecker::normalize((string) $exercise->answer), $choices, true), "{$id}: het antwoord staat niet tussen de keuzes.");
         }
 
         if ($exercise->isOrder()) {
