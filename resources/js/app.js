@@ -50,6 +50,8 @@ import { heatEngine } from './visualisations/heat-engine';
 import { byteView } from './visualisations/byte-view';
 import { searchSteps } from './visualisations/search-steps';
 import { pulseGroups } from './visualisations/pulse-groups';
+import { fullAdder } from './visualisations/full-adder';
+import { thresholdTable } from './visualisations/threshold-table';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -120,6 +122,8 @@ Alpine.data('heatEngine', heatEngine);
 Alpine.data('byteView', byteView);
 Alpine.data('searchSteps', searchSteps);
 Alpine.data('pulseGroups', pulseGroups);
+Alpine.data('fullAdder', fullAdder);
+Alpine.data('thresholdTable', thresholdTable);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
