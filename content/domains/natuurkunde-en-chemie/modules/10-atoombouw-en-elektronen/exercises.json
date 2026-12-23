@@ -1,0 +1,877 @@
+{
+  "exercises": [
+    {
+      "id": "10-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kathodestraal buigt in een elektrisch veld naar de positieve plaat. Wat toont de richting van de afbuiging aan?",
+      "answer": "De dragers zijn negatief geladen.",
+      "solution": [
+        "Een negatieve lading ondervindt een elektrische kracht naar de positieve plaat."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "choices": [
+        "De dragers zijn positief geladen.",
+        "De dragers zijn negatief geladen.",
+        "De dragers zijn elektrisch neutraal.",
+        "De dragers hebben de massa van een proton."
+      ],
+      "feedback": [
+        {
+          "answer": "De dragers zijn positief geladen.",
+          "message": "Positieve lading ervaart een kracht naar de negatieve plaat."
+        },
+        {
+          "answer": "De dragers zijn elektrisch neutraal.",
+          "message": "In dit bundelmodel oefent het elektrische veld geen netto kracht uit op neutrale dragers."
+        },
+        {
+          "answer": "De dragers hebben de massa van een proton.",
+          "message": "Uit de richting volgt geen waarde voor de massa."
+        }
+      ],
+      "hints": [
+        "Bepaal welke lading de positieve plaat aantrekt."
+      ]
+    },
+    {
+      "id": "10-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bundel heeft dwarsversnelling $4{,}00\\times10^{14}\\ \\text{m/s}^2$ in een veld van $2{,}00\\times10^3\\ \\text{N/C}$. Bereken $|q|/m$ in GC/kg, waarbij $1\\ \\text{GC}=10^9\\ \\text{C}$.",
+      "answer": 200,
+      "solution": [
+        "Delen geeft $2{,}00\\times10^{11}\\ \\text{C/kg}$. Delen door $10^9\\ \\text{C/GC}$ geeft $200\\ \\text{GC/kg}$."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "GC/kg",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Deel voor giga door $10^9$. De uitkomst heeft nog een factor $10^2$."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst de verhouding in C/kg en reken daarna om naar GC/kg."
+      ]
+    },
+    {
+      "id": "10-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee modellen voorspellen veel kleine afbuigingen voor alfadeeltjes in een dunne folie. Alleen het kernmodel voorspelt een waarneembaar aantal zeer grote afbuigingen. Wat onderscheidt de modellen experimenteel?",
+      "answer": "Het getelde aantal grote afbuigingen.",
+      "solution": [
+        "Meet hoe vaak de grote hoeken optreden bij een vastgelegde meetgeometrie."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "choices": [
+        "De aanwezigheid van kleine afbuigingen.",
+        "De totale lading van de folie.",
+        "De kleur van een lichtflits op het scherm.",
+        "Het getelde aantal grote afbuigingen."
+      ],
+      "feedback": [
+        {
+          "answer": "De aanwezigheid van kleine afbuigingen.",
+          "message": "Kleine afbuigingen volgen uit beide modellen."
+        },
+        {
+          "answer": "De totale lading van de folie.",
+          "message": "De nettolading vertelt weinig over de verdeling binnen het atoom."
+        },
+        {
+          "answer": "De kleur van een lichtflits op het scherm.",
+          "message": "De positie en telling van de flits dragen in deze vergelijking de informatie."
+        }
+      ],
+      "hints": [
+        "Zoek een voorspelling waarin de modellen van elkaar verschillen."
+      ]
+    },
+    {
+      "id": "10-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Van 120 000 geregistreerde alfadeeltjes buigen er 36 sterk af. Hoeveel sterk afgebogen deeltjes zijn dat per 10 000 geregistreerde deeltjes?",
+      "answer": 3,
+      "solution": [
+        "120 000 bevat twaalf groepen van 10 000. Per groep krijg je $36/12=3$ sterk afgebogen deeltjes."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "per 10 000 deeltjes",
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Dit is de telling per 120 000. Reken terug naar een groep van 10 000."
+        }
+      ],
+      "hints": [
+        "Hoeveel groepen van 10 000 zitten er in het totale aantal?"
+      ]
+    },
+    {
+      "id": "10-005",
+      "type": "text",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Leg uit waarom je uit een percentage sterk afgebogen alfadeeltjes de kernstraal niet direct met een oppervlakteverhouding mag berekenen.",
+      "answer": "Afbuiging door een elektrische kracht op afstand.",
+      "solution": [
+        "De afbuighoek hangt af van kracht en baan gedurende de passage. Een alfadeeltje kan sterk afbuigen zonder de kern te raken. De verhouding tussen afgebogen en alle getelde deeltjes is daarom geen directe verhouding van doorsneden."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "hints": [
+        "Bedenk waar een elektrisch geladen deeltje al kracht kan ondervinden."
+      ]
+    },
+    {
+      "id": "10-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Broom-81 heeft atoomnummer 35. Hoeveel neutronen heeft de kern? Geef het aantal neutronen.",
+      "answer": 46,
+      "solution": [
+        "De som van protonen en neutronen is 81. Trek 35 protonen af en houd 46 neutronen over."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "neutronen",
+      "feedback": [
+        {
+          "answer": 81,
+          "message": "Massagetal 81 telt protonen en neutronen samen."
+        }
+      ],
+      "hints": [
+        "Het massagetal is de som van protonen en neutronen."
+      ]
+    },
+    {
+      "id": "10-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke telling verschilt tussen neutraal silicium-28 en neutraal silicium-29?",
+      "answer": "Het aantal neutronen.",
+      "solution": [
+        "Het atoomnummer en de neutraliteit zijn gelijk. Silicium-29 bezit één neutron extra."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "choices": [
+        "Het aantal neutronen.",
+        "Het aantal protonen.",
+        "Het aantal elektronen.",
+        "Het aantal bezette hoofdschillen."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal protonen.",
+          "message": "Met een ander protonenaantal zou het een ander element zijn."
+        },
+        {
+          "answer": "Het aantal elektronen.",
+          "message": "De gelijke kernladingen worden bij beide gecompenseerd door evenveel elektronen."
+        },
+        {
+          "answer": "Het aantal bezette hoofdschillen.",
+          "message": "Met evenveel elektronen blijft die telling in de grondtoestand gelijk."
+        }
+      ],
+      "hints": [
+        "Vergelijk eerst het protonenaantal van de twee siliciumatomen."
+      ]
+    },
+    {
+      "id": "10-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een aluminiumion met 13 protonen heeft lading $+3e$. Hoeveel elektronen bevat het ion? Geef het aantal elektronen.",
+      "answer": 10,
+      "solution": [
+        "Van een neutraal atoom met 13 elektronen ontbreken er drie. Er blijven 10 elektronen over."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "elektronen",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "Het ion is positief omdat drie negatieve elektronen ontbreken."
+        }
+      ],
+      "hints": [
+        "Een neutraal aluminiumatoom heeft evenveel elektronen als protonen."
+      ]
+    },
+    {
+      "id": "10-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een zuurstofion heeft 8 protonen en 10 elektronen. Bereken de netto elektrische lading met teken in eenheden van $e$.",
+      "answer": -2,
+      "solution": [
+        "Tel $+8e$ en $-10e$ op. De netto lading is $-2e$."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "e",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Het overschot van twee elektronen levert een negatieve lading."
+        }
+      ],
+      "hints": [
+        "Geef elk proton +1 en elk elektron −1 voor je de bijdragen optelt."
+      ]
+    },
+    {
+      "id": "10-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een neutraal waterstofatoom heeft één proton en geen neutron. Wat verandert als het één elektron verliest?",
+      "answer": "De netto lading wordt positief.",
+      "solution": [
+        "De positieve kern blijft gelijk. De netto lading stijgt van nul naar $+e$."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "choices": [
+        "Het massagetal neemt met één af.",
+        "Het atoomnummer wordt nul.",
+        "De netto lading wordt positief.",
+        "Het aantal neutronen neemt toe."
+      ],
+      "feedback": [
+        {
+          "answer": "Het massagetal neemt met één af.",
+          "message": "Het massagetal telt alleen de kerndeeltjes."
+        },
+        {
+          "answer": "Het atoomnummer wordt nul.",
+          "message": "Het proton blijft in de kern."
+        },
+        {
+          "answer": "Het aantal neutronen neemt toe.",
+          "message": "Een elektron verwijderen verandert de kern hier niet."
+        }
+      ],
+      "hints": [
+        "Ga na of het elektron zich in of buiten de kern bevindt."
+      ]
+    },
+    {
+      "id": "10-011",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een modelmonster bevat 20% atomen van $10{,}00\\ \\mathrm{u}$ en 80% van $11{,}00\\ \\mathrm{u}$. Bereken de gemiddelde atoommassa in u op twee decimalen.",
+      "answer": 10.8,
+      "solution": [
+        "Per honderd atomen is de totale massa $1080\\ \\mathrm{u}$. Per atoom is dat $10{,}80\\ \\mathrm{u}$."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "u",
+      "feedback": [
+        {
+          "answer": 10.5,
+          "message": "Het ongewogen midden past bij twee even grote aantalsfracties."
+        }
+      ],
+      "tolerance": 0.005,
+      "hints": [
+        "Schrijf op hoeveel massa honderd atomen samen bijdragen."
+      ]
+    },
+    {
+      "id": "10-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In een tweesoortenmodel zijn de isotopenmassa's $24{,}00\\ \\mathrm{u}$ en $26{,}00\\ \\mathrm{u}$. Het gemiddelde is $24{,}70\\ \\mathrm{u}$. Geef de aantalsfractie van de zware isotoop in procent, afgerond op één decimaal.",
+      "answer": 35,
+      "solution": [
+        "Elke zware isotoop voegt $2{,}00\\ \\mathrm{u}$ boven de lichte massa toe. De fractie is $0{,}70/2{,}00=0{,}35$, dus $35{,}0\\ \\%$."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 70,
+          "message": "Deel de extra gemiddelde massa door het volledige verschil tussen beide isotopenmassa's."
+        }
+      ],
+      "tolerance": 0.05,
+      "hints": [
+        "De extra gemiddelde massa komt geheel voor rekening van de zware atomen."
+      ]
+    },
+    {
+      "id": "10-013",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een $p$-subschil telt drie orbitalen. Hoeveel elektronen passen maximaal in de subschil? Geef het aantal elektronen.",
+      "answer": 6,
+      "solution": [
+        "In elk van drie orbitalen passen twee elektronen. De capaciteit is zes elektronen."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "unit": "elektronen",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie telt de orbitalen. Ieder orbitaal kan twee elektronen bevatten."
+        }
+      ]
+    },
+    {
+      "id": "10-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoe lees je de notatie $3p^5$ in een elektronenconfiguratie?",
+      "answer": "Vijf elektronen in de p-subschil van hoofdschil 3.",
+      "solution": [
+        "Het eerste cijfer bepaalt de hoofdschil, de letter de subschil, het superscript de bezetting."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "choices": [
+        "Drie elektronen in de p-subschil van hoofdschil 5.",
+        "Vijf orbitalen in de p-subschil van schil 3.",
+        "Eén elektron met hoofdkwantumgetal 5.",
+        "Vijf elektronen in de p-subschil van hoofdschil 3."
+      ],
+      "feedback": [
+        {
+          "answer": "Drie elektronen in de p-subschil van hoofdschil 5.",
+          "message": "Het voorste cijfer geeft de schil en het superscript de bezetting."
+        },
+        {
+          "answer": "Vijf orbitalen in de p-subschil van schil 3.",
+          "message": "Het superscript telt elektronen. Een p-subschil heeft drie orbitalen."
+        },
+        {
+          "answer": "Eén elektron met hoofdkwantumgetal 5.",
+          "message": "De configuratienotatie geeft de bezetting per subschil."
+        }
+      ]
+    },
+    {
+      "id": "10-015",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoeveel elektronen staan in de configuratie $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^2$? Geef het aantal elektronen.",
+      "answer": 14,
+      "solution": [
+        "Tel alle superscripten op: $2+2+6+2+2=14$ elektronen."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "unit": "elektronen",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Tel ook de bezetting van $3p$ mee."
+        }
+      ]
+    },
+    {
+      "id": "10-016",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de stappen om voor een licht hoofdgroepion met bekende kernlading en netto lading de grondtoestandsconfiguratie te bepalen, van eerste stap naar eindcontrole.",
+      "answer": [
+        "Leid het aantal elektronen af uit beide ladingen",
+        "Noteer de subschillen in bekende vulvolgorde",
+        "Verdeel de elektronen binnen de capaciteit",
+        "Controleer het totaal van de genoteerde bezettingen"
+      ],
+      "solution": [
+        "Het aantal bepaalt hoeveel je kunt plaatsen. De bekende volgorde stuurt de plaatsing. Controleer daarna de som."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Verdeel de elektronen binnen de capaciteit",
+            "Noteer de subschillen in bekende vulvolgorde",
+            "Leid het aantal elektronen af uit beide ladingen",
+            "Controleer het totaal van de genoteerde bezettingen"
+          ],
+          "message": "Bepaal eerst hoeveel elektronen te verdelen zijn."
+        }
+      ]
+    },
+    {
+      "id": "10-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Neutraal fosfor heeft de grondtoestandsconfiguratie $[\\mathrm{Ne}],3s^2\\,3p^3$. Hoeveel valentie-elektronen heeft het binnen het hoofdgroepmodel? Geef het aantal elektronen.",
+      "answer": 5,
+      "solution": [
+        "Hoofdschil 3 is de buitenste bezette hoofdschil en draagt $2+3=5$ elektronen bij."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "unit": "elektronen",
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "Dit is de totale bezetting. Gebruik de occupatie van de buitenste schil."
+        }
+      ]
+    },
+    {
+      "id": "10-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke verdeling volgt in de grondtoestand uit Hunds regel voor drie elektronen in drie gelijkwaardige p-orbitalen?",
+      "answer": "Elk orbitaal krijgt één elektron met parallelle spinprojecties.",
+      "solution": [
+        "Voor het vormen van paren komt één elektron met dezelfde spinprojectie in elk orbitaal."
+      ],
+      "topics": [
+        "electron-configuration"
+      ],
+      "choices": [
+        "Eén orbitaal krijgt een paar en een tweede krijgt één elektron.",
+        "Elk orbitaal krijgt één elektron met parallelle spinprojecties.",
+        "Alle drie de elektronen gaan in het eerste orbitaal.",
+        "Elk orbitaal krijgt één elektron met afwisselende spinprojecties."
+      ],
+      "feedback": [
+        {
+          "answer": "Eén orbitaal krijgt een paar en een tweede krijgt één elektron.",
+          "message": "Vorm pas paren als de beschikbare gelijkwaardige orbitalen enkel bezet zijn."
+        },
+        {
+          "answer": "Alle drie de elektronen gaan in het eerste orbitaal.",
+          "message": "Er passen maximaal twee elektronen in één orbitaal."
+        },
+        {
+          "answer": "Elk orbitaal krijgt één elektron met afwisselende spinprojecties.",
+          "message": "Hunds regel geeft bij de enkel bezette orbitalen parallelle spinprojecties."
+        }
+      ]
+    },
+    {
+      "id": "10-019",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een foton heeft een vacuümgolflengte van $500\\ \\text{nm}$. Gebruik $hc=1240\\ \\text{eV nm}$ en geef de energie in eV op twee decimalen.",
+      "answer": 2.48,
+      "solution": [
+        "Deel $1240\\ \\text{eV nm}$ door $500\\ \\text{nm}$. Je vindt $2{,}48\\ \\text{eV}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "eV",
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Dit lijkt op de omgekeerde verhouding. De nanometers moeten wegvallen en elektronvolt moet overblijven."
+        }
+      ],
+      "tolerance": 0.005
+    },
+    {
+      "id": "10-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een overgang geeft een foton af van $2{,}00\\ \\text{eV}$. Bereken zijn vacuümgolflengte in gehele nm met $hc=1240\\ \\text{eV nm}$.",
+      "answer": 620,
+      "solution": [
+        "Uit $E_\\gamma\\lambda=hc$ volgt $1240\\ \\text{eV nm}/(2{,}00\\ \\text{eV})=620\\ \\text{nm}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 2480,
+          "message": "Bij een vast product deel je door de energie om de golflengte te vinden."
+        }
+      ]
+    },
+    {
+      "id": "10-021",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In het waterstofmodel is $E_n=-13{,}6\\ \\text{eV}/n^2$. Geef de fotonenergie voor emissie bij $n=2$ naar $n=1$ in eV op één decimaal.",
+      "answer": 10.2,
+      "solution": [
+        "Voor $n=2$ is de energie $-3{,}4\\ \\text{eV}$ en voor $n=1$ $-13{,}6\\ \\text{eV}$. De afstand is $10{,}2\\ \\text{eV}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "eV",
+      "feedback": [
+        {
+          "answer": -10.2,
+          "message": "Een uitgezonden foton heeft positieve energie. Bereken begin min eind."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "10-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij twee emissieovergangen komen fotonen van 1,8 eV en 3,1 eV vrij. Welk verband geldt voor hun vacuümgolflengten?",
+      "answer": "De golflengte bij 3,1 eV is de kortste.",
+      "solution": [
+        "Energie groeit met frequentie. De vacuümgolflengte wordt dan kleiner."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "De golflengte bij 3,1 eV is de kortste.",
+        "De golflengte bij 1,8 eV is de kortste.",
+        "De golflengten zijn gelijk door de vaste lichtsnelheid.",
+        "Je hebt eerst beide beginenergieën nodig."
+      ],
+      "feedback": [
+        {
+          "answer": "De golflengte bij 1,8 eV is de kortste.",
+          "message": "Lagere energie geeft bij licht een langere golflengte."
+        },
+        {
+          "answer": "De golflengten zijn gelijk door de vaste lichtsnelheid.",
+          "message": "Een gelijke snelheid laat verschillende golflengten toe als de frequenties verschillen."
+        },
+        {
+          "answer": "Je hebt eerst beide beginenergieën nodig.",
+          "message": "De energieverschillen zijn gegeven als fotonenergieën en volstaan."
+        }
+      ]
+    },
+    {
+      "id": "10-023",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee gebonden toestanden hebben energie $-5{,}60\\ \\text{eV}$ en $-2{,}50\\ \\text{eV}$. Geef de fotonenergie voor absorptie van de laagste naar de hoogste toestand in eV op één decimaal.",
+      "answer": 3.1,
+      "solution": [
+        "De atoomenergie neemt toe met $-2{,}50-(-5{,}60)=3{,}10\\ \\text{eV}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "eV",
+      "feedback": [
+        {
+          "answer": 8.1,
+          "message": "Neem het verschil tussen de niveaus inclusief hun tekens, geen som van de afstanden tot nul."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "10-024",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden deze golflengten van het foton met de kleinste energie naar het foton met de grootste energie. Alle waarden gelden in vacuüm.",
+      "answer": [
+        "710 nm",
+        "620 nm",
+        "505 nm",
+        "410 nm"
+      ],
+      "solution": [
+        "Omdat $E_\\gamma$ omgekeerd evenredig is met golflengte hoort 710 nm bij de kleinste energie."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "410 nm",
+            "620 nm",
+            "505 nm",
+            "710 nm"
+          ],
+          "message": "De langste golflengte hoort bij de kleinste energie en komt eerst."
+        }
+      ]
+    },
+    {
+      "id": "10-025",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een lijn van waterstof verschijnt in een meting als twee dicht bij elkaar liggende componenten. Leg uit welke beperking van het eenvoudige Bohrmodel daarvoor belangrijk is.",
+      "answer": "In het eenvoudige model geeft één niveau per n één energiedifferentie voor de overgang.",
+      "solution": [
+        "Het model kent aan ieder hoofdkwantumgetal één energie toe. Het voorspelt daardoor voor een gekozen paar hoofdkwantumgetallen één golflengte. Een nauwkeuriger model onderscheidt meer toestanden en kan de gemeten componenten verklaren."
+      ],
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "id": "10-026",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Orden de publicaties chronologisch, de oudste eerst.",
+      "answer": [
+        "Thomsons artikel over kathodestralen",
+        "Geiger en Marsden publiceren terugverstrooiing",
+        "Rutherford publiceert zijn kernmodel",
+        "Bohr publiceert zijn waterstofmodel"
+      ],
+      "solution": [
+        "De publicatiejaren zijn 1897, 1909, 1911 en 1913."
+      ],
+      "topics": [
+        "atomic-structure"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Thomsons artikel over kathodestralen",
+            "Rutherford publiceert zijn kernmodel",
+            "Geiger en Marsden publiceren terugverstrooiing",
+            "Bohr publiceert zijn waterstofmodel"
+          ],
+          "message": "De meetpublicatie van Geiger en Marsden verscheen vóór het artikel met Rutherfords model."
+        }
+      ]
+    },
+    {
+      "id": "10-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Welke vooruitgang boekte Bohr ten opzichte van Balmers formule voor de waterstoflijnen?",
+      "answer": "Hij gaf een model met discrete energieverschillen.",
+      "solution": [
+        "Bohr verbond golflengten met overgangen tussen toegestane toestanden van het atoom."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "Hij toonde als eerste een negatieve ladingdrager aan.",
+        "Hij verving alle lijnmetingen door intensiteitsmetingen.",
+        "Hij gaf een model met discrete energieverschillen.",
+        "Hij bepaalde het neutronenaantal direct uit de lijnen."
+      ],
+      "feedback": [
+        {
+          "answer": "Hij toonde als eerste een negatieve ladingdrager aan.",
+          "message": "Dat was het onderwerp van Thomsons kathodestraalonderzoek."
+        },
+        {
+          "answer": "Hij verving alle lijnmetingen door intensiteitsmetingen.",
+          "message": "Zijn model hielp verklaren waar de spectraallijnen liggen."
+        },
+        {
+          "answer": "Hij bepaalde het neutronenaantal direct uit de lijnen.",
+          "message": "Daarvoor is dit model van de elektronenenergie niet geschikt."
+        }
+      ]
+    },
+    {
+      "id": "10-028",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een gemeten lijncentrum en de marge staan in de tabel. Geef de ondergrens van het vergelijkingsinterval in nm op één decimaal.",
+      "answer": 446.5,
+      "solution": [
+        "Trek $1{,}3\\ \\text{nm}$ af van het centrum. De ondergrens is $446{,}5\\ \\text{nm}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 449.1,
+          "message": "Optellen levert de bovengrens. Trek de marge af voor de ondergrens."
+        }
+      ],
+      "tolerance": 0.05,
+      "context": "| Grootheid | Waarde (nm) |\n|---|---:|\n| Lijncentrum | 447,8 |\n| Marge | 1,3 |"
+    },
+    {
+      "id": "10-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De enige gemeten lijn ligt op $(434{,}4\\pm1{,}2)\\ \\text{nm}$. De referenties zijn 434,0 nm voor waterstof en 434,7 nm voor kwik. Wat rechtvaardigt de beslisregel dat een lijn past als zij binnen de marge ligt?",
+      "answer": "Beide kandidaten blijven mogelijk.",
+      "solution": [
+        "Beide referenties vallen tussen 433,2 en 435,6 nm."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "Waterstof past, omdat 434,0 nm de laagste referentie is.",
+        "Kwik staat vast, omdat de afstand tot de referentie 0,3 nm is.",
+        "Beide kandidaten vallen af.",
+        "Beide kandidaten blijven mogelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Waterstof past, omdat 434,0 nm de laagste referentie is.",
+          "message": "De marge geldt in beide richtingen."
+        },
+        {
+          "answer": "Kwik staat vast, omdat de afstand tot de referentie 0,3 nm is.",
+          "message": "Waterstof voldoet ook aan de gekozen beslisregel."
+        },
+        {
+          "answer": "Beide kandidaten vallen af.",
+          "message": "De gemeten positie mag binnen de opgegeven marge van de tabel afwijken."
+        }
+      ]
+    },
+    {
+      "id": "10-030",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een spectrum heeft twee lijncentra die ruim binnen hun onzekerheidsmarges passen bij een geselecteerde heliumreferentie. Uit andere meetvensters zijn geen gegevens beschikbaar. Wat volgt?",
+      "answer": "De gemeten posities ondersteunen de aanwezigheid van helium.",
+      "solution": [
+        "Twee matches ondersteunen de kandidaat in het gemeten bereik. Een tweede component kan onopgemerkt blijven."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "choices": [
+        "De gemeten posities ondersteunen de aanwezigheid van helium.",
+        "De bron bestaat uitsluitend uit helium.",
+        "Helium is uitgesloten door het beperkte bereik.",
+        "Beide piekhoogten moeten hetzelfde zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "De bron bestaat uitsluitend uit helium.",
+          "message": "Een mengsel kan binnen het onderzochte bereik hetzelfde resultaat geven."
+        },
+        {
+          "answer": "Helium is uitgesloten door het beperkte bereik.",
+          "message": "Een beperkt bereik begrenst de conclusie en verhindert deze twee matches niet."
+        },
+        {
+          "answer": "Beide piekhoogten moeten hetzelfde zijn.",
+          "message": "Uit overeenkomende posities volgt geen verhouding van intensiteiten."
+        }
+      ]
+    },
+    {
+      "id": "10-031",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "De gemeten positie is $546{,}8\\ \\text{nm}$. De referentie is $546{,}1\\ \\text{nm}$. Geef het verschil als meting min referentie in nm op één decimaal.",
+      "answer": 0.7,
+      "solution": [
+        "Het verschil is $546{,}8-546{,}1=+0{,}7\\ \\text{nm}$."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": -0.7,
+          "message": "Je hebt referentie min meting gebruikt. Volgens de vraag staat de gemeten waarde vooraan."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "10-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Drie lijnen van een onbekende bron liggen steeds ongeveer 0,6 nm rechts van één kandidaatpatroon. Ontwerp een controle waarmee je toetst of een verschoven golflengteschaal het patroon kan verklaren.",
+      "answer": "Meet een onafhankelijk kalibratiespectrum over het gebruikte bereik onder dezelfde omstandigheden.",
+      "solution": [
+        "Vergelijk gemeten posities van onafhankelijke bekende lijnen met hun referenties. Kijk of een vergelijkbare verschuiving terugkomt over het hele gebruikte bereik. Schat de onzekerheid uit die controle en vergelijk daarna opnieuw het onbekende spectrum."
+      ],
+      "topics": [
+        "spectroscopy"
+      ]
+    },
+    {
+      "id": "10-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Lijn A ligt op 588 nm en lijn B op 606 nm. Elke positie heeft een afzonderlijke marge van ±2 nm. Wat is de kleinste afstand in gehele nm tussen een positie uit interval A en een positie uit interval B?",
+      "answer": 14,
+      "solution": [
+        "De intervallen liggen het dichtst bij elkaar bij 590 nm en 604 nm. Hun afstand is 14 nm."
+      ],
+      "topics": [
+        "spectroscopy"
+      ],
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "Je gebruikt de centra. Neem voor de kleinste mogelijke afstand de twee dichtstbijzijnde intervalgrenzen."
+        }
+      ]
+    }
+  ]
+}

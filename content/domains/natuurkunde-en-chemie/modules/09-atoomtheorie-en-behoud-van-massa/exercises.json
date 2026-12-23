@@ -1,0 +1,959 @@
+{
+  "exercises": [
+    {
+      "id": "09-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een gesloten denkvat bevat 37 g vloeistof en 8 g gas. De lege opstelling heeft een massa van 105 g. Wat geeft de balans voor het geheel aan in g?",
+      "answer": 150,
+      "unit": "g",
+      "hints": [
+        "Tel de gasmassa mee."
+      ],
+      "solution": [
+        "Tel de drie bijdragen op. $105\\ \\text{g}+37\\ \\text{g}+8\\ \\text{g}=150\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 142,
+          "message": "Ook het gas binnen de gewogen grens draagt bij."
+        }
+      ],
+      "topics": [
+        "mass-conservation"
+      ]
+    },
+    {
+      "id": "09-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een open bakje met inhoud heeft een beginmassa van 318 g. Er komt 24 g vloeistof bij en 13 g gaat weg. Bereken de eindmassa in g.",
+      "answer": 329,
+      "unit": "g",
+      "hints": [
+        "Schrijf de beginmassa met een plus voor instroom en een min voor uitstroom."
+      ],
+      "solution": [
+        "Het saldo is $24\\ \\text{g}-13\\ \\text{g}=11\\ \\text{g}$. De eindmassa is $318\\ \\text{g}+11\\ \\text{g}=329\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 355,
+          "message": "Een uitstroom telt negatief mee voor de massa in het bakje."
+        }
+      ],
+      "topics": [
+        "mass-conservation"
+      ]
+    },
+    {
+      "id": "09-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een plaatje neemt gas op in een gesloten denkvat. Welke veranderingen verwacht je binnen de nauwkeurigheid van een gewone balans?",
+      "answer": "Het plaatje wordt zwaarder en de totale massa blijft gelijk.",
+      "choices": [
+        "Het plaatje wordt zwaarder en de totale massa stijgt mee.",
+        "Het plaatje blijft even zwaar en de totale massa blijft gelijk.",
+        "Het plaatje wordt zwaarder en de totale massa blijft gelijk.",
+        "Het plaatje wordt zwaarder en de totale massa neemt af."
+      ],
+      "hints": [
+        "Bedenk waar het gas zich vóór en na de opname bevindt."
+      ],
+      "solution": [
+        "De plaat neemt massa uit de gasruimte op. De stijging bij het plaatje is even groot als de daling bij het gas."
+      ],
+      "feedback": [
+        {
+          "answer": "Het plaatje wordt zwaarder en de totale massa stijgt mee.",
+          "message": "De extra massa van het plaatje is afkomstig uit de gasruimte binnen de grens."
+        },
+        {
+          "answer": "Het plaatje blijft even zwaar en de totale massa blijft gelijk.",
+          "message": "De opname van gas verplaatst massa naar het plaatje."
+        },
+        {
+          "answer": "Het plaatje wordt zwaarder en de totale massa neemt af.",
+          "message": "De afname van de gasmassa compenseert de toename van de massa van het plaatje."
+        }
+      ],
+      "topics": [
+        "mass-conservation"
+      ]
+    },
+    {
+      "id": "09-004",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een open weegopstelling gaat van 216,8 g naar 215,4 g. Er stroomt alleen materie naar buiten. Bereken de uitgestroomde massa in g tot op 0,1 g.",
+      "answer": 1.4,
+      "unit": "g",
+      "tolerance": 0.049,
+      "hints": [
+        "Voor de uitgestroomde massa vraag je de grootte van de afname."
+      ],
+      "solution": [
+        "De uitvoer heeft grootte $216{,}8\\ \\text{g}-215{,}4\\ \\text{g}=1{,}4\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": -1.4,
+          "message": "Het verschil na min vóór is negatief. De uitgestroomde massa heeft de positieve grootte 1,4 g."
+        }
+      ],
+      "topics": [
+        "mass-conservation"
+      ]
+    },
+    {
+      "id": "09-005",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Voor twee aflezingen van een opstelling geldt per aflezing een onzekerheidsgrens van 0,03 g. Bereken in g de grootste afwijking van het verschil als de twee afwijkingen tegengesteld zijn.",
+      "answer": 0.06,
+      "unit": "g",
+      "tolerance": 0.001,
+      "hints": [
+        "Denk aan een te lage beginwaarde en een te hoge eindwaarde."
+      ],
+      "solution": [
+        "Bij tegengestelde afwijkingen geldt $0{,}03\\ \\text{g}+0{,}03\\ \\text{g}=0{,}06\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.03,
+          "message": "In de uiterste situatie werken beide afleesafwijkingen door in het verschil."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bij een gesloten opstelling meet je een toename van 0,02 g. De onzekerheidsgrens van het verschil is 0,05 g. Welke uitspraak volgt hieruit?",
+      "answer": "De waarneming is verenigbaar met een verschil van nul.",
+      "choices": [
+        "De opstelling heeft aantoonbaar ten minste 0,02 g opgenomen.",
+        "De waarneming is verenigbaar met een verschil van nul.",
+        "De onzekerheidsgrens sluit een positief massaverschil uit.",
+        "Het massaverschil is aantoonbaar precies nul."
+      ],
+      "hints": [
+        "Bereken eerst beide uiteinden van het interval."
+      ],
+      "solution": [
+        "Het interval van −0,03 g tot +0,07 g bevat nul. Een toename is met deze meting niet aantoonbaar."
+      ],
+      "feedback": [
+        {
+          "answer": "De opstelling heeft aantoonbaar ten minste 0,02 g opgenomen.",
+          "message": "De werkelijke verandering kan door de onzekerheid kleiner of zelfs negatief zijn."
+        },
+        {
+          "answer": "De onzekerheidsgrens sluit een positief massaverschil uit.",
+          "message": "Waarden boven nul vallen ook in het interval van −0,03 g tot +0,07 g."
+        },
+        {
+          "answer": "Het massaverschil is aantoonbaar precies nul.",
+          "message": "Nul ligt binnen het interval, samen met andere positieve en negatieve waarden."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een zuivere verbinding bevat per 6 g A een massa van 4 g B. Hoeveel gram B hoort in dezelfde verbinding bij 15 g A? Antwoord in g.",
+      "answer": 10,
+      "unit": "g",
+      "hints": [
+        "Reken voor A en B met dezelfde schaalfactor."
+      ],
+      "solution": [
+        "Deel 15 g door 6 g om de factor 2,5 te vinden. $2{,}5\\times4\\ \\text{g}=10\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "Als je bij 4 g B het verschil tussen 6 g en 15 g optelt, verandert de samenstelling."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een monster bevat 16,0 g A en 9,0 g B. Bereken het massapercentage B. Antwoord in %.",
+      "answer": 36,
+      "unit": "%",
+      "hints": [
+        "Deel de B-massa door de totale massa."
+      ],
+      "solution": [
+        "De massa van het gehele monster is $25{,}0\\ \\text{g}$. Vermenigvuldig $9{,}0\\ \\text{g}/25{,}0\\ \\text{g}=0{,}360$ met 100 voor $36{,}0\\%$."
+      ],
+      "feedback": [
+        {
+          "answer": 56.25,
+          "message": "Dit is de B-massa als percentage van de A-massa. Voor het massapercentage B hoort het hele monster in de noemer."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Twee heldere monsters zout water bevatten verschillende massapercentages zout. Elk monster is afzonderlijk homogeen. Welke conclusie past bij de meting?",
+      "answer": "Ook een homogeen mengsel kan in verschillende verhoudingen voorkomen.",
+      "choices": [
+        "Homogene stoffen hebben altijd hetzelfde massapercentage zout.",
+        "Minstens één monster moet uit verschillende zichtbare lagen bestaan.",
+        "De monsterhoeveelheid verklaart het percentageverschil volledig.",
+        "Ook een homogeen mengsel kan in verschillende verhoudingen voorkomen."
+      ],
+      "hints": [
+        "Maak onderscheid tussen vergelijking binnen en tussen monsters."
+      ],
+      "solution": [
+        "De totale zoutfractie mag verschillen tussen twee oplossingen. Elk monster mag binnen zichzelf gelijkmatig zijn."
+      ],
+      "feedback": [
+        {
+          "answer": "Homogene stoffen hebben altijd hetzelfde massapercentage zout.",
+          "message": "Homogeen betekent dat één monster overal dezelfde samenstelling heeft."
+        },
+        {
+          "answer": "Minstens één monster moet uit verschillende zichtbare lagen bestaan.",
+          "message": "Verschillende monsters kunnen per monster homogeen zijn."
+        },
+        {
+          "answer": "De monsterhoeveelheid verklaart het percentageverschil volledig.",
+          "message": "Een verandering van monstergrootte schaalt zout en totale massa even sterk."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een verbinding heeft een massaverhouding A:B van 5:2. Een zuiver monster heeft een totale massa van 21,0 g. Bereken de massa A in g.",
+      "answer": 15,
+      "unit": "g",
+      "hints": [
+        "Het hele monster bevat zeven massadelen."
+      ],
+      "solution": [
+        "Eén massadeel is $21{,}0\\ \\text{g}/7=3{,}0\\ \\text{g}$. Vijf delen geven $15{,}0\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Twee delen geven de massa B, terwijl de vraag om de massa A gaat."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een schoon monster bevat 2,0 g B per 5,0 g A. Een onbehandeld monster dat dezelfde verbinding kan bevatten geeft 2,6 g B per 5,0 g A. Welke conclusie volgt alleen uit deze cijfers, aangenomen dat ze nauwkeurig zijn?",
+      "answer": "De gemeten samenstellingen verschillen.",
+      "choices": [
+        "De gemeten samenstellingen verschillen.",
+        "Het onbehandelde monster bevat zeker zuiver element B.",
+        "De verbinding neemt in het onbehandelde monster altijd extra B op.",
+        "Door herschalen zijn de twee samenstellingen gelijk te maken."
+      ],
+      "hints": [
+        "Vergelijk de B-massa terwijl je de A-massa vast houdt."
+      ],
+      "solution": [
+        "Bij dezelfde A-massa is de B-massa groter, dus zijn de totale samenstellingen verschillend. Aanvullende analyse kan aangeven welke stoffen het onbehandelde monster bevat."
+      ],
+      "feedback": [
+        {
+          "answer": "Het onbehandelde monster bevat zeker zuiver element B.",
+          "message": "Ook een tweede verbinding die B bevat kan het verschil veroorzaken."
+        },
+        {
+          "answer": "De verbinding neemt in het onbehandelde monster altijd extra B op.",
+          "message": "De weging beschrijft het gehele monster en identificeert de afzonderlijke stoffen niet."
+        },
+        {
+          "answer": "Door herschalen zijn de twee samenstellingen gelijk te maken.",
+          "message": "De referentiemassa A is al gelijk. De gemeten B-massa's blijven verschillen."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-012",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "De massa van A is (10,0 ± 0,2) g en die van B (5,0 ± 0,1) g. Geef de conservatieve bovengrens van de verhouding B-massa gedeeld door A-massa, afgerond op drie decimalen.",
+      "answer": 0.52,
+      "tolerance": 0.00049,
+      "hints": [
+        "De grootste breuk combineert de grootste teller met de kleinste positieve noemer."
+      ],
+      "solution": [
+        "Neem een teller van $5{,}1\\ \\text{g}$ en een noemer van $9{,}8\\ \\text{g}$. Dat geeft $5{,}1/9{,}8\\approx0{,}520$. De verhouding is dimensieloos."
+      ],
+      "feedback": [
+        {
+          "answer": 0.5,
+          "message": "Als je beide bovengrenzen tegelijk gebruikt, is de noemer groter dan nodig voor de maximale verhouding."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-013",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Verbinding P bevat 4 g B per 3 g A. Verbinding Q bevat 12 g B per 6 g A. Welke verhouding P:Q krijg je voor de massa's B bij dezelfde massa A?",
+      "answer": "2:3",
+      "choices": [
+        "1:3",
+        "2:3",
+        "1:2",
+        "3:2"
+      ],
+      "hints": [
+        "Verdubbel voor P beide massa's om op 6 g A uit te komen."
+      ],
+      "solution": [
+        "Bij 6 g A horen in P 8 g B en in Q 12 g B. De verhouding P:Q is 8:12 = 2:3."
+      ],
+      "feedback": [
+        {
+          "answer": "1:3",
+          "message": "Dat is de verhouding tussen de onbewerkte B-massa's. De A-massa's verschillen."
+        },
+        {
+          "answer": "1:2",
+          "message": "Dat is de verhouding tussen de oorspronkelijke A-massa's."
+        },
+        {
+          "answer": "3:2",
+          "message": "Je hebt de verhouding Q:P gevonden."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-014",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Verbinding X bevat 3,5 g B per 7,0 g A. Bereken in g hoeveel B je in deze verbinding verwacht bij 18,0 g A.",
+      "answer": 9,
+      "unit": "g",
+      "tolerance": 0.0049,
+      "hints": [
+        "Bepaal eerst welk deel van de A-massa de B-massa is."
+      ],
+      "solution": [
+        "De B-massa per gram A is 0,5 g. $18{,}0\\ \\text{g}\\times0{,}500=9{,}00\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 36,
+          "message": "Je hebt de A-massa per massa B gebruikt. Hier is B per A gevraagd."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-015",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de vergelijking van twee verbindingen van dezelfde elementen vanaf de keuze van een referentie tot en met het vereenvoudigen van de uitkomst.",
+      "answer": [
+        "Kies dezelfde referentiemassa voor A",
+        "Schaal de twee paren elementmassa's",
+        "Vergelijk de herschaalde B-massa's",
+        "Vereenvoudig de verhouding P:Q"
+      ],
+      "hints": [
+        "Leg eerst vast naar welke A-massa je beide monsters herschaalt."
+      ],
+      "solution": [
+        "De gemeenschappelijke basis bepaalt de schaalfactoren. Daarna vergelijk en vereenvoudig je de herschaalde B-massa's."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Schaal de twee paren elementmassa's",
+            "Kies dezelfde referentiemassa voor A",
+            "Vergelijk de herschaalde B-massa's",
+            "Vereenvoudig de verhouding P:Q"
+          ],
+          "message": "Leg eerst vast naar welke A-massa je beide monsters herschaalt."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Neem in een model een A-atoommassa van 12 relatieve eenheden en een B-atoommassa van 3. Welke B:A-massaverhouding hoort bij $\\mathrm{A}_2\\mathrm{B}_3$?",
+      "answer": "3:8",
+      "choices": [
+        "2:3",
+        "1:4",
+        "3:8",
+        "8:3"
+      ],
+      "hints": [
+        "Vermenigvuldig de massa van elk atoomtype met het aantal in de formule."
+      ],
+      "solution": [
+        "Drie B-atomen geven 9 relatieve massa-eenheden, twee A-atomen 24. Dus $9:24=3:8$."
+      ],
+      "feedback": [
+        {
+          "answer": "2:3",
+          "message": "Dit gebruikt de aantallen atomen in de omgekeerde volgorde en laat de atoommassa's buiten beschouwing."
+        },
+        {
+          "answer": "1:4",
+          "message": "Je hebt één atoom van elk element vergeleken."
+        },
+        {
+          "answer": "8:3",
+          "message": "Dit is de massaverhouding A tot B."
+        }
+      ],
+      "topics": [
+        "atomic-theory"
+      ]
+    },
+    {
+      "id": "09-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Bij gelijke A-massa voorspelt een model dat verbinding Q 1,5 maal de B-massa van verbinding P heeft. Verbinding P bevat bij een gekozen A-massa 4,8 g B. Wat is de voorspelde B-massa in Q in g?",
+      "answer": 7.2,
+      "unit": "g",
+      "tolerance": 0.049,
+      "hints": [
+        "De factor is de B-massa in Q gedeeld door de B-massa in P."
+      ],
+      "solution": [
+        "Bij de gekozen A-massa is $1{,}5\\times4{,}8\\ \\text{g}=7{,}2\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": 3.2,
+          "message": "Met 4,8 gedeeld door 1,5 heb je de vergelijking in de andere richting toegepast."
+        }
+      ],
+      "topics": [
+        "atomic-theory",
+        "proportionality"
+      ]
+    },
+    {
+      "id": "09-018",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een monster heeft een gemeten massaverhouding B:A van 1:3. Geef twee modellen met verschillende aantallen B per A die bij deze verhouding kunnen passen, en benoem een extra meting om ze te onderscheiden.",
+      "answer": "Bij AB kan de massa per B-atoom een derde van de massa per A-atoom zijn. Bij AB₂ kan ze een zesde zijn. Een onafhankelijke bepaling van de relatieve atoommassa van B ten opzichte van A maakt onderscheid tussen die aannames.",
+      "hints": [
+        "Laat de verhouding van de atoommassa's verschillen tussen de twee modellen."
+      ],
+      "solution": [
+        "Bij AB kan de massa per B-atoom een derde van de massa per A-atoom zijn. Bij AB₂ kan ze een zesde zijn. Een onafhankelijke bepaling van de relatieve atoommassa van B ten opzichte van A maakt onderscheid tussen die aannames."
+      ],
+      "topics": [
+        "atomic-theory"
+      ]
+    },
+    {
+      "id": "09-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een materiaal heeft een dichtheid van 1,25 g/cm³. Reken deze om naar kg/m³.",
+      "answer": 1250,
+      "unit": "kg/m³",
+      "hints": [
+        "Reken de centimeterfactor in de noemer voor drie lengtedimensies om."
+      ],
+      "solution": [
+        "De massa-eenheid geeft een factor $10^{-3}$, de volume-eenheid een factor $10^{-6}$. Samen geeft dat $1{,}25\\times1000\\ \\text{kg/m}^3=1250\\ \\text{kg/m}^3$."
+      ],
+      "feedback": [
+        {
+          "answer": 12.5,
+          "message": "Met een factor tien neem je de omzettingen van gram en kubieke centimeter onvolledig mee."
+        }
+      ],
+      "topics": [
+        "density",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een proefstuk met een massa van 48,0 g heeft een volume van 20,0 cm³. Bereken de dichtheid in g/cm³.",
+      "answer": 2.4,
+      "unit": "g/cm³",
+      "tolerance": 0.0049,
+      "hints": [
+        "Dichtheid vergelijkt de massa met het volume van hetzelfde stuk."
+      ],
+      "solution": [
+        "De dichtheid is $48{,}0\\ \\text{g}/20{,}0\\ \\text{cm}^3=2{,}40\\ \\text{g/cm}^3$."
+      ],
+      "feedback": [
+        {
+          "answer": 0.4167,
+          "message": "Je hebt het volume door de massa gedeeld."
+        }
+      ],
+      "topics": [
+        "density"
+      ]
+    },
+    {
+      "id": "09-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een homogeen blok wordt precies gehalveerd en beide stukken blijven bij dezelfde temperatuur. Wat geldt voor één helft?",
+      "answer": "Massa en volume halveren. De dichtheid blijft gelijk.",
+      "choices": [
+        "De massa halveert. Volume en dichtheid blijven gelijk.",
+        "Massa en dichtheid halveren. Het volume blijft gelijk.",
+        "Het volume en de dichtheid halveren. De massa blijft gelijk.",
+        "Massa en volume halveren. De dichtheid blijft gelijk."
+      ],
+      "hints": [
+        "Schrijf dichtheid als een breuk en pas de halvering toe."
+      ],
+      "solution": [
+        "Dezelfde factor in teller en noemer laat het quotiënt massa per volume gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "De massa halveert. Volume en dichtheid blijven gelijk.",
+          "message": "Halveren van het blok vermindert ook het ingenomen volume."
+        },
+        {
+          "answer": "Massa en dichtheid halveren. Het volume blijft gelijk.",
+          "message": "Het halve blok neemt de helft van het oorspronkelijke volume in."
+        },
+        {
+          "answer": "Het volume en de dichtheid halveren. De massa blijft gelijk.",
+          "message": "De helft van het materiaal heeft ook de helft van de massa."
+        }
+      ],
+      "topics": [
+        "density"
+      ]
+    },
+    {
+      "id": "09-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Door onderdompeling van een glad voorwerp stijgt de aflezing van 36,5 mL naar 51,0 mL. Bereken het volume van het voorwerp in cm³, tot op één decimaal.",
+      "answer": 14.5,
+      "unit": "cm³",
+      "tolerance": 0.049,
+      "hints": [
+        "Bepaal eerst hoeveel vloeistof is verdrongen."
+      ],
+      "solution": [
+        "Het verschil is $51{,}0\\ \\text{mL}-36{,}5\\ \\text{mL}=14{,}5\\ \\text{mL}=14{,}5\\ \\text{cm}^3$."
+      ],
+      "feedback": [
+        {
+          "answer": 51,
+          "message": "De eindstand omvat ook het volume dat de vloeistof vóór het onderdompelen al innam."
+        }
+      ],
+      "topics": [
+        "density",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een diagram staat massa in g verticaal en volume in cm³ horizontaal. Vergelijkbare monsters liggen op één rechte lijn met een positieve helling. Wat is de betekenis van die helling?",
+      "answer": "De toename in massa per toename in volume.",
+      "choices": [
+        "De toename in massa per toename in volume.",
+        "De toename in volume per toename in massa.",
+        "De totale massa van het grootste monster op de lijn.",
+        "De massa bij een volume van nul."
+      ],
+      "hints": [
+        "Controleer welke eenheid ontstaat bij verticaal verschil gedeeld door horizontaal verschil."
+      ],
+      "solution": [
+        "De verticale verandering in g wordt gedeeld door de horizontale verandering in cm³. Dat geeft de dichtheid van het materiaal als de monsters daaruit bestaan."
+      ],
+      "feedback": [
+        {
+          "answer": "De toename in volume per toename in massa.",
+          "message": "Bij de getekende askeuze staat de toename in massa in de teller."
+        },
+        {
+          "answer": "De totale massa van het grootste monster op de lijn.",
+          "message": "De helling heeft de eenheid g/cm³, terwijl totale massa in g staat."
+        },
+        {
+          "answer": "De massa bij een volume van nul.",
+          "message": "Dat is het snijpunt met de verticale as."
+        }
+      ],
+      "topics": [
+        "density"
+      ]
+    },
+    {
+      "id": "09-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gesloten hol oefenblok heeft een buitenvolume van 40,0 cm³. Er zit 24,0 cm³ materiaal met dichtheid 3,00 g/cm³ in. Verwaarloos de luchtmassa. Bereken de gemiddelde dichtheid over het buitenvolume in g/cm³.",
+      "answer": 1.8,
+      "unit": "g/cm³",
+      "tolerance": 0.0049,
+      "hints": [
+        "Bereken met het materiaalvolume de massa en gebruik daarna het buitenvolume."
+      ],
+      "solution": [
+        "Het materiaal heeft massa $(3{,}00\\ \\text{g/cm}^3)(24{,}0\\ \\text{cm}^3)=72{,}0\\ \\text{g}$. Deel door $40{,}0\\ \\text{cm}^3$ voor $1{,}80\\ \\text{g/cm}^3$."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Dat is de dichtheid van alleen het materiaal. Het gemiddelde telt het hele buitenvolume mee."
+        }
+      ],
+      "topics": [
+        "density"
+      ]
+    },
+    {
+      "id": "09-025",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze publicaties en onderzoeken chronologisch, van vroeg naar laat.",
+      "answer": [
+        "Lavoisier publiceert het Traité élémentaire de chimie",
+        "Proust schrijft over de verhoudingen in ijzerverbindingen",
+        "Proust vergelijkt natuurlijke en bereide kopercarbonaatmonsters",
+        "Dalton publiceert het eerste deel van A New System of Chemical Philosophy"
+      ],
+      "hints": [
+        "De publicatie van Lavoisier gaat vooraf aan beide onderzoeken van Proust."
+      ],
+      "solution": [
+        "De vier ijkpunten liggen in respectievelijk 1789, 1794, 1799 en 1808."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Proust schrijft over de verhoudingen in ijzerverbindingen",
+            "Lavoisier publiceert het Traité élémentaire de chimie",
+            "Proust vergelijkt natuurlijke en bereide kopercarbonaatmonsters",
+            "Dalton publiceert het eerste deel van A New System of Chemical Philosophy"
+          ],
+          "message": "De publicatie van Lavoisier gaat vooraf aan beide onderzoeken van Proust."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "atomic-theory"
+      ]
+    },
+    {
+      "id": "09-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Dalton wilde uit de massa's zuurstof en waterstof in water de relatieve atoommassa van zuurstof afleiden. Welke informatie moest hij daarbij kiezen of onafhankelijk bepalen?",
+      "answer": "De verhouding tussen het aantal zuurstof- en waterstofatomen in water.",
+      "choices": [
+        "De massa van het grootste watermonster uit zijn onderzoek.",
+        "De verhouding tussen het aantal zuurstof- en waterstofatomen in water.",
+        "De dichtheid van de lege meetopstelling.",
+        "De totale massa van het water in alle historische experimenten."
+      ],
+      "hints": [
+        "Vergelijk de massa per atoom met de gemeten massa van alle atomen van dat element samen."
+      ],
+      "solution": [
+        "Een keuze voor HO of H₂O levert bij dezelfde massaverhouding verschillende relatieve atoommassa's op."
+      ],
+      "feedback": [
+        {
+          "answer": "De massa van het grootste watermonster uit zijn onderzoek.",
+          "message": "Een ander monster van dezelfde verbinding verandert de massaverhouding niet."
+        },
+        {
+          "answer": "De dichtheid van de lege meetopstelling.",
+          "message": "De dichtheid van de houder bepaalt de atoomverhouding in water niet."
+        },
+        {
+          "answer": "De totale massa van het water in alle historische experimenten.",
+          "message": "De gevolgtrekking hangt van de gekozen atoomverhouding af en kan met één betrouwbare elementanalyse worden gemaakt."
+        }
+      ],
+      "topics": [
+        "atomic-theory"
+      ]
+    },
+    {
+      "id": "09-027",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een open oefenopstelling gaat van 181,43 g naar 181,14 g. Er vindt geen instroom plaats. Geef de uitgestroomde massa in g, afgerond op twee decimalen.",
+      "answer": 0.29,
+      "unit": "g",
+      "tolerance": 0.0049,
+      "hints": [
+        "Bereken het positieve bedrag van de afname."
+      ],
+      "solution": [
+        "$181{,}43\\ \\text{g}-181{,}14\\ \\text{g}=0{,}29\\ \\text{g}$."
+      ],
+      "feedback": [
+        {
+          "answer": -0.29,
+          "message": "De verandering van de systeemmassa is negatief. De uitstroom is positief gedefinieerd."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een open proef daalt de massa 0,28 g met een onzekerheidsgrens van 0,04 g voor het verschil. Een stabiel referentievoorwerp laat in dezelfde periode een verandering van 0,00 g zien. Welke beoordeling is passend?",
+      "answer": "Er is een afname vastgesteld. De soort uitgaande materie vraagt om meer gegevens.",
+      "choices": [
+        "De verandering valt volledig binnen de onzekerheid van het verschil.",
+        "Verlies van precies 0,28 g gas is bewezen.",
+        "Er is een afname vastgesteld. De soort uitgaande materie vraagt om meer gegevens.",
+        "De controle bewijst dat alle afwijkingen in beide opstellingen gelijk aan nul zijn."
+      ],
+      "hints": [
+        "Kijk of nul in het interval van het gevonden verlies ligt."
+      ],
+      "solution": [
+        "Het gehele interval van het verschil ligt onder nul. Na identificatie van de uitgaande stof kun je de verloren massa aan die stof toeschrijven."
+      ],
+      "feedback": [
+        {
+          "answer": "De verandering valt volledig binnen de onzekerheid van het verschil.",
+          "message": "De kleinste plausibele afname bedraagt nog 0,24 g."
+        },
+        {
+          "answer": "Verlies van precies 0,28 g gas is bewezen.",
+          "message": "Er is onzekerheid rond de waarde en de weging identificeert het materiaal niet."
+        },
+        {
+          "answer": "De controle bewijst dat alle afwijkingen in beide opstellingen gelijk aan nul zijn.",
+          "message": "De controle maakt een grote gedeelde drift minder aannemelijk, maar elimineert andere afwijkingen niet."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-029",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de stappen van ruwe balansgegevens tot een oordeel in volgorde voor een gesloten denkvat.",
+      "answer": [
+        "Leg twee aflezingen van dezelfde opstelling vast",
+        "Bereken eindaflezing min beginaflezing",
+        "Bepaal het onzekerheidsinterval rond het verschil",
+        "Controleer of nul binnen het interval valt"
+      ],
+      "hints": [
+        "De verschilberekening begint bij de twee gemeten getallen."
+      ],
+      "solution": [
+        "Een vergelijking met nul vraagt om het verschil en om het interval rond dat verschil. Die bepaal je uit de twee aflezingen en hun opgegeven grenzen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Bereken eindaflezing min beginaflezing",
+            "Leg twee aflezingen van dezelfde opstelling vast",
+            "Bepaal het onzekerheidsinterval rond het verschil",
+            "Controleer of nul binnen het interval valt"
+          ],
+          "message": "De verschilberekening begint bij de twee gemeten getallen."
+        }
+      ],
+      "topics": [
+        "mass-conservation",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-030",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een glad blok van 67,1 g verhoogt een peil van 40,0 mL naar 66,1 mL. Bereken zijn dichtheid in g/cm³ en rond af op twee decimalen.",
+      "answer": 2.57,
+      "unit": "g/cm³",
+      "tolerance": 0.0049,
+      "hints": [
+        "Trek de beginstand van de eindstand af voor het blokvolume."
+      ],
+      "solution": [
+        "Het volume is $26{,}1\\ \\text{cm}^3$. $67{,}1\\ \\text{g}/26{,}1\\ \\text{cm}^3\\approx2{,}57\\ \\text{g/cm}^3$."
+      ],
+      "feedback": [
+        {
+          "answer": 1.02,
+          "message": "Je hebt de eindstand als blokvolume gebruikt. Een deel van die eindstand komt van de oorspronkelijke vloeistof."
+        }
+      ],
+      "topics": [
+        "density",
+        "uncertainty"
+      ]
+    },
+    {
+      "id": "09-031",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Twee blokjes hebben de dichtheidsintervallen in de tabel. Hoe beoordeel je de hypothese dat hun gemiddelde dichtheden gelijk zijn?",
+      "answer": "De gegevens laten gelijke gemiddelde dichtheden toe.",
+      "choices": [
+        "De verschillende middelpunten sluiten gelijke dichtheden uit.",
+        "Een gelijke dichtheid bewijst gelijk materiaal.",
+        "De intervallen bepalen dat Y minstens 0,08 g/cm³ dichter is.",
+        "De gegevens laten gelijke gemiddelde dichtheden toe."
+      ],
+      "hints": [
+        "Zoek eerst dichtheidswaarden die in beide intervallen vallen."
+      ],
+      "solution": [
+        "Het interval van 2,51 tot 2,56 g/cm³ past bij beide metingen. De beschikbare precisie sluit een gedeelde waarde niet uit."
+      ],
+      "feedback": [
+        {
+          "answer": "De verschillende middelpunten sluiten gelijke dichtheden uit.",
+          "message": "De intervallen overlappen, ook wanneer hun middelpunten verschillen."
+        },
+        {
+          "answer": "Een gelijke dichtheid bewijst gelijk materiaal.",
+          "message": "Verschillende materialen of holtes kunnen dezelfde gemiddelde dichtheid opleveren."
+        },
+        {
+          "answer": "De intervallen bepalen dat Y minstens 0,08 g/cm³ dichter is.",
+          "message": "Een waarde uit het overlappende deel is voor beide blokjes mogelijk."
+        }
+      ],
+      "topics": [
+        "density",
+        "uncertainty"
+      ],
+      "context": "| Blokje | Ondergrens (g/cm³) | Bovengrens (g/cm³) |\n| --- | ---: | ---: |\n| X | 2,43 | 2,56 |\n| Y | 2,51 | 2,64 |"
+    },
+    {
+      "id": "09-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Ontwerp een meting om te beoordelen of twee massieve rechthoekige blokken dezelfde gemiddelde dichtheid hebben. Beschrijf de ruwe grootheden, hoe je de onzekerheid in de vergelijking verwerkt en wat een overlap betekent.",
+      "answer": "Weeg de blokken afzonderlijk en meet per blok de drie zijden. Bereken het volume uit het product van de zijden. De kleinste plausibele massa gedeeld door het grootste plausibele volume geeft de dichtheidsondergrens. De grootste plausibele massa gedeeld door het kleinste plausibele volume geeft de bovengrens. Bij overlappende intervallen is één dichtheid voor beide blokken verenigbaar met de metingen.",
+      "hints": [
+        "Werk de drie lengtegrenzen eerst uit tot laagste en hoogste volume."
+      ],
+      "solution": [
+        "Weeg de blokken afzonderlijk en meet per blok de drie zijden. Bereken het volume uit het product van de zijden. De kleinste plausibele massa gedeeld door het grootste plausibele volume geeft de dichtheidsondergrens. De grootste plausibele massa gedeeld door het kleinste plausibele volume geeft de bovengrens. Bij overlappende intervallen is één dichtheid voor beide blokken verenigbaar met de metingen."
+      ],
+      "topics": [
+        "density",
+        "uncertainty"
+      ]
+    }
+  ]
+}

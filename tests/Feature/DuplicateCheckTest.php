@@ -62,6 +62,26 @@ class DuplicateCheckTest extends TestCase
         $this->assertMatches("/gebeurtenis-id 'euclides-elementen' betekent iets anders in wiskunde/");
     }
 
+    public function test_similar_sort_years_do_not_override_distinct_lifespans(): void
+    {
+        $this->edit('domains/wiskunde/history/people.json', function (array &$data) {
+            $data['people'][] = ['id' => 'william-james', 'name' => 'James', 'full_name' => 'William James', 'lived' => '1842 – 1910', 'sort_year' => 1890];
+            $data['people'][] = ['id' => 'james-chadwick', 'name' => 'James Chadwick', 'lived' => '1891–1974', 'sort_year' => 1891];
+        });
+
+        $this->assertSame([], $this->duplicates());
+    }
+
+    public function test_nearby_birth_years_still_identify_a_duplicate_with_different_sort_years(): void
+    {
+        $this->edit('domains/wiskunde/history/people.json', function (array &$data) {
+            $data['people'][] = ['id' => 'newton-a', 'name' => 'Newton', 'lived' => '1642–1726', 'sort_year' => 1642];
+            $data['people'][] = ['id' => 'newton-b', 'name' => 'Isaac Newton', 'lived' => '1643–1727', 'sort_year' => 1687];
+        });
+
+        $this->assertMatches("/'newton-a' en 'newton-b' lijken dezelfde persoon/");
+    }
+
     public function test_a_shared_event_with_only_short_words_in_its_title_keeps_its_id(): void
     {
         $dday = ['id' => 'd-day-1944', 'year_label' => '6 juni 1944', 'sort_year' => 1944, 'title' => 'D-Day', 'modules' => [1]];

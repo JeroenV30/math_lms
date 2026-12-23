@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 128 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Ook in de acht overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 126 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn be
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 50 |
+| 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 48 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **128** |
+| | **Totaal** | **126** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Natuurkunde & chemie 09–10, het begin van *Materie, atomen en het periodiek systeem*.
+De volgende batch is Natuurkunde & chemie 11–12, het vervolg van *Materie, atomen en het periodiek systeem*.
+
+## Afgerond · Van massaverhoudingen naar atoombouw
+
+Natuurkunde & chemie 09–10 tellen samen 16 lessen, 65 oefeningen, 30 toetsvragen en vijf diagrammen.
+
+- 09 · [Atoomtheorie en behoud van massa](../content/domains/natuurkunde-en-chemie/modules/09-atoomtheorie-en-behoud-van-massa/module.json). Je kiest een systeemgrens om wegingen te verklaren, onderzoekt hoe massaverhoudingen het atoommodel van Dalton ondersteunen en vergelijkt materialen aan de hand van hun dichtheid.
+- 10 · [Atoombouw en elektronen](../content/domains/natuurkunde-en-chemie/modules/10-atoombouw-en-elektronen/module.json). Je volgt de ontwikkeling van het kernmodel en vergelijkt de spectraallijnen van een onbekend gas met referentiewaarden. Daarbij houd je rekening met de meetonzekerheid.
 
 ## Afgerond · Energie en warmte
 

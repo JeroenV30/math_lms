@@ -207,6 +207,13 @@ class DuplicateChecker
         $yearsA = $this->years($a['lived'] ?? '');
         $yearsB = $this->years($b['lived'] ?? '');
 
+        // Een domein kan sorteren op geboortejaar, een ander op het jaar van
+        // een publicatie. Vergelijk bij twee volledige levenslopen de jaren zelf.
+        if (count($yearsA) === 2 && count($yearsB) === 2) {
+            return abs((int) $yearsA[0] - (int) $yearsB[0]) <= 2
+                || abs((int) $yearsA[1] - (int) $yearsB[1]) <= 2;
+        }
+
         return array_intersect($yearsA, $yearsB) !== []
             || abs((int) ($a['sort_year'] ?? 0) - (int) ($b['sort_year'] ?? 0)) <= 2;
     }

@@ -3,10 +3,10 @@
   "slug": "atoombouw-en-elektronen",
   "title": "Atoombouw en elektronen",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Negentiende en twintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 190,
   "prerequisites": [
     9
   ],
@@ -17,5 +17,147 @@
   ],
   "core_question": "Wat zit er binnen een atoom, en hoe weet je dat zonder het te kunnen zien?",
   "summary": "Van Thomsons elektron en Rutherfords verstrooiingsproef naar het model van Bohr, schillen, elektronenconfiguraties en spectraallijnen.",
-  "lessons": []
+  "learning_goals": [
+    "Je kunt uitleggen hoe afbuiging van kathodestralen en alfadeeltjes informatie geeft over elektronen en de atoomkern.",
+    "Je kunt uit het atoomnummer, massagetal en de lading het aantal protonen, neutronen en elektronen bepalen en een gemiddelde atoommassa berekenen.",
+    "Je kunt voor lichte hoofdgroepelementen een grondtoestandsconfiguratie lezen, opstellen en controleren.",
+    "Je kunt bij een overgang tussen energieniveaus de fotonenergie en vacuümgolflengte met elkaar verbinden.",
+    "Je kunt gemeten spectraallijnen met referentiewaarden vergelijken en de conclusie begrenzen met meetonzekerheid en resolutie."
+  ],
+  "glossary": [
+    {
+      "term": "Atoomkern",
+      "definition": "Het compacte, positief geladen binnenste van een atoom, met protonen en bij de meeste kernen ook neutronen."
+    },
+    {
+      "term": "Atoomnummer",
+      "definition": "Het aantal protonen in de atoomkern. Het bepaalt het element."
+    },
+    {
+      "term": "Massagetal",
+      "definition": "Het totale aantal protonen en neutronen in de kern."
+    },
+    {
+      "term": "Isotoop",
+      "definition": "Variant van een element met een bepaald neutronenaantal."
+    },
+    {
+      "term": "Ion",
+      "definition": "Atoom of molecuul met een netto elektrische lading door verlies of opname van elektronen."
+    },
+    {
+      "term": "Elektronenconfiguratie",
+      "definition": "Verdeling van de elektronen over schillen en subschillen."
+    },
+    {
+      "term": "Orbitaal",
+      "definition": "Ruimtelijke kwantumtoestand waarvan de kansverdeling de mogelijke posities bij een meting beschrijft."
+    },
+    {
+      "term": "Grondtoestand",
+      "definition": "Toestand met de laagst mogelijke energie voor het gegeven systeem."
+    },
+    {
+      "term": "Foton",
+      "definition": "Lichtkwant met energie die evenredig is met zijn frequentie."
+    },
+    {
+      "term": "Spectraallijn",
+      "definition": "Smalle band in een spectrum bij een karakteristieke golflengte. Bij een atoom houdt de positie verband met een verschil tussen energietoestanden."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Kerntelling",
+      "latex": "N=A-Z",
+      "usage": "Bereken het aantal neutronen uit massagetal en atoomnummer."
+    },
+    {
+      "name": "Netto lading",
+      "latex": "q=(Z-N_\\mathrm{e})e",
+      "usage": "Tel de elektrische bijdragen van protonen en elektronen op."
+    },
+    {
+      "name": "Gemiddelde atoommassa",
+      "latex": "\\overline{m}=\\sum_i f_i m_i",
+      "usage": "Weeg de isotopenmassa's met de bijbehorende aantalsfracties."
+    },
+    {
+      "name": "Fotonenergie",
+      "latex": "E_\\gamma=h\\nu=\\frac{hc}{\\lambda}",
+      "usage": "Bereken de fotonenergie uit de frequentie of vacuümgolflengte."
+    },
+    {
+      "name": "Waterstofniveaus",
+      "latex": "E_n=-\\frac{13{,}6\\ \\text{eV}}{n^2}",
+      "usage": "Schat de energie van een gebonden toestand van neutraal waterstof."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Vier lijnen uit Basel",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "van-bundel-tot-kern",
+      "title": "Van bundel tot kern",
+      "file": "02-van-bundel-tot-kern.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "protonen-neutronen-en-ionen",
+      "title": "Protonen, neutronen en ionen",
+      "file": "03-protonen-neutronen-en-ionen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "schillen-en-elektronenconfiguraties",
+      "title": "Schillen en elektronenconfiguraties",
+      "file": "04-schillen-en-elektronenconfiguraties.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "niveaus-en-spectraallijnen",
+      "title": "Energieniveaus en spectraallijnen",
+      "file": "05-niveaus-en-spectraallijnen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-balmer-tot-chadwick",
+      "title": "Van Balmer tot Chadwick",
+      "file": "06-van-balmer-tot-chadwick.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-spectra-vergelijken",
+      "title": "Practicum: spectra vergelijken",
+      "file": "07-practicum-spectra-vergelijken.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "balmer-waterstoflijnen-1885",
+    "thomson-kathodestralen-1897",
+    "geiger-marsden-terugverstrooiing-1909",
+    "rutherford-kernmodel-1911",
+    "bohr-atoommodel-1913",
+    "chadwick-neutron-1932"
+  ],
+  "people": [
+    "johann-jakob-balmer",
+    "j-j-thomson",
+    "hans-geiger",
+    "ernest-marsden",
+    "ernest-rutherford",
+    "niels-bohr",
+    "james-chadwick"
+  ]
 }

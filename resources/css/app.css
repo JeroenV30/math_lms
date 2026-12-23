@@ -467,6 +467,11 @@
         @apply my-6 rounded-xl border border-accent-line/70 bg-paper font-sans shadow-[0_1px_0_rgba(31,41,51,0.03)];
     }
 
+    /* Laat het antwoordveld op smalle schermen ruimte maken voor de eenheid. */
+    .exercise .input {
+        min-width: 0;
+    }
+
     .exercise-group .exercise {
         @apply my-0;
     }

@@ -3,10 +3,10 @@
   "slug": "atoomtheorie-en-behoud-van-massa",
   "title": "Atoomtheorie en behoud van massa",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Achttiende en negentiende eeuw",
   "estimated_difficulty": 2,
-  "estimated_minutes": 180,
+  "estimated_minutes": 235,
   "prerequisites": [
     1
   ],
@@ -16,6 +16,132 @@
     "density"
   ],
   "core_question": "Hoe kun je uit wegingen afleiden dat stoffen uit atomen bestaan?",
-  "summary": "Van Lavoisiers balans via de wet van Proust naar Daltons atoomtheorie: hoe massaverhoudingen aan het bestaan van atomen deden denken.",
-  "lessons": []
+  "summary": "Van Lavoisiers balans via de wet van Proust naar Daltons atoomtheorie. Je gebruikt massa, samenstelling en dichtheid om voorspellingen te toetsen.",
+  "learning_goals": [
+    "Je kunt een systeemgrens kiezen en een massabalans opstellen met ingaande en uitgaande materie.",
+    "Je kunt bij zuivere verbindingen massafracties en vaste massaverhoudingen berekenen en interpreteren.",
+    "Je kunt twee verbindingen van dezelfde elementen op één referentiemassa vergelijken en de uitkomsten met een eenvoudig atoommodel verbinden.",
+    "Je kunt dichtheid uit massa en volume bepalen en eenheden voor dichtheid omrekenen.",
+    "Je kunt meetverschillen vergelijken met een conservatieve onzekerheidsgrens en je conclusie daarop afstemmen.",
+    "Je kunt uitleggen hoe de onderzoeksvragen van Lavoisier, Proust en Dalton op elkaar aansluiten."
+  ],
+  "glossary": [
+    {
+      "term": "Systeemgrens",
+      "definition": "De gekozen scheiding tussen het te onderzoeken systeem en zijn omgeving."
+    },
+    {
+      "term": "Gesloten systeem",
+      "definition": "Een systeem waar tijdens het onderzoek geen materie in of uit stroomt."
+    },
+    {
+      "term": "Massabehoud",
+      "definition": "Bij een gewone chemische omzetting blijft de totale massa van het gesloten systeem gelijk op de schaal van de weging."
+    },
+    {
+      "term": "Massabalans",
+      "definition": "De vergelijking tussen de verandering van de massa in een systeem en zijn ingaande en uitgaande massa."
+    },
+    {
+      "term": "Massafractie",
+      "definition": "De massa van een bestanddeel gedeeld door de totale massa van het monster."
+    },
+    {
+      "term": "Vaste massaverhouding",
+      "definition": "Bij een zuivere verbinding met vaste samenstelling hebben verschillende monsters dezelfde verhouding tussen de elementmassa's."
+    },
+    {
+      "term": "Wet van veelvoudige verhoudingen",
+      "definition": "Voor eenvoudige verbindingen van twee elementen verhouden de massa's van het ene element bij gelijke massa van het andere zich als kleine gehele getallen."
+    },
+    {
+      "term": "Atoommodel",
+      "definition": "Een beschrijving waarin elementen uit kenmerkende atomen bestaan en verbindingen in gehele atoomverhoudingen worden beschreven."
+    },
+    {
+      "term": "Dichtheid",
+      "definition": "Massa per volume-eenheid voor het gekozen monster onder de gegeven omstandigheden."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Massabalans",
+      "latex": "m_{\\text{na}}-m_{\\text{voor}}=m_{\\text{in}}-m_{\\text{uit}}",
+      "usage": "Volg de massa binnen een gekozen grens en tel de overdrachten van stoffen in beide richtingen.",
+      "origin": "Behoud van massa in een macroscopische chemische boekhouding."
+    },
+    {
+      "name": "Massafractie",
+      "latex": "w_\\mathrm{B}=\\frac{m_\\mathrm{B}}{m_{\\text{monster}}}",
+      "usage": "Bepaal welk deel van de monstermassa uit B bestaat.",
+      "origin": "De verhouding van een bestanddeel tot het gehele monster."
+    },
+    {
+      "name": "Dichtheid",
+      "latex": "\\rho=\\frac{m}{V}",
+      "usage": "Vergelijk de massa's bij eenzelfde basisvolume.",
+      "origin": "Definitie van massa per volume-eenheid."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Wat gebeurt er met massa?",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "behoud-van-massa",
+      "title": "De massabalans",
+      "file": "02-behoud-van-massa.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "vaste-massaverhoudingen",
+      "title": "Proust en vaste samenstelling",
+      "file": "03-vaste-massaverhoudingen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "daltons-atoommodel",
+      "title": "Dalton en veelvoudige verhoudingen",
+      "file": "04-daltons-atoommodel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "dichtheid-meten",
+      "title": "Dichtheid als meetgrootheid",
+      "file": "05-dichtheid-meten.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-lavoisier-tot-dalton",
+      "title": "Van Lavoisier tot Dalton",
+      "file": "06-van-lavoisier-tot-dalton.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-massa-en-dichtheid",
+      "title": "Practicum massa en dichtheid",
+      "file": "07-practicum-massa-en-dichtheid.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "lavoisier-traite-chimie-1789",
+    "proust-ijzerverbindingen-1794",
+    "proust-kopercarbonaat-1799",
+    "dalton-new-system-1808"
+  ],
+  "people": [
+    "lavoisier",
+    "joseph-louis-proust",
+    "john-dalton"
+  ]
 }
