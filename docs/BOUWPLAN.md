@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules), Technologie & informatica (18 modules) en de tien toepassingen zijn beschikbaar. Ook in Kunst & cultuur is het eerste deel compleet. De cursusplannen bevatten samen 3 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Het bouwplan voor alle tien kennisdomeinen is afgerond. De 222 modules bevatten samen 1.770 lessen, 7.749 oefeningen en 3.330 toetsvragen. De tien toepassingen zijn daarnaast beschikbaar. De [cursustabel](../README.md#stand-van-zaken) geeft de aantallen per domein. De modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,18 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn compleet. De vervolgdelen van Kunst & cultuur invullen | 3 |
-| | **Totaal** | **3** |
+| 4 | Afgerond · Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur zijn compleet. | 0 |
+| | **Totaal** | **0** |
 
-We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
+Hieronder staan de afgeronde onderdelen per cursusdeel, met het meest recente bovenaan.
 
-De volgende batch is Kunst & cultuur 18–20, het laatste deel *Architectuur*.
+## Afgerond · Architectuur
+
+Kunst & cultuur 18–20 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, 3 diagrammen en vier historische beelden. In de interactieve stadsplattegrond vergelijk je een gesloten bouwblok, twee stroken en een toren.
+
+- 18 · [Architectuur lezen](../content/domains/kunst-en-cultuur/modules/18-architectuur-lezen/module.json). Je leest de constructie van het Crystal Palace op een historische foto en vergelijkt wat de ruimte en het materiaal over de functie vertellen.
+- 19 · [Van tempel tot kathedraal](../content/domains/kunst-en-cultuur/modules/19-van-tempel-tot-kathedraal/module.json). Je volgt de route naar binnen in het Pantheon en de Saint-Sernin in Toulouse en onderzoekt de luchtbogen van de Notre-Dame.
+- 20 · [Moderne architectuur en de stad](../content/domains/kunst-en-cultuur/modules/20-moderne-architectuur-en-stad/module.json). Je vergelijkt twee perspectieven op New York en volgt de weg naar de voordeur in Marseille en Belapur.
 
 ## Afgerond · Theater, dans en film
 

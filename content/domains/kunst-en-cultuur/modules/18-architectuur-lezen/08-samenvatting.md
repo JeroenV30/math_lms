@@ -1,0 +1,29 @@
+## Begin bij de zichtbare delen
+
+Een gebouw heeft meer kanten dan je op één moment kunt waarnemen. De foto van Turner toont een bepaald standpunt in het dwarsschip van het Crystal Palace, in 1852 nadat de tentoonstelling van 1851 was afgelopen. Je ziet een grotendeels lege vloer, een rij dragende onderdelen, een galerij, een boogvormig dak en een boom. De ruimte wordt deels leesbaar door de verhouding tussen die onderdelen. De breedte van de hal komt uit in de boog. Het ritme aan de rand vertelt iets over de lengte. Het standpunt van de fotograaf laat de richting van de vloer en de hoogte van de boom samen in één vlak zien.
+
+In de eerste stap maak je een dergelijke beschrijving nauwkeurig genoeg om er later naar terug te keren. In de tweede stap benoem je de relatie tussen kenmerken. Dat de gevel uitstekende delen heeft, kun je aanwijzen. Dat de herhaling van die delen het aanzicht een ritme geeft, is een uitspraak over vorm. Dat het ritme voortkomt uit werkzaamheden die zich in de tijd herhalen, wordt een interpretatie wanneer je ook de functie van de uitsteeksels onderzoekt. Hoe het onderhoud is georganiseerd en hoe oud het huidige bouwwerk is, vraagt om historische bronnen. Houd je eigen oordeel even in reserve totdat je een criterium kunt noemen en het kunt verbinden met wat je hebt beschreven.
+
+## Verbind wat draagt, omhult en richting geeft
+
+De vorm van een gebouw hangt samen met de verdeling van taken tussen zijn delen. Bij het Crystal Palace kunnen kolommen en liggers een overspanning dragen, terwijl de ruiten licht doorlaten en binnen van buiten scheiden. Het patroon van het raamwerk werkt daardoor als ordening van dragende delen en als ritme in het zichtbare interieur. Bij *Fallingwater* maken de uitkragende betonvloeren het mogelijk om boven het beekdal te verblijven. Vanaf de oever verschijnen ze als horizontale vormen naast de stenen massa. De materiaalkeuze levert een gebouwvorm op waarmee die verhouding op verschillende schalen zichtbaar en ervaarbaar wordt.
+
+Die verhouding hoeft niet overal vanuit dezelfde positie leesbaar te zijn. In het Leeuwenhof wordt de fontein omgeven door verschillende standpunten langs de galerij. Je kunt vanuit een plek zicht hebben op het centrum en fysiek een route langs een andere lijn volgen. In Borobudur verschilt de beweging rond een terras van de beweging naar een hoger niveau. Het schema helpt om beide typen te benoemen. Een beschrijving van de route maakt duidelijk wat na elkaar verschijnt en welke delen op een gegeven moment aan het zicht worden onttrokken.
+
+![Bovenaanzicht van Borobudur met vierkante terrassen, ronde platforms, een centrale stupa en twee pijlen die verschillende bewegingsrichtingen tonen.](/images/kunst-en-cultuur/m18-borobudur-route.svg "Eigen schema. De route langs een terras en de richting naar hogere niveaus.")
+
+## Voeg tijd en gebruik toe
+
+Ruimte die voor één taak is ingericht, kan in een latere fase iets anders betekenen. Een buitenhuis wordt door museumbezoekers via andere routes en onder andere voorwaarden bezocht dan door de oorspronkelijke bewoners. Een tentoonstellingshal lijkt op een verlaten moment anders dan wanneer er voorwerpen en publiek aanwezig zijn. Een moskee waarvan de buitenlaag opnieuw wordt aangebracht, ontleent een deel van haar geschiedenis aan het terugkerende werk. In ieder geval verandert je vraag wanneer je de datering én de positie van de bron betrekt. Zoek uit of je een ontwerp, een planmatig gebruik, een daadwerkelijk bezoek of een latere waardering probeert te verklaren.
+
+Ook termen waarmee je het gebouw leest, moeten bij zijn context passen. Bij Borobudur krijg je meer zicht op de plaats van de bovenste niveaus wanneer je rekening houdt met boeddhistische begrippen over opeenvolgende sferen. Bij Djenné verheldert het onderscheid tussen materiaal uit één periode en overgeleverde vakkennis hoe de buitenkant continuïteit krijgt. In het geval van het Leeuwenhof helpt informatie over de Nasridische paleistraditie en het watersysteem om zowel het uitzicht op de fontein als het gebruik van aangrenzende vertrekken te onderzoeken. Iedere verklaring vraagt om een verband met lokale geschiedenis.
+
+## Van analyse naar een toetsbaar oordeel
+
+Je kunt nu bij een nieuw voorbeeld beginnen met het kiezen van een duidelijk standpunt. Beschrijf het onderdeel dat je wilt onderzoeken, bijvoorbeeld een galerij of een rij terrassen, en bepaal welke andere onderdelen nodig zijn om het te verklaren. Probeer vervolgens je interpretatie te formuleren als een specifieke relatie. Schrijf dat een galerij een combinatie van zijdelingse beweging en uitzicht mogelijk maakt, en wijs aan hoe de openingen en het middelpunt daaraan bijdragen. Voor een idee over prestige, toegang of ritueel formuleer je welke historische informatie bij je lezing hoort.
+
+Let er in een vergelijking op dat je eenzelfde aspect van de gebouwen naast elkaar zet. Voor een vraag over materiaal kun je bij de moskee het aarden oppervlak en bij de tentoonstelling het glazen vlak behandelen. Voor een vraag over routes kun je de beweging langs de rand van het Leeuwenhof vergelijken met een omgang op een terras van Borobudur. Daarna benoem je de verschillende functies van beide bewegingen en wat er over hun gebruik bekend is. Zo voorkomt een vergelijking dat je de vorm van één gebouw aanziet voor de natuurlijke maatstaf van alle andere gebouwen.
+
+In de toets krijg je omschrijvingen van gebouwen, hun gebruik en bronnen over vroegere fases. Vraag bij een keuze naar de plek van de uitspraak in de analyse. Staat er iets wat iemand kan aanwijzen, iets over het verband tussen zichtbare delen, een interpretatie, een contextgegeven of een oordeel? Vraag bij het ordenen welk criterium de volgorde bepaalt. Je laat zo zien hoe de delen van het gebouw en de bronnen over het gebouw samen betekenis krijgen.
+
+{{ quiz }}

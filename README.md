@@ -5,7 +5,7 @@ Een lokaal draaiende, interactieve leeromgeving met twee ingangen.
 - **Kennis door de Eeuwen**: tien kennisdomeinen, van wiskunde en natuurkunde tot
   geschiedenis, filosofie en kunst. Elk domein is een eigen cursus die van een
   toegankelijk begin opbouwt tot het niveau van een eerste studiejaar, met de
-  geschiedenis van het denken als leidraad. Wiskunde, Geschiedenis, Natuurkunde & chemie, Aarde & ruimte, Biologie, Mens & maatschappij, Taal & communicatie, Filosofie en Technologie & informatica zijn volledig uitgewerkt.
+  geschiedenis van het denken als leidraad. Alle tien kennisdomeinen zijn volledig uitgewerkt.
 - **Toepassingen**: tien korte cursussen in de groepen SubCode en Persoonlijk.
   De groep Persoonlijk kun je verbergen in de instellingen.
 
@@ -28,9 +28,9 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 | Taal & communicatie | 20 van 20 | 160 | 668 | 300 | 70 | 50 |
 | Filosofie | 18 van 18 | 144 | 591 | 270 | 58 | 57 |
 | Technologie & informatica | 18 van 18 | 144 | 605 | 270 | 72 | 42 |
-| Kunst & cultuur | 17 van 20 | 136 | 569 | 255 | 67 | 42 |
+| Kunst & cultuur | 20 van 20 | 160 | 668 | 300 | 82 | 48 |
 
-Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor Kunst & cultuur staan nog 3 modules in het cursusplan.
+Alle 222 modules van de kennisdomeinen zijn beschikbaar. Samen bevatten ze 1.770 lessen, 7.749 oefeningen en 3.330 toetsvragen.
 Het [bouwplan voor de kennisdomeinen](docs/BOUWPLAN.md) beschrijft de volgorde en de afgeronde onderdelen.
 
 ### Toepassingen
@@ -212,8 +212,8 @@ De domeinen staan in `content/domains.json`
 Elk domein is een eigen cursus in `content/domains/{domein}/` met dezelfde
 structuur (course.json, modules/, history/) en dezelfde engine: lessen,
 oefeningen, toetsen, beheersing en herhaling, met voortgang per cursus. Alle
-pagina's van een domein staan onder `/kennis/{domein}/…`. Voor de kennisdomeinen
-in opbouw laat het cursusoverzicht zien welke modules al beschikbaar zijn.
+pagina's van een domein staan onder `/kennis/{domein}/…`. Het cursusoverzicht
+toont de onderdelen en de voortgang per module.
 
 De domeinen zijn met elkaar verbonden (`ConnectionService`). Een persoon die in
 meer domeinen voorkomt (zelfde id in `history/people.json`, bijv. Aristoteles),

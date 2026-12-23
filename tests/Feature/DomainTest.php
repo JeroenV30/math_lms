@@ -158,6 +158,7 @@ class DomainTest extends TestCase
         $this->assertSame('available', $domains->stage($domains->find('taal-en-communicatie')));
         $this->assertSame('available', $domains->stage($domains->find('filosofie')));
         $this->assertSame('available', $domains->stage($domains->find('technologie-en-informatica')));
+        $this->assertSame('available', $domains->stage($domains->find('kunst-en-cultuur')));
         $this->assertSame('building', $domains->stage(['id' => 'biologie', 'status' => 'planned']));
         $this->assertSame('planned', $domains->stage(['id' => 'x', 'status' => 'planned']));
 
