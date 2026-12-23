@@ -3,10 +3,10 @@
   "slug": "berekenbaarheid-en-turing",
   "title": "Berekenbaarheid: wat kan een computer wel en niet?",
   "part": 4,
-  "status": "planned",
-  "historical_period": "1930 – heden",
+  "status": "available",
+  "historical_period": "1928 – heden",
   "estimated_difficulty": 5,
-  "estimated_minutes": 180,
+  "estimated_minutes": 185,
   "prerequisites": [
     8,
     10,
@@ -18,6 +18,114 @@
     "halting-problem"
   ],
   "core_question": "Zijn er problemen die geen enkele computer ooit kan oplossen?",
-  "summary": "Hilbert, Gödel, Turing en Church; de Turingmachine, het stopprobleem en de grens tussen berekenbaar en onberekenbaar.",
-  "lessons": []
+  "summary": "Je volgt de stappen van een Turingmachine en onderzoekt waarom de algemene stopvraag onbeslisbaar is. Je ontwerpt een controle met expliciete grenzen en beoordeelt wat de resultaten over een uitvoering zeggen.",
+  "learning_goals": [
+    "Je kunt voor een beslisprobleem de invoer, het antwoord en de eis van gegarandeerd eindigen formuleren.",
+    "Je kunt een eenvoudige regeltabel volgen en per overgang de toestand, koppositie en bandinhoud noteren.",
+    "Je kunt het tegenargument voor een algemene stopbeslisser uitleggen en een concreet geval op basis van zijn regels beoordelen.",
+    "Je kunt uit stappen, tijd en aantallen configuraties afleiden welke garanties een eindige proef of een begrensd model toelaat.",
+    "Je kunt de bijdragen van Hilbert en Ackermann, Gödel, Church, Turing en Wang in hun historische context plaatsen."
+  ],
+  "glossary": [
+    {
+      "term": "Beslisprobleem",
+      "definition": "Een ja-neevraag voor iedere invoer uit een afgesproken klasse."
+    },
+    {
+      "term": "Beslisbaar",
+      "definition": "Er bestaat een effectieve procedure die op alle geldige invoeren stopt met het juiste antwoord."
+    },
+    {
+      "term": "Turingmachine",
+      "definition": "Een abstract rekenmodel met een band, een kop, een eindig aantal toestanden en een regeltabel."
+    },
+    {
+      "term": "Overgang",
+      "definition": "Eén modelstap waarin de regeltabel op basis van toestand en gelezen teken voorschrijft wat er verandert."
+    },
+    {
+      "term": "Configuratie",
+      "definition": "De complete situatie van een machine, met haar toestand, koppositie en bandinhoud."
+    },
+    {
+      "term": "Universele Turingmachine",
+      "definition": "Een machine die op basis van een beschrijving een andere Turingmachine op een gegeven invoer simuleert."
+    },
+    {
+      "term": "Stopprobleem",
+      "definition": "De vraag of één beslisprocedure voor elk paar van programma en invoer kan uitmaken of de uitvoering stopt."
+    },
+    {
+      "term": "Church–Turingthese",
+      "definition": "De these dat elke effectieve berekening door een Turingmachine kan worden uitgevoerd."
+    },
+    {
+      "term": "Onbeslisbaar",
+      "definition": "Er bestaat geen effectieve procedure die voor iedere geldige invoer correct en met een gegarandeerd einde antwoordt."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een artikel over de grenzen van rekenen",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "beslisprocedures",
+      "title": "Vragen die een procedure kan beslissen",
+      "file": "02-beslisprocedures.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "een-band-en-een-regeltabel",
+      "title": "Een band en een regeltabel",
+      "file": "03-een-band-en-een-regeltabel.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "het-stopprobleem",
+      "title": "Het stopprobleem",
+      "file": "04-het-stopprobleem.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "traagheid-en-grenzen",
+      "title": "Traagheid en grenzen",
+      "file": "05-traagheid-en-grenzen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Van Hilbert en Ackermann tot Hao Wang",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum: een bandmachine beoordelen",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "hilbert-ackermann-entscheidungsproblem-1928",
+    "godel-onvolledigheid-1931",
+    "church-entscheidungsproblem-1936",
+    "turing-on-computable-numbers-1936",
+    "wang-variant-turingmachine-1957"
+  ],
+  "people": [
+    "david-hilbert",
+    "kurt-godel",
+    "alonzo-church",
+    "alan-turing",
+    "hao-wang"
+  ]
 }

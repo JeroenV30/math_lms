@@ -1,0 +1,798 @@
+{
+  "exercises": [
+    {
+      "id": "12-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een bord telt 6 rijen met elk 8 vakken. Een rastercontrole inspecteert elk vak precies één keer. Hoeveel inspecties voert zij uit?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Vermenigvuldig 6 rijen met 8 vakken per rij. Dat geeft 48 inspecties."
+      ],
+      "unit": "inspecties",
+      "answer": 48,
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Optellen geeft alleen de som van de afmetingen. Er staan 8 vakken in elk van de 6 rijen."
+        }
+      ],
+      "hints": [
+        "Tel voor elke rij evenveel inspecties."
+      ]
+    },
+    {
+      "id": "12-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Er staan 30 vakken in een raster. Een procedure zoekt een krul en heeft 9 lege vakken gelezen. Welke conclusie is gerechtvaardigd?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Na 9 lege vakken staat alleen vast dat die vakken geen krul bevatten."
+      ],
+      "choices": [
+        "Het raster bevat hoogstens 9 krullen.",
+        "In de 21 overige vakken kan een krul staan.",
+        "Een krul is aangetoond als er nog 21 vakken zijn.",
+        "Het raster bevat precies één krul."
+      ],
+      "answer": "In de 21 overige vakken kan een krul staan.",
+      "feedback": [
+        {
+          "answer": "Het raster bevat precies één krul.",
+          "message": "Buiten de bezochte vakken kunnen nul, één of meer krullen staan."
+        }
+      ],
+      "hints": [
+        "Vergelijk wat van de gelezen vakken vaststaat met wat je van de andere weet."
+      ]
+    },
+    {
+      "id": "12-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een scan van een leeg formulier heeft 14 regels van elk 5 cellen. Zij onderzoekt elke cel één keer. Hoeveel celinspecties zijn nodig?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Iedere regel vereist 5 inspecties. Voor 14 regels zijn er 70."
+      ],
+      "unit": "inspecties",
+      "answer": 70,
+      "feedback": [
+        {
+          "answer": 19,
+          "message": "Vermenigvuldig het aantal regels met het aantal cellen per regel."
+        }
+      ],
+      "hints": [
+        "Reken eerst uit hoeveel cellen ??n regel nodig heeft."
+      ]
+    },
+    {
+      "id": "12-004",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een leerling biedt een beslisser voor lege velden aan. Bij een treffer geeft hij ja en stopt. Bij afwezigheid van lege velden blijft hij doorzoeken. Wat ontbreekt aan deze beslisser?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Een beslisprocedure moet ook voor een negatieve invoer stoppen en nee geven."
+      ],
+      "choices": [
+        "De keuze van een vast beginpunt.",
+        "De mogelijkheid om een treffer op te slaan.",
+        "Een nauwkeuriger definitie van een lege cel.",
+        "Een einde met nee bij afwezigheid."
+      ],
+      "answer": "Een einde met nee bij afwezigheid.",
+      "feedback": [
+        {
+          "answer": "De keuze van een vast beginpunt.",
+          "message": "Een vast beginpunt alleen levert geen geldig nee-antwoord op."
+        }
+      ],
+      "hints": [
+        "Controleer het gedrag op een invoer waarvoor nee juist is."
+      ]
+    },
+    {
+      "id": "12-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een scan bezoekt in het slechtste geval 18 rijen van elk 4 vakken. Zij doet 12 inspecties per seconde. Hoeveel seconden heeft zo'n volledige scan nodig als er geen extra kosten zijn?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Een volledige scan gebruikt 72 inspecties. Deel door 12 inspecties per seconde en krijg 6 s."
+      ],
+      "unit": "s",
+      "answer": 6,
+      "feedback": [
+        {
+          "answer": 72,
+          "message": "72 is het aantal inspecties. Voor de tijd deel je dat aantal door de snelheid."
+        }
+      ],
+      "hints": [
+        "Bepaal eerst het totale aantal inspecties."
+      ]
+    },
+    {
+      "id": "12-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een raster met 7 rijen en 7 kolommen wordt uitgebreid naar 14 rijen en 14 kolommen. Beide rasters worden geheel geïnspecteerd. Met hoeveel inspecties neemt de volledige scan toe?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Het nieuwe raster gebruikt 196 inspecties, het oorspronkelijke 49. Het verschil is 147."
+      ],
+      "unit": "inspecties",
+      "answer": 147,
+      "feedback": [
+        {
+          "answer": 196,
+          "message": "Trek het aantal inspecties voor het oorspronkelijke raster af."
+        }
+      ],
+      "hints": [
+        "Bereken voor beide formaten apart hoeveel vakken er zijn."
+      ]
+    },
+    {
+      "id": "12-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een opdrachtcontrole eindigt correct voor elk rechthoekig raster met een eindig aantal rijen en kolommen. Voor grotere rasters groeit het benodigde aantal stappen. Hoe beoordeel je de beslisbaarheid?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Een afloopgrens mag per invoer verschillen. Alle geldige invoeren worden correct afgehandeld."
+      ],
+      "choices": [
+        "Het is beslisbaar: ieder geldig raster geeft een correct antwoord.",
+        "Het probleem is onbeslisbaar zodra het stappenmaximum afhangt van het raster.",
+        "Het probleem is alleen beslisbaar als alle rasters evenveel cellen bevatten.",
+        "De controle geeft alleen een oplossing voor rasters waarop het antwoord ja luidt."
+      ],
+      "answer": "Het is beslisbaar: ieder geldig raster geeft een correct antwoord.",
+      "feedback": [
+        {
+          "answer": "Het probleem is onbeslisbaar zodra het stappenmaximum afhangt van het raster.",
+          "message": "Een bewering over ieder afzonderlijk raster vereist geen uniform vast maximum voor alle formaten."
+        }
+      ],
+      "hints": [
+        "Vraag of de controle voor ieder afzonderlijk raster eindigt."
+      ]
+    },
+    {
+      "id": "12-008",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een leerling zoekt een ster in een eindig raster waarin de ster aanwezig is. Orden de gebeurtenissen van het inlezen van de afmetingen tot het antwoord.",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Na de invoer begint het zoeken. De waargenomen ster rechtvaardigt het antwoord ja."
+      ],
+      "answer": [
+        "Lees de afmetingen",
+        "Begin bij de eerste cel",
+        "Lees een cel met een ster",
+        "Geef ja en rond de zoekactie af"
+      ],
+      "hints": [
+        "Zoeken begint pas nadat de invoer is ingelezen."
+      ]
+    },
+    {
+      "id": "12-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een kop staat op vak 2 van een Turingband. Welke gegevens selecteren direct de volgende tabelrij?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Een tabelrij wordt gekozen uit de huidige toestand en het teken onder de kop."
+      ],
+      "choices": [
+        "Het nummer van het vak en de totale bandlengte.",
+        "De posities van de vorige en huidige stap.",
+        "De toestand en het teken in vak 2.",
+        "Het aantal regels en de inhoud van vak 3."
+      ],
+      "answer": "De toestand en het teken in vak 2.",
+      "feedback": [
+        {
+          "answer": "Het nummer van het vak en de totale bandlengte.",
+          "message": "De vakpositie helpt bepalen welk teken gelezen wordt. Het vaknummer kiest op zichzelf geen rij."
+        }
+      ],
+      "hints": [
+        "Zoek de twee kolommen links in een regeltabel."
+      ]
+    },
+    {
+      "id": "12-010",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een band heeft 9 aaneengesloten stippen. De kop begint op de eerste stip, gaat bij elke stip één vak naar rechts en schrijft op het eerste lege vak een stip terwijl hij stopt. Hoeveel stappen gebruikt de machine?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Negen overgangen passeren de stippen. De tiende schrijft de nieuwe stip en eindigt."
+      ],
+      "unit": "stappen",
+      "answer": 10,
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "De overgang op het eerste lege vak telt mee."
+        }
+      ],
+      "hints": [
+        "Tel de stappen over de stippen en daarna de overgang naar Stop."
+      ]
+    },
+    {
+      "id": "12-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De kop staat op vak 2 van een rij stippen in vak 0 tot en met 6. Alle overige vakken zijn leeg. Bij een stip gaat de kop één vak naar rechts en op het eerste lege vak schrijft de machine een stip en stopt zij in één stap. Hoeveel stappen kost de uitvoering?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "De kop passeert vak 2 tot en met 6, dus vijf stippen. Op vak 7 volgt de zesde stap."
+      ],
+      "unit": "stappen",
+      "answer": 6,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "De stippen links van het startvak worden niet bezocht."
+        }
+      ],
+      "hints": [
+        "Noteer alleen de posities vanaf het startvak."
+      ]
+    },
+    {
+      "id": "12-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een tabel laat de kop bij een stip naar rechts gaan en schrijft alleen bij het eerste lege vak een stip. Een rij telt oorspronkelijk vier stippen en de kop begint bij de eerste. Wat staat er direct na de vierde stap?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Vier rechtsbewegingen brengen de kop op het eerste lege vak. De schrijfstap volgt nog."
+      ],
+      "choices": [
+        "De kop staat op de laatste oorspronkelijke stip en de band heeft al vijf stippen.",
+        "De kop staat op een leeg vak en de band bevat vier stippen.",
+        "De machine is gestopt en op de band staan vijf stippen.",
+        "De kop keert terug naar de eerste positie van de rij."
+      ],
+      "answer": "De kop staat op een leeg vak en de band bevat vier stippen.",
+      "feedback": [
+        {
+          "answer": "De machine is gestopt en op de band staan vijf stippen.",
+          "message": "Voor schrijven en stoppen op het eerste lege vak is een vijfde overgang nodig."
+        }
+      ],
+      "hints": [
+        "Let op het verschil tussen het eerste lege vak bereiken en erop schrijven."
+      ]
+    },
+    {
+      "id": "12-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een bandmachine start op het eerste teken van 15 aaneengesloten tekens. Ze schuift bij elk teken één vak verder en stopt in één overgang zodra ze een leeg vak leest. Hoeveel stappen telt het logboek, exclusief de start?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Er zijn 15 overgangen over tekens en vervolgens één overgang naar Stop."
+      ],
+      "unit": "stappen",
+      "answer": 16,
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "De stopovergang telt mee. Alleen de startconfiguratie valt buiten het stapnummer."
+        }
+      ],
+      "hints": [
+        "De start is stap nul. Voor het stoppen is een overgang nodig."
+      ]
+    },
+    {
+      "id": "12-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een kop begint op vak 4 en gaat achtereenvolgens 7 keer één vak naar rechts en 3 keer één vak naar links. Op welk vaknummer staat hij na deze bewegingen?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Vanaf vak 4 geeft zeven posities naar rechts gevolgd door drie naar links positie 8."
+      ],
+      "unit": "vaknummer",
+      "answer": 8,
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "Trek de 3 bewegingen naar links ook af."
+        }
+      ],
+      "hints": [
+        "Beschouw naar rechts als een positief verschil in vaknummer."
+      ]
+    },
+    {
+      "id": "12-015",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De kop ziet na twee verschillende stappen hetzelfde teken in dezelfde toestand. Welke waarneming maakt de configuraties aantoonbaar identiek?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Voor gelijkheid moeten naast toestand en gelezen teken ook koppositie en gehele band gelijk zijn."
+      ],
+      "choices": [
+        "Ook de stapnummers verschillen steeds precies twee.",
+        "Ook de kop beweegt in beide volgende stappen naar rechts.",
+        "Ook het aantal gemarkeerde cellen in beide banden is gelijk.",
+        "Ook de koppositie en het teken op ieder bandvak komen overeen."
+      ],
+      "answer": "Ook de koppositie en het teken op ieder bandvak komen overeen.",
+      "feedback": [
+        {
+          "answer": "Ook het aantal gemarkeerde cellen in beide banden is gelijk.",
+          "message": "Een gelijk aantal tekens sluit een verschuiving van die tekens naar andere vakken niet uit."
+        }
+      ],
+      "hints": [
+        "Neem alle gegevens op waarvan een volgende overgang kan afhangen."
+      ]
+    },
+    {
+      "id": "12-016",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Orden de handelingen bij één overgang van een bandmachine. Gebruik de conventie dat de nieuwe toestand na de kopverplaatsing wordt ingesteld.",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "De beginconfiguratie selecteert de tabelrij. Die rij bepaalt eerst schrijven, dan bewegen en dan instellen."
+      ],
+      "answer": [
+        "Lees toestand en huidig symbool",
+        "Kies de passende tabelrij",
+        "Schrijf het opgegeven symbool",
+        "Voer de kopbeweging uit",
+        "Stel de volgende toestand in"
+      ],
+      "hints": [
+        "De gelezen combinatie is nodig voordat je een overgang kiest."
+      ]
+    },
+    {
+      "id": "12-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een nakijkprogramma belooft één correct ja-neeresultaat voor het stopprobleem. Welke invoer moet het daarvoor in algemene vorm mogen ontvangen?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Stoppen is een eigenschap van de uitvoering van een programma met de gekozen invoer."
+      ],
+      "choices": [
+        "Een programmabeschrijving en een begininvoer voor dat programma.",
+        "Een reeds bekende eindtoestand en de stappen tot die toestand.",
+        "Een programmabeschrijving zonder begingegevens of mogelijke invoer.",
+        "Een tijdslimiet en het aantal beschikbare processorkernen."
+      ],
+      "answer": "Een programmabeschrijving en een begininvoer voor dat programma.",
+      "feedback": [
+        {
+          "answer": "Een programmabeschrijving zonder begingegevens of mogelijke invoer.",
+          "message": "Een commandoregel of begintoestand kan veranderen welke tak wordt uitgevoerd."
+        }
+      ]
+    },
+    {
+      "id": "12-018",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een simulator voert precies 60 modelstappen per seconde uit. De proef duurt hoogstens 9 seconden. Hoeveel modelstappen passen maximaal in deze tijd?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Vermenigvuldig 60 stappen per seconde met 9 seconden. Dat geeft 540 stappen."
+      ],
+      "unit": "stappen",
+      "answer": 540,
+      "feedback": [
+        {
+          "answer": 69,
+          "message": "Gebruik het product van snelheid en tijd."
+        }
+      ]
+    },
+    {
+      "id": "12-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een simulator heeft een berekening 6 000 stappen gevolgd en ziet in stap 6 000 nog een actieve toestand. Wat mag een verslag over de proef zeggen?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De simulator weet alleen wat zich tot en met de laatste uitgevoerde stap heeft voorgedaan."
+      ],
+      "choices": [
+        "De berekening eindigt in haar eerstvolgende stap.",
+        "De berekening gaat eindeloos door.",
+        "Er was in het budget van 6 000 stappen nog geen einde te zien.",
+        "De berekening kan onmogelijk correct zijn afgerond op een sneller toestel."
+      ],
+      "answer": "Er was in het budget van 6 000 stappen nog geen einde te zien.",
+      "feedback": [
+        {
+          "answer": "De berekening gaat eindeloos door.",
+          "message": "Ook een berekening die in stap 6 001 stopt past bij de meting."
+        }
+      ]
+    },
+    {
+      "id": "12-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een hypothetische stopbeslisser voorspelt dat het tegenprogramma op zijn eigen tekst stopt. Het tegenprogramma heeft juist de instructie om bij die voorspelling te blijven doorgaan. Welke conclusie volgt?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Een ja-voorspelling laat de tak voor eindeloos doorgaan uitvoeren en blijkt daardoor onjuist."
+      ],
+      "choices": [
+        "Het tegenprogramma stopt zodra de voorspeller klaar is.",
+        "In dit geval komt de voorspelling niet met het gekozen gedrag overeen.",
+        "Het tegenprogramma heeft naast zijn eigen beschrijving een klok nodig.",
+        "De voorspelling blijft correct als de uitvoering later opnieuw wordt gestart."
+      ],
+      "answer": "In dit geval komt de voorspelling niet met het gekozen gedrag overeen.",
+      "feedback": [
+        {
+          "answer": "Het tegenprogramma stopt zodra de voorspeller klaar is.",
+          "message": "De beslistijd van de voorspeller en het daaropvolgende gedrag van het tegenprogramma zijn afzonderlijk."
+        }
+      ]
+    },
+    {
+      "id": "12-021",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Zet de gedachtegang voor het stopprobleem in logische volgorde, van de hypothetische aanname tot de tegenspraak.",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De zelftoepassing komt nadat zowel de beslisser als het tegenprogramma is gespecificeerd."
+      ],
+      "answer": [
+        "Neem een foutloze algemene beslisser aan",
+        "Definieer een programma dat tegengesteld handelt",
+        "Bied dat programma zijn eigen beschrijving aan",
+        "Vergelijk elke voorspelling met de gekozen tak",
+        "Stel de tegenspraak vast"
+      ]
+    },
+    {
+      "id": "12-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een leerling bewijst dat een timer die vanaf 72 iedere stap één aftelt nul bereikt. Welk bereik heeft haar bewijs?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De timer heeft een eindig restant dat met één afneemt. Dat is een concrete stopgarantie."
+      ],
+      "choices": [
+        "Ieder willekeurig programma met invoer stopt binnen 72 stappen.",
+        "Uitsluitend de simulator eindigt, terwijl over de timer niets volgt.",
+        "Elk programma dat enige teller heeft, bereikt uiteindelijk nul.",
+        "De beschreven afteluitvoering bereikt aantoonbaar zijn einde."
+      ],
+      "answer": "De beschreven afteluitvoering bereikt aantoonbaar zijn einde.",
+      "feedback": [
+        {
+          "answer": "Uitsluitend de simulator eindigt, terwijl over de timer niets volgt.",
+          "message": "De redenering gebruikt de regel van de timer zelf. Een simulator is daarvoor overbodig."
+        }
+      ]
+    },
+    {
+      "id": "12-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een model moet 315 onafhankelijke proeven uitvoeren. Het haalt constant 35 proeven per seconde zonder startkosten. Hoeveel seconden duurt alle werk?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Deel 315 proeven door 35 proeven per seconde. Dat levert 9 s op."
+      ],
+      "unit": "s",
+      "answer": 9,
+      "feedback": [
+        {
+          "answer": 350,
+          "message": "Tijd krijg je door het aantal uit te voeren proeven te delen door de snelheid."
+        }
+      ]
+    },
+    {
+      "id": "12-024",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een machine moet 1000 modelstappen uitvoeren. De huidige snelheid is 50 stappen per seconde en een sneller toestel doet 125 stappen per seconde. Hoeveel seconden tijd win je, zonder overige kosten?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "De tijden zijn 20 s en 8 s. De winst bedraagt 12 s."
+      ],
+      "unit": "s",
+      "answer": 12,
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Dat is de duur op het snelle toestel. Trek die af van de oorspronkelijke duur."
+        }
+      ]
+    },
+    {
+      "id": "12-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een school geeft alle inzendingen eerst precies 3 000 modelstappen. Sommige leveren een stop op en de overige worden apart gemeld. Wat kan de school met dit experiment volledig beslissen?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Het stappenbudget is onderdeel van de vraag. Simulatie kan controleren of een stop binnen dat budget valt."
+      ],
+      "choices": [
+        "Of iedere inzending na hoogstens 3 000 modelstappen is gestopt.",
+        "Of ieder proces dat op dat moment nog actief is eindeloos doorloopt.",
+        "Of een proces dat na afloop afgebroken wordt uit zichzelf stopt.",
+        "Of elk van de actieve programma’s op een sneller toestel ook eindigt."
+      ],
+      "answer": "Of iedere inzending na hoogstens 3 000 modelstappen is gestopt.",
+      "feedback": [
+        {
+          "answer": "Of ieder proces dat op dat moment nog actief is eindeloos doorloopt.",
+          "message": "Nog actief op stap 3 000 sluit een einde op stap 3 001 of later niet uit."
+        }
+      ]
+    },
+    {
+      "id": "12-026",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een simulator maakt zonder bijkomende kosten precies 400 stappen per seconde. Hoeveel seconden vraagt de uitvoering van 1500 stappen?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De tijd is 1500 stappen gedeeld door 400 stappen per seconde, dus 3,75 s."
+      ],
+      "unit": "s",
+      "answer": 3.75,
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Dat is een afronding op een hele seconde. Voer de berekende tijd nauwkeurig in."
+        }
+      ]
+    },
+    {
+      "id": "12-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een band telt 4 vaste vakken, 2 mogelijke symbolen per vak, 4 kopposities en 3 actieve toestanden. Hoeveel verschillende actieve configuraties zijn er maximaal?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De 16 bandinhouden, 4 kopposities en 3 actieve toestanden geven samen 192 actieve configuraties."
+      ],
+      "unit": "configuraties",
+      "answer": 192,
+      "feedback": [
+        {
+          "answer": 48,
+          "message": "De 16 mogelijke banden en 3 toestanden geven 48. Vermenigvuldig ook met de 4 kopposities."
+        }
+      ]
+    },
+    {
+      "id": "12-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kop begint op een volledig lege, onbegrensde band. Ze gaat in één actieve toestand altijd één vak naar rechts zonder iets te schrijven. Welk bewijs is geldig?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De lege band en de rechtsregel gelden na elke overgang. Daarom blijft de machine actief."
+      ],
+      "choices": [
+        "Een gelijke toestand betekent dat twee complete configuraties zijn teruggekomen.",
+        "De uitvoering eindigt wanneer de kop de laatste lege cel bereikt.",
+        "Na elke stap ligt weer een leeg vak onder de kop en volgt een rechtsstap.",
+        "Het gelijke teken in alle gelezen vakken dwingt een stopovergang af."
+      ],
+      "answer": "Na elke stap ligt weer een leeg vak onder de kop en volgt een rechtsstap.",
+      "feedback": [
+        {
+          "answer": "Een gelijke toestand betekent dat twee complete configuraties zijn teruggekomen.",
+          "message": "Bij een veranderende koppositie zijn de volledige configuraties verschillend."
+        }
+      ]
+    },
+    {
+      "id": "12-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een docent gebruikt 2 vaste bandvakjes met elk 3 mogelijke symbolen, 2 mogelijke kopposities en 2 actieve toestanden. Hoeveel actieve configuraties telt het model maximaal?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Er zijn 9 banden. Twee kopposities en twee toestanden leveren in totaal 36 configuraties."
+      ],
+      "unit": "configuraties",
+      "answer": 36,
+      "feedback": [
+        {
+          "answer": 24,
+          "message": "Voor elk vak kun je onafhankelijk uit drie symbolen kiezen. Dat geeft negen banden."
+        }
+      ]
+    },
+    {
+      "id": "12-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een model heeft 5 actieve toestanden, 2 vaste bandvakken, 2 symbolen per vak en 2 mogelijke kopposities. Hoeveel actieve configuraties moet je ten minste zien, inclusief de start, om zeker een herhaling te hebben?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Er zijn hoogstens 40 actieve configuraties. De 41e actieve configuratie moet al gezien zijn."
+      ],
+      "unit": "configuraties",
+      "answer": 41,
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "De eerste 40 configuraties kunnen allemaal verschillend zijn."
+        }
+      ]
+    },
+    {
+      "id": "12-031",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een docent test een bandmachine op een begrensde tafel, met een logboek van actieve configuraties. Zet haar handelingen van voorbereiding tot oordeel in volgorde, voor het geval waarin een herhaling optreedt.",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Na de start volgt een spoor waarvan je de complete configuraties vergelijkt. Een exacte herhaling brengt de conclusie."
+      ],
+      "answer": [
+        "Leg bandgrens en randregel vast",
+        "Registreer de beginconfiguratie",
+        "Voer de regels stapsgewijs uit",
+        "Herken een eerder genoteerde configuratie",
+        "Concludeer dat de machine blijft doorgaan"
+      ]
+    },
+    {
+      "id": "12-032",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een docent vergroot de band van een model met drie vaste vakjes naar een model met vakjes die bij behoefte worden toegevoegd. Welke garantie kan zijn herhalingslog behouden?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Dezelfde volledige situatie heeft hetzelfde deterministische vervolg. Een algemeen eindig aantal configuraties ontbreekt in het uitgebreide model."
+      ],
+      "choices": [
+        "Iedere proef eindigt met een gevonden stop of een exacte herhaling.",
+        "Op drie oorspronkelijke vakken is een herhaling altijd voldoende.",
+        "Bij gebrek aan herhaling moet de onderzochte uitvoering later stoppen.",
+        "Een exacte herhaling bewijst nog steeds eindeloos doorgaan."
+      ],
+      "answer": "Een exacte herhaling bewijst nog steeds eindeloos doorgaan.",
+      "feedback": [
+        {
+          "answer": "Op drie oorspronkelijke vakken is een herhaling altijd voldoende.",
+          "message": "In toegevoegde vakken of in de koppositie kunnen verschillen zitten die je moet meenemen."
+        }
+      ]
+    },
+    {
+      "id": "12-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Je voert voor een klas een onbegrensde bandmachine 500 stappen uit. De kop is na stap 500 actief en het log bevat geen herhaalde configuratie. Formuleer een bericht met de uitkomst en een manier om specifiek gedrag verder te onderzoeken.",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Meld dat er in 500 stappen geen einde is gezien. Je kunt in de regels naar een argument zoeken, bijvoorbeeld dat een teller iedere stap afneemt of dat de kop steeds lege vakken blijft bereiken."
+      ],
+      "answer": "Beschrijf het venster van 500 stappen, de actuele status en een aanpak voor verdere analyse."
+    }
+  ]
+}

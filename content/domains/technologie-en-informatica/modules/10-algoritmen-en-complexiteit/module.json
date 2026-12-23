@@ -3,10 +3,10 @@
   "slug": "algoritmen-en-complexiteit",
   "title": "Algoritmen en complexiteit",
   "part": 4,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Oudheid – 20e eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 190,
   "prerequisites": [
     7
   ],
@@ -16,6 +16,139 @@
     "sorting-searching"
   ],
   "core_question": "Waarom is het ene algoritme voor hetzelfde probleem miljoenen keren sneller dan het andere?",
-  "summary": "Euclides en Al-Khwarizmi; zoeken en sorteren, orde van grootte, O-notatie en het verschil tussen efficiënte en onhaalbare problemen.",
-  "lessons": []
+  "summary": "Van Euclides en Al-Khwarizmi naar zoeken, sorteren en ordegroei. Je voert algoritmen uit, controleert hun werking en kiest een aanpak die past bij de invoer en het gebruik.",
+  "learning_goals": [
+    "Je kunt voor een algoritme de invoer, uitvoer, stopvoorwaarde en een bewaarde eigenschap benoemen.",
+    "Je kunt het algoritme van Euclides met restdelingen uitvoeren en verklaren waarom de uitkomst klopt.",
+    "Je kunt de herkomst van het woord algoritme verbinden aan Al-Khwarizmi en de overdracht van het Indiase rekenen.",
+    "Je kunt lineair en binair zoeken uitvoeren en verantwoorden wanneer elk van beide geschikt is.",
+    "Je kunt invoegsortering en samenvoegen uitvoeren en uitleggen wat stabiliteit voor gelijke sorteersleutels betekent.",
+    "Je kunt groeigrenzen in O-notatie uitleggen en een ontwerp afwegen op voorbereiding, zoekkosten en onderhoud."
+  ],
+  "glossary": [
+    {
+      "term": "Algoritme",
+      "definition": "Precies beschreven procedure die voor elke toegelaten invoer stopt met de gevraagde uitvoer."
+    },
+    {
+      "term": "Invariant",
+      "definition": "Eigenschap die bij iedere stap behouden blijft."
+    },
+    {
+      "term": "Grootste gemene deler",
+      "definition": "Grootste positieve gehele getal dat twee getallen zonder rest deelt."
+    },
+    {
+      "term": "Sleutel",
+      "definition": "Eigenschap van een gegeven waarop je vergelijkt, zoekt of sorteert."
+    },
+    {
+      "term": "Lineair zoeken",
+      "definition": "Elementen na elkaar bekijken totdat je de uitkomst kunt vaststellen."
+    },
+    {
+      "term": "Binair zoeken",
+      "definition": "In een geordende lijst op het midden vergelijken en het mogelijke zoekinterval telkens verkleinen."
+    },
+    {
+      "term": "Stabiele sortering",
+      "definition": "Sortering die de onderlinge invoervolgorde van elementen met gelijke sleutels bewaart."
+    },
+    {
+      "term": "Invoegsortering",
+      "definition": "Sortering die het geordende deel uitbreidt door telkens één nieuw element op zijn plaats in te voegen."
+    },
+    {
+      "term": "Samenvoegsortering",
+      "definition": "Sortering die de invoer opdeelt, de delen sorteert en de geordende delen samenvoegt."
+    },
+    {
+      "term": "O-notatie",
+      "definition": "Notatie voor een bovengrens aan de groei van een functie, op een vaste vermenigvuldigingsfactor na vanaf een bepaalde invoergrootte."
+    },
+    {
+      "term": "Slechtste geval",
+      "definition": "Invoer waarvoor bij een gegeven invoergrootte de gemeten kosten maximaal zijn."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Deling met rest",
+      "latex": "a=qb+r,\\quad 0\\le r<b",
+      "usage": "Bundel herhaalde aftrekkingen en vervang het actuele paar door de deler en de rest.",
+      "origin": "De gemeenschappelijke delers blijven behouden bij deling met rest."
+    },
+    {
+      "name": "Maximum binair zoeken",
+      "latex": "1+\\lfloor\\log_2 n\\rfloor",
+      "usage": "Maximaal aantal inspecties in een geordende lijst met minstens één element en het midden omlaag afgerond.",
+      "origin": "Na een mislukte inspectie blijft hoogstens de helft van de kandidaten over."
+    },
+    {
+      "name": "Maximum invoegsortering",
+      "latex": "\\frac{n(n-1)}{2}",
+      "usage": "Aantal sleutelvergelijkingen bij een strikt dalende rij van verschillende sleutels.",
+      "origin": "Elke invoeging gaat door het volledige al geordende deel."
+    }
+  ],
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een regel in een Venetiaanse druk",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "stappen-en-voorwaarden",
+      "title": "Stappen, voorwaarden en Euclides",
+      "file": "02-stappen-en-voorwaarden.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lineair-en-binair-zoeken",
+      "title": "Lineair en binair zoeken",
+      "file": "03-lineair-en-binair-zoeken.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "sorteren-en-samenvoegen",
+      "title": "Sorteren en samenvoegen",
+      "file": "04-sorteren-en-samenvoegen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "ordegroei-en-o-notatie",
+      "title": "Ordegroei en O-notatie",
+      "file": "05-ordegroei-en-o-notatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "techniek-door-de-eeuwen",
+      "title": "Rekenregels door de eeuwen",
+      "file": "06-techniek-door-de-eeuwen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "ontwerppracticum",
+      "title": "Ontwerppracticum – gevonden voorwerpen",
+      "file": "07-ontwerppracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting en toets",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "timeline": [
+    "euclides-elementen",
+    "al-khwarizmi",
+    "ratdolt-elementen-1482",
+    "knuth-sorting-and-searching-1973"
+  ],
+  "people": [
+    "euclides",
+    "al-khwarizmi"
+  ]
 }

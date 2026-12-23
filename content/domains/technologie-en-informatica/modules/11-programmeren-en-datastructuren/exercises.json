@@ -1,0 +1,907 @@
+{
+  "exercises": [
+    {
+      "id": "11-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een werkplaats start met 11 schroeven. Bereken de stand na het achtereenvolgens toevoegen van 7 schroeven en wegnemen van 5 schroeven.",
+      "answer": 13,
+      "hints": [
+        "Werk de stand na elke bewerking bij."
+      ],
+      "solution": [
+        "De stand wordt eerst 18 schroeven en daarna 13 schroeven."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Je hebt de nettoverandering berekend. Neem ook de beginstand van 11 mee."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "schroeven"
+    },
+    {
+      "id": "11-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke Python-regel verhoogt de huidige gehele waarde van `teller` met 2?",
+      "answer": "`teller = teller + 2`",
+      "hints": [
+        "De nieuwe waarde moet rechts van de toekenning worden berekend."
+      ],
+      "solution": [
+        "Rechts staat de oude waarde plus 2. Links krijgt `teller` de berekende waarde."
+      ],
+      "feedback": [
+        {
+          "answer": "`teller = 2`",
+          "message": "Deze toekenning zet de teller altijd op 2 en gebruikt de oude stand niet."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "choices": [
+        "`teller = 2`",
+        "`teller = teller + 2`",
+        "`teller == teller + 2`",
+        "`teller = teller * 2`"
+      ]
+    },
+    {
+      "id": "11-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een `for`-lus telt elk element van `[3, 0, 5, 3]` bij een beginstand van 2 manden op. Wat is de eindstand?",
+      "answer": 13,
+      "hints": [
+        "De twee drietallen zijn afzonderlijke elementen."
+      ],
+      "solution": [
+        "De eindstand is $2 + 3 + 0 + 5 + 3 = 13$ manden."
+      ],
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "Dat is de som van de leveringen. Begin bij 2 manden."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "manden"
+    },
+    {
+      "id": "11-004",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een `for`-lus telt leveringen `[3, 6]` vanaf nul. Zet de stappen in uitvoeringsvolgorde, van de eerste toekenning tot het tonen van de eindstand.",
+      "answer": [
+        "Totaal op 0 zetten",
+        "3 aan totaal toevoegen",
+        "6 aan totaal toevoegen",
+        "Eindtotaal tonen"
+      ],
+      "hints": [
+        "Een begintoekenning gebeurt vóór de lus."
+      ],
+      "solution": [
+        "De lus gebruikt 3 en 6 in lijstvolgorde. Pas daarna komt de instructie die het totaal toont."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Totaal op 0 zetten",
+            "6 aan totaal toevoegen",
+            "3 aan totaal toevoegen",
+            "Eindtotaal tonen"
+          ],
+          "message": "In deze lus komt het eerste lijstelement 3 vóór het tweede element 6."
+        }
+      ],
+      "topics": [
+        "programming"
+      ]
+    },
+    {
+      "id": "11-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lus doorloopt `[4, 6, 8, 6, 3]`. Het programma telt bakken met minstens 6 onderdelen. Hoeveel bakken telt het?",
+      "answer": 3,
+      "hints": [
+        "De grenswaarde 6 voldoet aan minstens 6."
+      ],
+      "solution": [
+        "De waarden 6, 8 en 6 voldoen, dus er worden 3 bakken geteld."
+      ],
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Met een strikte vergelijking `> 6` krijg je 1. Gebruik voor minstens 6 de vergelijking `>= 6`."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "bakken"
+    },
+    {
+      "id": "11-006",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een programma scant aantallen per doos. In de lus voert het bij ieder aantal groter dan nul `teller += 1` uit. Wat heeft `teller` na de lus gemeten als hij op nul begon?",
+      "answer": "Het aantal dozen met inhoud.",
+      "hints": [
+        "De bijdrage van een gevulde doos is steeds precies één."
+      ],
+      "solution": [
+        "Elke gevulde doos verhoogt de teller met één. De uitkomst is een aantal dozen."
+      ],
+      "feedback": [
+        {
+          "answer": "De som van alle aantallen.",
+          "message": "Voor de som moet je het actuele aantal bij de teller optellen."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "choices": [
+        "De som van alle aantallen.",
+        "Het grootste aantal in een doos.",
+        "Het aandeel gevulde dozen.",
+        "Het aantal dozen met inhoud."
+      ]
+    },
+    {
+      "id": "11-007",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een `while`-lus voegt telkens 6 bollen toe zolang de voorraad kleiner is dan 23 bollen. Er zijn aanvankelijk 5 bollen. Hoeveel rondes voert de lus uit?",
+      "answer": 3,
+      "hints": [
+        "Schrijf de stand na iedere toevoeging op."
+      ],
+      "solution": [
+        "De standen zijn 5, 11, 17 en 23 bollen. Er zijn 3 toevoegingen nodig."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Bij 23 is de voorwaarde alweer onwaar. De ronde die daarna 29 zou geven wordt niet uitgevoerd."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "rondes"
+    },
+    {
+      "id": "11-008",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een `while`-lus vult een voorraad aan zolang `stand < grens`. Wanneer kan hij met die regel in de eerste ronde al stoppen zonder iets toe te voegen?",
+      "answer": "Als de beginstand minstens de grens is.",
+      "hints": [
+        "De vergelijking wordt vóór het luslichaam uitgevoerd."
+      ],
+      "solution": [
+        "Bij een beginstand op of boven de grens is de voorwaarde al onwaar."
+      ],
+      "feedback": [
+        {
+          "message": "De toevoeging telt pas mee nadat de voorwaarde is getoetst.",
+          "answer": "Als de aanvulling groter dan de grens is."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "choices": [
+        "Als de beginstand lager is dan de grens.",
+        "Als de eenheidsprijs bij aanvang nul is.",
+        "Als de beginstand minstens de grens is.",
+        "Als de aanvulling groter dan de grens is."
+      ]
+    },
+    {
+      "id": "11-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een functie geeft het aantal benodigde borden terug als het aantal gasten plus het aantal reserveborden. Hoeveel borden geeft zij terug voor 26 gasten en 5 reserveborden?",
+      "answer": 31,
+      "hints": [
+        "Beide aantallen dragen bij."
+      ],
+      "solution": [
+        "$26 + 5 = 31$ borden."
+      ],
+      "feedback": [
+        {
+          "answer": 26,
+          "message": "Neem ook de vijf reserveborden mee."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "unit": "borden"
+    },
+    {
+      "id": "11-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een functie berekent de gewenste duur in minuten. Twee andere berekeningen moeten die duur verder kunnen gebruiken. Wat hoort de functie met die waarde te doen?",
+      "answer": "De duur met `return` teruggeven.",
+      "hints": [
+        "De aanroeper heeft een waarde nodig om mee verder te rekenen."
+      ],
+      "solution": [
+        "Met `return` krijgt de aanroeper de berekende waarde in handen."
+      ],
+      "feedback": [
+        {
+          "answer": "De duur met `print` op het scherm zetten.",
+          "message": "`print` toont de waarde. De aanroeper krijgt de berekende duur daardoor niet als functieresultaat."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "choices": [
+        "De duur met `return` teruggeven.",
+        "De duur met `print` op het scherm zetten.",
+        "De duur alleen in een lokale naam bewaren.",
+        "De duur bij elke aanroep op nul zetten."
+      ]
+    },
+    {
+      "id": "11-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een functie geeft het gemiddelde van de gemeten wachttijden van 6, 15 en 12 minuten. Wat is het resultaat?",
+      "answer": 11,
+      "hints": [
+        "Bereken de som en deel door drie metingen."
+      ],
+      "solution": [
+        "De som is 33 minuten. Verdeeld over 3 metingen is dat 11 minuten per meting."
+      ],
+      "feedback": [
+        {
+          "answer": 33,
+          "message": "33 minuten is de som. Deel deze door het aantal metingen."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "unit": "min"
+    },
+    {
+      "id": "11-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een functie moet bij nul geregistreerde ritten kunnen onderscheiden tussen ontbrekende metingen en een gemeten duur van 0 minuten. Welke uitvoer werkt voor de lege invoer?",
+      "answer": "`None` voor afwezige metingen.",
+      "hints": [
+        "Laat gemeten nul zijn eigen betekenis houden."
+      ],
+      "solution": [
+        "Met `None` kan de aanroeper zien dat er geen duur bekend is."
+      ],
+      "feedback": [
+        {
+          "answer": "`0` voor de ritduur.",
+          "message": "Nul zou ook de duur van een geregistreerde rit kunnen voorstellen."
+        }
+      ],
+      "topics": [
+        "abstraction"
+      ],
+      "choices": [
+        "`0` voor de ritduur.",
+        "`None` voor afwezige metingen.",
+        "`1` als vervangende telling.",
+        "`True` bij elke looptijd."
+      ]
+    },
+    {
+      "id": "11-013",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een recursieve functie telt bij een positieve hoogte telkens het puntenaantal voor die hoogte (gelijk aan de hoogte) op bij de uitkomst voor hoogte min één. Het basisgeval bij hoogte nul geeft nul. Hoeveel punten geeft de functie bij hoogte 5?",
+      "answer": 15,
+      "hints": [
+        "Schrijf de waarden van 5 tot en met 0 op."
+      ],
+      "solution": [
+        "De functie geeft $5 + 4 + 3 + 2 + 1 + 0 = 15$."
+      ],
+      "feedback": [
+        {
+          "answer": 10,
+          "message": "10 is de som tot en met 4. Ook het getal uit de eerste aanroep wordt opgeteld."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "punten"
+    },
+    {
+      "id": "11-014",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een recursieve functie roept zichzelf steeds aan met een geheel argument dat één lager is. Het basisgeval met argument 0 roept haar niet opnieuw aan. Hoeveel aanroepen zijn er vanaf argument 7, met de begin- en basisaanroep inbegrepen?",
+      "answer": 8,
+      "hints": [
+        "Tel de verschillende waarden van 7 tot en met 0."
+      ],
+      "solution": [
+        "Er is één aanroep voor elk argument van 7 tot en met 0, dus zijn er 8 aanroepen."
+      ],
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "De aanroep met argument 0 telt ook mee."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "aanroepen"
+    },
+    {
+      "id": "11-015",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een recursieve somfunctie berekent 2 plus de som tot en met 1. Orden de gebeurtenissen op het moment dat ze tijdens de uitvoering voor het eerst plaatsvinden.",
+      "answer": [
+        "De functie aanroepen met 2",
+        "De functie aanroepen met 1",
+        "Het basisresultaat bij 0 teruggeven",
+        "Het resultaat bij 2 teruggeven"
+      ],
+      "hints": [
+        "De grotere som wacht op het kleinere resultaat."
+      ],
+      "solution": [
+        "De aanroepen dalen af van 2 naar 1 en dan naar 0. Het resultaat bij 2 volgt pas na het terugkeren uit de kleinere aanroep."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "De functie aanroepen met 2",
+            "De functie aanroepen met 1",
+            "Het resultaat bij 2 teruggeven",
+            "Het basisresultaat bij 0 teruggeven"
+          ],
+          "message": "Het resultaat bij 2 hangt af van de kleinere som en kan pas na het basisresultaat worden teruggegeven."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ]
+    },
+    {
+      "id": "11-016",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een functie telt langs een lange rij elk meetgetal op. Voor de volgorde zijn alleen de al verwerkte som en het huidige element nodig. Welk ontwerp houdt de tijdelijke staat voor deze optelling klein?",
+      "answer": "Eén lus met een lopend totaal.",
+      "hints": [
+        "Vraag welke informatie tussen twee stappen moet blijven bestaan."
+      ],
+      "solution": [
+        "Een lus heeft in deze telling genoeg aan het laatst berekende totaal en het actuele element."
+      ],
+      "feedback": [
+        {
+          "answer": "Eén openstaande aanroep per waarde.",
+          "message": "Een openstaande aanroep per waarde bewaart meer toestand dan de telling nodig heeft."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "choices": [
+        "Eén openstaande aanroep per waarde.",
+        "Een lijst met alle mogelijke tussensommen.",
+        "Eén lus met een lopend totaal.",
+        "Een tweede kopie van de volledige rij."
+      ]
+    },
+    {
+      "id": "11-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een Python-lijst bevat `[21, 14, 33, 18]` als aantallen pagina's. Hoeveel pagina's staan op index 2?",
+      "answer": 33,
+      "hints": [
+        "De eerste positie is index 0."
+      ],
+      "solution": [
+        "De indices van 21, 14 en 33 zijn respectievelijk 0, 1 en 2."
+      ],
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "14 staat op de tweede plaats en heeft index 1."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "pagina’s"
+    },
+    {
+      "id": "11-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een draaiboek bevat tweemaal de demonstratie ‘Schaduw’. Wat betekent dat voor een Python-lijst die het draaiboek voorstelt?",
+      "answer": "Dezelfde naam kan op twee posities staan.",
+      "hints": [
+        "Een lijst legt afzonderlijke posities vast."
+      ],
+      "solution": [
+        "De namen kunnen gelijk zijn terwijl hun posities in de lijst verschillen."
+      ],
+      "feedback": [
+        {
+          "answer": "De tweede vermelding vervangt de eerste.",
+          "message": "Een Python-lijst vervangt een eerdere vermelding niet automatisch bij het invoegen van een gelijke waarde."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "choices": [
+        "De tweede vermelding vervangt de eerste.",
+        "De naam telt als één verzamelingselement.",
+        "De namen worden bij invoer samengevoegd.",
+        "Dezelfde naam kan op twee posities staan."
+      ]
+    },
+    {
+      "id": "11-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In Python voer je `rooster = [12, 8]`, `variant = rooster` en daarna `variant.append(5)` uit. Wat is na die regels de lengte van `rooster`?",
+      "answer": 3,
+      "hints": [
+        "Beide namen kunnen naar één lijst verwijzen."
+      ],
+      "solution": [
+        "`variant` en `rooster` delen de lijst. Een toevoeging geeft de lijst 3 posities."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Een gewone toekenning maakt hier geen zelfstandige kopie van de lijst."
+        }
+      ],
+      "topics": [
+        "programming",
+        "data-structures"
+      ],
+      "unit": "elementen"
+    },
+    {
+      "id": "11-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "`a` is een Python-lijst met lijsten van zaalnamen als elementen. Na `b = a.copy()` voeg je een zaal toe aan de reeds bestaande binnenste lijst `b[0]`. Waar is deze wijziging zichtbaar?",
+      "answer": "In de binnenste lijst onder beide namen.",
+      "hints": [
+        "Bedenk welk object door `append` wordt gewijzigd."
+      ],
+      "solution": [
+        "De buitenste lijsten zijn afzonderlijk. Hun eerste positie verwijst naar dezelfde binnenste lijst."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen in de gekopieerde buitenste lijst.",
+          "message": "De gewijzigde lijst is een gedeeld element van de buitenste lijsten."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "abstraction"
+      ],
+      "choices": [
+        "In de binnenste lijst onder beide namen.",
+        "Alleen in de oorspronkelijke binnenste lijst.",
+        "Alleen in de gekopieerde buitenste lijst.",
+        "In geen van beide binnenste lijsten."
+      ]
+    },
+    {
+      "id": "11-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gewortelde boom van een catalogus bevat 17 knopen. Hoeveel ouder-kindverbindingen bevat die boom?",
+      "answer": 16,
+      "hints": [
+        "Elke knoop behalve de wortel heeft één ouder."
+      ],
+      "solution": [
+        "Er zijn $17 - 1 = 16$ knopen met een ouder. Elke zo'n knoop levert één ouder-kindverbinding."
+      ],
+      "feedback": [
+        {
+          "answer": 17,
+          "message": "Voor de wortel is er geen verbinding met een ouder."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "verbindingen"
+    },
+    {
+      "id": "11-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gewortelde boom heeft één wortel met drie kinderen. Het eerste kind heeft twee kinderen zonder eigen kinderen. De andere twee kinderen van de wortel hebben zelf geen kinderen. Hoeveel bladeren telt de boom?",
+      "answer": 4,
+      "hints": [
+        "Een blad heeft nul kinderen."
+      ],
+      "solution": [
+        "Twee bladeren liggen onder het eerste kind en twee zijn rechtstreeks kinderen van de wortel. Samen zijn er 4 bladeren."
+      ],
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Het aantal kinderen van de wortel geeft niet het aantal knopen zonder kinderen."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "bladeren"
+    },
+    {
+      "id": "11-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een programma moet een hiërarchie van gebouw, verdiepingen en kamers vastleggen. Elke kamer ligt op precies één verdieping en elke verdieping hoort bij het gebouw. Welke structuur drukt deze indeling rechtstreeks uit?",
+      "answer": "Een gewortelde boom met het gebouw bovenaan.",
+      "hints": [
+        "Elke eenheid onder het gebouw heeft precies één directe ouder."
+      ],
+      "solution": [
+        "De wortel is het gebouw, de kinderen zijn de verdiepingen en de kamers liggen onder hun verdieping."
+      ],
+      "feedback": [
+        {
+          "answer": "Een lijst met uitsluitend de kamernamen.",
+          "message": "Een lijst met alleen kamernamen bewaart niet onder welke verdieping elke kamer valt."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "abstraction"
+      ],
+      "choices": [
+        "Een lijst met uitsluitend de kamernamen.",
+        "Een gewortelde boom met het gebouw bovenaan.",
+        "Een lijst met alle bezochte kamers op tijdstip.",
+        "Een graaf met willekeurige buren tussen kamers."
+      ]
+    },
+    {
+      "id": "11-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een model staat de gerichte kant A → B voor een eenrichtingsdoorgang. Welke uitspraak volgt rechtstreeks uit die ene kant?",
+      "answer": "Van A naar B is één doorgang beschikbaar.",
+      "hints": [
+        "De pijl geeft de richting aan waarin de kant gebruikt kan worden."
+      ],
+      "solution": [
+        "De kant loopt van A naar B. Over een eventuele andere route zegt dit gegeven niets."
+      ],
+      "feedback": [
+        {
+          "answer": "Van B naar A is één doorgang beschikbaar.",
+          "message": "De richting van deze kant is andersom. Voor teruggaan is een andere verbinding of route nodig."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "choices": [
+        "Van B naar A is één doorgang beschikbaar.",
+        "Van A naar B is de afstand één meter.",
+        "Van A naar B is één doorgang beschikbaar.",
+        "Van B naar A bestaat nergens een route."
+      ]
+    },
+    {
+      "id": "11-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In een ongerichte graaf zijn er kanten P–Q, Q–R, R–P en S–T. Hoeveel knopen zijn bereikbaar vanaf Q, met de start inbegrepen?",
+      "answer": 3,
+      "hints": [
+        "Volg alleen verbindingen die je vanaf Q kunt bereiken."
+      ],
+      "solution": [
+        "Q is de start. Via de driehoek zijn P en R ook bereikbaar. S en T liggen apart."
+      ],
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "De losse kant S–T heeft geen verbinding met de driehoek rond Q."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "knopen"
+    },
+    {
+      "id": "11-026",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De burenlijsten van een eenvoudige ongerichte graaf bevatten samen 18 vermeldingen. Er zijn geen lussen van een knoop naar zichzelf. Hoeveel kanten zijn er?",
+      "answer": 9,
+      "hints": [
+        "Iedere kant heeft twee uiteinden die elkaar noemen."
+      ],
+      "solution": [
+        "Elke kant verschijnt tweemaal in de burenvoorstelling. Er zijn $18 / 2 = 9$ kanten."
+      ],
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "De 18 tellen elke kant vanaf beide uiteinden."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "kanten"
+    },
+    {
+      "id": "11-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een wijkkaart wil bereikbaarheid bewaren en daarnaast de lengte in meters van een wandeling kunnen berekenen. Wat moet je behalve de buurrelatie opslaan?",
+      "answer": "De lengte in meters van iedere doorgang.",
+      "hints": [
+        "Tel de lengtebijdrage op van elke verbinding die de wandeling gebruikt."
+      ],
+      "solution": [
+        "De totale lengte is de som van de opgeslagen lengtes langs de route."
+      ],
+      "feedback": [
+        {
+          "answer": "Het totale aantal hoeken in de kaart.",
+          "message": "Het aantal hoeken zegt niets over de lengte van de doorgangen."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "abstraction"
+      ],
+      "choices": [
+        "Het totale aantal hoeken in de kaart.",
+        "De lengte in meters van iedere doorgang.",
+        "De index van iedere plek in de legenda.",
+        "Het aantal letters in twee straatnamen."
+      ]
+    },
+    {
+      "id": "11-028",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een wandelrouteprogramma verkent een graaf met de cyclus P–Q–R–P. Welke regel zorgt ervoor dat een nieuw gevonden knoop hoogstens één keer op de stapel voor onderzoek komt?",
+      "answer": "Markeer haar bij het toevoegen aan de stapel.",
+      "hints": [
+        "Kijk naar het moment waarop een andere route dezelfde knoop kan tegenkomen."
+      ],
+      "solution": [
+        "Vanaf het toevoegen staat een knoop in de verzameling met gevonden knopen. Andere routes plannen haar daardoor niet opnieuw in."
+      ],
+      "feedback": [
+        {
+          "answer": "Markeer haar pas na alle buren te verwerken.",
+          "message": "Zolang die knoop nog niet is gemarkeerd, kan een tweede route haar extra laten inplannen."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "programming"
+      ],
+      "choices": [
+        "Markeer haar pas na alle buren te verwerken.",
+        "Markeer steeds alleen de knoop bij de start.",
+        "Wis bekende knopen bij elke nieuwe vertakking.",
+        "Markeer haar bij het toevoegen aan de stapel."
+      ]
+    },
+    {
+      "id": "11-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee bereikbare kasten bevatten 8 en 5 gereserveerde exemplaren. Een geïsoleerde kast bevat 6. Het plan rekent met 3 minuten behandeling per bereikbaar exemplaar en verwaarloost looptijd. Hoeveel minuten zijn nodig?",
+      "answer": 39,
+      "hints": [
+        "Tel alleen de exemplaren in bereikbare kasten op."
+      ],
+      "solution": [
+        "Er zijn $8 + 5 = 13$ bereikbare exemplaren. De tijd is $13 × 3 = 39$ minuten."
+      ],
+      "feedback": [
+        {
+          "answer": 57,
+          "message": "In deze schatting tellen de exemplaren in de geïsoleerde kast niet mee."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "unit": "min"
+    },
+    {
+      "id": "11-030",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bibliotheek ontwerpt een afhaalprogramma en wil achtereenvolgens van opdracht naar controle. Orden de vier projectstappen. Stel de eisen vóór de structuurkeuze en schrijf het programma vóór je het uitvoert.",
+      "answer": [
+        "De gewenste invoer en uitvoer afspreken",
+        "Een structuur voor de gangpaden kiezen",
+        "Het programma voor de gekozen structuur schrijven",
+        "Het programma op een afgesproken voorbeeld draaien"
+      ],
+      "hints": [
+        "De latere stap gebruikt de afspraken uit de voorgaande stap."
+      ],
+      "solution": [
+        "De eisen sturen de representatie. Die stuurt de implementatie, die je vervolgens op een voorbeeld uitvoert."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Een structuur voor de gangpaden kiezen",
+            "De gewenste invoer en uitvoer afspreken",
+            "Het programma voor de gekozen structuur schrijven",
+            "Het programma op een afgesproken voorbeeld draaien"
+          ],
+          "message": "Kies de structuur aan de hand van de gewenste invoer, uitvoer en handelingen."
+        }
+      ],
+      "topics": [
+        "design-process"
+      ]
+    },
+    {
+      "id": "11-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een afhaalplan moet bereikbare kasten met nul reserveringen tonen. Welk testgeval controleert deze afspraak rechtstreeks?",
+      "answer": "Een bereikbare kast met reserveringsaantal 0.",
+      "hints": [
+        "De bereikbaarheid en het reserveringsaantal moeten tegelijk aan de eis voldoen."
+      ],
+      "solution": [
+        "Bij dit testgeval hoort de kast in de uitvoer en blijft haar tijdbijdrage nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Een onbereikbare kast met reserveringsaantal 0.",
+          "message": "Een onbereikbare kast hoort sowieso niet in de lijst. Die test toont dus niet of bereikbare lege kasten worden getoond."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "choices": [
+        "Een bereikbare kast met reserveringsaantal 0.",
+        "Een onbereikbare kast met reserveringsaantal 0.",
+        "Een bereikbare kast met reserveringsaantal 9.",
+        "Een beginhal zonder kast of reserveringen."
+      ]
+    },
+    {
+      "id": "11-032",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Drie bereikbare kasten bevatten 2, 5 en 6 reserveringen. Elke gekozen kast wordt volledig afgehandeld. Per exemplaar is 2 minuten nodig en er is 16 minuten beschikbaar. Hoeveel exemplaren kun je maximaal afhandelen?",
+      "answer": 8,
+      "hints": [
+        "Zet eerst 16 minuten om in een capaciteit in exemplaren."
+      ],
+      "solution": [
+        "Er is plaats voor 8 exemplaren. De kasten met 2 en 6 reserveringen vullen die capaciteit precies."
+      ],
+      "feedback": [
+        {
+          "answer": 11,
+          "message": "De kasten met 5 en 6 exemplaren kosten 22 minuten en overschrijden de tijdsgrens."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "unit": "exemplaren"
+    },
+    {
+      "id": "11-033",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een bibliotheek registreert per kast het aantal exemplaren en per gangpad of het open, breed genoeg en tweerichtingsverkeer is. Welke aanpassing maakt de berekende bereikbaarheid geschikt voor een brede boekwagen?",
+      "answer": "Verken alleen open gangpaden waar de wagen past.",
+      "hints": [
+        "De extra eis verandert welke doorgangen bruikbaar zijn."
+      ],
+      "solution": [
+        "Gebruik voor de bereikbaarheidstoets alleen de doorgangen die de wagen daadwerkelijk kan gebruiken."
+      ],
+      "feedback": [
+        {
+          "answer": "Sorteer de kasten op een aflopend aantal exemplaren.",
+          "message": "Een andere volgorde van kasten verandert de bruikbaarheid van gangpaden niet."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "choices": [
+        "Sorteer de kasten op een aflopend aantal exemplaren.",
+        "Halveer de geschatte behandeltijd per exemplaar.",
+        "Verken alleen open gangpaden waar de wagen past.",
+        "Tel per kast de inkomende en uitgaande doorgangen."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "title": "Hoofdstuktoets – Programmeren",
+  "intro": "15 vragen over variabelen, lussen, functies, recursie en datastructuren.",
+  "questions": [
+    {
+      "id": "11-T01",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een plantenbak begint met 9 planten. Er komen er 6 bij en daarna worden er 4 uitgehaald. Welke stand krijgt een variabele die na elke handeling het actuele aantal bewaart?",
+      "answer": 11,
+      "hints": [],
+      "solution": [
+        "Eerst zijn er 15 planten, vervolgens 11 planten."
+      ],
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "Dat is de verandering ten opzichte van de beginsituatie."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "planten"
+    },
+    {
+      "id": "11-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke eigenschap maakt een functie bruikbaar voor twee verschillende planningen die dezelfde formule volgen?",
+      "answer": "Beide planningen kunnen eigen argumenten doorgeven.",
+      "hints": [],
+      "solution": [
+        "Dezelfde functie kan bij elke aanroep andere invoerwaarden krijgen."
+      ],
+      "feedback": [
+        {
+          "answer": "Elke planning moet de berekening zelf uitschrijven.",
+          "message": "Door de berekening als één functie te schrijven, kan iedere planning haar opnieuw aanroepen."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "choices": [
+        "Beide planningen kunnen eigen argumenten doorgeven.",
+        "Elke planning moet dezelfde namen buiten de functie hebben.",
+        "De functie mag haar uitvoer alleen op het scherm tonen.",
+        "Elke planning moet de berekening zelf uitschrijven."
+      ]
+    },
+    {
+      "id": "11-T03",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een `for`-lus begint met een teller voor grote kisten op nul. Voor elke waarde uit `[8, 2, 8, 10, 4, 9]` die strikt hoger is dan 8 verhoogt de lus de teller met één. Wat is de eindstand?",
+      "answer": 2,
+      "hints": [],
+      "solution": [
+        "Alleen 10 en 9 zijn strikt hoger dan 8. De teller wordt dus 2."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De twee waarden van 8 tellen bij een strikte grens niet mee."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "kisten"
+    },
+    {
+      "id": "11-T04",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een apotheek sorteert papieren instructiekaarten in een vaste leesvolgorde. Twee kaarten kunnen dezelfde tekst hebben en blijven allebei op hun eigen plaats. Welke voorstelling ondersteunt dit rechtstreeks?",
+      "answer": "Een lijst van de teksten in leesvolgorde.",
+      "hints": [],
+      "solution": [
+        "Een lijst bewaart de leesvolgorde en kan gelijke waarden op verschillende posities bevatten."
+      ],
+      "feedback": [
+        {
+          "answer": "Een verzameling unieke teksten zonder positie.",
+          "message": "Een verzameling van unieke waarden bewaart maar één voorkomen van een tekst."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "choices": [
+        "Een verzameling unieke teksten zonder positie.",
+        "Een boom van teksten zonder volgorde.",
+        "Een lijst van de teksten in leesvolgorde.",
+        "Een telling per tekst zonder posities."
+      ]
+    },
+    {
+      "id": "11-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een voorraadlus telt vanaf 7 telkens 4 bij zolang de stand lager is dan 15. Zet deze mijlpalen in de volgorde waarin ze tijdens de uitvoering voor het eerst plaatsvinden.",
+      "answer": [
+        "Stand 7 vastleggen",
+        "Eerste verhoging naar 11 uitvoeren",
+        "Tweede verhoging naar 15 uitvoeren",
+        "De voorwaarde voor het eerst als onwaar beoordelen"
+      ],
+      "hints": [],
+      "solution": [
+        "De stand is vóór de eerste ronde 7. Na de toevoegingen wordt zij 11 en dan 15, waarna `stand < 15` voor het eerst onwaar is."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Stand 7 vastleggen",
+            "Eerste verhoging naar 11 uitvoeren",
+            "De voorwaarde voor het eerst als onwaar beoordelen",
+            "Tweede verhoging naar 15 uitvoeren"
+          ],
+          "message": "Direct na de eerste verhoging is 11 nog lager dan 15."
+        }
+      ],
+      "topics": [
+        "programming"
+      ]
+    },
+    {
+      "id": "11-T06",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een recursieve teller verwerkt per aanroep één trede en roept zichzelf daarna aan met één trede minder. Bij nul treden levert hij direct een resultaat. Hoeveel aanroepen vinden vanaf 9 treden plaats, inclusief de eerste aanroep en de aanroep bij nul?",
+      "answer": 10,
+      "hints": [],
+      "solution": [
+        "Er is één aanroep voor elk argument van 9 tot en met 0. Dat zijn 10 aanroepen."
+      ],
+      "feedback": [
+        {
+          "answer": 9,
+          "message": "Voor het antwoord bij nul is ook een aanroep nodig."
+        }
+      ],
+      "topics": [
+        "programming"
+      ],
+      "unit": "aanroepen"
+    },
+    {
+      "id": "11-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee redacteuren krijgen een eigen planning als lijst met uitsluitend tekstwaarden. Toevoegen aan de versie van regelaar B mag de versie van regelaar A niet wijzigen. Welke handeling vlak voor het toevoegen voldoet?",
+      "answer": "Maak voor B een kopie van de lijst.",
+      "hints": [],
+      "solution": [
+        "Een kopie maakt in dit geval een eigen buitenste lijst. Toevoegen wijzigt alleen die lijst."
+      ],
+      "feedback": [
+        {
+          "answer": "Gebruik voor B een andere naam voor de lijst.",
+          "message": "Een andere naam kan nog steeds naar hetzelfde veranderbare object wijzen."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "abstraction"
+      ],
+      "choices": [
+        "Gebruik voor B een andere naam voor de lijst.",
+        "Laat B de lijst van A direct aanpassen.",
+        "Laat B eerst het aantal items uitlezen.",
+        "Maak voor B een kopie van de lijst."
+      ]
+    },
+    {
+      "id": "11-T08",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gewortelde boom bestaat uit de hoofdvestiging, 5 afdelingen eronder en 4 werkgroepen als kinderen van elke afdeling. Hoeveel ouder-kindverbindingen zijn er?",
+      "answer": 25,
+      "hints": [],
+      "solution": [
+        "Er zijn 5 verbindingen van hoofdvestiging naar afdeling en $5 × 4 = 20$ verbindingen van afdeling naar werkgroep."
+      ],
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Tel ook de 5 verbindingen tussen hoofdvestiging en afdelingen."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "verbindingen"
+    },
+    {
+      "id": "11-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een wandelclub wil vastleggen welke plaatsen onderling bereikbaar zijn via paden. Er zijn rondgangen en een afgelegen plaats staat wel op de kaart. Welke structuur bewaart die informatie rechtstreeks?",
+      "answer": "Een graaf met plekken en paden.",
+      "hints": [],
+      "solution": [
+        "Een graaf kan tegelijk een cyclus, een geïsoleerde knoop en de afzonderlijke verbindingen vastleggen."
+      ],
+      "feedback": [
+        {
+          "answer": "Een boom met één ouder per plaats.",
+          "message": "Een boom kan geen cyclus bevatten. Ook past een afzonderlijke plek zonder pad niet in dezelfde boom."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "abstraction"
+      ],
+      "choices": [
+        "Een lijst met alleen de plaatsnamen.",
+        "Een graaf met plekken en paden.",
+        "Een boom met één ouder per plaats.",
+        "Een ranglijst met aantallen per plek."
+      ]
+    },
+    {
+      "id": "11-T10",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een eenvoudige ongerichte graaf heeft 7 kanten zonder lussen naar dezelfde knoop. Eén doorgang tussen twee verschillende knopen wordt verwijderd. Hoeveel buurvermeldingen staan er na de wijziging in totaal in de burenlijsten?",
+      "answer": 12,
+      "hints": [],
+      "solution": [
+        "Er zijn 6 kanten over. Elke kant geeft 2 vermeldingen, dus er blijven er 12 over."
+      ],
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "Een ongerichte doorgang verwijderen kost aan elk van de twee uiteinden één vermelding."
+        }
+      ],
+      "topics": [
+        "data-structures"
+      ],
+      "unit": "buurvermeldingen"
+    },
+    {
+      "id": "11-T11",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een graafprogramma vindt een nieuwe buur N, markeert hem meteen en controleert later de buren van N. Plaats de mijlpalen van de verwerking van N in tijdsvolgorde.",
+      "answer": [
+        "N voor het eerst zien vanaf een gevonden knoop",
+        "N markeren als gevonden",
+        "N in de werkvoorraad opnemen",
+        "N uit de werkvoorraad halen en zijn buren bekijken"
+      ],
+      "hints": [],
+      "solution": [
+        "Markeren gebeurt bij de eerste ontdekking. Daarna wacht N in de werkvoorraad totdat het zijn beurt is om zijn buren te verkennen."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "N voor het eerst zien vanaf een gevonden knoop",
+            "N in de werkvoorraad opnemen",
+            "N uit de werkvoorraad halen en zijn buren bekijken",
+            "N markeren als gevonden"
+          ],
+          "message": "Zo laat markeren kan ervoor zorgen dat N intussen via een tweede route opnieuw wordt ingepland."
+        }
+      ],
+      "topics": [
+        "data-structures",
+        "programming"
+      ]
+    },
+    {
+      "id": "11-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een recursieve functie voor een trap van nul of meer treden stopt bij nul. Voor elke positieve invoer roept zij zichzelf aan met één trede méér. Wat verklaart het probleem?",
+      "answer": "Positieve invoer beweegt van het basisgeval af.",
+      "hints": [],
+      "solution": [
+        "De aanroepen bij positieve invoer bereiken nul nooit. Dat blijft waar ongeacht het berekende resultaat bij nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Het basisgeval ontbreekt bij deze functie.",
+          "message": "Het basisgeval is er wel. De gekozen stap kan het vanaf een positieve invoer niet bereiken."
+        }
+      ],
+      "topics": [
+        "programming",
+        "abstraction"
+      ],
+      "choices": [
+        "Het basisgeval ontbreekt bij deze functie.",
+        "Een aanroep mag geen geheel argument hebben.",
+        "Positieve invoer beweegt van het basisgeval af.",
+        "De functie geeft bij nul een waarde terug."
+      ]
+    },
+    {
+      "id": "11-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Vanaf start P zijn er doorgangen P–A, P–B, A–B en B–C. A bevat 3 pakketten, B 2 en C 5. P bevat er geen. Er gaan 2 minuten per pakket naar de behandeling, zonder looptijd. Hoeveel minuten kost het behandelen van alle bereikbare pakketten als de doorgang B–C wordt gesloten?",
+      "answer": 10,
+      "hints": [],
+      "solution": [
+        "A en B blijven bereikbaar met samen 5 pakketten. De tijd wordt $5 × 2 = 10$ minuten."
+      ],
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Na het sluiten van B–C is C onbereikbaar. De 5 pakketten bij C vallen uit de schatting."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "unit": "min"
+    },
+    {
+      "id": "11-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een planning gebruikt een getal voor de geschatte behandeltijd. Bij een schatting van nul moet de gebruiker kunnen zien of de gemeten behandelingstijd nul was of dat er nog geen gegevens zijn. Welke wijziging maakt dat verschil zichtbaar?",
+      "answer": "Maak een uitkomst voor ontbrekende gegevens beschikbaar.",
+      "hints": [],
+      "solution": [
+        "Een afzonderlijke uitkomst kan ontbreken herkenbaar maken, zodat nul een gemeten duur blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "Toon alle waarden afgerond op hele minuten.",
+          "message": "Afronden verkleint de precisie en brengt geen informatie over afwezigheid van metingen terug."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "abstraction"
+      ],
+      "choices": [
+        "Toon alle waarden afgerond op hele minuten.",
+        "Maak een uitkomst voor ontbrekende gegevens beschikbaar.",
+        "Geef bij elke lage behandeltijd dezelfde nul terug.",
+        "Sorteer de meetwaarden vóór de berekening."
+      ]
+    },
+    {
+      "id": "11-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een museum houdt een boom van collectieafdelingen en een graaf van bezoekersdoorgangen bij. Een deur wordt afgesloten. Voor bezoekers blijft iedere zaal bereikbaar via een omweg en de afdelingen blijven dezelfde. Welke wijziging legt deze gebeurtenis rechtstreeks vast?",
+      "answer": "Verwijder de kant voor die deur.",
+      "hints": [],
+      "solution": [
+        "De wijziging betreft één doorgang. Door alleen die kant uit de graaf te halen blijven andere geldige routes zichtbaar."
+      ],
+      "feedback": [
+        {
+          "answer": "Verwijder alle kanten van beide zalen.",
+          "message": "De andere verbindingen van de zalen bestaan volgens het gegeven nog."
+        }
+      ],
+      "topics": [
+        "design-process",
+        "systems"
+      ],
+      "choices": [
+        "Verwijder de kant voor die deur.",
+        "Verwijder de twee betrokken afdelingen.",
+        "Verwijder alle kanten van beide zalen.",
+        "Voeg een ouder toe aan iedere betrokken zaal."
+      ]
+    }
+  ]
+}

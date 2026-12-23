@@ -1,0 +1,358 @@
+{
+  "title": "Hoofdstuktoets – Berekenbaarheid",
+  "intro": "15 vragen over beslisprocedures, Turingmachines en het stopprobleem.",
+  "questions": [
+    {
+      "id": "12-T01",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een leerling ontwerpt een controle voor iedere eindige cijferlijst. Aan welke eis voldoet een beslisprocedure voor de vraag of de lijst een 8 bevat?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Voor iedere geldige lijst zijn een eindig aantal stappen en een correct antwoord nodig."
+      ],
+      "choices": [
+        "Ze moet een vaste wachttijd gebruiken voor iedere lengte.",
+        "Ze stopt bij elke lijst en geeft het juiste ja of nee.",
+        "Ze stopt alleen zodra ze in een lijst een 8 ziet.",
+        "Ze doorloopt bij iedere lijst alle mogelijke gehele getallen."
+      ],
+      "answer": "Ze stopt bij elke lijst en geeft het juiste ja of nee.",
+      "feedback": [
+        {
+          "answer": "Ze stopt alleen zodra ze in een lijst een 8 ziet.",
+          "message": "Ook een lijst zonder 8 vereist een eindig antwoord."
+        }
+      ]
+    },
+    {
+      "id": "12-T02",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een routecontrole onderzoekt elk van de 84 knooppunten één keer. Het systeem doet exact 7 inspecties per seconde en heeft geen verdere kosten. Hoeveel seconden duurt de controle?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "Deel 84 inspecties door 7 inspecties per seconde. Dat geeft 12 s."
+      ],
+      "unit": "s",
+      "answer": 12,
+      "feedback": [
+        {
+          "answer": 84,
+          "message": "Het aantal knooppunten moet je delen door de snelheid."
+        }
+      ]
+    },
+    {
+      "id": "12-T03",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke vraag stelden Hilbert en Ackermann met het Entscheidungsproblem in 1928?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "De vraag zoekt één eindige, systematische methode voor alle geldige invoerformules."
+      ],
+      "choices": [
+        "Hoeveel ponskaarten zijn nodig om een rekenregel uit te voeren?",
+        "Hoe snel is een gegeven bewijs in de predicatenlogica te lezen?",
+        "Op welke manier kan iedere rekentheorie haar eigen consistentie vaststellen?",
+        "Is er een beslisprocedure voor algemene geldigheid?"
+      ],
+      "answer": "Is er een beslisprocedure voor algemene geldigheid?",
+      "feedback": [
+        {
+          "answer": "Hoe snel is een gegeven bewijs in de predicatenlogica te lezen?",
+          "message": "Het zoeken naar een besluit over de formule verschilt van het lezen van een gegeven bewijs."
+        }
+      ]
+    },
+    {
+      "id": "12-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een bandmachine start op het eerste vak van een blok van 13 tekens en schuift bij elk teken één vak naar rechts. Op het eerste blanco vak gaat zij in één stap naar Stop. Hoeveel overgangen staan er uiteindelijk in het log?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Dertien overgangen brengen de kop op het eerste blanco vak. De veertiende leidt naar Stop."
+      ],
+      "unit": "stappen",
+      "answer": 14,
+      "feedback": [
+        {
+          "answer": 13,
+          "message": "De laatste overgang hoort bij het stappenlog."
+        }
+      ]
+    },
+    {
+      "id": "12-T05",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een kop begint op vak 1, gaat bij gemarkeerde cellen één vak naar rechts en stopt met een aparte overgang op het eerste blanco vak. Vak 1 tot en met 3 zijn gemarkeerd. Orden de gebeurtenissen tot het einde.",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Na drie bewegingen staat de kop op vak 4. De machine verwerkt dat vak in de volgende overgang."
+      ],
+      "answer": [
+        "De kop begint op vak 1",
+        "De kop bereikt vak 2",
+        "De kop bereikt vak 3",
+        "De kop bereikt het blanco vak 4",
+        "De machine komt in Stop"
+      ]
+    },
+    {
+      "id": "12-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Hoe verhoudt Hao Wangs artikel uit 1957 zich tot het rekenmodel van Turing?",
+      "topics": [
+        "turing-machine"
+      ],
+      "solution": [
+        "Wang ontwierp een model met eenvoudiger elementaire instructies dat dezelfde klasse van berekenbare functies aankan."
+      ],
+      "choices": [
+        "Wang scheidde elementaire handelingen in een nieuw instructieformaat.",
+        "Wang leverde een sneller antwoord op het algemene stopprobleem.",
+        "Wang maakte de keuze van een instructie onafhankelijk van de inhoud van de band.",
+        "Wang beperkte het onderzoek tot tijdsmetingen van een specifieke elektronische computer."
+      ],
+      "answer": "Wang scheidde elementaire handelingen in een nieuw instructieformaat.",
+      "feedback": [
+        {
+          "answer": "Wang leverde een sneller antwoord op het algemene stopprobleem.",
+          "message": "Een gelijkwaardig rekenmodel heft de algemene onbeslisbaarheid niet op."
+        }
+      ]
+    },
+    {
+      "id": "12-T07",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke uitspraak geeft het verschil weer tussen de gelijkwaardigheid van de modellen van Church en Turing en de these die hun namen draagt?",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "De bewezen gelijkwaardigheid vergelijkt formele modellen. De these geeft hun klasse een ruimere interpretatie."
+      ],
+      "choices": [
+        "Bij de these gaat het uitsluitend om snelheid van twee formele modellen.",
+        "De gelijkwaardigheid geldt alleen voor programma’s die vooraf exact evenveel stappen kennen.",
+        "De these verbindt hun formele klasse met het informele idee van effectief berekenen.",
+        "Bij de these wordt verondersteld dat de twee modellen verschillende functies berekenen."
+      ],
+      "answer": "De these verbindt hun formele klasse met het informele idee van effectief berekenen.",
+      "feedback": [
+        {
+          "answer": "De gelijkwaardigheid geldt alleen voor programma’s die vooraf exact evenveel stappen kennen.",
+          "message": "Het gaat om de klasse van berekenbare functies. Het aantal stappen kan per model verschillen."
+        }
+      ]
+    },
+    {
+      "id": "12-T08",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een bandmachine stopt zeker in stap 1470. Een simulator kan exact 120 stappen per seconde aan. Hoeveel seconden draaien zijn nodig als er geen overige vertraging is?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "1470 stappen gedeeld door 120 stappen per seconde geeft 12,25 s."
+      ],
+      "unit": "s",
+      "answer": 12.25,
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "Na 12 s heeft de simulator 1440 stappen uitgevoerd en ontbreken nog 30 stappen."
+        }
+      ]
+    },
+    {
+      "id": "12-T09",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een leesprogramma gaat na de eerste duizend regels automatisch door in een volgend deel van een denkbeeldige reeks. Een monitor kapt het proces op dat moment af. Wat betekent de waarneming voor het oorspronkelijke proces?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De doorloopregel geeft het eerstvolgende gedrag. Het afkappen zegt niets over een mogelijk natuurlijk einde veel later."
+      ],
+      "choices": [
+        "Het oorspronkelijke proces is na precies duizend regels uit zichzelf geëindigd.",
+        "Zonder ingreep zou het na regel duizend ten minste één volgende stap hebben gezet.",
+        "Het proces zou zonder ingreep gegarandeerd oneindig veel delen bezoeken.",
+        "Het aantal regels bewijst dat er voor dit programma geen stopanalyse mogelijk is."
+      ],
+      "answer": "Zonder ingreep zou het na regel duizend ten minste één volgende stap hebben gezet.",
+      "feedback": [
+        {
+          "answer": "Het proces zou zonder ingreep gegarandeerd oneindig veel delen bezoeken.",
+          "message": "Voor oneindig doorgaan zou je de vervolgregels voor alle latere delen moeten kennen."
+        }
+      ]
+    },
+    {
+      "id": "12-T10",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Orden de publicaties en gebeurtenis van vroeg naar laat. Neem voor Turings artikel de ontvangst van het manuscript.",
+      "topics": [
+        "computability"
+      ],
+      "solution": [
+        "De jaartallen zijn achtereenvolgens 1928, 1931, 1936 en 1957."
+      ],
+      "answer": [
+        "Hilbert en Ackermann publiceren hun leerboek over logica",
+        "Gödel publiceert zijn onvolledigheidsresultaten",
+        "Het tijdschrift ontvangt Turings artikel",
+        "Wang publiceert zijn variant van het rekenmodel"
+      ]
+    },
+    {
+      "id": "12-T11",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een vaste band heeft 3 vakken waarop steeds een van 3 symbolen staat. Er zijn 4 actieve toestanden en de kop kan op elk vak staan. Hoeveel actieve configuraties zijn er maximaal?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De 27 bandinhouden maal 3 kopposities maal 4 toestanden geven 324 configuraties."
+      ],
+      "unit": "configuraties",
+      "answer": 324,
+      "feedback": [
+        {
+          "answer": 108,
+          "message": "Na het vermenigvuldigen van 27 banden met 4 toestanden komen de 3 kopposities er nog bij."
+        }
+      ]
+    },
+    {
+      "id": "12-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Log A laat één toestand tweemaal terugkomen met verschillende kopposities. Log B laat alle gegevens van een volledige actieve configuratie tweemaal terugkomen. Beide machines zijn deterministisch. Welk bewijs kan de docent gebruiken?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "Elke volledig gelijke actieve configuratie krijgt hetzelfde vervolg. Daardoor keert de omgeving van die configuratie terug."
+      ],
+      "choices": [
+        "Bij beide machines bewijst het log dat de uitvoering eindigt.",
+        "Bij A volstaat de herhaalde toestand als bewijs van doorgaan.",
+        "Het verschil tussen de kopposities van A bewijst dat die uitvoering eindigt.",
+        "Bij B bewijst de exacte herhaling dat de uitvoering blijft doorgaan."
+      ],
+      "answer": "Bij B bewijst de exacte herhaling dat de uitvoering blijft doorgaan.",
+      "feedback": [
+        {
+          "answer": "Bij A volstaat de herhaalde toestand als bewijs van doorgaan.",
+          "message": "Bij een veranderde koppositie kan zowel het gelezen teken als de volgende regel veranderen."
+        }
+      ]
+    },
+    {
+      "id": "12-T13",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een practicum fixeert 2 vakken en 2 actieve toestanden. Een uitbreiding van 2 naar 3 symbolen per vak verandert verder niets. Met hoeveel neemt het maximale aantal actieve configuraties toe?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De twee kopposities en twee toestanden vermenigvuldigen het verschil van 9 min 4 bandinhouden met 4. Dat geeft 20 extra configuraties."
+      ],
+      "unit": "configuraties",
+      "answer": 20,
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Dat is het verschil tussen de aantallen banden. Vermenigvuldig ook met beide kopposities en toestanden."
+        }
+      ]
+    },
+    {
+      "id": "12-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een beoordelaar weigert alle inzendingen die niet binnen een vast aantal stappen stoppen. Hij noemt zijn systeem een beslisser voor het algemene stopprobleem. Welke kritiek raakt precies zijn belofte?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De procedure kan laat stoppende uitvoeringen afwijzen. Als criterium voor stoppen binnen het budget is de simulatie wel volledig."
+      ],
+      "choices": [
+        "De grensprocedure beslist een beperktere vraag, namelijk stoppen binnen het gekozen budget.",
+        "De fout zit uitsluitend in het gebruiken van modelstappen in plaats van seconden.",
+        "Het systeem beslist de algemene vraag zodra het ten minste één lange uitvoering juist classificeert.",
+        "Een algemene beslisser moet iedere invoer weigeren die een gedwongen herhaling bevat."
+      ],
+      "answer": "De grensprocedure beslist een beperktere vraag, namelijk stoppen binnen het gekozen budget.",
+      "feedback": [
+        {
+          "answer": "De fout zit uitsluitend in het gebruiken van modelstappen in plaats van seconden.",
+          "message": "Een tijdslimiet laat op beide manieren mogelijke latere stops buiten beschouwing."
+        }
+      ]
+    },
+    {
+      "id": "12-T15",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Een tegenprogramma vraagt een hypothetische beslisser of het programma in zijn invoer op diezelfde invoer stopt. Bij ja blijft het doorgaan, bij nee stopt het. Waarom kies je de eigen beschrijving als invoer?",
+      "topics": [
+        "halting-problem"
+      ],
+      "solution": [
+        "De zelftoepassing laat het voorspelde gedrag en het gedrag dat de voorspelling omkeert samenvallen in één uitvoering."
+      ],
+      "choices": [
+        "Ze maakt de stappen van de beslisser bij iedere andere invoer zichtbaar.",
+        "Ze zorgt dat de beslissing kan worden genomen zonder een uitvoerfunctie.",
+        "Ze laat de beslisser precies de uitvoering voorspellen die daarna de tegenovergestelde tak kiest.",
+        "Ze voorkomt dat de beslisser de beschrijving van het tegenprogramma als gegevens kan lezen."
+      ],
+      "answer": "Ze laat de beslisser precies de uitvoering voorspellen die daarna de tegenovergestelde tak kiest.",
+      "feedback": [
+        {
+          "answer": "Ze voorkomt dat de beslisser de beschrijving van het tegenprogramma als gegevens kan lezen.",
+          "message": "De redenering gebruikt juist dat gewone tekst zowel programma als invoergegeven kan voorstellen."
+        }
+      ]
+    }
+  ]
+}

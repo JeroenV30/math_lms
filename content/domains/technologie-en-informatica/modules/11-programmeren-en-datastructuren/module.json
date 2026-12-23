@@ -3,10 +3,10 @@
   "slug": "programmeren-en-datastructuren",
   "title": "Programmeren: datastructuren en abstractie",
   "part": 4,
-  "status": "planned",
-  "historical_period": "1950 – heden",
+  "status": "available",
+  "historical_period": "Oudheid – heden",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 200,
   "prerequisites": [
     7,
     10
@@ -18,5 +18,132 @@
   ],
   "core_question": "Hoe verdeel je een groot probleem zo dat het hanteerbaar blijft?",
   "summary": "Variabelen, lussen, functies en recursie; lijsten, bomen en grafen, en het ontwerp van programma's in pseudocode en Python.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "van-tabel-naar-programma",
+      "title": "Van tabel naar programma",
+      "file": "01-van-tabel-naar-programma.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "toestand-en-lussen",
+      "title": "Toestand en lussen",
+      "file": "02-toestand-en-lussen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "functies-en-recursie",
+      "title": "Functies en recursie",
+      "file": "03-functies-en-recursie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "lijsten-en-bomen",
+      "title": "Lijsten en bomen",
+      "file": "04-lijsten-en-bomen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "grafen-en-bereikbaarheid",
+      "title": "Grafen en bereikbaarheid",
+      "file": "05-grafen-en-bereikbaarheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-meternotatie-naar-python",
+      "title": "Van meternotatie naar Python",
+      "file": "06-van-meternotatie-naar-python.md",
+      "kind": "history"
+    },
+    {
+      "slug": "buurtbibliotheek-ontwerpen",
+      "title": "Een afhaalplan voor de buurtbibliotheek",
+      "file": "07-buurtbibliotheek-ontwerpen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt een opdracht opsplitsen in verwachte invoer, verwerking en controleerbare uitvoer.",
+    "Je kunt toekenningen, voorwaarden en lussen met de hand volgen en hun stopgedrag verklaren.",
+    "Je kunt voor een functie invoer, resultaat en randgevallen vastleggen.",
+    "Je kunt het basisgeval, de recursieve stap en het eindgedrag van een recursieve functie verklaren.",
+    "Je kunt lijsten, bomen en grafen vergelijken en een passende voorstelling voor een vraag kiezen.",
+    "Je kunt bereikbare knopen in een graaf bepalen en een ontwerp voor verschillende invoergevallen testen."
+  ],
+  "glossary": [
+    {
+      "term": "Variabele",
+      "definition": "Een naam die in een programma aan een waarde is gebonden."
+    },
+    {
+      "term": "Lus",
+      "definition": "Een constructie die een reeks instructies herhaalt."
+    },
+    {
+      "term": "Lusinvariant",
+      "definition": "Een eigenschap die bij het begin en na iedere volledige ronde van een lus geldt."
+    },
+    {
+      "term": "Functie",
+      "definition": "Een afgebakende taak die bij een aanroep instructies uitvoert en een waarde kan teruggeven."
+    },
+    {
+      "term": "Functiecontract",
+      "definition": "De afspraak over toegestane invoer en het resultaat dat een functie daarbij geeft."
+    },
+    {
+      "term": "Recursie",
+      "definition": "Uitvoering waarbij een functie zichzelf aanroept om een deelprobleem van dezelfde vorm op te lossen."
+    },
+    {
+      "term": "Basisgeval",
+      "definition": "Een invoergeval waarvoor een recursieve functie meteen een antwoord geeft."
+    },
+    {
+      "term": "Abstractie",
+      "definition": "Het vastleggen van de eigenschappen van een taak die andere delen van een programma nodig hebben."
+    },
+    {
+      "term": "Datastructuur",
+      "definition": "Een afgesproken organisatie van gegevens waarop bepaalde handelingen mogelijk zijn."
+    },
+    {
+      "term": "Lijst",
+      "definition": "Een reeks elementen met een volgorde en een positie per element."
+    },
+    {
+      "term": "Gewortelde boom",
+      "definition": "Een hiërarchie met één wortel waarin elke andere knoop precies één ouder heeft en onder de wortel ligt."
+    },
+    {
+      "term": "Blad",
+      "definition": "Een knoop in een gewortelde boom die geen kinderen heeft."
+    },
+    {
+      "term": "Graaf",
+      "definition": "Een voorstelling die bestaat uit knopen en verbindingen tussen die knopen."
+    },
+    {
+      "term": "Burenlijst",
+      "definition": "Een graafvoorstelling die per knoop de direct verbonden knopen vermeldt."
+    },
+    {
+      "term": "Bereikbaarheid",
+      "definition": "De eigenschap dat er vanuit de start een route naar een knoop bestaat, waarbij de start zelf meetelt."
+    }
+  ],
+  "timeline": [
+    "lovelace-notes-1843",
+    "mccarthy-lisp-recursive-functions-1960",
+    "python-public-release-1991"
+  ],
+  "people": [
+    "ada-lovelace"
+  ]
 }

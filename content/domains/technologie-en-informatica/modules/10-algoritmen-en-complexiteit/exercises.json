@@ -1,0 +1,815 @@
+{
+  "exercises": [
+    {
+      "id": "10-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een touw van 95 cm wordt gemeten met een eenheid van 28 cm. Hoeveel centimeter blijft over nadat je zoveel mogelijk volledige eenheden hebt afgepast?",
+      "answer": 11,
+      "unit": "cm",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie is het aantal volle eenheden. Trek hun gezamenlijke lengte af van 95 cm."
+        }
+      ],
+      "solution": [
+        "Drie eenheden zijn samen 84 cm. Er blijft 11 cm over."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Zoek het grootste veelvoud van 28 dat niet boven 95 uitkomt."
+      ]
+    },
+    {
+      "id": "10-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een lat van 143 cm bestaat uit twee stukken van 61 cm plus 21 cm. Waarom deelt iedere gemeenschappelijke deler van 143 en 61 ook 21?",
+      "answer": "De rest is het verschil van twee veelvouden van die deler.",
+      "choices": [
+        "De rest is het verschil van twee veelvouden van die deler.",
+        "Hetzelfde geldt voor het quotiënt van iedere gehele deling.",
+        "De rest is kleiner dan de lengte van het gebruikte stuk.",
+        "Elke positieve deler van 61 deelt ieder kleiner positief geheel getal."
+      ],
+      "feedback": [
+        {
+          "answer": "Hetzelfde geldt voor het quotiënt van iedere gehele deling.",
+          "message": "Het quotiënt vertelt hoeveel stukken passen. Gebruik de aftrekking die de rest bepaalt."
+        }
+      ],
+      "solution": [
+        "Een gemeenschappelijke deler deelt zowel 143 als $2\\cdot61$. Dan deelt hij ook het verschil."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Schrijf 21 als het verschil van 143 en een veelvoud van 61."
+      ]
+    },
+    {
+      "id": "10-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je knipt koorden van 132 en 84 cm volledig in stukken van gelijke gehele lengte. Wat is de grootste mogelijke stuklengte?",
+      "answer": 12,
+      "unit": "cm",
+      "feedback": [
+        {
+          "answer": 48,
+          "message": "De eerste rest kan nog te groot zijn om in beide oorspronkelijke lengtes te passen. Herhaal de deling."
+        }
+      ],
+      "solution": [
+        "De opeenvolgende resten zijn 48, 36, 12 en 0 cm. De laatste positieve rest is 12 cm."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Neem steeds de vorige deler en de rest als het nieuwe paar."
+      ]
+    },
+    {
+      "id": "10-004",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Bepaal de grootste gemene deler van 80 en 30 met Euclides. Zet de restdelingen en de uitvoer in tijdsvolgorde, van eerste naar laatste stap.",
+      "answer": [
+        "Deel 80 door 30 en houd 20 over.",
+        "Deel 30 door 20 en houd 10 over.",
+        "Deel 20 door 10 en houd 0 over.",
+        "Geef 10 terug."
+      ],
+      "solution": [
+        "De vorige deler schuift op naar de rol van deeltal. De rest wordt de volgende deler."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Gebruik de rest van de eerste deling als deler in de tweede."
+      ]
+    },
+    {
+      "id": "10-005",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een stappenplan voor de ggd van positieve gehele getallen berekent eerst de rest en herhaalt met de vorige deler en de rest. Welke verandering bewijst dat dit eindigt?",
+      "answer": "De tweede waarde daalt strikt tot nul.",
+      "choices": [
+        "Het quotiënt wordt bij iedere deling kleiner.",
+        "De tweede waarde daalt strikt tot nul.",
+        "De grootste gemene deler wordt bij iedere stap lager.",
+        "Beide actuele waarden moeten na elke stap positief blijven."
+      ],
+      "feedback": [
+        {
+          "answer": "Het quotiënt wordt bij iedere deling kleiner.",
+          "message": "Het quotiënt kan in een volgende stap juist stijgen. Volg de rest die als tweede waarde terugkomt."
+        }
+      ],
+      "solution": [
+        "Een niet-negatief geheel getal kan maar eindig vaak strikt dalen."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Volg het getal dat na de deling de nieuwe deler wordt."
+      ]
+    },
+    {
+      "id": "10-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Hoeveel restdelingen doet het algoritme van Euclides op 107 en 35, in deze volgorde? Tel de deling met rest nul mee.",
+      "answer": 3,
+      "unit": "restdelingen",
+      "feedback": [
+        {
+          "answer": 2,
+          "message": "De laatste restdeling is nodig om vast te stellen dat de rest nul is."
+        }
+      ],
+      "solution": [
+        "De resten zijn achtereenvolgens 2, 1 en 0."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Schrijf de rest na iedere deling op, ook bij exact delen."
+      ]
+    },
+    {
+      "id": "10-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Welke uitvoer omschrijft een procedure die de grootste passende stuklengte voor twee positieve gehele lengtes moet geven?",
+      "answer": "Een grootste gehele maat die beide lengtes zonder rest deelt.",
+      "choices": [
+        "De kleinste positieve rest die bij de eerste deling optreedt.",
+        "Een willekeurige maat die in beide lengtes een geheel aantal keer past.",
+        "Een grootste gehele maat die beide lengtes zonder rest deelt.",
+        "De som van alle maten die beide lengtes precies delen."
+      ],
+      "feedback": [
+        {
+          "answer": "De kleinste positieve rest die bij de eerste deling optreedt.",
+          "message": "Een eerste rest kan nog een maat hebben die zelf niet in de twee lengtes past."
+        }
+      ],
+      "solution": [
+        "Naast deelbaarheid moeten alle grotere kandidaten afvallen."
+      ],
+      "topics": [
+        "algorithms"
+      ],
+      "hints": [
+        "Controleer zowel of de maat past als of er een grotere passende maat bestaat."
+      ]
+    },
+    {
+      "id": "10-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een ongeordende lijst bevat 13 kaarten en het gezochte nummer ontbreekt. Hoeveel elementen bekijkt een lineaire scan die stopt bij een treffer of aan het einde?",
+      "answer": 13,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 12,
+          "message": "De laatste kaart kan nog het gezochte nummer dragen en telt dus mee."
+        }
+      ],
+      "solution": [
+        "Bij ontbreken moet elk element worden bekeken."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Sluit iedere mogelijke plek uit voordat je een ontbrekend nummer meldt."
+      ]
+    },
+    {
+      "id": "10-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een oplopende scan zoekt 24 tussen 3, 8, 15, 20, 27, 40 en 51. Hij stopt bij gelijkheid of het eerste grotere getal. Hoeveel elementen bekijkt hij?",
+      "answer": 5,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "De scan moet 27 eerst hebben gezien om te mogen stoppen."
+        }
+      ],
+      "solution": [
+        "De eerste waarde boven 24 is 27 op de vijfde plaats."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Bepaal welke waarde als eerste groter is dan 24."
+      ]
+    },
+    {
+      "id": "10-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je zoekt binair naar 33 in een oplopende lijst. Op middenpositie 12 staat 40. Welke aanpassing volgt als een eventuele treffer in het interval moet blijven?",
+      "answer": "Verlaag de bovengrens tot positie 11.",
+      "choices": [
+        "Verhoog de ondergrens tot positie 13.",
+        "Verlaag de bovengrens tot positie 12.",
+        "Verwijder alleen de waarde op positie 12 uit het zoekinterval.",
+        "Verlaag de bovengrens tot positie 11."
+      ],
+      "feedback": [
+        {
+          "answer": "Verhoog de ondergrens tot positie 13.",
+          "message": "De waarden na positie 12 zijn minstens zo groot als 40. Daar kan 33 niet staan."
+        }
+      ],
+      "solution": [
+        "Vanaf positie 12 is elke waarde minstens 40. Alleen de eerdere posities blijven kandidaat."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Alle waarden vanaf de middenpositie zijn minstens 40."
+      ]
+    },
+    {
+      "id": "10-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zoek binair naar 45 in de oplopende lijst 4, 9, 15, 21, 32, 45, 59, 63. Rond het midden naar beneden af. Hoeveel elementen bekijk je tot de treffer?",
+      "answer": 2,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Het tweede midden is positie 6 omdat je 6,5 omlaag afrondt."
+        }
+      ],
+      "solution": [
+        "Positie 4 bevat 21. Het midden van posities 5 tot en met 8 is positie 6, met 45."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Het eerste midden ligt tussen positie 4 en 5. Kies positie 4."
+      ]
+    },
+    {
+      "id": "10-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zoek binair naar 13 in de oplopende lijst 1, 5, 9, 11, 17, 26, 30. Rond het midden naar beneden af. Hoeveel elementen bekijk je voordat het interval leeg is?",
+      "answer": 3,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Bij gekruiste grenzen is er geen kandidaat en volgt geen nieuwe inspectie."
+        }
+      ],
+      "solution": [
+        "Je bekijkt 11, 26 en 17. Daarna is de lage grens 5 en de hoge 4."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Begin bij 11. Volg na iedere inspectie de twee grenzen."
+      ]
+    },
+    {
+      "id": "10-013",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Een oplopende lijst bevat 2, 6, 8, 16, 23, 31, 39, 43. Zoek binair naar het afwezige nummer 37 met het midden omlaag afgerond. Zet de inspecties en de eindmelding in tijdsvolgorde.",
+      "answer": [
+        "Bekijk 16.",
+        "Bekijk 31.",
+        "Bekijk 39.",
+        "Meld dat 37 ontbreekt."
+      ],
+      "solution": [
+        "De intervallen zijn eerst 1–8, dan 5–8, daarna 7–8 en uiteindelijk leeg."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "De eerste middenpositie is 4. Na het bekijken van 16 blijven de posities 5 tot en met 8 over."
+      ]
+    },
+    {
+      "id": "10-014",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "Je leest een lange, ongeordende stroom kaarten één voor één. Je moet nog vóór het einde kunnen melden dat het gezochte nummer aanwezig is. Welke methode past?",
+      "answer": "Scan elke binnenkomende kaart tot je het nummer ziet.",
+      "choices": [
+        "Scan elke binnenkomende kaart tot je het nummer ziet.",
+        "Sorteer alle kaarten eerst en zoek daarna binair.",
+        "Vergelijk de eerste waarde met het doel en sluit de achterliggende kaarthelft uit.",
+        "Zoek binair zodra je de positie van het midden kent."
+      ],
+      "feedback": [
+        {
+          "answer": "Sorteer alle kaarten eerst en zoek daarna binair.",
+          "message": "Een volledige sortering vraagt ook kaarten die nog niet zijn aangekomen."
+        }
+      ],
+      "solution": [
+        "Elke kaart kan direct worden getoetst in de ontvangstvolgorde."
+      ],
+      "topics": [
+        "sorting-searching"
+      ],
+      "hints": [
+        "Ga na welke procedure kan beginnen zonder de laatste kaart te kennen."
+      ]
+    },
+    {
+      "id": "10-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Kaart A met sleutel 3 staat vóór kaart B met sleutel 3. Je sorteert kaarten oplopend op sleutel. Welke aanvullende eis geldt voor een stabiele sortering?",
+      "answer": "A blijft vóór B.",
+      "choices": [
+        "A en B blijven op hun oorspronkelijke lijstposities.",
+        "A blijft vóór B.",
+        "A en B worden op volgorde van hun unieke nummer gezet.",
+        "B mag vóór A als de sleutelvolgorde oplopend blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "A en B blijven op hun oorspronkelijke lijstposities.",
+          "message": "De lijstposities mogen veranderen door kaarten met andere sleutels."
+        }
+      ],
+      "solution": [
+        "Stabiliteit bewaart alleen de onderlinge invoervolgorde van gelijke sleutels."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-016",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Sorteer 8, 3, 6, 2 door invoegen. Vergelijk bij elke invoeging van rechts naar links met het geordende deel. Tel alle sleutelvergelijkingen, ook de vergelijking waarop je stopt. Hoeveel zijn het er?",
+      "answer": 6,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "Bij 6 telt de vergelijking met 3 ook mee. Die vertelt waar de sleutels ophouden groter te zijn."
+        }
+      ],
+      "solution": [
+        "De invoegingen van 3, 6 en 2 kosten respectievelijk 1, 2 en 3 vergelijkingen."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een rij van 16 verschillende sleutels staat strikt dalend. Hoeveel sleutelvergelijkingen maakt invoegsortering die per nieuwe waarde van rechts naar links door het geordende deel gaat?",
+      "answer": 120,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 240,
+          "message": "Het product 16 maal 15 telt ieder paar tweemaal."
+        }
+      ],
+      "solution": [
+        "Je telt 1 tot en met 15 op, samen $16\\cdot15/2=120$."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij invoegsortering is het bereik links van de volgende bon al verwerkt. Welke eigenschap moet daar na elke invoeging gelden?",
+      "answer": "Het bereik omvat alle verwerkte bonnen in sleutelvolgorde.",
+      "choices": [
+        "Elke verwerkte bon is exact één plaats opgeschoven.",
+        "De grootste bon van de hele invoer staat al achteraan.",
+        "Het bereik omvat alle verwerkte bonnen in sleutelvolgorde.",
+        "Het bereik bevat precies de kleinste sleutels van het volledige bestand."
+      ],
+      "feedback": [
+        {
+          "answer": "Elke verwerkte bon is exact één plaats opgeschoven.",
+          "message": "Hoeveel een bon verschuift, hangt af van de bonnen die later zijn ingevoegd."
+        }
+      ],
+      "solution": [
+        "De invariant gaat over de bonnen die je tot dat moment hebt verwerkt."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voeg de geordende lijsten 3, 11, 15 en 2, 4, 21, 27 samen. Vergelijk steeds de eerste ongebruikte waarde in beide lijsten. Na het opraken van één lijst volgt de rest direct. Hoeveel sleutelvergelijkingen zijn nodig?",
+      "answer": 5,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "De twee slotwaarden komen uit dezelfde rij en vragen geen vergelijking."
+        }
+      ],
+      "solution": [
+        "Na vijf vergelijkingen zijn 2, 3, 4, 11 en 15 gekozen. Daarna voeg je 21 en 27 direct toe."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-020",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Voeg de oplopende rijen 7, 32 en 13, 27 samen. Zet de handelingen in de volgorde waarin je ze uitvoert als je de eerste ongebruikte waarden vergelijkt.",
+      "answer": [
+        "Vergelijk 7 met 13 en neem 7.",
+        "Vergelijk 32 met 13 en neem 13.",
+        "Vergelijk 32 met 27 en neem 27.",
+        "Voeg 32 zonder vergelijking toe."
+      ],
+      "solution": [
+        "De kleinste beschikbare waarde gaat voor. Na 27 is alleen de linkerrij nog gevuld."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-021",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een atelier werkt meestal met kleine partijen kaarten die al bijna op datum liggen. De kaartvolgorde bij gelijke datum moet behouden blijven. Verdedig invoegsortering of samenvoegsortering voor deze situatie en benoem een voorwaarde waaronder je keuze zou kunnen veranderen.",
+      "answer": "Een passende keuze weegt de invoervolgorde, kosten en stabiliteit af.",
+      "solution": [
+        "Bij kleine bijna geordende partijen kan invoegen weinig verschuivingen kosten. Schuif alleen strikt grotere sleutels, zodat eerder binnengekomen gelijke kaarten eerst blijven. Bij grote onregelmatige partijen kan stabiel samenvoegen aantrekkelijker worden."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat is het maximale aantal inspecties bij binair zoeken in 128 oplopende, direct toegankelijke elementen, met het midden omlaag afgerond?",
+      "answer": 8,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Tel de inspectie mee die over de laatste kandidaat beslist."
+        }
+      ],
+      "solution": [
+        "Na zeven halveringen is hoogstens één kandidaat over. Die wordt indien nodig nog bekeken."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gesorteerde, direct toegankelijke tabel bevat 1.000 waarden. Hoeveel groter is de maximale telling bij lineair zoeken dan bij binair zoeken met het midden naar beneden afgerond? Geef het verschil in inspecties.",
+      "answer": 990,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 989,
+          "message": "De macht 1.024 is groter dan de invoer. Neem de grootste macht van twee die past en tel de laatste inspectie."
+        }
+      ],
+      "solution": [
+        "Lineair zijn het er maximaal 1.000. Binair zijn het er maximaal 10, want $512\\le1000<1024$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-024",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een procedure vraagt precies $8n+40$ handelingen. Welke uitspraak over een bovengrens is juist?",
+      "answer": "Vanaf $n=10$ is $12n$ een bovengrens.",
+      "choices": [
+        "Vanaf $n=10$ is $8n$ een bovengrens.",
+        "De procedure groeit kwadratisch door de extra 40 handelingen.",
+        "Geen enkele lineaire bovengrens kan de vaste startkosten opnemen.",
+        "Vanaf $n=10$ is $12n$ een bovengrens."
+      ],
+      "feedback": [
+        {
+          "answer": "Vanaf $n=10$ is $8n$ een bovengrens.",
+          "message": "Met factor 8 dek je alleen de invoerafhankelijke term."
+        }
+      ],
+      "solution": [
+        "Vanaf 10 is $4n\\ge40$, dus $12n\\ge8n+40$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een zoekprocedure kost maximaal $3n+10$ inspecties. Iemand schrijft dat deze maximumfunctie tot $O(n^2)$ behoort. Hoe beoordeel je dat?",
+      "answer": "Het is een geldige, maar ruime bovengrens.",
+      "choices": [
+        "Het is een geldige, maar ruime bovengrens.",
+        "Het is fout omdat elke functie precies één O-klasse kan hebben.",
+        "Het is een scherpe beschrijving van de waargenomen groei.",
+        "Het geldt uitsluitend als je een kwadratische tijd hebt gemeten."
+      ],
+      "feedback": [
+        {
+          "answer": "Het is fout omdat elke functie precies één O-klasse kan hebben.",
+          "message": "Eenzelfde functie kan meerdere, ook ruime bovengrenzen hebben."
+        }
+      ],
+      "solution": [
+        "Een lineaire functie valt uiteindelijk onder een vaste factor maal zowel $n$ als $n^2$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-026",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Samenvoegsortering verdeelt 256 waarden steeds exact in tweeën en voegt ze in lagen samen. Hoeveel lagen van samenvoegingen zijn er?",
+      "answer": 8,
+      "unit": "lagen",
+      "feedback": [
+        {
+          "answer": 256,
+          "message": "Dat is het aantal elementen per laag. De lengte van de rijen verdubbelt per laag."
+        }
+      ],
+      "solution": [
+        "Acht verdubbelingen brengen een lijst van één element naar 256 elementen."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Voor samenvoegsortering op 32 waarden gebruik je de bovengrens van 32 sleutelvergelijkingen per samenvoeglaag. Welke bovengrens krijg je voor het totale aantal vergelijkingen?",
+      "answer": 160,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 32,
+          "message": "Neem de bovengrens voor alle vijf lagen samen."
+        }
+      ],
+      "solution": [
+        "Er zijn 5 samenvoeglagen, dus de gekozen grens is $32\\cdot5=160$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een planner probeert alle mogelijke keuzes van ja of nee voor elk van 14 groepen. Elke combinatie vraagt één controle. Hoeveel controles voert de planner uit?",
+      "answer": 16384,
+      "unit": "controles",
+      "feedback": [
+        {
+          "answer": 28,
+          "message": "Keuzes worden gecombineerd. Iedere extra groep verdubbelt het totale aantal."
+        }
+      ],
+      "solution": [
+        "Er zijn twee keuzes per groep, dus $2^{14}=16\\,384$ combinaties."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een register met 40 kaarten kost scannen maximaal 40 handelingen per verzoek. Eenmalig sorteren kost 270 handelingen en binair zoeken vervolgens maximaal 6 per verzoek. Vanaf hoeveel verzoeken is de berekende bovengrens voor sorteren en zoeken strikt lager?",
+      "answer": 8,
+      "unit": "verzoeken",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Bij zeven verzoeken komt de besparing nog niet boven de voorbereiding uit."
+        }
+      ],
+      "solution": [
+        "Per verzoek bespaar je 34 handelingen in de bovengrens. Zeven verzoeken besparen 238, acht besparen 272."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-030",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een aanmeldbalie moet de ontvangstvolgorde bewaren en binnen één periode veel nummeropzoekingen verwerken. Tijdens het zoeken verandert de invoer niet. Welke voorbereiding voldoet aan beide eisen?",
+      "answer": "Maak een gesorteerde lijst met verwijzingen naar de originele kaarten.",
+      "choices": [
+        "Sorteer de ontvangstlijst zelf en gebruik die als enige gegevensbron.",
+        "Maak een gesorteerde lijst met verwijzingen naar de originele kaarten.",
+        "Bewaar alleen de gesorteerde nummers en gooi de kaartverwijzingen weg.",
+        "Zoek binair in de ontvangstlijst zolang de oudste en nieuwste kaart geordend staan."
+      ],
+      "feedback": [
+        {
+          "answer": "Sorteer de ontvangstlijst zelf en gebruik die als enige gegevensbron.",
+          "message": "De registratievolgorde verdwijnt als je de enige lijst op nummer herschikt."
+        }
+      ],
+      "solution": [
+        "De geordende verwijzingen ondersteunen binair zoeken en geven toegang tot de kaart in de ontvangstlijst."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-031",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Je maakt voor een onveranderlijk dagregister een gesorteerde verwijzingslijst en test vervolgens een verzoek naar een bestaand nummer. Zet de ontwerpstappen in uitvoerbare volgorde, van gegevens opnemen tot uitgevoerde test.",
+      "answer": [
+        "Lees de kaarten in aankomstvolgorde.",
+        "Maak per kaart een nummer met een verwijzing.",
+        "Sorteer de verwijzingen op nummer.",
+        "Zoek binair naar het testnummer.",
+        "Controleer of de gevonden verwijzing de juiste kaart opent."
+      ],
+      "solution": [
+        "De zoekstap veronderstelt dat de verwijzingen geordend zijn. De test controleert daarna de ontsloten kaart."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-032",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een kopie is ooit gesorteerd en de ontvangstlijst heeft er sindsdien een nieuwe kaart bij. Binair zoeken meldt dat dit nieuwe nummer afwezig is. Welke test onderzoekt de vermoedelijke oorzaak het meest direct?",
+      "answer": "Vergelijk vóór en na het bijwerken of het nummer in de kopie staat.",
+      "choices": [
+        "Herhaal de zoekvraag met andere afronding van het midden.",
+        "Controleer of ieder oud nummer precies één keer in de ontvangstlijst voorkomt.",
+        "Vergelijk vóór en na het bijwerken of het nummer in de kopie staat.",
+        "Kies als testnummer een oudere kaart die helemaal vooraan staat."
+      ],
+      "feedback": [
+        {
+          "answer": "Herhaal de zoekvraag met andere afronding van het midden.",
+          "message": "Een andere keuze voor het midden kan de ontbrekende kaart niet aan de zoekinvoer toevoegen."
+        }
+      ],
+      "solution": [
+        "Controleer of de geordende zoekinvoer het gewijzigde register werkelijk vertegenwoordigt."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-033",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een register begint met 60 kaarten. Voor elk van drie blokken van vier verzoeken komt precies één kaart erbij. Elk verzoek zoekt lineair zonder treffer in de volledige actuele ontvangstlijst. Hoeveel inspecties telt de hele dienst?",
+      "answer": 744,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 756,
+          "message": "Alleen het laatste blok doorzoekt een lijst van 63 kaarten."
+        }
+      ],
+      "solution": [
+        "De blokken tellen 61, 62 en 63 kaarten. Elk aantal telt vier keer, samen $4\\cdot186=744$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een geordende zoeklijst bevat 64 kaartverwijzingen. Je wilt een nieuwe verwijzing invoegen en daarna vier zoekvragen afhandelen. Leg uit welke handelingen je afzonderlijk zou tellen om dit te vergelijken met vier scans van 65 kaarten.",
+      "answer": "Een vergelijking telt het invoegwerk en de zoekinspecties met een expliciete eenheid.",
+      "solution": [
+        "Tel hoeveel sleutels je vergelijkt om de invoegplek te vinden en hoeveel verwijzingen je verplaatst om ruimte te maken. Tel daarna de vier binaire zoekacties. Leg vast hoe zwaar een verplaatsing weegt tegenover een sleutelvergelijking. Vergelijk met de vier scans onder dezelfde aannames over vroege treffers."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-035",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een gesorteerde lijst van 64 verschillende nummers krijgt een nieuw kleinste nummer door invoegen. Tel uitsluitend verplaatsingen van bestaande verwijzingen. Hoeveel oude verwijzingen schuiven één positie op?",
+      "answer": 64,
+      "unit": "verplaatsingen",
+      "feedback": [
+        {
+          "answer": 65,
+          "message": "De nieuwe verwijzing is geen bestaande verwijzing en telt volgens deze afspraak niet mee."
+        }
+      ],
+      "solution": [
+        "Elk van de 64 oude nummers moet één plek opschuiven om vooraan ruimte te maken."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    }
+  ]
+}

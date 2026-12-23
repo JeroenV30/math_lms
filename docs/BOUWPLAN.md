@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 26 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules), Mens & maatschappij (18 modules), Taal & communicatie (20 modules), Filosofie (18 modules) en de tien toepassingen zijn beschikbaar. Ook in de twee overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 23 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 26 |
-| | **Totaal** | **26** |
+| 4 | Mens & maatschappij, Taal & communicatie en Filosofie zijn compleet. De vervolgdelen van Technologie & informatica en Kunst & cultuur invullen | 23 |
+| | **Totaal** | **23** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Technologie & informatica 10–12, het deel *Algoritmen en programmeren*.
+De volgende batch is Technologie & informatica 13–15, het deel *Netwerken en internet*.
+
+## Afgerond · Algoritmen en programmeren
+
+Technologie & informatica 10–12 tellen samen 24 lessen, 101 oefeningen, 45 toetsvragen, 3 diagrammen en twee interactieve proeven. Je vergelijkt twee zoekmethoden en bedient een Turingmachine stap voor stap. De programmeerlessen bevatten veertien zelfstandig geteste Python-voorbeelden.
+
+- 10 · [Algoritmen en complexiteit](../content/domains/technologie-en-informatica/modules/10-algoritmen-en-complexiteit/module.json). Je telt hoeveel getallen je bij lineair en binair zoeken bekijkt en onderzoekt hoe de benodigde tijd verandert als de lijst groeit.
+- 11 · [Programmeren: datastructuren en abstractie](../content/domains/technologie-en-informatica/modules/11-programmeren-en-datastructuren/module.json). Je schrijft functies en gebruikt een graaf en een wachtrij om een afhaalplan voor een buurtbibliotheek te maken.
+- 12 · [Berekenbaarheid: wat kan een computer wel en niet?](../content/domains/technologie-en-informatica/modules/12-berekenbaarheid-en-turing/module.json). Je volgt de toestanden van een Turingmachine en onderzoekt waarom de stopvraag voor een begrensd model een andere vraag is dan het algemene stopprobleem.
 
 ## Afgerond · Hoe een computer werkt
 

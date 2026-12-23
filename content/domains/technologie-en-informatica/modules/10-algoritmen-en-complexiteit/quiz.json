@@ -1,0 +1,338 @@
+{
+  "title": "Hoofdstuktoets – Algoritmen en complexiteit",
+  "intro": "15 vragen over procedures, zoeken, sorteren en ordegroei. Let bij rekenvragen op de afgesproken teleenheid.",
+  "questions": [
+    {
+      "id": "10-T01",
+      "type": "choice",
+      "difficulty": 1,
+      "question": "Wat verklaart de historische herkomst van het woord algoritme?",
+      "answer": "Latijnse vormen van de naam Al-Khwarizmi bij het Indiase rekenen.",
+      "choices": [
+        "Latijnse vormen van de naam Al-Khwarizmi bij het Indiase rekenen.",
+        "De Griekse benaming voor de gemeenschappelijke maat van Euclides.",
+        "De Arabische term al-jabr uit de titel van een werk over vergelijkingen.",
+        "Een Latijnse term voor het ordenen van de eerste gedrukte boeken."
+      ],
+      "feedback": [
+        {
+          "answer": "De Griekse benaming voor de gemeenschappelijke maat van Euclides.",
+          "message": "De procedure uit de Elementen is ouder dan de rekenboeken waaraan het woord algoritme zijn naam ontleent."
+        }
+      ],
+      "solution": [
+        "De naam Al-Khwarizmi werd in Latijnse bewerkingen verbonden met het rekenen met Indiase cijfers. Al-jabr is verbonden met het woord algebra."
+      ],
+      "topics": [
+        "algorithms"
+      ]
+    },
+    {
+      "id": "10-T02",
+      "type": "numeric",
+      "difficulty": 1,
+      "question": "Van twee kabels van 156 en 96 cm wil je de langst mogelijke gelijke stukken maken, zonder rest en met een gehele lengte in centimeters. Hoe lang is één stuk?",
+      "answer": 12,
+      "unit": "cm",
+      "feedback": [
+        {
+          "answer": 60,
+          "message": "Gebruik de rest opnieuw met de vorige deler totdat de rest nul is."
+        }
+      ],
+      "solution": [
+        "Delen met rest geeft 60, 36, 24, 12 en 0. De laatste positieve rest is 12 cm."
+      ],
+      "topics": [
+        "algorithms"
+      ]
+    },
+    {
+      "id": "10-T03",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een docent wil controleren of de ggd van 87 en 21 gelijk is aan die van 21 en 3. Welke eigenschap onderbouwt die ene reststap?",
+      "answer": "De twee paren hebben exact dezelfde gemeenschappelijke delers.",
+      "choices": [
+        "Het verschil tussen beide actuele waarden blijft gelijk.",
+        "De twee paren hebben exact dezelfde gemeenschappelijke delers.",
+        "De grootste waarde wordt door iedere stap evenveel kleiner.",
+        "Alle delers van 87 zijn ook delers van 21 en van 3."
+      ],
+      "feedback": [
+        {
+          "answer": "Het verschil tussen beide actuele waarden blijft gelijk.",
+          "message": "De verschillen zijn 66 en 18. Volg wat er met gemeenschappelijke delers gebeurt."
+        }
+      ],
+      "solution": [
+        "Omdat $87=4\\cdot21+3$ deelt iedere gemeenschappelijke deler van twee termen ook de derde."
+      ],
+      "topics": [
+        "algorithms"
+      ]
+    },
+    {
+      "id": "10-T04",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Een oplopende scan zoekt nummer 52 in 9, 17, 26, 43, 48, 57, 74 en 80. Hij stopt bij de eerste gelijke of grotere waarde. Hoeveel elementen bekijkt hij?",
+      "answer": 6,
+      "unit": "inspecties",
+      "feedback": [
+        {
+          "answer": 5,
+          "message": "De scan moet de eerste grotere waarde ook inspecteren om haar conclusie te trekken."
+        }
+      ],
+      "solution": [
+        "57 is de eerste waarde groter dan 52 en staat op positie 6."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T05",
+      "type": "order",
+      "difficulty": 2,
+      "question": "Een oplopende rij bevat 3, 10, 14, 18, 30, 32, 54, 68 en 73. Zoek binair naar 33 met afronding van het midden naar beneden. Zet de inspecties en de eindmelding in tijdsvolgorde.",
+      "answer": [
+        "Bekijk 30.",
+        "Bekijk 54.",
+        "Bekijk 32.",
+        "Meld dat 33 ontbreekt."
+      ],
+      "solution": [
+        "De middelste posities van de opeenvolgende intervallen 1–9, 6–9 en 6–6 zijn 5, 7 en 6."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T06",
+      "type": "choice",
+      "difficulty": 2,
+      "question": "Een atelier wil dossiers op werknummer sorteren. Bij een gelijk werknummer moet de oorspronkelijke onderlinge volgorde behouden blijven. Welke regel maakt invoegsortering stabiel?",
+      "answer": "Schuif alleen dossiers met een strikt grotere sleutel op.",
+      "choices": [
+        "Schuif dossiers op als hun sleutel groter of gelijk is.",
+        "Plaats ieder nieuw dossier links van eerdere dossiers met dezelfde sleutel.",
+        "Schuif alleen dossiers met een strikt grotere sleutel op.",
+        "Vergelijk de sleutels en wissel bij gelijkheid de twee dossiers."
+      ],
+      "feedback": [
+        {
+          "answer": "Schuif dossiers op als hun sleutel groter of gelijk is.",
+          "message": "Wanneer je ook gelijke sleutels opschuift, kan de nieuwe sleutel vóór de eerdere komen."
+        }
+      ],
+      "solution": [
+        "Een nieuw dossier krijgt een plaats rechts van een eerdere gelijke sleutel."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T07",
+      "type": "numeric",
+      "difficulty": 2,
+      "question": "Bij invoegsortering wordt elk element van een strikt dalende rij van 24 unieke waarden van rechts naar links ingevoegd in het al geordende deel. Hoeveel sleutelvergelijkingen zijn nodig?",
+      "answer": 276,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 552,
+          "message": "Elke ongeordende combinatie van twee elementen telt één keer, dus deel het product door twee."
+        }
+      ],
+      "solution": [
+        "De kosten zijn $1+2+\\ldots+23=24\\cdot23/2=276$."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T08",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "Een archief wil serienummers binair opzoeken. De administratie geeft de kaarten oplopend door, maar je kunt iedere kaart uitsluitend bereiken door langs de voorafgaande kaarten te gaan. Welke kosten moet je naast het aantal onderzochte middenwaarden meerekenen?",
+      "answer": "De verplaatsingen die nodig zijn om de gekozen posities te bereiken.",
+      "choices": [
+        "Het telkens opnieuw sorteren van alle gelezen kaarten.",
+        "De grootte van de grootste sleutel als vermenigvuldigingsfactor voor alle handelingen.",
+        "De tijd om alle nummers naar strikt dalende volgorde te herschrijven.",
+        "De verplaatsingen die nodig zijn om de gekozen posities te bereiken."
+      ],
+      "feedback": [
+        {
+          "answer": "Het telkens opnieuw sorteren van alle gelezen kaarten.",
+          "message": "De kaarten zijn al geordend. Onderzoek hoe je bij de gekozen middenpositie komt."
+        }
+      ],
+      "solution": [
+        "Een middenpositie kan veel verplaatsingen kosten als directe toegang ontbreekt."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T09",
+      "type": "order",
+      "difficulty": 3,
+      "question": "Een helpdesk heeft een lijst in aankomstvolgorde met unieke codes en wil een actuele kopie onderhouden voor binair zoeken. Eén nieuwe kaart arriveert vóór het volgende verzoek. Zet de onderdelen van de verwerkingsronde in tijdsvolgorde.",
+      "answer": [
+        "Registreer de kaart in de ontvangstlijst.",
+        "Zoek de invoegplek van de nieuwe verwijzing op code.",
+        "Voeg de verwijzing op die plek in.",
+        "Zoek binair in de bijgewerkte lijst.",
+        "Geef de kaart bij de aangetroffen verwijzing terug."
+      ],
+      "solution": [
+        "De zoeklijst moet de nieuwe kaart op de correcte positie bevatten voordat ze kan worden gebruikt."
+      ],
+      "topics": [
+        "sorting-searching"
+      ]
+    },
+    {
+      "id": "10-T10",
+      "type": "numeric",
+      "difficulty": 3,
+      "question": "In een sorteermodel kost elke laag van samenvoegsortering op 512 elementen hoogstens 512 vergelijkingen. De lijsten worden steeds in twee gelijke helften gesplitst. Welke totale bovengrens volgt uit dit model?",
+      "answer": 4608,
+      "unit": "vergelijkingen",
+      "feedback": [
+        {
+          "answer": 5120,
+          "message": "De enkele elementen vormen de beginsituatie voor samenvoegen, geen extra samenvoeglaag."
+        }
+      ],
+      "solution": [
+        "Er zijn 9 samenvoeglagen, dus de bovengrens is $512\\cdot9=4608$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-T11",
+      "type": "choice",
+      "difficulty": 3,
+      "question": "De getelde kosten voor een taak zijn $7n+300$. Iemand kiest vlak boven de bedrijfsgrootte $n=100$ factor 10 om een lineaire bovengrens te tonen. Welke bewering verantwoordt die keuze?",
+      "answer": "Vanaf $n=100$ dekt $3n$ de 300 vaste handelingen.",
+      "choices": [
+        "Vanaf $n=100$ dekt $3n$ de 300 vaste handelingen.",
+        "Vanaf $n=100$ is $7n+300$ gelijk aan $10n$ voor elke invoergrootte.",
+        "Omdat $7n+300$ groter is dan $7n$, kan een constante factor nooit volstaan.",
+        "De factor 10 is juist omdat $7n$ vanaf 100 kwadratisch groeit."
+      ],
+      "feedback": [
+        {
+          "answer": "Vanaf $n=100$ is $7n+300$ gelijk aan $10n$ voor elke invoergrootte.",
+          "message": "Bij 100 geldt gelijkheid. Voor grotere invoeren volstaat de ongelijkheid."
+        }
+      ],
+      "solution": [
+        "De ongelijkheid $7n+300\\le10n$ geldt zolang $n\\ge100$."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-T12",
+      "type": "numeric",
+      "difficulty": 4,
+      "question": "Bij een museumdienst kost één scan hoogstens 80 inspecties. Vooraf sorteren kost 511 handelingen voor de hele periode. Daarna kost ieder binair zoekverzoek hoogstens 7 inspecties. Neem één inspectie als één handeling. Hoeveel verzoeken zijn minimaal nodig voor een strikt lagere berekende totaalgrens met sorteren?",
+      "answer": 8,
+      "unit": "verzoeken",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Bij zeven verzoeken zijn de twee modelgrenzen gelijk."
+        }
+      ],
+      "solution": [
+        "Per verzoek is het modelvoordeel 73. Zeven verzoeken besparen precies 511. Vanaf acht is de grens strikt lager."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-T13",
+      "type": "choice",
+      "difficulty": 4,
+      "question": "Twee ontwerpen A en B kosten in een vereenvoudigd model respectievelijk $n^2$ en $60n\\log_2 n$ handelingen. Bij $n=16$ wordt A gemeten als sneller. Welke conclusie past bij het model?",
+      "answer": "Bij grote invoer kan B winnen, omdat zijn telling trager groeit.",
+      "choices": [
+        "De vroeg gemeten winnaar blijft de beste keuze zolang beide procedures stoppen.",
+        "Bij grote invoer kan B winnen, omdat zijn telling trager groeit.",
+        "Een grote constante bij B zorgt ervoor dat B op iedere grootte duurder blijft.",
+        "Bij verdubbeling van de invoer verdubbelen beide tellingen exact."
+      ],
+      "feedback": [
+        {
+          "answer": "De vroeg gemeten winnaar blijft de beste keuze zolang beide procedures stoppen.",
+          "message": "De volgorde van de kosten bij 16 hoeft bij een veel grotere lijst niet gelijk te blijven."
+        }
+      ],
+      "solution": [
+        "Bij 16 heeft A een kleinere modelkost. Voor voldoende grote $n$ haalt $n^2$ elke vaste factor maal $n\\log_2 n$ in."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-T14",
+      "type": "numeric",
+      "difficulty": 4,
+      "question": "Een roosterprogramma beoordeelt iedere deelverzameling van de aangemelde teams eenmaal. Bij 18 teams gebruikt het een machine die 256 modellen per seconde controleert. Hoeveel seconden duren alle controles samen als andere kosten verwaarloosbaar zijn?",
+      "answer": 1024,
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 2048,
+          "message": "Deel het aantal combinaties door de controlesnelheid. Controleer de exponent van 256."
+        }
+      ],
+      "solution": [
+        "Er zijn $2^{18}$ deelverzamelingen en $256=2^8$. De duur is $2^{10}=1024$ seconden."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    },
+    {
+      "id": "10-T15",
+      "type": "choice",
+      "difficulty": 5,
+      "question": "Een zaalplanner kiest voor elk van 50 groepen tussen toelaten en afwijzen. Elke groep heeft een eigen ruimte en de enige eis is dat haar tafelopstelling in die ruimte past. Het doel is zo veel mogelijk groepen toelaten. Welke aanpak geeft in dit model een optimale beslissing?",
+      "answer": "Toets elke groep eenmaal aan de voorwaarden van haar eigen ruimte.",
+      "choices": [
+        "Beoordeel alle mogelijke toelatingscombinaties om de grootste groepenset te bewijzen.",
+        "Sorteer alle groepen op grootte en wijs de tweede helft daarna af.",
+        "Toets elke groep eenmaal aan de voorwaarden van haar eigen ruimte.",
+        "Halveer het aantal teams steeds en behoud de grotere helft."
+      ],
+      "feedback": [
+        {
+          "answer": "Beoordeel alle mogelijke toelatingscombinaties om de grootste groepenset te bewijzen.",
+          "message": "Beschouw eerst of toelating van één groep de ruimte van een andere groep wijzigt."
+        }
+      ],
+      "solution": [
+        "De keuzes beïnvloeden elkaar niet. Elke passende groep kun je toelaten. Samen vormen die groepen de grootst mogelijke verzameling."
+      ],
+      "topics": [
+        "complexity"
+      ]
+    }
+  ]
+}
