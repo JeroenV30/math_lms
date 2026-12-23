@@ -1,0 +1,35 @@
+## Een openbare vergadering en een herkenbaar gezicht
+
+Een gemeente staat op het punt de opnames van haar raadsvergadering op een doorzoekbare website te publiceren. Het fictieve voorstel is om beelden waarin toehoorders herkenbaar zijn minstens twee jaar online te laten. Omwonenden zeggen dat beelden publieke controle op debatten mogelijk maken. Sommige bezoekers willen weten wie de opname kan vinden, wat er te zien is en voor welk doel de gemeente het beeld gebruikt. De vraag naar bescherming van het privéleven kan hier naast het belang van publieke informatie staan. Voor het EVRM bieden artikel 8 en artikel 10 aanknopingspunten. Of ze in deze precieze situatie van toepassing zijn, vergt onderscheid tussen wat de gemeente zelf doet, welke belangen van bezoekers op het spel staan en wat burgers of journalisten met de informatie willen doen. [EVRM, Rome, 4 november 1950, artikelen 8 en 10](https://www.echr.coe.int/documents/d/echr/convention_nld)
+
+:::question Een eerste keuze
+Een onderzoeker begint meteen bezoekers te tellen die de opname bekijken. Wat zou jij nog willen vaststellen voordat je dat getal kunt gebruiken? Kies één bewering waarvoor kijkcijfers relevant zijn en één bewering waarvoor je een ander type gegevens nodig hebt.
+:::
+
+De juridische bron bepaalt welke feiten ertoe doen. Als je vraag over herleidbaarheid gaat, moet je bijvoorbeeld kijken naar wat in beeld verschijnt en of een zoekopdracht op een naam naar het beeld leidt. Een registratie van alle afspeelbeurten zegt weinig over wat kijkers te weten komen over één persoon. Zelfs als een groep kijkers interviewt, kan die groep vooral bestaan uit mensen die de opnames actief gebruiken. Het zijn dan geschikte gesprekspartners voor de vraag hoe gebruikers zoeken. Om te achterhalen waarom mensen de opname vermijden, moet je mensen vinden die juist helemaal buiten de gebruiksregistratie blijven.
+
+## Grondwet, verklaring en verdrag
+
+In de Nederlandse Grondwet staan grondrechten in hoofdstuk 1. Artikel 1 gaat over gelijke behandeling in gelijke gevallen en het verbod van discriminatie. Artikel 10 beschermt de persoonlijke levenssfeer en bevat eigen regels over beperkingen en over het vastleggen en verstrekken van persoonsgegevens. De precieze tekst doet ertoe. Bij privacy en uitingsvrijheid kom je bijvoorbeeld verschillende formuleringen over de wettelijke basis voor ingrijpen tegen. Wie slechts het woord privacy uit een tekst haalt, heeft de norm nog niet gelezen. Je zoekt achtereenvolgens het beschermde belang, de betrokken drager van het recht en de voorwaarden waaronder inmenging mogelijk is. [Grondwet, tekstbekendmaking van 2023, artikelen 1, 7 en 10](https://zoek.officielebekendmakingen.nl/stb-2023-105.html)
+
+De Universele Verklaring en het EVRM gebruiken allebei taal over mensenrechten. De Verklaring is een resolutie van de Algemene Vergadering van de VN die een gemeenschappelijk ideaal formuleert. Het EVRM is een regionaal verdrag met verplichtingen voor de staten die partij zijn en een stelsel van toezicht. Een regel in een internationale verklaring, een verdragsbepaling en een nationaal grondwetsartikel kunnen hetzelfde belang benoemen en toch in een concrete procedure een andere rol spelen. Een onderzoeker die uitspraken wil vergelijken, noteert daarom bij elke uitspraak welk document de rechter daadwerkelijk toepast. Koppen in kranten over een recht kunnen nuttig zijn als ingang, maar in de uitspraak zie je hoe de rechter de rechtsvraag formuleert. [VN, Resolutie 217 A (III), 10 december 1948](https://legal.un.org/AVL/HA/udhr/udhr.html) · [EVRM, Rome, 4 november 1950, artikelen 1, 19 en 32](https://www.echr.coe.int/documents/d/echr/convention_nld)
+
+:::example Welke bewering vraagt om welke bron?
+Een redacteur schrijft dat een publicatie in de raadszaal onder artikel 10 valt. Leg eerst vast welke bron de redacteur bedoelt. Artikel 10 Grondwet gaat over de persoonlijke levenssfeer, terwijl artikel 10 EVRM het recht op vrijheid van meningsuiting vastlegt. Daarna vraag je waarop de bescherming volgens het artikel betrekking heeft, bijvoorbeeld op het ontvangen of verstrekken van informatie. Pas dan beschrijf je de rol van burger en gemeente. Tot slot formuleer je een onderzoeksvraag, zoals wie de raadsopname achteraf bekijkt en met welk doel. De rechtsbron biedt de begrippen voor die vraag. Het gebruikersonderzoek kan aanwijzingen geven over de betekenis van de opname voor informatievoorziening.
+:::
+
+{{ exercises: 13-003, 13-004 }}
+
+## Toepassingsgebied vóór toepassing
+
+In een nieuwsbericht kan met Europa de Europese Unie of de Raad van Europa bedoeld worden. Het EVRM hoort bij de Raad van Europa. Het Handvest van de grondrechten van de Europese Unie richt zich tot de instellingen, organen en instanties van de Unie, en tot lidstaten wanneer zij Unierecht ten uitvoer brengen. Artikel 51 van het Handvest bevat die afbakening. Voor het beoordelen van een Nederlandse maatregel onder het Handvest moet je dus eerst het verband met Unierecht kunnen aanwijzen. Daarbij vraag je welke regel de lidstaat uitvoert en wat de maatregel precies doet. Alleen de vaststelling dat de maatregel binnen een lidstaat is getroffen, geeft daarvoor te weinig informatie. [EU-Handvest, geconsolideerde versie van 2016, artikel 51](https://eur-lex.europa.eu/eli/treaty/char_2016/oj?locale=nl) · [EVRM, Rome, 4 november 1950, preambule](https://www.echr.coe.int/documents/d/echr/convention_nld)
+
+Toepassingsgebied is ook een vraag over onderzoek. Een team dat in een verzameling uitspraken op het woord *Handvest* zoekt, kan uitspraken missen waarin de bepaling met een afkorting wordt aangeduid. Het kan bovendien uitspraken meetellen waarin een partij zich beroept op het Handvest terwijl de rechter oordeelt dat het buiten deze kwestie valt. Een codeboek maakt dat verschil zichtbaar. Een onderzoeker kan een aparte kolom maken voor ingeroepen norm, voor besproken norm en voor toegepaste norm. Door alle drie vast te leggen kan het team later verantwoorden hoe het van zoekresultaten tot een uitkomst kwam. Twee ervaren lezers kunnen dezelfde tekst verschillend coderen, bijvoorbeeld bij een terloopse verwijzing. Spreek daarom af welke passages het besluit moeten dragen.
+
+{{ exercises: 13-005, 13-006 }}
+
+## Op papier en in de situatie zelf
+
+Als twee onderzoekers in 40 fictieve besluiten alle expliciete verwijzingen naar privacy coderen en ze vinden er 10, is het aandeel verwijzingen in dat bestand eenvoudig te berekenen. Je deelt 10 door 40. De breuk is een kwart. Omgerekend is dat 25%. Het aandeel beschrijft zichtbare vermeldingen in het bestand. De onderzoeker die wil weten hoeveel van die besluiten de persoonlijke levenssfeer daadwerkelijk voldoende beschermen, heeft meer werk. Bij een deel van de besluiten kunnen technische maatregelen al in het ontwerp zijn geborgd terwijl ze niet in de tekst staan. Een ander besluit kan uitvoerig over privacy schrijven zonder een bruikbare waarborg te bevatten. Het onderscheid tussen een vermelding, een uitleg en feitelijke bescherming maakt het mogelijk gerichter dossiers te selecteren voor vervolgonderzoek.
+
+{{ exercises: 13-007 }}

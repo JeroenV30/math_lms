@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 72 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 69 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 72 |
-| | **Totaal** | **72** |
+| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 69 |
+| | **Totaal** | **69** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Mens & maatschappij 11–13, het deel *Recht en rechtsstaat*.
+De volgende batch is Mens & maatschappij 14–16, het deel *Economie*.
+
+## Afgerond · Recht en rechtsstaat
+
+Mens & maatschappij 11–13 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen, drie diagrammen en een interactieve vergelijking van twee groepen.
+
+- 11 · [Recht en rechtsstaat](../content/domains/mens-en-maatschappij/modules/11-recht-en-rechtsstaat/module.json). Je onderzoekt hoe een rechter een algemene regel toepast op vastgestelde feiten en een besluit motiveert.
+- 12 · [Strafrecht en straftheorieën](../content/domains/mens-en-maatschappij/modules/12-strafrecht-en-straftheorieen/module.json). Je vergelijkt redenen om te straffen en onderzoekt hoe groepssamenstelling een vergelijking van recidivecijfers kan vertekenen.
+- 13 · [Grondrechten en internationaal recht](../content/domains/mens-en-maatschappij/modules/13-grondrechten-en-internationaal-recht/module.json). Je vergelijkt de reikwijdte van grondrechten, beoordeelt een beperking en onderzoekt wat klachtencijfers wel en niet laten zien.
 
 ## Afgerond · Politiek en democratie
 

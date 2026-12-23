@@ -36,6 +36,7 @@ import { groupRates } from './visualisations/group-rates';
 import { speciesDiversity } from './visualisations/species-diversity';
 import { lorenzCurve } from './visualisations/lorenz-curve';
 import { districtSeats } from './visualisations/district-seats';
+import { groupComposition } from './visualisations/group-composition';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -92,6 +93,7 @@ Alpine.data('groupRates', groupRates);
 Alpine.data('speciesDiversity', speciesDiversity);
 Alpine.data('lorenzCurve', lorenzCurve);
 Alpine.data('districtSeats', districtSeats);
+Alpine.data('groupComposition', groupComposition);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
