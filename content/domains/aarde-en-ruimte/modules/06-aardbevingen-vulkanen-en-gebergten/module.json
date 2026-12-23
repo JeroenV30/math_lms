@@ -3,10 +3,10 @@
   "slug": "aardbevingen-vulkanen-en-gebergten",
   "title": "Aardbevingen, vulkanen en gebergten",
   "part": 2,
-  "status": "planned",
-  "historical_period": "Achttiende eeuw tot heden",
+  "status": "available",
+  "historical_period": "Twintigste eeuw tot heden",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 225,
   "prerequisites": [
     5
   ],
@@ -17,6 +17,53 @@
     "earth-interior"
   ],
   "core_question": "Waarom liggen aardbevingen en vulkanen op bepaalde plaatsen, en kun je ze voorspellen?",
-  "summary": "Plaatgrenzen, breukbewegingen, seismogrammen en magnitudeschalen, soorten vulkanisme, gebergtevorming en de grenzen van voorspellen.",
-  "lessons": []
+  "summary": "Leid een bronlocatie af uit seismogrammen, onderzoek de vervorming van een vulkaan en reconstrueer gebergtevorming uit plooiing, opheffing en erosie.",
+  "learning_goals": [
+    "Je verklaart hoe plaatbeweging rond een breuk kan leiden tot een plotselinge aardbeving.",
+    "Je gebruikt P- en S-aankomsten om met een reistijdmodel en meerdere stations een brongebied af te leiden.",
+    "Je vergelijkt magnitudes en lokale intensiteit en berekent de beschikbare waarschuwingstijd in een model.",
+    "Je koppelt vervorming, aardbevingen en gasmetingen aan scenario’s voor vulkanische onrust en toetst verklaringen met extra waarnemingen.",
+    "Je reconstrueert verkorting uit vervormde lagen en berekent hoe opheffing en erosie samen de hoogte veranderen.",
+    "Je beoordeelt het verschil tussen wat metingen vóór een gebeurtenis toelaten en wat een reconstructie achteraf kan verklaren."
+  ],
+  "glossary": [
+    {"term": "Elastisch terugveren", "definition": "Het gedeeltelijk terugveren van vervormd gesteente bij plotselinge verschuiving langs een breuk."},
+    {"term": "Hypocentrum", "definition": "De plaats waar een aardbevingsbreuk begint door te schuiven."},
+    {"term": "Epicentrum", "definition": "Het punt aan het oppervlak recht boven het hypocentrum."},
+    {"term": "P- en S-golven", "definition": "Seismische golven die in vast gesteente met verschillende snelheden reizen. P-golven veroorzaken longitudinale beweging en S-golven transversale beweging."},
+    {"term": "Seismisch moment", "definition": "Een maat voor de grootte van de breukbeweging, in een eenvoudig model het product van stijfheid, verschoven oppervlak en gemiddelde verschuiving."},
+    {"term": "Momentmagnitude", "definition": "Logaritmische maat voor de grootte van een aardbeving, afgeleid uit het seismisch moment."},
+    {"term": "Intensiteit", "definition": "Maat voor de uitwerking van een aardbeving op een bepaalde plaats."},
+    {"term": "Magma", "definition": "Gesmolten gesteente onder het oppervlak, vaak met kristallen en opgelost gas."},
+    {"term": "Viscositeit", "definition": "Maat voor de weerstand van een vloeistof tegen vervorming."},
+    {"term": "Lahar", "definition": "Een stroom van water en vulkanisch puin die vaak dalen volgt."},
+    {"term": "Overschuiving", "definition": "Breuk waarlangs het ene gesteentepakket over het andere schuift."},
+    {"term": "Opheffing", "definition": "Omhooggaande beweging ten opzichte van een referentie, bijvoorbeeld zeeniveau."}
+  ],
+  "formulas": [
+    {
+      "name": "Aankomstverschil P en S",
+      "latex": "\\Delta t = d\\left(\\frac{1}{v_S}-\\frac{1}{v_P}\\right)",
+      "usage": "Schat de afgelegde afstand uit het tijdsverschil tussen P- en S-golven in een lokaal model.",
+      "origin": "De onbekende begintijd valt weg als je de aankomsttijden aftrekt. Beide golven volgen in dit model hetzelfde rechte pad."
+    },
+    {
+      "name": "Seismisch moment",
+      "latex": "M_0 = \\mu A D",
+      "usage": "Vermenigvuldig de stijfheid in pascal met de verschoven oppervlakte in vierkante meter en de gemiddelde verschuiving in meter.",
+      "origin": "Mechanisch model van een breuk met een gemiddeld verschoven vlak."
+    }
+  ],
+  "lessons": [
+    {"slug": "de-noordflank-van-mount-st-helens", "title": "De noordflank van Mount St. Helens", "file": "01-de-noordflank-van-mount-st-helens.md", "kind": "intro"},
+    {"slug": "een-breuk-en-twee-golven", "title": "Een breuk en twee golven", "file": "02-een-breuk-en-twee-golven.md", "kind": "theory"},
+    {"slug": "sterkte-schade-en-waarschuwing", "title": "Sterkte, schade en waarschuwing", "file": "03-sterkte-schade-en-waarschuwing.md", "kind": "theory"},
+    {"slug": "een-vulkaan-die-verandert", "title": "Een vulkaan die verandert", "file": "04-een-vulkaan-die-verandert.md", "kind": "theory"},
+    {"slug": "een-gebergte-lezen", "title": "Een gebergte lezen", "file": "05-een-gebergte-lezen.md", "kind": "theory"},
+    {"slug": "wat-de-breuk-en-de-flank-nalieten", "title": "Wat de breuk en de flank nalieten", "file": "06-wat-de-breuk-en-de-flank-nalieten.md", "kind": "history"},
+    {"slug": "practicum-drie-stations-een-bron", "title": "Practicum. Drie stations, één bron", "file": "07-practicum-drie-stations-een-bron.md", "kind": "practice"},
+    {"slug": "samenvatting-en-toets", "title": "Samenvatting en toets", "file": "08-samenvatting-en-toets.md", "kind": "summary"}
+  ],
+  "timeline": ["san-francisco-aardbeving-1906", "reid-elastisch-terugveren", "mount-st-helens-uitbarsting-1980"],
+  "people": ["harry-fielding-reid"]
 }

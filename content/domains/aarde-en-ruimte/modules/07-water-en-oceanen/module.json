@@ -3,8 +3,8 @@
   "slug": "water-en-oceanen",
   "title": "Water, oceanen en zeestromen",
   "part": 3,
-  "status": "planned",
-  "historical_period": "Negentiende eeuw",
+  "status": "available",
+  "historical_period": "Negentiende eeuw tot heden",
   "estimated_difficulty": 3,
   "estimated_minutes": 180,
   "prerequisites": [
@@ -13,9 +13,135 @@
   "topics": [
     "water-cycle",
     "oceans",
-    "scale"
+    "scale",
+    "observation"
   ],
   "core_question": "Hoe blijft het water op aarde in kringloop, en wat drijft de grote zeestromen?",
-  "summary": "De waterkringloop, zoutgehalte en dichtheid van zeewater, oppervlakte- en diepzeestromen, en de expeditie van de Challenger als begin van de oceanografie.",
-  "lessons": []
+  "summary": "Van de dieptepeilingen van de Challenger tot moderne meetboeien. Stel een waterbalans op, verklaar stabiele lagen en onderzoek hoe wind, dichtheid en menging samen zeestromen vormen.",
+  "lessons": [
+    {
+      "slug": "een-lijn-naar-de-zeebodem",
+      "title": "Een lijn naar de zeebodem",
+      "file": "01-een-lijn-naar-de-zeebodem.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "een-balans-voor-water",
+      "title": "Een balans voor water",
+      "file": "02-een-balans-voor-water.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "zout-temperatuur-en-dichtheid",
+      "title": "Zout, temperatuur en dichtheid",
+      "file": "03-zout-temperatuur-en-dichtheid.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "wind-en-oppervlaktestromen",
+      "title": "Wind en oppervlaktestromen",
+      "file": "04-wind-en-oppervlaktestromen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "watermassas-en-diepe-circulatie",
+      "title": "Watermassa’s en diepe circulatie",
+      "file": "05-watermassas-en-diepe-circulatie.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "van-challenger-naar-meetnet",
+      "title": "Van Challenger naar meetnet",
+      "file": "06-van-challenger-naar-meetnet.md",
+      "kind": "history"
+    },
+    {
+      "slug": "practicum-twee-verklaringen",
+      "title": "Practicum met twee verklaringen",
+      "file": "07-practicum-twee-verklaringen.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Samenvatting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt een water- en zoutbalans opstellen en een laagdikte, debiet of concentratie omrekenen.",
+    "Je kunt verklaren hoe temperatuur, zoutgehalte en druk de dichtheid beïnvloeden en daarmee het gedrag van een waterpakket voorspellen.",
+    "Je kunt voor een eenvoudige kustschets het netto windgedreven transport en de kans op opwelling afleiden.",
+    "Je kunt uit een afstand en tijd de gemiddelde snelheid schatten en uit een dwarsprofiel het volumetransport bepalen.",
+    "Je kunt met historische en moderne meetgegevens een verklaring voor de ligging of herkomst van oceaanwater toetsen."
+  ],
+  "glossary": [
+    {
+      "term": "Waterbalans",
+      "definition": "Verandering in watervoorraad als verschil tussen toevoer en afvoer over een gekozen tijdvak en gebied."
+    },
+    {
+      "term": "Evapotranspiratie",
+      "definition": "Verdamping vanaf land en begroeiing, inclusief waterverlies door transpiratie van planten."
+    },
+    {
+      "term": "Zoutgehalte",
+      "definition": "Maat voor de hoeveelheid opgeloste stoffen. In mengsommen wordt die uitgedrukt in gram per kilogram oplossing."
+    },
+    {
+      "term": "Dichtheid",
+      "definition": "Massa per volume. Voor zeewater hangt die af van zoutgehalte, temperatuur en druk."
+    },
+    {
+      "term": "Stratificatie",
+      "definition": "Opbouw van de waterkolom uit lagen met verschillende eigenschappen. Een stabiele opbouw werkt kleine verticale verplaatsingen tegen."
+    },
+    {
+      "term": "Ekmantransport",
+      "definition": "Netto door wind aangedreven horizontaal transport opgeteld over de beïnvloede waterlaag."
+    },
+    {
+      "term": "Opwelling",
+      "definition": "Opwaartse beweging waarbij dieper water een hoger gelegen laag bereikt."
+    },
+    {
+      "term": "Watermassa",
+      "definition": "Een massa oceaanwater die door haar combinatie van eigenschappen en vormingsgeschiedenis herkenbaar is."
+    },
+    {
+      "term": "Sverdrup (Sv)",
+      "definition": "Eenheid voor volumetransport, gelijk aan één miljoen kubieke meter per seconde."
+    },
+    {
+      "term": "AMOC",
+      "definition": "Atlantische meridionale omwentelingscirculatie, met netto noordwaarts transport in de bovenste lagen en zuidwaarts transport op diepte."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Waterbalans",
+      "latex": "\\Delta S=P-E-Q",
+      "usage": "Druk alle posten over hetzelfde gebied en tijdvak uit in dezelfde eenheid.",
+      "origin": "Behoud van watermassa in een model zonder overige toevoer of afvoer."
+    },
+    {
+      "name": "Dichtheid",
+      "latex": "\\rho=\\frac{m}{V}",
+      "usage": "Deel de massa van een monster door zijn volume.",
+      "origin": "Definitie van massadichtheid."
+    },
+    {
+      "name": "Transport door een vlak",
+      "latex": "Q=v_{\\perp}A",
+      "usage": "Vermenigvuldig bij uniforme stroming de loodrechte snelheidscomponent met het oppervlak.",
+      "origin": "Een waterkolom met dikte gelijk aan de afgelegde afstand passeert het meetvlak."
+    }
+  ],
+  "timeline": [
+    "challenger-expeditie-1872"
+  ],
+  "people": [
+    "wyville-thomson",
+    "john-murray-oceanograaf"
+  ]
 }

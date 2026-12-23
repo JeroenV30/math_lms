@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" role="img" aria-labelledby="title description">
+  <title id="title">Wind langs een rechte kust op het noordelijk halfrond</title>
+  <desc id="description">Noord staat boven. Land ligt rechts van de noord-zuidkust. De wind wijst naar het zuiden en het netto Ekmantransport naar het westen, van de kust af.</desc>
+  <defs>
+    <marker id="wind" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#1f2933"/>
+    </marker>
+    <marker id="water" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto" viewBox="0 0 7 7">
+      <path d="M0 0 L7 3.5 L0 7 Z" fill="#3b5bdb"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="308" rx="14" fill="#fff" stroke="#1f2933"/>
+  <path d="M32 65 H446 V274 H32 Z" fill="#eff3fe"/>
+  <path d="M446 65 H608 V274 H446 Z" fill="#f3e7d8"/>
+  <path d="M32 65 H608 V274 H32 Z M446 65 V274" fill="none" stroke="#1f2933" stroke-width="2"/>
+  <g fill="#1f2933" font-family="system-ui,sans-serif" font-size="23">
+    <text x="320" y="40" text-anchor="middle">Noordelijk halfrond</text>
+    <text x="64" y="115">Zee</text>
+    <text x="513" y="110">Land</text>
+    <text x="521" y="153" text-anchor="middle">N</text>
+    <text x="298" y="112">Wind</text>
+    <text x="143" y="204" fill="#3b5bdb">Netto transport</text>
+  </g>
+  <path d="M404 97 V228" fill="none" stroke="#1f2933" stroke-width="4" marker-end="url(#wind)"/>
+  <path d="M521 224 V168" fill="none" stroke="#1f2933" stroke-width="4" marker-end="url(#wind)"/>
+  <path d="M375 159 H144" fill="none" stroke="#3b5bdb" stroke-width="4" marker-end="url(#water)"/>
+</svg>

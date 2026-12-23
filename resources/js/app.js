@@ -23,6 +23,8 @@ import { resistorNetwork } from './visualisations/resistor-network';
 import { standingWave } from './visualisations/standing-wave';
 import { lightClock } from './visualisations/light-clock';
 import { seafloor } from './visualisations/seafloor';
+import { climateWindow } from './visualisations/climate-window';
+import { seismicMap } from './visualisations/seismic-map';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -66,6 +68,8 @@ Alpine.data('resistorNetwork', resistorNetwork);
 Alpine.data('standingWave', standingWave);
 Alpine.data('lightClock', lightClock);
 Alpine.data('seafloor', seafloor);
+Alpine.data('climateWindow', climateWindow);
+Alpine.data('seismicMap', seismicMap);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

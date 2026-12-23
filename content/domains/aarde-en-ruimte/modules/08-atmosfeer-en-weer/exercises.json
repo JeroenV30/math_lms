@@ -1,0 +1,754 @@
+{
+  "exercises": [
+    {
+      "id": "08-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke uitspraak over de Noordzee is een verwachting?",
+      "answer": "Vanavond bereikt de harde wind ook de kust.",
+      "solution": [
+        "Het verwachte bereiken van de kust ligt na het tijdstip van het bericht."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "De barometer staat om 15.00 uur op 994 hPa.",
+        "Vanavond bereikt de harde wind ook de kust.",
+        "Het windveld lag vanmorgen verder westelijk."
+      ],
+      "hints": [
+        "Bepaal voor elke uitspraak of het genoemde tijdstip in het verleden, het heden of de toekomst ligt."
+      ],
+      "feedback": [
+        {
+          "answer": "Het windveld lag vanmorgen verder westelijk.",
+          "message": "De ligging van het windveld vanmorgen ligt in het verleden."
+        }
+      ]
+    },
+    {
+      "id": "08-002",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Op hetzelfde uur ligt de druk bij station A op 1012 hPa en bij station B op 1004 hPa. De afstand is 400 km. Bereken de gemiddelde grootte van de drukgradiënt per 100 km als geheel getal.",
+      "answer": 2,
+      "solution": [
+        "$1012-1004=8$. Deel 8 door vier stukken van 100 km."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "hPa per 100 km",
+      "hints": [
+        "Hoeveel trajecten van 100 km passen er in de afstand tussen beide stations?"
+      ],
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Acht is het totale verschil over 400 km. De vraag gaat over 100 km."
+        }
+      ]
+    },
+    {
+      "id": "08-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een barometer geeft 1005 hPa aan. Hoe groot is deze druk in pascal?",
+      "answer": 100500,
+      "solution": [
+        "$1005 \\times 100 = 100\\,500$ Pa."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "Pa",
+      "hints": [
+        "Hecto is het voorvoegsel voor honderd."
+      ],
+      "feedback": [
+        {
+          "answer": 1005,
+          "message": "Eén hectopascal is honderd pascal."
+        }
+      ]
+    },
+    {
+      "id": "08-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "De druk onder een luchtkolom bedraagt 98.000 Pa en aan de bovenkant is de druk verwaarloosbaar. De doorsnede is 1 vierkante meter. Schat de massa van de kolom met een zwaarteversnelling van 10 meter per seconde kwadraat.",
+      "answer": 9800,
+      "solution": [
+        "De kracht is 98.000 N. Uit $98\\,000 / 10$ volgt 9800 kg."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "kg",
+      "hints": [
+        "Zet druk eerst met behulp van de doorsnede om naar kracht."
+      ],
+      "feedback": [
+        {
+          "answer": 98000,
+          "message": "De druk op één vierkante meter levert 98.000 N. Deel de kracht door de zwaarteversnelling om de massa te vinden."
+        }
+      ]
+    },
+    {
+      "id": "08-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een station op 200 m hoogte meet 984 hPa. Neem aan dat de druk 12 hPa per 100 m daalt. Welke druk schat je voor zeeniveau?",
+      "answer": 1008,
+      "solution": [
+        "In 200 m is het drukverschil 24 hPa. Bij een correctie naar zeeniveau tel je dit bij de gemeten druk."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "hPa",
+      "hints": [
+        "Ga na of de luchtkolom boven zeeniveau langer of korter is dan boven het station."
+      ],
+      "feedback": [
+        {
+          "answer": 960,
+          "message": "Op zeeniveau is de kolom boven de gekozen plek langer. De geschatte druk neemt toe."
+        }
+      ]
+    },
+    {
+      "id": "08-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een dalstation op 50 m meet 1010 hPa. Bij een aangenomen drukafname van 12 hPa per 100 m wil je weten welke druk je er op 150 m zou verwachten. Bereken die druk.",
+      "answer": 998,
+      "solution": [
+        "Het verschil in hoogte bedraagt 100 m. Op 150 m verwacht je een druk van 1010 min 12, dus 998 hPa."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "hPa",
+      "hints": [
+        "Bepaal eerst hoeveel meter hoger het gekozen referentieniveau ligt."
+      ],
+      "feedback": [
+        {
+          "answer": 1022,
+          "message": "Een schatting voor een hoger niveau vereist een verlaging van de gemeten druk."
+        }
+      ]
+    },
+    {
+      "id": "08-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een radiosonde meet tussen 0 en 300 m boven het land een temperatuurstijging. Welke voorlopige conclusie past bij deze waarneming?",
+      "answer": "Er zit een ondiepe inversie bij de grond.",
+      "solution": [
+        "Een temperatuurstijging met hoogte heet een inversie en kan in de onderste luchtlaag optreden."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "choices": [
+        "Er zit een ondiepe inversie bij de grond.",
+        "De ballon heeft de stratosfeer bereikt.",
+        "De druk moet met de hoogte toenemen."
+      ],
+      "hints": [
+        "De hoogte van een temperatuurstijging is van belang voor de interpretatie van het profiel."
+      ],
+      "feedback": [
+        {
+          "answer": "De ballon heeft de stratosfeer bereikt.",
+          "message": "De stratosfeer begint boven de tropopauze, vele kilometers boven deze meting."
+        }
+      ]
+    },
+    {
+      "id": "08-008",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De isobaren van 988 en 992 hPa liggen lokaal 50 km van elkaar. Bereken de gemiddelde drukgradiënt per 100 km, gemeten loodrecht op de lijnen.",
+      "answer": 8,
+      "solution": [
+        "$4/50 \\times 100 = 8$ hPa per 100 km."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "unit": "hPa per 100 km",
+      "hints": [
+        "Bepaal de drukstap tussen beide lijnen en schaal de uitkomst naar 100 km."
+      ],
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier hectopascal geldt voor 50 km. Schaal het verschil naar 100 km."
+        }
+      ]
+    },
+    {
+      "id": "08-009",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een noordelijke en zuidelijke flank hebben op dezelfde kaart een isobaarinterval van 4 hPa. De lijnen liggen in het noorden verder uit elkaar. Waar heeft de drukgradiënt een grotere grootte?",
+      "answer": "Aan de zuidelijke flank.",
+      "solution": [
+        "Het gelijke drukverschil treedt in het zuiden over een kortere afstand op."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "choices": [
+        "Aan beide flanken is die gelijk.",
+        "Aan de noordelijke flank.",
+        "Aan de zuidelijke flank."
+      ],
+      "hints": [
+        "Vergelijk over welke afstand dezelfde drukstap wordt overbrugd."
+      ],
+      "feedback": [
+        {
+          "answer": "Aan beide flanken is die gelijk.",
+          "message": "Naast de drukstap is de afstand op de kaart nodig om de gradiënt te vergelijken."
+        }
+      ]
+    },
+    {
+      "id": "08-010",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een luchtpakket beweegt in een bijna horizontale laag op onze breedte van zuid naar noord. Naar welke kant wijst zijn Corioliskracht?",
+      "answer": "Naar het oosten.",
+      "solution": [
+        "Bij beweging naar het noorden wijst rechts naar het oosten."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "choices": [
+        "Naar het oosten.",
+        "Naar het westen.",
+        "Naar het zuiden."
+      ],
+      "hints": [
+        "Stel je voor dat je met het pakket meebeweegt. Welke richting ligt dan rechts van je?"
+      ],
+      "feedback": [
+        {
+          "answer": "Naar het westen.",
+          "message": "Kies rechts vanuit het bewegende luchtpakket op het noordelijk halfrond."
+        }
+      ]
+    },
+    {
+      "id": "08-011",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Op het noordelijk halfrond lopen rechte isobaren van west naar oost. De druk is lager in het noorden. Uit welke richting komt de geostrofische wind?",
+      "answer": "Uit het westen.",
+      "solution": [
+        "Coriolis moet naar het zuiden wijzen. Bij beweging naar het oosten wijst rechts naar het zuiden, zodat de wind uit het westen komt."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "choices": [
+        "Uit het oosten.",
+        "Uit het westen.",
+        "Uit het zuiden."
+      ],
+      "hints": [
+        "De drukgradiëntkracht wijst naar het noorden. Bepaal eerst waar Coriolis naartoe moet wijzen."
+      ],
+      "feedback": [
+        {
+          "answer": "Uit het oosten.",
+          "message": "Wind uit het oosten beweegt naar het westen. Bij zo'n beweging wijst rechts naar het noorden."
+        }
+      ]
+    },
+    {
+      "id": "08-012",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "De oppervlaktewind rond een depressie wijst iets naar binnen ten opzichte van de plaatselijke isobaren. Welke verklaring past?",
+      "answer": "Wrijving vertraagt de wind, waardoor Coriolis kleiner wordt.",
+      "solution": [
+        "Als Coriolis afneemt, wordt de drukgradiëntkracht minder gecompenseerd. De wind krijgt een component naar lage druk."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "choices": [
+        "Wrijving laat de wind versnellen, waardoor Coriolis toeneemt.",
+        "Wrijving keert aan de grond de aardrotatie lokaal om.",
+        "Wrijving vertraagt de wind, waardoor Coriolis kleiner wordt."
+      ],
+      "hints": [
+        "Bedenk hoe de Corioliskracht verandert als het pakket langzamer beweegt."
+      ],
+      "feedback": [
+        {
+          "answer": "Wrijving laat de wind versnellen, waardoor Coriolis toeneemt.",
+          "message": "Wrijving remt de wind langs het oppervlak. Bij lagere snelheid wordt de afbuigende kracht kleiner."
+        }
+      ]
+    },
+    {
+      "id": "08-013",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De waterdampdruk is 9 hPa en de verzadigingsdampdruk bij de gemeten temperatuur ligt op 15 hPa. Bereken de relatieve vochtigheid.",
+      "answer": 60,
+      "solution": [
+        "$9 / 15 \\times 100 = 60\\%$."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 40,
+          "message": "Bereken de aanwezige fractie. Veertig procent is de ontbrekende fractie."
+        }
+      ]
+    },
+    {
+      "id": "08-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een luchtmonster koelt af bij gelijkblijvende waterdampdruk totdat het zijn dauwpunt bereikt. Wat geldt dan eerst bij die temperatuur?",
+      "answer": "De waterdampdruk bereikt de verzadigingsdruk.",
+      "solution": [
+        "De verzadigingsdampdruk daalt met de temperatuur en bereikt de waarde van de aanwezige waterdamp."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "De druk van alle gassen samen wordt 100 hPa.",
+        "De waterdampdruk bereikt de verzadigingsdruk.",
+        "Het vloeibare water verdampt volledig."
+      ],
+      "feedback": [
+        {
+          "answer": "De druk van alle gassen samen wordt 100 hPa.",
+          "message": "Honderd procent relatieve vochtigheid is een verhouding. Zij zegt niets over een totale luchtdruk van 100 hPa."
+        }
+      ]
+    },
+    {
+      "id": "08-015",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Aan het begin is de temperatuur 19 °C en het dauwpunt 13 °C. Neem voor de stijgende lucht een daling van 10 °C per km voor de temperatuur en 2 °C per km voor het dauwpunt. Op welke hoogte zijn beide gelijk? Rond af op twee decimalen.",
+      "answer": 0.75,
+      "solution": [
+        "Het verschil van 6 °C neemt per kilometer met 8 °C af. De gelijkheid ligt op 6 gedeeld door 8 km."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "km",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "Bij 0,60 km zou de temperatuur de beginwaarde van het dauwpunt bereiken. Het dauwpunt schuift ook op."
+        }
+      ]
+    },
+    {
+      "id": "08-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een radar ziet neerslag boven een droge onderste luchtlaag, terwijl de regenmeter geen water verzamelt. Welke verklaring kan beide metingen verenigen?",
+      "answer": "De druppels kunnen onderweg zijn verdampt.",
+      "solution": [
+        "De radar ontvangt signalen vanaf hoogte. De druppels kunnen verdampen voor ze het oppervlak bereiken."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "De druppels kunnen onderweg zijn verdampt.",
+        "De radar detecteert iedere druppel uitsluitend aan de grond.",
+        "De regenmeter maakt de lucht onder de radarbundel vochtiger."
+      ],
+      "feedback": [
+        {
+          "answer": "De radar detecteert iedere druppel uitsluitend aan de grond.",
+          "message": "De radarbundel kan op hoogte door de neerslag gaan terwijl onder de bundel droge lucht zit."
+        }
+      ]
+    },
+    {
+      "id": "08-017",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Over een terrein van 125 vierkante meter valt gemiddeld 8 mm regen. Hoeveel liter water valt er in totaal op dit terrein?",
+      "answer": 1000,
+      "solution": [
+        "1 mm op 1 vierkante meter komt overeen met 1 liter. Bereken $125 \\times 8$."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "liter",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Acht liter is het volume per vierkante meter. Het terrein telt 125 vierkante meter."
+        }
+      ]
+    },
+    {
+      "id": "08-018",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Drie stations registreren na elkaar een winddraaiing en een afname van temperatuur en dauwpunt. Welk patroon past daar het best bij?",
+      "answer": "Een verplaatsende overgang tussen luchtmassa's.",
+      "solution": [
+        "De gezamenlijke veranderingen en de opeenvolging in de ruimte passen bij een frontpassage."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Gelijkmatige afkoeling aan alle stations bij zonsondergang.",
+        "Een plaatselijke meetfout bij één station.",
+        "Een verplaatsende overgang tussen luchtmassa's."
+      ],
+      "feedback": [
+        {
+          "answer": "Gelijkmatige afkoeling aan alle stations bij zonsondergang.",
+          "message": "Zonsondergang verklaart op zichzelf geen opeenvolgende winddraaiing met een systematische verandering in dauwpunt."
+        }
+      ]
+    },
+    {
+      "id": "08-019",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een front bereikt om 08.00 uur een station en om 11.00 uur een volgend station op 135 km afstand in de bewegingsrichting. Schat de gemiddelde snelheid langs het traject.",
+      "answer": 45,
+      "solution": [
+        "$135 / 3 = 45$ km/h."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "km/h",
+      "feedback": [
+        {
+          "answer": 135,
+          "message": "135 km is de afstand. Deel deze door de verstreken drie uur."
+        }
+      ]
+    },
+    {
+      "id": "08-020",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een front beweegt in een eenvoudig model met 48 km/h naar een station. Het ligt 120 km van het station langs zijn bewegingsrichting. Hoeveel uur duurt de reis? Geef het antwoord op één decimaal.",
+      "answer": 2.5,
+      "solution": [
+        "$120 / 48 = 2{,}5$ uur."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "uur",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 0.4,
+          "message": "Afstand gedeeld door snelheid geeft tijd. De omgekeerde deling heeft een andere eenheid."
+        }
+      ]
+    },
+    {
+      "id": "08-021",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een model heeft voor een zeegebied geen nieuwe boeimeting, maar wel een recente eerdere verwachting en waarnemingen rondom het gebied. Waarvoor kan assimilatie dan dienen?",
+      "answer": "Een fysisch samenhangende begintoestand schatten.",
+      "solution": [
+        "Assimilatie gebruikt meerdere gegevensbronnen om een analyse te maken, ook in gebieden zonder directe meting."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Een fysisch samenhangende begintoestand schatten.",
+        "Nieuwe, rechtstreeks gemeten boeiwaarden produceren.",
+        "De neerslagsom van de komende dag vaststellen."
+      ],
+      "feedback": [
+        {
+          "answer": "Nieuwe, rechtstreeks gemeten boeiwaarden produceren.",
+          "message": "Een berekende waarde in het gebied blijft een schatting. De afwezige meting komt door de berekening niet beschikbaar."
+        }
+      ]
+    },
+    {
+      "id": "08-022",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Van 40 even zwaar gewogen ensembleleden overschrijden er 14 dezelfde drempel voor wind. Bereken het ruwe ensemble-aandeel.",
+      "answer": 35,
+      "solution": [
+        "$14 / 40 \\times 100 = 35\\%$."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 14,
+          "message": "Veertien is het aantal leden, geen percentage van alle veertig leden."
+        }
+      ]
+    },
+    {
+      "id": "08-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij een verwachtingssysteem horen voorspellingen van 30% voor minimaal 1 mm regen tussen 12.00 en 18.00 uur. Welke uitkomst steunt over veel vergelijkbare gevallen dat de kansen goed zijn gekalibreerd?",
+      "answer": "In ongeveer 30% van de gevallen wordt de drempel bereikt.",
+      "solution": [
+        "Kalibratie vergelijkt het kanspercentage met de gemeten frequentie van dezelfde gebeurtenis."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Elk etmaal valt er precies 0,30 mm regen.",
+        "In ongeveer 30% van de gevallen wordt de drempel bereikt.",
+        "In elk geval zijn precies drie ensembleleden nat."
+      ],
+      "feedback": [
+        {
+          "answer": "Elk etmaal valt er precies 0,30 mm regen.",
+          "message": "Een hoeveelheid is iets anders dan de frequentie waarmee een drempel wordt overschreden."
+        }
+      ]
+    },
+    {
+      "id": "08-024",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Sorteer de middelen en publicaties van vroeg naar laat.",
+      "answer": [
+        "Dagelijkse telegrafische metingen voor FitzRoy",
+        "Richardsons boek over numerieke voorspelling",
+        "Eerste operationele ECMWF-ensemble"
+      ],
+      "solution": [
+        "Het netwerk begon in 1860. Daarna volgen het boek uit 1922 en de ensembleverwachting uit 1992."
+      ],
+      "topics": [
+        "weather"
+      ]
+    },
+    {
+      "id": "08-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Richardson berekende voor een historisch geval een veel te grote drukverandering. Welke test onderzoekt specifiek de invloed van de analyse van de begintoestand?",
+      "answer": "Gebruik hetzelfde model met twee begintoestanden.",
+      "solution": [
+        "Met hetzelfde model en verschillende startwaarden varieer je juist de begintoestand."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Vergelijk twee historische krantenberichten over de storm.",
+        "Gebruik dezelfde invoer voor twee verschillende modellen.",
+        "Gebruik hetzelfde model met twee begintoestanden."
+      ],
+      "feedback": [
+        {
+          "answer": "Gebruik dezelfde invoer voor twee verschillende modellen.",
+          "message": "Verschillende modellen met dezelfde startwaarden testen in de eerste plaats de invloed van het model."
+        }
+      ]
+    },
+    {
+      "id": "08-026",
+      "type": "text",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een historisch telegram meldt een zware storm boven het westen van de Noordzee en verwacht dat de storm de hele nacht duurt. Leg uit welke waarnemingen je na afloop nodig hebt om de verwachte duur te toetsen.",
+      "answer": "Een reeks windmetingen met tijdstempels in het bedreigde gebied en een drempel voor storm.",
+      "solution": [
+        "Spreek af op welke plekken en met welke meetduur de stormdrempel geldt. Vergelijk dan een reeks nachtelijke gemiddelden met die drempel. Een eenmalige windstoot toetst de duur niet."
+      ],
+      "topics": [
+        "weather"
+      ]
+    },
+    {
+      "id": "08-027",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een historische dienst geeft in de namiddag een verwachting voor de kust. Wat kan als bewijs voor de toen geschatte beweging van het stormveld dienen?",
+      "answer": "Een reeks beschikbare, tijdgestempelde zeewaarnemingen van vóór het bericht.",
+      "solution": [
+        "Gelijktijdige of opeenvolgende eerdere waarnemingen kunnen de positie en verandering van het stormveld onderbouwen."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Een reeks beschikbare, tijdgestempelde zeewaarnemingen van vóór het bericht.",
+        "Het hoogste waterpeil vlak voor de ochtend van de volgende dag.",
+        "Een foto van herstelwerkzaamheden in de weken na de storm."
+      ],
+      "feedback": [
+        {
+          "answer": "Het hoogste waterpeil vlak voor de ochtend van de volgende dag.",
+          "message": "De latere waterstand was op het tijdstip van het bericht nog geen beschikbare waarneming."
+        }
+      ]
+    },
+    {
+      "id": "08-028",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op een gelijktijdige drukkaart liggen 1000 en 1004 hPa aan de ene flank 80 km uit elkaar en aan de andere 240 km. Hoeveel keer zo groot is de gradiënt aan de flank met 80 km afstand?",
+      "answer": 3,
+      "solution": [
+        "De stap is gelijk. De verhouding van de gradiënten is 240 gedeeld door 80."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier hectopascal is de stap bij beide flanken. De verhouding volgt hier geheel uit de afstanden."
+        }
+      ]
+    },
+    {
+      "id": "08-029",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke combinatie onderbouwt het best dat langdurige wind boven zee heeft bijgedragen aan een hoge waterstand aan de kust?",
+      "answer": "Tijdreeksen van zeewind, getij en kustwaterstand.",
+      "solution": [
+        "De tijdreeksen geven de duur en richting van de wind, het verwachte getij en de opgetreden waterstand."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Eén hoogste windstoot op een station in het binnenland.",
+        "Een kaart met de laagste luchtdruk en een regenkaart.",
+        "Tijdreeksen van zeewind, getij en kustwaterstand."
+      ],
+      "feedback": [
+        {
+          "answer": "Eén hoogste windstoot op een station in het binnenland.",
+          "message": "Een kortdurende windstoot in het binnenland beschrijft de duur en richting van wind boven zee niet."
+        }
+      ]
+    },
+    {
+      "id": "08-030",
+      "type": "numeric",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Om 09.00 uur ligt een drukzone 350 km voor de kust en om 12.00 uur nog 200 km. Bereken het aantal uren na 12.00 uur waarop die zone de kust bereikt bij ongewijzigde snelheid en koers.",
+      "answer": 4,
+      "solution": [
+        "De afstand neemt in drie uur met 150 km af. De snelheid is 50 km/h. Voor 200 km zijn vier uur nodig."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "uur",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Zeven uur is de totale modelduur vanaf 09.00 uur. De vraag rekent vanaf 12.00 uur."
+        }
+      ]
+    },
+    {
+      "id": "08-031",
+      "type": "decimal",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Een drukzone is om 14.00 uur 135 km van een station verwijderd. De minimale snelheid in je model is 30 km/h en de maximale 45 km/h. Wat is de breedte van het aankomstvenster in uren? Rond af op één decimaal.",
+      "answer": 1.5,
+      "solution": [
+        "Het snelste scenario vraagt $135 / 45 = 3$ uur. Het langzaamste vraagt $135 / 30 = 4{,}5$ uur. Het verschil is 1,5 uur."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "uur",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 4.5,
+          "message": "Dat is de duur van het langzaamste scenario. Trek er de duur van het snelste scenario van af."
+        }
+      ]
+    },
+    {
+      "id": "08-032",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 3,
+      "question": "Een drukzone lijkt op het eerste gezicht later dan verwacht bij een kuststation aan te komen. Beschrijf hoe je uit drie opeenvolgende drukkaarten zou onderzoeken of zij vertraagde of vooral vervormde.",
+      "answer": "Vergelijk het traject van een herkenbare kern met de veranderende positie van de zone waarin de drukgradiënt een vaste drempel overschrijdt.",
+      "solution": [
+        "Gebruik kaarten met gelijke tijdstappen en een gemeenschappelijke schaal. Teken op elke kaart de kernpositie en de begrenzing van de gekozen drempel. Als alleen de begrenzing achterloopt, ondersteunt dat vervorming van de zone."
+      ],
+      "topics": [
+        "weather"
+      ]
+    }
+  ]
+}

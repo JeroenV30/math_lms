@@ -1,0 +1,314 @@
+{
+  "title": "Hoofdstuktoets – Atmosfeer en weer",
+  "intro": "Vijftien vragen over metingen, weerkaarten en voorspellingen.",
+  "questions": [
+    {
+      "id": "08-T01",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een barometer meet 1013 hPa. Reken deze druk om naar pascal.",
+      "answer": 101300,
+      "solution": [
+        "Vermenigvuldig het aantal hectopascal met honderd."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "Pa"
+    },
+    {
+      "id": "08-T02",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Een radiosonde registreert eerst een afname van temperatuur met de hoogte, daarna houdt die afname op rond 11 km en volgt hogerop een toename. Welke grens is rond 11 km plausibel?",
+      "answer": "De overgang van troposfeer naar stratosfeer.",
+      "solution": [
+        "Een blijvende overgang na kilometers afkoeling past bij de tropopauze."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "choices": [
+        "De onderkant van een nachtinversie aan de grond.",
+        "De overgang van stratosfeer naar mesosfeer.",
+        "De overgang van troposfeer naar stratosfeer."
+      ],
+      "feedback": [
+        {
+          "answer": "De onderkant van een nachtinversie aan de grond.",
+          "message": "Een nachtinversie aan de grond ligt veel lager dan 11 km."
+        }
+      ]
+    },
+    {
+      "id": "08-T03",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Sorteer deze luchtlagen van laag naar hoog.",
+      "answer": [
+        "Troposfeer",
+        "Stratosfeer",
+        "Mesosfeer"
+      ],
+      "solution": [
+        "De troposfeer ligt aan de grond. De stratosfeer volgt boven de tropopauze. De mesosfeer ligt boven de stratosfeer."
+      ],
+      "topics": [
+        "atmosphere"
+      ]
+    },
+    {
+      "id": "08-T04",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 1,
+      "question": "Welke druk schat je voor plek A op zeeniveau, uitgaande van een drukdaling van 11 hPa per 100 m?",
+      "answer": 1000,
+      "solution": [
+        "Tel de correctie van 22 hPa bij 978 hPa op."
+      ],
+      "topics": [
+        "atmosphere"
+      ],
+      "unit": "hPa",
+      "context": "Station A ligt 200 m boven zeeniveau en meet 978 hPa. Een kuststation op zeeniveau meet 1006 hPa."
+    },
+    {
+      "id": "08-T05",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bereken voor de zuidelijke flank de gemiddelde grootte van de drukgradiënt per 100 km. Rond af op één decimaal.",
+      "answer": 2.5,
+      "solution": [
+        "$5 / 200 \\times 100 = 2{,}5$ hPa per 100 km."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "unit": "hPa per 100 km",
+      "tolerance": 0.05,
+      "context": "Dezelfde isobaren van 990 en 995 hPa liggen 125 km uit elkaar aan een noordelijke flank en 200 km aan een zuidelijke flank. Beide afstanden zijn loodrecht op de lijnen gemeten."
+    },
+    {
+      "id": "08-T06",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "In welke richting wijst de horizontale Corioliskracht op een naar het noorden bewegend luchtpakket op het zuidelijk halfrond?",
+      "answer": "Naar het westen.",
+      "solution": [
+        "Links van het noorden is het westen. Op het zuidelijk halfrond buigt horizontale beweging naar links af."
+      ],
+      "topics": [
+        "air-pressure"
+      ],
+      "choices": [
+        "Naar het oosten.",
+        "Naar het westen.",
+        "Naar het noorden.",
+        "Naar het zuiden."
+      ],
+      "feedback": [
+        {
+          "answer": "Naar het oosten.",
+          "message": "Oost is rechts van de bewegingsrichting, wat bij het noordelijk halfrond past."
+        }
+      ]
+    },
+    {
+      "id": "08-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De verzadigingsdampdruk in een luchtmonster is 18 hPa. De waterdampdruk bedraagt 13,5 hPa. Bereken de relatieve vochtigheid.",
+      "answer": 75,
+      "solution": [
+        "De werkelijke waterdampdruk is driekwart van de verzadigingsdampdruk."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "%"
+    },
+    {
+      "id": "08-T08",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat verwacht je bij het naderen van een warmtefront met een flauw hellende frontzone en vochtige warme lucht?",
+      "answer": "Een brede zone met gelaagde bewolking.",
+      "solution": [
+        "De warme lucht kan vóór de grondpassage al ver boven koelere lucht opglijden en condenseren."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Een brede zone met gelaagde bewolking.",
+        "Alleen wolken lang na de grondpassage.",
+        "Een systematische daling van de relatieve vochtigheid."
+      ],
+      "feedback": [
+        {
+          "answer": "Alleen wolken lang na de grondpassage.",
+          "message": "Opglijden kan al vóór aankomst van de frontlijn aan het oppervlak plaatsvinden."
+        }
+      ]
+    },
+    {
+      "id": "08-T09",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Zet de verwachte passagetijden bij de stations in volgorde, de vroegste eerst.",
+      "answer": [
+        "Station L",
+        "Station N",
+        "Station M",
+        "Station K"
+      ],
+      "solution": [
+        "Bij constante beweging is de tijd evenredig met de afstand langs het traject. De afstanden lopen op als 50, 80, 120 en 160 km."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "context": "Een front beweegt langs een vaste lijn met 40 km/h. Vier stations liggen vóór het front op die lijn. De afstanden zijn K 160 km, L 50 km, M 120 km en N 80 km."
+    },
+    {
+      "id": "08-T10",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke conclusie over de metingen is het best onderbouwd?",
+      "answer": "Neerslagdeeltjes kunnen verdampen voordat ze de regenmeter bereiken.",
+      "solution": [
+        "De radarmeting op hoogte en de regenmeting aan het oppervlak bemonsteren verschillende stukken van de kolom."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "Het radarsignaal bewijst dat de regenmeter onder het radargebied kapot is.",
+        "Het signaal is een maat voor de terugstrooiing door droge lucht.",
+        "Neerslagdeeltjes kunnen verdampen voordat ze de regenmeter bereiken."
+      ],
+      "context": "Een radar meet op ongeveer 2 km hoogte een signaal van neerslagdeeltjes. Een goed werkende regenmeter eronder verzamelt geen water. Een radiosonde laat in de onderste kilometer een droge laag zien.",
+      "feedback": [
+        {
+          "answer": "Het radarsignaal bewijst dat de regenmeter onder het radargebied kapot is.",
+          "message": "Een goede regenmeter kan nul blijven aangeven als weinig water de grond bereikt."
+        }
+      ]
+    },
+    {
+      "id": "08-T11",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoeveel uur na 11.00 uur bereikt de drukzone het meetpunt als haar koers en snelheid gelijk blijven? Rond af op één decimaal.",
+      "answer": 4.5,
+      "solution": [
+        "De zone legt 80 km af in twee uur. Met 40 km/h duurt het resterende traject van 180 km vier en een half uur."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "uur",
+      "tolerance": 0.05,
+      "context": "Om 09.00 uur ligt de drukzone 260 km van een meetpunt. Om 11.00 uur is langs dezelfde bewegingsrichting 180 km over."
+    },
+    {
+      "id": "08-T12",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Wat is de beste schatting van het ruwe ensemble-aandeel voor de neerslagdrempel?",
+      "answer": "25% op het gekozen station in het opgegeven tijdvak.",
+      "solution": [
+        "Tien van de veertig leden is een kwart. Het aandeel geldt voor het afgesproken station, tijdvak en criterium."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "25% voor de hele provincie op die dag.",
+        "25% op het gekozen station in het opgegeven tijdvak.",
+        "75% op het gekozen station in het opgegeven tijdvak.",
+        "25% voor ieder afzonderlijk uur in het tijdvak."
+      ],
+      "context": "Tien van veertig even zwaar gewogen modelleden verwachten minstens 2 mm neerslag op station A tussen 12.00 en 18.00 uur.",
+      "feedback": [
+        {
+          "answer": "25% voor ieder afzonderlijk uur in het tijdvak.",
+          "message": "Een drempel over zes uur is een andere gebeurtenis dan een drempel voor één afzonderlijk uur."
+        }
+      ]
+    },
+    {
+      "id": "08-T13",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Hoeveel procentpunt stijgt de relatieve vochtigheid volgens deze gegevens? Geef je antwoord op één decimaal.",
+      "answer": 12.5,
+      "solution": [
+        "Bij aanvang is de verhouding 12 op 24, dus 50%. Na afkoeling is die 10 op 16, dus 62,5%. Het verschil is 12,5 procentpunt."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "procentpunt",
+      "tolerance": 0.05,
+      "context": "Lucht heeft eerst een waterdampdruk van 12 hPa bij een verzadigingsdampdruk van 24 hPa. Na afkoeling en menging bedragen die drukken respectievelijk 10 en 16 hPa."
+    },
+    {
+      "id": "08-T14",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Welke conclusie past bij de twee kaarten?",
+      "answer": "De kern bleef ongeveer op koers, maar de gradiëntzone ontwikkelde zich anders.",
+      "solution": [
+        "De kern bleef ongeveer op koers. Dat de gradiëntzone vertraagt past bij ontwikkeling of vervorming van het drukveld."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "choices": [
+        "De kern bleef ongeveer op koers, maar de gradiëntzone ontwikkelde zich anders.",
+        "De hele depressie vertraagde even sterk als de gradiëntzone.",
+        "De windsnelheid moest exact gelijk blijven.",
+        "De isobaren moeten op beide kaarten even ver uit elkaar liggen."
+      ],
+      "context": "Op twee opeenvolgende kaarten beweegt een lagedrukkern ongeveer volgens verwachting. De voorrand van de zone met de dichtste isobaren beweegt minder ver oostwaarts dan verwacht.",
+      "feedback": [
+        {
+          "answer": "De hele depressie vertraagde even sterk als de gradiëntzone.",
+          "message": "De kernafstand veranderde ongeveer zoals verwacht. De kaarten geven dus geen aanwijzing voor even sterke vertraging van de hele kern."
+        }
+      ]
+    },
+    {
+      "id": "08-T15",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 4,
+      "question": "Hoe breed is het verwachte aankomstvenster voor station B in uren? Rond af op één decimaal.",
+      "answer": 3,
+      "solution": [
+        "Bij 24 km/h duurt het 7,5 uur en bij 40 km/h 4,5 uur. De breedte van het venster is drie uur."
+      ],
+      "topics": [
+        "weather"
+      ],
+      "unit": "uur",
+      "tolerance": 0.05,
+      "context": "Een front verplaatst zich naar het oosten. Het bereikt station A om 07.00 uur. Station B ligt langs de bewegingsrichting 180 km verder. Neem aan dat de toekomstige snelheid tussen 24 en 40 km/h ligt."
+    }
+  ]
+}

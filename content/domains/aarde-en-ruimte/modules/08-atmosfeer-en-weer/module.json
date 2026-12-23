@@ -3,10 +3,10 @@
   "slug": "atmosfeer-en-weer",
   "title": "Atmosfeer en weer",
   "part": 3,
-  "status": "planned",
+  "status": "available",
   "historical_period": "Zeventiende tot twintigste eeuw",
   "estimated_difficulty": 3,
-  "estimated_minutes": 180,
+  "estimated_minutes": 210,
   "prerequisites": [
     7
   ],
@@ -17,5 +17,147 @@
   ],
   "core_question": "Waarom is het weer zo veranderlijk, en waarom lukt voorspellen toch een paar dagen vooruit?",
   "summary": "De opbouw van de atmosfeer, luchtdruk en wind, de Corioliskracht, fronten en de ontwikkeling van weerkaarten en numerieke voorspelling.",
-  "lessons": []
+  "lessons": [
+    {
+      "slug": "introductie",
+      "title": "Een weerkaart uit de rampnacht",
+      "file": "01-introductie.md",
+      "kind": "intro"
+    },
+    {
+      "slug": "luchtkolom",
+      "title": "De atmosfeer als luchtkolom",
+      "file": "02-luchtkolom.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "luchtdruk-en-wind",
+      "title": "Van isobaar naar wind",
+      "file": "03-luchtdruk-en-wind.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "vocht-wolken-en-neerslag",
+      "title": "Van waterdamp naar wolk",
+      "file": "04-vocht-wolken-en-neerslag.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "fronten-en-voorspellen",
+      "title": "Fronten en numerieke verwachtingen",
+      "file": "05-fronten-en-voorspellen.md",
+      "kind": "theory"
+    },
+    {
+      "slug": "geschiedenis-van-weersverwachtingen",
+      "title": "Van telegraaf naar ensemble",
+      "file": "06-geschiedenis-van-weersverwachtingen.md",
+      "kind": "history"
+    },
+    {
+      "slug": "weerkaartpracticum",
+      "title": "Practicum met een weerkaart en een telegram",
+      "file": "07-weerkaartpracticum.md",
+      "kind": "practice"
+    },
+    {
+      "slug": "samenvatting",
+      "title": "Van meting naar toetsbare verwachting",
+      "file": "08-samenvatting.md",
+      "kind": "summary"
+    }
+  ],
+  "learning_goals": [
+    "Je kunt luchtdruk herleiden tot het gewicht van een luchtkolom en stationswaarden vergelijken op een gemeenschappelijke referentiehoogte.",
+    "Je kunt een temperatuurprofiel gebruiken om lagen in de atmosfeer te herkennen.",
+    "Je kunt uit isobaren de drukgradiënt schatten en verklaren waarom wind boven en in de wrijvingslaag een andere richting kan hebben.",
+    "Je kunt met temperatuur en dauwpunt verklaren waarom wolken ontstaan en met verschillende waarnemingen een front herkennen.",
+    "Je kunt uit een reeks weerkaarten de beweging van een drukzone schatten en de aannames achter je verwachting toetsen.",
+    "Je kunt aangeven hoe een weersverwachting uit metingen ontstaat en met een ensemble de onzekerheid van een concrete uitkomst beschrijven."
+  ],
+  "glossary": [
+    {
+      "term": "Luchtdruk",
+      "definition": "Kracht per oppervlakte door de lucht, voor weerkaarten meestal uitgedrukt in hectopascal."
+    },
+    {
+      "term": "Troposfeer",
+      "definition": "Onderste laag van de atmosfeer, waar de temperatuur gemiddeld afneemt met de hoogte en vrijwel al het weer plaatsvindt."
+    },
+    {
+      "term": "Tropopauze",
+      "definition": "Overgang tussen de troposfeer en de stratosfeer, herkenbaar aan een duidelijke verandering van het verticale temperatuurverloop."
+    },
+    {
+      "term": "Inversie",
+      "definition": "Laag waarin de temperatuur stijgt met de hoogte."
+    },
+    {
+      "term": "Isobaar",
+      "definition": "Lijn die op een kaart punten met dezelfde luchtdruk verbindt."
+    },
+    {
+      "term": "Drukgradiënt",
+      "definition": "Verandering van druk per afstand, met een richting en grootte."
+    },
+    {
+      "term": "Corioliskracht",
+      "definition": "Afbuigende krachtterm die opgevoerd wordt bij de beschrijving van beweging in het draaiende stelsel van de aarde."
+    },
+    {
+      "term": "Geostrofische wind",
+      "definition": "Benadering waarbij lucht ongeveer langs rechte isobaren stroomt door evenwicht tussen drukgradiëntkracht en Corioliskracht."
+    },
+    {
+      "term": "Dauwpunt",
+      "definition": "Temperatuur waarbij de lucht bij gelijkblijvende waterdampdruk verzadigd raakt ten opzichte van vloeibaar water."
+    },
+    {
+      "term": "Front",
+      "definition": "Overgangszone tussen luchtmassa's, doorgaans met een schuin verloop door de onderste atmosfeer."
+    },
+    {
+      "term": "Data-assimilatie",
+      "definition": "Combineren van een eerdere modelberekening en waarnemingen om de begintoestand van een nieuwe verwachting te schatten."
+    },
+    {
+      "term": "Ensemble",
+      "definition": "Verzameling modelverwachtingen met gevarieerde invoer en soms andere modelinstellingen."
+    }
+  ],
+  "formulas": [
+    {
+      "name": "Druk en kolomgewicht",
+      "latex": "p \\approx mg/A",
+      "usage": "Schat de massa van een luchtkolom boven een grondoppervlak.",
+      "origin": "Hydrostatisch evenwicht met verwaarloosbare bovendruk."
+    },
+    {
+      "name": "Gemiddelde drukgradiënt",
+      "latex": "G = |\\Delta p|/d",
+      "usage": "Vergelijk hoe snel de druk langs een traject verandert.",
+      "origin": "Het drukverschil gedeeld door de afstand waarover het is gemeten."
+    },
+    {
+      "name": "Relatieve vochtigheid",
+      "latex": "\\mathrm{RV} = 100\\,e/e_s\\ \\%",
+      "usage": "Vergelijk werkelijke dampdruk met de verzadigingswaarde bij dezelfde temperatuur.",
+      "origin": "Definitie van relatieve vochtigheid ten opzichte van vloeibaar water."
+    },
+    {
+      "name": "Verplaatsingstijd",
+      "latex": "t = d/v",
+      "usage": "Schat de reistijd van een herkenbare drukzone.",
+      "origin": "De afstand is snelheid maal tijd bij een constante snelheid."
+    }
+  ],
+  "timeline": [
+    "fitzroy-publieke-weersverwachting-1861",
+    "richardson-numerieke-weersverwachting-1922",
+    "ecmwf-ensemble-1992"
+  ],
+  "people": [
+    "robert-fitzroy",
+    "lewis-fry-richardson"
+  ]
 }

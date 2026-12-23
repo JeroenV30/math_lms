@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 370" role="img" aria-labelledby="titel beschrijving">
+  <title id="titel">Wind tussen noord-zuid lopende isobaren</title>
+  <desc id="beschrijving">De druk stijgt van west naar oost. De geostrofische wind waait noordwaarts. De oppervlaktewind heeft ook een westelijke component.</desc>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#3b5bdb"/>
+    </marker>
+    <marker id="pijl-donker" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="368" rx="14" fill="#f3f6fe" stroke="#1f2933" stroke-opacity=".25"/>
+  <g stroke="#1f2933" stroke-width="2">
+    <path d="M100 78V261M230 78V261M370 78V261M510 78V261" stroke-opacity=".5"/>
+    <path d="M585 128V84" marker-end="url(#pijl-donker)"/>
+  </g>
+  <g fill="#1f2933" font-family="system-ui, sans-serif" font-size="21">
+    <text x="100" y="59" text-anchor="middle">992</text>
+    <text x="230" y="59" text-anchor="middle">996</text>
+    <text x="370" y="59" text-anchor="middle">1000</text>
+    <text x="510" y="59" text-anchor="middle">1004 hPa</text>
+    <text x="576" y="73">N</text>
+    <text x="42" y="315">Wind boven de wrijvingslaag</text>
+    <text x="42" y="348">Wind nabij het oppervlak</text>
+  </g>
+  <path d="M313 236V111" stroke="#3b5bdb" stroke-width="5" marker-end="url(#pijl)"/>
+  <path d="M313 236L256 140" stroke="#3b5bdb" stroke-width="5" stroke-dasharray="8 5" marker-end="url(#pijl)"/>
+  <path d="M426 307H484" stroke="#3b5bdb" stroke-width="4" marker-end="url(#pijl)"/>
+  <path d="M426 341H484" stroke="#3b5bdb" stroke-width="4" stroke-dasharray="8 5" marker-end="url(#pijl)"/>
+</svg>

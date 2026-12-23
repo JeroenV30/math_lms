@@ -1,0 +1,831 @@
+{
+  "exercises": [
+    {
+      "id": "06-001",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Welke aanvulling maakt een schatting van het groeitempo van een uitstulping mogelijk?",
+      "answer": "Een tweede foto met standpunt, schaal en tijdstip",
+      "solution": [
+        "Een vergelijkbare opname op een bekend tweede tijdstip geeft een meetbaar verschil over een bekende duur."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "choices": [
+        "Een bredere uitsnede van één foto",
+        "Een tweede foto met standpunt, schaal en tijdstip",
+        "Een tijdstip voor één foto",
+        "Een geologische kaart zonder meetdata"
+      ],
+      "feedback": [
+        {
+          "answer": "Een bredere uitsnede van één foto",
+          "message": "Een grotere uitsnede geeft meer omgeving. Voor een groeitempo heb je een verandering én een tijdsinterval nodig."
+        }
+      ]
+    },
+    {
+      "id": "06-002",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een meetpunt op een flank ligt eerst op 8,4 m van een vast meetpunt en twee dagen later op 5,8 m. Hoe groot is de gemiddelde verplaatsing per dag langs de meetlijn? Rond af op één decimaal.",
+      "answer": 1.3,
+      "solution": [
+        "De afname is 2,6 m in twee dagen. Dat is 1,3 m per dag naar het vaste punt."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "unit": "m per dag",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 2.6,
+          "message": "De afstand is over twee dagen met 2,6 m veranderd. Deel nog door de duur."
+        }
+      ],
+      "hints": [
+        "Bereken eerst hoeveel de afstand in totaal afnam."
+      ]
+    },
+    {
+      "id": "06-003",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Meetpunten naast een vastzittend breuksegment schuiven over enkele jaren geleidelijk ten opzichte van elkaar. Welk proces past daarbij?",
+      "answer": "Het gesteente rond de vastzittende breuk vervormt.",
+      "solution": [
+        "Plaatbeweging kan vervorming rondom een vastzittend segment opbouwen, ook als het breukvlak daar tijdelijk niet doorschuift."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "choices": [
+        "De breuk verplaatst ieder jaar plotseling over haar hele lengte.",
+        "De grond onder het meetnet is volledig onbeweeglijk.",
+        "Het gesteente rond de vastzittende breuk vervormt.",
+        "De seismometer meet alleen de snelheid van P-golven."
+      ],
+      "feedback": [
+        {
+          "answer": "De breuk verplaatst ieder jaar plotseling over haar hele lengte.",
+          "message": "De verplaatsing is geleidelijk gemeten. Bij plotselinge verschuiving verwacht je een sprong in de reeks."
+        }
+      ],
+      "hints": [
+        "Kijk waar vervorming kan optreden terwijl de breukrand zelf vastzit."
+      ]
+    },
+    {
+      "id": "06-004",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet een vereenvoudigde cyclus van oorzaak naar gevolg, beginnend bij de jaren vóór de beving.",
+      "answer": [
+        "Langzame plaatbeweging",
+        "Elastische vervorming rond de breuk",
+        "Plotselinge verschuiving over de breuk",
+        "Golven bereiken de seismometer"
+      ],
+      "solution": [
+        "De platen vervormen het gesteente rondom de breuk. Bij doorschuiven komt een deel van de energie vrij als golven."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Langzame plaatbeweging",
+            "Plotselinge verschuiving over de breuk",
+            "Elastische vervorming rond de breuk",
+            "Golven bereiken de seismometer"
+          ],
+          "message": "De elastische vervorming bouwt op terwijl een breukdeel gedurende langere tijd vastzit."
+        }
+      ],
+      "hints": [
+        "Bedenk waar energie wordt opgeslagen voordat de grond trilt."
+      ]
+    },
+    {
+      "id": "06-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Op een seismogram begint de P-golf op 21 s en de S-golf op 29 s na het ingestelde referentietijdstip. Hoeveel seconden zitten tussen hun aankomsten?",
+      "answer": 8,
+      "solution": [
+        "Je trekt het vroege tijdstip af van het late: 29 − 21 = 8 s."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "s",
+      "feedback": [
+        {
+          "answer": 29,
+          "message": "29 s is gemeten vanaf het referentietijdstip. Voor de afstand is het verschil tussen de aankomsten nodig."
+        }
+      ],
+      "hints": [
+        "Beide aankomsten hebben hetzelfde nulpunt."
+      ]
+    },
+    {
+      "id": "06-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 3,
+      "question": "P- en S-golven bereiken een station met 15 s verschil. Neem hetzelfde rechte golfpad en constante snelheden van 6 km/s voor P en 3,6 km/s voor S aan. Bereken de padlengte in hele kilometers.",
+      "answer": 135,
+      "solution": [
+        "Het verschil per kilometer is $1/3{,}6 - 1/6 = 1/9$ s. Vermenigvuldig de 15 s verschil met 9 km/s voor 135 km."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 90,
+          "message": "15 s is het verschil tussen reistijden. Vermenigvuldigen met de P-snelheid werkt alleen met de reistijd van P zelf."
+        }
+      ],
+      "hints": [
+        "Vergelijk de tijden die beide golven over één kilometer doen."
+      ]
+    },
+    {
+      "id": "06-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Wat kun je in een vlak model afleiden uit één afstandsschatting vanaf een station, zonder informatie over de richting?",
+      "answer": "Een cirkel met het station als middelpunt",
+      "solution": [
+        "Met één vaste afstand en alle mogelijke richtingen krijg je een cirkel."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "choices": [
+        "Een cirkel met het station als middelpunt",
+        "Een lijn in de richting waarin de breuk loopt",
+        "Het punt waar de trilling de hoogste piek bereikt",
+        "Eén unieke coördinaat op de kaart"
+      ],
+      "feedback": [
+        {
+          "answer": "Eén unieke coördinaat op de kaart",
+          "message": "Alle punten op dezelfde afstand voldoen aan de stationsmeting."
+        }
+      ],
+      "hints": [
+        "Teken op een kaart alle punten op 10 km van één stip."
+      ]
+    },
+    {
+      "id": "06-008",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee aardbevingen verschillen precies twee eenheden in lokale magnitude. Een stap komt overeen met een factor tien in gecorrigeerde amplitude. Hoeveel keer zo groot is de gecorrigeerde amplitude van de grotere beving?",
+      "answer": 100,
+      "solution": [
+        "De factor is $10^2 = 100$."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 20,
+          "message": "Twee stappen betekenen twee opeenvolgende vermenigvuldigingen met tien."
+        }
+      ]
+    },
+    {
+      "id": "06-009",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Momentmagnitudes verschillen 2,0. Gebruik als oefenregel precies een factor 32 in energie per hele magnitudestap. Hoeveel keer zo groot is de geschatte uitgestraalde energie van de grotere beving?",
+      "answer": 1024,
+      "solution": [
+        "De vuistregel geeft $32\\times32 = 1024$. In werkelijkheid blijft dit een energieschatting."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "keer",
+      "feedback": [
+        {
+          "answer": 64,
+          "message": "De energiefactoren vermenigvuldigen per stap. Optellen zou bij deze schaal een te klein verschil geven."
+        }
+      ]
+    },
+    {
+      "id": "06-010",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een rechthoekig breukvlak van 200 km² verschoof gemiddeld 1,5 m. Gebruik een stijfheid van $30\\times10^9$ Pa. Geef het seismisch moment als geheel getal in eenheden van $10^{18}$ N m.",
+      "answer": 9,
+      "solution": [
+        "Het oppervlak is $2\\times10^8\\ \\mathrm{m^2}$. Vermenigvuldig met 1,5 m en daarna met de stijfheid. Dat geeft $9\\times10^{18}\\ \\mathrm{N\\,m}$."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "× 10¹⁸ N m",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "Zes volgt uit stijfheid maal oppervlakte. Voor het moment hoort ook de gemiddelde verschuiving in het product."
+        }
+      ],
+      "hints": [
+        "Eén vierkante kilometer bevat één miljoen vierkante meter."
+      ]
+    },
+    {
+      "id": "06-011",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee wijken liggen even ver van het epicentrum van één beving. Bewoners melden sterkere trillingen op slappe afzettingen dan op vaste rots. Welke conclusie past?",
+      "answer": "De lokale intensiteit kan verschillen bij dezelfde bronmagnitude.",
+      "solution": [
+        "De waarnemingen passen bij een verschil in lokale intensiteit. Onderzoek van de ondergrond kan helpen de oorzaak te toetsen."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "choices": [
+        "De lokale intensiteit kan verschillen bij dezelfde bronmagnitude.",
+        "De beving had een hogere bronmagnitude bij de slappe bodem.",
+        "S-golven arriveren bij de slappe bodem altijd vóór P-golven.",
+        "De wijk op rots moet dichter bij het hypocentrum liggen."
+      ],
+      "feedback": [
+        {
+          "answer": "De beving had een hogere bronmagnitude bij de slappe bodem.",
+          "message": "De magnitude heeft betrekking op de bron. Bodemcondities kunnen de lokale intensiteit veranderen."
+        }
+      ]
+    },
+    {
+      "id": "06-012",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een plaats ligt 98 km van de bron. Neem een S-snelheid van 3,5 km/s en een berichttijd van 7,5 s na het begin van de beving. Hoeveel seconden vóór de S-aankomst bereikt het bericht de plaats? Rond af op één decimaal.",
+      "answer": 20.5,
+      "solution": [
+        "De S-golf doet 28 s over de afstand. Het bericht bereikt de plaats na 7,5 s. Het verschil is 20,5 s."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "s",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 28,
+          "message": "28 s is de S-reistijd. Een deel daarvan is verstreken vóór het bericht aankomt."
+        }
+      ]
+    },
+    {
+      "id": "06-013",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welke uitspraak kan rechtstreeks uit een systeem voor aardbevingswaarschuwing volgen nadat de eerste P-golven zijn gemeten?",
+      "answer": "Sterke grondbeweging kan een plaats nog binnen seconden bereiken.",
+      "solution": [
+        "Het systeem detecteert een begonnen aardbeving. Het kan een inschatting geven van schudden op plekken die de sterkere golven nog moeten bereiken."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "choices": [
+        "Een actieve breuk kent voortaan geen sterke naschokken.",
+        "Komende maandag begint op deze plaats een beving.",
+        "De hele regio krijgt evenveel waarschuwingstijd.",
+        "Sterke grondbeweging kan een plaats nog binnen seconden bereiken."
+      ],
+      "feedback": [
+        {
+          "answer": "Komende maandag begint op deze plaats een beving.",
+          "message": "P-aankomsten zijn metingen aan een beving die al gaande is."
+        }
+      ]
+    },
+    {
+      "id": "06-014",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een gasstation meet opeens weinig zwaveldioxide terwijl de flank sneller vervormt. Welke controle heeft direct betrekking op de representativiteit van de gasmeting?",
+      "answer": "Controleer of de wind de gaspluim langs het station voerde.",
+      "solution": [
+        "Een station buiten de pluim kan weinig meten terwijl de totale uitstoot nauwelijks is veranderd."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "choices": [
+        "Meet hoe oud de losse aslagen aan de westkant zijn.",
+        "Controleer of de wind de gaspluim langs het station voerde.",
+        "Bereken de diameter van de krater op een oudere kaart.",
+        "Vergelijk het hoogteverschil tussen top en dal."
+      ],
+      "feedback": [
+        {
+          "answer": "Meet hoe oud de losse aslagen aan de westkant zijn.",
+          "message": "De ouderdom van as vertelt niets over de route van de huidige gaspluim."
+        }
+      ]
+    },
+    {
+      "id": "06-015",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Wat kan gebeuren wanneer opgeloste gassen uit magma vrijkomen tijdens opstijgen en taai magma de ontsnapping van de bellen vertraagt?",
+      "answer": "Gasdruk kan fragmentatie van het magma bevorderen.",
+      "solution": [
+        "Voor explosief gedrag kan drukopbouw belangrijk zijn. Hoe gemakkelijk gas ontsnapt hangt onder meer af van viscositeit en van verbindingen tussen bellen."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "choices": [
+        "De druk verdwijnt zodra de eerste bellen ontstaan.",
+        "De korst krijgt automatisch een hogere smelttemperatuur.",
+        "Gasdruk kan fragmentatie van het magma bevorderen.",
+        "De hoeveelheid gas wordt uitsluitend bepaald door het reliëf."
+      ],
+      "feedback": [
+        {
+          "answer": "De druk verdwijnt zodra de eerste bellen ontstaan.",
+          "message": "Het ontstaan van bellen geeft nog geen open route waardoor het gas kan ontsnappen."
+        }
+      ]
+    },
+    {
+      "id": "06-016",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Met dezelfde kijkrichting meet een station op dag 1 een afstand van 400,0 m tot een doel, op dag 5 een afstand van 400,6 m. Hoe groot is de gemiddelde afstandstoename per dag? Rond af op twee decimalen.",
+      "answer": 0.15,
+      "solution": [
+        "De afstand verandert 0,6 m in 4 dagen. In de gemeten richting is dat gemiddeld 0,15 m per dag."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "unit": "m per dag",
+      "tolerance": 0.001,
+      "feedback": [
+        {
+          "answer": 0.6,
+          "message": "0,6 m is de toename in het hele meettijdvak. Verdeel die over vier dagen."
+        }
+      ]
+    },
+    {
+      "id": "06-017",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een doel verplaatst in het eerste tijdvak 10 mm in 5 dagen en in het tweede 18 mm in 3 dagen. Met welke factor neemt het gemiddelde tempo toe? Rond af op één decimaal.",
+      "answer": 3.0,
+      "solution": [
+        "De twee tempo's zijn 2 en 6 mm per dag. De tweede waarde is 3,0 keer de eerste."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "unit": "keer",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 1.8,
+          "message": "De verplaatsingen horen bij verschillende meetduren. Bereken eerst het tempo per dag."
+        }
+      ]
+    },
+    {
+      "id": "06-018",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden de gebeurtenissen in de hoofdketen bij de zijwaartse explosie van Mount St. Helens op 18 mei 1980. Zet de vroegste eerst.",
+      "answer": [
+        "Aardbeving bij de vulkaan",
+        "Noordflank schuift af",
+        "Snelle drukontlasting",
+        "Zijwaartse explosie"
+      ],
+      "solution": [
+        "De aardbeving ging aan de afschuiving vooraf. Daardoor viel druk weg en kon heet gasrijk materiaal zijwaarts expanderen."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Aardbeving bij de vulkaan",
+            "Snelle drukontlasting",
+            "Zijwaartse explosie",
+            "Noordflank schuift af"
+          ],
+          "message": "Het bezwijken van de flank nam een deel van de belasting weg. Dat maakte snelle drukontlasting mogelijk."
+        }
+      ]
+    },
+    {
+      "id": "06-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Na zware regen stroomt een mengsel van water en oud vulkanisch puin door een dal. De top blijft rustig en er is geen verse as gemeten. Welke interpretatie past het best?",
+      "answer": "Een lahar kan ouder materiaal hebben herwerkt.",
+      "solution": [
+        "Het water-puinmengsel en de route door het dal passen bij een door regen opgewekte lahar."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "choices": [
+        "Een lahar kan ouder materiaal hebben herwerkt.",
+        "Een nieuwe lavastroom moet in de krater zijn begonnen.",
+        "Asval uit een nieuwe pluim verklaart de dalstroom.",
+        "De dalstroom bewijst vers magma aan het oppervlak."
+      ],
+      "feedback": [
+        {
+          "answer": "Een nieuwe lavastroom moet in de krater zijn begonnen.",
+          "message": "Water kan los materiaal van eerdere uitbarstingen mobiliseren zonder dat er nieuwe lava uitstroomt."
+        }
+      ]
+    },
+    {
+      "id": "06-020",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een geplooide kalksteenlaag bevat op verschillende plaatsen fossielen van zeedieren in hun oorspronkelijke afzettingsverband. Welke gevolgtrekking is het sterkst?",
+      "answer": "De laag werd afgezet in een marien milieu en is later vervormd.",
+      "solution": [
+        "De fossielen en hun sediment wijzen op een mariene afzetting. De plooi is jonger dan de betrokken laag."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "choices": [
+        "De plooi ontstond tegelijk met de fossielen.",
+        "De huidige hoogte is bekend uit de grootte van de fossielen.",
+        "Het zeeniveau veranderde precies evenveel als de huidige hoogte.",
+        "De laag werd afgezet in een marien milieu en is later vervormd."
+      ],
+      "feedback": [
+        {
+          "answer": "De plooi ontstond tegelijk met de fossielen.",
+          "message": "De fossielen werden opgenomen tijdens of kort na de afzetting. De latere vervorming plooide het bestaande pakket."
+        }
+      ]
+    },
+    {
+      "id": "06-021",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een laag heeft langs de plooien een lengte van 84 km. Horizontaal beslaat zij 63 km. Neem aan dat de oorspronkelijke laag horizontaal was en haar lengte bij het plooien gelijk bleef. Hoeveel kilometer verkorting volgt uit dit model?",
+      "answer": 21,
+      "solution": [
+        "De afgeleide beginbreedte is 84 km. De afname is 84 − 63 = 21 km."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 63,
+          "message": "63 km is de huidige breedte. Trek die af van de modelwaarde voor de oorspronkelijke breedte."
+        }
+      ]
+    },
+    {
+      "id": "06-022",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een doorsnede wordt gereconstrueerd op 120 km vóór vervorming en 90 km nu. Hoeveel procent van de oorspronkelijke breedte bedraagt de verkorting? Rond af op één decimaal.",
+      "answer": 25,
+      "solution": [
+        "De verkorting is 30 km van de oorspronkelijke 120 km. De verhouding van een kwart geeft 25,0 procent."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "unit": "procent",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 33.3,
+          "message": "Een deel van 30 km moet je vergelijken met de oorspronkelijke 120 km."
+        }
+      ]
+    },
+    {
+      "id": "06-023",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee punten naderen elkaar in een model gemiddeld 14 mm per jaar gedurende 6 miljoen jaar. Hoeveel kilometer naderen ze elkaar in dit model?",
+      "answer": 84,
+      "solution": [
+        "Vermenigvuldig 14 mm per jaar met 6 miljoen jaar. De uitkomst is 84 miljoen mm, oftewel 84 km."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 84000,
+          "message": "Eén miljoen millimeter is één kilometer. Daardoor geeft 1 mm per jaar in een miljoen jaar 1 km."
+        }
+      ]
+    },
+    {
+      "id": "06-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Gesteente beweegt 2,4 mm per jaar omhoog ten opzichte van zeeniveau. Erosie verwijdert tegelijk 1,7 mm per jaar van het oppervlak. Bereken de toename van de hoogte van het oppervlak per jaar. Rond af op één decimaal.",
+      "answer": 0.7,
+      "solution": [
+        "Trek de weggeërodeerde dikte af van de stijging van het gesteente. De hoogte neemt 0,7 mm per jaar toe."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "unit": "mm per jaar",
+      "tolerance": 0.01,
+      "feedback": [
+        {
+          "answer": 4.1,
+          "message": "Erosie werkt in dit budget tegengesteld aan de opheffing."
+        }
+      ]
+    },
+    {
+      "id": "06-025",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Over tien jaar bewegen meetpunten aan weerszijden van een bergketen horizontaal naar elkaar toe. Wat volgt uit deze gegevens alleen?",
+      "answer": "Er vindt in de meetperiode horizontale toenadering plaats.",
+      "solution": [
+        "Deze gegevens ondersteunen de richting en het tempo in het gemeten tijdvak. Uitspraken over grotere perioden of hoogte vragen extra gegevens."
+      ],
+      "topics": [
+        "mountain-building"
+      ],
+      "choices": [
+        "De top stijgt even snel als de punten elkaar naderen.",
+        "Er vindt in de meetperiode horizontale toenadering plaats.",
+        "Dezelfde snelheid gold sinds het begin van de botsing.",
+        "Vanaf nu kan erosie de top geen meter meer verlagen."
+      ],
+      "feedback": [
+        {
+          "answer": "De top stijgt even snel als de punten elkaar naderen.",
+          "message": "De meting betreft de horizontale component. Voor de hoogte heb je ook verticale beweging en afvoer nodig."
+        }
+      ]
+    },
+    {
+      "id": "06-026",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een onderzoeker noteert een lokale breuksprong van 12 voet. Gebruik 0,3048 m per voet. Hoeveel meter is dat? Rond af op één decimaal.",
+      "answer": 3.7,
+      "solution": [
+        "12 × 0,3048 m = 3,6576 m. Dat is afgerond 3,7 m."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "m",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 39.4,
+          "message": "De factor 0,3048 geeft meter per voet. Vermenigvuldig het aantal voet met deze factor."
+        }
+      ]
+    },
+    {
+      "id": "06-027",
+      "type": "order",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Orden deze stappen in het onderzoek naar de aardbeving van 1906 chronologisch, de vroegste eerst.",
+      "answer": [
+        "Aardbeving op de San Andreasbreuk",
+        "Rapport van de Lawson-commissie verschijnt",
+        "Reids bijdrage over het mechanisme verschijnt"
+      ],
+      "solution": [
+        "De gebeurtenissen vallen respectievelijk in 1906, 1908 en 1910."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "context": "De aardbeving vond plaats in april 1906. De commissie publiceerde het eerste deel van haar rapport in 1908 en Reids mechanische analyse stond in het tweede deel uit 1910.",
+      "feedback": [
+        {
+          "answer": [
+            "Aardbeving op de San Andreasbreuk",
+            "Reids bijdrage over het mechanisme verschijnt",
+            "Rapport van de Lawson-commissie verschijnt"
+          ],
+          "message": "Het eerste deel van de commissie verscheen in 1908. Reids tekst volgde in het tweede deel uit 1910."
+        }
+      ]
+    },
+    {
+      "id": "06-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Welk gegeven uit een onafhankelijke bron helpt een onderzoeker het beste toetsen dat de grote afschuiving van 18 mei 1980 aan de zijwaartse explosie voorafging?",
+      "answer": "Een reeks gedateerde beelden van de flank tijdens beide processen",
+      "solution": [
+        "Een reeks beelden met bekende volgorde of tijden kan de instorting en de daaropvolgende gerichte explosie apart vastleggen."
+      ],
+      "topics": [
+        "volcanoes"
+      ],
+      "choices": [
+        "Een lijst van alle vulkanen in de Cascades",
+        "Een hedendaags hoogteprofiel van een andere flank",
+        "Een reeks gedateerde beelden van de flank tijdens beide processen",
+        "Een foto van de vulkaan in 1970 zonder aanvullende tijdgegevens"
+      ],
+      "feedback": [
+        {
+          "answer": "Een foto van de vulkaan in 1970 zonder aanvullende tijdgegevens",
+          "message": "Een opname van jaren ervoor kan de vorm illustreren. Om de twee snelle gebeurtenissen te ordenen heb je tijdsresolutie tijdens de gebeurtenis nodig."
+        }
+      ]
+    },
+    {
+      "id": "06-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Station D leest een P-aankomst op 29 s en een S-aankomst op 35 s. Neem gelijke rechte paden bij P = 5 km/s en S = 2,5 km/s. Hoe ver ligt de bron volgens dit model van D?",
+      "answer": 30,
+      "solution": [
+        "Per kilometer komt er 0,2 s verschil bij. Het gemeten verschil van 6 s levert 30 km op."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 15,
+          "message": "Vermenigvuldig het verschil met de afstand per seconde aankomstverschil. Die factor is hier 5 km/s."
+        }
+      ]
+    },
+    {
+      "id": "06-030",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee stations liggen 48 km uit elkaar op een oost-westlijn. Een kandidaatbron ligt op 30 km van elk station. Bereken de loodrechte afstand tot de lijn door de stations.",
+      "answer": 18,
+      "solution": [
+        "Het midden ligt 24 km van elk station. De andere rechthoekszijde is $\\sqrt{30^2-24^2}=18$ km."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 6,
+          "message": "De afstand tot het midden en de loodrechte afstand zijn rechthoekszijden. Gebruik kwadraten."
+        }
+      ]
+    },
+    {
+      "id": "06-031",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Twee stations geven twee mogelijke bronposities, op 20 km noord en 20 km zuid van de lijn door beide stations. De derde meting geeft 10 km afstand. Wat doe je?",
+      "answer": "Kies de noordelijke kandidaat, die ligt op 10 km van C.",
+      "solution": [
+        "C heeft dezelfde oostcoördinaat als de kandidaten. De afstanden zijn daarom het verschil in noordcoördinaat: 10 en 50 km."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "context": "De twee kandidaten liggen op hetzelfde punt in de oost-westrichting. Ook het derde station C ligt op die oostcoördinaat, op 30 km ten noorden van de lijn.",
+      "choices": [
+        "Plaats de bron bij station C zelf.",
+        "Kies de kandidaat die het laatst op de kaart is getekend.",
+        "Kies de zuidelijke kandidaat, want die heeft de kleinste noordcoördinaat.",
+        "Kies de noordelijke kandidaat, die ligt op 10 km van C."
+      ],
+      "feedback": [
+        {
+          "answer": "Plaats de bron bij station C zelf.",
+          "message": "Een afstand van 10 km plaatst de bron op een cirkel rond C, niet bij het station."
+        }
+      ]
+    },
+    {
+      "id": "06-032",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een station geeft 9 s tussen P en S, met maximaal 2 s afleesfout op dat verschil. De modelafstand neemt per seconde verschil met 5 km toe. Hoe groot is de bovenste afstandsgrens?",
+      "answer": 55,
+      "solution": [
+        "Het verschil kan oplopen tot 11 s. De maximale modelafstand is dan 55 km."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "unit": "km",
+      "feedback": [
+        {
+          "answer": 45,
+          "message": "45 km hoort bij de centrale schatting. Gebruik voor de bovengrens het grootst mogelijke tijdsverschil."
+        }
+      ]
+    },
+    {
+      "id": "06-033",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Station C blijft bij meerdere onafhankelijk gelokaliseerde bevingen een groter aankomstverschil geven dan je eenvoudige model voorspelt. Controle van de signalen bevestigt de gekozen aankomsten. Welke stap past nu?",
+      "answer": "Onderzoek een afwijkende snelheid langs paden naar C.",
+      "solution": [
+        "Een terugkerende afwijking voor vergelijkbare paden kan wijzen op een inadequaat snelheidsmodel. Test dat met meer bronnen en vergelijk ook de timing van C met andere stations."
+      ],
+      "topics": [
+        "earthquakes"
+      ],
+      "choices": [
+        "Vervang alle P-aankomsten door hun grootste pieken.",
+        "Onderzoek een afwijkende snelheid langs paden naar C.",
+        "Neem voortaan aan dat de grootste tijd altijd de beste is.",
+        "Maak de afleesfout bij alle andere stations per definitie nul."
+      ],
+      "feedback": [
+        {
+          "answer": "Vervang alle P-aankomsten door hun grootste pieken.",
+          "message": "De eerste plausibele aankomst is bij deze controle juist bevestigd. Een grotere latere piek kan een ander golfstadium zijn."
+        }
+      ]
+    },
+    {
+      "id": "06-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Twee kandidaatbronnen liggen symmetrisch aan weerszijden van de lijn tussen stations A en B. Stel een toetsbare vraag over een vierde station en beschrijf hoe je uit de meetnauwkeurigheid afleidt of het de twee bronposities kan onderscheiden.",
+      "answer": "Kies een plek buiten de middelloodlijn tussen de kandidaten, bereken voor beide een voorspeld P-S-verschil met een expliciet snelheidsmodel en toets of de voorspelde meetintervallen uiteenliggen.",
+      "solution": [
+        "Je kunt bijvoorbeeld onderzoeken of een station vlak bij de noordelijke kandidaat beide locaties onderscheidt. Voorspel voor beide locaties de reistijdverschillen. Teken intervallen die de afleesfout omvatten. Als ze ruim uit elkaar liggen, kan het station in dit model tussen de twee kandidaten onderscheiden."
+      ],
+      "topics": [
+        "earthquakes"
+      ]
+    }
+  ]
+}

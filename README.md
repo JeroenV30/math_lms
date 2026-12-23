@@ -23,14 +23,14 @@ Elk domein heeft een moduleplan; uitgewerkte modules hebben lessen, oefeningen e
 | Geschiedenis | 23 van 23 | 184 | 772 | 345 | 359 | 221 |
 | Natuurkunde & chemie | 25 van 25 | 200 | 838 | 375 | 86 | 71 |
 | Biologie | 3 van 21 | 24 | 101 | 45 | 21 | 20 |
-| Aarde & ruimte | 5 van 17 | 40 | 169 | 75 | 29 | 22 |
+| Aarde & ruimte | 8 van 17 | 64 | 269 | 120 | 36 | 27 |
 | Mens & maatschappij | 4 van 18 | 32 | 135 | 60 | 24 | 22 |
 | Taal & communicatie | 3 van 20 | 24 | 103 | 45 | 15 | 7 |
 | Filosofie | 3 van 18 | 24 | 100 | 45 | 14 | 20 |
 | Technologie & informatica | 3 van 18 | 24 | 101 | 45 | 15 | 11 |
 | Kunst & cultuur | 3 van 20 | 24 | 101 | 45 | 10 | 4 |
 
-Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de zeven kennisdomeinen in opbouw staan nog 108 modules in het cursusplan.
+Het eerste deel is in alle tien kennisdomeinen beschikbaar. Voor de zeven kennisdomeinen in opbouw staan nog 105 modules in het cursusplan.
 Het [bouwplan voor de kennisdomeinen](docs/BOUWPLAN.md) beschrijft de volgorde en de afgeronde onderdelen.
 
 ### Toepassingen

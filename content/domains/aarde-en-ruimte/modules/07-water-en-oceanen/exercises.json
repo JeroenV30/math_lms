@@ -1,0 +1,889 @@
+{
+  "exercises": [
+    {
+      "id": "07-001",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een lijnpeiling geeft 4.575 vadem, een volgende 4.475 vadem. Een vadem is 1,8288 m. Hoe groot is het verschil, afgerond op hele meters?",
+      "answer": 183,
+      "hints": [
+        "Bereken eerst het verschil in vadem."
+      ],
+      "solution": [
+        "Het verschil is 100 vadem. Dat geeft $100 \\times 1{,}8288 \\approx 183\\ \\mathrm{m}$."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 100,
+          "message": "Het verschil van 100 staat in vadem. Reken het nog om naar meters."
+        }
+      ]
+    },
+    {
+      "id": "07-002",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Waarom kan een peillengte groter zijn dan de verticale afstand tussen schip en bodem?",
+      "answer": "De lijn buigt onder invloed van stroming zijwaarts.",
+      "hints": [
+        "Vergelijk een schuine en een verticale verbindingslijn."
+      ],
+      "solution": [
+        "Een schuine of gebogen meetlijn kan meer lengte vragen dan een verticale lijn."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "Het gewicht maakt het zeewater tijdelijk minder dicht.",
+        "De bemanning noemt verschillende eenheden voor dezelfde peiling.",
+        "De lijn buigt onder invloed van stroming zijwaarts.",
+        "De bodem wordt bij elke herhaling iets samengedrukt."
+      ],
+      "feedback": [
+        {
+          "answer": "De bemanning noemt verschillende eenheden voor dezelfde peiling.",
+          "message": "Zolang de eenheden correct worden omgerekend, bepaalt de keuze van de eenheid de fysieke afstand niet."
+        }
+      ]
+    },
+    {
+      "id": "07-003",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een stroomgebied krijgt in een week 43 mm neerslag. De verdamping bedraagt 12 mm en de rivierafvoer 25 mm, beide als waterlaag over het gebied. Er zijn geen andere waterstromen. Bereken de voorraadverandering in hele millimeters.",
+      "answer": 6,
+      "hints": [
+        "Trek beide uitgaande termen af."
+      ],
+      "solution": [
+        "Er blijft 43 − 12 − 25 = 6 mm over in het gebied."
+      ],
+      "topics": [
+        "water-cycle"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 18,
+          "message": "18 mm blijft over als je alleen de rivierafvoer aftrekt. Verdamping voert ook water af."
+        }
+      ]
+    },
+    {
+      "id": "07-004",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "In één maand krijgt een gebied 62 mm neerslag en verdampt er 27 mm. De voorraad stijgt met 9 mm. Hoe groot is de rivierafvoer als equivalente waterlaag, wanneer dit de enige overige post in de balans is?",
+      "answer": 26,
+      "hints": [
+        "Een deel van het water dat overblijft na verdamping gaat naar de voorraad."
+      ],
+      "solution": [
+        "Van de 62 mm blijft na verdamping 35 mm over. Hiervan wordt 9 mm opgeslagen en 26 mm afgevoerd."
+      ],
+      "topics": [
+        "water-cycle"
+      ],
+      "unit": "mm",
+      "feedback": [
+        {
+          "answer": 35,
+          "message": "35 mm is de neerslag min verdamping. Daar zit de voorraadtoename nog bij."
+        }
+      ]
+    },
+    {
+      "id": "07-005",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een regenbui geeft gemiddeld 14 mm neerslag op een gebied van 7 km². Hoeveel kubieke meter water valt binnen de grens van het gebied?",
+      "answer": 98000,
+      "hints": [
+        "1 mm op 1 km² geeft 1.000 m³."
+      ],
+      "solution": [
+        "Per millimeter op 7 km² valt 7.000 m³. Veertienmaal die hoeveelheid is 98.000 m³."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "m³",
+      "feedback": [
+        {
+          "answer": 98,
+          "message": "De factoren 14 en 7 geven samen 98. Voor deze eenheden hoort daar nog een factor 1.000 bij."
+        }
+      ]
+    },
+    {
+      "id": "07-006",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Bij één stuw is het debiet gedurende 15 minuten constant 8 m³/s. Welk volume gaat tijdens die periode over de stuw?",
+      "answer": 7200,
+      "hints": [
+        "Schrijf de duur in seconden."
+      ],
+      "solution": [
+        "15 minuten zijn 900 seconden. In die tijd passeert 900 × 8 = 7.200 m³."
+      ],
+      "topics": [
+        "water-cycle"
+      ],
+      "unit": "m³",
+      "feedback": [
+        {
+          "answer": 120,
+          "message": "120 zou volgen als de duur 15 seconden was. Het debiet is per seconde gegeven."
+        }
+      ]
+    },
+    {
+      "id": "07-007",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Wat gebeurt er met het zoutgehalte van een stilstaand bakje modelzeewater als zuiver water verdampt en er verder niets in of uit gaat?",
+      "answer": "Het stijgt doordat er minder water overblijft per gram zout.",
+      "hints": [
+        "Vergelijk de teller en het totaal in g/kg."
+      ],
+      "solution": [
+        "De zoutmassa blijft gelijk terwijl de massa van de oplossing afneemt. Daardoor komen er meer gram zout per kilogram oplossing."
+      ],
+      "topics": [
+        "water-cycle"
+      ],
+      "choices": [
+        "Het daalt doordat de vloeistof afkoelt.",
+        "Het stijgt doordat er minder water overblijft per gram zout.",
+        "Het blijft gelijk doordat de zoutmassa gelijk blijft.",
+        "Het wordt bepaald door de vorm van het wateroppervlak."
+      ],
+      "feedback": [
+        {
+          "answer": "Het blijft gelijk doordat de zoutmassa gelijk blijft.",
+          "message": "Een gelijkblijvende zoutmassa kan samengaan met een veranderend zoutgehalte. Kijk ook naar de kleinere massa van de hele oplossing."
+        }
+      ]
+    },
+    {
+      "id": "07-008",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Zet een mogelijke route van een waterdeeltje van zee via de lucht en de grond terug in een logische volgorde.",
+      "answer": [
+        "Verdamping uit zee",
+        "Vorming van een druppel in de lucht",
+        "Neerslag op land",
+        "Infiltratie in de bodem"
+      ],
+      "hints": [
+        "Denk aan de toestand waarin het water de zee verlaat."
+      ],
+      "solution": [
+        "Het water komt als waterdamp in de lucht, wordt een druppel, valt op land en kan daarna in de bodem trekken."
+      ],
+      "topics": [
+        "water-cycle"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Vorming van een druppel in de lucht",
+            "Verdamping uit zee",
+            "Neerslag op land",
+            "Infiltratie in de bodem"
+          ],
+          "message": "Een druppel in de lucht kan pas uit deze damp ontstaan nadat het water is verdampt."
+        }
+      ]
+    },
+    {
+      "id": "07-009",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 1,
+      "question": "Een monster van 5 kg zeewater bevat 33 g opgeloste stoffen per kilogram. Hoeveel gram opgeloste stoffen zitten in het hele monster?",
+      "answer": 165,
+      "hints": [
+        "Vermenigvuldig de gegeven concentratie met de massa."
+      ],
+      "solution": [
+        "Vijf kilogram bevat vijfmaal 33 g, dus 165 g."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "g",
+      "feedback": [
+        {
+          "answer": 33,
+          "message": "33 g is de hoeveelheid per kilogram. Het monster bevat vijf kilogram."
+        }
+      ]
+    },
+    {
+      "id": "07-010",
+      "type": "decimal",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je mengt 3 kg water van 34 g/kg met 2 kg zoet water van 0 g/kg. Hoeveel gram opgelost zout per kilogram bevat het mengsel? Rond af op één decimaal.",
+      "answer": 20.4,
+      "hints": [
+        "Bereken eerst hoeveel zout je in de bak brengt."
+      ],
+      "solution": [
+        "De zoutmassa is 102 g en de totale massa is 5 kg. Dat geeft 20,4 g/kg."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "g/kg",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 34,
+          "message": "De hoeveelheid zout blijft gelijk, maar wordt verdeeld over vijf kilogram oplossing."
+        }
+      ]
+    },
+    {
+      "id": "07-011",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een gekalibreerd volume van 2,00 L zeewater heeft een massa van 2,05 kg. Gebruik 1 L = 0,001 m³. Bereken de dichtheid, afgerond op hele kilogrammen per kubieke meter.",
+      "answer": 1025,
+      "hints": [
+        "Zet het volume om vóór je deelt."
+      ],
+      "solution": [
+        "2,00 L is 0,00200 m³. De dichtheid is 2,05 gedeeld door 0,00200, dus 1.025 kg/m³."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "kg/m³",
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "Delen door 2 geeft ongeveer 1 kg per liter. De gevraagde eenheid is kilogram per kubieke meter."
+        }
+      ]
+    },
+    {
+      "id": "07-012",
+      "type": "numeric",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Je vergelijkt bij gelijke referentiedruk een monster van 1.026 kg/m³ met een monster van 1.022 kg/m³. Welk massaverschil meet je bij precies één liter van elk monster? Geef het verschil in hele grammen.",
+      "answer": 4,
+      "hints": [
+        "Eén liter is een duizendste kubieke meter."
+      ],
+      "solution": [
+        "Het verschil is 4 kg/m³. Per liter is dat 0,004 kg, dus 4 g."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "g",
+      "feedback": [
+        {
+          "answer": 4000,
+          "message": "4.000 g geldt voor één kubieke meter. Je neemt daarvan een duizendste."
+        }
+      ]
+    },
+    {
+      "id": "07-013",
+      "type": "choice",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Een oceaanlaag koelt af en wordt tegelijk zoeter. Welke conclusie over de dichtheid bij dezelfde druk is gerechtvaardigd voordat de grootte van de effecten bekend is?",
+      "answer": "De dichtheid kan toenemen of afnemen.",
+      "hints": [
+        "Bepaal voor beide veranderingen afzonderlijk het verwachte effect."
+      ],
+      "solution": [
+        "Bij gewoon zeewater werken afkoeling en verzoeting tegengesteld op de dichtheid. Het netto effect hangt af van hun grootte."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "choices": [
+        "De dichtheid neemt toe zodra de laag kouder wordt.",
+        "De dichtheid blijft gelijk zolang druk niet verandert.",
+        "De dichtheid neemt af zodra het zoutgehalte daalt.",
+        "De dichtheid kan toenemen of afnemen."
+      ],
+      "feedback": [
+        {
+          "answer": "De dichtheid neemt toe zodra de laag kouder wordt.",
+          "message": "Afkoeling kan de dichtheid verhogen, maar de verzoeting werkt bij gelijke druk de andere kant op."
+        }
+      ]
+    },
+    {
+      "id": "07-014",
+      "type": "order",
+      "mode": "guided",
+      "difficulty": 2,
+      "question": "Rangschik in een stabiel model met gelijke referentiedruk deze drie dichtheden van boven naar beneden.",
+      "answer": [
+        "1021 kg/m³",
+        "1024 kg/m³",
+        "1028 kg/m³"
+      ],
+      "hints": [
+        "Welke laag is per kubieke meter het lichtst?"
+      ],
+      "solution": [
+        "De laag met de kleinste dichtheid bevindt zich boven de dichtere lagen."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "1024 kg/m³",
+            "1021 kg/m³",
+            "1028 kg/m³"
+          ],
+          "message": "Bij gelijke referentiedruk hoort de laag van 1.021 kg/m³ boven die van 1.024 kg/m³ in dit model."
+        }
+      ]
+    },
+    {
+      "id": "07-015",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een drijver gaat in 5 uur netto 5,4 km naar het noorden. Hoe groot is zijn gemiddelde noordelijke snelheid? Rond af op twee decimalen in meter per seconde.",
+      "answer": 0.3,
+      "hints": [
+        "Zet zowel de afstand als de tijd om."
+      ],
+      "solution": [
+        "De drijver verplaatst zich 5.400 m in 18.000 seconden. De verhouding is 0,30 m/s."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "m/s",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 1.08,
+          "message": "1,08 is de snelheid in km/h. Voor m/s deel je die waarde door 3,6."
+        }
+      ]
+    },
+    {
+      "id": "07-016",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De GPS-posities van een drijver aan het begin en einde van een getijcyclus liggen vrijwel op dezelfde plek. Wat volgt alleen uit die twee posities?",
+      "answer": "De netto verplaatsing was klein.",
+      "hints": [
+        "Een netto verandering vraagt alleen om een begin- en eindpunt."
+      ],
+      "solution": [
+        "De begin- en eindposities begrenzen de netto verplaatsing. De afgelegde route kan lang zijn."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "In die cyclus stond het water vrijwel stil.",
+        "De netto verplaatsing was klein.",
+        "Het water bewoog noordwaarts met vaste snelheid.",
+        "De drijver bewoog precies eenmaal heen en terug."
+      ],
+      "feedback": [
+        {
+          "answer": "In die cyclus stond het water vrijwel stil.",
+          "message": "De drijver kan tussen die twee tijdstippen ver weg zijn geweest."
+        }
+      ]
+    },
+    {
+      "id": "07-017",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Op het zuidelijk halfrond waait de wind in de richting van het oosten. Het ideale Ekmanmodel geldt. Welke richting heeft het netto transport door de windgedreven laag?",
+      "answer": "Noord",
+      "hints": [
+        "Teken eerst een pijl voor de wind."
+      ],
+      "solution": [
+        "Kijk naar het oosten. Op het zuidelijk halfrond ligt het transport in dit model links van de windrichting, dus naar het noorden."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "choices": [
+        "Oost",
+        "West",
+        "Zuid",
+        "Noord"
+      ],
+      "feedback": [
+        {
+          "answer": "Zuid",
+          "message": "Zuid ligt rechts wanneer je naar het oosten kijkt. Op het zuidelijk halfrond gebruik je links."
+        }
+      ]
+    },
+    {
+      "id": "07-018",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "De oostelijke snelheidscomponent van een drijver was constant 0,25 m/s over een meetinterval van 4 uur. Hoe groot was de oostelijke verplaatsing in kilometer? Rond af op één decimaal.",
+      "answer": 3.6,
+      "hints": [
+        "Vermenigvuldig de snelheid met de duur in seconden."
+      ],
+      "solution": [
+        "Vier uur is 14.400 seconden. De verplaatsing is 3.600 m, dus 3,6 km."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "km",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 1,
+          "message": "0,25 maal 4 gebruikt uren bij een snelheid per seconde. Zet eerst de tijd om."
+        }
+      ]
+    },
+    {
+      "id": "07-019",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Langs een rechte kust wijst het netto transport van oppervlakkig water langdurig naar zee. Wat kan de continuïteit van de waterbeweging op deze plek verklaren?",
+      "answer": "Dieper water kan het afgevoerde water aanvullen.",
+      "hints": [
+        "Vraag waar het vervangende water vandaan kan komen."
+      ],
+      "solution": [
+        "Wanneer water langs het oppervlak wordt afgevoerd, kan het aangevuld worden door opwelling."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "choices": [
+        "Dieper water kan het afgevoerde water aanvullen.",
+        "Warm oppervlaktewater moet ter plaatse verdampen.",
+        "De diepe stroming stopt zodra het water aan de kust afkoelt.",
+        "De wind kan voortaan alleen nog naar land waaien."
+      ],
+      "feedback": [
+        {
+          "answer": "Warm oppervlaktewater moet ter plaatse verdampen.",
+          "message": "Door verdamping verlaat nog meer vloeibaar water het vak. Verdamping vult de wegstromende laag niet aan."
+        }
+      ]
+    },
+    {
+      "id": "07-020",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "In een vereenvoudigd kustvak wordt per minuut 600 m³ oppervlaktewater naar zee afgevoerd en stroomt per minuut 150 m³ vanaf de zijkant binnen. De watervoorraad blijft gelijk. Hoeveel kubieke meter per minuut moet van onderaf binnenkomen?",
+      "answer": 450,
+      "hints": [
+        "Gebruik een waterbalans met twee toevoerroutes."
+      ],
+      "solution": [
+        "De aanvoer moet 600 m³/min bedragen. Na aftrek van de laterale 150 m³/min blijft 450 m³/min over."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "m³/min",
+      "feedback": [
+        {
+          "answer": 750,
+          "message": "De zijdelingse toevoer dekt al een deel van het verlies en moet dus worden afgetrokken van de benodigde totale toevoer."
+        }
+      ]
+    },
+    {
+      "id": "07-021",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een watermassa beweegt in een rekenmodel 180 km met een snelheid van 0,05 m/s. Gebruik 86.400 seconden per dag. Hoe lang is de reistijd in dagen? Rond af op één decimaal.",
+      "answer": 41.7,
+      "hints": [
+        "Reken eerst uit hoeveel seconden de route duurt."
+      ],
+      "solution": [
+        "De tijd is 180.000 m gedeeld door 0,05 m/s, ofwel 3.600.000 s. Dat is 41,7 dagen."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "dagen",
+      "tolerance": 0.05,
+      "feedback": [
+        {
+          "answer": 3.6,
+          "message": "3,6 hoort hier bij het aantal miljoenen seconden. Om dagen te krijgen deel je het aantal seconden door 86.400."
+        }
+      ]
+    },
+    {
+      "id": "07-022",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Op twee plaatsen komt op dezelfde diepte een laag met vergelijkbare temperatuur en zoutgehalte voor. Welke aanvulling helpt het meest om transport tussen die plaatsen van een toevallige gelijkenis te onderscheiden?",
+      "answer": "Tussenliggende profielen en metingen van stromingsrichting op diepte.",
+      "hints": [
+        "Zoek een meting die iets zegt over de verbinding tussen de plekken."
+      ],
+      "solution": [
+        "Tussenliggende profielen kunnen de ruimtelijke aansluiting tonen. Stromingsmetingen voegen informatie over een mogelijke route toe."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "Een meting van de schaal waarop de kaart is gedrukt.",
+        "Een thermometerwaarde aan het oppervlak op één plaats.",
+        "Tussenliggende profielen en metingen van stromingsrichting op diepte.",
+        "Een extra zoutmeting in één van de oorspronkelijke monsters."
+      ],
+      "feedback": [
+        {
+          "answer": "Een extra zoutmeting in één van de oorspronkelijke monsters.",
+          "message": "Een preciezere zoutwaarde op één plek geeft nog geen route of stromingsrichting."
+        }
+      ]
+    },
+    {
+      "id": "07-023",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Bij vorming van zee-ijs komt een deel van het zout uit het bevriezende water in het omringende vloeibare water terecht. Welk effect heeft dat extra zout op zichzelf, bij gelijkblijvende druk en temperatuur?",
+      "answer": "De laag wordt dichter.",
+      "hints": [
+        "Houd temperatuur en druk constant zoals in de vraag."
+      ],
+      "solution": [
+        "Het zoutgehalte neemt toe, en daarmee bij deze vergelijking ook de dichtheid."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "choices": [
+        "De laag zet uit en wordt minder dicht.",
+        "De laag wordt dichter.",
+        "De druk op iedere diepte wordt gelijk.",
+        "Het zout verdwijnt uit de vloeibare laag."
+      ],
+      "feedback": [
+        {
+          "answer": "De laag zet uit en wordt minder dicht.",
+          "message": "Bij normaal zeewater geeft meer opgeloste stof onder gelijke omstandigheden een hogere dichtheid."
+        }
+      ]
+    },
+    {
+      "id": "07-024",
+      "type": "decimal",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een gemodelleerde waterstroom is 10 km breed en 300 m dik. Alle water stroomt er loodrecht doorheen met 0,20 m/s. Bereken het transport in sverdrup (1 Sv = 1 miljoen m³/s). Rond af op twee decimalen.",
+      "answer": 0.6,
+      "hints": [
+        "Bereken met een breedte van 10.000 m."
+      ],
+      "solution": [
+        "Het vlak heeft een oppervlak van 3.000.000 m². Bij 0,20 m/s gaat er 600.000 m³/s door, ofwel 0,60 Sv."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "Sv",
+      "tolerance": 0.005,
+      "feedback": [
+        {
+          "answer": 0.0006,
+          "message": "Deze uitkomst past bij een breedte van 10 m. Zet kilometer om naar meter."
+        }
+      ]
+    },
+    {
+      "id": "07-025",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Door een dwarsvlak in een bekken stroomt in de bovenlaag 9 Sv noordwaarts en op diepte 7 Sv zuidwaarts. Er zijn geen andere bijdragen. Geef het netto transport in hele Sv, met noordwaarts als positief.",
+      "answer": 2,
+      "hints": [
+        "Geef het zuidwaartse transport een minteken."
+      ],
+      "solution": [
+        "De bijdragen hebben tegengestelde tekens. Netto is het transport 9 − 7 = 2 Sv naar het noorden."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "Sv",
+      "feedback": [
+        {
+          "answer": 16,
+          "message": "16 Sv is de som van de groottes. Tegengestelde bijdragen trekken in een netto balans van elkaar af."
+        }
+      ]
+    },
+    {
+      "id": "07-026",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een watermassa ontvangt een stof uit luchtcontact en behoudt die daarna bij benadering, afgezien van menging. Welke conclusie is gerechtvaardigd als verderop in het bekken dezelfde stof in een diepe laag wordt aangetroffen?",
+      "answer": "De stof vormt een aanwijzing voor eerdere uitwisseling met oppervlaktewater.",
+      "hints": [
+        "Vergelijk bewijs voor herkomst met bewijs voor een exacte route."
+      ],
+      "solution": [
+        "Een dergelijke stof kan vroegere verbinding met het oppervlak helpen aantonen. Voor een route zijn aanvullende tracers en stroomgegevens nodig."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "De stof vormt een aanwijzing voor eerdere uitwisseling met oppervlaktewater.",
+        "De gemeten hoeveelheid legt één unieke route naar de diepte vast.",
+        "Het monster bewijst dat alle water op die diepte dezelfde leeftijd heeft.",
+        "De concentratie geeft rechtstreeks de lokale stroomsnelheid."
+      ],
+      "feedback": [
+        {
+          "answer": "De gemeten hoeveelheid legt één unieke route naar de diepte vast.",
+          "message": "Menging en verschillende routes kunnen bij hetzelfde eindmonster uitkomen."
+        }
+      ]
+    },
+    {
+      "id": "07-027",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een verticale echo arriveert 8 seconden na uitzending. De geluidssnelheid is in het model 1.500 m/s. Hoe diep ligt de bodem?",
+      "answer": 6000,
+      "hints": [
+        "De tijd van het signaal telt de heen- en terugweg."
+      ],
+      "solution": [
+        "De puls is 4 seconden onderweg van oppervlak naar bodem, dus de diepte is 4 × 1.500 = 6.000 m."
+      ],
+      "topics": [
+        "scale"
+      ],
+      "unit": "m",
+      "feedback": [
+        {
+          "answer": 12000,
+          "message": "12.000 m is de totale afstand van de puls. De diepte is de helft daarvan."
+        }
+      ]
+    },
+    {
+      "id": "07-028",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een thermometer komt bij een oceaanstation gebroken boven. Wat kun je rechtstreeks uit die waarneming concluderen?",
+      "answer": "Die poging levert geen betrouwbare bodemtemperatuur.",
+      "hints": [
+        "Maak onderscheid tussen de toestand van de thermometer en die van het water."
+      ],
+      "solution": [
+        "Het instrument heeft bij deze poging geen bruikbare temperatuurwaarde opgeleverd."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "Het water aan de bodem was kouder dan voorspeld.",
+        "De druk op die plek was twee keer de verwachte druk.",
+        "Die poging levert geen betrouwbare bodemtemperatuur.",
+        "De peildiepte is noodzakelijk groter dan de touwlengte."
+      ],
+      "feedback": [
+        {
+          "answer": "Het water aan de bodem was kouder dan voorspeld.",
+          "message": "Zonder een bruikbare waarde kun je aan die thermometer niet zien of het water kouder was."
+        }
+      ]
+    },
+    {
+      "id": "07-029",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 2,
+      "question": "Een meetboei meldt op dag 0 een profiel en daarna om de 10 dagen een volgend profiel. Alle profielen komen binnen. Hoeveel profielen zijn er tot en met dag 40, inclusief het profiel van dag 0?",
+      "answer": 5,
+      "hints": [
+        "Tel de meetpunten, inclusief beide uiteinden."
+      ],
+      "solution": [
+        "De meetdagen zijn 0, 10, 20, 30 en 40. Dat geeft vijf profielen."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "unit": "profielen",
+      "feedback": [
+        {
+          "answer": 4,
+          "message": "Vier telt het aantal tijdvakken van tien dagen. Door dag 0 mee te tellen krijg je vijf profielen."
+        }
+      ]
+    },
+    {
+      "id": "07-030",
+      "type": "choice",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Een onderzoeker vindt een hogere gemiddelde temperatuur in een latere verzameling oceaanprofielen. De boeien bemonsterden toen vooral een gebied dat van zichzelf al warmer was. Welke aanpassing toetst een verandering door de tijd beter?",
+      "answer": "Gemiddelden vergelijken op overlappende locaties, diepten en seizoenen.",
+      "hints": [
+        "Maak de verdeling van de gekozen waarnemingen vergelijkbaar."
+      ],
+      "solution": [
+        "Met vergelijkbare locaties, diepten en seizoenen verminder je de invloed van een verandering van meetdekking."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "Alleen de hoogste temperatuur per jaar vergelijken.",
+        "Gemiddelden vergelijken op overlappende locaties, diepten en seizoenen.",
+        "De aantallen boeien gelijk maken, ongeacht hun positie.",
+        "Alleen de warmste meetlocatie van de latere reeks gebruiken."
+      ],
+      "feedback": [
+        {
+          "answer": "De aantallen boeien gelijk maken, ongeacht hun positie.",
+          "message": "Evenveel waarnemingen in twee ongelijksoortige gebieden lossen selectiebias niet op."
+        }
+      ]
+    },
+    {
+      "id": "07-031",
+      "type": "numeric",
+      "mode": "independent",
+      "difficulty": 3,
+      "question": "Twee waterlagen met zoutgehalten van 30 en 36 g/kg vormen samen een mengsel van 33 g/kg. Neem zoutmassa als behouden en ga uit van slechts twee bronlagen. Hoeveel massaprocent van het mengsel komt uit de zoute laag? Rond af op hele procenten.",
+      "answer": 50,
+      "hints": [
+        "Vergelijk de toename boven de minst zoute laag met het verschil tussen de bronnen."
+      ],
+      "solution": [
+        "Het mengsel ligt 3 g/kg boven de zoete laag. Het totale verschil is 6 g/kg, zodat 3/6 of 50% uit de zoute laag komt."
+      ],
+      "topics": [
+        "oceans"
+      ],
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 92,
+          "message": "Delen door 36 vergelijkt absolute zoutgehalten. Voor het mengaandeel kijk je naar verschillen ten opzichte van de minst zoute laag."
+        }
+      ]
+    },
+    {
+      "id": "07-032",
+      "type": "choice",
+      "mode": "challenge",
+      "difficulty": 4,
+      "question": "Een kuststrook wordt tegelijk kouder en zouter. Voor de verandering was water op 50 m diepte al kouder en zouter dan het oppervlaktewater. Welke conclusie past het best?",
+      "answer": "Opwelling past bij het gecombineerde signaal. Een langsstroom blijft mogelijk.",
+      "hints": [
+        "Welke verklaringen voeren water met andere eigenschappen aan?"
+      ],
+      "solution": [
+        "Water uit een diepere laag kan het gezamenlijke signaal geven. Een horizontale aanvoer van vergelijkbaar water kan ook beide veranderingen leveren."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "choices": [
+        "Plaatselijke afkoeling verklaart op zichzelf beide veranderingen.",
+        "Opwelling verklaart beide veranderingen en langsstroming valt af.",
+        "De richting van het getij staat vast door de verandering in zoutgehalte.",
+        "Opwelling past bij het gecombineerde signaal. Een langsstroom blijft mogelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Opwelling verklaart beide veranderingen en langsstroming valt af.",
+          "message": "De lokale overeenkomst met dieper water sluit aanvoer van soortgelijk water langs de kust nog niet uit."
+        }
+      ]
+    },
+    {
+      "id": "07-033",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Aan een noord-zuidkust komt na aanhoudende wind een koude strook aan het oppervlak. Ontwerp een ruimtelijke reeks metingen waarmee je opwelling kunt onderscheiden van aanvoer langs de kust.",
+      "answer": "Meet herhaald dwars naar open zee en langs de kust. Combineer diepteprofielen met snelheidsmetingen. Voorspel waar de koude laag het eerst ondieper ligt of het eerst langs de kust passeert.",
+      "hints": [
+        "Bedenk waar elk signaal als eerste zichtbaar zou zijn."
+      ],
+      "solution": [
+        "Bij opwelling verwacht je dat herkenbare diepere lagen aan de kust ondieper komen te liggen, samen met afvoer van bovenwater. Als aanvoer langs de kust overheerst, verschijnt het signaal eerder aan de aanvoerkant en verplaatst het zich met de langsstroming. Maak profielen op beide trajecten en meet de stroomrichting op meerdere diepten."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "min_length": 80
+    },
+    {
+      "id": "07-034",
+      "type": "text",
+      "mode": "challenge",
+      "difficulty": 5,
+      "question": "Een numeriek mengmodel voorspelt na opwelling bij een kust 11 °C, terwijl een drijver 12 °C meet. Noem twee modelaannames die je zou willen toetsen en geef voor één daarvan een geschikte vervolgmeting.",
+      "answer": "Toets of de twee aangenomen bronlagen de werkelijke eindleden waren en of warmte-uitwisseling verwaarloosbaar was. Neem nieuwe profielen en meet temperatuur in beide brongebieden door de tijd.",
+      "hints": [
+        "Kijk naar de aangenomen waarden voor de bronnen en naar wat onderweg met temperatuur kan gebeuren."
+      ],
+      "solution": [
+        "Een ander bronprofiel kan het verschil verklaren, net als opwarming na het opstijgen. Een reeks profielen bij de mogelijke bronnen laat zien of hun temperatuur varieert. Luchtmetingen en temperatuurmetingen op meerdere waterdiepten helpen de warmte-uitwisseling te beoordelen."
+      ],
+      "topics": [
+        "observation"
+      ],
+      "min_length": 60
+    }
+  ]
+}

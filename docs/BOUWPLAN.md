@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 108 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules) en de tien toepassingen zijn beschikbaar. Ook in de zeven overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 105 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 30 |
+| 3 | Natuurkunde & chemie is afgerond. De vervolgdelen van Aarde & ruimte en Biologie invullen | 27 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **108** |
+| | **Totaal** | **105** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Aarde & ruimte 06, het slot van *Gesteenten en platentektoniek*.
+De volgende batch is Aarde & ruimte 09, het slot van *Water, klimaat en weer*.
+
+## Afgerond · Bevingen, oceanen en weer
+
+Aarde & ruimte 06–08 tellen samen 24 lessen, 100 oefeningen, 45 toetsvragen, zes diagrammen, een historische foto en een interactieve kaart. Het deel *Gesteenten en platentektoniek* is compleet.
+
+- 06 · [Aardbevingen, vulkanen en gebergten](../content/domains/aarde-en-ruimte/modules/06-aardbevingen-vulkanen-en-gebergten/module.json). Je onderzoekt de noordflank van Mount St. Helens en lokaliseert een beving met drie meetstations. Op een interactieve kaart toets je de gevolgen van meetonzekerheid.
+- 07 · [Water, oceanen en zeestromen](../content/domains/aarde-en-ruimte/modules/07-water-en-oceanen/module.json). Je vergelijkt de dieptepeilingen van de *Challenger* en onderzoekt waarom koud water langs een kust aan het oppervlak komt.
+- 08 · [Atmosfeer en weer](../content/domains/aarde-en-ruimte/modules/08-atmosfeer-en-weer/module.json). Je leest een weerkaart en een telegram uit 1953. Met een oefenkaart verbind je drukverschillen, wind en de verplaatsing van fronten.
 
 ## Afgerond · Van mineralen tot bewegende platen
 

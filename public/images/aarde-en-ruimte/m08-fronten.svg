@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" role="img" aria-labelledby="titel beschrijving">
+  <title id="titel">Doorsneden van koufront en warmtefront</title>
+  <desc id="beschrijving">Het koufront heeft een steilere helling dan het warmtefront. Beide fronten bewegen naar rechts.</desc>
+  <defs>
+    <marker id="pijl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#1f2933"/>
+    </marker>
+  </defs>
+  <rect x="1" y="1" width="638" height="458" rx="14" fill="#f9fafb" stroke="#1f2933" stroke-opacity=".25"/>
+  <g fill="#dbe7fd">
+    <path d="M35 173V53H182L266 173Z"/>
+    <path d="M330 376L603 291V376Z"/>
+  </g>
+  <g fill="#f6e5cb">
+    <path d="M182 53H603V173H266Z"/>
+    <path d="M35 376V252H603V291L330 376Z"/>
+  </g>
+  <g fill="none" stroke="#1f2933" stroke-width="2.5">
+    <path d="M35 173H603M35 376H603"/>
+    <path d="M182 53L266 173M330 376L603 291" stroke="#3b5bdb" stroke-width="4"/>
+    <path d="M286 150L243 89" marker-end="url(#pijl)"/>
+    <path d="M340 341L445 307" marker-end="url(#pijl)"/>
+    <path d="M266 200H335" marker-end="url(#pijl)"/>
+    <path d="M330 403H399" marker-end="url(#pijl)"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#1f2933" font-size="21">
+    <text x="35" y="37" font-weight="700">Koufront</text>
+    <text x="53" y="118">Koude lucht</text>
+    <text x="342" y="119">Warme lucht</text>
+    <text x="351" y="207">Verplaatsing</text>
+    <text x="35" y="236" font-weight="700">Warmtefront</text>
+    <text x="58" y="319">Warme lucht</text>
+    <text x="456" y="365">Koude lucht</text>
+    <text x="415" y="410">Verplaatsing</text>
+    <text x="35" y="440">Niet op schaal</text>
+  </g>
+</svg>
