@@ -294,6 +294,35 @@
         @apply bg-transparent p-0;
     }
 
+    .code-example {
+        @apply min-w-0 overflow-hidden rounded-lg border border-line bg-mist;
+    }
+
+    .code-example-head {
+        @apply flex flex-wrap items-center justify-between gap-2 border-b border-line px-3 py-1 font-sans text-xs font-semibold;
+    }
+
+    .code-example-head button {
+        @apply rounded px-2 py-2 text-accent hover:underline;
+    }
+
+    .code-example pre {
+        @apply m-0 rounded-none px-3 py-3 focus-visible:outline-offset-[-2px];
+        tab-size: 4;
+    }
+
+    .code-example pre code {
+        font-size: inherit;
+    }
+
+    .code-example-hint:not([hidden]), .code-example-status:not(:empty) {
+        @apply block px-3 pb-3 font-sans text-xs;
+    }
+
+    .code-example-hint {
+        @apply text-muted;
+    }
+
     .table-wrap {
         @apply overflow-x-auto rounded-lg border border-line;
     }

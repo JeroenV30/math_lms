@@ -55,6 +55,7 @@ import { thresholdTable } from './visualisations/threshold-table';
 import { supplyGap } from './visualisations/supply-gap';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
+import { setupCodeExamples } from './code-examples';
 
 Alpine.data('exercise', exercise);
 
@@ -166,9 +167,13 @@ window.Alpine = Alpine;
 window.renderMath = renderMath;
 
 if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', () => renderMath());
+    document.addEventListener('DOMContentLoaded', () => {
+        renderMath();
+        setupCodeExamples();
+    });
 } else {
     renderMath();
+    setupCodeExamples();
 }
 
 Alpine.start();
