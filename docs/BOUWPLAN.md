@@ -1,20 +1,27 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie en Mens & maatschappij is het eerste deel compleet. In elk van de vier overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 142 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules) en de tien toepassingen zijn beschikbaar. Van Natuurkunde & chemie, Aarde & ruimte, Biologie, Mens & maatschappij en Taal & communicatie is het eerste deel compleet. In de drie overige kennisdomeinen staat de eerste module klaar. De cursusplannen bevatten samen 140 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
 | Stap | Doel | Open modules |
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
-| 2 | De eerste delen in de vier resterende domeinen afmaken | 8 |
+| 2 | De eerste delen in de drie resterende domeinen afmaken | 6 |
 | 3 | De vervolgdelen Natuurkunde & chemie, Aarde & ruimte en Biologie invullen | 56 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **142** |
+| | **Totaal** | **140** |
 
-In stap 2 volgen nog Taal & communicatie 02–03, Filosofie 02–03, Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
+In stap 2 volgen nog Filosofie 02–03, Technologie & informatica 02–03 en Kunst & cultuur 02–03. Daarna werken we per cursusdeel, in batches van één tot drie modules. Zo krijgt elk domein eerst een afgerond instapdeel en kunnen volgende delen op beschikbare lessen voortbouwen.
 
-De volgende batch is Taal & communicatie 02–03.
+De volgende batch is Filosofie 02–03.
+
+## Afgerond · Schrift en alfabet
+
+Taal & communicatie 02–03 tellen samen 16 lessen, 66 oefeningen, 30 toetsvragen en vijf diagrammen.
+
+- 02 · [Chinese, Indische en Arabische schriften](../content/domains/taal-en-communicatie/modules/02-schriften-van-oost-en-west/module.json). Vanuit de gedrukte Diamantsoetra onderzoek je hoe lezers klank en betekenis achterhalen. Je vergelijkt Chinese karakterfamilies, de klinkertekens in het Devanagari en Arabische woorden met en zonder vocalisatie.
+- 03 · [De Nederlandse spelling en haar geschiedenis](../content/domains/taal-en-communicatie/modules/03-nederlandse-spelling/module.json). Je onderzoekt het verband tussen uitspraak en spelling en vergelijkt edities van het Groene Boekje. Bij een verzameling menukaarten bepaal je wat er verandert als je kaarten telt in plaats van woorden.
 
 ## Afgerond · Psychologie
 
