@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 78 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules), Biologie (21 modules) en de tien toepassingen zijn beschikbaar. Ook in de vijf overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 75 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -9,12 +9,20 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
 | 3 | Afgerond · Natuurkunde & chemie, Aarde & ruimte en Biologie zijn compleet. | 0 |
-| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **78** |
+| 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 75 |
+| | **Totaal** | **75** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Mens & maatschappij 05–07, het deel *Sociologie*.
+De volgende batch is Mens & maatschappij 08–10, het deel *Politiek en democratie*.
+
+## Afgerond · Sociologie
+
+Mens & maatschappij 05–07 tellen samen 24 lessen, 99 oefeningen, 45 toetsvragen, drie diagrammen en een interactieve Lorenzcurve.
+
+- 05 · [De samenleving als onderzoeksobject](../content/domains/mens-en-maatschappij/modules/05-de-samenleving-als-onderzoeksobject/module.json). Je leest een wijkkaart van Du Bois en onderzoekt welke conclusies je over groepen en individuen kunt trekken.
+- 06 · [Sociale ongelijkheid en mobiliteit](../content/domains/mens-en-maatschappij/modules/06-sociale-ongelijkheid-en-mobiliteit/module.json). Je verandert de inkomensverdeling van vijf huishoudens in een Lorenzcurve en onderzoekt hoe onderzoekers sociale mobiliteit meten.
+- 07 · [Cultuur, normen en afwijkend gedrag](../content/domains/mens-en-maatschappij/modules/07-cultuur-normen-en-afwijkend-gedrag/module.json). Je vergelijkt veldonderzoek en registraties om de invloed van normen en etikettering te beoordelen.
 
 ## Afgerond · Biologie is compleet
 

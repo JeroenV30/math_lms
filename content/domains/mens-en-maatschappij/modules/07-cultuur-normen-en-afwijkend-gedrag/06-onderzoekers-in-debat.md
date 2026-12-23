@@ -1,0 +1,38 @@
+## 1895 — afwijken als sociaal verschijnsel
+
+Émile Durkheim behandelde in *Les règles de la méthode sociologique* (1895) de vraag wanneer een sociaal verschijnsel voor een bepaald type samenleving als normaal kan worden beschouwd. Zijn voorbeeld van criminaliteit is ongemakkelijk juist doordat 'normaal' al gauw als instemming klinkt. Durkheim onderzocht waarom samenlevingen terugkerend gedrag als misdrijf classificeren. Als de gemeenschappelijke afkeuring zich intensiveert, kunnen volgens zijn redenering ook geringere afwijkingen zwaar gaan wegen. Dat is een hypothese over collectieve oordelen, gericht op de samenleving en de regels die zij handhaaft. Een moreel oordeel over een concrete handeling vraagt een andere redenering.
+
+:::history Welke grens wordt zichtbaar?
+In hoofdstuk III en de bijbehorende bespreking gebruikt Durkheim een denkbeeldige gemeenschap met zeer hoge morele verwachtingen. In die gemeenschap zouden handelingen die buiten de gemeenschap gering lijken toch veel verontwaardiging kunnen veroorzaken. Het gedachte-experiment maakt zichtbaar welke rol het beoordelingskader speelt. Het levert zelf geen telling van sancties op.
+:::
+
+Durkheim koppelde normale sociale verschijnselen aan wat in vergelijkbare samenlevingen en ontwikkelingsfasen algemeen voorkomt. Voor een onderzoek naar handhaving is het nuttig dat je zo ontdekt welke groepen en perioden je impliciet vergelijkt. Het is ook een lastige maatstaf. Samenlevingen die onder een vergelijkbaar type worden gebracht kunnen verschillen in wat zij strafbaar stellen, hoe zij registreren en welke gevallen het bestuur bereiken. Om zijn verwachting te onderzoeken zou je dus vergelijkbare gedragsgegevens en reacties moeten verzamelen. Historische archieven bieden aanknopingspunten voor classificaties en bevoegdheden, terwijl ze het onopgemerkte gedrag maar beperkt documenteren.
+
+{{ exercise: 07-027 }}
+
+## 1938 — ongelijke mogelijkheden
+
+In *Social Structure and Anomie* (1938) verlegde Robert K. Merton de vraag naar de sociale omstandigheden waaronder niet-naleving aannemelijker wordt. In Amerika zag hij hoe sterk de nadruk op materieel succes kon zijn. De toegang tot aanvaarde manieren om succes te bereiken nam hij als een afzonderlijke kwestie. De verhouding tussen doelen en institutionele middelen is daarmee in beginsel onderzoekbaar. In een hedendaagse studie kun je bijvoorbeeld gegevens over prestatiedoelen koppelen aan gegevens over beschikbare training en tijd, en kijken hoe deze samenhangen met gedrag. Daarvoor moet je zorgen dat je begrip van wat als aanvaard middel geldt overeenkomt met de regels en het feitelijke proces in die context.
+
+De tekst uit 1938 doet vooral theoretisch werk. Hij onderscheidt mogelijke reacties, waaronder conformiteit en innovatie, waarmee je gedrag kunt rubriceren en hypotheses kunt formuleren. De proef op de som hangt af van gegevens waarmee je de verwachte druk apart kunt meten van het gedrag dat je ermee wilt verklaren. Als je druk uitsluitend afleidt uit geobserveerde overtredingen, ontstaat een cirkelredenering. De argumentatie vraagt ook aandacht voor selectieve zichtbaarheid, want verschillende afdelingen of buurten komen via verschillende routes in officiële cijfers terecht. Een populaire theorie kan richting geven aan onderzoek terwijl de vraag openblijft hoeveel verklaringskracht zij in een concreet geval heeft.
+
+## 1963 — de reacties worden onderwerp van onderzoek
+
+Howard Becker schreef in *Outsiders* (1963) over de relatie tussen normbreuk, handhaving en het etiket van buitenstaander. Wie krijgt de macht om een norm te formuleren, wie ziet toe op naleving en welke regels zijn op een bepaald moment van kracht? Wie in een groep geldt als buitenstaander kan zich intussen juist gebonden achten aan de regels van een eigen kring. Becker behandelt onder meer de mogelijkheid van regelbreuk die verborgen blijft en de mogelijkheid van een onterechte beschuldiging. Die categorieën maken observeerbare verschillen zichtbaar die wegvallen als onderzoekers alleen een officiële lijst met overtreders gebruiken.
+
+Een vergelijking van de twee boeken en het artikel laat zien waarom de volgorde van gebeurtenissen ertoe doet. Een afwijkend etiket kan gevolgen hebben nadat een norm is toegepast. De redenen om een regel te overtreden kunnen juist eerder in het proces liggen, bijvoorbeeld in een moeilijk te verenigen combinatie van doel en beschikbare middelen. Een onderzoeker kan bij beide vragen baat hebben. Leg in een studie vast of je het ontstaan van gedrag, de selectie bij handhaving of de gevolgen van een oordeel probeert te verklaren. Wanneer gegevens alleen voor gelabelde gevallen beschikbaar zijn, zijn die drie mechanismen moeilijk uit de bronnen terug te halen.
+
+{{ exercise: 07-028 }}
+
+## 1990 — een toets in een gewone omgeving
+
+Cialdini, Reno en Kallgren (1990) onderzochten hoe gedragsaanwijzingen in de directe omgeving aandacht sturen. Hun eerste opzet maakte het mogelijk om uiteenlopende voorspellingen tegen dezelfde gegevens te houden. Een eenvoudige nabootsing zou doen verwachten dat het zien vallen van een biljet tot meer achtergelaten biljetten leidt. Bij een schone vloer lag de uitkomst in de gerapporteerde cijfers juist lager wanneer de medewerker een biljet liet vallen, al was dit eenvoudige verschil op zichzelf statistisch onzeker. De onderzoekers rapporteerden daarnaast vervolgstudies in hetzelfde artikel. Die leveren aanvullende toetsen met andere aanwijzingen en settings. Onafhankelijk onderzoek is vervolgens belangrijk om te zien hoe robuust het patroon is.
+
+De historische publicatie nodigt ook uit tot een ethische vraag. Gedrag in een openbare of publiek toegankelijke ruimte kan voor onderzoekers zichtbaar zijn terwijl voorbijgangers weinig reden hebben om onderzoeksdeelname te verwachten. Als iemand bewust een situatie voor voorbijgangers inricht, gaat het ontwerp verder dan het tellen van gewone gebeurtenissen. Bij een herhaling zou je vooraf de risico's van de ingreep, de wijze van informeren, de omgang met toestemming en het bewaren van gegevens moeten afwegen. Bij deze uitkomst is bijvoorbeeld het gedrag belangrijk voor de vraag, terwijl het kenteken of de identiteit van de bezoeker daarvoor weinig toevoegt. Zo'n onderscheid helpt een ontwerp kiezen waarin de gegevens bij de vraag passen.
+
+## Bronnen
+
+- Durkheim, É. (1895). *Les règles de la méthode sociologique*, hoofdstuk III. Parijs: Félix Alcan. [Catalogus eerste druk](https://catalogue.bnf.fr/ark:/12148/cb30386859v) en [hoofdstuktekst](https://hurlus.fr/durkheim1895_regles-methode-sociologique/durkheim1895_regles-methode-sociologique.pdf#page=28).
+- Merton, R. K. (1938). Social Structure and Anomie. *American Sociological Review*, 3(5), 672–682. [Tijdschriftarchief](https://www.jstor.org/stable/2084686) en [scan](https://csun.edu/~snk1966/Robert%20K%20Merton%20-%20Social%20Structure%20and%20Anomie%20Original%201938%20Version.pdf).
+- Becker, H. S. (1963). *Outsiders: Studies in the Sociology of Deviance*, hoofdstukken 1–2. New York: Free Press. [Catalogus eerste druk](https://catalogue.bnf.fr/ark:/12148/cb35684650x) en [hoofdstukscan](https://faculty.washington.edu/matsueda/courses/517/Readings/Howard%20Becker%201963.pdf).
+- Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A Focus Theory of Normative Conduct: Recycling the Concept of Norms to Reduce Littering in Public Places. *Journal of Personality and Social Psychology*, 58(6), 1015–1026. [Artikel](https://doi.org/10.1037/0022-3514.58.6.1015) en [scan](https://public.websites.umich.edu/~prestos/Consumption/pdfs/Cialdinietal1990.pdf).

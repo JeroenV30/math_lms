@@ -34,6 +34,7 @@ import { thermostat } from './visualisations/thermostat';
 import { woodCarbon } from './visualisations/wood-carbon';
 import { groupRates } from './visualisations/group-rates';
 import { speciesDiversity } from './visualisations/species-diversity';
+import { lorenzCurve } from './visualisations/lorenz-curve';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -88,6 +89,7 @@ Alpine.data('thermostat', thermostat);
 Alpine.data('woodCarbon', woodCarbon);
 Alpine.data('groupRates', groupRates);
 Alpine.data('speciesDiversity', speciesDiversity);
+Alpine.data('lorenzCurve', lorenzCurve);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);

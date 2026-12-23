@@ -1,0 +1,507 @@
+{
+  "title": "Hoofdstuktoets – Sociale ongelijkheid en mobiliteit",
+  "intro": "15 vragen over verdelingen, overgangen en de interpretatie van onderzoek.",
+  "questions": [
+    {
+      "id": "06-T01",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Hoe classificeer je een inkomensvergelijking tussen ouders en hun volwassen kinderen?",
+      "answer": "Als intergenerationele vergelijking.",
+      "topics": [
+        "social-mobility",
+        "operationalisation"
+      ],
+      "difficulty": 1,
+      "solution": [
+        "Je vergelijkt de posities van gekoppelde leden van twee generaties."
+      ],
+      "choices": [
+        "Als intergenerationele vergelijking.",
+        "Als een vergelijking van vermogen op één peildatum.",
+        "Als een intragenerationele vergelijking van één loopbaan.",
+        "Als een vergelijking van regio’s in één inkomensbestand."
+      ],
+      "feedback": [
+        {
+          "answer": "Als een vergelijking van vermogen op één peildatum.",
+          "message": "De vergelijking vraagt twee inkomenswaarnemingen voor twee generaties."
+        },
+        {
+          "answer": "Als een intragenerationele vergelijking van één loopbaan.",
+          "message": "De uitkomsten horen bij verschillende generaties."
+        },
+        {
+          "answer": "Als een vergelijking van regio’s in één inkomensbestand.",
+          "message": "De eenheden zijn gekoppelde ouders en kinderen."
+        }
+      ]
+    },
+    {
+      "id": "06-T02",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welke indicator is direct bruikbaar voor onderzoek naar verschillen in nettovermogen?",
+      "answer": "Bezittingen verminderd met schulden op een peildatum.",
+      "topics": [
+        "inequality",
+        "operationalisation"
+      ],
+      "difficulty": 1,
+      "solution": [
+        "Nettovermogen gaat over de waarde van de voorraad na aftrek van de schulden op een bepaald moment."
+      ],
+      "choices": [
+        "Alle betaalde arbeidsinkomsten in het voorafgaande jaar.",
+        "Bezittingen verminderd met schulden op een peildatum.",
+        "Inkomen na berekening van belastingen, uitkeringen en toeslagen.",
+        "Het bedrag dat een huishouden wekelijks aan consumptie kan besteden."
+      ],
+      "feedback": [
+        {
+          "answer": "Alle betaalde arbeidsinkomsten in het voorafgaande jaar.",
+          "message": "Dat zijn geldstromen tijdens een periode."
+        },
+        {
+          "answer": "Inkomen na berekening van belastingen, uitkeringen en toeslagen.",
+          "message": "Dat is een maat voor besteedbaar inkomen."
+        },
+        {
+          "answer": "Het bedrag dat een huishouden wekelijks aan consumptie kan besteden.",
+          "message": "Dat kan afhangen van inkomsten en beschikbare middelen en geeft geen waarde van bezittingen min schulden."
+        }
+      ],
+      "context": "Fictief onderzoek. Een gemeente inventariseert de financiële positie van particuliere huishoudens."
+    },
+    {
+      "id": "06-T03",
+      "type": "numeric",
+      "mode": "independent",
+      "question": "Hoeveel procent van de waargenomen kinderen uit de laagste herkomstgroep bereikt het hoogste inkomenskwintiel?",
+      "answer": 15,
+      "topics": [
+        "social-mobility",
+        "statistics-basics"
+      ],
+      "difficulty": 2,
+      "solution": [
+        "$24/160=0{,}15$.",
+        "De overgangskans in de laagste groep is 15%."
+      ],
+      "context": "Fictief onderzoek. Opgroeien in de laagste ouderlijke inkomensgroep komt voor bij 160 kinderen. Van hen bereiken er 24 het hoogste inkomenskwintiel. In totaal zijn er 800 kinderen onderzocht.",
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 3,
+          "message": "Drie procent gebruikt de hele steekproef als noemer. De vraag gaat over de gekozen herkomstgroep."
+        }
+      ]
+    },
+    {
+      "id": "06-T04",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welke maat kan hierdoor veranderen zonder dat de andere mee verandert?",
+      "answer": "Het gemiddelde verandert. De mediaan blijft gelijk.",
+      "topics": [
+        "inequality",
+        "statistics-basics"
+      ],
+      "difficulty": 2,
+      "solution": [
+        "Het gemiddelde stijgt als de som stijgt en het aantal gelijk blijft. De middelste waarde houdt hetzelfde bedrag."
+      ],
+      "choices": [
+        "De mediaan verandert. Het gemiddelde blijft gelijk doordat de omvang stabiel is.",
+        "Het gemiddelde en de mediaan veranderen samen doordat beide het midden meten.",
+        "Het gemiddelde verandert. De mediaan blijft gelijk.",
+        "Geen van beide maten verandert, omdat de volgorde van de huishoudens dezelfde blijft."
+      ],
+      "feedback": [
+        {
+          "answer": "De mediaan verandert. Het gemiddelde blijft gelijk doordat de omvang stabiel is.",
+          "message": "Bij een gelijk aantal huishoudens verandert het gemiddelde als het totaal stijgt."
+        },
+        {
+          "answer": "Het gemiddelde en de mediaan veranderen samen doordat beide het midden meten.",
+          "message": "De mediaan is de middelste waarde in de volgorde, die hier behouden blijft."
+        },
+        {
+          "answer": "Geen van beide maten verandert, omdat de volgorde van de huishoudens dezelfde blijft.",
+          "message": "Het gemiddelde reageert op de bedragen, ook bij een vaste volgorde."
+        }
+      ],
+      "context": "Fictief onderzoek. Onder zeven huishoudens stijgt alleen het hoogste jaarinkomen, van € 80.000 naar € 110.000."
+    },
+    {
+      "id": "06-T05",
+      "type": "order",
+      "mode": "independent",
+      "question": "Orden de stappen voor het bepalen van het gezamenlijke inkomensaandeel van de laagste groep, van meetkeuze tot aandeel.",
+      "answer": [
+        "Leg vast welk inkomensbegrip je gebruikt",
+        "Rangschik huishoudens volgens die definitie",
+        "Tel de bedragen van de laagste groep op",
+        "Deel die som door het totaal van alle huishoudens"
+      ],
+      "topics": [
+        "operationalisation",
+        "statistics-basics",
+        "inequality"
+      ],
+      "difficulty": 2,
+      "solution": [
+        "De rangschikking volgt pas nadat het inkomensbegrip is vastgesteld.",
+        "De laatste stap vergelijkt de som van de gekozen groep met het totaal."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Rangschik huishoudens volgens die definitie",
+            "Leg vast welk inkomensbegrip je gebruikt",
+            "Tel de bedragen van de laagste groep op",
+            "Deel die som door het totaal van alle huishoudens"
+          ],
+          "message": "De rangschikking volgt pas nadat het inkomensbegrip is vastgesteld."
+        }
+      ],
+      "context": "Fictief onderzoek. Een rapport moet van de 20% huishoudens met het laagste inkomen hun gezamenlijke aandeel in het stadsinkomen geven."
+    },
+    {
+      "id": "06-T06",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Wat weet je op basis van deze twee maten?",
+      "answer": "De relatieve verdeling in de Lorenzcurve is gelijk gebleven, terwijl het gemiddelde bedrag veranderde.",
+      "topics": [
+        "inequality",
+        "statistics-basics"
+      ],
+      "difficulty": 2,
+      "solution": [
+        "De curve gaat over aandelen. Een verandering in het niveau kan samengaan met een gelijke verdeling van die aandelen."
+      ],
+      "choices": [
+        "De huishoudens zijn samen evenveel blijven ontvangen.",
+        "Alle inkomens hebben een gelijk bedrag erbij gekregen.",
+        "Het aandeel van de laagste tien procent nam toe.",
+        "De relatieve verdeling in de Lorenzcurve is gelijk gebleven, terwijl het gemiddelde bedrag veranderde."
+      ],
+      "feedback": [
+        {
+          "answer": "De huishoudens zijn samen evenveel blijven ontvangen.",
+          "message": "Bij een veranderend gemiddelde kan het totaal veranderen."
+        },
+        {
+          "answer": "Alle inkomens hebben een gelijk bedrag erbij gekregen.",
+          "message": "De curve beschrijft aandelen en zegt niets over een gelijk bedrag erbij per huishouden."
+        },
+        {
+          "answer": "Het aandeel van de laagste tien procent nam toe.",
+          "message": "Als de curve gelijk bleef, bleven ook de afgelezen cumulatieve aandelen gelijk."
+        }
+      ],
+      "context": "Fictief onderzoek. Een gemeente meet bij dezelfde huishoudens in twee jaren een gelijke Lorenzcurve en een hoger gemiddeld inkomen in het tweede jaar."
+    },
+    {
+      "id": "06-T07",
+      "type": "numeric",
+      "mode": "independent",
+      "question": "Hoeveel procent van alle ouder-kindparen wisselt van beroepscategorie?",
+      "answer": 30,
+      "topics": [
+        "social-mobility",
+        "statistics-basics"
+      ],
+      "difficulty": 2,
+      "solution": [
+        "$38+22=60$ wisselingen.",
+        "$60/200=0{,}30$, dus 30%."
+      ],
+      "context": "Fictief onderzoek. Er zijn 200 ouder-kindparen. In categorie A blijven 68 paren en in categorie B blijven 72 paren. Van A naar B gaan 38 paren en van B naar A gaan 22 paren.",
+      "unit": "%",
+      "feedback": [
+        {
+          "answer": 8,
+          "message": "Acht procent is het verschil tussen de richtingen als aandeel van alle paren. Tel beide soorten wisselingen op."
+        }
+      ]
+    },
+    {
+      "id": "06-T08",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welke uitkomst past het best bij continuïteit van een relatieve samenhang bij verandering van de beroepsverdeling?",
+      "answer": "De oddsverhouding naar herkomst blijft gelijk terwijl het aantal hogere functies stijgt.",
+      "topics": [
+        "social-mobility",
+        "statistics-basics"
+      ],
+      "difficulty": 3,
+      "solution": [
+        "De relatieve maat blijft in deze optie constant en tegelijk verandert de omvang van een beroepsgroep."
+      ],
+      "choices": [
+        "De oddsverhouding naar herkomst blijft gelijk terwijl het aantal hogere functies stijgt.",
+        "Het aantal hogere functies stijgt. De oddsverhouding naar herkomst schuift richting één.",
+        "De hogere functies komen even vaak voor. De oddsverhouding naar herkomst neemt toe.",
+        "De oddsverhouding daalt en het aantal hogere functies blijft gelijk."
+      ],
+      "feedback": [
+        {
+          "answer": "Het aantal hogere functies stijgt. De oddsverhouding naar herkomst schuift richting één.",
+          "message": "Een verschuiving richting één betekent volgens deze maat een minder sterke samenhang."
+        },
+        {
+          "answer": "De hogere functies komen even vaak voor. De oddsverhouding naar herkomst neemt toe.",
+          "message": "Dezelfde groepsomvang kan samengaan met een andere relatieve samenhang."
+        },
+        {
+          "answer": "De oddsverhouding daalt en het aantal hogere functies blijft gelijk.",
+          "message": "Er verandert hier juist iets op de relatieve maat."
+        }
+      ]
+    },
+    {
+      "id": "06-T09",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welke operationalisering past het beste bij het mechanisme uit de onderzoeksvraag?",
+      "answer": "Registreer diploma’s die toegang geven tot de betreffende functie.",
+      "topics": [
+        "operationalisation",
+        "causation"
+      ],
+      "difficulty": 3,
+      "solution": [
+        "De gekozen meetregel legt de formele voorwaarde vast die in de verklaring het beroep aan opleiding koppelt."
+      ],
+      "choices": [
+        "Tel het aantal werkende familieleden in het alumninetwerk van de school.",
+        "Registreer diploma’s die toegang geven tot de betreffende functie.",
+        "Registreer de inkomens van de ouders aan het begin van de basisschool.",
+        "Kijk hoe tevreden de leidinggevenden zijn over het selectieproces."
+      ],
+      "feedback": [
+        {
+          "answer": "Tel het aantal werkende familieleden in het alumninetwerk van de school.",
+          "message": "Dat is vooral een indicator van mogelijke contacten."
+        },
+        {
+          "answer": "Registreer de inkomens van de ouders aan het begin van de basisschool.",
+          "message": "Daarmee meet je herkomst via geld zonder de veronderstelde formele kwalificatie vast te leggen."
+        },
+        {
+          "answer": "Kijk hoe tevreden de leidinggevenden zijn over het selectieproces.",
+          "message": "Dat registreert een beoordeling en meet niet wie de kwalificatie heeft."
+        }
+      ],
+      "context": "Fictief onderzoek. Een onderzoeker vraagt of formele opleidingskwalificaties de toegang tot een functie mede verklaren."
+    },
+    {
+      "id": "06-T10",
+      "type": "order",
+      "mode": "independent",
+      "question": "Orden de stappen waarmee je bij dit programma een effect van het aanbod onderzoekt, vanaf de aanmelding tot de conclusie.",
+      "answer": [
+        "Leg de groep geschikte aanmelders vast",
+        "Wijs het aanbod door loting toe",
+        "Verzamel stage-uitkomsten na een jaar",
+        "Bereken het verschil naar oorspronkelijke toewijzing"
+      ],
+      "topics": [
+        "causation",
+        "operationalisation",
+        "sampling"
+      ],
+      "difficulty": 3,
+      "solution": [
+        "Leg eerst vast wie aan de loting kan meedoen.",
+        "Koppel de uitkomsten aan de oorspronkelijke loting, ook als iemand het aanbod afwijst."
+      ],
+      "feedback": [
+        {
+          "answer": [
+            "Wijs het aanbod door loting toe",
+            "Leg de groep geschikte aanmelders vast",
+            "Verzamel stage-uitkomsten na een jaar",
+            "Bereken het verschil naar oorspronkelijke toewijzing"
+          ],
+          "message": "Leg eerst vast wie aan de loting kan meedoen."
+        }
+      ],
+      "context": "Fictief onderzoek. Een opleider heeft plaats voor begeleiding van een deel van de geschikte aanmelders. Zij beslist door loting wie een aanbod krijgt."
+    },
+    {
+      "id": "06-T11",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Wat is op basis van dit ontwerp de meest verdedigbare uitleg?",
+      "answer": "De uitkomst beschrijft een regionale samenhang. Een verhuiseffect vraagt verdere gegevens.",
+      "topics": [
+        "causation",
+        "social-mobility"
+      ],
+      "difficulty": 3,
+      "solution": [
+        "De studie vergelijkt waargenomen uitkomsten en heeft de woonplaats niet toegewezen."
+      ],
+      "choices": [
+        "Het regionale verschil is een schatting van het effect van verhuizen voor elk kind.",
+        "Opgroeien in een bepaalde regio werkt langs hetzelfde mechanisme voor alle cohorten.",
+        "De uitkomst beschrijft een regionale samenhang. Een verhuiseffect vraagt verdere gegevens.",
+        "De regio met de hoogste mobiliteit biedt ook altijd het hoogste absolute loon."
+      ],
+      "feedback": [
+        {
+          "answer": "Het regionale verschil is een schatting van het effect van verhuizen voor elk kind.",
+          "message": "Gezinnen met verschillende mogelijkheden en kenmerken kunnen in verschillende regio’s wonen."
+        },
+        {
+          "answer": "Opgroeien in een bepaalde regio werkt langs hetzelfde mechanisme voor alle cohorten.",
+          "message": "Een samenhang alleen identificeert geen mechanisme of geldig tijdsbereik."
+        },
+        {
+          "answer": "De regio met de hoogste mobiliteit biedt ook altijd het hoogste absolute loon.",
+          "message": "De uitkomst betreft een verandering van rang, geen afzonderlijk bedrag."
+        }
+      ],
+      "context": "Fictief onderzoek. Een cohortstudie ziet vaker stijging in nationale inkomensrang in regio West dan in regio Oost. De woonplaats is uit het bevolkingsregister afgeleid."
+    },
+    {
+      "id": "06-T12",
+      "type": "decimal",
+      "mode": "independent",
+      "question": "Hoe groot is het verschil in stagekans tussen de ingelote groepen in procentpunten? Rond af op één decimaal.",
+      "answer": 7.8,
+      "topics": [
+        "statistics-basics",
+        "causation"
+      ],
+      "difficulty": 3,
+      "solution": [
+        "$51-44=7$.",
+        "$7/90\\approx0{,}078$.",
+        "Het verschil is afgerond 7,8 procentpunt."
+      ],
+      "context": "Fictief onderzoek. Van de 90 ingelote jongeren met aanbod vinden 51 een stage. In de controlegroep vinden 44 van de 90 een stage.",
+      "unit": "procentpunt",
+      "feedback": [
+        {
+          "answer": 7,
+          "message": "Dat is het verschil in aantallen. De groepsomvang is 90, dus zeven jongeren zijn meer dan zeven procentpunt."
+        }
+      ],
+      "tolerance": 0.05
+    },
+    {
+      "id": "06-T13",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Wat is de belangrijkste bedreiging voor de interpretatie van het gemeten verschil als effect op onderwijsdeelname?",
+      "answer": "Het aanbod kan veranderen welke onderwijsuitkomsten worden waargenomen.",
+      "topics": [
+        "bias",
+        "causation"
+      ],
+      "difficulty": 4,
+      "solution": [
+        "Als ontvangen van het aanbod de kans op opleidingen buiten bereik van het register beïnvloedt, kan de registratie een verschil geven zonder gelijke meting."
+      ],
+      "choices": [
+        "Deelnemers die een aanbod krijgen weten dat zij mogen meedoen.",
+        "Mensen met een bepaalde herkomst hebben zich vaker aangemeld vóór de loting.",
+        "Een deel van wie een aanbod krijgt kan dat aanbod uit vrije wil weigeren.",
+        "Het aanbod kan veranderen welke onderwijsuitkomsten worden waargenomen."
+      ],
+      "feedback": [
+        {
+          "answer": "Deelnemers die een aanbod krijgen weten dat zij mogen meedoen.",
+          "message": "Dat kan een rol spelen in een interventie, maar de beschrijving noemt een specifiek waarnemingsverschil."
+        },
+        {
+          "answer": "Mensen met een bepaalde herkomst hebben zich vaker aangemeld vóór de loting.",
+          "message": "Dat kan de toepasbaarheid beperken, terwijl de loting binnen de aanmelders vergelijkbaar begint."
+        },
+        {
+          "answer": "Een deel van wie een aanbod krijgt kan dat aanbod uit vrije wil weigeren.",
+          "message": "Analyseren volgens toewijzing kan ook als deelnemers weigeren. Uitkomsten hebben dan nog steeds een vergelijkbare meting nodig."
+        }
+      ],
+      "context": "Fictief onderzoek. Een geloot reisaanbod verhoogt deelname aan opleidingen over de grens. De uitkomst wordt alleen uit het binnenlandse opleidingsregister afgeleid."
+    },
+    {
+      "id": "06-T14",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welke conclusie beschrijft een empirische uitkomst en houdt het oordeel over rechtvaardigheid apart?",
+      "answer": "Het verschil betreft voorbereidingstijd. Een oordeel vraagt een criterium voor eerlijke selectie.",
+      "topics": [
+        "inequality",
+        "operationalisation"
+      ],
+      "difficulty": 4,
+      "solution": [
+        "Het verschil in voorbereiding is empirisch. Het gewicht dat je daaraan geeft bij een beoordeling hangt af van je criterium voor eerlijkheid."
+      ],
+      "choices": [
+        "Het verschil betreft voorbereidingstijd. Een oordeel vraagt een criterium voor eerlijke selectie.",
+        "De procedure is eerlijk omdat alle kandidaten dezelfde toets op dezelfde dag maken.",
+        "De procedure is oneerlijk omdat de gemiddelde voorbereidingstijd niet gelijk is.",
+        "Geen enkele deelnemer uit de groep met minder tijd kan de toets eerlijk afleggen."
+      ],
+      "feedback": [
+        {
+          "answer": "De procedure is eerlijk omdat alle kandidaten dezelfde toets op dezelfde dag maken.",
+          "message": "Daarin zit impliciet een norm dat dezelfde toets doorslaggevend is voor eerlijkheid."
+        },
+        {
+          "answer": "De procedure is oneerlijk omdat de gemiddelde voorbereidingstijd niet gelijk is.",
+          "message": "Die conclusie vereist een extra norm waarin gelijke voorbereidingstijd doorslaggevend is."
+        },
+        {
+          "answer": "Geen enkele deelnemer uit de groep met minder tijd kan de toets eerlijk afleggen.",
+          "message": "Een groepsgemiddelde bepaalt individuele omstandigheden en een normatief oordeel niet."
+        }
+      ],
+      "context": "Fictief onderzoek. Twee herkomstgroepen leggen dezelfde selectietoets af. De gemiddelde gemeten voorbereidingstijd is verschillend."
+    },
+    {
+      "id": "06-T15",
+      "type": "choice",
+      "mode": "independent",
+      "question": "Welk ontwerp onderzoekt de claim het meest rechtstreeks en beperkt de kans op herleidbaarheid bij publicatie?",
+      "answer": "Vergelijk de lotingsgroepen per inkomensgroep en rapporteer alleen voldoende grote cellen.",
+      "topics": [
+        "causation",
+        "research-ethics",
+        "social-mobility"
+      ],
+      "difficulty": 4,
+      "solution": [
+        "De oorspronkelijke lotingsgroepen zijn de vergelijkingsbasis. Uitsplitsing geeft zicht op het verschil naar herkomst, met aandacht voor onzekerheid en herleidbaarheid."
+      ],
+      "choices": [
+        "Vergelijk alle gebruikers met alle mensen die afzien van het aanbod en publiceer hun uitkomsten per wijk.",
+        "Vergelijk de lotingsgroepen per inkomensgroep en rapporteer alleen voldoende grote cellen.",
+        "Vergelijk alle vrijwilligers met de stadsbevolking en publiceer uitsluitend stadsbrede totalen.",
+        "Schat alleen het totale aanbodseffect en publiceer de exacte stage-uitkomsten van alle aangemelde jongeren."
+      ],
+      "feedback": [
+        {
+          "answer": "Vergelijk alle gebruikers met alle mensen die afzien van het aanbod en publiceer hun uitkomsten per wijk.",
+          "message": "Zelfselectie na het aanbod kan de vergelijking vertekenen en detailcellen kunnen herleidbaar zijn."
+        },
+        {
+          "answer": "Vergelijk alle vrijwilligers met de stadsbevolking en publiceer uitsluitend stadsbrede totalen.",
+          "message": "Dit beschermt details beter maar heeft geen bruikbare vergelijking om het verschil in aanbodseffect naar herkomst te schatten."
+        },
+        {
+          "answer": "Schat alleen het totale aanbodseffect en publiceer de exacte stage-uitkomsten van alle aangemelde jongeren.",
+          "message": "Het totaaleffect kan groepsverschillen verbergen, terwijl individuele gegevens onnodig worden gedeeld."
+        }
+      ],
+      "context": "Fictief onderzoek. Een opleider loot om sollicitatiebegeleiding en wil weten of het effect daarvan verschilt tussen ouderlijke inkomensgroepen. Sommige groepen per wijk zijn heel klein."
+    }
+  ]
+}
