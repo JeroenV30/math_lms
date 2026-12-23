@@ -1,6 +1,6 @@
 # Bouwplan voor de kennisdomeinen
 
-Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 87 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
+Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modules), Aarde & ruimte (17 modules) en de tien toepassingen zijn beschikbaar. Ook in de zes overige kennisdomeinen is het eerste deel compleet. De cursusplannen bevatten samen 84 open modules. De bestaande modulevolgorde en voorkennis in `course.json` en `module.json` bepalen welke modules op elkaar voortbouwen.
 
 ## Bouwvolgorde
 
@@ -8,13 +8,21 @@ Wiskunde (42 modules), Geschiedenis (23 modules), Natuurkunde & chemie (25 modul
 |---|---|---:|
 | 1 | Afgerond · Natuurkunde & chemie 02 is beschikbaar. Het deel *Meten en eenheden* is compleet. | 0 |
 | 2 | Afgerond · Elk kennisdomein heeft een volledig eerste deel. | 0 |
-| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 9 |
+| 3 | Natuurkunde & chemie en Aarde & ruimte zijn afgerond. De vervolgdelen van Biologie invullen | 6 |
 | 4 | De vervolgdelen Mens & maatschappij, Taal & communicatie, Filosofie, Technologie & informatica en Kunst & cultuur invullen | 78 |
-| | **Totaal** | **87** |
+| | **Totaal** | **84** |
 
 We werken per cursusdeel, in batches van één tot drie modules. Zo kunnen de vervolgmodules steeds voortbouwen op beschikbare lessen.
 
-De volgende batch is Biologie 13–15, het deel *Planten en fotosynthese*.
+De volgende batch is Biologie 16–18, het deel *Micro-organismen*.
+
+## Afgerond · Planten en fotosynthese
+
+Biologie 13–15 tellen samen 24 lessen, 97 oefeningen, 45 toetsvragen, zeven diagrammen, twee historische afbeeldingen en een interactieve massavergelijking.
+
+- 13 · [Fotosynthese](../content/domains/biologie/modules/13-fotosynthese/module.json). Je onderzoekt de herkomst van de massa van een boom en vergelijkt hoeveel koolstof er in hout en koolstofdioxide zit.
+- 14 · [Bouw en transport in planten](../content/domains/biologie/modules/14-bouw-en-transport-in-planten/module.json). Je bekijkt Hales’ zonnebloem uit 1727 en volgt water en suikers door de verschillende vaatweefsels.
+- 15 · [Groei, hormonen en voortplanting van planten](../content/domains/biologie/modules/15-plantenhormonen-en-voortplanting/module.json). Je verklaart hoe een scheut naar het licht buigt, hoe het seizoen invloed heeft op bloei en hoe uit een bloem zaden ontstaan.
 
 ## Afgerond · Het menselijk lichaam
 

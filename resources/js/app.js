@@ -31,6 +31,7 @@ import { distanceScale } from './visualisations/distance-scale';
 import { sampleCount } from './visualisations/sample-count';
 import { genotypeFrequency } from './visualisations/genotype-frequency';
 import { thermostat } from './visualisations/thermostat';
+import { woodCarbon } from './visualisations/wood-carbon';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 
@@ -82,6 +83,7 @@ Alpine.data('distanceScale', distanceScale);
 Alpine.data('sampleCount', sampleCount);
 Alpine.data('genotypeFrequency', genotypeFrequency);
 Alpine.data('thermostat', thermostat);
+Alpine.data('woodCarbon', woodCarbon);
 
 Alpine.data('reader', reader);
 Alpine.data('voiceSettings', voiceSettings);
