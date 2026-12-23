@@ -328,6 +328,7 @@ Alleen gebruiken waar ze begrip toevoegen.
 | `position-control` | Geen | Verander de versterking K (0–2,2) en volg zes stappen van een ideale positieregeling vanaf 0 cm met een doel van 10 cm. |
 | `cart-collision` | Geen | Varieer de massa van de tweede kar en vergelijk impuls en kinetische energie vóór en na een elastische of volledig inelastische botsing. |
 | `ph-comparison` | Geen | Vergelijk de waterstofionactiviteit van twee monsters bij instelbare pH-waarden van 0 tot 14. |
+| `resistor-network` | Geen | Schakel twee ideale weerstanden (100–1000 Ω) in serie of parallel aan een instelbare ideale spanningsbron (1–12 V). |
 | `ionisation` | `pairs` (acht paren zoals `Li,5.39,Na,5.14` gescheiden door `;`, in groepsvolgorde) | Vergelijk de eerste ionisatie-energie in eV van de elementen in periode 2 en 3. |
 | `stats` | `values` (bv. `"4; 6; 6; 7; 9"`) | Stippendiagram met gemiddelde, mediaan, modus en spreidingsbreedte; waarden toevoegen/verwijderen |
 | `powers` | `base`, `max` | Tabel van machten met groeibalken |
