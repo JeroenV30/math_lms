@@ -26,7 +26,7 @@ Een vof met de vennoten Anouk, Bram en Chris heeft een schuld van € 90.000 aan
 **Conclusie.** Hoofdelijk betekent: extern is ieder verantwoordelijk voor het geheel, intern delen de vennoten de last. Het verschil merk je pas als iemand niet kan betalen.
 :::
 
-{{ exercises: 01-001, 01-002, 01-003, 01-004 }}
+{{ exercises: 01-013, 01-002, 01-003, 01-004 }}
 
 ## Hoe kies je tussen deze vormen?
 
