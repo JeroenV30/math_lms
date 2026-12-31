@@ -16,7 +16,7 @@ De **fiscale regelingen** zijn de vierde route. Hier is een belastingvoordeel de
 De *beleidsmaker* (een ministerie, provincie of de EU) bepaalt het doel, het budget en de voorwaarden van een regeling. Het *loket* (vaak RVO of een regionale organisatie) beoordeelt aanvragen en betaalt uit. Voor de aanvrager is het loket de gesprekspartner, voor de regeling is de beleidsmaker de bron.
 :::
 
-{{ exercises: 04-001, 04-002, 04-003 }}
+{{ exercises: 04-001, 04-002, 04-013 }}
 
 ## Hoe wordt een beperkt budget verdeeld?
 
