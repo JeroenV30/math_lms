@@ -64,11 +64,13 @@ import { tapeSteps } from './visualisations/tape-steps';
 import { reader, voiceSettings } from './speech/reader';
 import { musicLauncher, musicPlayer } from './music/player';
 import { setupCodeExamples } from './code-examples';
+import { setupMap } from './knowledge-map';
 import { setupFigureViewer } from './figure-viewer';
 
 Alpine.data('quiz', quiz);
 Alpine.data('quizOrder', quizOrder);
 clearSubmitted();
+setupMap(document.querySelector('[data-map]'));
 watchLesson(document.querySelector('[data-visit]'));
 Alpine.data('exercise', exercise);
 Alpine.data('lessonNote', () => ({

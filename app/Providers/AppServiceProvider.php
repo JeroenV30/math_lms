@@ -7,6 +7,7 @@ use App\Services\CourseRegistry;
 use App\Services\DomainService;
 use App\Services\MarkdownRenderer;
 use App\Services\ReviewService;
+use App\Services\StudyService;
 use Illuminate\Support\Facades\View;
 use Illuminate\Support\ServiceProvider;
 
@@ -33,7 +34,10 @@ class AppServiceProvider extends ServiceProvider
             $view->with('site', app(DomainService::class)->app());
             $view->with('reviewCount', app(CourseRegistry::class)->currentId() ? app(ReviewService::class)->dueCount() : 0);
             // Zichtbare domeinen: een verborgen groep (Persoonlijk) staat niet in de navigatie.
-            $view->with('knowledgeDomains', app(DomainService::class)->visible());
+            $domains = app(DomainService::class);
+            if ($domains->activeId()) {
+                $view->with('knowledgeDomains', app(StudyService::class)->switcher());
+            }
         });
     }
 }

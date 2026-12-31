@@ -1,0 +1,100 @@
+@layer components {
+    .domain-sign { display: inline-grid; flex: none; place-items: center; }
+    .domain-sign svg { width: 100%; height: auto; stroke-width: 2.6; }
+
+    .site-header, .course-nav {
+        position: relative;
+        z-index: 40;
+        background: var(--vak);
+        color: white;
+        font-size: 1.0625rem;
+    }
+    :is(.site-header, .course-nav) :focus-visible { outline: 2px solid currentColor; outline-offset: -2px; }
+    .site-row, #site-menu, .brand, .course-row, .course-name {
+        display: flex;
+        align-items: center;
+        gap: clamp(1rem, 2vw, 2rem);
+    }
+    .site-row, .course-nav .wide-page { position: relative; }
+    .site-row { justify-content: space-between; padding-block: 1.3rem; }
+    .brand { gap: .7rem; font: 600 clamp(1rem, 2vw, 1.32rem)/1.4 var(--font-title); }
+    .menu-toggle { cursor: pointer; min-height: 44px; }
+    .menu-toggle::after {
+        content: '';
+        display: inline-block;
+        width: .44rem;
+        height: .44rem;
+        margin: 0 .25rem .22rem .5rem;
+        border: solid currentColor;
+        border-width: 0 1.5px 1.5px 0;
+        transform: rotate(45deg);
+    }
+    .menu-toggle[aria-expanded=true]::after { transform: rotate(225deg); margin-bottom: 0; }
+    #site-search {
+        width: 9rem;
+        padding: .55rem 1rem;
+        border: 1px solid #ffffff99;
+        border-radius: 3px;
+        min-height: 44px;
+        color-scheme: dark;
+    }
+    #site-search::placeholder { color: white; }
+    .course-nav { position: sticky; top: 0; z-index: 35; background: color-mix(in srgb, var(--vak) 84%, black); }
+    .course-row { overflow-x: auto; white-space: nowrap; scrollbar-width: thin; }
+    .course-name { gap: .4rem; font: 600 1.08rem/1.45 var(--font-title); }
+    .course-name::after { margin-left: .2rem; }
+    #site-menu > a, .course-row > :is(a,button) {
+        padding-block: .72rem;
+        border-bottom: 3px solid transparent;
+        flex-shrink: 0;
+    }
+    #site-menu > a[aria-current], .course-row > [aria-current] { border-color: var(--color-geel); }
+    :is(#site-menu,.course-row) > :is(a,button):hover, footer a:hover { text-decoration: underline; text-underline-offset: .25em; }
+    .nav-panel, .site-more {
+        position: absolute;
+        inset: 100% var(--gutter) auto auto;
+        width: min(18rem, 100% - 2 * var(--gutter));
+        background: var(--color-paper);
+        color: var(--color-ink);
+        padding: .4rem;
+        border: 1px solid var(--color-line-strong);
+        max-height: calc(100dvh - 11rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        white-space: normal;
+    }
+    #switcher { left: var(--gutter); right: auto; width: min(20rem, 100% - 2 * var(--gutter)); }
+    .nav-panel a, .site-more :is(a, button) {
+        display: flex;
+        gap: .7rem;
+        align-items: center;
+        width: 100%;
+        min-height: 44px;
+        padding: .45rem .7rem;
+        cursor: pointer;
+        text-align: left;
+    }
+    :is(.nav-panel,.site-more) :is(a,button):is(:hover,:focus-visible,[aria-current]) { background: var(--color-mist); }
+    @media (width < 64rem) {
+        .site-row { padding-block: .55rem; }
+        .brand { font-size: 1.125rem; }
+        #site-menu { display: none; }
+        #site-menu.mobile-active {
+            display: grid;
+            position: absolute;
+            inset: 100% 0 auto;
+            padding: 0 var(--gutter) 1rem;
+            background: var(--vak);
+            gap: 0;
+            max-height: calc(100dvh - 4rem);
+            overflow-y: auto;
+            overscroll-behavior: contain;
+        }
+        #site-menu > a { justify-self: start; }
+        #site-search { width: 100%; margin-block: .6rem; }
+        .site-more { position: static; width: 100%; max-height: none; padding: 0; border: 0; color: inherit; background: none; }
+        .site-more :is(a,button) { padding-inline: 0; }
+        .site-more :is(a,button):is(:hover,:focus-visible) { background: none; text-decoration: underline; }
+        .course-row { font-size: 1rem; gap: 1.25rem; }
+    }
+}

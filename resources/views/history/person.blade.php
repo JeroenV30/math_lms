@@ -15,6 +15,7 @@
                 <img src="{{ $person['image'] }}" alt="Portret van {{ $person['name'] }}" class="h-36 w-28 shrink-0 rounded-lg object-cover">
             </x-slot:leading>
         @endif
+        <x-read-aloud />
     </x-page-header>
 
     <div class="container-page mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_18rem]">
@@ -55,7 +56,7 @@
                         @foreach ($elsewhere as $match)
                             <li>
                                 <a href="{{ route('people.show', ['domain' => $match['domain']['id'], 'person' => $match['person']['id']]) }}" class="flex items-center gap-2 link">
-                                    <x-domain-monogram :domain="$match['domain']" size="xs" />
+                                    <x-domain-sign :domain="$match['domain']" size="xs" />
                                     {{ $match['domain']['name'] }}
                                 </a>
                             </li>

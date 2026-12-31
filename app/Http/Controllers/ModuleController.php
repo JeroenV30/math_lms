@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\ModuleProgress;
 use App\Models\QuizAttempt;
 use App\Services\ConnectionService;
 use App\Services\ContentService;
@@ -20,7 +21,7 @@ class ModuleController extends Controller
         return view('course.module', [
             'module' => $module,
             'part' => $content->part($module->part),
-            'progress' => $progress->forModule($module->id),
+            'progress' => $progress->studiedProgress()->get($module->id) ?? new ModuleProgress(['status' => ModuleProgress::NOT_STARTED]),
             'completedLessons' => $progress->completedLessons($module->id),
             'quiz' => $module->isAvailable() ? $content->quiz($module) : null,
             'quizAttempts' => QuizAttempt::query()->where('module_id', $module->id)->latest()->limit(5)->get(),

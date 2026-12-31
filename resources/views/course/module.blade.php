@@ -31,6 +31,7 @@
                 @endif
             </x-slot:actions>
         @endif
+        <x-read-aloud />
     </x-page-header>
 
     <div class="container-page mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_20rem]">
@@ -162,7 +163,7 @@
                         @foreach ($related as $item)
                             <li>
                                 <a href="{{ route('module.show', ['domain' => $item['domain']['id'], 'module' => $item['module']->slug]) }}" class="flex items-start gap-2 link">
-                                    <x-domain-monogram :domain="$item['domain']" size="xs" class="mt-0.5" />
+                                    <x-domain-sign :domain="$item['domain']" size="xs" class="mt-0.5" />
                                     <span>{{ $item['domain']['name'] }}: {{ $item['module']->title }}</span>
                                 </a>
                                 <p class="mt-0.5 pl-7 text-xs text-muted">Via {{ implode(', ', $item['via']) }}</p>

@@ -2,6 +2,7 @@
 
 namespace App\Services;
 
+use App\Models\ExerciseAttempt;
 use App\Models\LessonProgress;
 use App\Models\ModuleProgress;
 use App\Models\TopicMastery;
@@ -11,6 +12,15 @@ use Illuminate\Support\Collection;
 class StudyService
 {
     public function __construct(private CourseRegistry $courses, private DomainService $domains) {}
+
+    /** Echte studieactiviteit gaat voor, met behoud van de volgorde binnen beide groepen. */
+    public function switcher(): Collection
+    {
+        $started = LessonProgress::withoutGlobalScope('course')->whereNotNull('completed_at')->distinct()->pluck('course')
+            ->merge(ExerciseAttempt::withoutGlobalScope('course')->distinct()->pluck('course'));
+
+        return $this->domains->visible()->sortByDesc(fn ($domain) => $started->contains($domain['id']));
+    }
 
     public function visible(): Collection
     {

@@ -5,56 +5,26 @@
 @section('content')
     <div data-lesson="{{ $lesson->slug }}" data-visit-seconds="{{ config('course.lesson_visit_seconds') }}"
          data-visit="{{ route('lesson.visit', [$module->slug, $lesson->slug]) }}"
-         class="container-page grid gap-10 pt-8 lg:grid-cols-[15rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_13rem]">
-        {{-- Moduleschema --}}
-        <aside class="order-2 lg:order-none">
-            <div class="lg:sticky lg:top-24">
-                <a href="{{ route('module.show', $module->slug) }}" class="block">
-                    <p class="eyebrow">Module {{ $module->id }}</p>
-                    <p class="mt-1 font-serif text-lg leading-snug font-semibold text-ink hover:text-accent">{{ $module->title }}</p>
-                </a>
-                <ol class="mt-5 space-y-0.5 border-l border-line">
-                    @foreach ($module->lessons as $item)
-                        @php
-                            $current = $item->slug === $lesson->slug;
-                            $done = in_array($item->slug, $completedLessons, true);
-                        @endphp
-                        <li>
-                            <a href="{{ route('lesson.show', [$module->slug, $item->slug]) }}"
-                               @class([
-                                   '-ml-px flex items-start gap-2 border-l-2 py-1.5 pl-4 text-sm leading-snug',
-                                   'border-accent font-medium text-ink' => $current,
-                                   'border-transparent text-muted hover:border-line-strong hover:text-ink' => ! $current,
-                               ])
-                               @if ($current) aria-current="page" @endif>
-                                <span class="w-4 shrink-0 text-xs {{ $done ? 'text-accent' : 'text-muted' }}">{{ $done ? '✓' : $item->position }}</span>
-                                <span>{{ $item->title }}</span>
-                            </a>
-                        </li>
-                    @endforeach
-                    @if ($hasQuiz)
-                        <li>
-                            <a href="{{ route('quiz.show', $module->slug) }}" class="-ml-px flex items-start gap-2 border-l-2 border-transparent py-1.5 pl-4 text-sm text-muted hover:border-line-strong hover:text-ink">
-                                <span class="w-4 shrink-0 text-xs text-muted">T</span>
-                                <span>Hoofdstuktoets</span>
-                            </a>
-                        </li>
-                    @endif
-                </ol>
-            </div>
+         class="wide-page lesson-layout">
+        <aside class="lesson-side">
+            @include('lesson.modules')
         </aside>
 
-        {{-- Les --}}
-        <article class="min-w-0 max-w-3xl" data-read-aloud>
-            <header class="mb-10">
-                <p class="eyebrow">Les {{ $lesson->position }} van {{ $module->lessons->count() }} · {{ $lesson->kindLabel() }}</p>
-                <h1 class="page-title mt-2">{{ $lesson->title }}</h1>
+        <article class="min-w-0" data-read-aloud>
+            <header class="lesson-title">
+                <h1>{{ $lesson->title }}</h1>
+                <x-read-aloud />
+                <details class="lesson-mobile" data-read-skip>
+                    <summary>Les {{ $lesson->position }} van {{ $module->lessons->count() }}</summary>
+                    @include('lesson.modules')
+                    @include('lesson.contents')
+                </details>
                 @if ($rendered['subtitle'])
                     <p class="mt-2 font-serif text-xl leading-snug text-ink-soft">{!! $markdown->inline($rendered['subtitle']) !!}</p>
                 @endif
             </header>
 
-            <details class="card mb-8 scroll-mt-24 p-4 text-sm" data-read-skip id="notitie" x-data="lessonNote" x-init="saved = @js((bool) $note); if (location.hash === '#notitie') $el.open = true" @if(session('note_saved') || $errors->has('body')) open @endif>
+            <details class="lesson-note mb-6 scroll-mt-24" data-read-skip id="notitie" x-data="lessonNote" x-init="saved = @js((bool) $note); if (location.hash === '#notitie') $el.open = true" @if(session('note_saved') || $errors->has('body')) open @endif>
                 <summary class="cursor-pointer font-medium text-ink">Notitie en bladwijzer <span class="badge ml-2" x-cloak x-show="saved">Bewaard</span></summary>
                 <form action="{{ route('lesson.note', [$module->slug, $lesson->slug]) }}" method="post" class="mt-4"
                       @submit.prevent="save($el)" @input="dirty = true; message = ''"
@@ -84,14 +54,14 @@
                     @csrf
                     <div>
                         @if ($previous)
-                            <a href="{{ route('lesson.show', [$module->slug, $previous->slug]) }}" class="text-sm text-muted hover:text-ink">← {{ $previous->title }}</a>
+                            <a href="{{ route('lesson.show', [$module->slug, $previous->slug]) }}" class="text-sm text-muted hover:text-ink">{{ $previous->title }}</a>
                         @endif
                     </div>
                     <button type="submit" class="btn btn-primary">
                         @if ($next)
-                            Gelezen – naar „{{ $next->title }}” <span aria-hidden="true">→</span>
+                            Gelezen – naar ‘{{ $next->title }}’
                         @elseif ($hasQuiz)
-                            Gelezen – naar de hoofdstuktoets <span aria-hidden="true">→</span>
+                            Gelezen – naar de hoofdstuktoets
                         @else
                             Les afronden
                         @endif
@@ -100,20 +70,8 @@
             </footer>
         </article>
 
-        {{-- Op deze pagina --}}
-        @if (count($rendered['toc']) > 1)
-            <aside class="hidden xl:block" aria-label="Op deze pagina">
-                <div class="sticky top-24">
-                    <p class="eyebrow">Op deze pagina</p>
-                    <ul class="mt-3 space-y-1.5 text-sm">
-                        @foreach ($rendered['toc'] as $item)
-                            <li @class(['pl-3' => $item['level'] === 3])>
-                                <a href="#{{ $item['id'] }}" class="text-muted hover:text-ink">{{ $item['title'] }}</a>
-                            </li>
-                        @endforeach
-                    </ul>
-                </div>
-            </aside>
-        @endif
+        <aside class="lesson-side">
+            @include('lesson.contents')
+        </aside>
     </div>
 @endsection

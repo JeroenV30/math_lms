@@ -1,9 +1,9 @@
 @props(['domain', 'progress' => null])
 
-{{-- Kaart van één domein (kennisdomein of toepassing): monogram, naam, status, tagline, beschrijving en voortgang. --}}
+{{-- Kaart van één domein (kennisdomein of toepassing): teken, naam, status, tagline, beschrijving en voortgang. --}}
 @php $domainService = app(\App\Services\DomainService::class); @endphp
 <a href="{{ $domainService->url($domain) }}" {{ $attributes->class(['card group flex h-full gap-4 p-5 transition-colors hover:border-line-strong']) }}>
-    <x-domain-monogram :domain="$domain" size="lg" />
+    <x-domain-sign :domain="$domain" size="lg" />
     <span class="min-w-0 flex-1">
         <span class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
             <span class="min-w-0 font-serif text-lg font-semibold text-ink [overflow-wrap:anywhere] group-hover:underline">{{ $domain['name'] }}</span>

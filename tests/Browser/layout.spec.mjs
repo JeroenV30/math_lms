@@ -8,13 +8,18 @@ test('Navigatie past in alle cursussen, ook met zoekfocus', async ({ page }) => 
     for (const { id } of domains) {
         expect((await page.goto('/kennis/' + id)).ok()).toBeTruthy();
         await page.evaluate(() => document.fonts.ready);
-        for (const width of [1024, 1280, 1366, 1536]) {
+        for (const width of [320, 390, 1024, 1280, 1536]) {
             await page.setViewportSize({ width, height: 800 });
-            const search = page.locator('header #site-search:visible, header a[title="Zoeken"]:visible').first();
-            await search.focus();
-            const last = page.locator('body > header nav a:visible').last();
-            const box = await last.boundingBox();
-            expect.soft(box.x + box.width, id + ' ' + width).toBeLessThanOrEqual((await search.boundingBox()).x);
+            const header = page.locator('.site-row');
+            const courseNav = page.locator('.course-row');
+            if (width >= 1024) {
+                await header.getByRole('searchbox').focus();
+                expect.soft(await courseNav.evaluate(el => el.scrollWidth - el.clientWidth), id + ' ' + width).toBe(0);
+            } else {
+                await expect(header.getByRole('button', { name: 'Menu' })).toBeVisible();
+                await expect(courseNav.locator('.course-name')).toBeInViewport();
+            }
+            expect.soft(await header.evaluate(el => el.scrollWidth - el.clientWidth), id + ' ' + width).toBe(0);
         }
     }
 });
@@ -49,7 +54,9 @@ test('Toetsenbord, menu en korte schermen', async ({ page }) => {
 
 test('Geen horizontale paginascroll op 320 px', async ({page}) => {
     await page.setViewportSize({width: 320, height: 640});
-    for (const url of ['/', course + '/les/introductie', course + '/toets', '/tijdlijn']) {
+    for (const url of ['/', '/kaart', '/toepassingen', '/tijdlijn', '/mijn-leerhuis', '/instellingen', '/zoeken?q=breuk',
+        '/kennis/wiskunde', '/kennis/wiskunde/cursus', course, course + '/les/introductie', course + '/toets',
+        ...['oefenen', 'herhalen', 'voortgang', 'tijdlijn', 'personen', 'formules', 'begrippen'].map(path => '/kennis/wiskunde/' + path)]) {
         expect((await page.goto(url)).ok()).toBeTruthy();
         await page.evaluate(() => document.fonts.ready);
         expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), url).toBe(320);
@@ -75,6 +82,8 @@ test('Concept blijft bewaard, lege vragen geven een waarschuwing en dubbele inze
     await page.getByText('Toets inleveren').click();
     await page.getByText('Toch inleveren').click();
     await expect(page.getByText('Jouw score')).toBeVisible();
+    await page.setViewportSize({ width: 320, height: 640 });
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
     await expect(page.locator('[data-submitted]')).toHaveCount(1);
     expect(await page.evaluate(() => Object.keys(localStorage).some(k => k.startsWith('toets:')))).toBeFalsy();
     await second.getByText('Toets inleveren').click();
@@ -159,4 +168,71 @@ test('Alleen zichtbare tijd telt mee voor een lesbezoek', async ({page}) => {
     await visibility(false);
     await page.clock.fastForward(30000);
     expect(visits).toHaveLength(1);
+});
+
+test('Wisselen en naslag werken met het toetsenbord', async ({page}) => {
+    await page.setViewportSize({width: 390, height: 720});
+    await page.goto('/kennis/wiskunde');
+    for (const name of ['Wiskunde', 'Naslag']) {
+        const button = page.locator('.course-nav').getByRole('button', { name });
+        await button.focus();
+        await page.keyboard.press('Enter');
+        await expect(button).toHaveAttribute('aria-expanded', 'true');
+        await expect(page.locator('.nav-panel:visible')).toBeVisible();
+        await page.keyboard.press('Tab');
+        await expect(page.locator('.nav-panel a:focus')).toBeInViewport();
+        await page.keyboard.press('Escape');
+        await expect(button).toBeFocused();
+        await expect(button).toHaveAttribute('aria-expanded', 'false');
+    }
+});
+
+test('De kaart opent de geselecteerde gebeurtenis en heeft één vaklink per rij', async ({page}) => {
+    await page.goto('/kaart');
+    await expect(page.locator('.map-subject')).toHaveCount(10);
+    await expect(page.locator('.map-lane a')).toHaveCount(0);
+    const lane = page.locator('.map-lane').first();
+    await lane.hover({ position: {x: 2, y: 10} });
+    const tip = page.locator('.map-tip');
+    await expect(tip).toContainText('Lebombo');
+    const target = await tip.getAttribute('href');
+    await lane.click({ position: {x: 2, y: 10} });
+    await expect(page).toHaveURL(target);
+    await expect(page.locator('li:target')).toBeInViewport();
+});
+
+test('Mobiele les bevat lessen en paragraaflinks direct onder de titel', async ({page}) => {
+    await page.setViewportSize({width: 320, height: 640});
+    await page.goto(course + '/les/hoeveelheid-en-tellen');
+    const menu = page.locator('.lesson-mobile');
+    await menu.locator('summary').click();
+    await expect(menu.locator('[aria-current]')).toContainText('Hoeveelheid en tellen');
+    const link = menu.locator('.lesson-contents a').last();
+    await link.click();
+    await expect(page.locator(':target')).toBeInViewport();
+});
+
+test('Op een telefoon toont de eerste tik een link naar de kerf', async ({ browser, baseURL }) => {
+    const page = await browser.newPage({ baseURL, hasTouch: true, viewport: { width: 390, height: 844 } });
+    await page.goto('/kaart');
+    const lane = page.locator('.map-lane').first();
+    await lane.tap({position: {x: 2, y: 10}});
+    const link = page.locator('.map-tip');
+    await expect(link).toContainText('Lebombo');
+    await expect(link).toBeVisible();
+    await link.tap();
+    await expect(page.locator('li:target')).toBeInViewport();
+    await page.close();
+});
+
+test('De namen onder de kaart overlappen niet', async ({page}) => {
+    await page.goto('/kaart');
+    await page.evaluate(() => document.fonts.ready);
+    for (const width of [1200, 1280, 1440]) {
+        await page.setViewportSize({width, height: 900});
+        const names = await page.locator('.map-thread b:visible').evaluateAll(labels =>
+            labels.map(label => label.getBoundingClientRect()).sort((a,b) => a.left - b.left));
+        expect(names).toHaveLength(3);
+        expect(names[1].right).toBeLessThan(names[2].left);
+    }
 });

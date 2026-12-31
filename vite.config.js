@@ -10,10 +10,16 @@ export default defineConfig({
             refresh: ['resources/views/**', 'content/**', 'routes/**'],
             fonts: [
                 // Interface
-                bunny('Inter', {
-                    alias: 'inter',
-                    variable: '--font-inter',
-                    weights: [400, 500, 600, 700],
+                bunny('Atkinson Hyperlegible Next', {
+                    alias: 'atkinson',
+                    variable: '--font-atkinson',
+                    weights: [400, 600],
+                    preload: false,
+                }),
+                bunny('Besley', {
+                    alias: 'besley',
+                    variable: '--font-besley',
+                    weights: [600],
                     preload: false,
                 }),
                 // Leestekst: rustige boektypografie

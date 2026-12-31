@@ -10,11 +10,18 @@
       ]
     }
   ],
+  "families": [
+    {"id": "exact", "name": "Exact", "color": "#1C5E9E"},
+    {"id": "natuur", "name": "Natuur", "color": "#557F14"},
+    {"id": "mens", "name": "Mens", "color": "#8C2F1C"},
+    {"id": "geest", "name": "Geest", "color": "#5E2A66"},
+    {"id": "praktijk", "name": "Praktijk", "color": "#12443A"}
+  ],
   "domains": [
-    { "id": "wiskunde", "name": "Wiskunde", "tagline": ["Getallen", "Structuren", "Logica"], "monogram": "π", "color": "#3b5bdb", "status": "available", "description": "De testcursus.", "planned_parts": [] },
-    { "id": "geschiedenis", "name": "Geschiedenis", "tagline": ["Mensen", "Gebeurtenissen", "Verandering"], "monogram": "Ge", "color": "#9c6b30", "status": "available", "description": "De tweede testcursus.", "planned_parts": [] },
-    { "id": "biologie", "name": "Biologie", "tagline": ["Leven", "Organismen", "Ecosystemen"], "monogram": "Bi", "color": "#2f9e44", "status": "planned", "description": "Wat is leven?", "planned_parts": ["De cel", "Evolutie"] },
-    { "id": "wbso", "name": "WBSO", "section": "toepassingen", "group": "subcode", "tagline": ["Speur- en ontwikkelingswerk", "Aanvragen"], "monogram": "Wb", "color": "#d9480f", "status": "planned", "description": "De regeling voor speur- en ontwikkelingswerk.", "planned_parts": ["Wat de WBSO is"] },
-    { "id": "beleggen", "name": "Beleggen", "section": "toepassingen", "group": "persoonlijk", "tagline": ["Rendement", "Risico"], "monogram": "Be", "color": "#2b8a3e", "status": "planned", "description": "Waarom en hoe je belegt.", "planned_parts": ["Waarom beleggen"] }
+    { "id": "wiskunde", "name": "Wiskunde", "tagline": ["Getallen", "Structuren", "Logica"], "monogram": "π", "family": "exact", "status": "available", "description": "De testcursus.", "planned_parts": [] },
+    { "id": "geschiedenis", "name": "Geschiedenis", "tagline": ["Mensen", "Gebeurtenissen", "Verandering"], "monogram": "Ge", "family": "mens", "status": "available", "description": "De tweede testcursus.", "planned_parts": [] },
+    { "id": "biologie", "name": "Biologie", "tagline": ["Leven", "Organismen", "Ecosystemen"], "monogram": "Bi", "family": "natuur", "status": "planned", "description": "Wat is leven?", "planned_parts": ["De cel", "Evolutie"] },
+    { "id": "wbso", "name": "WBSO", "section": "toepassingen", "group": "subcode", "tagline": ["Speur- en ontwikkelingswerk", "Aanvragen"], "monogram": "Wb", "family": "praktijk", "status": "planned", "description": "De regeling voor speur- en ontwikkelingswerk.", "planned_parts": ["Wat de WBSO is"] },
+    { "id": "beleggen", "name": "Beleggen", "section": "toepassingen", "group": "persoonlijk", "tagline": ["Rendement", "Risico"], "monogram": "Be", "family": "praktijk", "status": "planned", "description": "Waarom en hoe je belegt.", "planned_parts": ["Waarom beleggen"] }
   ]
 }

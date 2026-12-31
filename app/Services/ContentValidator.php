@@ -61,6 +61,7 @@ class ContentValidator
      */
     private function validateSections(): void
     {
+        $families = array_column($this->domains->overview()['families'] ?? [], 'id');
         $sections = $this->domains->sections();
         if ($sections->isEmpty()) {
             return;
@@ -68,6 +69,7 @@ class ContentValidator
 
         foreach ($this->domains->all() as $domain) {
             $where = "domains.json · {$domain['id']}";
+            $this->expect(in_array($domain['family'] ?? null, $families, true), "{$where}: onbekende kleurgroep.");
             $section = $this->domains->sectionOf($domain);
 
             if (! $sections->has($section)) {

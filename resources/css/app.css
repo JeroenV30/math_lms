@@ -1,4 +1,8 @@
 @import 'tailwindcss';
+@import './navigation.css';
+@import './map.css';
+@import './subject.css';
+@import './lesson.css';
 @import 'katex/dist/katex.min.css';
 
 @source '../../storage/framework/views/*.php';
@@ -12,32 +16,41 @@
  * maar niet schreeuwerig.
  */
 @theme {
-    --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+    --font-title: var(--font-besley), Georgia, serif;
+    --color-bord: #12443a;
+    --color-geel: #f3b61f;
+    --radius-sm: 3px;
+    --radius-md: 3px;
+    --radius-lg: 3px;
+    --radius-xl: 3px;
+    --radius-2xl: 3px;
+    --radius-3xl: 3px;
+    --font-sans: var(--font-atkinson), ui-sans-serif, system-ui, sans-serif;
     --font-serif: var(--font-source-serif), 'Iowan Old Style', Georgia, ui-serif, serif;
 
-    --color-ink: #1f2933;
-    --color-ink-soft: #3e4c59;
-    --color-muted: #566372;
-    --color-faint: #9aa5b1;
-    --color-line: #e4e7eb;
-    --color-line-strong: #cbd2d9;
-    --color-mist: #f5f7fa;
+    --color-ink: #13241f;
+    --color-ink-soft: #293e36;
+    --color-muted: #4a5d56;
+    --color-faint: #799087;
+    --color-line: #d4e1da;
+    --color-line-strong: #97ada2;
+    --color-mist: #eaf1ec;
     --color-paper: #ffffff;
 
-    --color-accent: #3b5bdb;
+    --color-accent: #12443a;
     --color-on-accent: #ffffff;
-    --color-accent-dark: #2f4ac0;
-    --color-accent-soft: #eef2ff;
-    --color-accent-line: #c5d0fa;
+    --color-accent-dark: #0c3129;
+    --color-accent-soft: #eaf1ec;
+    --color-accent-line: #9db9ad;
 
-    --color-history: #8a5a24;
-    --color-history-soft: #faf6ee;
-    --color-history-line: #eadbc2;
-    --color-history-ink: #4a3a26;
+    --color-history: #12443a;
+    --color-history-soft: #eaf1ec;
+    --color-history-line: #b4cbbf;
+    --color-history-ink: #13241f;
 
-    --color-challenge: #6741d9;
-    --color-challenge-soft: #f5f2ff;
-    --color-challenge-line: #d9cffb;
+    --color-challenge: #12443a;
+    --color-challenge-soft: #eaf1ec;
+    --color-challenge-line: #9db9ad;
 
     --color-success: #207036;
     --color-success-soft: #ebfbee;
@@ -80,29 +93,29 @@
     :root[data-theme='dark'] {
         color-scheme: dark;
 
-        --color-ink: #e6e9ee;
-        --color-ink-soft: #c5ccd6;
-        --color-muted: #98a2ae;
-        --color-faint: #6c7785;
-        --color-line: #2a313d;
-        --color-line-strong: #3b4453;
-        --color-mist: #191e27;
-        --color-paper: #11151c;
+        --color-ink: #e6eee9;
+        --color-ink-soft: #d5e4dc;
+        --color-muted: #a6b8af;
+        --color-faint: #859e94;
+        --color-line: #314b42;
+        --color-line-strong: #617970;
+        --color-mist: #17302a;
+        --color-paper: #0f1f1a;
 
-        --color-accent: #8299fa;
-        --color-on-accent: #11151c;
-        --color-accent-dark: #8aa0f5;
-        --color-accent-soft: #1d2540;
-        --color-accent-line: #34417a;
+        --color-accent: #d5e4dc;
+        --color-on-accent: #0f1f1a;
+        --color-accent-dark: #e6eee9;
+        --color-accent-soft: #17302a;
+        --color-accent-line: #58776a;
 
-        --color-history: #d6a865;
-        --color-history-soft: #241e15;
-        --color-history-line: #4a3c27;
-        --color-history-ink: #e8d3b1;
+        --color-history: #d5e4dc;
+        --color-history-soft: #17302a;
+        --color-history-line: #58776a;
+        --color-history-ink: #e6eee9;
 
-        --color-challenge: #a690fa;
-        --color-challenge-soft: #211b36;
-        --color-challenge-line: #41376b;
+        --color-challenge: #d5e4dc;
+        --color-challenge-soft: #17302a;
+        --color-challenge-line: #58776a;
 
         --color-success: #63c77f;
         --color-success-soft: #14271b;
@@ -120,31 +133,31 @@
     :root[data-theme='dark'] .widget {
         color-scheme: light;
 
-        --color-ink: #1f2933;
-        --color-ink-soft: #3e4c59;
-        --color-muted: #566372;
-        --color-faint: #9aa5b1;
-        --color-line: #e4e7eb;
-        --color-line-strong: #cbd2d9;
-        --color-mist: #f5f7fa;
+        --color-ink: #13241f;
+        --color-ink-soft: #293e36;
+        --color-muted: #4a5d56;
+        --color-faint: #799087;
+        --color-line: #d4e1da;
+        --color-line-strong: #97ada2;
+        --color-mist: #eaf1ec;
         --color-paper: #ffffff;
-        --color-accent: #3b5bdb;
+        --color-accent: #12443a;
         --color-on-accent: #ffffff;
-        --color-accent-dark: #2f4ac0;
-        --color-accent-soft: #eef2ff;
-        --color-accent-line: #c5d0fa;
-        --color-history: #8a5a24;
-        --color-history-soft: #faf6ee;
-        --color-history-line: #eadbc2;
+        --color-accent-dark: #0c3129;
+        --color-accent-soft: #eaf1ec;
+        --color-accent-line: #9db9ad;
+        --color-history: #12443a;
+        --color-history-soft: #eaf1ec;
+        --color-history-line: #b4cbbf;
         --color-success: #207036;
         --color-success-soft: #ebfbee;
         --color-danger: #c92a2a;
         --color-danger-soft: #fff5f5;
-        --color-challenge: #6741d9;
+        --color-challenge: #12443a;
 
         background-color: #ffffff;
-        color: #1f2933;
-        border-color: #3b4453;
+        color: #13241f;
+        border-color: #617970;
     }
 
     :root[data-theme='dark'] img[src$='.svg'] {
@@ -166,7 +179,7 @@
     }
 
     .eyebrow {
-        @apply text-xs font-semibold tracking-[0.14em] text-muted uppercase;
+        @apply text-sm font-semibold text-muted;
     }
 
     .page-title {
@@ -183,7 +196,7 @@
     }
 
     .card {
-        @apply rounded-xl border border-line bg-paper;
+        @apply rounded-xl bg-mist;
     }
 
     .btn {
@@ -435,7 +448,7 @@
     /* ---------- Kaders ---------- */
 
     .callout {
-        @apply my-8 rounded-xl border border-line bg-mist/60 px-5 py-4 sm:px-6 sm:py-5;
+        @apply my-8 rounded-md bg-mist px-5 py-5 sm:px-7 sm:py-6;
     }
 
     .callout-header {
@@ -443,50 +456,22 @@
     }
 
     .callout-label {
-        @apply text-[0.68rem] font-semibold tracking-[0.14em] text-muted uppercase;
+        @apply text-sm font-semibold text-muted;
     }
 
     .callout-title {
-        @apply text-base font-semibold text-ink;
+        @apply text-xl font-semibold;
+        color: var(--subject-text, var(--color-ink));
     }
 
     .callout-body {
         hyphens: auto;
         overflow-wrap: anywhere;
-        @apply text-[1.02rem];
+        @apply text-[1.1rem];
     }
 
     .callout-body > :first-child {
         margin-top: 0;
-    }
-
-    .callout-history {
-        @apply border-history-line bg-history-soft;
-    }
-
-    .callout-history .callout-label,
-    .callout-history .callout-title {
-        @apply text-history;
-    }
-
-    .callout-history .callout-body {
-        @apply text-history-ink;
-    }
-
-    .callout-definition {
-        @apply border-y-0 border-r-0 border-l-[3px] border-accent bg-accent-soft/60;
-    }
-
-    .callout-definition .callout-label {
-        @apply text-accent;
-    }
-
-    .callout-theory {
-        @apply border-y-0 border-r-0 border-l-[3px] border-ink bg-paper;
-    }
-
-    .callout-example {
-        @apply bg-paper;
     }
 
     .callout-formula {
@@ -549,7 +534,7 @@
     }
 
     .exercise {
-        @apply my-6 rounded-xl border border-accent-line/70 bg-paper font-sans shadow-[0_1px_0_rgba(31,41,51,0.03)];
+        @apply my-10 border-t-4 border-ink bg-paper font-sans;
     }
 
     /* Laat het antwoordveld op smalle schermen ruimte maken voor de eenheid. */
@@ -566,11 +551,11 @@
     }
 
     .exercise-head {
-        @apply flex flex-wrap items-center gap-x-3 gap-y-1 border-b border-line/80 px-5 py-2.5 text-xs text-muted;
+        @apply flex flex-wrap items-center gap-x-3 gap-y-2 pt-4 text-sm text-muted;
     }
 
     .exercise-kind {
-        @apply font-semibold tracking-[0.12em] text-accent uppercase;
+        @apply font-title text-xl font-semibold text-ink;
     }
 
     .exercise[data-mode='challenge'] .exercise-kind {
@@ -578,11 +563,11 @@
     }
 
     .exercise-body {
-        @apply px-5 py-4;
+        @apply py-4;
     }
 
     .exercise-question {
-        @apply font-serif text-[1.05rem] leading-relaxed text-ink;
+        @apply font-serif text-[1.125rem] leading-relaxed text-ink;
     }
 
     .exercise-question > * + * {
@@ -606,16 +591,16 @@
         @apply max-h-64 max-w-full;
     }
 
-    .difficulty-dots {
-        @apply inline-flex items-center gap-0.5;
+    .difficulty-marks {
+        @apply inline-flex items-end gap-1.5;
     }
 
-    .difficulty-dots span {
-        @apply h-1.5 w-1.5 rounded-full bg-line-strong;
+    .difficulty-marks span:not(.sr-only) {
+        @apply h-3 w-1 bg-line-strong;
     }
 
-    .difficulty-dots span.on {
-        @apply bg-ink-soft;
+    .difficulty-marks span.on {
+        @apply h-5 bg-ink;
     }
 
     /* Meerkeuze: elk alternatief is een klikbare regel. */
@@ -679,7 +664,7 @@
     }
 
     .feedback {
-        @apply mt-4 rounded-lg px-4 py-3 text-sm leading-relaxed;
+        @apply mt-4 rounded-lg px-5 py-4 text-base leading-relaxed;
     }
 
     .feedback-correct {
@@ -695,11 +680,11 @@
     }
 
     .hint {
-        @apply mt-3 rounded-lg border border-line bg-mist px-4 py-2.5 text-sm text-ink-soft;
+        @apply mt-3 rounded-lg bg-mist px-5 py-4 text-base text-ink-soft;
     }
 
     .solution {
-        @apply mt-4 rounded-lg border border-line bg-paper px-4 py-3 text-sm text-ink-soft;
+        @apply mt-4 rounded-lg bg-mist px-5 py-4 text-base text-ink-soft;
     }
 
     .solution ol {
@@ -721,7 +706,7 @@
     }
 
     .widget-tag {
-        @apply text-[0.68rem] font-semibold tracking-[0.14em] text-muted uppercase;
+        @apply text-sm font-semibold text-muted;
     }
 
     .widget-body {
@@ -801,7 +786,7 @@
     }
 
     .timeline-events header a {
-        @apply text-xs font-medium;
+        @apply inline-flex min-h-6 items-center text-sm font-medium;
     }
 
     .timeline-events a:hover {
@@ -844,6 +829,22 @@
 
 .domain-ink { color: var(--domain-light); }
 :root[data-theme='dark'] .domain-ink { color: var(--domain-dark); }
-body:has(header > .mobile-active) {
+body:has(.mobile-active) {
     @media (width < 64rem) { overflow: hidden; }
+}
+
+h1, h2, h3, .page-title, .section-title, .callout-title {
+    font-family: var(--font-title);
+    font-weight: 600;
+    letter-spacing: -.015em;
+    text-wrap: balance;
+}
+
+body { --gutter: clamp(1.125rem, 4vw, 3.5rem); }
+.wide-page { width: min(100%, 96rem); margin-inline: auto; padding-inline: var(--gutter); }
+:root[data-theme='dark'] body { --subject-text: var(--domain-dark); }
+body { --subject-text: var(--domain-light); }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }

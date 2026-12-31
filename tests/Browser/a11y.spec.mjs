@@ -6,8 +6,13 @@ for (const colorScheme of ['light', 'dark']) {
     test('Toegankelijkheid ' + colorScheme, async ({page}) => {
         test.setTimeout(240000);
         await page.emulateMedia({ colorScheme });
-        for (const url of ['/', '/kaart', '/tijdlijn', '/zoeken?q=breuk', '/kennis/wiskunde', '/kennis/wiskunde/cursus',
-            course + '/les/introductie', course + '/toets', '/kennis/wiskunde/voortgang', '/instellingen', '/dev/widgets', '/mijn-leerhuis']) {
+        await page.goto(course + '/toets');
+        await page.getByText('Toets inleveren').click();
+        await page.getByText('Toch inleveren').click();
+        await expect(page.getByText('Jouw score')).toBeVisible();
+        const result = page.url();
+        for (const url of ['/', '/toepassingen', '/kaart', '/tijdlijn', '/zoeken?q=breuk', '/kennis/wiskunde', '/kennis/wiskunde/cursus',
+            course + '/les/introductie', course + '/toets', result, '/kennis/wiskunde/voortgang', '/instellingen', '/dev/widgets', '/mijn-leerhuis']) {
             expect((await page.goto(url)).ok(), url).toBeTruthy();
             await page.evaluate(() => document.fonts.ready);
             const { violations } = await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();

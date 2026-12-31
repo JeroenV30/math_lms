@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Services\ContentService;
 use App\Services\CourseRegistry;
 use App\Services\DomainService;
+use App\Services\KnowledgeMap;
 use App\Services\StudyService;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\View\View;
@@ -34,12 +35,12 @@ class DomainController extends Controller
     /**
      * Kaart van menselijke kennis: alle kennisdomeinen.
      */
-    public function index(DomainService $domains, StudyService $study): View
+    public function index(DomainService $domains, StudyService $study, KnowledgeMap $map): View
     {
         return view('domains.index', [
             'section' => $domains->section('kennis'),
             'overview' => $study->overview($study->visible()->filter(fn ($domain) => $domains->sectionOf($domain) === 'kennis')),
-            'domains' => $domains->inSection('kennis'),
+            ...$map->build(),
         ]);
     }
 

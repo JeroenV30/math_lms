@@ -23,7 +23,7 @@ class ProgressController extends Controller
             'strong' => $mastery->filter(fn ($m) => $m->score >= $strongThreshold)->sortByDesc('score')->take(5),
             'weak' => $mastery->filter(fn ($m) => $m->score < $weakThreshold)->sortBy('score')->take(5),
             'parts' => $content->parts(),
-            'moduleProgress' => $progress->all(),
+            'moduleProgress' => $dashboard['modules'],
             'quizAttempts' => QuizAttempt::query()->latest()->limit(10)->get(),
             'content' => $content,
         ]);

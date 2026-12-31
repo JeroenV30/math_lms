@@ -44,17 +44,29 @@
     }
   ],
   "timeline": {
+    "map_names": {
+      "aristoteles": { "label": "Aristoteles" },
+      "leibniz": { "label": "Leibniz", "align": "right" },
+      "kant": { "label": "Kant", "align": "left" }
+    },
     "title": "Alle domeinen door de eeuwen",
     "intro": "De gebeurtenissen van alle kennisdomeinen op één tijdlijn. Zo zie je wat er tegelijk gebeurde: in de wiskunde, de natuurwetenschap, de kunst en de politiek."
   },
   "periods": [
-    { "title": "Prehistorie", "until": -3000 },
-    { "title": "Oudheid", "until": 500 },
-    { "title": "Middeleeuwen", "until": 1500 },
-    { "title": "Vroegmoderne tijd", "until": 1800 },
-    { "title": "Negentiende eeuw", "until": 1900 },
-    { "title": "Twintigste eeuw", "until": 2000 },
-    { "title": "Eenentwintigste eeuw" }
+    { "title": "Prehistorie", "map_label": "Prehistorie", "width": 7, "until": -3000 },
+    { "title": "Oudheid", "map_label": "Oudheid", "width": 23, "until": 500 },
+    { "title": "Middeleeuwen", "map_label": "Middeleeuwen", "width": 12, "until": 1500 },
+    { "title": "Vroegmoderne tijd", "map_label": "Vroegmodern", "width": 21, "until": 1800 },
+    { "title": "Negentiende eeuw", "map_label": "19e eeuw", "width": 15, "until": 1900 },
+    { "title": "Twintigste eeuw", "map_label": "20e eeuw", "width": 17, "until": 2000 },
+    { "title": "Eenentwintigste eeuw", "map_label": "Nu", "width": 5 }
+  ],
+  "families": [
+    {"id": "exact", "name": "Exact", "color": "#1C5E9E"},
+    {"id": "natuur", "name": "Natuur", "color": "#557F14"},
+    {"id": "mens", "name": "Mens", "color": "#8C2F1C"},
+    {"id": "geest", "name": "Geest", "color": "#5E2A66"},
+    {"id": "praktijk", "name": "Praktijk", "color": "#12443A"}
   ],
   "domains": [
     {
@@ -62,8 +74,10 @@
       "name": "Wiskunde",
       "tagline": ["Getallen", "Structuren", "Logica"],
       "monogram": "Wi",
-      "color": "#3b5bdb",
+      "family": "exact",
       "status": "available",
+      "portraits": ["simon-stevin", "newton", "euler", "gauss"],
+      "lead": "Van tellen met kerfstokken tot Bayesiaanse statistiek.",
       "description": "Van tellen met kerfstokken tot Bayesiaanse statistiek: 42 modules in zeven delen, met oefeningen, toetsen en spaced repetition.",
       "planned_parts": []
     },
@@ -72,8 +86,9 @@
       "name": "Natuurkunde & chemie",
       "tagline": ["Materie", "Energie", "Verandering"],
       "monogram": "Na",
-      "color": "#7048e8",
+      "family": "exact",
       "status": "available",
+      "lead": "Van de beweging van een kar tot de wereld van atomen en licht.",
       "description": "Van de beweging van een kar tot de wereld van atomen en licht. In 25 modules leer je voorspellingen toetsen aan metingen, met interactieve proeven en historische bronnen.",
       "planned_parts": []
     },
@@ -82,8 +97,9 @@
       "name": "Biologie",
       "tagline": ["Leven", "Organismen", "Ecosystemen"],
       "monogram": "Bi",
-      "color": "#2f9e44",
+      "family": "natuur",
       "status": "available",
+      "lead": "Hoe verandert het leven van cel tot ecosysteem?",
       "description": "Hoe verandert het leven van cel tot ecosysteem? In 21 modules onderzoek je erfelijkheid, evolutie, het menselijk lichaam, planten en micro-organismen met historische bronnen, modellen en veldgegevens.",
       "planned_parts": []
     },
@@ -92,8 +108,9 @@
       "name": "Aarde & ruimte",
       "tagline": ["Planeet", "Weer", "Heelal"],
       "monogram": "Aa",
-      "color": "#1098ad",
+      "family": "natuur",
       "status": "available",
+      "lead": "Hoe meet je de aarde en hoe ver kun je kijken in het heelal?",
       "description": "Hoe meet je de aarde en hoe ver kun je kijken in het heelal? In 17 modules lees je gesteentelagen, weerkaarten en sterrenspectra. Je toetst verklaringen met metingen en historische bronnen.",
       "planned_parts": []
     },
@@ -102,8 +119,9 @@
       "name": "Geschiedenis",
       "tagline": ["Mensen", "Gebeurtenissen", "Verandering"],
       "monogram": "Ge",
-      "color": "#9c6b30",
+      "family": "mens",
       "status": "available",
+      "lead": "Hoe weten we wat er gebeurd is, en waarom ging het zo?",
       "description": "Hoe weten we wat er gebeurd is, en waarom ging het zo? Van de eerste jagers en boeren tot Europa na 1989: 23 modules in acht delen, met bronnenkritiek als rode draad.",
       "planned_parts": []
     },
@@ -112,8 +130,9 @@
       "name": "Mens & maatschappij",
       "tagline": ["Samenleving", "Politiek", "Economie"],
       "monogram": "Mm",
-      "color": "#5c7cfa",
+      "family": "mens",
       "status": "available",
+      "lead": "Hoe leven mensen samen?",
       "description": "Hoe leven mensen samen? In 18 modules onderzoek je menselijk gedrag, sociale verschillen, democratie, recht, economie en burgerschap. Je leert enquêtes, experimenten en historische bronnen beoordelen.",
       "planned_parts": []
     },
@@ -122,8 +141,9 @@
       "name": "Taal & communicatie",
       "tagline": ["Taal", "Informatie", "Dialoog"],
       "monogram": "Ta",
-      "color": "#e8590c",
+      "family": "geest",
       "status": "available",
+      "lead": "Hoe brengen mensen betekenis over?",
       "description": "Hoe brengen mensen betekenis over? In 20 modules ontleed je klanken, woorden en zinnen, vergelijk je talen en onderzoek je teksten en media, van een eerste schriftteken tot een digitaal bericht.",
       "planned_parts": []
     },
@@ -132,8 +152,9 @@
       "name": "Filosofie",
       "tagline": ["Vragen", "Denken", "Waarden"],
       "monogram": "Fi",
-      "color": "#868e96",
+      "family": "geest",
       "status": "available",
+      "lead": "Wat kunnen we weten en wat moeten we doen?",
       "description": "Wat kunnen we weten en wat moeten we doen? In 18 modules onderzoek je argumenten over kennis, verantwoordelijkheid, bewustzijn en rechtvaardigheid aan de hand van teksten en gedachte-experimenten.",
       "planned_parts": []
     },
@@ -142,8 +163,9 @@
       "name": "Technologie & informatica",
       "tagline": ["Innovatie", "Systemen", "Toepassing"],
       "monogram": "Te",
-      "color": "#1c7ed6",
+      "family": "exact",
       "status": "available",
+      "lead": "Hoe maak je een werkend ontwerp?",
       "description": "Hoe maak je een werkend ontwerp? In 18 modules onderzoek je machines en energienetten, bouw je logische schakelingen en volg je een programma van invoer tot uitvoer. Je werkt met algoritmen, netwerken, data en kunstmatige intelligentie.",
       "planned_parts": []
     },
@@ -152,8 +174,9 @@
       "name": "Kunst & cultuur",
       "tagline": ["Creatie", "Expressie", "Betekenis"],
       "monogram": "Ku",
-      "color": "#c2255c",
+      "family": "geest",
       "status": "available",
+      "lead": "Hoe onderbouw je wat je ziet, leest of hoort?",
       "description": "Hoe onderbouw je wat je ziet, leest of hoort? In 20 modules onderzoek je kunstgeschiedenis, muziek, literatuur, theater, dans, film en architectuur. Je vergelijkt werken in hun eigen tijd en omgeving.",
       "planned_parts": []
     },
@@ -164,8 +187,9 @@
       "group": "subcode",
       "tagline": ["Markten", "Overheid", "Subsidies"],
       "monogram": "Ec",
-      "color": "#0b7285",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Hoe werkt een economie, wanneer schiet de markt tekort en waarom geeft de overheid subsidie?",
       "description": "Hoe werkt een economie, wanneer schiet de markt tekort en waarom geeft de overheid subsidie? Van vraag en aanbod via marktfalen naar het Nederlandse subsidielandschap.",
       "planned_parts": ["Hoe een economie werkt", "Overheid en marktfalen", "Subsidies: waarom en hoe", "Het Nederlandse subsidielandschap"]
     },
@@ -176,8 +200,9 @@
       "group": "subcode",
       "tagline": ["Rechtsvormen", "DGA", "Personeel"],
       "monogram": "Bd",
-      "color": "#5f3dc4",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Hoe een onderneming juridisch en financieel in elkaar zit: rechtsvormen en rechtspersonen, de bv en de DGA, de loonlijst en de cijfers van een bedrijf.",
       "description": "Hoe een onderneming juridisch en financieel in elkaar zit: rechtsvormen en rechtspersonen, de bv en de DGA, de loonlijst en de cijfers van een bedrijf.",
       "planned_parts": ["Ondernemingsvormen en rechtspersonen", "De bv en de DGA", "Personeel en de loonlijst", "De cijfers van een bedrijf"]
     },
@@ -188,8 +213,9 @@
       "group": "subcode",
       "tagline": ["Speur- en ontwikkelingswerk", "Loonheffing", "Aanvragen"],
       "monogram": "Wb",
-      "color": "#d9480f",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Wat geldt als speur- en ontwikkelingswerk en hoe onderbouw je een aanvraag?",
       "description": "De fiscale regeling voor speur- en ontwikkelingswerk: wat telt als S&O, hoe je het voordeel berekent, en hoe aanvraag, administratie en controle verlopen.",
       "planned_parts": ["Wat de WBSO is", "Wat telt als S&O", "Uren, kosten en het voordeel", "Aanvragen, administratie en controle"]
     },
@@ -200,8 +226,9 @@
       "group": "subcode",
       "tagline": ["Missies", "KIA's", "Instrumenten"],
       "monogram": "In",
-      "color": "#e67700",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Hoe vertaal je een vernieuwend idee naar een project dat past bij het innovatiebeleid?",
       "description": "Wat innovatie is, hoe de overheid er via missies en Kennis- en Innovatieagenda's (KIA's) richting aan geeft, welk instrument bij welke fase past, en hoe je een innovatieproject overtuigend beschrijft.",
       "planned_parts": ["Wat innovatie is", "Missiegedreven innovatiebeleid", "Instrumenten van idee tot markt", "Een innovatieproject beschrijven"]
     },
@@ -212,8 +239,9 @@
       "group": "persoonlijk",
       "tagline": ["Rendement", "Risico", "Spreiding"],
       "monogram": "Be",
-      "color": "#2b8a3e",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Waarom en hoe je belegt: samengestelde rente, risico en rendement, beleggingsproducten, spreiding, gedrag, kosten en belasting.",
       "description": "Waarom en hoe je belegt: samengestelde rente, risico en rendement, beleggingsproducten, spreiding, gedrag, kosten en belasting.",
       "planned_parts": ["Waarom beleggen", "Beleggingsproducten", "Spreiding en portefeuille", "Gedrag, kosten en belasting"]
     },
@@ -224,8 +252,9 @@
       "group": "persoonlijk",
       "tagline": ["Voedingsstoffen", "Richtlijnen", "Onderzoek"],
       "monogram": "Gv",
-      "color": "#66a80f",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Hoe beoordeel je voedingsonderzoek en etiketten en wat betekent dat voor je eetpatroon?",
       "description": "Wat je lichaam met voeding doet, waarop de Richtlijnen goede voeding en de Schijf van Vijf berusten, hoe je voedingsonderzoek en etiketten kritisch leest, en hoe je dat vertaalt naar je eigen eetpatroon.",
       "planned_parts": ["Wat je lichaam nodig heeft", "De Richtlijnen goede voeding", "Voedingsonderzoek lezen", "Eetpatroon in de praktijk"]
     },
@@ -236,8 +265,9 @@
       "group": "persoonlijk",
       "tagline": ["Beeld", "Montage", "Stromingen"],
       "monogram": "Fh",
-      "color": "#a61e4d",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Van de eerste filmvertoningen in 1895 tot digitale film en streaming.",
       "description": "De geschiedenis van de film, van de eerste vertoningen in 1895 via het klassieke Hollywood en de nieuwe golven tot digitale film en streaming, met de filmtaal om films zelf te leren lezen.",
       "planned_parts": ["Bewegend beeld en de stomme film", "Het klassieke Hollywood", "Nieuwe golven en auteurs", "Van video tot streaming"]
     },
@@ -248,8 +278,9 @@
       "group": "persoonlijk",
       "tagline": ["Oorlog", "Bezetting", "Herinnering"],
       "monogram": "W2",
-      "color": "#5c6b3a",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Van de aanloop naar de oorlog tot de bevrijding, berechting en herinnering.",
       "description": "Een verdieping op de Geschiedenismodule over de Tweede Wereldoorlog: de weg naar oorlog, het verloop in Europa en Azië, Nederland en Indië onder bezetting, en de Holocaust, de berechting en de herinnering.",
       "planned_parts": ["Op weg naar oorlog", "Een wereldoorlog", "Nederland en Indië in oorlog", "Holocaust, berechting en herinnering"]
     },
@@ -260,8 +291,9 @@
       "group": "persoonlijk",
       "tagline": ["Sunzi", "Strategie", "Misleiding"],
       "monogram": "AW",
-      "color": "#862e2e",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Lees de dertien hoofdstukken van Sunzi met de klassieke Chinese tekst en Nederlandse uitleg.",
       "description": "Lees Sunzi's dertien hoofdstukken met klassieke Chinese brontekst, Nederlandse samenvattingen en uitleg over de wereld waarin het boek ontstond en de manieren waarop het later is gelezen.",
       "planned_parts": ["De tekst en het eerste hoofdstuk", "Winnen zonder te vechten", "Momentum, vol en leeg", "Terrein, spionnen en nawerking", "De dertien hoofdstukken nader bekeken"]
     },
@@ -272,8 +304,9 @@
       "group": "persoonlijk",
       "tagline": ["Kleurleer", "Combineren", "Kleding"],
       "monogram": "KK",
-      "color": "#9b4657",
+      "family": "praktijk",
       "status": "available",
+      "lead": "Welke kleuren passen bij elkaar en hoe gebruik je contrast en accenten in je kleding?",
       "description": "Leer waarom kleuren in kleding samengaan of botsen, hoe je contrast en accenten stuurt en hoe een kleur door de gelegenheid of omgeving een andere betekenis krijgt.",
       "planned_parts": ["Kleuren combineren"]
     }

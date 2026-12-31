@@ -14,7 +14,7 @@
 
 {{--
     Kop van elke overzichts- en taakpagina: een band in de tint van het domein, kruimelpad, kicker, titel en intro.
-    Slots: leading (monogram, portret), meta (rechts naast het kruimelpad), actions (knoppen rechts),
+    Slots: leading (teken, portret), meta (rechts naast het kruimelpad), actions (knoppen rechts),
     aside (illustratie rechts, alleen vanaf lg) en de
     standaardslot voor extra inhoud onder de intro.
 --}}
@@ -40,7 +40,7 @@
 @endphp
 
 <div {{ $attributes->class(['border-b border-line', 'bg-mist/60' => ! $tint]) }}
-     @if ($tint) style="background: linear-gradient(180deg, {{ $tint }}12, transparent)" @endif>
+     @if ($tint) style="background: {{ $tint }}12" @endif>
     <div class="container-page pt-10 pb-10 sm:pt-14">
         @if ($trail || isset($meta))
             <div class="mb-5 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-sm text-muted">

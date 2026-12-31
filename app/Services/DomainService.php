@@ -181,7 +181,7 @@ class DomainService
 
     /**
      * Hoe ver een domein is: 'available' (uitgewerkt), 'building' (heeft een cursus die nog groeit) of 'planned'.
-     * Eén bron voor alle statuslabels, zodat kaart, zijbalk en domeinpagina hetzelfde zeggen.
+     * Eén bron voor alle statuslabels, zodat kaart en domeinpagina hetzelfde zeggen.
      */
     public function stage(array $domain): string
     {
@@ -263,7 +263,13 @@ class DomainService
         }
 
         try {
-            return json_decode(file_get_contents($this->path), true, flags: JSON_THROW_ON_ERROR);
+            $data = json_decode(file_get_contents($this->path), true, flags: JSON_THROW_ON_ERROR);
+            $colors = array_column($data['families'] ?? [], 'color', 'id');
+            foreach ($data['domains'] ?? [] as $index => $domain) {
+                $data['domains'][$index]['color'] = $colors[$domain['family'] ?? ''] ?? '#12443A';
+            }
+
+            return $data;
         } catch (JsonException $e) {
             throw new RuntimeException("Ongeldige JSON in {$this->path}: {$e->getMessage()}", previous: $e);
         }

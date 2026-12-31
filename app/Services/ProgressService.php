@@ -33,6 +33,22 @@ class ProgressService
         return ModuleProgress::query()->get()->keyBy('module_id');
     }
 
+    /** Alleen voor weergave. Bezoeken blijven bewaard om de laatste les te kunnen hervatten. */
+    public function studiedProgress(): Collection
+    {
+        $records = $this->all();
+        $result = $records->filter(fn ($row) => $row->isAtLeast(ModuleProgress::COMPLETED))->toBase();
+        foreach ($this->studiedModuleIds() as $id) {
+            if (! $result->has($id)) {
+                $row = $records->get($id) ?? new ModuleProgress(['module_id' => $id]);
+                $row->status = ModuleProgress::STARTED;
+                $result->put($id, $row);
+            }
+        }
+
+        return $result;
+    }
+
     public function forModule(int $moduleId): ModuleProgress
     {
         return ModuleProgress::query()->firstOrNew(
@@ -210,13 +226,14 @@ class ProgressService
 
     public function dashboard(): array
     {
-        $progress = $this->all();
+        $progress = $this->studiedProgress()->only($this->content->modules()->keys()->all());
         $total = $this->content->modules()->count();
-        $started = count(array_intersect($this->studiedModuleIds(), $this->content->modules()->keys()->all()));
+        $started = $progress->count();
         $completed = $progress->filter(fn (ModuleProgress $p) => $p->isAtLeast(ModuleProgress::COMPLETED))->count();
         $mastery = $this->mastery->all();
 
         return [
+            'modules' => $progress,
             'total_modules' => $total,
             'started' => $started,
             'completed' => $completed,

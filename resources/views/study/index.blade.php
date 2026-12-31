@@ -15,7 +15,7 @@
             @foreach ($overview as $id => $row)
                 <li class="card min-w-0 p-5">
                     <a href="{{ route('domains.show', ['domain' => $id]) }}" class="flex items-center gap-3 font-semibold hover:underline">
-                        <x-domain-monogram :domain="$row['domain']" size="xs" />{{ $row['domain']['name'] }}
+                        <x-domain-sign :domain="$row['domain']" size="xs" />{{ $row['domain']['name'] }}
                     </a>
                     <div class="progress-track mt-4 h-1.5"><div class="progress-bar" style="width: {{ $row['percentage'] }}%"></div></div>
                     <a class="mt-2 block text-sm text-muted hover:underline" href="{{ route('progress.index', ['domain' => $id]) }}">{{ $row['done'] }} van {{ $row['total'] }} {{ $row['total'] === 1 ? 'module' : 'modules' }} · {{ $row['read'] }} {{ $row['read'] === 1 ? 'les' : 'lessen' }} gelezen</a>

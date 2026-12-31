@@ -7,29 +7,24 @@ use App\Services\ContentService;
 use App\Services\DomainService;
 use App\Services\ProgressService;
 use App\Services\ReviewService;
-use Illuminate\Support\Carbon;
 use Illuminate\View\View;
 
 class DashboardController extends Controller
 {
     public function __invoke(ContentService $content, ProgressService $progress, ReviewService $review, DomainService $domains): View
     {
-        $hour = Carbon::now()->hour;
+        $domain = $domains->active();
+        $people = $content->people();
+        $portraits = collect($domain['portraits'] ?? [])->map(fn ($id) => $content->person($id))
+            ->filter(fn ($person) => ! empty($person['image']));
 
         return view('dashboard.index', [
-            // Het dashboard is de startpagina van een domein met een cursus en krijgt dezelfde kop als elk ander domein.
-            'domain' => $domains->active(),
-            'greeting' => match (true) {
-                $hour < 6 => 'Goedenacht',
-                $hour < 12 => 'Goedemorgen',
-                $hour < 18 => 'Goedemiddag',
-                default => 'Goedenavond',
-            },
+            'domain' => $domain,
             'name' => UserSetting::get('name'),
+            'people' => $portraits->isNotEmpty() ? $portraits : $people->take(4),
             'stats' => $progress->dashboard(),
             'reviewCount' => $review->dueCount(),
             'parts' => $content->parts(),
-            'moduleProgress' => $progress->all(),
             'content' => $content,
         ]);
     }

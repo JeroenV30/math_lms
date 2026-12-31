@@ -46,7 +46,7 @@
                     <header class="exercise-head">
                         <span class="exercise-kind">Vraag {{ $loop->iteration }}</span>
                         <span class="sr-only">Niveau {{ $question->difficulty }} van 5</span>
-                        <span aria-hidden="true" class="difficulty-dots" title="Niveau {{ $question->difficulty }}">
+                        <span aria-hidden="true" class="difficulty-marks" title="Niveau {{ $question->difficulty }}">
                             @for ($i = 1; $i <= 5; $i++)
                                 <span @class(['on' => $i <= $question->difficulty])></span>
                             @endfor

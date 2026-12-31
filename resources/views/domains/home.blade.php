@@ -55,7 +55,7 @@
                         @php $reviewDomain = $domains->firstWhere('id', $id); @endphp
                         <li>
                             <a href="{{ route('review.index', ['domain' => $id]) }}" class="btn btn-secondary gap-2">
-                                <x-domain-monogram :domain="$reviewDomain" size="xs" />
+                                <x-domain-sign :domain="$reviewDomain" size="xs" />
                                 {{ $reviewDomain['name'] }}
                                 <span class="badge tabular-nums">{{ $count }}</span>
                             </a>
@@ -82,7 +82,7 @@
 
                         <span class="mt-5 flex flex-wrap gap-1.5" aria-hidden="true">
                             @foreach ($section['domains'] as $domain)
-                                <span title="{{ $domain['name'] }}"><x-domain-monogram :domain="$domain" size="sm" /></span>
+                                <span title="{{ $domain['name'] }}"><x-domain-sign :domain="$domain" size="sm" /></span>
                             @endforeach
                         </span>
                         <span class="mt-3 flex items-baseline justify-between gap-3 text-xs text-muted">

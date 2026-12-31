@@ -17,7 +17,7 @@
     </div>
     <dl class="mt-4 grid grid-cols-2 gap-3 rounded-lg bg-mist p-3 text-sm tabular-nums sm:grid-cols-3" aria-live="polite">
         <div class="text-[#9c571b]"><dt>→ Naar rechts</dt><dd class="font-semibold"><span x-text="fmt(reading[0])"></span> cm</dd></div>
-        <div class="text-[#087e70]"><dt>← Naar links</dt><dd class="font-semibold"><span x-text="fmt(reading[1])"></span> cm</dd></div>
+        <div class="text-[#076e62]"><dt>← Naar links</dt><dd class="font-semibold"><span x-text="fmt(reading[1])"></span> cm</dd></div>
         <div class="text-accent"><dt>Som</dt><dd class="font-semibold"><span x-text="fmt(reading[2])"></span> cm</dd></div>
     </dl>
 </x-widget>

@@ -11,7 +11,7 @@
             @foreach ($domains as $domain)
                 <button type="button" class="btn btn-secondary gap-2" @click="toggle(@js($domain['id']))"
                         :class="shows(@js($domain['id'])) ? '' : 'opacity-50'" :aria-pressed="shows(@js($domain['id']))">
-                    <x-domain-monogram :domain="$domain" size="xs" />
+                    <x-domain-sign :domain="$domain" size="xs" />
                     {{ $domain['name'] }}
                     <span class="badge tabular-nums">{{ $counts[$domain['id']] }}</span>
                 </button>

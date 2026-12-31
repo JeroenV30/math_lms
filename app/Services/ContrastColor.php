@@ -52,7 +52,7 @@ final class ContrastColor
     {
         static $cache = [];
 
-        return $cache[$color] ??= '--domain-light:'.self::readable($color, self::mix('#f5f7fa', $color, 31 / 255), 4.7)
-            .';--domain-dark:'.self::readable($color, self::mix('#191e27', $color, 31 / 255), 4.7);
+        return $cache[$color] ??= '--domain-light:'.self::readable($color, self::mix('#eaf1ec', $color, 31 / 255), 4.7)
+            .';--domain-dark:'.self::readable($color, self::mix('#17302a', $color, 31 / 255), 4.7);
     }
 }

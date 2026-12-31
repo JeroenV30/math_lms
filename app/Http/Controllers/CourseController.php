@@ -13,7 +13,7 @@ class CourseController extends Controller
     {
         return view('course.index', [
             'parts' => $content->parts(),
-            'moduleProgress' => $progress->all(),
+            'moduleProgress' => $progress->studiedProgress(),
             'lessonsDone' => LessonProgress::query()
                 ->whereNotNull('completed_at')
                 ->selectRaw('module_id, count(*) as done')

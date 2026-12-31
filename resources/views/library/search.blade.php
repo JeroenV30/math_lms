@@ -37,7 +37,7 @@
                         <a href="{{ $result['url'] }}" class="group block">
                             <span class="flex flex-wrap items-center gap-2">
                                 @isset($domains)
-                                    <x-domain-monogram :domain="$domains[$result['domain']]" size="xs" />
+                                    <x-domain-sign :domain="$domains[$result['domain']]" size="xs" />
                                     <span class="text-xs text-muted">{{ $domains[$result['domain']]['name'] }}</span>
                                 @endisset
                                 <span class="badge">{{ $result['type'] }}</span>

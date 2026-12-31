@@ -34,7 +34,7 @@ export function standingWave() {
                 return `<polyline points="${points.join(' ')}" fill="none" stroke="${color}"
                     stroke-width="${dash ? 2 : 3.5}" stroke-dasharray="${dash || 'none'}"/>`;
             };
-            if (this.showParts) out += curve(0, '#9c571b', '9 4') + curve(1, '#087e70', '3 10');
+            if (this.showParts) out += curve(0, '#9c571b', '9 4') + curve(1, '#076e62', '3 10');
             out += curve(2, '#3b5bdb', '');
             const px = x(this.distance);
             return out + `<path d="M${px} 12V206" stroke="#1f2933" stroke-width="1.5"/>

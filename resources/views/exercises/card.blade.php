@@ -25,7 +25,7 @@
     <header class="exercise-head">
         <span class="exercise-kind" id="{{ $uid }}-label">{{ $exercise->mode === 'challenge' ? 'Uitdaging' : 'Oefening' }} {{ $exercise->id }}</span>
         <span>{{ $exercise->modeLabel() }}</span>
-        <span class="difficulty-dots" title="Niveau {{ $exercise->difficulty }}: {{ $exercise->difficultyLabel() }}">
+        <span class="difficulty-marks ml-auto" title="Niveau {{ $exercise->difficulty }}: {{ $exercise->difficultyLabel() }}">
             @for ($i = 1; $i <= 5; $i++)
                 <span @class(['on' => $i <= $exercise->difficulty])></span>
             @endfor
@@ -34,7 +34,7 @@
         @if ($module)
             <a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} · {{ $module->title }}</a>
         @endif
-        <span class="ml-auto">
+        <span class="empty:hidden">
             <span x-show="status === 'previously-solved'" class="text-success">✓ eerder goed</span>
             <span x-cloak x-show="isCorrect" class="font-medium text-success">{{ $exercise->type === 'text' ? '✓ opgeslagen' : '✓ goed' }}</span>
         </span>
@@ -137,14 +137,14 @@
 
         @foreach ($exercise->hints as $i => $hint)
             <div class="hint" x-cloak x-show="hintsShown > {{ $i }}" x-transition.opacity>
-                <span class="mr-1 text-xs font-semibold tracking-wide text-muted uppercase">Hint {{ $i + 1 }}</span>
+                <span class="mr-1 text-base font-semibold text-ink">Hint {{ $i + 1 }}</span>
                 {!! $markdown->inline($hint) !!}
             </div>
         @endforeach
 
         @if (count($exercise->solution) > 0)
             <div class="solution" x-cloak x-show="solutionShown" x-transition.opacity>
-                <p class="mb-2 text-xs font-semibold tracking-wide text-muted uppercase">{{ $exercise->type === 'text' ? 'Modelantwoord' : 'Uitgewerkte oplossing' }}</p>
+                <p class="mb-2 text-base font-semibold text-ink">{{ $exercise->type === 'text' ? 'Modelantwoord' : 'Uitgewerkte oplossing' }}</p>
                 @if ($exercise->type === 'term')
                     <p class="mb-2 font-medium">{{ $exercise->answer }}</p>
                 @endif

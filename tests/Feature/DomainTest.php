@@ -12,13 +12,13 @@ class DomainTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_domain_rail_is_shown_on_every_page(): void
+    public function test_course_switcher_shows_visible_domains(): void
     {
         $this->useFixtureContent();
 
         $this->get('/kennis/wiskunde')
             ->assertOk()
-            ->assertSee('Kennisdomeinen')
+            ->assertSee('aria-controls="switcher"', false)
             ->assertSee('Biologie')
             ->assertSee('aria-current="page"', false);
     }
@@ -29,23 +29,20 @@ class DomainTest extends TestCase
 
         $this->get('/kennis/wiskunde')
             ->assertOk()
-            ->assertSee('<title>Dashboard · Testomgeving</title>', false)
+            ->assertSee('<title>Wiskunde · Testomgeving</title>', false)
             ->assertSee('Ontdekken · Begrijpen');
     }
 
-    public function test_dashboard_has_the_same_header_as_other_domains(): void
+    public function test_course_header_has_a_title_and_a_start_link(): void
     {
         $this->useFixtureContent();
 
-        // Wiskunde-dashboard en een domein in voorbereiding delen kruimelpad, monogram, tagline en naam.
-        foreach (['/kennis/wiskunde' => 'Wiskunde', '/kennis/biologie' => 'Biologie'] as $url => $name) {
-            $this->get($url)
-                ->assertOk()
-                ->assertSee('Kaart van kennis')
-                ->assertSee('<h1 class="page-title mt-1">'.$name.'</h1>', false);
-        }
-
-        $this->get('/kennis/wiskunde')->assertSee('Getallen · Structuren · Logica');
+        $this->get('/kennis/wiskunde')
+            ->assertOk()
+            ->assertSee('<h1>Wiskunde</h1>', false)
+            ->assertSee('De testcursus.')
+            ->assertSee('Start module 1')
+            ->assertSee('/cursus/tellen/les/introductie');
     }
 
     public function test_top_bar_follows_the_active_domain(): void
@@ -74,7 +71,7 @@ class DomainTest extends TestCase
         $this->get('/')
             ->assertOk()
             ->assertDontSee('href="'.route('practice.index').'"', false)
-            ->assertSee('href="'.route('home').'" class="flex shrink-0 items-center gap-2.5"', false);
+            ->assertSee('href="'.route('home').'" class="brand"', false);
     }
 
     public function test_theme_is_set_before_render_and_can_be_switched(): void
@@ -93,10 +90,10 @@ class DomainTest extends TestCase
 
         $this->get('/kaart')
             ->assertOk()
-            ->assertSee('Kaart van menselijke kennis')
+            ->assertSee('Kaart van kennis')
             ->assertSee('in voorbereiding')
             ->assertDontSee('>beschikbaar</span>', false)
-            // De kaart toont alleen kennisdomeinen; toepassingen staan op hun eigen pagina (wel in de zijbalk).
+            // De kaart toont alleen kennisdomeinen; toepassingen staan op hun eigen pagina.
             ->assertDontSee('De regeling voor speur- en ontwikkelingswerk.');
     }
 
@@ -109,10 +106,10 @@ class DomainTest extends TestCase
             ->assertSeeInOrder(['Kruimelpad', 'Start', 'Toepassingen', 'SubCode', 'WBSO', 'Persoonlijk', 'Beleggen'], false)
             ->assertDontSee('De testcursus.');
 
-        // De zijbalk zet de toepassingen per groep onder de kennisdomeinen.
+        // Ook de wisselaar biedt de zichtbare toepassingen aan.
         $this->get('/kennis/wiskunde')
             ->assertOk()
-            ->assertSeeInOrder(['aria-label="Domeinen"', 'Wiskunde', 'Biologie', 'SubCode', 'WBSO', 'Persoonlijk', 'Beleggen'], false);
+            ->assertSeeInOrder(['id="switcher"', 'Wiskunde', 'Biologie', 'WBSO', 'Beleggen'], false);
     }
 
     public function test_personal_group_can_be_hidden(): void
@@ -162,7 +159,7 @@ class DomainTest extends TestCase
         $this->assertSame('building', $domains->stage(['id' => 'biologie', 'status' => 'planned']));
         $this->assertSame('planned', $domains->stage(['id' => 'x', 'status' => 'planned']));
 
-        // Controleer de kaart en de zijbalk ook als er meer modules verschijnen.
+        // Controleer de kaart ook als er meer modules verschijnen.
         $page = $this->get('/kaart')->assertOk()->assertDontSee('in voorbereiding');
         foreach ($domains->inSection('kennis') as $domain) {
             if ($domains->isAvailable($domain)) {
@@ -180,7 +177,7 @@ class DomainTest extends TestCase
             $this->assertTrue($modules->contains('status', 'planned'), $domain['id']);
             $page->assertSee('>in opbouw</span>', false);
             $label = $modules->where('status', 'available')->count().' van '.$modules->count().' modules';
-            $page->assertSee($domain['name'].' — in opbouw, '.$label)
+            $page->assertSee($domain['name'])
                 ->assertSee($label.' beschikbaar');
         }
     }
@@ -221,7 +218,7 @@ class DomainTest extends TestCase
     {
         $this->useFixtureContent();
 
-        $this->get('/kennis/wiskunde')->assertOk()->assertSee('Voortgang')->assertSee('De reis');
+        $this->get('/kennis/wiskunde')->assertOk()->assertSee('Voortgang')->assertSee('Je route');
         $this->get('/kennis/bestaat-niet')->assertNotFound();
 
         // Cursuspagina's bestaan alleen voor domeinen met een cursus.
@@ -380,9 +377,12 @@ class DomainTest extends TestCase
         $this->assertSame('wiskunde', $domains->first()['id']);
 
         foreach ($domains as $domain) {
-            foreach (['id', 'name', 'tagline', 'monogram', 'color', 'status', 'description'] as $field) {
+            foreach (['id', 'name', 'tagline', 'monogram', 'family', 'color', 'status', 'description'] as $field) {
                 $this->assertArrayHasKey($field, $domain, "{$domain['id']} mist {$field}");
             }
+            $colors = array_column(app(DomainService::class)->overview()['families'], 'color', 'id');
+            $this->assertSame($colors[$domain['family']], $domain['color']);
+            $this->assertFileExists(resource_path("signs/{$domain['id']}.svg"));
             $this->assertMatchesRegularExpression('/^#[0-9a-f]{6}$/i', $domain['color']);
         }
     }
