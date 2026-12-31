@@ -119,7 +119,7 @@
         .map-families { grid-template-columns: repeat(2, 1fr); }
         /* Smalle perioden: het jaartal past, de naam niet. Die staat in de keuzelijst. */
         .map-period b, .map-thread b, .map-thread:has(b)::after { display: none; }
-        .map-period:nth-last-child(1 of .map-period) > span { transform: translateX(-50%); }
+        .map-period:nth-last-child(-n+3 of .map-period) > span { transform: translateX(-50%); }
         .knowledge-map { margin-block: 2.8rem .6rem; }
         .map-heading p { max-width: 36rem; }
     }
@@ -152,7 +152,7 @@
     }
     @media (width < 26rem) {
         .map-controls label { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); align-items: center; }
-        .map-period:nth-last-child(1 of .map-period) > span { transform: translateX(-59%); }
+        .map-period:nth-last-child(1 of .map-period) > span { transform: translateX(-65%); }
     }
     @media (width < 23rem) {
         .map-period > span, .map-tick > span { font-size: .7rem; }
