@@ -20,10 +20,10 @@
                 <h2 class="section-label"><a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} – {{ $module->title }}</a></h2>
                 <div class="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4">
                     @foreach ($items as $formula)
-                        <article data-entry class="card p-5 sm:p-6">
+                        <article data-entry class="card p-5 hyphens-auto [overflow-wrap:anywhere] sm:p-6">
                             <h3 class="font-serif text-lg font-semibold text-ink">{!! $markdown->inline($formula['name']) !!}</h3>
                             <div class="math math-display" data-display="true">{{ $formula['latex'] }}</div>
-                            <dl class="grid gap-3 text-sm sm:grid-cols-2">
+                            <dl class="grid grid-cols-1 gap-3 text-sm sm:grid-cols-2">
                                 @if (! empty($formula['usage']))
                                     <div><dt class="font-semibold text-ink">Gebruik</dt><dd class="mt-0.5 text-ink-soft">{!! $markdown->inline($formula['usage']) !!}</dd></div>
                                 @endif

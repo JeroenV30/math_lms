@@ -60,6 +60,17 @@ test('Geen horizontale paginascroll op 320 px', async ({page}) => {
         expect((await page.goto(url)).ok()).toBeTruthy();
         await page.evaluate(() => document.fonts.ready);
         expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), url).toBe(320);
+        if (url.endsWith('/formules')) {
+            const titles = page.locator('article[data-entry] h3');
+            await expect(titles.first()).toBeVisible();
+            for (const size of [16, 18]) {
+                await page.evaluate(px => { document.documentElement.style.fontSize = px + 'px'; }, size);
+                const overflow = await titles.evaluateAll(nodes => nodes
+                    .filter(el => el.scrollWidth > el.clientWidth + 1)
+                    .map(el => el.textContent));
+                expect.soft(overflow, 'Formulenamen bij ' + size + ' px').toEqual([]);
+            }
+        }
     }
 });
 
