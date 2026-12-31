@@ -1,7 +1,7 @@
 @extends('layouts.app', ['title' => 'Instellingen'])
 
 @section('content')
-    <x-page-header level="home" eyebrow="Leeromgeving" title="Instellingen" />
+    <x-page-header level="home" title="Instellingen" />
 
     <div class="container-page mt-10 *:max-w-2xl">
         @if (session('status'))
@@ -11,7 +11,7 @@
         <form method="post" action="{{ route('settings.update') }}" class="card p-6">
             @csrf
             <label for="name" class="block text-sm font-semibold text-ink">Je naam</label>
-            <p class="mt-1 text-sm text-muted">Gebruikt voor de begroeting op het dashboard.</p>
+            <p class="mt-1 text-sm text-muted">Je naam verschijnt bij je leerroute op de vakpagina.</p>
             <input id="name" name="name" type="text" value="{{ old('name', $name) }}" maxlength="60" class="input mt-3">
             @error('name') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
             <label for="weekly_goal" class="mt-6 block text-sm font-semibold text-ink">Weekdoel in lessen</label>
@@ -35,7 +35,7 @@
 
         <section class="card mt-6 p-6" aria-labelledby="voice-title" x-data="voiceSettings()">
             <p id="voice-title" class="text-sm font-semibold text-ink">Voorlezen</p>
-            <p class="mt-1 text-sm text-muted">Met de luidsprekerknop bovenaan een les laat je de tekst voorlezen, formules inbegrepen. De stemmen komen van je browser en werken zonder internet; Microsoft Edge heeft de natuurlijkst klinkende Nederlandse stemmen.</p>
+            <p class="mt-1 text-sm text-muted">Kies Voorlezen bovenaan een les om de tekst en formules te beluisteren. De beschikbare stemmen hangen af van je browser.</p>
             <template x-if="supported">
                 <div>
                     <label for="voice" class="mt-4 block text-sm text-ink">Stem</label>
@@ -72,7 +72,11 @@
             <form method="post" action="{{ route('settings.import') }}" enctype="multipart/form-data" class="mt-6 border-t border-line pt-5">
                 @csrf
                 <label for="backup" class="block text-sm text-ink">Back-up terugzetten</label>
-                <input id="backup" name="backup" type="file" accept="application/json,.json" class="mt-2 block max-w-full text-sm text-ink-soft file:mr-3 file:cursor-pointer file:rounded-lg file:border file:border-line file:bg-paper file:px-3 file:py-1.5 file:text-sm file:font-medium file:text-ink hover:file:bg-line/40">
+                <div class="mt-2 flex flex-wrap items-center gap-3" x-data="{ file: '' }">
+                    <input id="backup" name="backup" type="file" accept="application/json,.json" class="peer sr-only" @change="file = $el.files[0]?.name || ''">
+                    <label for="backup" class="btn btn-secondary cursor-pointer peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2">Bestand kiezen</label>
+                    <span class="text-sm text-muted" role="status" x-text="file || 'Geen bestand gekozen'">Geen bestand gekozen</span>
+                </div>
                 @error('backup') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
                 <label class="mt-3 flex items-start gap-2 text-sm text-ink-soft">
                     <input type="checkbox" name="replace" value="1" class="mt-1">

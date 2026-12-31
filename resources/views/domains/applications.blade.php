@@ -2,9 +2,8 @@
 
 @section('content')
     <x-page-header level="home" :domain="null"
-                   :eyebrow="$section['eyebrow'] ?? null"
                    :title="$section['title'] ?? 'Toepassingen'"
-                   :intro="$section['intro'] ?? null" />
+                   :intro="$section['summary'] ?? $section['intro'] ?? null" spacious />
 
     <div class="container-page mt-10 space-y-12">
         @foreach ($groups as $group)
@@ -17,7 +16,7 @@
                         @endif
                     </div>
                 @endif
-                <ul class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                <ul class="application-list grid grid-cols-1 gap-4 md:grid-cols-2">
                     @foreach ($group['domains'] as $domain)
                         <li><x-domain-card :domain="$domain" :progress="$overview->get($domain['id'])" /></li>
                     @endforeach

@@ -3,19 +3,22 @@
 @inject('markdown', 'App\Services\MarkdownRenderer')
 
 @section('content')
-    <x-page-header :eyebrow="'Hoofdstuktoets · '.$questions->count().' vragen'" :title="$quiz['title']"
+    <x-page-header :title="$quiz['title']"
                    :crumbs="[
                        ['label' => 'Cursus', 'url' => route('course.index')],
                        ['label' => 'Module '.$module->id.' – '.$module->title, 'url' => route('module.show', $module->slug)],
                    ]">
-        @if ($quiz['intro'])
-            <div class="prose-content mt-4">{!! $markdown->render($quiz['intro']) !!}</div>
-        @endif
+        <details class="mt-3">
+            <summary class="cursor-pointer link">Uitleg bij de toets</summary>
+            @if ($quiz['intro'])
+                <div class="prose-content mt-4">{!! $markdown->render($quiz['intro']) !!}</div>
+            @endif
+            <p class="mt-2 text-sm text-muted">Tijdens de toets zijn er geen hints. Na het inleveren zie je per vraag het juiste antwoord en de uitgewerkte oplossing.</p>
+        </details>
         <p class="mt-4 text-sm text-muted">
             @if ($retake)
                 Dit is een herkansing: je krijgt een nieuwe selectie vragen uit deze module, zonder de vragen van je vorige poging.
             @endif
-            Tijdens de toets zijn er geen hints. Na het inleveren zie je per vraag het juiste antwoord en de uitgewerkte oplossing.
             @if ($progress->score !== null)
                 Je beste score tot nu toe: <strong class="text-ink">{{ $progress->score }}%</strong>.
             @endif
@@ -31,7 +34,7 @@
                 <span x-show="unavailable">Je browser kan dit concept niet bewaren.</span>
                 <button type="button" class="link" x-show="restored || answered" @click="resetAnswers()">Wis antwoorden</button>
             </div>
-            <dialog x-ref="warning" aria-labelledby="open-title" aria-describedby="open-details" class="m-auto max-w-md rounded-xl bg-paper p-6 text-ink shadow-lg backdrop:bg-black/50">
+            <dialog x-ref="warning" aria-labelledby="open-title" aria-describedby="open-details" class="m-auto max-w-md rounded-xl bg-paper p-6 text-ink backdrop:bg-black/50">
                 <h2 class="section-title" id="open-title">Nog niet alles beantwoord</h2>
                 <p id="open-details" class="my-4">Je hebt nog geen antwoord gegeven bij <span x-text="(missing.length === 1 ? 'vraag ' : 'vragen ') + new Intl.ListFormat('nl').format(missing.map(String))"></span>. Onbeantwoorde vragen tellen als fout voor je score.</p>
                 <div class="flex flex-wrap gap-3">
@@ -53,12 +56,7 @@
                         </span>
                     </header>
                     <div class="exercise-body">
-                        <div id="q-{{ $question->id }}-prompt">
-                            @if ($question->context)
-                                <div class="exercise-question mb-3 text-ink-soft">{!! $markdown->render($question->context) !!}</div>
-                            @endif
-                            <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
-                        </div>
+                        @include('quiz.prompt')
                         @if ($question->isOrder())
                             <div class="mt-4" data-order="answers[{{ $question->id }}][]" data-initial="{{ json_encode($question->shuffledItems(), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) }}"
                                  x-data="quizOrder(@js($question->shuffledItems()))" @restore-order="restore($event.detail)">

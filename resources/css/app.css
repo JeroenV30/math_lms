@@ -3,6 +3,7 @@
 @import './map.css';
 @import './subject.css';
 @import './lesson.css';
+@import './pages.css';
 @import 'katex/dist/katex.min.css';
 
 @source '../../storage/framework/views/*.php';
@@ -178,7 +179,7 @@
         @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
     }
 
-    .eyebrow {
+    .section-label {
         @apply text-sm font-semibold text-muted;
     }
 
@@ -384,7 +385,7 @@
     }
 
     .figure-viewer[open] {
-        @apply m-auto grid rounded-xl bg-paper text-ink shadow-xl;
+        @apply m-auto grid rounded-xl bg-paper text-ink;
         width: min(96vw, 100rem);
         height: 96dvh;
         grid-template-rows: auto minmax(0, 1fr) auto;

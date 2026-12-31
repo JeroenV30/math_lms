@@ -4,33 +4,33 @@
 
 @section('content')
     @php $page = $course->page('progress'); @endphp
-    <x-page-header :eyebrow="$page['eyebrow']" :title="$page['title']" :intro="$page['intro']" />
+    <x-page-header :title="$page['title']" :intro="$page['intro']" />
 
     <div class="container-page mt-10 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-4">
         <div class="card p-5">
-            <p class="eyebrow">Totaal aantal pogingen</p>
+            <p class="section-label">Totaal aantal pogingen</p>
             <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ number_format($stats['total_attempts'], 0, ',', '.') }}</p>
             <p class="mt-1 text-xs text-muted">{{ $stats['exercises'] }} verschillende opgaven</p>
             <p class="mt-1 text-xs text-muted">{{ $stats['scored_exercises'] }} automatisch beoordeeld</p>
         </div>
         <div class="card p-5">
-            <p class="eyebrow">Correct eerste poging</p>
+            <p class="section-label">Correct eerste poging</p>
             <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['first_try'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">zonder hint of oplossing</p>
         </div>
         <div class="card p-5">
-            <p class="eyebrow">Correct na hulp</p>
+            <p class="section-label">Correct na hulp</p>
             <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['after_help'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">na hint, oplossing of nieuwe poging</p>
         </div>
         <div class="card p-5">
-            <p class="eyebrow">Nog niet gelukt</p>
+            <p class="section-label">Nog niet gelukt</p>
             <p class="mt-2 font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['scored_exercises'] > 0 ? $stats['not_yet'].'%' : '—' }}</p>
             <p class="mt-1 text-xs text-muted">komt terug in de herhaling</p>
         </div>
 
         <section class="card p-6 lg:col-span-2" aria-labelledby="beheersing">
-            <h2 id="beheersing" class="eyebrow">Beheersing per onderwerp</h2>
+            <h2 id="beheersing" class="section-label">Beheersing per onderwerp</h2>
             @if ($mastery->isEmpty())
                 <p class="mt-4 text-sm text-muted">Nog geen gegevens.</p>
             @else
@@ -44,7 +44,7 @@
 
         <section class="card grid content-start gap-6 p-6 lg:col-span-2" aria-label="Sterk en extra oefenen">
             <div>
-                <h2 class="eyebrow">Sterk</h2>
+                <h2 class="section-label">Sterk</h2>
                 @if ($strong->isEmpty())
                     <p class="mt-2 text-sm text-muted">Nog geen onderwerpen met een beheersing van {{ config('course.mastered_score') }}% of hoger.</p>
                 @else
@@ -56,7 +56,7 @@
                 @endif
             </div>
             <div>
-                <h2 class="eyebrow">Extra oefenen</h2>
+                <h2 class="section-label">Extra oefenen</h2>
                 @if ($weak->isEmpty())
                     <p class="mt-2 text-sm text-muted">Geen onderwerpen onder de {{ config('course.weak_threshold') }}%.</p>
                 @else
@@ -69,7 +69,7 @@
             </div>
             @if ($stats['by_day']->isNotEmpty())
                 <div>
-                    <h2 class="eyebrow">Pogingen per dag</h2>
+                    <h2 class="section-label">Pogingen per dag</h2>
                     @php $maxDay = max(1, $stats['by_day']->max()); @endphp
                     <div class="mt-3 flex h-24 items-end gap-1.5" role="img" aria-label="Aantal pogingen per dag, laatste 14 dagen">
                         @foreach ($stats['by_day'] as $day => $count)
@@ -84,7 +84,7 @@
         </section>
 
         <section class="card p-6 lg:col-span-4" aria-labelledby="modules">
-            <h2 id="modules" class="eyebrow">Modules</h2>
+            <h2 id="modules" class="section-label">Modules</h2>
             <div class="mt-4 table-wrap border-0">
                 <table class="w-full text-sm">
                     <thead>

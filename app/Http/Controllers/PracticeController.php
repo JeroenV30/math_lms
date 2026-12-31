@@ -49,22 +49,29 @@ class PracticeController extends Controller
 
     public function index(ContentService $content, MasteryService $mastery): View
     {
-        $exercises = $content->allExercises();
         $scores = $mastery->all();
 
+        $byTopic = [];
+        foreach ($content->allExercises() as $exercise) {
+            foreach (array_unique($exercise->topics) as $key) {
+                $byTopic[$key][] = $exercise->moduleId;
+            }
+        }
+
+        // Elk onderwerp staat eenmaal in het deel waar je het voor het eerst tegenkomt.
         $topics = collect($content->topics())
+            ->filter(fn (string $label, string $key) => isset($byTopic[$key]))
             ->map(fn (string $label, string $key) => [
                 'key' => $key,
                 'label' => $label,
-                'count' => $exercises->filter(fn (Exercise $e) => in_array($key, $e->topics, true))->count(),
+                'count' => count($byTopic[$key]),
                 'mastery' => $scores->get($key),
-            ])
-            ->filter(fn (array $topic) => $topic['count'] > 0)
-            ->values();
+                'part' => $content->getModule(min($byTopic[$key]))->part,
+            ])->groupBy('part')->sortKeys();
 
         return view('practice.index', [
             'topics' => $topics,
-            'modules' => $content->availableModules(),
+            'parts' => $content->parts()->keyBy('number'),
         ]);
     }
 

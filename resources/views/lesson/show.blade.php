@@ -1,4 +1,4 @@
-@extends('layouts.app', ['title' => $lesson->title.' · Module '.$module->id])
+@extends('layouts.app', ['title' => $lesson->title.' – Module '.$module->id])
 
 @inject('markdown', 'App\Services\MarkdownRenderer')
 

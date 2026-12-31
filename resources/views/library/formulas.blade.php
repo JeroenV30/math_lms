@@ -6,20 +6,21 @@
 
 @section('content')
     @php $page = $course->page('formulas'); @endphp
-    <x-page-header :eyebrow="$page['eyebrow']" :title="$page['title']" :intro="$page['intro']" />
+    <x-page-header :title="$page['title']" :intro="$page['intro']" />
 
-    <div class="container-page mt-10 pb-6 *:max-w-4xl">
+    <div class="container-page mt-10 pb-6 *:max-w-4xl" data-reference>
+        <x-reference-filter label="Zoek een formule" jump="Naar module" />
         @if ($formulas->isEmpty())
             <p class="text-muted">Nog geen formules.</p>
         @endif
 
         @foreach ($formulas as $moduleId => $items)
             @php $module = $content->getModule($moduleId); @endphp
-            <section id="module-{{ $module->id }}" class="mt-12 scroll-mt-24 first:mt-0">
-                <h2 class="eyebrow"><a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} – {{ $module->title }}</a></h2>
+            <section data-group id="module-{{ $module->id }}" class="mt-12 scroll-mt-24 first:mt-0">
+                <h2 class="section-label"><a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} – {{ $module->title }}</a></h2>
                 <div class="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4">
                     @foreach ($items as $formula)
-                        <article class="card p-5 sm:p-6">
+                        <article data-entry class="card p-5 sm:p-6">
                             <h3 class="font-serif text-lg font-semibold text-ink">{!! $markdown->inline($formula['name']) !!}</h3>
                             <div class="math math-display" data-display="true">{{ $formula['latex'] }}</div>
                             <dl class="grid gap-3 text-sm sm:grid-cols-2">

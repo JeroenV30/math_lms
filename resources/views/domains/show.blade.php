@@ -8,7 +8,7 @@
 
     <div class="container-page mt-10">
         <section class="card max-w-3xl p-6" aria-labelledby="in-opbouw">
-            <p id="in-opbouw" class="eyebrow">In voorbereiding</p>
+            <p id="in-opbouw" class="section-label">In voorbereiding</p>
             <p class="mt-3 text-sm leading-relaxed text-ink-soft">
                 Dit domein krijgt stap voor stap dezelfde diepgang als Wiskunde: van het eenvoudigste begin tot academisch niveau,
                 met de geschiedenis van het denken als leidraad.

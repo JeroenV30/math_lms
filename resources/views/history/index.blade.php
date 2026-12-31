@@ -6,19 +6,20 @@
 
 @section('content')
     @php $page = $course->page('timeline'); @endphp
-    <x-page-header :eyebrow="$page['eyebrow']" :title="$page['title']" :intro="$page['intro']" eyebrow-class="text-history" />
+    <x-page-header :title="$page['title']" :intro="$page['intro']" />
 
-    <div class="container-page mt-10 *:max-w-4xl">
+    <div class="container-page mt-10 *:max-w-4xl" data-reference>
+        <x-reference-filter label="Zoek een gebeurtenis" jump="Naar tijdvak" />
         @if ($eras->isEmpty())
             <p class="text-muted">De tijdlijn wordt nog gevuld.</p>
         @endif
 
         @foreach ($eras as $era => $events)
-            <section class="mt-12 first:mt-0" aria-labelledby="era-{{ $loop->index }}">
-                <h2 id="era-{{ $loop->index }}" class="mb-6 font-sans text-xs font-semibold tracking-[0.16em] text-history uppercase">{{ $era }}</h2>
+            <section data-group class="mt-12 first:mt-0" aria-labelledby="era-{{ $loop->index }}">
+                <h2 id="era-{{ $loop->index }}" class="mb-6 section-title">{{ $era }}</h2>
                 <ol class="timeline-rail space-y-8">
                     @foreach ($events as $event)
-                        <li id="{{ $event['id'] }}" class="relative scroll-mt-24" x-data="{ open: false }">
+                        <li data-entry id="{{ $event['id'] }}" class="relative scroll-mt-24" x-data="{ open: false }">
                             <span class="timeline-dot" aria-hidden="true"></span>
                             <p class="text-sm font-semibold text-history tabular-nums">{{ $event['year_label'] }}</p>
                             <h3 class="mt-0.5 font-serif text-xl font-semibold text-ink">{!! $markdown->inline($event['title']) !!}</h3>
@@ -46,7 +47,7 @@
                             @if ($modules->isNotEmpty() || $people->isNotEmpty())
                                 <ul class="mt-3 flex flex-wrap gap-2">
                                     @foreach ($modules as $module)
-                                        <li><a href="{{ route('module.show', $module->slug) }}" class="badge hover:border-accent hover:text-accent">Module {{ $module->id }} · {{ $module->title }}</a></li>
+                                        <li><a href="{{ route('module.show', $module->slug) }}" class="badge hover:border-accent hover:text-accent">Module {{ $module->id }} – {{ $module->title }}</a></li>
                                     @endforeach
                                     @foreach ($people as $person)
                                         <li><a href="{{ route('people.show', $person['id']) }}" class="badge border-history-line bg-history-soft text-history hover:border-history">{{ $person['name'] }}</a></li>

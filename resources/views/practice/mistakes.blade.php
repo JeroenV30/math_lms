@@ -1,9 +1,9 @@
 @extends('layouts.app', ['title' => 'Fouten oefenen'])
 
 @section('content')
-    <x-page-header eyebrow="Gericht oefenen" title="Fouten oefenen" intro="Hier staan vragen die je bij je laatste poging nog niet goed had. Een goed antwoord haalt de vraag uit je lijst. Je toetscijfer blijft staan.">
+    <x-page-header title="Fouten oefenen" intro="Hier staan vragen die je bij je laatste poging nog niet goed had. Een goed antwoord haalt de vraag uit je lijst. Je toetscijfer blijft staan.">
         @if ($module)
-            <p class="mt-4 text-sm">{{ $module->title }} · <a class="link" href="{{ route('practice.mistakes') }}">Alle modules</a></p>
+            <p class="mt-4 text-sm">{{ $module->title }} – <a class="link" href="{{ route('practice.mistakes') }}">Alle modules</a></p>
         @endif
         @if ($topics->isNotEmpty() || $topic !== '')
             <form method="get" class="mt-5 flex max-w-xl flex-wrap items-end gap-3">
@@ -22,15 +22,15 @@
     </x-page-header>
     <div class="container-page mt-8 *:max-w-3xl">
         @if ($total)
-            <p class="mb-5 text-sm text-muted">{{ $items->count() }} van {{ $total }} openstaande vragen · nieuwste eerst</p>
+            <p class="mb-5 text-sm text-muted">{{ $items->count() }} van {{ $total }} openstaande vragen – nieuwste eerst</p>
         @endif
         <div class="space-y-8">
             @forelse ($items as $item)
                 <section>
                     <div class="mb-3 flex flex-wrap items-center justify-between gap-2 text-sm">
-                        <span class="text-muted">{{ $item['wrong'] }} keer fout · {{ $item['module']->title }}</span>
+                        <span class="text-muted">{{ $item['wrong'] }} keer fout – {{ $item['module']->title }}</span>
                         @if ($item['lesson'])
-                            <a class="link" href="{{ route('lesson.show', [$item['module']->slug, $item['lesson']->slug]) }}">Lees terug · {{ $item['lesson']->title }}</a>
+                            <a class="link" href="{{ route('lesson.show', [$item['module']->slug, $item['lesson']->slug]) }}">Lees terug – {{ $item['lesson']->title }}</a>
                         @endif
                     </div>
                     <details class="mb-3 text-sm text-ink-soft">
@@ -50,8 +50,8 @@
         </div>
         <div class="mt-8 flex flex-wrap gap-3">
             @if ($total)<a class="btn btn-primary" href="{{ request()->fullUrl() }}">Lijst bijwerken</a>@endif
-            @if ($page > 1)<a class="btn btn-secondary" href="{{ request()->fullUrlWithQuery(['pagina' => $page - 1]) }}">← Vorige reeks</a>@endif
-            @if ($page < $lastPage)<a class="btn btn-secondary" href="{{ request()->fullUrlWithQuery(['pagina' => $page + 1]) }}">Volgende reeks →</a>@endif
+            @if ($page > 1)<a class="btn btn-secondary" href="{{ request()->fullUrlWithQuery(['pagina' => $page - 1]) }}">Vorige reeks</a>@endif
+            @if ($page < $lastPage)<a class="btn btn-secondary" href="{{ request()->fullUrlWithQuery(['pagina' => $page + 1]) }}">Volgende reeks</a>@endif
             <a class="btn btn-secondary" href="{{ route('study.index') }}">Mijn Leerhuis</a>
         </div>
     </div>

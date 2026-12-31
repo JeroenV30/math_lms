@@ -119,6 +119,22 @@ class StudyTest extends TestCase
         $this->get('/mijn-leerhuis')->assertDontSee('Fouten oefenen');
     }
 
+    public function test_result_shows_figures_and_prioritises_open_mistakes(): void
+    {
+        $url = '/kennis/wiskunde/cursus/wat-is-een-getal/toets';
+        $this->submitQuiz($url, ['answers' => ['01-T01' => '999']])->assertRedirect();
+        $result = $url.'/'.QuizAttempt::firstOrFail()->id;
+        $this->get($result)->assertOk()
+            ->assertSee('m01-turven-29.svg')
+            ->assertSee('m01-egyptisch-getal-b.svg')
+            ->assertSee('class="btn btn-primary">Oefen je fouten', false)
+            ->assertSee('class="btn btn-secondary">Verder naar module', false);
+
+        $this->postJson('/kennis/wiskunde/fouten/01-T01', ['answer' => '29'])->assertJsonPath('correct', true);
+        $this->get($result)->assertDontSee('Oefen je fouten uit deze module')
+            ->assertSee('class="btn btn-primary">Herkansing', false);
+    }
+
     public function test_retry_requires_a_previous_error_and_does_not_change_the_quiz_score(): void
     {
         $this->useFixtureContent();

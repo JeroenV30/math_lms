@@ -10,12 +10,14 @@
         $firstOpen = $module->lessons->first(fn ($l) => ! in_array($l->slug, $completedLessons, true)) ?? $module->firstLesson();
     @endphp
 
-    <x-page-header :title="$module->title"
-                   :eyebrow="'Module '.$module->id.($module->historicalPeriod ? ' · '.$module->historicalPeriod : '')"
+    <x-page-header spacious :title="'Module '.$module->id.' – '.$module->title"
                    :crumbs="[
                        ['label' => 'Cursus', 'url' => route('course.index')],
                        ['label' => 'Deel '.($part['roman'] ?? $module->part).' – '.($part['title'] ?? ''), 'url' => route('course.index').'#deel-'.$module->part.'-modules'],
                    ]">
+        @if ($module->historicalPeriod)
+            <p class="mt-2 text-muted">{{ $module->historicalPeriod }}</p>
+        @endif
         @if ($module->coreQuestion)
             <p class="mt-4 font-serif text-xl leading-relaxed text-ink-soft italic">“{{ $module->coreQuestion }}”</p>
         @elseif ($module->summary)
@@ -23,8 +25,8 @@
         @endif
         @if ($available && $firstOpen)
             <x-slot:actions>
-                <a href="{{ route('lesson.show', [$module->slug, $firstOpen->slug]) }}" class="btn btn-primary">
-                    {{ $progress->status === 'not_started' ? 'Start module' : 'Verder met les '.$firstOpen->position }} <span aria-hidden="true">→</span>
+                <a href="{{ route('lesson.show', [$module->slug, $firstOpen->slug]) }}" class="continue-link">
+                    {{ $progress->status === 'not_started' ? 'Start module' : 'Verder met les '.$firstOpen->position }}
                 </a>
                 @if ($quiz)
                     <a href="{{ route('quiz.show', $module->slug) }}" class="btn btn-secondary">Hoofdstuktoets</a>
@@ -38,7 +40,7 @@
         <div class="min-w-0" data-read-aloud>
             @if (! $available)
                 <div class="card p-6">
-                    <p class="eyebrow">In voorbereiding</p>
+                    <p class="section-label">In voorbereiding</p>
                     <p class="mt-2 font-serif text-lg text-ink-soft">Deze module wordt nog geschreven. De opzet staat al vast:</p>
                     <dl class="mt-5 grid gap-4 text-sm sm:grid-cols-2">
                         <div>
@@ -65,26 +67,23 @@
 
                 <section class="mt-12" aria-labelledby="lessen">
                     <h2 id="lessen" class="section-title">Lessen</h2>
-                    <ol class="mt-4 divide-y divide-line rounded-xl border border-line">
+                    <ol class="lesson-stick">
                         @foreach ($module->lessons as $lesson)
                             @php $done = in_array($lesson->slug, $completedLessons, true); @endphp
                             <li>
-                                <a href="{{ route('lesson.show', [$module->slug, $lesson->slug]) }}" class="group flex items-center gap-4 px-5 py-4 hover:bg-mist/60">
-                                    <x-status-icon :status="$done ? 'completed' : ($progress->last_lesson === $lesson->slug ? 'started' : 'not_started')" />
+                                <a href="{{ route('lesson.show', [$module->slug, $lesson->slug]) }}" @class(['group', 'read' => $done]) @if ($lesson === $firstOpen) aria-current="step" @endif>
                                     <span class="min-w-0 flex-1">
-                                        <span class="block text-xs text-muted">{{ $lesson->position }} · {{ $lesson->kindLabel() }}</span>
+                                        <span class="block text-xs text-muted">Les {{ $lesson->position }} ({{ $lesson->kindLabel() }}){{ $done ? ', gelezen' : '' }}</span>
                                         <span class="block font-serif text-lg text-ink group-hover:text-accent">{{ $lesson->title }}</span>
                                     </span>
-                                    <span class="text-muted group-hover:text-accent" aria-hidden="true">→</span>
                                 </a>
                             </li>
                         @endforeach
                         @if ($quiz)
                             <li>
-                                <a href="{{ route('quiz.show', $module->slug) }}" class="group flex items-center gap-4 px-5 py-4 hover:bg-mist/60">
-                                    <x-status-icon :status="$progress->status === 'mastered' ? 'mastered' : ($progress->status === 'completed' ? 'completed' : 'not_started')" />
+                                <a href="{{ route('quiz.show', $module->slug) }}" @class(['group', 'read' => $progress->isAtLeast('completed')])>
                                     <span class="min-w-0 flex-1">
-                                        <span class="block text-xs text-muted">Toets · {{ $quiz['questions']->count() }} vragen</span>
+                                        <span class="block text-xs text-muted">Toets met {{ $quiz['questions']->count() }} vragen</span>
                                         <span class="block font-serif text-lg text-ink group-hover:text-accent">{{ $quiz['title'] }}</span>
                                     </span>
                                     @if ($progress->score !== null)
@@ -115,7 +114,7 @@
         <aside class="space-y-6">
             @if ($available)
                 <div class="card p-5">
-                    <p class="eyebrow">Jouw voortgang</p>
+                    <p class="section-label">Jouw voortgang</p>
                     <dl class="mt-3 space-y-2 text-sm">
                         <div class="flex justify-between"><dt class="text-muted">Status</dt><dd class="font-medium text-ink">{{ ['not_started' => 'Niet gestart', 'started' => 'Bezig', 'completed' => 'Afgerond', 'mastered' => 'Beheerst'][$progress->status] ?? $progress->status }}</dd></div>
                         <div class="flex justify-between"><dt class="text-muted">Lessen gelezen</dt><dd class="font-medium text-ink tabular-nums">{{ count($completedLessons) }}/{{ $module->lessons->count() }}</dd></div>
@@ -128,7 +127,7 @@
 
             @if ($prerequisites->isNotEmpty())
                 <div class="card p-5">
-                    <p class="eyebrow">Aanbevolen voorkennis</p>
+                    <p class="section-label">Aanbevolen voorkennis</p>
                     <ul class="mt-3 space-y-1.5 text-sm">
                         @foreach ($prerequisites as $pre)
                             <li><a href="{{ route('module.show', $pre->slug) }}" class="link">Module {{ $pre->id }} – {{ $pre->title }}</a></li>
@@ -139,14 +138,14 @@
 
             @if ($events->isNotEmpty() || $people->isNotEmpty())
                 <div class="card border-history-line bg-history-soft p-5">
-                    <p class="eyebrow text-history">Op de tijdlijn</p>
+                    <p class="section-label text-history">Op de tijdlijn</p>
                     <ul class="mt-3 space-y-2 text-sm">
                         @foreach ($events as $event)
-                            <li><a href="{{ route('history.index') }}#{{ $event['id'] }}" class="text-history-ink hover:underline"><span class="text-history tabular-nums">{{ $event['year_label'] }}</span> · {!! $markdown->inline($event['title']) !!}</a></li>
+                            <li><a href="{{ route('history.index') }}#{{ $event['id'] }}" class="text-history-ink hover:underline"><span class="text-history tabular-nums">{{ $event['year_label'] }}</span> – {!! $markdown->inline($event['title']) !!}</a></li>
                         @endforeach
                     </ul>
                     @if ($people->isNotEmpty())
-                        <p class="eyebrow mt-5 text-history">{{ $course->label('people') }}</p>
+                        <p class="section-label mt-5 text-history">{{ $course->label('people') }}</p>
                         <ul class="mt-2 flex flex-wrap gap-2">
                             @foreach ($people as $person)
                                 <li><a href="{{ route('people.show', $person['id']) }}" class="badge border-history-line bg-paper text-history hover:border-history">{{ $person['name'] }}</a></li>
@@ -158,7 +157,7 @@
 
             @if ($related->isNotEmpty())
                 <div class="card p-5">
-                    <p class="eyebrow">Verwant in andere domeinen</p>
+                    <p class="section-label">Verwant in andere domeinen</p>
                     <ul class="mt-3 space-y-3 text-sm">
                         @foreach ($related as $item)
                             <li>
@@ -175,12 +174,12 @@
 
             <nav class="flex justify-between gap-3 text-sm" aria-label="Modules">
                 @if ($previous)
-                    <a href="{{ route('module.show', $previous->slug) }}" class="text-muted hover:text-ink">← {{ $previous->id }}. {{ $previous->title }}</a>
+                    <a href="{{ route('module.show', $previous->slug) }}" class="text-muted hover:text-ink">{{ $previous->id }}. {{ $previous->title }}</a>
                 @else
                     <span></span>
                 @endif
                 @if ($next)
-                    <a href="{{ route('module.show', $next->slug) }}" class="text-right text-muted hover:text-ink">{{ $next->id }}. {{ $next->title }} →</a>
+                    <a href="{{ route('module.show', $next->slug) }}" class="text-right text-muted hover:text-ink">{{ $next->id }}. {{ $next->title }}</a>
                 @endif
             </nav>
         </aside>

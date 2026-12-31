@@ -1,4 +1,4 @@
-@extends('layouts.app', ['title' => 'Resultaat · '.$quiz['title']])
+@extends('layouts.app', ['title' => 'Resultaat – '.$quiz['title']])
 
 @inject('markdown', 'App\Services\MarkdownRenderer')
 
@@ -11,7 +11,7 @@
         $mastered = $attempt->score >= config('course.mastered_score');
     @endphp
 
-    <x-page-header eyebrow="Resultaat hoofdstuktoets" :title="$quiz['title']"
+    <x-page-header :title="$quiz['title']"
                    :crumbs="[
                        ['label' => 'Cursus', 'url' => route('course.index')],
                        ['label' => 'Module '.$module->id.' – '.$module->title, 'url' => route('module.show', $module->slug)],
@@ -19,7 +19,7 @@
 
     <div class="container-page mt-10 *:max-w-3xl">
         <section class="card p-6 sm:p-8">
-            <p class="eyebrow">Jouw score</p>
+            <p class="section-label">Jouw score</p>
             <div class="mt-3 flex flex-wrap items-end gap-x-6 gap-y-2">
                 <p class="font-serif text-5xl font-semibold text-ink tabular-nums">{{ $attempt->score }}%</p>
                 <p class="pb-1.5 text-muted">{{ $attempt->correct }} van {{ $attempt->total }} goed</p>
@@ -37,12 +37,12 @@
                 @endif
             </p>
             <div class="mt-6 flex flex-wrap gap-2">
-                <a href="{{ route('quiz.show', $module->slug) }}" class="btn btn-secondary">Herkansing met nieuwe vragen</a>
-                @if ($results->contains(fn ($r) => ($r['answered'] ?? true) && ! $r['correct']))
-                    <a href="{{ route('practice.mistakes', ['module' => $module->id]) }}" class="btn btn-secondary">Oefen je fouten uit deze module</a>
+                @if ($hasMistakes)
+                    <a href="{{ route('practice.mistakes', ['module' => $module->id]) }}" class="btn {{ $completed ? 'btn-secondary' : 'btn-primary' }}">Oefen je fouten uit deze module</a>
                 @endif
+                <a href="{{ route('quiz.show', $module->slug) }}" class="btn {{ ($completed ? ! $next : ! $hasMistakes) ? 'btn-primary' : 'btn-secondary' }}">Herkansing met nieuwe vragen</a>
                 @if ($next)
-                    <a href="{{ route('module.show', $next->slug) }}" class="btn btn-primary">Verder naar module {{ $next->id }} <span aria-hidden="true">→</span></a>
+                    <a href="{{ route('module.show', $next->slug) }}" class="btn {{ $completed ? 'btn-primary' : 'btn-secondary' }}">Verder naar module {{ $next->id }}</a>
                 @endif
             </div>
         </section>
@@ -59,9 +59,9 @@
                         </span>
                     </header>
                     <div class="exercise-body">
-                        <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
+                        @include('quiz.prompt', ['collapse' => $r['correct'] ?? false])
                         @if (! ($r['correct'] ?? false) && ($related = $mistakes->lessonFor($question)))
-                            <a class="link mt-3 inline-block text-sm" href="{{ route('lesson.show', [$module->slug, $related->slug]) }}">Lees terug · {{ $related->title }}</a>
+                            <a class="link mt-3 inline-block text-sm" href="{{ route('lesson.show', [$module->slug, $related->slug]) }}">Lees terug – {{ $related->title }}</a>
                         @endif
                         <dl class="mt-4 grid gap-2 text-sm sm:grid-cols-2">
                             <div>
@@ -80,7 +80,7 @@
                         @endif
                         @if ($question->solution)
                             <details class="solution" @if (! ($r['correct'] ?? false)) open @endif>
-                                <summary class="cursor-pointer text-xs font-semibold tracking-wide text-muted uppercase">Uitgewerkte oplossing</summary>
+                                <summary class="cursor-pointer text-xs font-semibold tracking-wide text-muted">Uitgewerkte oplossing</summary>
                                 <ol class="mt-2">
                                     @foreach ($question->solution as $step)
                                         <li>{!! $markdown->inline($step) !!}</li>

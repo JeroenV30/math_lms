@@ -1,6 +1,6 @@
 <ol class="timeline-rail timeline-events space-y-7">
     @foreach ($events as $event)
-        <li style="--event-color: {{ $event['domain']['color'] }}" x-show="@js(array_column($event['domains'], 'id')).some(id => shows(id))">
+        <li style="--event-color: {{ $event['domain']['color'] }}" data-entry data-domains="{{ implode(' ', array_column($event['domains'], 'id')) }}">
             <header>
                 <span>{{ $event['year_label'] }}</span>
                 @foreach ($event['domains'] as $domain)

@@ -112,7 +112,7 @@ class StudyService
             $limit = min($counts[$id], intdiv($minutes, 8), (int) config('course.review_session_size'));
             $steps[] = [
                 'url' => route($route, ['domain' => $id, 'aantal' => $limit]),
-                'label' => ($route === 'practice.mistakes' ? 'Fouten oefenen' : 'Herhalen').' · '.$visible[$id]['name'],
+                'label' => ($route === 'practice.mistakes' ? 'Fouten oefenen' : 'Herhalen').' voor '.$visible[$id]['name'],
                 'minutes' => $limit * 2,
             ];
         }

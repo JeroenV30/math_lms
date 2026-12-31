@@ -61,6 +61,7 @@ class QuizController extends Controller
             'next' => $content->nextModule($module),
             'exercises' => $exercises,
             'mistakes' => $mistakes,
+            'hasMistakes' => $mistakes->outstanding([$attempt->course], $module->id)->isNotEmpty(),
         ]);
     }
 }

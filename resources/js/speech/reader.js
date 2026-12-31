@@ -6,7 +6,7 @@ import { texToSpeech } from './tex-to-speech';
  */
 
 const BLOCKS = 'h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, tr, .callout-header, .exercise-question, .math-display';
-const SKIP = 'template, script, style, svg, button, select, textarea, input, .hint, .solution, .feedback, .sr-only, .eyebrow, [aria-hidden="true"], [data-read-skip], .katex-mathml';
+const SKIP = 'template, script, style, svg, button, select, textarea, input, .hint, .solution, .feedback, .sr-only, .section-label, [aria-hidden="true"], [data-read-skip], .katex-mathml';
 const ABBREVIATIONS = [
     [/\bv\.\s?Chr\./g, 'voor Christus'], [/\bn\.\s?Chr\./g, 'na Christus'], [/\bca\./g, 'circa'],
     [/\bbijv\./g, 'bijvoorbeeld'], [/\bd\.w\.z\./g, 'dat wil zeggen'], [/\bo\.a\./g, 'onder andere'],

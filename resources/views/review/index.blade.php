@@ -1,14 +1,12 @@
 @extends('layouts.app', ['title' => 'Herhalen'])
 
 @section('content')
-    <x-page-header eyebrow="Spaced repetition" title="Vandaag herhalen"
-                   intro="Oude stof komt terug voordat je die vergeet. Je oefent de onderwerpen die aan de beurt zijn. De zwakste komen eerst.">
+    <x-page-header title="Vandaag herhalen"
+                   intro="Door gespreid te herhalen houd je de stof vast. Je oefent de onderwerpen die aan de beurt zijn. De zwakste komen eerst.">
         @if ($dueTopics->isNotEmpty())
-            <ul class="mt-6 flex flex-wrap gap-2" aria-label="Onderwerpen die aan de beurt zijn">
+            <ul class="mt-5 grid gap-4 sm:grid-cols-2" aria-label="Onderwerpen die aan de beurt zijn">
                 @foreach ($dueTopics as $topic)
-                    <li class="badge {{ $topic->score < config('course.weak_threshold') ? 'border-danger/30 text-danger' : '' }}">
-                        {{ $content->topicLabel($topic->topic) }} · {{ $topic->score }}%
-                    </li>
+                    <li><x-mastery-bar :label="$content->topicLabel($topic->topic)" :score="$topic->score" /></li>
                 @endforeach
             </ul>
         @endif
@@ -20,9 +18,9 @@
                 @php $module = $content->getModule($item['exercise']->moduleId); @endphp
                 <div>
                     <p class="mb-2 text-xs text-muted">
-                        <span class="font-semibold tracking-wide text-ink uppercase">Herhalingsvraag – module {{ $module->id }}</span>
-                        · {{ $module->title }}
-                        · {{ ['weak' => 'zwak onderwerp', 'normal' => 'normale herhaling'][$item['reason']] }}
+                        <span class="font-semibold tracking-wide text-ink">Herhalingsvraag – module {{ $module->id }}</span>
+                        – {{ $module->title }}
+                        – {{ ['weak' => 'zwak onderwerp', 'normal' => 'normale herhaling'][$item['reason']] }}
                     </p>
                     @include('exercises.card', ['exercise' => $item['exercise'], 'context' => 'review', 'state' => null])
                 </div>

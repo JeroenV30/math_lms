@@ -1,7 +1,7 @@
 @extends('layouts.app', ['title' => $query !== '' ? 'Zoeken: '.$query : 'Zoeken'])
 
 @section('content')
-    <x-page-header :eyebrow="$page['eyebrow']" :title="$page['title']">
+    <x-page-header :title="$page['title']">
         <form action="{{ $action }}" method="get" class="mt-5 grid max-w-2xl gap-3 sm:grid-cols-2" role="search" aria-label="Zoekresultaten filteren">
             <div class="flex min-w-0 gap-2 sm:col-span-2">
             <label for="q" class="sr-only">Zoekterm</label>
@@ -54,9 +54,9 @@
             </ul>
             @if ($results->hasPages())
                 <nav aria-label="Zoekresultaten" class="mt-6 flex flex-wrap items-center gap-3">
-                    @if ($results->previousPageUrl())<a rel="prev" class="btn btn-secondary" href="{{ $results->previousPageUrl() }}">← Vorige</a>@endif
+                    @if ($results->previousPageUrl())<a rel="prev" class="btn btn-secondary" href="{{ $results->previousPageUrl() }}">Vorige</a>@endif
                     <span class="text-sm text-muted">Pagina {{ $results->currentPage() }} van {{ $results->lastPage() }}</span>
-                    @if ($results->nextPageUrl())<a rel="next" class="btn btn-secondary" href="{{ $results->nextPageUrl() }}">Volgende →</a>@endif
+                    @if ($results->nextPageUrl())<a rel="next" class="btn btn-secondary" href="{{ $results->nextPageUrl() }}">Volgende</a>@endif
                 </nav>
             @endif
         @endif

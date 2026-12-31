@@ -1,11 +1,8 @@
 @extends('layouts.app', ['title' => 'Oefenen: '.$label])
 
 @section('content')
-    <x-page-header eyebrow="Onderwerp" :title="$label" :crumbs="[['label' => 'Oefenen', 'url' => route('practice.index')]]">
-        <p class="mt-3 text-sm text-muted">
-            {{ $exercises->count() }} van {{ $total }} opgaven ·
-            {{ $mastery ? 'beheersing '.$mastery->score.'%' : 'nog niet geoefend' }}
-        </p>
+    <x-page-header :title="$label" :crumbs="[['label' => 'Oefenen', 'url' => route('practice.index')]]">
+        <x-mastery-bar class="mt-3" :label="$exercises->count().' van '.$total.' opgaven'" :score="$mastery?->score" />
     </x-page-header>
 
     <div class="container-page mt-10 *:max-w-3xl">
@@ -19,7 +16,7 @@
 
         @if ($exercises->isNotEmpty())
             <div class="mt-10 flex justify-between gap-4">
-                <a href="{{ route('practice.index') }}" class="btn btn-ghost -ml-3">← Ander onderwerp</a>
+                <a href="{{ route('practice.index') }}" class="btn btn-ghost -ml-3">Ander onderwerp</a>
                 <a href="{{ route('practice.show', $topic) }}" class="btn btn-secondary">Nieuwe set</a>
             </div>
         @endif

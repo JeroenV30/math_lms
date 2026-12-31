@@ -3,27 +3,30 @@
 @inject('markdown', 'App\Services\MarkdownRenderer')
 
 @section('content')
-    <x-page-header eyebrow="Tijdlijn van alle domeinen" :title="$page['title'] ?? 'Door de eeuwen'" :intro="$page['intro'] ?? null" eyebrow-class="text-history" />
+    <x-page-header :title="$page['title'] ?? 'Door de eeuwen'" :intro="$page['intro'] ?? null" />
 
-    {{-- Filter per domein: een uitgezet domein verdwijnt van de tijdlijn, een tijdvak zonder zichtbare gebeurtenissen ook. --}}
-    <div class="container-page mt-8" x-data="{ hidden: [], shows(id) { return ! this.hidden.includes(id) }, toggle(id) { this.hidden = this.shows(id) ? [...this.hidden, id] : this.hidden.filter(h => h !== id) } }">
-        <div class="flex flex-wrap gap-2" role="group" aria-label="Domeinen tonen of verbergen">
-            @foreach ($domains as $domain)
-                <button type="button" class="btn btn-secondary gap-2" @click="toggle(@js($domain['id']))"
-                        :class="shows(@js($domain['id'])) ? '' : 'opacity-50'" :aria-pressed="shows(@js($domain['id']))">
-                    <x-domain-sign :domain="$domain" size="xs" />
-                    {{ $domain['name'] }}
-                    <span class="badge tabular-nums">{{ $counts[$domain['id']] }}</span>
-                </button>
-            @endforeach
-        </div>
-
-        @if ($domains->isNotEmpty())
-            <div class="mt-4 flex flex-wrap items-center gap-2" x-cloak x-show="hidden.length">
-                <span role="status" class="text-muted" x-show="hidden.length === {{ $domains->count() }}">Je hebt alle domeinen verborgen.</span>
-                <button type="button" class="btn btn-secondary" @click="hidden = []">Alle domeinen tonen</button>
+    <div class="container-page mt-8" data-reference>
+        <x-reference-filter label="Zoek een gebeurtenis" jump="Naar tijdvak">
+            <select class="input" data-subject aria-label="Toon één domein">
+                <option value="">Alle domeinen</option>
+                @foreach ($domains as $domain)
+                    <option value="{{ $domain['id'] }}">{{ $domain['name'] }}</option>
+                @endforeach
+                <option value="custom" hidden>Eigen selectie</option>
+            </select>
+        </x-reference-filter>
+        <details class="mt-4" data-choices hidden>
+            <summary class="cursor-pointer link">Meerdere domeinen kiezen</summary>
+            <div class="mt-3 flex flex-wrap gap-2">
+                @foreach ($domains as $domain)
+                    <label class="btn btn-secondary cursor-pointer">
+                        <input type="checkbox" checked value="{{ $domain['id'] }}">
+                        <x-domain-sign :domain="$domain" size="xs" />
+                        {{ $domain['name'] }} ({{ $counts[$domain['id']] }})
+                    </label>
+                @endforeach
             </div>
-        @endif
+        </details>
 
         <div class="mt-10 *:max-w-4xl">
             @if ($periods->isEmpty())
@@ -31,9 +34,8 @@
             @endif
 
             @foreach ($periods as $period => $events)
-                <section class="mt-12 first:mt-0" aria-labelledby="period-{{ $loop->index }}"
-                         x-show="@js($events->flatMap(fn ($e) => array_column($e['domains'], 'id'))->unique()->values()).some(id => shows(id))">
-                    <h2 id="period-{{ $loop->index }}" class="mb-6 font-sans text-xs font-semibold tracking-[0.16em] text-history uppercase">{{ $period }}</h2>
+                <section data-group class="mt-12 first:mt-0" aria-labelledby="period-{{ $loop->index }}">
+                    <h2 id="period-{{ $loop->index }}" class="mb-6 section-title">{{ $period }}</h2>
                     @include('history.events')
                 </section>
             @endforeach

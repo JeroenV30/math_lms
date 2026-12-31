@@ -20,9 +20,11 @@
 </head>
 <body class="min-h-screen bg-paper">
     <main class="mx-auto max-w-md px-5 py-6" x-data="musicPlayer()">
-        <p class="eyebrow">{{ app(\App\Services\DomainService::class)->app()['name'] }}</p>
-        <h1 class="mt-1 font-serif text-2xl font-semibold text-ink">Studiemuziek</h1>
-        <p class="mt-2 text-sm text-muted">Rustige muziek die ter plekke wordt gemaakt, nooit precies hetzelfde. Laat dit venster open; de muziek speelt door terwijl je in het hoofdvenster verder leert.</p>
+        <header class="-mx-5 -mt-6 bg-bord px-5 py-5 text-white">
+            <p>{{ app(\App\Services\DomainService::class)->app()['name'] }}</p>
+            <h1 class="mt-1 text-2xl font-semibold">Studiemuziek</h1>
+        </header>
+        <p class="mt-2 text-sm text-muted">Rustige muziek die ter plekke wordt gemaakt, nooit precies hetzelfde. Laat dit venster open om tijdens het leren te blijven luisteren.</p>
 
         <div class="mt-6 flex items-center gap-4">
             <button type="button" class="btn btn-primary h-14 w-14 justify-center rounded-full p-0" @click="toggle()" :aria-label="playing ? 'Stoppen' : 'Afspelen'" :title="playing ? 'Stoppen' : 'Afspelen'">

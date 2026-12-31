@@ -300,7 +300,7 @@ class CourseFlowTest extends TestCase
         $this->get('/kennis/wiskunde/oefenen')->assertOk()->assertSee('Vermenigvuldigen');
         $this->get('/kennis/wiskunde/oefenen/multiplication')->assertOk()->assertSee('Oefening 01-001');
         $this->get('/kennis/wiskunde/oefenen/onbekend')->assertNotFound();
-        $this->get('/kennis/wiskunde/tijdlijn')->assertOk()->assertSee('Het Ishango-been')->assertSee('Module 1 · Tellen');
+        $this->get('/kennis/wiskunde/tijdlijn')->assertOk()->assertSee('Het Ishango-been')->assertSee('Module 1 – Tellen');
         $this->get('/kennis/wiskunde/personen')->assertOk()->assertSee('Euclides');
         $this->get('/kennis/wiskunde/personen/euclides')->assertOk()->assertSee('Euclides van Alexandrië');
         $this->get('/kennis/wiskunde/begrippen')->assertOk()->assertSee('Hoeveelheid');

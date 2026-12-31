@@ -32,7 +32,7 @@
             <span class="sr-only">Niveau {{ $exercise->difficulty }} van 5</span>
         </span>
         @if ($module)
-            <a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} · {{ $module->title }}</a>
+            <a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} – {{ $module->title }}</a>
         @endif
         <span class="empty:hidden">
             <span x-show="status === 'previously-solved'" class="text-success">✓ eerder goed</span>

@@ -1,3 +1,4 @@
+import { setupReference } from './reference';
 import { quiz, quizOrder, clearSubmitted } from './quiz';
 import { watchLesson } from './lesson-visit';
 import Alpine from 'alpinejs';
@@ -221,4 +222,5 @@ if (document.readyState === 'loading') {
     setupFigureViewer();
 }
 
+setupReference(document.querySelector('[data-reference]'));
 Alpine.start();

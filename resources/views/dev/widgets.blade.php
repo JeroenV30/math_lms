@@ -84,7 +84,7 @@
 
 @section('content')
     <div class="container-page max-w-3xl pt-12">
-        <p class="eyebrow">Voor contentschrijvers</p>
+        <p class="section-label">Voor contentschrijvers</p>
         <h1 class="page-title mt-2">Widgetgalerij</h1>
         <p class="mt-3 font-serif text-lg text-muted">Alle interactieve visualisaties met een voorbeelddirectief. Alleen zichtbaar in de lokale omgeving.</p>
 

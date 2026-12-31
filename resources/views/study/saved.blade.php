@@ -1,7 +1,7 @@
 @extends('layouts.app', ['title' => 'Notities en bladwijzers'])
 
 @section('content')
-    <x-page-header level="home" eyebrow="Mijn Leerhuis" title="Notities en bladwijzers">
+    <x-page-header level="home" title="Notities en bladwijzers">
         <form class="mt-5 flex max-w-3xl flex-wrap items-center gap-3" method="get" role="search">
             <div class="min-w-0 flex-1 basis-56">
                 <input type="search" class="input" name="q" value="{{ $query }}" aria-label="Doorzoek je notities" placeholder="Zoek in notities, titels en cursussen" maxlength="100">
@@ -11,12 +11,12 @@
         </form>
     </x-page-header>
     <div class="container-page mt-8">
-        <a class="link text-sm" href="{{ route('study.index') }}">← Mijn Leerhuis</a>
+        <a class="link text-sm" href="{{ route('study.index') }}">Mijn Leerhuis</a>
         <ul class="mt-5 grid gap-4 md:grid-cols-2">
             @forelse ($notes as $entry)
                 <li class="card min-w-0 p-5">
                     <div class="flex flex-wrap items-center justify-between gap-2">
-                        <span class="eyebrow">{{ $entry['name'] }}</span>
+                        <span class="section-label">{{ $entry['name'] }}</span>
                         @if ($entry['note']->bookmarked)<span class="badge">Bladwijzer</span>@endif
                     </div>
                     <h2 class="mt-3 font-serif text-xl font-semibold">{{ $entry['lesson']?->title ?? $entry['note']->lesson_slug }}</h2>

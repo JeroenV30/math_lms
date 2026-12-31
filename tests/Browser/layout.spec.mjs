@@ -236,3 +236,34 @@ test('De namen onder de kaart overlappen niet', async ({page}) => {
         expect(names[1].right).toBeLessThan(names[2].left);
     }
 });
+
+test('Naslag filtert, springt naar een groep en combineert domeinen', async ({page}) => {
+    await page.setViewportSize({width: 320, height: 700});
+    for (const path of ['begrippen', 'formules', 'oefenen', 'tijdlijn', 'personen']) {
+        await page.goto('/kennis/wiskunde/' + path);
+        const search = page.locator('[data-filter] input');
+        const entries = page.locator('[data-entry]:visible');
+        const count = await entries.count();
+        expect(count).toBeGreaterThan(1);
+        await search.fill('zzzzonbekend');
+        await expect(entries).toHaveCount(0);
+        await expect(page.locator('[data-filter] [role=status]')).toContainText('Geen resultaten');
+        await search.press('Escape');
+        await expect(entries).toHaveCount(count);
+        if (path !== 'personen') {
+            await page.locator('[data-jump]').selectOption({index: 2});
+            const heading = page.locator('[data-group] h2').nth(1);
+            await expect(heading).toBeFocused();
+            await expect(heading).toBeInViewport();
+            await expect(page.locator('[data-filter]')).toBeInViewport();
+        }
+    }
+    await page.goto('/tijdlijn');
+    await page.locator('[data-subject]').selectOption('wiskunde');
+    await expect(page.locator('[data-entry]:visible:not([data-domains~="wiskunde"])')).toHaveCount(0);
+    await expect(page.locator('[data-entry]:visible').first()).toBeVisible();
+    await page.locator('[data-choices] summary').click();
+    await page.locator('[data-choices] input[value="geschiedenis"]').check();
+    await expect(page.locator('[data-subject]')).toHaveValue('custom');
+    await expect(page.locator('[data-entry][data-domains~="geschiedenis"]:visible').first()).toBeVisible();
+});

@@ -51,7 +51,7 @@
          @reader-toggle.window="open ? close() : start()"
          x-effect="$dispatch('reader-state', { open })"
          class="fixed inset-x-0 bottom-4 z-50 flex justify-center px-4">
-        <div class="relative flex items-center gap-1 rounded-2xl border border-line bg-paper/95 p-1.5 shadow-lg backdrop-blur" role="region" aria-label="Voorlezen">
+        <div class="relative flex items-center gap-1 rounded-2xl border border-line bg-paper/95 p-1.5 backdrop-blur" role="region" aria-label="Voorlezen">
             <button type="button" class="btn btn-ghost px-2.5" @click="previous()" title="Vorige alinea" aria-label="Vorige alinea">
                 <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M5 4.5h2v11H5zM16 4.5v11l-8-5.5z"/></svg>
             </button>
@@ -77,7 +77,7 @@
             </button>
 
             <div x-show="showSettings" x-transition.opacity @click.outside="showSettings = false"
-                 class="absolute right-0 bottom-full mb-2 w-80 max-w-[calc(100vw-2rem)] rounded-xl border border-line bg-paper p-4 shadow-lg">
+                 class="absolute right-0 bottom-full mb-2 w-80 max-w-[calc(100vw-2rem)] rounded-xl border border-line bg-paper p-4">
                 <label for="reader-voice" class="block text-sm font-semibold text-ink">Stem</label>
                 <template x-if="voices.length">
                     <select id="reader-voice" class="input mt-2 text-sm" :value="voiceURI" @change="setVoice($event.target.value)">
