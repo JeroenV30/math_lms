@@ -118,11 +118,11 @@
 
         <div aria-live="polite">
             <template x-if="status === 'correct' || status === 'incorrect' || status === 'invalid'">
-                <div class="feedback" :class="'feedback-' + status">
+                <div tabindex="-1" class="feedback" :class="'feedback-' + status">
                     <p class="font-medium" x-text="message"></p>
                     <p class="mt-1 text-ink-soft" x-show="feedback" x-html="feedback"></p>
                     <template x-if="isCorrect && mastery.length">
-                        <p class="mt-1.5 text-xs text-success/80">
+                        <p class="mt-1.5 text-xs text-success">
                             Beheersing:
                             <template x-for="(m, i) in mastery" :key="m.topic">
                                 <span><span x-text="m.label"></span> <span x-text="m.score + '%'"></span><span x-show="i < mastery.length - 1">, </span></span>

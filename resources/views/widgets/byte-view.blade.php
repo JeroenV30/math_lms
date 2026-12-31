@@ -7,7 +7,7 @@
                     <div class="grid grid-cols-4 gap-1">
                         <template x-for="weight in group" :key="weight">
                             <button type="button" class="rounded-sm font-mono hover:bg-line focus-visible:ring-2"
-                                    :aria-label="'Bit met gewicht ' + weight" :aria-pressed="bit(weight) === 1"
+                                    :aria-label="'Bit met gewicht ' + weight + ' ' + bit(weight)" :aria-pressed="bit(weight) === 1"
                                     @click="toggle(weight)">
                                 <span class="block py-1 text-xs" x-text="weight"></span>
                                 <span class="block rounded-sm border py-1.5 text-lg font-semibold"

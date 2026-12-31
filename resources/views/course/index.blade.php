@@ -37,7 +37,7 @@
                         <li>
                             <a href="{{ route('module.show', $module->slug) }}" class="group flex items-center gap-4 py-4">
                                 <x-status-icon :status="$status" :planned="! $available" />
-                                <span class="w-7 shrink-0 font-mono text-sm text-faint tabular-nums">{{ $module->number() }}</span>
+                                <span class="w-7 shrink-0 font-mono text-sm text-muted tabular-nums">{{ $module->number() }}</span>
                                 <span class="min-w-0 flex-1">
                                     <span @class(['block font-serif text-lg leading-snug', 'text-ink group-hover:text-accent' => $available, 'text-muted' => ! $available])>{{ $module->title }}</span>
                                     <span class="mt-0.5 block truncate text-sm text-muted">{{ $module->summary }}</span>

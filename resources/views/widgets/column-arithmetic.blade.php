@@ -15,7 +15,7 @@
     <p class="mt-2 text-xs text-muted" x-show="swapped">Het grootste getal staat bovenaan, zodat de uitkomst niet negatief wordt.</p>
 
     <div class="mt-5 flex justify-center">
-        <div class="inline-grid gap-y-1 font-mono text-2xl tabular-nums" :style="`grid-template-columns: 1.5rem repeat(${width}, 2.25rem)`" role="table" aria-label="Kolomsom">
+        <div class="inline-grid gap-y-1 font-mono text-2xl tabular-nums" :style="`grid-template-columns: 1.5rem repeat(${width}, 2.25rem)`" role="group" aria-label="Kolomsom">
             {{-- onthouden / lenen --}}
             <span></span>
             <template x-for="c in columns" :key="'m' + c">

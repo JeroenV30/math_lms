@@ -88,7 +88,10 @@ export default function exercise(config) {
                     }
                 }
 
-                this.$nextTick(() => renderMath(this.$el));
+                this.$nextTick(() => {
+                    renderMath(this.$root);
+                    if (this.isCorrect) this.$root.querySelector('.feedback')?.focus();
+                });
             } catch (e) {
                 this.error = true;
                 this.status = 'invalid';

@@ -98,7 +98,7 @@
             <label for="confirm" class="mt-4 block text-sm text-ink">Typ <strong>WISSEN</strong> om te bevestigen</label>
             <input id="confirm" name="confirm" type="text" autocomplete="off" class="input mt-2 block max-w-xs">
             @error('confirm') <p class="mt-2 text-sm text-danger">{{ $message }}</p> @enderror
-            <button class="btn mt-4 bg-danger text-white hover:bg-danger/90">Wissen</button>
+            <button class="btn mt-4 bg-[#a72828] text-white hover:bg-[#872020]">Wissen</button>
         </form>
     </div>
 @endsection

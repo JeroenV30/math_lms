@@ -4,7 +4,7 @@
         <div class="grid grid-cols-3 gap-2">
             <template x-for="(label, i) in ['A', 'B', 'Inkomende overdracht']" :key="i">
                 <button type="button" class="flex flex-col items-center justify-between gap-2 rounded-md border border-line-strong px-1 py-2 text-xs hover:bg-mist focus-visible:ring-2"
-                        :aria-label="label" :aria-pressed="inputs[i] === 1" @click="toggle(i)">
+                        :aria-pressed="inputs[i] === 1" @click="toggle(i)">
                     <span class="my-auto" x-text="label"></span>
                     <span class="grid size-9 place-items-center rounded-full border text-lg font-bold"
                           :class="inputs[i] ? 'border-[#204bad] bg-[#204bad] text-white' : 'border-line-strong bg-mist'"

@@ -2,7 +2,7 @@
 
 @section('content')
     <x-page-header :eyebrow="$page['eyebrow']" :title="$page['title']">
-        <form action="{{ $action }}" method="get" class="mt-5 grid max-w-2xl gap-3 sm:grid-cols-2" role="search">
+        <form action="{{ $action }}" method="get" class="mt-5 grid max-w-2xl gap-3 sm:grid-cols-2" role="search" aria-label="Zoekresultaten filteren">
             <div class="flex min-w-0 gap-2 sm:col-span-2">
             <label for="q" class="sr-only">Zoekterm</label>
             <input id="q" type="search" name="q" value="{{ $query }}" class="input min-w-0 text-lg" placeholder="{{ $page['placeholder'] }}" maxlength="120" @if ($query === '') autofocus @endif>

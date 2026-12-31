@@ -75,7 +75,7 @@
                         @foreach ($stats['by_day'] as $day => $count)
                             <div class="flex flex-1 flex-col items-center gap-1" title="{{ \Illuminate\Support\Carbon::parse($day)->locale('nl')->isoFormat('D MMM') }}: {{ $count }}">
                                 <div class="w-full max-w-6 rounded-t bg-accent/80" style="height: {{ $count > 0 ? max(4, $count / $maxDay * 80) : 0 }}px"></div>
-                                <span class="text-[0.6rem] text-faint">{{ \Illuminate\Support\Carbon::parse($day)->format('j') }}</span>
+                                <span class="text-[0.6rem] text-muted">{{ \Illuminate\Support\Carbon::parse($day)->format('j') }}</span>
                             </div>
                         @endforeach
                     </div>

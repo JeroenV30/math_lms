@@ -48,7 +48,7 @@
                     <ol class="flex flex-wrap items-baseline gap-x-1.5">
                         @foreach ($trail as $crumb)
                             <li class="flex items-baseline gap-x-1.5">
-                                @unless ($loop->first)<span class="text-faint" aria-hidden="true">/</span>@endunless
+                                @unless ($loop->first)<span class="text-muted" aria-hidden="true">/</span>@endunless
                                 @if (! empty($crumb['url']))
                                     <a href="{{ $crumb['url'] }}" class="hover:text-ink">{{ $crumb['label'] }}</a>
                                 @else

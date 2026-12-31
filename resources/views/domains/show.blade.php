@@ -24,7 +24,7 @@
                     @foreach ($domain['planned_parts'] as $part)
                         <li class="flex items-center gap-4 px-5 py-3.5">
                             <x-status-icon :planned="true" status="not_started" />
-                            <span class="w-6 font-mono text-sm text-faint tabular-nums">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
+                            <span class="w-6 font-mono text-sm text-muted tabular-nums">{{ str_pad($loop->iteration, 2, '0', STR_PAD_LEFT) }}</span>
                             <span class="font-serif text-lg text-muted">{{ $part }}</span>
                         </li>
                     @endforeach

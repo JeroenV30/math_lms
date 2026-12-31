@@ -10,6 +10,6 @@
         'xl' => 'h-14 w-14 text-xl',
     ];
 @endphp
-<span {{ $attributes->class(['flex shrink-0 items-center justify-center rounded-full font-serif font-semibold', $sizes[$size] ?? $sizes['md']]) }}
-      style="background-color: {{ $domain['color'] }}1f; color: {{ $domain['color'] }}"
+<span {{ $attributes->class(['domain-ink flex shrink-0 items-center justify-center rounded-full font-serif font-semibold', $sizes[$size] ?? $sizes['md']]) }}
+      style="background-color: {{ $domain['color'] }}1f; {{ \App\Services\ContrastColor::variables($domain['color']) }}"
       aria-hidden="true">{{ $domain['monogram'] }}</span>

@@ -1,14 +1,14 @@
 <x-widget title="De zeef van Eratosthenes" component="sieve" :config="['max' => (int) ($params['max'] ?? 100)]">
-    <div class="grid grid-cols-10 gap-1 text-center text-sm tabular-nums" role="grid" aria-label="Getallen 1 tot en met {{ (int) ($params['max'] ?? 100) }}">
+    <div class="grid grid-cols-10 gap-1 text-center text-sm tabular-nums" role="group" aria-label="Getallen 1 tot en met {{ (int) ($params['max'] ?? 100) }}">
         <template x-for="n in numbers" :key="n">
-            <span role="gridcell" class="rounded py-1.5 transition-colors duration-200"
+            <span class="rounded py-1.5 transition-colors duration-200"
                   :class="{
-                      'text-faint': state(n) === 'one',
+                      'text-muted': state(n) === 'one',
                       'bg-mist text-ink-soft': state(n) === 'open',
-                      'bg-accent font-semibold text-white': state(n) === 'current',
+                      'bg-accent font-semibold text-on-accent': state(n) === 'current',
                       'bg-accent-soft font-semibold text-accent': state(n) === 'prime',
                       'bg-history-soft text-history line-through': state(n) === 'crossing',
-                      'text-faint line-through': state(n) === 'crossed',
+                      'text-muted line-through': state(n) === 'crossed',
                   }"
                   x-text="n"></span>
         </template>

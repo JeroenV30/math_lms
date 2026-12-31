@@ -27,9 +27,9 @@
             <template x-for="(u, i) in ladder.units" :key="u">
                 <li class="flex items-center gap-2" :style="`padding-left: ${i * 1.1}rem`">
                     <span class="w-12 rounded border px-2 py-0.5 text-center text-sm font-medium"
-                          :class="u === from ? 'border-accent bg-accent text-white' : (u === to ? 'border-accent bg-accent-soft text-accent' : (between(i) ? 'border-accent-line text-ink' : 'border-line text-muted'))"
+                          :class="u === from ? 'border-accent bg-accent text-on-accent' : (u === to ? 'border-accent bg-accent-soft text-accent' : (between(i) ? 'border-accent-line text-ink' : 'border-line text-muted'))"
                           x-text="u"></span>
-                    <span class="text-[0.65rem] text-faint" x-show="i < ladder.units.length - 1">× 10 ↓</span>
+                    <span class="text-[0.65rem] text-muted" x-show="i < ladder.units.length - 1">× 10 ↓</span>
                 </li>
             </template>
         </ol>

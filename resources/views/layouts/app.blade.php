@@ -21,6 +21,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 <body class="min-h-screen bg-paper">
+    <a class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-ink focus:p-3 focus:text-paper" href="#main">Naar de inhoud</a>
     @php
         // Welk kennisdomein is actief? Zie DomainService::activeId().
         $activeDomain = app(\App\Services\DomainService::class)->activeId();
@@ -60,14 +61,14 @@
         $isActive = fn (string $pattern) => collect(explode('|', $pattern))->contains(fn ($p) => request()->routeIs($p));
     @endphp
 
-    <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur" x-data="{ open: false }">
+    <header class="sticky top-0 z-40 border-b border-line bg-paper/95 backdrop-blur" x-data="{ open: false }" @keydown.escape.window="if (open) { open = false; $refs.mobile.focus() }">
         <div class="flex h-16 w-full items-center gap-3 px-4 lg:px-5">
             <a href="{{ route('home') }}" class="flex shrink-0 items-center gap-2.5" title="{{ $site['name'] }}: start">
                 <span class="flex h-8 w-8 items-center justify-center rounded-md bg-ink text-paper" aria-hidden="true">
                     <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="2.5"/><circle cx="10" cy="3" r="1.2"/><circle cx="16" cy="13.5" r="1.2"/><circle cx="4" cy="13.5" r="1.2"/><path d="M10 5.5v2M14.9 12.6l-2.7-1.4M5.1 12.6l2.7-1.4"/></svg>
                 </span>
-                {{-- Met een domeinmenu is de ruimte krap: de naam pas vanaf xl, het logo zegt genoeg. --}}
-                <span @class(['leading-tight', 'hidden sm:block' => ! $menu['nav'], 'hidden xl:block' => $menu['nav']])>
+                {{-- Met een domeinmenu is de ruimte krap: de naam pas vanaf 2xl, het logo zegt genoeg. --}}
+                <span @class(['leading-tight', 'hidden sm:block' => ! $menu['nav'], 'hidden 2xl:block' => $menu['nav']])>
                     <span class="block font-serif text-[0.95rem] font-semibold text-ink">{{ $site['name'] }}</span>
                     <span class="block text-[0.7rem] tracking-wide text-muted">{{ $site['tagline'] }}</span>
                 </span>
@@ -84,15 +85,16 @@
 
             <nav class="ml-2 hidden min-w-0 flex-1 items-center gap-0.5 lg:flex" aria-label="Menu {{ $currentDomain['name'] ?? $site['name'] }}">
                 @foreach ($menu['nav'] as $item)
-                    <a href="{{ route($item['route']) }}"
+                    <a href="{{ route($item['route']) }}" @if ($isActive($item['match'])) aria-current="page" @endif
                        @class([
+                           'hidden 2xl:block' => in_array($item['route'], ['history.index', 'people.index']),
                            'relative shrink-0 rounded-md px-2.5 py-2 text-sm font-medium whitespace-nowrap transition-colors',
                            'text-ink bg-mist' => $isActive($item['match']),
                            'text-muted hover:text-ink' => ! $isActive($item['match']),
                        ])>
                         {{ $item['label'] }}
                         @if (! empty($item['badge']))
-                            <span class="ml-1 rounded-full bg-accent px-1.5 py-0.5 text-[0.65rem] font-semibold text-white tabular-nums">{{ $item['badge'] }}</span>
+                            <span class="ml-1 rounded-full bg-accent px-1.5 py-0.5 text-[0.65rem] font-semibold text-on-accent tabular-nums">{{ $item['badge'] }}</span>
                         @endif
                     </a>
                 @endforeach
@@ -107,8 +109,8 @@
                 <form action="{{ $searchUrl }}" method="get" class="relative hidden xl:block" role="search">
                     <label for="site-search" class="sr-only">Zoeken in {{ $searchScope }}</label>
                     <input id="site-search" type="search" name="q" value="{{ request('q') }}" placeholder="Zoeken…"
-                           class="w-36 rounded-lg border border-line bg-mist py-1.5 pr-3 pl-8 text-sm placeholder:text-faint focus:w-52 focus:border-accent focus:bg-paper focus:outline-none transition-all">
-                    <svg class="pointer-events-none absolute top-1/2 left-2.5 h-4 w-4 -translate-y-1/2 text-faint" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4" stroke-linecap="round"/></svg>
+                           class="w-36 rounded-lg border border-line bg-mist py-1.5 pr-3 pl-8 text-sm placeholder:text-muted 2xl:focus:w-44 focus:border-accent focus:bg-paper focus:outline-none transition-all">
+                    <svg class="pointer-events-none absolute top-1/2 left-2.5 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4" stroke-linecap="round"/></svg>
                 </form>
                 <a href="{{ $searchUrl }}" class="btn btn-ghost hidden px-2.5 md:inline-flex xl:hidden" aria-label="Zoeken in {{ $searchScope }}" title="Zoeken">
                     <svg class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4" stroke-linecap="round"/></svg>
@@ -147,32 +149,38 @@
                     </button>
                 </div>
 
-                <div class="relative hidden lg:block" x-data="{ more: false }" @click.outside="more = false">
-                    <button type="button" class="btn btn-ghost px-2.5" @click="more = !more" :aria-expanded="more" aria-label="Meer">
+                <div class="relative hidden lg:block" x-data="{ more: false }" @keydown.escape.window="if (more) { more = false; $refs.more.focus() }" @click.outside="more = false">
+                    <button type="button" class="btn btn-ghost px-2.5" x-ref="more" @click="more = !more" :aria-expanded="more" aria-label="Meer">
                         <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><circle cx="4" cy="10" r="1.6"/><circle cx="10" cy="10" r="1.6"/><circle cx="16" cy="10" r="1.6"/></svg>
                     </button>
                     <div x-cloak x-show="more" x-transition.opacity class="absolute right-0 mt-2 w-56 rounded-xl border border-line bg-paper p-1.5 shadow-lg">
+                        @foreach ($menu['nav'] as $item)
+                            @if (in_array($item['route'], ['history.index', 'people.index']))
+                                <a href="{{ route($item['route']) }}" @if ($isActive($item['match'])) aria-current="page" @endif
+                                   class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist 2xl:hidden">{{ $item['label'] }}</a>
+                            @endif
+                        @endforeach
                         @if ($menu['library'])
                             <p class="eyebrow px-3 pt-2 pb-1">{{ $currentDomain['name'] }}</p>
                             @foreach ($menu['library'] as $item)
-                                <a href="{{ route($item['route']) }}" class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
+                                <a href="{{ route($item['route']) }}" @if ($isActive($item['match'] ?? $item['route'])) aria-current="page" @endif class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
                             @endforeach
                             <div class="my-1.5 border-t border-line"></div>
                         @endif
                         @foreach ($general as $item)
-                            <a href="{{ route($item['route']) }}" class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
+                            <a href="{{ route($item['route']) }}" @if ($isActive($item['match'] ?? $item['route'])) aria-current="page" @endif class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
                         @endforeach
                     </div>
                 </div>
 
-                <button type="button" class="btn btn-ghost px-2.5 lg:hidden" @click="open = !open" :aria-expanded="open" aria-label="Menu">
+                <button type="button" class="btn btn-ghost px-2.5 lg:hidden" x-ref="mobile" @click="open = !open" :aria-expanded="open" aria-label="Menu">
                     <svg x-show="!open" class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14" stroke-linecap="round"/></svg>
                     <svg x-show="open" x-cloak class="h-5 w-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 10 10M15 5 5 15" stroke-linecap="round"/></svg>
                 </button>
             </div>
         </div>
 
-        <div x-cloak x-show="open" x-transition.opacity class="border-t border-line bg-paper lg:hidden">
+        <div x-cloak x-show="open" :class="{ 'mobile-active': open }" x-transition.opacity class="max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain border-t border-line bg-paper lg:hidden">
             <nav class="container-page grid gap-1 py-3" aria-label="Mobiele navigatie">
                 <form action="{{ $searchUrl }}" method="get" class="mb-2" role="search">
                     <input type="search" name="q" placeholder="Zoeken in {{ $searchScope }}…" class="input text-sm" aria-label="Zoeken in {{ $searchScope }}">
@@ -180,10 +188,10 @@
                 @if ($menu['nav'] || $menu['library'])
                     <p class="eyebrow px-3">{{ $currentDomain['name'] }}</p>
                     @foreach (array_merge($menu['nav'], $menu['library']) as $item)
-                        <a href="{{ route($item['route']) }}" class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-ink-soft hover:bg-mist">
+                        <a href="{{ route($item['route']) }}" @if ($isActive($item['match'] ?? $item['route'])) aria-current="page" @endif class="flex items-center justify-between rounded-md px-3 py-2 text-sm font-medium text-ink-soft hover:bg-mist">
                             {{ $item['label'] }}
                             @if (! empty($item['badge']))
-                                <span class="rounded-full bg-accent px-1.5 py-0.5 text-[0.65rem] font-semibold text-white">{{ $item['badge'] }}</span>
+                                <span class="rounded-full bg-accent px-1.5 py-0.5 text-[0.65rem] font-semibold text-on-accent">{{ $item['badge'] }}</span>
                             @endif
                         </a>
                     @endforeach
@@ -199,7 +207,7 @@
                 </div>
                 <div class="mt-3 border-t border-line pt-3">
                     @foreach ($general as $item)
-                        <a href="{{ route($item['route']) }}" class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
+                        <a href="{{ route($item['route']) }}" @if ($isActive($item['match'] ?? $item['route'])) aria-current="page" @endif class="block rounded-md px-3 py-2 text-sm text-ink-soft hover:bg-mist">{{ $item['label'] }}</a>
                     @endforeach
                 </div>
             </nav>
@@ -210,7 +218,7 @@
         <x-domain-rail :domains="$knowledgeDomains" :active="$activeDomain" />
 
         <div class="min-w-0 flex-1">
-    <main id="main">
+    <main id="main" tabindex="-1" class="scroll-mt-20">
         @yield('content')
     </main>
 
@@ -219,7 +227,7 @@
             <p>{{ $site['name'] }} — begrijpen → toepassen → fouten maken → uitleg krijgen → opnieuw proberen → beheersen.</p>
             <p class="flex flex-wrap gap-x-4 gap-y-1">
                 @foreach (array_merge($menu['library'], $general) as $item)
-                    <a href="{{ route($item['route']) }}" class="hover:text-ink">{{ $item['label'] }}</a>
+                    <a href="{{ route($item['route']) }}" @if ($isActive($item['match'] ?? $item['route'])) aria-current="page" @endif class="inline-flex min-h-6 items-center hover:text-ink">{{ $item['label'] }}</a>
                 @endforeach
             </p>
         </div>

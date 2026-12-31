@@ -74,7 +74,7 @@
                                         <span class="block text-xs text-muted">{{ $lesson->position }} · {{ $lesson->kindLabel() }}</span>
                                         <span class="block font-serif text-lg text-ink group-hover:text-accent">{{ $lesson->title }}</span>
                                     </span>
-                                    <span class="text-faint group-hover:text-accent" aria-hidden="true">→</span>
+                                    <span class="text-muted group-hover:text-accent" aria-hidden="true">→</span>
                                 </a>
                             </li>
                         @endforeach
