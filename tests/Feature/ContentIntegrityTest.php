@@ -20,6 +20,43 @@ class ContentIntegrityTest extends TestCase
         $this->assertSame([], $result['errors'], implode("\n", $result['errors']));
     }
 
+    public function test_quiz_has_at_most_sixty_percent_choice(): void
+    {
+        $courses = app(CourseRegistry::class);
+        foreach ($courses->ids() as $id) {
+            $content = $courses->for($id);
+            foreach ($content->availableModules() as $module) {
+                $questions = $content->quiz($module)['questions'];
+                $this->assertLessThanOrEqual(
+                    intdiv(3 * $questions->count(), 5),
+                    $questions->where('type', 'choice')->count(),
+                    $id.' '.$module->slug
+                );
+            }
+        }
+    }
+
+    public function test_archived_questions_remain_readable_outside_the_active_pool(): void
+    {
+        $courses = app(CourseRegistry::class);
+        foreach ($courses->ids() as $id) {
+            $content = $courses->for($id);
+            foreach ($content->availableModules() as $module) {
+                $file = $content->modulePath($module).'/question-archive.json';
+                if (! is_file($file)) {
+                    continue;
+                }
+
+                $active = $content->exercises($module)->union($content->quiz($module)['questions']);
+                foreach (File::json($file, JSON_THROW_ON_ERROR) as $key => $original) {
+                    $this->assertSame($original['id'], $key, $file);
+                    $this->assertFalse($active->has($key), $id.' '.$key);
+                    $this->assertSame($original['question'], $content->getExercise($key)?->question, $file);
+                }
+            }
+        }
+    }
+
     public function test_course_has_42_modules_in_seven_parts(): void
     {
         $content = app(ContentService::class);

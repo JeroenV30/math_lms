@@ -155,8 +155,10 @@ Een verlopen toetsversie levert geen tweede poging op.
 
 Een overgeslagen vraag telt mee in het totaal van de toets en levert geen punten op.
 Alleen ingevulde antwoorden tellen voor fouten en beheersing. De verandering per onderwerp
-is begrensd op 20 punten per toets. Een herkansing gebruikt nieuwe vragen en streeft naar
-maximaal 60% meerkeuze voor zover er geschikte vragen zijn.
+is begrensd op 20 punten per toets. Elke hoofdstuktoets en eerste herkansing bevat
+maximaal 60% meerkeuze. De herkansing gebruikt andere vragen dan de vorige poging.
+Bij [omzetting van vragen](docs/TOETSVRAGEN_BRIEF.md) blijven eerdere uitslagen
+naar de oorspronkelijke vragen verwijzen.
 
 ### Oude bezoeken
 

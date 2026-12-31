@@ -186,10 +186,11 @@ class StudyTest extends TestCase
                     QuizAttempt::create(['module_id' => $module->id, 'score' => 0, 'correct' => 0, 'total' => $initial->count(),
                         'answers' => $initial->map(fn ($q) => ['id' => $q->id])->values()->all()]);
                     $retake = app(QuizService::class)->questions($module);
-                    $eligible = $content->exercises($module)->reject(fn ($e) => $e->type === 'text' || $e->leansOnLesson());
-                    $other = $eligible->reject(fn ($e) => $e->isChoice())->count();
-                    $target = (int) floor($initial->count() * .6);
-                    $this->assertLessThanOrEqual(max($target, $initial->count() - $other), $retake->where('type', 'choice')->count(), $id.' '.$module->slug);
+                    $this->assertLessThanOrEqual(
+                        intdiv(3 * $initial->count(), 5),
+                        $retake->where('type', 'choice')->count(),
+                        $id.' '.$module->slug
+                    );
                     $this->assertCount($initial->count(), $retake);
                     $this->assertEmpty($initial->keys()->intersect($retake->keys()), $id.' '.$module->slug);
                 }
