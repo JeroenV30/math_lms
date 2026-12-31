@@ -3,6 +3,9 @@
 @inject('markdown', 'App\Services\MarkdownRenderer')
 
 @section('content')
+    @if (session('submitted_attempt') === $attempt->id && session('submitted_revision'))
+        <span hidden data-submitted="toets:{{ request()->attributes->get('domain') }}:{{ $module->id }}:{{ session('submitted_revision') }}"></span>
+    @endif
     @php
         $completed = $attempt->score >= config('course.completed_score');
         $mastered = $attempt->score >= config('course.mastered_score');
@@ -35,7 +38,7 @@
             </p>
             <div class="mt-6 flex flex-wrap gap-2">
                 <a href="{{ route('quiz.show', $module->slug) }}" class="btn btn-secondary">Herkansing met nieuwe vragen</a>
-                @if ($attempt->correct < $attempt->total)
+                @if ($results->contains(fn ($r) => ($r['answered'] ?? true) && ! $r['correct']))
                     <a href="{{ route('practice.mistakes', ['module' => $module->id]) }}" class="btn btn-secondary">Oefen je fouten uit deze module</a>
                 @endif
                 @if ($next)
@@ -52,7 +55,7 @@
                     <header class="exercise-head">
                         <span class="exercise-kind">Vraag {{ $loop->iteration }}</span>
                         <span class="ml-auto font-medium {{ ($r['correct'] ?? false) ? 'text-success' : 'text-danger' }}">
-                            {{ ($r['correct'] ?? false) ? '✓ goed' : '✗ nog niet goed' }}
+                            {{ ! ($r['answered'] ?? true) ? 'niet beantwoord' : ($r['correct'] ? '✓ goed' : '✗ nog niet goed') }}
                         </span>
                     </header>
                     <div class="exercise-body">

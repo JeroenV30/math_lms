@@ -54,7 +54,7 @@ class RatiosModuleTest extends TestCase
     {
         $this->get('/kennis/wiskunde/cursus/verhoudingen/toets')->assertOk()->assertSee('10-T15');
 
-        $response = $this->post('/kennis/wiskunde/cursus/verhoudingen/toets', ['answers' => [
+        $response = $this->submitQuiz('/kennis/wiskunde/cursus/verhoudingen/toets', ['answers' => [
             '10-T01' => ['eerste getal' => '3', 'tweede getal' => '4'],
             '10-T02' => '27',
             '10-T03' => '2/9',

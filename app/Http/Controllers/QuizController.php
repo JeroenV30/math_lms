@@ -19,13 +19,10 @@ class QuizController extends Controller
         $module = $this->availableModule($module);
         $quiz = $content->quiz($module) ?? abort(404, 'Deze module heeft (nog) geen toets.');
 
-        $progress->touchModule($module->id);
-
         return view('quiz.show', [
             'module' => $module,
             'quiz' => $quiz,
-            'questions' => $quizzes->questions($module),
-            'retake' => $quizzes->isRetake($module),
+            ...$quizzes->selection($module),
             'progress' => $progress->forModule($module->id),
         ]);
     }
@@ -35,14 +32,17 @@ class QuizController extends Controller
         $module = $this->availableModule($module);
 
         $validated = $request->validate([
+            'revision' => ['required', 'string', 'size:64'],
             'answers' => ['array'],
             'answers.*' => ['nullable'],
             'answers.*.*' => ['nullable', 'string', 'max:255'],
         ]);
 
-        $attempt = $quizzes->grade($module, $validated['answers'] ?? []);
+        $attempt = $quizzes->grade($module, $validated['answers'] ?? [], $validated['revision']);
 
-        return redirect()->route('quiz.result', [$module->slug, $attempt->id]);
+        return redirect()->route('quiz.result', [$module->slug, $attempt->id])->with([
+            'submitted_revision' => $validated['revision'], 'submitted_attempt' => $attempt->id,
+        ]);
     }
 
     public function result(string $module, int $attempt, ContentService $content, ProgressService $progress, ExerciseService $exercises, QuizService $quizzes, MistakeService $mistakes): View

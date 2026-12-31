@@ -9,6 +9,13 @@ use Illuminate\Foundation\Testing\TestCase as BaseTestCase;
 
 abstract class TestCase extends BaseTestCase
 {
+    protected function submitQuiz(string $url, array $data)
+    {
+        $revision = $this->get($url)->assertOk()->viewData('revision');
+
+        return $this->post($url, ['revision' => $revision] + $data);
+    }
+
     /**
      * Gebruik een kleine, vaste testcursus in plaats van de echte content,
      * zodat engine-tests niet breken wanneer de lesstof verandert.

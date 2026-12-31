@@ -44,7 +44,7 @@ class FinalCourseTest extends TestCase
                 return [$question->id => $answer];
             })->all();
 
-            $response = $this->post('/kennis/wiskunde/cursus/'.$module->slug.'/toets', ['answers' => $answers]);
+            $response = $this->submitQuiz('/kennis/wiskunde/cursus/'.$module->slug.'/toets', ['answers' => $answers]);
             $attempt = QuizAttempt::query()->where('module_id', $module->id)->sole();
 
             $response->assertRedirect(route('quiz.result', [$module->slug, $attempt->id]));

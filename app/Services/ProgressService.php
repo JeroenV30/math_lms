@@ -162,7 +162,7 @@ class ProgressService
     /**
      * De module waar de gebruiker verder kan gaan, met de les.
      *
-     * @return array{module: Module, lesson: ?Lesson}|null
+     * @return array{module: Module, lesson: ?Lesson, read: int}|null
      */
     public function continueTarget(): ?array
     {
@@ -183,10 +183,10 @@ class ProgressService
         }
 
         $completed = $this->completedLessons($module->id);
-        $lesson = $module->lessons->first(fn (Lesson $l) => ! in_array($l->slug, $completed, true))
-            ?? ($progress?->last_lesson ? $module->lesson($progress->last_lesson) : null);
+        $unread = $module->lessons->reject(fn (Lesson $lesson) => in_array($lesson->slug, $completed, true));
+        $lesson = $unread->firstWhere('slug', $progress?->last_lesson) ?? $unread->first();
 
-        return ['module' => $module, 'lesson' => $lesson];
+        return ['module' => $module, 'lesson' => $lesson, 'read' => $module->lessons->count() - $unread->count()];
     }
 
     public function dashboard(): array

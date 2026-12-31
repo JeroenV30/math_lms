@@ -64,6 +64,7 @@ export default function exercise(config) {
                     hints_used: this.hintsShown,
                     solution_viewed: this.solutionShown,
                     context: this.context,
+                    lesson: this.$root.closest('[data-lesson]')?.dataset.lesson,
                     response_time: this.startedAt ? Math.round(performance.now() - this.startedAt) : null,
                 });
 

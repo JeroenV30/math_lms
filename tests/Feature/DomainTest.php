@@ -291,7 +291,7 @@ class DomainTest extends TestCase
         $this->assertDatabaseHas('topic_mastery', ['course' => 'geschiedenis', 'topic' => 'sources']);
 
         $this->get('/kennis/geschiedenis/cursus/bronnen/toets')->assertOk()->assertSee('name="answers[01-T01]"', false);
-        $this->post('/kennis/geschiedenis/cursus/bronnen/toets', ['answers' => [
+        $this->submitQuiz('/kennis/geschiedenis/cursus/bronnen/toets', ['answers' => [
             '01-T01' => 'Ze is ontstaan in de onderzochte tijd',
             '01-T02' => 'secundaire bron',
             '01-T03' => ['Een brief uit 1574', 'Een schoolboek uit 1950', 'Een recente website'],
@@ -332,7 +332,7 @@ class DomainTest extends TestCase
         $this->assertDatabaseHas('exercise_attempts', ['exercise_id' => '01-003', 'answer' => implode(' → ', $right), 'is_correct' => true]);
 
         $this->get('/kennis/geschiedenis/cursus/bronnen/toets')->assertOk()->assertSee('name="answers[01-T03][]"', false);
-        $this->post('/kennis/geschiedenis/cursus/bronnen/toets', ['answers' => [
+        $this->submitQuiz('/kennis/geschiedenis/cursus/bronnen/toets', ['answers' => [
             '01-T03' => ['Een recente website', 'Een brief uit 1574', 'Een schoolboek uit 1950'],
         ]])->assertRedirect();
         $this->assertDatabaseHas('quiz_attempts', ['course' => 'geschiedenis', 'correct' => 0, 'total' => 3]);

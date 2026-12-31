@@ -3,7 +3,9 @@
 @inject('markdown', 'App\Services\MarkdownRenderer')
 
 @section('content')
-    <div class="container-page grid gap-10 pt-8 lg:grid-cols-[15rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_13rem]">
+    <div data-lesson="{{ $lesson->slug }}" data-visit-seconds="{{ config('course.lesson_visit_seconds') }}"
+         data-visit="{{ route('lesson.visit', [$module->slug, $lesson->slug]) }}"
+         class="container-page grid gap-10 pt-8 lg:grid-cols-[15rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_13rem]">
         {{-- Moduleschema --}}
         <aside class="order-2 lg:order-none">
             <div class="lg:sticky lg:top-24">
@@ -25,7 +27,7 @@
                                    'border-transparent text-muted hover:border-line-strong hover:text-ink' => ! $current,
                                ])
                                @if ($current) aria-current="page" @endif>
-                                <span class="w-4 shrink-0 text-xs {{ $done ? 'text-accent' : 'text-faint' }}">{{ $done ? '✓' : $item->position }}</span>
+                                <span class="w-4 shrink-0 text-xs {{ $done ? 'text-accent' : 'text-muted' }}">{{ $done ? '✓' : $item->position }}</span>
                                 <span>{{ $item->title }}</span>
                             </a>
                         </li>
@@ -33,7 +35,7 @@
                     @if ($hasQuiz)
                         <li>
                             <a href="{{ route('quiz.show', $module->slug) }}" class="-ml-px flex items-start gap-2 border-l-2 border-transparent py-1.5 pl-4 text-sm text-muted hover:border-line-strong hover:text-ink">
-                                <span class="w-4 shrink-0 text-xs text-faint">T</span>
+                                <span class="w-4 shrink-0 text-xs text-muted">T</span>
                                 <span>Hoofdstuktoets</span>
                             </a>
                         </li>

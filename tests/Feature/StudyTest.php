@@ -24,6 +24,9 @@ class StudyTest extends TestCase
         $this->get('/')->assertOk()->assertDontSee('Ga verder');
         $this->post('/instellingen', ['weekly_goal' => 3])->assertRedirect();
         $this->get(self::LESSON)->assertOk();
+        $this->get('/kennis/wiskunde/cursus/tellen/toets')->assertOk();
+        $this->assertDatabaseCount('module_progress', 0);
+        $this->post(self::LESSON.'/bezocht')->assertNoContent();
         $this->get('/')->assertSee('Acht schapen');
         $this->post(self::LESSON.'/gelezen')->assertRedirect();
         $this->get('/')->assertSee('Vermenigvuldigen');
@@ -32,6 +35,25 @@ class StudyTest extends TestCase
         $this->post('/kennis/wiskunde/cursus/tellen/les/theorie/gelezen');
         $this->get('/')->assertSee('Hoofdstuktoets');
         $this->post('/instellingen', ['weekly_goal' => 0])->assertSessionHasErrors('weekly_goal');
+    }
+
+    public function test_prune_preserves_activity_and_new_visits(): void
+    {
+        $this->useFixtureContent();
+        $date = now()->toDateString();
+        $this->travel(-2)->days();
+        $this->post(self::LESSON.'/bezocht')->assertNoContent();
+        $this->post('/kennis/geschiedenis/cursus/bronnen/les/introductie/gelezen');
+        $this->travelBack();
+        $this->artisan('progress:prune-visits')->assertSuccessful();
+        $this->artisan('progress:prune-visits --force')->assertFailed();
+        $this->assertDatabaseCount('module_progress', 2);
+        $this->artisan("progress:prune-visits --before=$date --force")->assertSuccessful();
+        $this->assertDatabaseCount('module_progress', 1);
+        $this->assertDatabaseHas('module_progress', ['course' => 'geschiedenis']);
+        $this->post(self::LESSON.'/bezocht')->assertNoContent();
+        $this->artisan("progress:prune-visits --before=$date --force")->assertSuccessful();
+        $this->assertDatabaseCount('module_progress', 2);
     }
 
     public function test_notes_are_scoped_escaped_and_preserved_by_progress_reset_and_old_backups(): void
@@ -102,7 +124,7 @@ class StudyTest extends TestCase
         $this->useFixtureContent();
         $retry = '/kennis/wiskunde/fouten/01-T01';
         $this->postJson($retry, ['answer' => '8'])->assertForbidden();
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '7']])->assertRedirect();
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '7']])->assertRedirect();
         $attempt = QuizAttempt::first();
         $this->get('/kennis/wiskunde/cursus/tellen/toets/'.$attempt->id)->assertOk()->assertSee('Lees terug');
         $this->get('/kennis/wiskunde/fouten?module=1')->assertSee('01-T01');

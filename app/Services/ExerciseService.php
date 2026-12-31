@@ -49,7 +49,7 @@ class ExerciseService
     /**
      * Beoordelen én verwerken: poging opslaan, beheersing en voortgang bijwerken.
      *
-     * @param  array{hints_used?: int, solution_viewed?: bool, context?: string, response_time?: int|null}  $meta
+     * @param  array{hints_used?: int, solution_viewed?: bool, context?: string, lesson?: string, response_time?: int|null}  $meta
      */
     public function submit(Exercise $exercise, string|array $answer, array $meta = []): array
     {
@@ -89,8 +89,10 @@ class ExerciseService
         ]);
 
         // Open antwoorden worden niet automatisch beoordeeld en tellen dus niet mee voor de beheersing.
-        $scores = $exercise->type === 'text' || $repeat ? [] : $this->mastery->record($exercise->topics, $isCorrect, $hintsUsed, $solutionViewed, $context);
-        $this->progress->touchModule($exercise->moduleId);
+        $scores = $exercise->type === 'text' || $repeat || $context === 'quiz' ? [] : $this->mastery->record($exercise->topics, $isCorrect, $hintsUsed, $solutionViewed);
+        if ($context !== 'quiz') {
+            $this->progress->touchModule($exercise->moduleId, $context === 'lesson' ? ($meta['lesson'] ?? null) : null);
+        }
 
         return $this->payload($exercise, $result, $feedback, $attempt, $scores);
     }

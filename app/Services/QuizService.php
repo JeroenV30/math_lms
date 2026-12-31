@@ -25,6 +25,7 @@ class QuizService
         private readonly ContentService $content,
         private readonly ExerciseService $exercises,
         private readonly ProgressService $progress,
+        private readonly MasteryService $mastery,
     ) {}
 
     /**
@@ -35,8 +36,24 @@ class QuizService
      */
     public function questions(Module $module): Collection
     {
-        $quiz = $this->content->quiz($module) ?? abort(404);
+        return $this->selection($module)['questions'];
+    }
+
+    public function selection(Module $module): array
+    {
         $previous = QuizAttempt::query()->where('module_id', $module->id)->latest('id')->first();
+        $questions = $this->selectQuestions($module, $previous);
+
+        return [
+            'questions' => $questions,
+            'retake' => $previous !== null,
+            'revision' => hash('sha256', serialize([request()->attributes->get('domain'), $module->id, $previous?->id, $questions->all()])),
+        ];
+    }
+
+    private function selectQuestions(Module $module, ?QuizAttempt $previous): Collection
+    {
+        $quiz = $this->content->quiz($module) ?? abort(404);
 
         if ($previous === null) {
             return $quiz['questions'];
@@ -61,9 +78,14 @@ class QuizService
         return $selection->sortBy(fn (Exercise $e) => [$e->difficulty, $e->id])->keyBy('id');
     }
 
-    public function isRetake(Module $module): bool
+    private function isUnanswered(Exercise $question, string|array $answer): bool
     {
-        return QuizAttempt::query()->where('module_id', $module->id)->exists();
+        if (is_string($answer)) {
+            return $answer === '';
+        }
+
+        return ! array_any($answer, fn ($item) => $item !== '')
+            || ($question->isOrder() && array_values($answer) === $question->shuffledItems());
     }
 
     /**
@@ -91,20 +113,28 @@ class QuizService
     /**
      * @param  array<string, string|array|null>  $answers  vraag-id => antwoord (array bij meerdere velden)
      */
-    public function grade(Module $module, array $answers): QuizAttempt
+    public function grade(Module $module, array $answers, string $revision): QuizAttempt
     {
-        $questions = $this->questions($module);
+        return DB::transaction(function () use ($module, $answers, $revision) {
+            $selection = $this->selection($module);
+            abort_unless(hash_equals($selection['revision'], $revision), 409, 'Deze toets is al ingeleverd of gewijzigd. Open de toets opnieuw.');
 
-        return DB::transaction(function () use ($module, $questions, $answers) {
-            $results = $questions->map(function (Exercise $question) use ($answers) {
+            $evidence = [];
+            $results = $selection['questions']->map(function (Exercise $question) use ($answers, &$evidence) {
                 $raw = $answers[$question->id] ?? '';
                 $answer = $question->hasListAnswer()
                     ? array_map(fn ($v) => trim((string) $v), (array) $raw)
                     : trim(is_array($raw) ? '' : (string) $raw);
+                if ($this->isUnanswered($question, $answer)) {
+                    return ['id' => $question->id, 'answered' => false, 'answer' => '', 'correct' => false];
+                }
                 $outcome = $this->exercises->submit($question, $answer, ['context' => 'quiz']);
+
+                $evidence[] = ['topics' => $question->topics, 'correct' => $outcome['correct']];
 
                 return [
                     'id' => $question->id,
+                    'answered' => true,
                     'answer' => $this->exercises->answerText($question, $answer),
                     'correct' => $outcome['correct'],
                     'valid' => $outcome['valid'],
@@ -117,6 +147,7 @@ class QuizService
             $correct = $results->where('correct', true)->count();
             $score = $total > 0 ? (int) round($correct / $total * 100) : 0;
 
+            $this->mastery->recordQuiz($evidence);
             $this->progress->recordQuizScore($module, $score);
 
             return QuizAttempt::query()->create([
@@ -126,6 +157,6 @@ class QuizService
                 'total' => $total,
                 'answers' => $results->all(),
             ]);
-        });
+        }, attempts: 3);
     }
 }

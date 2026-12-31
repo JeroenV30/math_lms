@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\ExerciseAttempt;
+use App\Services\ContentService;
 use App\Services\ExerciseService;
 use App\ValueObjects\Exercise;
 use Illuminate\Http\JsonResponse;
@@ -38,6 +39,7 @@ class ExerciseController extends Controller
             'answer.*' => ['nullable', 'string', 'max:255'],
             'hints_used' => ['nullable', 'integer', 'min:0', 'max:50'],
             'solution_viewed' => ['nullable', 'boolean'],
+            'lesson' => ['nullable', 'string', 'max:255'],
             'context' => ['nullable', Rule::in(['lesson', 'practice', 'review'])],
             'response_time' => ['nullable', 'integer', 'min:0'],
         ]);
@@ -45,6 +47,11 @@ class ExerciseController extends Controller
         $answer = $found->hasListAnswer()
             ? array_map(fn ($v) => (string) $v, (array) ($validated['answer'] ?? []))
             : (string) ($validated['answer'] ?? '');
+
+        if (isset($validated['lesson'])) {
+            $module = app(ContentService::class)->getModule($found->moduleId);
+            abort_unless($module?->lesson($validated['lesson']), 422);
+        }
 
         if ($retry) {
             $validated['context'] = 'practice';

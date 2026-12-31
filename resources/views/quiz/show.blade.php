@@ -24,14 +24,29 @@
 
     <div class="container-page mt-10 *:max-w-3xl">
         <form method="post" action="{{ route('quiz.submit', $module->slug) }}" class="space-y-5"
-              x-data="{ submitting: false, answered: 0, count() { this.answered = [...$el.querySelectorAll('.exercise')].filter(q => [...q.querySelectorAll('input[type=text]')].some(i => i.value.trim() !== '') || q.querySelector('input[type=radio]:checked, [data-answered]')).length } }"
-              @input="count()" @submit="submitting = true">
+              x-data="quiz(@js(request()->attributes->get('domain')), @js($module->id), @js($revision))"
+              @input="changed()" @submit.prevent="submitQuiz()">
+            <div class="flex flex-wrap items-center gap-3 text-sm text-muted" x-cloak>
+                <span role="status" x-show="restored">Je eerdere antwoorden zijn teruggezet.</span>
+                <span x-show="unavailable">Je browser kan dit concept niet bewaren.</span>
+                <button type="button" class="link" x-show="restored || answered" @click="resetAnswers()">Wis antwoorden</button>
+            </div>
+            <dialog x-ref="warning" aria-labelledby="open-title" class="m-auto max-w-md rounded-xl bg-paper p-6 text-ink shadow-lg backdrop:bg-black/50">
+                <h2 class="section-title" id="open-title">Nog niet alles beantwoord</h2>
+                <p class="my-4">Je hebt nog geen antwoord gegeven bij <span x-text="(missing.length === 1 ? 'vraag ' : 'vragen ') + new Intl.ListFormat('nl').format(missing.map(String))"></span>. Onbeantwoorde vragen tellen als fout voor je score.</p>
+                <div class="flex flex-wrap gap-3">
+                    <button class="btn btn-primary" type="button" autofocus @click="review()">Terug naar de toets</button>
+                    <button class="btn btn-secondary" type="button" @click="submitQuiz(true)">Toch inleveren</button>
+                </div>
+            </dialog>
             @csrf
+            <input type="hidden" name="revision" value="{{ $revision }}">
             @foreach ($questions as $question)
                 <section class="exercise">
                     <header class="exercise-head">
                         <span class="exercise-kind">Vraag {{ $loop->iteration }}</span>
-                        <span class="difficulty-dots" title="Niveau {{ $question->difficulty }}">
+                        <span class="sr-only">Niveau {{ $question->difficulty }} van 5</span>
+                        <span aria-hidden="true" class="difficulty-dots" title="Niveau {{ $question->difficulty }}">
                             @for ($i = 1; $i <= 5; $i++)
                                 <span @class(['on' => $i <= $question->difficulty])></span>
                             @endfor
@@ -43,7 +58,8 @@
                         @endif
                         <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
                         @if ($question->isOrder())
-                            <div class="mt-4" x-data="{ answer: @js(old('answers.'.$question->id, $question->shuffledItems())), isCorrect: false, status: null, start() {}, edited() { this.$dispatch('input') }, move(i, step) { const j = i + step; if (j < 0 || j >= this.answer.length) return; [this.answer[i], this.answer[j]] = [this.answer[j], this.answer[i]]; this.$root.dataset.answered = '1'; this.edited() } }">
+                            <div class="mt-4" data-order="answers[{{ $question->id }}][]" data-initial="{{ json_encode($question->shuffledItems(), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) }}"
+                                 x-data="quizOrder(@js($question->shuffledItems()))" @restore-order="restore($event.detail)">
                                 <x-order-list :items="$question->shuffledItems()" :uid="'q-'.$question->id" :name="'answers['.$question->id.'][]'" />
                             </div>
                         @elseif ($question->isChoice())

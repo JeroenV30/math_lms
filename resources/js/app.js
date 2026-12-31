@@ -1,3 +1,5 @@
+import { quiz, quizOrder, clearSubmitted } from './quiz';
+import { watchLesson } from './lesson-visit';
 import Alpine from 'alpinejs';
 import katex from 'katex';
 import { postJson, renderMath } from './course';
@@ -64,6 +66,10 @@ import { musicLauncher, musicPlayer } from './music/player';
 import { setupCodeExamples } from './code-examples';
 import { setupFigureViewer } from './figure-viewer';
 
+Alpine.data('quiz', quiz);
+Alpine.data('quizOrder', quizOrder);
+clearSubmitted();
+watchLesson(document.querySelector('[data-visit]'));
 Alpine.data('exercise', exercise);
 Alpine.data('lessonNote', () => ({
     saved: false,

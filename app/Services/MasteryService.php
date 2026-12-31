@@ -24,10 +24,37 @@ class MasteryService
      * @param  list<string>  $topics
      * @return array<string, int> nieuwe score per onderwerp
      */
-    public function record(array $topics, bool $correct, int $hintsUsed = 0, bool $solutionViewed = false, string $context = 'lesson'): array
+    public function record(array $topics, bool $correct, int $hintsUsed = 0, bool $solutionViewed = false): array
     {
-        $delta = $this->delta($correct, $hintsUsed, $solutionViewed, $context);
-        $unaided = $correct && $hintsUsed === 0 && ! $solutionViewed;
+        $delta = $this->delta($correct, $hintsUsed, $solutionViewed);
+
+        return $this->apply($topics, $delta, (int) $correct, (int) ! $correct, ! $hintsUsed && ! $solutionViewed);
+    }
+
+    /** @param list<array{topics: list<string>, correct: bool}> $results */
+    public function recordQuiz(array $results): array
+    {
+        $counts = [];
+        foreach ($results as $result) {
+            foreach (array_unique($result['topics']) as $topic) {
+                $counts[$topic] ??= [0, 0];
+                $counts[$topic][$result['correct'] ? 0 : 1]++;
+            }
+        }
+
+        $rules = config('course.mastery');
+        $limit = $rules['quiz_max_change'];
+        $scores = [];
+        foreach ($counts as $topic => [$right, $wrong]) {
+            $delta = $right * $rules['quiz_correct'] + $wrong * $rules['quiz_wrong'];
+            $scores += $this->apply([$topic], max(-$limit, min($limit, $delta)), $right, $wrong, true);
+        }
+
+        return $scores;
+    }
+
+    private function apply(array $topics, int $delta, int $right, int $wrong, bool $unaided): array
+    {
         $now = Carbon::now();
         $scores = [];
 
@@ -44,13 +71,14 @@ class MasteryService
             $due = $mastery->next_review_at === null || $mastery->next_review_at->lte($now);
 
             $mastery->score = max(0, min(100, $mastery->score + $delta));
-            $correct ? $mastery->correct_answers++ : $mastery->wrong_answers++;
+            $mastery->correct_answers += $right;
+            $mastery->wrong_answers += $wrong;
 
             $floor = $this->reviewIntervalHours($mastery->score);
             $current = max($floor, (int) ($mastery->interval_hours ?? 0));
 
             [$interval, $streak] = match (true) {
-                ! $correct => [$floor, 0],
+                $wrong > 0 => [$floor, 0],
                 $unaided && $due => [$this->grow($current, $mastery->exists), $mastery->review_streak + 1],
                 $unaided => [$current, $mastery->review_streak],
                 // Goed met hint of na de oplossing: niet terug naar af, maar ook niet langer.
@@ -69,13 +97,9 @@ class MasteryService
         return $scores;
     }
 
-    public function delta(bool $correct, int $hintsUsed, bool $solutionViewed, string $context = 'lesson'): int
+    public function delta(bool $correct, int $hintsUsed, bool $solutionViewed): int
     {
         $rules = config('course.mastery');
-
-        if ($context === 'quiz') {
-            return $correct ? (int) ($rules['quiz_correct'] ?? $rules['correct']) : (int) ($rules['quiz_wrong'] ?? $rules['wrong']);
-        }
 
         return match (true) {
             ! $correct => $rules['wrong'],

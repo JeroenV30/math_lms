@@ -38,6 +38,7 @@ Route::prefix('kennis/{domain}')->where(['domain' => '[a-z0-9-]+'])->group(funct
         Route::get('/cursus', [CourseController::class, 'index'])->name('course.index');
         Route::get('/cursus/{module}', [ModuleController::class, 'show'])->name('module.show');
         Route::get('/cursus/{module}/les/{lesson}', [LessonController::class, 'show'])->name('lesson.show');
+        Route::post('/cursus/{module}/les/{lesson}/bezocht', [LessonController::class, 'visit'])->name('lesson.visit');
         Route::post('/cursus/{module}/les/{lesson}/notitie', [LessonController::class, 'saveNote'])->name('lesson.note');
         Route::post('/cursus/{module}/les/{lesson}/gelezen', [LessonController::class, 'complete'])->name('lesson.complete');
         Route::get('/cursus/{module}/toets', [QuizController::class, 'show'])->name('quiz.show');

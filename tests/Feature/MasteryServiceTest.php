@@ -49,13 +49,15 @@ class MasteryServiceTest extends TestCase
         $this->assertSame(720, $mastery->reviewIntervalHours(99));
     }
 
-    public function test_quiz_questions_weigh_more(): void
+    public function test_quiz_change_is_capped_once_per_topic(): void
     {
-        $mastery = app(MasteryService::class);
-        $initial = config('course.mastery.initial');
-
-        $this->assertSame(['counting' => $initial + 5], $mastery->record(['counting'], true, context: 'quiz'));
-        $this->assertSame(['counting' => $initial], $mastery->record(['counting'], false, context: 'quiz'));
+        $service = app(MasteryService::class);
+        $right = ['topics' => ['a'], 'correct' => true];
+        $wrong = ['topics' => ['b'], 'correct' => false];
+        $this->assertSame(['a' => 70, 'b' => 30], $service->recordQuiz(array_merge(array_fill(0, 15, $right), array_fill(0, 15, $wrong))));
+        $this->assertSame(['c' => 60], $service->recordQuiz(array_map(fn ($correct) => ['topics' => ['c'], 'correct' => $correct], [true, false, true, true])));
+        $this->assertDatabaseHas('topic_mastery', ['topic' => 'c', 'correct_answers' => 3, 'wrong_answers' => 1, 'review_streak' => 0]);
+        $this->assertDatabaseHas('topic_mastery', ['topic' => 'a', 'correct_answers' => 15, 'review_streak' => 1]);
     }
 
     public function test_interval_grows_with_each_timely_unaided_review(): void

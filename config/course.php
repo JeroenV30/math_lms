@@ -11,6 +11,7 @@ return [
     |
     */
 
+    'lesson_visit_seconds' => 20,
     'content_path' => env('COURSE_CONTENT_PATH', base_path('content')),
 
     /*
@@ -45,6 +46,7 @@ return [
         // Een toetsvraag maak je zonder hints of oplossing: een sterkere meting.
         'quiz_correct' => 5,
         'quiz_wrong' => -5,
+        'quiz_max_change' => 20,
     ],
 
     /*

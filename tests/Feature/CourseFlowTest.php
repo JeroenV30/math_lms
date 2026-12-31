@@ -67,7 +67,7 @@ class CourseFlowTest extends TestCase
             ->assertSee('Kernbegrippen')
             ->assertSee('Na deze module');
 
-        $this->assertSame(ModuleProgress::STARTED, ModuleProgress::query()->where('module_id', 1)->value('status'));
+        $this->assertDatabaseCount('module_progress', 0);
     }
 
     public function test_lesson_embeds_exercises_widgets_and_quiz_link(): void
@@ -85,10 +85,11 @@ class CourseFlowTest extends TestCase
 
     public function test_correct_answer_is_judged_and_stored(): void
     {
-        $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '518', 'hints_used' => 0, 'context' => 'lesson'])
+        $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '518', 'hints_used' => 0, 'context' => 'lesson', 'lesson' => 'theorie'])
             ->assertOk()
             ->assertJson(['valid' => true, 'correct' => true, 'message' => 'Correct. Het antwoord is 518.']);
 
+        $this->assertSame('theorie', ModuleProgress::sole()->last_lesson);
         $attempt = ExerciseAttempt::query()->sole();
         $this->assertTrue($attempt->is_correct);
         $this->assertSame(1, $attempt->attempt_number);
@@ -173,12 +174,32 @@ class CourseFlowTest extends TestCase
         $this->assertSame(2, LessonProgress::query()->count());
     }
 
+    public function test_blank_quiz_leaves_mastery_and_mistakes_alone(): void
+    {
+        $url = '/kennis/wiskunde/cursus/tellen/toets';
+        $token = $this->get($url)->viewData('revision');
+        $this->post($url, ['revision' => $token, 'answers' => ['01-T05' => ['x' => '', 'y' => ' ']]])->assertRedirect();
+        $this->assertDatabaseCount('exercise_attempts', 0);
+        $this->assertDatabaseCount('topic_mastery', 0);
+        $this->assertSame(0, QuizAttempt::sole()->score);
+        $this->get($url.'/'.QuizAttempt::sole()->id)->assertSee('niet beantwoord');
+        $this->post($url, ['revision' => $token, 'answers' => ['01-T01' => '8']])->assertStatus(409);
+        $this->assertDatabaseCount('quiz_attempts', 1);
+    }
+
+    public function test_partly_filled_multiple_counts_as_answered(): void
+    {
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T05' => ['x' => '3', 'y' => '']]])->assertRedirect();
+        $this->assertDatabaseCount('exercise_attempts', 1);
+        $this->assertDatabaseHas('exercise_attempts', ['exercise_id' => '01-T05', 'is_correct' => false]);
+    }
+
     public function test_quiz_completes_and_masters_the_module(): void
     {
         $this->get('/kennis/wiskunde/cursus/tellen/toets')->assertOk()->assertSee('Hoofdstuktoets – Tellen');
 
         // 4 van 5 goed = 80%: afgerond.
-        $response = $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => [
+        $response = $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => [
             '01-T01' => '8', '01-T02' => '42', '01-T03' => '1/2', '01-T04' => '3', '01-T05' => ['x' => '3', 'y' => '2'],
         ]]);
         $attempt = QuizAttempt::query()->latest('id')->first();
@@ -196,16 +217,16 @@ class CourseFlowTest extends TestCase
 
         // De herkansing stelt andere vragen: de oefeningen van de module, zonder de open vraag.
         $this->get('/kennis/wiskunde/cursus/tellen/toets')->assertOk()->assertSee('Dit is een herkansing')->assertDontSee('01-T01');
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '2/4', '01-T04' => '2,5', '01-T05' => ['x' => '3', 'y' => '2']]]);
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '2/4', '01-T04' => '2,5', '01-T05' => ['x' => '3', 'y' => '2']]]);
         $retake = QuizAttempt::query()->latest('id')->first();
         $this->assertSame(['01-001', '01-002', '01-003', '01-004', '01-005'], collect($retake->answers)->pluck('id')->sort()->values()->all());
         $this->assertSame(0, $retake->score);
         $this->get("/kennis/wiskunde/cursus/tellen/toets/{$retake->id}")->assertOk()->assertSee('518')->assertSee('2x + 4');
 
         // Alles goed: beheerst. Een slechtere poging zet de status niet terug.
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '2/4', '01-T04' => '2,5', '01-T05' => ['x' => '3', 'y' => '2']]]);
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '2/4', '01-T04' => '2,5', '01-T05' => ['x' => '3', 'y' => '2']]]);
         $this->assertSame(100, QuizAttempt::query()->latest('id')->value('score'));
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => []]);
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => []]);
 
         $progress = ModuleProgress::query()->where('module_id', 1)->first();
         $this->assertSame(ModuleProgress::MASTERED, $progress->status);
@@ -216,7 +237,7 @@ class CourseFlowTest extends TestCase
 
     public function test_dashboard_shows_new_progress(): void
     {
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '1/2', '01-T04' => '2,5', '01-T05' => ['3', '2']]]);
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '8', '01-T02' => '42', '01-T03' => '1/2', '01-T04' => '2,5', '01-T05' => ['3', '2']]]);
 
         $this->get('/kennis/wiskunde')
             ->assertOk()
@@ -300,7 +321,7 @@ class CourseFlowTest extends TestCase
     {
         $this->post('/instellingen', ['name' => 'Ada']);
         $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '518'])->assertOk();
-        $this->post('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '518']])->assertRedirect();
+        $this->submitQuiz('/kennis/wiskunde/cursus/tellen/toets', ['answers' => ['01-T01' => '518']])->assertRedirect();
         $attempts = ExerciseAttempt::query()->count();
         $mastery = TopicMastery::query()->pluck('score', 'topic')->all();
 
