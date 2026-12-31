@@ -20,7 +20,7 @@ De kern kan ook een andere woordsoort hebben. In *heel zwaar* geeft *heel* een g
 Neem *de licht beschadigde koffers* uit *De licht beschadigde koffers kwamen aan*. Begin bij de groep als geheel. *De koffers kwamen aan* laat de schade weg en behoudt de verwijzing naar koffers. *De licht beschadigde koffer kwam aan* vereist een enkelvoudige persoonsvorm. Dat verschil volgt de wissel tussen *koffers* en *koffer*. Binnen de groep vormen *licht beschadigde* een kleinere eenheid: *licht* geeft de mate van beschadiging aan. Zet je *licht* direct op de plaats voor het zelfstandig naamwoord als in *de lichte koffers*, dan gaat het opeens over gewicht of een andere eigenschap van de koffers zelf. Ieder niveau van de groep draagt dus een eigen relatie bij.
 :::
 
-{{ exercises: 06-001, 06-002, 06-003 }}
+{{ exercises: 06-034, 06-035, 06-003 }}
 
 ## Functies in de zin
 

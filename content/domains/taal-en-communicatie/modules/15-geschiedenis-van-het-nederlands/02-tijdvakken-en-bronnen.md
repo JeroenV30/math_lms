@@ -10,7 +10,7 @@ Oudnederlands is een verzamelnaam voor verwante West-Germaanse variëteiten. Geb
 
 Een grens kan aan verschillende criteria worden gekoppeld. Voor rond 1200 speelt de steeds rijkere en doorlopende schriftelijke overlevering een rol. Daarnaast kijken onderzoekers naar terugkerende vormverschillen, zoals de ontwikkeling van onbeklemtoonde uitgangen. Voor rond 1500 kun je denken aan de veranderingen in de verspreiding van teksten door de drukpers en aan nieuwe verhoudingen tussen plaatselijke en bovenregionale schrijfgewoonten. Geen enkel criterium levert op alle niveaus hetzelfde omslagpunt op. Als je een enkel fragment dateert op grond van één vorm, moet je eerst weten hoelang die vorm in verschillende streken en genres bleef voorkomen.
 
-{{ exercises: 15-001, 15-002 }}
+{{ exercises: 15-033, 15-034 }}
 
 ## Hoe een woord de eeuwen overbrugt
 

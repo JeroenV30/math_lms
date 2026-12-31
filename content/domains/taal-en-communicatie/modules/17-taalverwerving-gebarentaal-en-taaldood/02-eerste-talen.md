@@ -8,7 +8,7 @@ Een onderzoeker zegt *pak de lepel* terwijl ze met haar ogen naar de lepel kijkt
 
 In een eenvoudig vervolg leg je naast de lepel bijvoorbeeld een kam en een beker. Wissel hun posities. Vermijd aanwijzingen met ogen en handen en verander de volgorde waarin je om iets vraagt. Zo wordt iedere juiste keuze informatief over de taalvorm, omdat de plaats of een zichtbare beweging minder goed als aanwijzing kan dienen. Ook dan doet de situatie ertoe. Iemand kan de woorden herkennen zonder op dat moment mee te willen doen. Daarom zoek je herhaalde aanwijzingen in zorgvuldig gekozen taken én in spontane gesprekken. Een onderzoeksvraag over herkenning verschilt van een vraag over hoe een kind een gesprek op gang houdt.
 
-{{ exercises: 17-001, 17-002 }}
+{{ exercises: 17-035, 17-002 }}
 
 ## Van een bekend woord naar een nieuwe vorm
 

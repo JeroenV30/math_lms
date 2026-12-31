@@ -3,112 +3,81 @@
   "intro": "Analyseer klanken, patronen en variatie in vijftien vragen.",
   "questions": [
     {
-      "type": "choice",
+      "type": "term",
       "difficulty": 1,
-      "question": "Welke aanduiding gebruikt de onderzoeker voor een afzonderlijke foon?",
+      "question": "Noteer de beginklank fonetisch met één IPA-teken.",
       "context": "Je bekijkt vier soorten notities bij een opname van het woord *mis*.",
       "solution": [
         "De vierkante haken geven aan welke klank de onderzoeker in de uitspraak noteert."
       ],
-      "feedback": [
-        {
-          "answer": "/m/ in het systeem.",
-          "message": "De schuine strepen duiden op een klankcategorie in het systeem."
-        }
-      ],
       "topics": [
         "phonetics"
       ],
-      "choices": [
-        "⟨m⟩ in de schriftvorm.",
-        "Het woord *mis*.",
-        "[m] aan het begin.",
-        "/m/ in het systeem."
+      "answer": "m",
+      "id": "04-T16",
+      "mode": "independent",
+      "accept": [
+        "[m]"
       ],
-      "answer": "[m] aan het begin.",
-      "id": "04-T01",
-      "mode": "independent"
+      "hints": []
     },
     {
-      "type": "choice",
+      "type": "term",
       "difficulty": 1,
-      "question": "Waar ontstaat de afsluiting bij de eerste klank van *kaas*?",
+      "question": "Tegen welk deel van het gehemelte sluit de tongrug de luchtstroom af?",
       "context": "De spreker maakt een [k] aan het begin van het woord.",
       "solution": [
         "De achterzijde van de tong sluit de luchtweg af tegen het zachte gehemelte."
       ],
-      "feedback": [
-        {
-          "answer": "Door de twee lippen dicht te drukken.",
-          "message": "Een sluiting met de lippen hoort bijvoorbeeld bij [p] en [b]."
-        }
-      ],
       "topics": [
         "phonetics"
       ],
-      "choices": [
-        "Tussen de tongrug en het zachte gehemelte.",
-        "Voor in de mond bij de boventanden.",
-        "Tussen onderlip en boventanden.",
-        "Door de twee lippen dicht te drukken."
+      "answer": "zachte gehemelte",
+      "id": "04-T17",
+      "mode": "independent",
+      "accept": [
+        "velum",
+        "zacht gehemelte"
       ],
-      "answer": "Tussen de tongrug en het zachte gehemelte.",
-      "id": "04-T02",
-      "mode": "independent"
+      "hints": []
     },
     {
-      "type": "choice",
+      "type": "term",
       "difficulty": 2,
-      "question": "Welk verschil verklaart waarom je de tweede beginklank kunt aanhouden?",
+      "question": "Hoe heet de klanksoort waartoe [f] behoort doordat de lucht door een nauwe opening blijft stromen?",
       "context": "Vergelijk de eerste klanken van *pan* en *fan*, [p] en [f].",
       "solution": [
         "Bij [f] zorgt voortdurende luchtstroom door een vernauwing voor wrijving."
       ],
-      "feedback": [
-        {
-          "answer": "De mondweg is bij [f] dicht en gaat herhaaldelijk helemaal open.",
-          "message": "De volledige afsluiting past bij het begin van de plofklank [p]."
-        }
-      ],
       "topics": [
         "phonetics"
       ],
-      "choices": [
-        "De tongpunt gaat bij [f] tegen de boventanden aan.",
-        "De lucht kan bij [f] door een nauwe opening blijven gaan.",
-        "De lucht wordt bij [f] alleen door de neus geleid.",
-        "De mondweg is bij [f] dicht en gaat herhaaldelijk helemaal open."
+      "answer": "fricatief",
+      "id": "04-T18",
+      "mode": "independent",
+      "accept": [
+        "wrijfklank",
+        "fricatieve medeklinker"
       ],
-      "answer": "De lucht kan bij [f] door een nauwe opening blijven gaan.",
-      "id": "04-T03",
-      "mode": "independent"
+      "hints": []
     },
     {
-      "type": "choice",
+      "type": "term",
       "difficulty": 2,
-      "question": "Welk woordpaar bewijst in dit corpus het contrast tussen /m/ en /n/ aan het woordbegin?",
-      "context": "De woordvormen in de opties zijn breed genoteerd voor één Nederlandse spreker.",
+      "question": "*Macht* /mɑxt/ en *nacht* /nɑxt/ verschillen alleen in de beginklank en hebben elk een eigen betekenis. Hoe heet zo’n woordpaar in de fonologie?",
       "solution": [
         "In *macht* en *nacht* is /m/ tegenover /n/ het enige verschil in de gegeven vergelijking."
-      ],
-      "feedback": [
-        {
-          "answer": "*Mat* /mɑt/ en *net* /nɛt/.",
-          "message": "De klinker verandert ook. Voor een minimaal paar moet het verschil op één plek staan."
-        }
       ],
       "topics": [
         "phoneme"
       ],
-      "choices": [
-        "*Mat* /mɑt/ en *net* /nɛt/.",
-        "*Mis* /mɪs/ en *mes* /mɛs/.",
-        "*Maal* /maːl/ en *naam* /naːm/.",
-        "*Macht* /mɑxt/ en *nacht* /nɑxt/."
+      "answer": "minimaal paar",
+      "id": "04-T19",
+      "mode": "independent",
+      "accept": [
+        "minimaal woordpaar"
       ],
-      "answer": "*Macht* /mɑxt/ en *nacht* /nɑxt/.",
-      "id": "04-T04",
-      "mode": "independent"
+      "hints": []
     },
     {
       "type": "order",

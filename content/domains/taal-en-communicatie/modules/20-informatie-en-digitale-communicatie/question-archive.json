@@ -1,0 +1,92 @@
+{
+  "20-T01": {
+    "id": "20-T01",
+    "type": "choice",
+    "mode": "independent",
+    "difficulty": 1,
+    "question": "Welke rol vervult het apparaat bij deze omzetting?",
+    "context": "Een omroepapparaat ontvangt het signaal en zet het terug om in een hoorbare mededeling.",
+    "answer": "Ontvanger.",
+    "solution": [
+      "De ontvanger reconstrueert het overgedragen bericht uit het ontvangen signaal."
+    ],
+    "topics": [
+      "information-theory"
+    ],
+    "choices": [
+      "Informatiebron.",
+      "Ontvanger.",
+      "Bestemming.",
+      "Ruisbron."
+    ],
+    "hints": [
+      "De bestemming krijgt het gereconstrueerde bericht aangeboden."
+    ],
+    "feedback": [
+      {
+        "answer": "Bestemming.",
+        "message": "De bestemming krijgt het gereconstrueerde bericht aangeboden."
+      }
+    ]
+  },
+  "20-T02": {
+    "id": "20-T02",
+    "type": "choice",
+    "mode": "independent",
+    "difficulty": 1,
+    "question": "Welk aspect blijft ondanks de intacte overdracht onzeker?",
+    "context": "De bezorger hoort de volledige zin *Zet het naast de deur*. Het terrein heeft aan die kant twee deuren.",
+    "answer": "Welke deur in dit geval wordt bedoeld.",
+    "solution": [
+      "Het verwijzende element *de deur* heeft in deze situatie twee aannemelijke referenten."
+    ],
+    "topics": [
+      "information-theory"
+    ],
+    "choices": [
+      "Of het woord *deur* verstaanbaar was.",
+      "Wie het signaal technisch heeft verzonden.",
+      "Of het woord *naast* een plaatsbetekenis heeft.",
+      "Welke deur in dit geval wordt bedoeld."
+    ],
+    "hints": [
+      "De volledige zin is gehoord. Het resterende probleem ontstaat bij toepassing op het terrein."
+    ],
+    "feedback": [
+      {
+        "answer": "Of het woord *deur* verstaanbaar was.",
+        "message": "De volledige zin is gehoord. Het resterende probleem ontstaat bij toepassing op het terrein."
+      }
+    ]
+  },
+  "20-T03": {
+    "id": "20-T03",
+    "type": "choice",
+    "mode": "independent",
+    "difficulty": 1,
+    "question": "Welk element vereist bij herplaatsing vooral informatie over de oorspronkelijke plaats?",
+    "context": "Een helder radiobericht luidt *De lezing start hier om acht uur*. Het is later op de website van een andere organisatie geplaatst.",
+    "answer": "*Hier*.",
+    "solution": [
+      "Een plaatswoord als *hier* wordt ingevuld vanuit de situatie waarin het werd uitgesproken."
+    ],
+    "topics": [
+      "digital-media"
+    ],
+    "choices": [
+      "*Hier*.",
+      "*Lezing*.",
+      "*Start*.",
+      "*Acht uur*."
+    ],
+    "hints": [
+      "Het tijdstip helpt bij het plannen. Zoek welk woord zonder oorsprongscontext van plaats kan veranderen."
+    ],
+    "feedback": [
+      {
+        "answer": "*Acht uur*.",
+        "message": "Het tijdstip helpt bij het plannen. Zoek welk woord zonder oorsprongscontext van plaats kan veranderen."
+      }
+    ]
+  }
+}

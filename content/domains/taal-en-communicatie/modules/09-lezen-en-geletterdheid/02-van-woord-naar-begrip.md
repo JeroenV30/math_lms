@@ -10,7 +10,7 @@ Bij een bekende geschreven vorm kun je het woord in een oogopslag herkennen. Dat
 
 In alfabetisch Nederlands kunnen klankpatronen veel houvast bieden. De precieze route hangt samen met het schrift. Japanse kana schrijven doorgaans mora's, ritmische eenheden van een woord. Zo schrijft か de mora *ka*. Een lezer kan een onbekend woord in kana verklanken en alsnog de betekenis missen. In die zin stelt een ander schrift de lezer voor een vergelijkbaar onderscheid tussen een vorm herkennen en begrijpen wat die vorm in het bericht betekent.
 
-{{ exercises: 09-001, 09-002 }}
+{{ exercises: 09-034, 09-035 }}
 
 ## Van woordbetekenis naar tekstbegrip
 

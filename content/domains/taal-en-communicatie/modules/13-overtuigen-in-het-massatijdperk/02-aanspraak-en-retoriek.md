@@ -10,7 +10,7 @@ In een publieke boodschap kun je drie posities onderscheiden. Er zijn mensen nam
 
 Een vergelijking tussen talen helpt om te zien wat die posities met zinsvorm te maken hebben. In het Engels schrijft een winkel *Bring your own bag*. Een Spaanse winkel kan *Traiga su propia bolsa* schrijven. Beide brengen, vrij vertaald, de oproep "Neem je eigen tas mee" over. In het Spaanse *traiga* valt uit de beleefde opdrachtvorm en uit de situatie af te leiden dat de klant wordt aangesproken. In het Engelse voorbeeld heeft het werkwoord dezelfde vorm bij één klant en bij meer klanten. Vormverschillen maken toegewezen rollen zichtbaar, terwijl een groot deel van de interpretatie in beide talen uit de context komt. Deze twee voorbeeldzinnen beschrijven mogelijke formuleringen, geen waarneming over het vaste register van winkels in beide taalgebieden.
 
-{{ exercises: 13-001, 13-002 }}
+{{ exercises: 13-034, 13-002 }}
 
 ## Waarom zou je de stem vertrouwen?
 
