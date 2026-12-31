@@ -10,7 +10,7 @@ In zo'n wereld wordt oorlog een kwestie van organisatie, bevoorrading en bereken
 
 ![Plat bronzen wijnvat met koperinleg uit de periode van de Strijdende Staten.](/images/art-of-war/m01-bronzen-wijnvat.jpg "Wijnvat (bianhu) uit China, vierde–derde eeuw v.Chr., maker onbekend. The Metropolitan Museum of Art, publiek domein.")
 
-{{ exercises: 01-001 }}
+{{ exercises: 01-013 }}
 
 ## Wie was Sunzi?
 
@@ -24,7 +24,7 @@ De meeste onderzoekers dateren de tekst zoals we die kennen in de vijfde tot vie
 In de Han-tijd bestonden twee boeken met de naam Sunzi: één van "Sun van Wu" en één van "Sun van Qi". De Shiji noemt ook een nazaat, Sun Bin, strateeg in Qi in de vierde eeuw voor Christus. Het boek van Sun Bin raakte later zoek en de twee auteurs liepen in de overlevering door elkaar. De bamboestroken van Yinqueshan maakten daar een eind aan: ze bevatten twee verschillende werken, de *Sunzi bingfa* en een eigen tekst van Sun Bin.
 :::
 
-{{ exercises: 01-002, 01-003 }}
+{{ exercises: 01-014, 01-003 }}
 
 ## Van bamboe naar boekenplank
 

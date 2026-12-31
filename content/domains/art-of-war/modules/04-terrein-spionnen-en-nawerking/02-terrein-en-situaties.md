@@ -20,7 +20,7 @@ Het principe is dat een nederlaag een verklaring heeft in de leiding. Dat is gee
 
 Dat is geen vrijbrief voor ongehoorzaamheid: de generaal die vooruitgaat zonder roem te zoeken en terugtrekt zonder schande te vrezen, en alleen aan zijn land en zijn heerser denkt, is volgens Sunzi "het juweel van het rijk". De verantwoordelijkheid ligt bij hem, en dus ook de beslissingsruimte.
 
-{{ exercises: 04-002, 04-003 }}
+{{ exercises: 04-014, 04-015 }}
 
 ## De negen situaties
 
@@ -46,4 +46,4 @@ Het gaat om een bron die enkele eeuwen na de gebeurtenis is opgetekend; de getal
 
 ![Schema van de slag bij Jingxing in 204 v.Chr.: het Han-leger met de rivier in de rug en de ruiters die het Zhao-kamp innemen](/images/art-of-war/m04-jingxing.svg "Schematische reconstructie van Jingxing volgens de Shiji. Eigen schema, niet op schaal.")
 
-{{ exercises: 04-004, 04-005 }}
+{{ exercises: 04-004, 04-016 }}

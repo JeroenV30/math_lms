@@ -27,4 +27,4 @@ Je kunt de reis van de tekst als reeks schakels lezen. Sunzi's tekst kreeg in Ch
 
 {{ glossary }}
 
-{{ exercise: 04-001 }}
+{{ exercise: 04-013 }}

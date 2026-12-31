@@ -58,7 +58,7 @@ Dat is de kern, en vers 11 zegt het zelf: het directe en het indirecte leiden om
 
 Vers 5 maakt er een werkregel van: het directe gebruik je om het gevecht aan te gaan, het indirecte om te winnen. Vers 7 tot en met 10 verklaren waarom de combinatie onuitputtelijk is: vijf noten, vijf kleuren en vijf smaken leveren meer melodieën, tinten en gerechten op dan ooit waargenomen kan worden, en twee methoden geven zo een eindeloze reeks manoeuvres. Waar de les ophoudt: ze geldt alleen als je beide helften beheerst. Een leger dat alleen frontaal kan optreden, heeft geen paar.
 
-{{ exercises: 06-002 }}
+{{ exercises: 06-015 }}
 
 ## Opgebouwde kracht en het afgemeten moment
 

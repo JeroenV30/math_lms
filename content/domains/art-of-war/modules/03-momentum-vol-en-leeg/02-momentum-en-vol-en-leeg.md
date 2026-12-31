@@ -29,7 +29,7 @@ Daarna volgen de vijf tonen, de vijf kleuren en de vijf smaken. "Er zijn niet me
 4. Het tegenovergestelde is een leger dat steeds dezelfde opening speelt; dat past bij hoofdstuk 6, vers 28: herhaal de tactiek van je vorige overwinning niet.
 :::
 
-{{ exercises: 03-002, 03-003 }}
+{{ exercises: 03-013, 03-003 }}
 
 ## Momentum: de steen op de helling
 

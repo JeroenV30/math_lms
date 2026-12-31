@@ -51,7 +51,7 @@ Bij nauwe passen en steile hoogten werkt hetzelfde principe van de eerste bezett
 
 Let op wat de lijst niet doet. Hij is geen recept voor elke situatie, maar een oefening in het stellen van drie vragen: wie kan hier vrij bewegen, wie wint er bij de eerste zet, en wat kost terugkeren? Wie die vragen leert stellen, kan ze ook buiten het veld toepassen. Waar de les ophoudt, is bij het zoeken naar een zevende en achtste terreinsoort: de lijst is een voorbeeld van een manier van kijken, geen volledige classificatie.
 
-{{ exercises: 07-001, 07-002 }}
+{{ exercises: 07-014, 07-002 }}
 
 ## De zes rampen zijn fouten van de generaal
 
