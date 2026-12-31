@@ -8,7 +8,7 @@ Stel dat de sleutel aan een haak in de kamer hangt en dat Nora er gemakkelijk bi
 
 De sleutel bepaalt wie kan handelen, terwijl de informatie uit de eerdere dialoog bepaalt wat je van die handeling verwacht. Het publiek weet waarom het openen van de brievenbus nu gevolgen heeft. Torvald leest in Nora's verzoek om samen te oefenen voorlopig een behoefte aan hulp. Die ongelijke verdeling van kennis maakt iets simpels als naar de hal lopen spannend. Je kunt hier spreken van **dramatische ironie**. Een gebaar heeft voor het publiek een betekenis die voor een personage verborgen blijft.
 
-{{ exercises: 16-001, 16-002 }}
+{{ exercises: 16-034, 16-035 }}
 
 ## Van huiselijke zaak naar publiek conflict
 

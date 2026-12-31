@@ -10,7 +10,7 @@ Een groepje tekens boven één lettergreep laat je vermoeden dat de stem daar be
 
 Je kunt de gedachte achter een **melisme** zelf horen door dezelfde klinker op twee of drie opeenvolgende toonhoogten te houden. Je mond maakt geen nieuwe lettergreep wanneer de toonhoogte verandert. In een gezang kan zo’n reeks de lettergreep uitrekken en de melodie tijdelijk belangrijker maken voor je aandacht dan de voortgang van de woorden. Bij een syllabische zetting hoort doorgaans één toon bij iedere lettergreep. Het verschil gaat over de verhouding van tekst en toon, dus het kan zich zelfs binnen één chantzin voordoen.
 
-{{ exercises: 09-001, 09-002 }}
+{{ exercises: 09-033, 09-034 }}
 
 ## Hoe een neume iets vastlegt
 

@@ -26,7 +26,7 @@ Van een beschrijving naar een uitleg ga je in kleine stappen. De linkerhelft van
 **Conclusie.** De ordelijke kleding en het aan de kijker gerichte gezicht ondersteunen samen een lezing waarin Doomer zorg besteedt aan hoe hij wordt gezien. Zelf vind ik dat het contrast tussen de lichte kraag en een vrij onopvallende achtergrond die indruk overtuigend draagt. Dat laatste is mijn waardering.
 :::
 
-{{ exercises: 06-001, 06-002 }}
+{{ exercises: 06-035, 06-036 }}
 
 ## Wie staat er aan de andere kant?
 

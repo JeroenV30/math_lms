@@ -32,7 +32,7 @@ Hoe reageert zo iemand op een pak papieren dat én over koffie én over andere z
 
 In het voorbeeld kun je de waarneming met je vinger op de bladzijde aanwijzen. De vormanalyse benoemt hoe gegevens bij elkaar zijn gezet. Een interpretatie verbindt die keuzes met een mogelijke betekenis. Context verbindt de tekst met zaken buiten deze passage, zoals de boekuitgave en de koloniale handel. In een oordeel leg je uit hoe geslaagd je een keuze vindt en welk criterium daarbij telt. ‘De stem klinkt benepen’ kan je eerste reactie zijn. Als lezer kun je vandaar teruggaan naar zinnen over winst, concurrentie en nut om die indruk te onderzoeken.
 
-{{ exercises: 12-001, 12-002 }}
+{{ exercises: 12-034, 12-035 }}
 
 ## Wat je gaat lezen
 

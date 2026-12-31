@@ -12,7 +12,7 @@ Een versregel is een door de tekst bepaalde regel van een gedicht. Aan het einde
 
 Het verschil is beter hoorbaar als je het gedicht twee keer leest. Sluit de eerste keer elk regeleinde af alsof er een punt staat. Houd de tweede keer bij hetzelfde regeleinde je stem in de lucht alsof je nog iets gaat zeggen. De tweede voordracht laat het regeleinde horen en houdt het grammaticale verband intact. Soms kies je juist voor een stevigere stilte, bijvoorbeeld als de volgende regel een verrassing bevat. De vormanalyse benoemt dan welke woorden door de keuze kort op zichzelf komen te staan en welke verbinding daarna terugkeert.
 
-{{ exercises: 13-001, 13-002 }}
+{{ exercises: 13-034, 13-035 }}
 
 ## Wit verdeelt de tijd
 

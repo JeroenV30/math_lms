@@ -8,7 +8,7 @@ Stel dat je schuin op de korte zijde toeloopt. Welke onderdelen komen in beeld a
 
 Een vooraanzicht maakt de regelmaat van de zuilen en de symmetrie van het fronton gemakkelijk zichtbaar. Vanuit een schuin standpunt verschijnen de lange gevel en de reeks tussenruimten. Tijdens het lopen vallen zuilen voor en achter elkaar of gaan ze juist uiteen. Zo werkt een gebouw als een reeks voorstellingen met veranderende voor- en achtergronden. In dit geval is de omloop van belang, omdat een deel van de versiering rond de kern van het gebouw doorliep.
 
-{{ exercises: 19-001, 19-002 }}
+{{ exercises: 19-036, 19-037 }}
 
 ## Van zuil tot fries
 

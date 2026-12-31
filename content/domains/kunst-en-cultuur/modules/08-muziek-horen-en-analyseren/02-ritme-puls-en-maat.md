@@ -10,7 +10,7 @@ In Ravels begin staan er drie kwarttellen per maat. Dat lees je uit de maatsoort
 
 Het tempo vertelt hoeveel van de gekozen tellen per minuut voorbijgaan. Bij 120 pulsen per minuut is de afstand tussen twee opeenvolgende pulsen een halve seconde. Een tel kan onderverdeeld zijn. Als de trommer drie even korte slagen maakt op een tijdsduur waar je normaal twee slagen verwacht, kun je in een notatie van een triool spreken. De snelheid van de afzonderlijke slagen neemt dan op die plek toe. De puls waarop je meetelt kan gewoon blijven doorgaan. Wie het tempo schat door iedere slag als een nieuwe tel te nemen, zal in het begin van *Boléro* van snelheid lijken te wisselen.
 
-{{ exercises: 08-001, 08-002 }}
+{{ exercises: 08-034, 08-035 }}
 
 ## Hoe een tel een eerste tel wordt
 

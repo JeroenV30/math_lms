@@ -14,7 +14,7 @@ De romp van Nebamun krijgt breedte doordat de schouders grotendeels van voren zi
 
 Wat bij de mens een vaste afspraak lijkt, sluit een verfijnde aandacht voor de natuur dus goed in. Kijk bijvoorbeeld naar het verschil tussen de afgetekende contour van het grote been en de fijne weergave van veren of schubben. De schilders beschikten over meerdere manieren om iets herkenbaar te maken. Ze pasten binnen één tafereel meer dan één nauwkeurigheid toe. Voor het lichaam van de grafeigenaar waren herkenbare houding en grote schaal belangrijk. De details van vissen en vogels geven het afgebeelde moeras rijkdom.
 
-{{ exercises: 04-001, 04-002 }}
+{{ exercises: 04-035, 04-036 }}
 
 ## Grootte en hiërarchie
 

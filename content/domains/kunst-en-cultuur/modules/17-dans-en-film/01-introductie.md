@@ -38,7 +38,7 @@ De context maakt sommige lezingen sterker. The Met identificeert de man als de b
 **Conclusie.** Het doek laat de terugkerende routine van een dansopleiding naast het korte, zichtbare moment van beoordeling bestaan. Dat vind ik overtuigend door de afwisseling tussen volle randen en open vloer. De precieze opeenvolging van oefeningen en de gevoelens van de afgebeelde dansers blijven open.
 :::
 
-{{ exercises: 17-001, 17-002 }}
+{{ exercises: 17-036, 17-037 }}
 
 ## Hoe kan beweging zonder woorden vertellen?
 

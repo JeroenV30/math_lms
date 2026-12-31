@@ -16,7 +16,7 @@ In een goede analyse blijven die vijf soorten beweringen herkenbaar. Iemand die 
 Twee luisteraars krijgen dezelfde eerste twaalf seconden te horen. De eerste waardeert de scherpe overgang naar de band en wijst op het abrupte verschil in textuur. De tweede voelt pas aansluiting bij de muziek zodra er een duidelijke puls is en vindt de solo moeilijk te volgen. Beiden kunnen dezelfde vorm herkennen. Het verschil zit in het gekozen criterium. De ene luisteraar beoordeelt het contrast, de andere de mogelijkheid om vanaf het begin mee te bewegen. Wie daarna de rest van de opname hoort, kan onderzoeken of de eerste inleiding meer betekenis krijgt zodra ook stem en piano de aandacht overnemen.
 :::
 
-{{ exercises: 11-001, 11-002 }}
+{{ exercises: 11-034, 11-035 }}
 
 ## Wie bepaalt wat serieus heet?
 

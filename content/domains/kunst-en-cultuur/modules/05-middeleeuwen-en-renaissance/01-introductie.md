@@ -18,7 +18,7 @@ Vergelijk de ruimte die beide panelen voorstellen. In het hoofdtafereel kun je v
 
 Een heuvel achter een schouder kan bijvoorbeeld belangrijk zijn voor het gevoel van ruimte en ondergeschikt blijven in de religieuze betekenis. Hetzelfde geldt omgekeerd voor een kleine kring rond een hoofd. Een kring kan weinig van het beeldvlak innemen en binnen de voorstellingsconventies veel informatie dragen. Op die manier leer je tussen vorm en betekenis heen en weer te kijken. Hou bij iedere overgang bij welke nieuwe informatie je gebruikt.
 
-{{ exercises: 05-001, 05-002 }}
+{{ exercises: 05-035, 05-036 }}
 
 ## Wat verandert als je weet voor wie het was?
 

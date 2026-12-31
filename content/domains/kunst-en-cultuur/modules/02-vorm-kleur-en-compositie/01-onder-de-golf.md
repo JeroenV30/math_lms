@@ -30,7 +30,7 @@ Probeer vervolgens het papier denkbeeldig iets rechts van de Fuji af te snijden.
 **Conclusie.** De drukste plek trekt aandacht en de uitgespaarde plek geeft die aandacht een tweede bestemming. Welke vorm je als eerste opmerkt, kan verschillen. Een persoonlijke waardering begint bij de vraag welke van die twee routes je boeiend vindt.
 :::
 
-{{ exercises: 02-001, 02-002 }}
+{{ exercises: 02-035, 02-036 }}
 
 ## Waarom vormonderzoek ertoe doet
 

@@ -30,7 +30,7 @@ De naam *noodlotsmotief* stuurt hoe mensen over de Vijfde praten. Het verhaal da
 **Conclusie.** De eerste maten lenen zich voor verschillende lezingen, met de ritmische overeenkomst als gemeenschappelijk bewijs. Mijn oordeel kan zijn dat de opening werkt doordat ze zo weinig materiaal nodig heeft om een verwachting op te bouwen. Dat oordeel rust op hoorbare middelen en blijft een waardering.
 :::
 
-{{ exercises: 10-001, 10-002 }}
+{{ exercises: 10-035, 10-036 }}
 
 ## Wanneer hoor je het individu?
 

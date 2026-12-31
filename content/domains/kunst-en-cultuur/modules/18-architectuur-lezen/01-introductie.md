@@ -12,7 +12,7 @@ De stam staat links van het midden van het beeld. De lichte vertakkingen spreide
 
 Met het woord *dwarsschip* benoemt de titel een ruimtelijke relatie. In dit geval gaat het om een hoge hal die dwars op de lengterichting van het tentoonstellingsgebouw ligt. Die relatie kun je uit één interieurbeeld maar gedeeltelijk afleiden. Om te weten waar je vanuit deze ruimte het gebouw kon bezoeken, zou je ook een plattegrond willen zien. Toch wordt er in het beeld al iets zichtbaar van de schaal. De boom kan alleen op deze plaats blijven staan doordat het dak erboven ligt. Een herkenbaar object helpt je ruimte inschatten, zelfs wanneer de maten van het gebouw ontbreken.
 
-{{ exercises: 18-001 }}
+{{ exercises: 18-033 }}
 
 ## Eén hal in twee verschillende jaren
 
@@ -20,7 +20,7 @@ Het Crystal Palace kwam in Hyde Park tot stand voor de Great Exhibition van **18
 
 Die twee jaartallen veranderen de architectuuranalyse. Tijdens de tentoonstelling kreeg een bezoeker te maken met de route langs tentoongestelde objecten en andere mensen. In de opname is er visueel meer plaats voor de afstanden tussen de stijlen, voor de onderzijde van het gebogen dak en voor de boom. Het gebouw heeft nog steeds een relatie met zijn oorspronkelijke functie, ook als de activiteiten die bij die functie horen tijdelijk zijn verdwenen. De foto maakt het mogelijk te vragen welke indruk door de vorm van de hal ontstaat en welke indruk samenhangt met het gebruik op één bepaald moment.
 
-{{ exercises: 18-002 }}
+{{ exercises: 18-034 }}
 
 ## Het gebouw lezen in vijf stappen
 

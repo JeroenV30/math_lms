@@ -10,7 +10,7 @@ De Eiffeltoren, voltooid voor de wereldtentoonstelling van Parijs in 1889, maakt
 
 De constructie vormde een publiek schouwspel. Een wereldtentoonstelling biedt een context waarin een toren tegelijk uitzichtpunt en demonstratie van industriële vaardigheid kon zijn. Dat historische gebruik geeft betekenis aan de zichtbaarheid van het ijzer. In een woongebouw kan hetzelfde materiaal aan het oog worden onttrokken. Materiaalgebruik alleen vertelt je weinig over de beoogde uitstraling. Vraag hoe het materiaal in het zicht georganiseerd is, vanaf welke plek je dat merkt en wie die plek kon bereiken.
 
-{{ exercises: 20-001, 20-002 }}
+{{ exercises: 20-033, 20-034 }}
 
 ## Een school krijgt verschillende gevels
 

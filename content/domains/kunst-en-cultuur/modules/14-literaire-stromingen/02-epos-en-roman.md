@@ -10,7 +10,7 @@ Een epos is een omvangrijk verhalend gedicht. In veel voorbeelden wordt het lot 
 
 Ook tussen twee antieke epen kunnen de inzet en vorm uiteenlopen. Een lezer kan het gebruik van versmaat, herhaling of vaste aanduidingen vergelijken met de manier waarop een vertelling wordt onthouden en uitgevoerd. Die kenmerken zijn aanwijzingen voor een traditie waarin voordracht belangrijk was. Eén bijzonder woord in een moderne vertaling vormt een zwakke basis om te beslissen hoe een antieke voordracht klonk. Wie dat wil weten, moet metrische gegevens uit de brontekst en onderzoek naar de uitvoeringspraktijk raadplegen.
 
-{{ exercises: 14-001, 14-002 }}
+{{ exercises: 14-034, 14-035 }}
 
 ## Het avontuur als kwestie van woordkeuze
 

@@ -8,7 +8,7 @@ Panofsky onderscheidde drie niveaus waarop je betekenis in beelden onderzoekt. I
 
 Gebruik de niveaus om uitspraken aan het juiste soort bewijs te verbinden. Een website kan de titel van een werk vastleggen, maar de zichtbaarheid van een hand controleer je aan het beeld. Voor de betekenis van een groetgewoonte heb je op haar beurt weinig aan een nauwkeurige meting van de lengte van die hand. Het niveau waarop je redeneert bepaalt welke aanvulling je nodig hebt.
 
-{{ exercises: 03-001 }}
+{{ exercises: 03-034 }}
 
 ## Beschrijven voordat je benoemt
 
@@ -24,7 +24,7 @@ Op het tweede niveau onderzoek je de iconografie. Je verbindt wat zichtbaar is m
 
 Een titel kan sterk bewijs zijn wanneer je weet wie die titel wanneer gaf. Een hedendaagse museumaanduiding is een beknopt verslag van onderzoek of een gebruikelijke naam. Een oorspronkelijk opschrift kan informatie uit de eigen tijd dragen. Ook een oud etiket kan echter een hypothese bevatten, en een laat opschrift kan ouder lijken dan het is. Kijk daarom na welk soort naam je gebruikt. Het precieze bijbelverhaal staat bijvoorbeeld in Lucas 1:26–38. Een tweede soort bron is de beeldtraditie die vertelt waarom Maria vaak leest wanneer Gabriël bij haar verschijnt. Een open boek kan een terugkerend onderdeel van die traditie zijn ook wanneer het betreffende verhaal geen boek noemt.
 
-{{ exercises: 03-003 }}
+{{ exercises: 03-035 }}
 
 ## Een culturele betekenis beargumenteren
 

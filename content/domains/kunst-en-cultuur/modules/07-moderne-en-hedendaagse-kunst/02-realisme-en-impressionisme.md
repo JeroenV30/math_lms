@@ -10,7 +10,7 @@ Gustave Courbet schilderde *Jonge vrouwen uit het dorp* in 1851–52, in oliever
 
 De maatverhoudingen zijn bij dit werk van belang. De runderen en de afstand die de weide oproept, passen moeilijk in één vanzelfsprekende ruimtelijke berekening. Zo kan een werk realistisch heten terwijl het wrijving oproept met conventies voor geloofwaardige diepte. Het schilderij kreeg in 1852 een plaats op de Salon. Daar konden kijkers de verhouding tussen de figuren ervaren tegen de achtergrond van wat zij van een tentoonstellingsstuk verwachtten. Een waarnemer van vandaag moet die verwachtingen meestal eerst reconstrueren.
 
-{{ exercises: 07-001, 07-002 }}
+{{ exercises: 07-035, 07-036 }}
 
 ## Monet en het havenlicht
 

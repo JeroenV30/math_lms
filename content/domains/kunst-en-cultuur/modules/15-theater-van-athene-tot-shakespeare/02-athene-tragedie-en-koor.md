@@ -8,7 +8,7 @@ Stel dat de voorstelling opende met het vinden van een lichaam dat met stof is b
 
 In de beschreven volgorde hoor je eerst de twee verschillende reacties op het bevel. Dat maakt het latere bericht betekenisvol: een toeschouwer kan het nieuws verbinden met een voornemen dat Kreon nog niet heeft gehoord. Als het lichaam het eerste beeld was, zou de zoektocht naar de verantwoordelijke het gesprek tussen de zussen veel sterker kleuren. De handeling kan dezelfde feiten bevatten en toch een ander ritme van vragen en vermoedens krijgen.
 
-{{ exercises: 15-001, 15-002 }}
+{{ exercises: 15-034, 15-035 }}
 
 ## Theater voor de stad
 
