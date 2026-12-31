@@ -48,18 +48,18 @@ export function stats({ values = '4; 6; 6; 7; 9' } = {}) {
             const W = 520;
             const x = (v) => 20 + ((v - lo) / (hi - lo)) * (W - 40);
             const stacks = {};
-            let svg = `<line x1="10" y1="120" x2="${W - 10}" y2="120" stroke="#1f2933" stroke-width="1.5"/>`;
+            let svg = `<line x1="10" y1="120" x2="${W - 10}" y2="120" stroke="#13241f" stroke-width="1.5"/>`;
             const step = Math.max(1, Math.ceil((hi - lo) / 10));
             for (let t = Math.ceil(lo / step) * step; t <= hi; t += step) {
-                svg += `<line x1="${x(t)}" y1="117" x2="${x(t)}" y2="124" stroke="#616e7c"/><text x="${x(t)}" y="138" text-anchor="middle" font-size="11" fill="#616e7c" font-family="Inter, sans-serif">${formatNumber(t)}</text>`;
+                svg += `<line x1="${x(t)}" y1="117" x2="${x(t)}" y2="124" stroke="#4a5d56"/><text x="${x(t)}" y="138" text-anchor="middle" font-size="11" fill="#4a5d56" font-family="inherit">${formatNumber(t)}</text>`;
             }
             this.sorted.forEach((v) => {
                 stacks[v] = (stacks[v] ?? 0) + 1;
-                svg += `<circle cx="${x(v)}" cy="${120 - stacks[v] * 13}" r="5.5" fill="#3b5bdb" opacity=".8"/>`;
+                svg += `<circle cx="${x(v)}" cy="${120 - stacks[v] * 13}" r="5.5" fill="#1c5e9e" opacity=".8"/>`;
             });
-            const marker = (v, color, text, y) => `<line x1="${x(v)}" y1="22" x2="${x(v)}" y2="120" stroke="${color}" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${x(v)}" y="${y}" text-anchor="middle" font-size="11" font-weight="600" fill="${color}" font-family="Inter, sans-serif">${text}</text>`;
-            svg += marker(this.mean, '#8a5a24', 'gemiddelde', 14);
-            svg += marker(this.median, '#6741d9', 'mediaan', this.median === this.mean ? 2 : 14);
+            const marker = (v, color, text, y) => `<line x1="${x(v)}" y1="22" x2="${x(v)}" y2="120" stroke="${color}" stroke-width="1.5" stroke-dasharray="4 3"/><text x="${x(v)}" y="${y}" text-anchor="middle" font-size="11" font-weight="600" fill="${color}" font-family="inherit">${text}</text>`;
+            svg += marker(this.mean, '#92620d', 'gemiddelde', 14);
+            svg += marker(this.median, '#5e2a66', 'mediaan', this.median === this.mean ? 2 : 14);
             return svg;
         },
 

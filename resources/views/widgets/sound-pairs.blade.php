@@ -19,7 +19,7 @@
                             <span class="font-semibold" x-text="item.word"></span>
                             <span class="flex gap-1 text-base" x-show="revealed" aria-hidden="true">
                                 <template x-for="(sound, index) in item.sounds" :key="index">
-                                    <span :class="item.changes.includes(index) && 'font-bold text-[#98421d] underline'" x-text="sound"></span>
+                                    <span :class="item.changes.includes(index) && 'font-bold text-[#92620d] underline'" x-text="sound"></span>
                                 </template>
                             </span>
                             <span class="sr-only" x-show="revealed" x-text="'/' + item.sounds.join('') + '/' + (item.changes.length ? '. Verschil op positie ' + item.changes.map(i => i + 1).join(', ') : '')"></span>
@@ -29,7 +29,7 @@
                 </div>
             </fieldset>
             <div class="flex flex-wrap items-center gap-3">
-                <button type="button" class="rounded-md bg-[#204bad] px-3 py-2 font-semibold text-white"
+                <button type="button" class="rounded-md bg-[var(--widget-accent)] px-3 py-2 font-semibold text-white"
                         @click="revealed ? restart() : revealed = true" x-text="revealed ? 'Opnieuw' : 'Vergelijk'"></button>
                 <span aria-live="polite" x-text="revealed ? score + ' van ' + candidates.length + ' goed beoordeeld' : ''"></span>
             </div>

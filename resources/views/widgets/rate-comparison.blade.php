@@ -10,7 +10,7 @@
                     Trek de beginwaarden af
                 </label>
             </div>
-            <svg :view-box.camel="'0 0 460 244'" class="mt-2 w-full" font-size="16" fill="#334155"
+            <svg :view-box.camel="'0 0 460 244'" class="mt-2 w-full" font-size="16" fill="#13241f"
                  role="img" :aria-label="`Reeksen A en B ${subtract ? 'na aftrek van de beginwaarden' : 'met de gemeten waarden'}. Geselecteerd tijdvak van ${fmt(times[start])} tot ${fmt(times[end])}.`"
                  x-html="svg"></svg>
             <div class="text-center text-sm">Tijd ({{ $params['timeunit'] }})</div>
@@ -29,7 +29,7 @@
             <div class="mt-4 grid gap-2 text-sm tabular-nums sm:grid-cols-2" aria-live="polite">
                 @foreach (['● A', '◆ B'] as $i => $label)
                     <div class="rounded-md bg-mist p-3">
-                        <span class="font-semibold {{ $i ? 'text-[#9c571b]' : 'text-accent' }}">{{ $label }}</span>
+                        <span class="font-semibold {{ $i ? 'text-[#92620d]' : 'text-accent' }}">{{ $label }}</span>
                         <span class="ml-1" x-text="fmt(increase({{ $i }}))"></span> {{ $params['unit'] }} in
                         <span x-text="fmt(duration)"></span> {{ $params['timeunit'] }}
                         <div class="mt-1 font-semibold text-ink"><span x-text="fmt(rate({{ $i }}))"></span> {{ $params['unit'] }}/{{ $params['timeunit'] }}</div>

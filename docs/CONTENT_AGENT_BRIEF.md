@@ -51,7 +51,9 @@ een voorbeeldalinea.
 - **Feiten.** Hooguit ~8 gerichte webzoekopdrachten (bronnen: zie domeinaanvulling). Formuleer
   onzekerheid eerlijk ("waarschijnlijk", "volgens de meeste onderzoekers"). Geen verzonnen citaten,
   anekdotes of getallen. Bronnen-URL's onder een kopje "Bronnen" in de les van soort `history`.
-- **Afbeeldingen.** Eigen eenvoudige SVG's (viewBox, lijnen #1f2933, accent #3b5bdb, historisch #9c6b30):
+- **Afbeeldingen.** Eigen eenvoudige SVG's met een viewBox, inkt #13241F, accent volgens de vakfamilie in `content/domains.json` en oker #92620D.
+  Gebruik betekenisvolle kleuren waar nodig (bijvoorbeeld blauw #1C5E9E voor water). Voorzie reeksen ook van labels of verschillende lijnstijlen.
+  Gebruik bij een viewBox van 600 breed ten minste 14 px voor tekst. Schaal die ondergrens mee met de breedte.
   - wiskunde: `public/images/diagrams/mNN-*.svg`;
   - andere domeinen: `public/images/<domein>/mNN-*.svg`.
 

@@ -1,5 +1,5 @@
 <x-widget title="Koolstof in hout en lucht" component="woodCarbon">
-    <svg x-id="['hatch']" :view-box.camel="'0 0 344 200'" class="w-full" font-size="16" fill="#334155" role="img"
+    <svg x-id="['hatch']" :view-box.camel="'0 0 344 200'" class="w-full" font-size="16" fill="#13241f" role="img"
          :aria-label="format(dryMass) + ' droog hout bevat evenveel koolstof als ' + format(carbonDioxide) + ' CO₂.'">
         <defs>
             <pattern :id="$id('hatch')" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">

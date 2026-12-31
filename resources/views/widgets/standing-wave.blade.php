@@ -3,7 +3,7 @@
         <span class="font-medium text-accent">Uitwijking (cm)</span>
         <label><input type="checkbox" x-model="showParts"> Deelgolven tonen</label>
     </div>
-    <svg :view-box.camel="'0 0 416 236'" class="mt-2 w-full" font-size="16" fill="#334155"
+    <svg :view-box.camel="'0 0 416 236'" class="mt-2 w-full" font-size="16" fill="#13241f"
          role="img" :aria-label="'Uitwijking op de gekozen plaats ' + fmt(distance) + ' golflengten is ' + fmt(reading[2]) + ' cm.'"
          x-html="svg"></svg>
     <div class="text-center text-sm">Plaats in golflengten</div>
@@ -16,7 +16,7 @@
         </label>
     </div>
     <dl class="mt-4 grid grid-cols-2 gap-3 rounded-lg bg-mist p-3 text-sm tabular-nums sm:grid-cols-3" aria-live="polite">
-        <div class="text-[#9c571b]"><dt>→ Naar rechts</dt><dd class="font-semibold"><span x-text="fmt(reading[0])"></span> cm</dd></div>
+        <div class="text-[#92620d]"><dt>→ Naar rechts</dt><dd class="font-semibold"><span x-text="fmt(reading[0])"></span> cm</dd></div>
         <div class="text-[#076e62]"><dt>← Naar links</dt><dd class="font-semibold"><span x-text="fmt(reading[1])"></span> cm</dd></div>
         <div class="text-accent"><dt>Som</dt><dd class="font-semibold"><span x-text="fmt(reading[2])"></span> cm</dd></div>
     </dl>

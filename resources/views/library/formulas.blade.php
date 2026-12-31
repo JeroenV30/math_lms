@@ -16,7 +16,7 @@
 
         @foreach ($formulas as $moduleId => $items)
             @php $module = $content->getModule($moduleId); @endphp
-            <section data-group id="module-{{ $module->id }}" class="mt-12 scroll-mt-24 first:mt-0">
+            <section data-group id="module-{{ $module->id }}" class="mt-12 first:mt-0">
                 <h2 class="section-label"><a href="{{ route('module.show', $module->slug) }}" class="hover:text-ink">Module {{ $module->id }} – {{ $module->title }}</a></h2>
                 <div class="mt-4 grid grid-cols-[minmax(0,1fr)] gap-4">
                     @foreach ($items as $formula)

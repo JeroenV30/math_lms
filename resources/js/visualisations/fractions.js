@@ -20,21 +20,21 @@ function fractionSvg(n, d, shape, color) {
             for (let i = 0; i < parts; i++) {
                 const filled = w * parts + i < n;
                 if (parts === 1) {
-                    svg += `<circle cx="${cx}" cy="60" r="${r}" fill="${filled ? color : '#f5f7fa'}" stroke="#1f2933" stroke-width="1.5"/>`;
+                    svg += `<circle cx="${cx}" cy="60" r="${r}" fill="${filled ? color : '#f5f7fa'}" stroke="#13241f" stroke-width="1.5"/>`;
                     continue;
                 }
                 const a0 = (i / parts) * 2 * Math.PI - Math.PI / 2;
                 const a1 = ((i + 1) / parts) * 2 * Math.PI - Math.PI / 2;
                 const large = a1 - a0 > Math.PI ? 1 : 0;
                 const p = (a) => `${(cx + r * Math.cos(a)).toFixed(2)} ${(60 + r * Math.sin(a)).toFixed(2)}`;
-                svg += `<path d="M ${cx} 60 L ${p(a0)} A ${r} ${r} 0 ${large} 1 ${p(a1)} Z" fill="${filled ? color : '#f5f7fa'}" stroke="#1f2933" stroke-width="1.5"/>`;
+                svg += `<path d="M ${cx} 60 L ${p(a0)} A ${r} ${r} 0 ${large} 1 ${p(a1)} Z" fill="${filled ? color : '#f5f7fa'}" stroke="#13241f" stroke-width="1.5"/>`;
             }
         } else {
             const y = w * 46;
             const width = 520;
             for (let i = 0; i < parts; i++) {
                 const filled = w * parts + i < n;
-                svg += `<rect x="${(i * width) / parts}" y="${y}" width="${width / parts}" height="34" fill="${filled ? color : '#f5f7fa'}" stroke="#1f2933" stroke-width="1.5"/>`;
+                svg += `<rect x="${(i * width) / parts}" y="${y}" width="${width / parts}" height="34" fill="${filled ? color : '#f5f7fa'}" stroke="#13241f" stroke-width="1.5"/>`;
             }
         }
     }
@@ -69,7 +69,7 @@ export function fraction({ numerator = 3, denominator = 4, shape = 'bar', compar
         },
 
         get svg() {
-            return fractionSvg(this.n, this.d, this.shape, '#3b5bdb');
+            return fractionSvg(this.n, this.d, this.shape, 'var(--widget-accent)');
         },
 
         get wholes2() {
@@ -85,7 +85,7 @@ export function fraction({ numerator = 3, denominator = 4, shape = 'bar', compar
         },
 
         get svg2() {
-            return fractionSvg(this.n2, this.d2, this.shape, '#8a5a24');
+            return fractionSvg(this.n2, this.d2, this.shape, '#92620d');
         },
 
         get simplified() {
@@ -145,7 +145,7 @@ export function percentGrid({ value = 35 } = {}) {
             for (let i = 0; i < 100; i++) {
                 const x = (i % 10) * 26;
                 const y = Math.floor(i / 10) * 26;
-                svg += `<rect x="${x}" y="${y}" width="24" height="24" rx="3" fill="${i < this.value ? '#3b5bdb' : '#eef0f3'}"/>`;
+                svg += `<rect x="${x}" y="${y}" width="24" height="24" rx="3" fill="${i < this.value ? 'var(--widget-accent)' : '#eef0f3'}"/>`;
             }
             return svg;
         },

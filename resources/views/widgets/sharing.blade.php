@@ -5,7 +5,7 @@
     </div>
 
     <div class="mt-5">
-        <p class="text-xs font-semibold tracking-wide text-muted uppercase">Nog te verdelen: <span class="tabular-nums" x-text="left"></span></p>
+        <p class="text-xs font-semibold text-muted">Nog te verdelen: <span class="tabular-nums" x-text="left"></span></p>
         <div class="mt-2 flex min-h-6 flex-wrap gap-1.5" aria-hidden="true">
             <template x-for="i in range(left)" :key="'l' + i">
                 <span class="h-3.5 w-3.5 rounded-full" :class="done ? 'bg-danger/60' : 'bg-history/70'"></span>

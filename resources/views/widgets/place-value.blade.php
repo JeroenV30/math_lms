@@ -7,7 +7,7 @@
     <div class="mt-5 grid grid-cols-4 gap-2 sm:gap-3">
         <template x-for="place in places" :key="place.key">
             <div class="rounded-lg border border-line bg-mist/50 p-2 text-center sm:p-3">
-                <p class="text-[0.68rem] font-semibold tracking-wide text-muted uppercase"><span class="sm:hidden" x-text="place.short"></span><span class="hidden sm:inline" x-text="place.label"></span></p>
+                <p class="text-[0.68rem] font-semibold text-muted"><span class="sm:hidden" x-text="place.short"></span><span class="hidden sm:inline" x-text="place.label"></span></p>
                 <p class="mt-1 font-serif text-3xl font-semibold text-ink tabular-nums" x-text="digit(place)"></p>
                 <div class="mt-1 flex justify-center gap-1">
                     <button type="button" class="h-6 w-6 rounded border border-line bg-paper text-xs hover:border-ink" @click="change(place, -1)" :aria-label="place.label + ' min één'">−</button>

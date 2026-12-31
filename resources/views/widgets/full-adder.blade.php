@@ -7,7 +7,7 @@
                         :aria-pressed="inputs[i] === 1" @click="toggle(i)">
                     <span class="my-auto" x-text="label"></span>
                     <span class="grid size-9 place-items-center rounded-full border text-lg font-bold"
-                          :class="inputs[i] ? 'border-[#204bad] bg-[#204bad] text-white' : 'border-line-strong bg-mist'"
+                          :class="inputs[i] ? 'border-[var(--widget-accent)] bg-[var(--widget-accent)] text-white' : 'border-line-strong bg-mist'"
                           x-text="inputs[i]"></span>
                 </button>
             </template>

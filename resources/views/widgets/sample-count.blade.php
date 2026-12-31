@@ -11,7 +11,7 @@
                     </label>
                 @endforeach
             </fieldset>
-            <svg :view-box.camel="'0 0 372 237'" class="mt-4 w-full" font-size="16" fill="#334155" role="img"
+            <svg :view-box.camel="'0 0 372 237'" class="mt-4 w-full" font-size="16" fill="#13241f" role="img"
                  :aria-label="'Verdeling van het aandeel met het kenmerk. De kans op precies ' + k + ' van de ' + n + ' is ' + percent(probability)">
                 <text x="44" y="17">Kans op precies dit aantal</text>
                 <path d="M44 28H356 M44 103H356 M44 178H356" stroke="#cbd5e1"/>

@@ -41,16 +41,16 @@ function axes(view) {
     let svg = '';
     for (let x = Math.ceil(xmin / dx) * dx; x <= xmax + 1e-9; x += dx) {
         svg += `<line x1="${sx(x)}" y1="0" x2="${sx(x)}" y2="${H}" stroke="#eef0f3"/>`;
-        if (Math.abs(x) > 1e-9) svg += `<text x="${sx(x)}" y="${Math.min(H - 4, Math.max(12, sy(0) + 14))}" text-anchor="middle" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${fmt(x, 2)}</text>`;
+        if (Math.abs(x) > 1e-9) svg += `<text x="${sx(x)}" y="${Math.min(H - 4, Math.max(12, sy(0) + 14))}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${fmt(x, 2)}</text>`;
     }
     for (let y = Math.ceil(ymin / dy) * dy; y <= ymax + 1e-9; y += dy) {
         svg += `<line x1="0" y1="${sy(y)}" x2="${W}" y2="${sy(y)}" stroke="#eef0f3"/>`;
-        if (Math.abs(y) > 1e-9) svg += `<text x="${Math.min(W - 4, Math.max(4, sx(0) - 6))}" y="${sy(y) + 3}" text-anchor="end" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${fmt(y, 2)}</text>`;
+        if (Math.abs(y) > 1e-9) svg += `<text x="${Math.min(W - 4, Math.max(4, sx(0) - 6))}" y="${sy(y) + 3}" text-anchor="end" font-size="10" fill="#4a5d56" font-family="inherit">${fmt(y, 2)}</text>`;
     }
-    if (ymin <= 0 && ymax >= 0) svg += `<line x1="0" y1="${sy(0)}" x2="${W}" y2="${sy(0)}" stroke="#616e7c" stroke-width="1.2"/>`;
-    if (xmin <= 0 && xmax >= 0) svg += `<line x1="${sx(0)}" y1="0" x2="${sx(0)}" y2="${H}" stroke="#616e7c" stroke-width="1.2"/>`;
-    svg += `<text x="${W - 6}" y="${Math.min(H - 6, Math.max(12, sy(0) - 6))}" text-anchor="end" font-size="12" font-style="italic" fill="#616e7c" font-family="serif">x</text>`;
-    svg += `<text x="${Math.min(W - 12, Math.max(8, sx(0) + 8))}" y="14" font-size="12" font-style="italic" fill="#616e7c" font-family="serif">y</text>`;
+    if (ymin <= 0 && ymax >= 0) svg += `<line x1="0" y1="${sy(0)}" x2="${W}" y2="${sy(0)}" stroke="#4a5d56" stroke-width="1.2"/>`;
+    if (xmin <= 0 && xmax >= 0) svg += `<line x1="${sx(0)}" y1="0" x2="${sx(0)}" y2="${H}" stroke="#4a5d56" stroke-width="1.2"/>`;
+    svg += `<text x="${W - 6}" y="${Math.min(H - 6, Math.max(12, sy(0) - 6))}" text-anchor="end" font-size="12" font-style="italic" fill="#4a5d56" font-family="serif">x</text>`;
+    svg += `<text x="${Math.min(W - 12, Math.max(8, sx(0) + 8))}" y="14" font-size="12" font-style="italic" fill="#4a5d56" font-family="serif">y</text>`;
     return { svg, sx, sy };
 }
 
@@ -188,19 +188,19 @@ export function functionPlot(config = {}) {
                     d += `L${sx(x).toFixed(1)} ${sy(Number.isFinite(y) ? y : 0).toFixed(1)} `;
                 }
                 d += `L${sx(b)} ${sy(0)} Z`;
-                out += `<path d="${d}" fill="#3b5bdb" opacity=".18"/>`;
+                out += `<path d="${d}" fill="var(--widget-accent)" opacity=".18"/>`;
             }
 
-            if (f2) out += `<path d="${this.path((x) => this.y2(x), sx, sy)}" fill="none" stroke="#8a5a24" stroke-width="2.5"/>`;
-            out += `<path d="${this.path((x) => this.y(x), sx, sy)}" fill="none" stroke="#3b5bdb" stroke-width="2.5"/>`;
+            if (f2) out += `<path d="${this.path((x) => this.y2(x), sx, sy)}" fill="none" stroke="#92620d" stroke-width="2.5"/>`;
+            out += `<path d="${this.path((x) => this.y(x), sx, sy)}" fill="none" stroke="var(--widget-accent)" stroke-width="2.5"/>`;
 
             if (this.showTangent) {
                 const y0 = this.y(this.x0);
                 const m = this.slope;
                 if (Number.isFinite(y0) && Number.isFinite(m)) {
                     const { xmin, xmax } = this.view;
-                    out += `<line x1="${sx(xmin)}" y1="${sy(y0 + m * (xmin - this.x0))}" x2="${sx(xmax)}" y2="${sy(y0 + m * (xmax - this.x0))}" stroke="#6741d9" stroke-width="1.8" stroke-dasharray="6 4"/>`;
-                    out += `<circle cx="${sx(this.x0)}" cy="${sy(y0)}" r="5" fill="#6741d9" stroke="#fff" stroke-width="2"/>`;
+                    out += `<line x1="${sx(xmin)}" y1="${sy(y0 + m * (xmin - this.x0))}" x2="${sx(xmax)}" y2="${sy(y0 + m * (xmax - this.x0))}" stroke="#5e2a66" stroke-width="1.8" stroke-dasharray="6 4"/>`;
+                    out += `<circle cx="${sx(this.x0)}" cy="${sy(y0)}" r="5" fill="#5e2a66" stroke="#fff" stroke-width="2"/>`;
                 }
             }
 
@@ -251,21 +251,21 @@ export function coordinateGrid(config = {}) {
             const sy = (y) => this.H - ((y - ymin) / (ymax - ymin)) * this.H;
             let svg = '';
             for (let i = -this.size; i <= this.size; i++) {
-                svg += `<line x1="${sx(i)}" y1="0" x2="${sx(i)}" y2="${this.H}" stroke="${i === 0 ? '#616e7c' : '#eef0f3'}" stroke-width="${i === 0 ? 1.4 : 1}"/>`;
-                svg += `<line x1="0" y1="${sy(i)}" x2="${this.W}" y2="${sy(i)}" stroke="${i === 0 ? '#616e7c' : '#eef0f3'}" stroke-width="${i === 0 ? 1.4 : 1}"/>`;
+                svg += `<line x1="${sx(i)}" y1="0" x2="${sx(i)}" y2="${this.H}" stroke="${i === 0 ? '#4a5d56' : '#eef0f3'}" stroke-width="${i === 0 ? 1.4 : 1}"/>`;
+                svg += `<line x1="0" y1="${sy(i)}" x2="${this.W}" y2="${sy(i)}" stroke="${i === 0 ? '#4a5d56' : '#eef0f3'}" stroke-width="${i === 0 ? 1.4 : 1}"/>`;
                 if (i !== 0) {
-                    svg += `<text x="${sx(i)}" y="${sy(0) + 13}" text-anchor="middle" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${i}</text>`;
-                    svg += `<text x="${sx(0) - 5}" y="${sy(i) + 3}" text-anchor="end" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${i}</text>`;
+                    svg += `<text x="${sx(i)}" y="${sy(0) + 13}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${i}</text>`;
+                    svg += `<text x="${sx(0) - 5}" y="${sy(i) + 3}" text-anchor="end" font-size="10" fill="#4a5d56" font-family="inherit">${i}</text>`;
                 }
             }
-            const q = (x, y, t) => `<text x="${sx(x)}" y="${sy(y)}" text-anchor="middle" font-size="12" fill="#cbd2d9" font-family="Inter, sans-serif">${t}</text>`;
+            const q = (x, y, t) => `<text x="${sx(x)}" y="${sy(y)}" text-anchor="middle" font-size="12" fill="#cbd2d9" font-family="inherit">${t}</text>`;
             svg += q(this.size / 2, this.size - 0.5, 'I') + q(-this.size / 2, this.size - 0.5, 'II') + q(-this.size / 2, -this.size + 0.3, 'III') + q(this.size / 2, -this.size + 0.3, 'IV');
             if (this.connect && this.points.length > 1) {
-                svg += `<polyline points="${this.points.map((p) => `${sx(p.x)},${sy(p.y)}`).join(' ')}" fill="none" stroke="#3b5bdb" stroke-width="2"/>`;
+                svg += `<polyline points="${this.points.map((p) => `${sx(p.x)},${sy(p.y)}`).join(' ')}" fill="none" stroke="var(--widget-accent)" stroke-width="2"/>`;
             }
             this.points.forEach((p, i) => {
-                svg += `<circle cx="${sx(p.x)}" cy="${sy(p.y)}" r="6" fill="#3b5bdb" stroke="#fff" stroke-width="2"/>`;
-                svg += `<text x="${sx(p.x) + 9}" y="${sy(p.y) - 8}" font-size="12" font-weight="600" fill="#1f2933" font-family="Inter, sans-serif">${String.fromCharCode(65 + i)}</text>`;
+                svg += `<circle cx="${sx(p.x)}" cy="${sy(p.y)}" r="6" fill="var(--widget-accent)" stroke="#fff" stroke-width="2"/>`;
+                svg += `<text x="${sx(p.x) + 9}" y="${sy(p.y) - 8}" font-size="12" font-weight="600" fill="#13241f" font-family="inherit">${String.fromCharCode(65 + i)}</text>`;
             });
             return svg;
         },

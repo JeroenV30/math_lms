@@ -209,7 +209,7 @@ export function areaModel({ a = 37, b = 14 } = {}) {
 
         /** Volledige SVG-inhoud (Alpine-templates werken niet binnen <svg>). */
         get svg() {
-            const font = 'font-family="Inter, sans-serif"';
+            const font = 'font-family="inherit"';
             const fills = ['#eef2ff', '#dfe6fd', '#e9ecf5', '#f5f7fa', '#e3e9fe', '#eef0f6'];
             let svg = '';
             this.columnLabels.forEach((l) => {
@@ -221,9 +221,9 @@ export function areaModel({ a = 37, b = 14 } = {}) {
             this.cells.forEach((c, i) => {
                 const cx = c.x + c.w / 2;
                 const cy = c.y + c.h / 2;
-                svg += `<rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" fill="${fills[i % fills.length]}" stroke="#3b5bdb" stroke-width="1.5"/>`
-                    + `<text x="${cx}" y="${cy - 2}" text-anchor="middle" font-size="13" fill="#616e7c" ${font}>${formatNumber(c.a)} × ${formatNumber(c.b)}</text>`
-                    + `<text x="${cx}" y="${cy + 17}" text-anchor="middle" font-size="17" font-weight="600" fill="#1f2933" ${font}>${formatNumber(c.product)}</text>`;
+                svg += `<rect x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" fill="${fills[i % fills.length]}" stroke="var(--widget-accent)" stroke-width="1.5"/>`
+                    + `<text x="${cx}" y="${cy - 2}" text-anchor="middle" font-size="13" fill="#4a5d56" ${font}>${formatNumber(c.a)} × ${formatNumber(c.b)}</text>`
+                    + `<text x="${cx}" y="${cy + 17}" text-anchor="middle" font-size="17" font-weight="600" fill="#13241f" ${font}>${formatNumber(c.product)}</text>`;
             });
             return svg;
         },

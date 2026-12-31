@@ -40,21 +40,21 @@ export function angle({ value = 60 } = {}) {
                 const inner = d % 30 === 0 ? r - 14 : r - 8;
                 svg += `<line x1="${cx + inner * Math.cos(t)}" y1="${cy - inner * Math.sin(t)}" x2="${cx + r * Math.cos(t)}" y2="${cy - r * Math.sin(t)}" stroke="#cbd2d9" stroke-width="1"/>`;
                 if (d % 30 === 0) {
-                    svg += `<text x="${cx + (r + 14) * Math.cos(t)}" y="${cy - (r + 14) * Math.sin(t) + 4}" text-anchor="middle" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${d}</text>`;
+                    svg += `<text x="${cx + (r + 14) * Math.cos(t)}" y="${cy - (r + 14) * Math.sin(t) + 4}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${d}</text>`;
                 }
             }
             svg += `<path d="M ${cx - r} ${cy} A ${r} ${r} 0 0 1 ${cx + r} ${cy}" fill="none" stroke="#e4e7eb"/>`;
 
             if (this.value === 90) {
-                svg += `<path d="M ${cx + 18} ${cy} L ${cx + 18} ${cy - 18} L ${cx} ${cy - 18}" fill="none" stroke="#3b5bdb" stroke-width="2"/>`;
+                svg += `<path d="M ${cx + 18} ${cy} L ${cx + 18} ${cy - 18} L ${cx} ${cy - 18}" fill="none" stroke="var(--widget-accent)" stroke-width="2"/>`;
             } else if (this.value > 0 && this.value < 360) {
-                svg += `<path d="M ${cx + ar} ${cy} A ${ar} ${ar} 0 ${large} 0 ${ax} ${ay}" fill="#eef2ff" stroke="#3b5bdb" stroke-width="2"/>`;
+                svg += `<path d="M ${cx + ar} ${cy} A ${ar} ${ar} 0 ${large} 0 ${ax} ${ay}" fill="#eef2ff" stroke="var(--widget-accent)" stroke-width="2"/>`;
             }
 
-            svg += `<line x1="${cx}" y1="${cy}" x2="${cx + r}" y2="${cy}" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>`;
-            svg += `<line x1="${cx}" y1="${cy}" x2="${ex}" y2="${ey}" stroke="#1f2933" stroke-width="2.5" stroke-linecap="round"/>`;
-            svg += `<circle cx="${ex}" cy="${ey}" r="8" fill="#3b5bdb" stroke="#fff" stroke-width="2"/>`;
-            svg += `<circle cx="${cx}" cy="${cy}" r="3" fill="#1f2933"/>`;
+            svg += `<line x1="${cx}" y1="${cy}" x2="${cx + r}" y2="${cy}" stroke="#13241f" stroke-width="2.5" stroke-linecap="round"/>`;
+            svg += `<line x1="${cx}" y1="${cy}" x2="${ex}" y2="${ey}" stroke="#13241f" stroke-width="2.5" stroke-linecap="round"/>`;
+            svg += `<circle cx="${ex}" cy="${ey}" r="8" fill="var(--widget-accent)" stroke="#fff" stroke-width="2"/>`;
+            svg += `<circle cx="${cx}" cy="${cy}" r="3" fill="#13241f"/>`;
             return svg;
         },
 
@@ -131,22 +131,22 @@ export function shapeArea({ shape = 'rectangle' } = {}) {
             const grid = [];
             for (let x = 0; x <= 12; x++) grid.push(`<line x1="${ox + x * s}" y1="${oy}" x2="${ox + x * s}" y2="${oy + 8 * s}" stroke="#eef0f3"/>`);
             for (let y = 0; y <= 8; y++) grid.push(`<line x1="${ox}" y1="${oy + y * s}" x2="${ox + 12 * s}" y2="${oy + y * s}" stroke="#eef0f3"/>`);
-            const fill = 'fill="#eef2ff" stroke="#3b5bdb" stroke-width="2"';
+            const fill = 'fill="#eef2ff" stroke="var(--widget-accent)" stroke-width="2"';
             let shapeSvg;
             const bottom = oy + 8 * s;
 
             switch (this.shape) {
                 case 'triangle':
                     shapeSvg = `<polygon points="${ox},${bottom} ${ox + this.a * s},${bottom} ${ox + 2 * s},${bottom - this.b * s}" ${fill}/>`
-                        + `<line x1="${ox + 2 * s}" y1="${bottom}" x2="${ox + 2 * s}" y2="${bottom - this.b * s}" stroke="#8a5a24" stroke-dasharray="4 3" stroke-width="1.5"/>`;
+                        + `<line x1="${ox + 2 * s}" y1="${bottom}" x2="${ox + 2 * s}" y2="${bottom - this.b * s}" stroke="#92620d" stroke-dasharray="4 3" stroke-width="1.5"/>`;
                     break;
                 case 'parallelogram':
                     shapeSvg = `<polygon points="${ox},${bottom} ${ox + this.a * s},${bottom} ${ox + (this.a + 2) * s},${bottom - this.b * s} ${ox + 2 * s},${bottom - this.b * s}" ${fill}/>`
-                        + `<line x1="${ox + 2 * s}" y1="${bottom}" x2="${ox + 2 * s}" y2="${bottom - this.b * s}" stroke="#8a5a24" stroke-dasharray="4 3" stroke-width="1.5"/>`;
+                        + `<line x1="${ox + 2 * s}" y1="${bottom}" x2="${ox + 2 * s}" y2="${bottom - this.b * s}" stroke="#92620d" stroke-dasharray="4 3" stroke-width="1.5"/>`;
                     break;
                 case 'circle':
                     shapeSvg = `<circle cx="${ox + 6 * s}" cy="${oy + 4 * s}" r="${this.r * s}" ${fill}/>`
-                        + `<line x1="${ox + 6 * s}" y1="${oy + 4 * s}" x2="${ox + (6 + this.r) * s}" y2="${oy + 4 * s}" stroke="#8a5a24" stroke-width="1.5"/>`;
+                        + `<line x1="${ox + 6 * s}" y1="${oy + 4 * s}" x2="${ox + (6 + this.r) * s}" y2="${oy + 4 * s}" stroke="#92620d" stroke-width="1.5"/>`;
                     break;
                 default:
                     shapeSvg = `<rect x="${ox}" y="${bottom - this.b * s}" width="${this.a * s}" height="${this.b * s}" ${fill}/>`;
@@ -208,15 +208,15 @@ export function pythagoras({ a = 3, b = 4 } = {}) {
             const pts = (arr) => arr.map((p) => p.join(',')).join(' ');
             const centre = (arr) => [arr.reduce((t, p) => t + p[0], 0) / 4, arr.reduce((t, p) => t + p[1], 0) / 4];
             const size = Math.max(11, Math.min(16, box[2] / 30));
-            const label = ([x, y], t, c) => `<text x="${x}" y="${y + size / 3}" text-anchor="middle" font-size="${size}" font-weight="600" fill="${c}" font-family="Inter, sans-serif">${t}</text>`;
-            const svg = `<polygon points="${pts(squares.a)}" fill="#eef2ff" stroke="#3b5bdb" stroke-width="1.5"/>`
-                + `<polygon points="${pts(squares.b)}" fill="#faf6ee" stroke="#8a5a24" stroke-width="1.5"/>`
-                + `<polygon points="${pts(squares.c)}" fill="#f5f2ff" stroke="#6741d9" stroke-width="1.5"/>`
-                + `<polygon points="${pts([P, Q, R])}" fill="#fff" stroke="#1f2933" stroke-width="2.5"/>`
-                + `<path d="M 0 -10 h 10 v 10" fill="none" stroke="#1f2933" stroke-width="1.5"/>`
-                + label(centre(squares.a), `a² = ${this.a * this.a}`, '#3b5bdb')
-                + label(centre(squares.b), `b² = ${this.b * this.b}`, '#8a5a24')
-                + label(centre(squares.c), `c² = ${this.a * this.a + this.b * this.b}`, '#6741d9');
+            const label = ([x, y], t, c) => `<text x="${x}" y="${y + size / 3}" text-anchor="middle" font-size="${size}" font-weight="600" fill="${c}" font-family="inherit">${t}</text>`;
+            const svg = `<polygon points="${pts(squares.a)}" fill="#eef2ff" stroke="var(--widget-accent)" stroke-width="1.5"/>`
+                + `<polygon points="${pts(squares.b)}" fill="#faf6ee" stroke="#92620d" stroke-width="1.5"/>`
+                + `<polygon points="${pts(squares.c)}" fill="#f5f2ff" stroke="#5e2a66" stroke-width="1.5"/>`
+                + `<polygon points="${pts([P, Q, R])}" fill="#fff" stroke="#13241f" stroke-width="2.5"/>`
+                + `<path d="M 0 -10 h 10 v 10" fill="none" stroke="#13241f" stroke-width="1.5"/>`
+                + label(centre(squares.a), `a² = ${this.a * this.a}`, 'var(--widget-accent)')
+                + label(centre(squares.b), `b² = ${this.b * this.b}`, '#92620d')
+                + label(centre(squares.c), `c² = ${this.a * this.a + this.b * this.b}`, '#5e2a66');
             return { svg, box: box.join(' ') };
         },
 

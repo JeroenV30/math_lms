@@ -4,12 +4,12 @@
             <div>
                 <div class="mb-1 flex flex-wrap items-baseline justify-between gap-x-1">
                     <span x-text="'District ' + d.number"></span>
-                    <span class="font-semibold text-[#204bad]" x-text="'A ' + d.a"></span>
-                    <span class="font-semibold text-[#98421d]" x-text="'B ' + d.b"></span>
+                    <span class="font-semibold text-[#1c5e9e]" x-text="'A ' + d.a"></span>
+                    <span class="font-semibold text-[#92620d]" x-text="'B ' + d.b"></span>
                     <strong class="min-w-10 text-right" x-text="d.winner"></strong>
                 </div>
-                <div aria-hidden="true" class="relative h-3 overflow-hidden rounded-sm bg-[#98421d]">
-                    <div class="h-full bg-[#204bad]" :style="{width: d.a + '%'}"></div>
+                <div aria-hidden="true" class="relative h-3 overflow-hidden rounded-sm bg-[#92620d]">
+                    <div class="h-full bg-[#1c5e9e]" :style="{width: d.a + '%'}"></div>
                     <div class="absolute inset-y-0 left-1/2 border-l-2 border-white"></div>
                 </div>
             </div>

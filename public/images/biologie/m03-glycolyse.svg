@@ -2,14 +2,14 @@
   <title id="title">Koolstof en opbrengst van de glycolyse</title>
   <desc id="desc">Een suiker met zes koolstofatomen splitst na verbruik van twee ATP. Beide helften leveren per stuk twee ATP, één NADH en één pyruvaat met drie koolstofatomen.</desc>
   <defs>
-    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#1f2933"/></marker>
-    <g id="trio" fill="#3b5bdb">
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#13241f"/></marker>
+    <g id="trio" fill="#557f14">
       <circle cx="-24" r="9"/><circle r="9"/><circle cx="24" r="9"/>
     </g>
     <g id="half">
       <rect x="-140" width="280" height="184" rx="14" fill="#eef2ff"/>
       <use href="#trio" y="24"/>
-      <path d="M0 43V111" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arrow)"/>
+      <path d="M0 43V111" stroke="#13241f" stroke-width="2.5" marker-end="url(#arrow)"/>
       <text x="-61" y="84" fill="#1f439e">2 ATP</text>
       <text x="66" y="84" fill="#795019">1 NADH</text>
       <use href="#trio" y="132"/>
@@ -17,11 +17,11 @@
     </g>
   </defs>
   <rect width="640" height="424" rx="10" fill="#fff"/>
-  <g font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#1f2933">
+  <g font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="#13241f">
     <text x="320" y="29" font-weight="bold">Glucose</text>
     <use href="#trio" x="284" y="56"/><use href="#trio" x="356" y="56"/>
-    <path d="M320 75V121H474V157" fill="none" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arrow)"/>
-    <path d="M320 121H166V157" fill="none" stroke="#1f2933" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M320 75V121H474V157" fill="none" stroke="#13241f" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M320 121H166V157" fill="none" stroke="#13241f" stroke-width="2.5" marker-end="url(#arrow)"/>
     <text x="223" y="99" fill="#1f439e">2 ATP nodig</text>
     <text x="320" y="150">Splitsing</text>
     <use href="#half" x="166" y="167"/><use href="#half" x="474" y="167"/>

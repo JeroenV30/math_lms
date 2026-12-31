@@ -5,9 +5,9 @@
             <div class="flex flex-wrap justify-between gap-2 text-sm font-medium">
                 <span>Energie (eV)</span>
                 <span class="text-accent">● Periode 2</span>
-                <span class="text-[#9c571b]">■ Periode 3</span>
+                <span class="text-[#92620d]">■ Periode 3</span>
             </div>
-            <svg :view-box.camel="'0 0 380 256'" class="mt-2 w-full" font-size="16" fill="#334155"
+            <svg :view-box.camel="'0 0 380 256'" class="mt-2 w-full" font-size="16" fill="#13241f"
                  role="img" aria-label="Eerste ionisatie-energie per groep voor periode 2 en 3. Kies een groep om de waarden te lezen."
                  x-html="svg"></svg>
             <label class="mt-2 flex flex-wrap items-center justify-center gap-2 text-sm">Groep
@@ -20,7 +20,7 @@
             <dl class="mt-4 grid grid-cols-1 gap-3 rounded-lg bg-mist p-3 text-sm tabular-nums sm:grid-cols-2" aria-live="polite">
                 @foreach (['●', '■'] as $i => $symbol)
                     <div>
-                        <dt class="{{ $i ? 'text-[#9c571b]' : 'text-accent' }} font-semibold">
+                        <dt class="{{ $i ? 'text-[#92620d]' : 'text-accent' }} font-semibold">
                             {{ $symbol }} <span x-text="column.symbols[{{ $i }}]"></span>
                             <span x-text="fmt(column.energies[{{ $i }}])"></span> eV
                         </dt>

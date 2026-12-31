@@ -33,13 +33,13 @@ export function boxplot({ values = '2; 4; 4; 4; 5; 5; 7; 9' } = {}) {
             const padding = Math.max(1, (s.max - s.min) * 0.12);
             const low = s.min - padding, high = s.max + padding;
             const x = (value) => 25 + (value - low) / (high - low) * 570;
-            let drawing = `<line x1="${x(s.min)}" y1="66" x2="${x(s.max)}" y2="66" stroke="#1f2933" stroke-width="2"/>`
-                + `<rect x="${x(s.q1)}" y="40" width="${x(s.q3) - x(s.q1)}" height="52" fill="#eef2ff" stroke="#3b5bdb" stroke-width="2"/>`;
+            let drawing = `<line x1="${x(s.min)}" y1="66" x2="${x(s.max)}" y2="66" stroke="#13241f" stroke-width="2"/>`
+                + `<rect x="${x(s.q1)}" y="40" width="${x(s.q3) - x(s.q1)}" height="52" fill="#eef2ff" stroke="var(--widget-accent)" stroke-width="2"/>`;
             for (const [value, label] of [[s.min, 'min'], [s.q1, 'Q₁'],
                 [s.median, 'mediaan'], [s.q3, 'Q₃'], [s.max, 'max']]) {
                 const start = label === 'mediaan' ? 40 : 52;
                 const end = label === 'mediaan' ? 92 : 80;
-                drawing += `<line x1="${x(value)}" y1="${start}" x2="${x(value)}" y2="${end}" stroke="#1f2933" stroke-width="2"/>`;
+                drawing += `<line x1="${x(value)}" y1="${start}" x2="${x(value)}" y2="${end}" stroke="#13241f" stroke-width="2"/>`;
             }
             return drawing;
         },

@@ -7,7 +7,7 @@
 
     <table class="mt-5 w-full max-w-sm text-base tabular-nums">
         <thead>
-            <tr class="border-b border-line text-left text-xs tracking-wide text-muted uppercase">
+            <tr class="border-b border-line text-left text-xs text-muted">
                 <th class="w-8 py-1.5"></th>
                 <th class="py-1.5 pr-6 font-semibold">Keer</th>
                 <th class="py-1.5 font-semibold">Waarde</th>

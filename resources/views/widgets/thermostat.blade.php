@@ -1,5 +1,5 @@
 <x-widget title="Kamer met thermostaat" component="thermostat">
-    <svg :view-box.camel="'0 0 364 264'" class="w-full" font-size="16" fill="#334155" role="img"
+    <svg :view-box.camel="'0 0 364 264'" class="w-full" font-size="16" fill="#13241f" role="img"
          :aria-label="'Kamertemperatuur na 40 stappen met verwarming ' + finalValue(series.regulated) + ', zonder verwarming ' + finalValue(series.unheated)">
         <text x="42" y="18">Temperatuur (°C)</text>
         <rect x="42" y="52.5" width="300" height="15" fill="#cfdeff"/>
@@ -14,8 +14,8 @@
             <text x="342" y="231">40</text><text x="192" y="255">Tijdstap</text>
         </g>
         <g fill="none" stroke-width="3" stroke-linejoin="round">
-            <polyline :points="line(series.regulated)" stroke="#204bad"/>
-            <polyline :points="line(series.unheated)" stroke="#98421d" stroke-dasharray="6 4"/>
+            <polyline :points="line(series.regulated)" stroke="var(--widget-accent)"/>
+            <polyline :points="line(series.unheated)" stroke="#92620d" stroke-dasharray="6 4"/>
         </g>
     </svg>
     <label class="mt-3 block text-sm">Buitentemperatuur <strong x-text="outside + ' °C'"></strong>
@@ -24,11 +24,11 @@
     <div class="mt-4 rounded-lg bg-mist p-3 text-sm tabular-nums" aria-live="polite">
         <p class="mb-1 font-semibold">Na 40 stappen</p>
         <dl class="space-y-1">
-            <div class="flex flex-wrap justify-between gap-x-2 text-[#204bad]">
+            <div class="flex flex-wrap justify-between gap-x-2 text-[color:var(--widget-accent)]">
                 <dt><span class="mr-1 inline-block w-5 align-middle border-t-2"></span>Geregeld</dt>
                 <dd x-text="finalValue(series.regulated)"></dd>
             </div>
-            <div class="flex flex-wrap justify-between gap-x-2 text-[#98421d]">
+            <div class="flex flex-wrap justify-between gap-x-2 text-[#92620d]">
                 <dt><span class="mr-1 inline-block w-5 align-middle border-t-2 border-dashed"></span>Onverwarmd</dt>
                 <dd x-text="finalValue(series.unheated)"></dd>
             </div>

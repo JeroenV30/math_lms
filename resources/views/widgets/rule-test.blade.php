@@ -17,7 +17,7 @@
                     <option value="no">Past niet</option>
                 </select>
             </label>
-            <button type="submit" :disabled="!ready" class="rounded-md bg-[#204bad] px-3 py-2 font-semibold text-white disabled:opacity-50">Toets dit drietal</button>
+            <button type="submit" :disabled="!ready" class="rounded-md bg-[var(--widget-accent)] px-3 py-2 font-semibold text-white disabled:opacity-50">Toets dit drietal</button>
         </form>
         <div aria-live="polite">
             <template x-if="attempts.length">
@@ -27,7 +27,7 @@
                             <strong class="tabular-nums" x-text="attempt.triple"></strong>
                             <div>
                                 <span class="block text-xs" x-text="attempt.expected ? 'Je verwachtte ja' : 'Je verwachtte nee'"></span>
-                                <span class="font-semibold" :class="attempt.expected !== attempt.fits && 'text-[#98421d]'" x-text="attempt.fits ? 'Past' : 'Past niet'"></span>
+                                <span class="font-semibold" :class="attempt.expected !== attempt.fits && 'text-[#92620d]'" x-text="attempt.fits ? 'Past' : 'Past niet'"></span>
                             </div>
                         </div>
                     </template>

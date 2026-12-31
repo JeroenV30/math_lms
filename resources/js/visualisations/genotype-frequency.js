@@ -11,7 +11,7 @@ export function genotypeFrequency() {
         get indicators() {
             return this.frequencies.map((value, i) => {
                 const y = 206 - 180 * value;
-                const color = ['#204bad', '#98421d', '#08665d'][i];
+                const color = ['var(--widget-accent)', '#92620d', '#08665d'][i];
                 return `<circle cx="${this.x}" cy="${y}" r="${7 - i}" fill="${color}" stroke="white" stroke-width="1.5"/>`;
             }).join('');
         },

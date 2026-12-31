@@ -17,7 +17,7 @@
             <div class="flex items-center gap-3" aria-hidden="true">
                 <span class="w-4">{{ $label }}</span>
                 <div class="h-3 flex-1 overflow-hidden rounded-sm bg-white">
-                    <div class="h-full {{ $key === 'a' ? 'bg-accent' : 'bg-[#9c571b]' }}" :style="{ width: width('{{ $key }}') }"></div>
+                    <div class="h-full {{ $key === 'a' ? 'bg-accent' : 'bg-[#92620d]' }}" :style="{ width: width('{{ $key }}') }"></div>
                 </div>
             </div>
         @endforeach

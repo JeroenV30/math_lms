@@ -30,13 +30,13 @@ export function positionControl() {
                 out += `<path d="M48 ${y(value)}H394" stroke="#cbd5e1"/>
                     <text x="36" y="${y(value) + 5}" text-anchor="end">${value}</text>`;
             }
-            out += '<path d="M48 20V212" stroke="#64748b"/><path d="M48 116H394" stroke="#9c571b" stroke-dasharray="6 4" stroke-width="2"/>';
+            out += '<path d="M48 20V212" stroke="#64748b"/><path d="M48 116H394" stroke="#92620d" stroke-dasharray="6 4" stroke-width="2"/>';
             const points = this.positions.map((value, i) => [x(i), y(value)]);
-            out += `<polyline points="${points.join(' ')}" fill="none" stroke="#3b5bdb" stroke-width="2.5"/>`;
+            out += `<polyline points="${points.join(' ')}" fill="none" stroke="var(--widget-accent)" stroke-width="2.5"/>`;
             points.forEach(([cx, cy], i) => {
-                out += `<circle cx="${cx}" cy="${cy}" r="5" fill="#3b5bdb" stroke="white"/>
+                out += `<circle cx="${cx}" cy="${cy}" r="5" fill="var(--widget-accent)" stroke="white"/>
                     <text x="${cx}" y="237" text-anchor="middle">${i}</text>`;
-                if (i === this.step) out += `<circle cx="${cx}" cy="${cy}" r="9" stroke="#1f2933" stroke-width="2" fill="none"/>`;
+                if (i === this.step) out += `<circle cx="${cx}" cy="${cy}" r="9" stroke="#13241f" stroke-width="2" fill="none"/>`;
             });
             return out;
         },

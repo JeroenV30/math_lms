@@ -1,6 +1,6 @@
 <x-widget title="De straal van een modelster" component="stellarRadius">
     <div class="text-sm font-medium">Lichtkracht (× zon)</div>
-    <svg :view-box.camel="'0 0 372 284'" class="w-full" font-size="16" fill="#334155" role="img"
+    <svg :view-box.camel="'0 0 372 284'" class="w-full" font-size="16" fill="#13241f" role="img"
          :aria-label="'HR-diagram. Vergeleken met de zon is de temperatuur ' + fmt(temperature) + ' keer, de lichtkracht ' + fmt(luminosity) + ' keer en de straal ' + fmt(radius) + ' keer zo groot.'">
         <g stroke="#cbd5e1" fill="none">
             <path d="M68 22H348 M68 74H348 M68 126H348 M68 178H348 M68 230H348"/>

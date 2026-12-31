@@ -22,7 +22,7 @@
                         <template x-for="(value, index) in values" :key="value">
                             <span class="rounded-sm py-1 text-center"
                                   :class="{
-                                      'bg-[#204bad] text-white font-bold': state(search, index) === 'checked',
+                                      'bg-[#1c5e9e] text-white font-bold': state(search, index) === 'checked',
                                       'bg-[#226335] text-white font-bold': state(search, index) === 'found',
                                       'line-through text-muted': state(search, index) === 'out',
                                       'bg-white': state(search, index) === 'open',

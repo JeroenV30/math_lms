@@ -34,11 +34,11 @@ export function standingWave() {
                 return `<polyline points="${points.join(' ')}" fill="none" stroke="${color}"
                     stroke-width="${dash ? 2 : 3.5}" stroke-dasharray="${dash || 'none'}"/>`;
             };
-            if (this.showParts) out += curve(0, '#9c571b', '9 4') + curve(1, '#076e62', '3 10');
-            out += curve(2, '#3b5bdb', '');
+            if (this.showParts) out += curve(0, '#92620d', '9 4') + curve(1, '#076e62', '3 10');
+            out += curve(2, 'var(--widget-accent)', '');
             const px = x(this.distance);
-            return out + `<path d="M${px} 12V206" stroke="#1f2933" stroke-width="1.5"/>
-                <circle cx="${px}" cy="${y(this.reading[2])}" r="6" fill="#1f2933" stroke="white" stroke-width="2"/>`;
+            return out + `<path d="M${px} 12V206" stroke="#13241f" stroke-width="1.5"/>
+                <circle cx="${px}" cy="${y(this.reading[2])}" r="6" fill="#13241f" stroke="white" stroke-width="2"/>`;
         },
     };
 }

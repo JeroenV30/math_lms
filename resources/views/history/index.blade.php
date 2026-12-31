@@ -19,7 +19,7 @@
                 <h2 id="era-{{ $loop->index }}" class="mb-6 section-title">{{ $era }}</h2>
                 <ol class="timeline-rail space-y-8">
                     @foreach ($events as $event)
-                        <li data-entry id="{{ $event['id'] }}" class="relative scroll-mt-24" x-data="{ open: false }">
+                        <li data-entry id="{{ $event['id'] }}" class="relative" x-data="{ open: false }">
                             <span class="timeline-dot" aria-hidden="true"></span>
                             <p class="text-sm font-semibold text-history tabular-nums">{{ $event['year_label'] }}</p>
                             <h3 class="mt-0.5 font-serif text-xl font-semibold text-ink">{!! $markdown->inline($event['title']) !!}</h3>

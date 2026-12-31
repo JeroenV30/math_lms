@@ -12,5 +12,5 @@
         <span x-show="last.length"> · laatste worp: <span class="tabular-nums text-ink" x-text="last.join(' + ')"></span></span></p>
 
     <svg viewBox="0 0 520 200" class="mt-3 w-full" role="img" aria-label="Relatieve frequenties naast de theoretische kansen" x-html="svg"></svg>
-    <p class="mt-2 text-xs text-muted"><span class="text-accent">Blauwe staven</span>: relatieve frequentie. <span class="text-history">Bruine streepjes</span>: theoretische kans. Hoe vaker je gooit, hoe beter ze overeenkomen — maar elke afzonderlijke worp blijft onvoorspelbaar.</p>
+    <p class="mt-2 text-xs text-muted"><span class="text-[#1c5e9e]">Blauwe staven</span>: relatieve frequentie. <span class="text-[#92620d]">Okerkleurige streepjes</span>: theoretische kans. Hoe vaker je gooit, hoe beter ze overeenkomen — maar elke afzonderlijke worp blijft onvoorspelbaar.</p>
 </x-widget>

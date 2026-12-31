@@ -255,6 +255,8 @@ test('Naslag filtert, springt naar een groep en combineert domeinen', async ({pa
             const heading = page.locator('[data-group] h2').nth(1);
             await expect(heading).toBeFocused();
             await expect(heading).toBeInViewport();
+            const top = await heading.evaluate(el => el.getBoundingClientRect().top);
+            expect(top).toBeGreaterThanOrEqual(await page.locator('[data-filter]').evaluate(el => el.getBoundingClientRect().bottom));
             await expect(page.locator('[data-filter]')).toBeInViewport();
         }
     }
@@ -266,4 +268,28 @@ test('Naslag filtert, springt naar een groep en combineert domeinen', async ({pa
     await page.locator('[data-choices] input[value="geschiedenis"]').check();
     await expect(page.locator('[data-subject]')).toHaveValue('custom');
     await expect(page.locator('[data-entry][data-domains~="geschiedenis"]:visible').first()).toBeVisible();
+});
+
+test('Op een telefoon schuift alleen het diagram en blijft vergroten beschikbaar', async ({browser, baseURL}) => {
+    const page = await browser.newPage({baseURL, viewport: {width: 320, height: 700}, hasTouch: true, colorScheme: 'dark'});
+    await page.goto(course + '/les/hoeveelheid-en-tellen');
+    const scroll = page.locator('.figure-scroll').first();
+    const button = scroll.locator('..');
+    // De illustratie wordt pas geladen wanneer je dit deel van de les bereikt.
+    await button.scrollIntoViewIfNeeded();
+    await expect(scroll).toBeVisible();
+    await expect(scroll.locator('img')).toHaveCSS('padding-left', '0px');
+    await expect(scroll.locator('img')).toHaveCSS('background-color', 'rgb(255, 255, 255)');
+    await button.focus();
+    await button.press('ArrowRight');
+    await expect.poll(() => scroll.evaluate(el => el.scrollLeft)).toBeGreaterThan(0);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(320);
+    await button.press('Enter');
+    const viewer = page.getByRole('dialog', {name: 'Vergrote afbeelding'});
+    await viewer.getByText('Zoom 2×').click();
+    await expect(viewer.locator('img')).toBeVisible();
+    await page.keyboard.press('Escape');
+    await expect(viewer).toHaveCount(0);
+    await expect(button).toBeFocused();
+    await page.close();
 });

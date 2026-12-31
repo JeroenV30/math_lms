@@ -43,7 +43,7 @@ export function climateWindow({ first, values } = {}) {
                     <text x="40" y="${y(t) + 5}" text-anchor="end">${String(t).replace('.', ',')}</text>`;
             }
             const points = data.map((v, i) => `${x(i + 0.5)},${y(v)}`).join(' ');
-            out += `<polyline points="${points}" fill="none" stroke="#3855ad" stroke-width="2"/>
+            out += `<polyline points="${points}" fill="none" stroke="#1c5e9e" stroke-width="2"/>
                 <text x="${x(0.5)}" y="205" text-anchor="middle">${year}</text>
                 <text x="${x(data.length - 0.5)}" y="205" text-anchor="middle">${this.last}</text>`;
             const h = y(this.average);

@@ -39,7 +39,7 @@ export function rateComparison({ times, a, b } = {}) {
             });
             series.forEach((row, i) => {
                 const coords = row.map((v, j) => [x(j), y(v - (this.subtract ? row[0] : 0))]);
-                const color = i ? '#9c571b' : '#3b5bdb';
+                const color = i ? '#92620d' : 'var(--widget-accent)';
                 out += `<polyline points="${coords.join(' ')}" fill="none" stroke="${color}" stroke-width="2.5" ${i ? 'stroke-dasharray="6 4"' : ''}/>`;
                 for (const [cx, cy] of coords) {
                     out += i

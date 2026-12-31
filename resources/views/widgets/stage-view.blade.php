@@ -13,17 +13,17 @@
              aria-label="Bovenaanzicht van het speelvlak. Je kijkt vanaf de onderste rij naar punt A achter op het toneel.">
             <rect x="14" y="12" width="302" height="144" rx="8" fill="#fff" stroke="#bcccdc" />
             <text x="26" y="34" fill="#52606d" font-size="12">Toneel</text>
-            <line x1="165" y1="42" :x2="intersection" y2="117" :stroke="blocked ? '#9a3412' : '#204bad'"
+            <line x1="165" y1="42" :x2="intersection" y2="117" :stroke="blocked ? '#9a3412' : 'var(--widget-accent)'"
                   :stroke-dasharray="blocked ? '5 4' : 'none'" stroke-width="2.5" />
-            <line :x1="intersection" y1="117" :x2="seat" y2="192" stroke="#204bad" stroke-width="2.5" />
-            <circle cx="165" cy="42" r="13" fill="#1f2933"/>
+            <line :x1="intersection" y1="117" :x2="seat" y2="192" stroke="var(--widget-accent)" stroke-width="2.5" />
+            <circle cx="165" cy="42" r="13" fill="#13241f"/>
             <text x="165" y="47" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">A</text>
             <line :x1="screen - 30" :x2="screen + 30" y1="117" y2="117" stroke="#9a3412" stroke-width="8"/>
             <text :x="screen" y="104" fill="#9a3412" font-size="13" font-weight="600" text-anchor="middle"
                   stroke="white" stroke-width="4" paint-order="stroke">Scherm</text>
             <circle :cx="intersection" cy="117" r="3" x-show="blocked" fill="#fff"/>
             @foreach ([45, 165, 285] as $x)
-                <circle cx="{{ $x }}" cy="192" r="15" :fill="seat === {{ $x }} ? '#204bad' : '#e4e7eb'" />
+                <circle cx="{{ $x }}" cy="192" r="15" :fill="seat === {{ $x }} ? 'var(--widget-accent)' : '#e4e7eb'" />
             @endforeach
             <text :x="seat" y="196" fill="white" font-size="12" font-weight="600" text-anchor="middle">Jij</text>
         </svg>

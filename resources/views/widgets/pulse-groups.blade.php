@@ -18,7 +18,7 @@
                 <div class="flex gap-1 rounded-md bg-mist p-1.5">
                     <template x-for="pulse in pattern.slice((block - 1) * group, block * group)" :key="pulse.index">
                         <span class="grid size-7 place-items-center rounded-full border border-line-strong"
-                              :class="[pulse.accent ? 'bg-[#204bad] text-white font-bold' : 'bg-white', current === pulse.index ? 'ring-2 ring-offset-1 ring-ink' : '']"
+                              :class="[pulse.accent ? 'bg-[#1c5e9e] text-white font-bold' : 'bg-white', current === pulse.index ? 'ring-2 ring-offset-1 ring-ink' : '']"
                               x-text="pulse.number"></span>
                     </template>
                 </div>

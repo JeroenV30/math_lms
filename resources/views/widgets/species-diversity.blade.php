@@ -4,7 +4,7 @@
         <g x-html="marks"></g>
     </svg>
     <dl class="mt-3 grid grid-cols-4 gap-1 text-center text-sm font-medium tabular-nums">
-        @foreach (['● A' => '#204bad', '■ B' => '#08665d', '▲ C' => '#98421d', '◆ D' => '#763690'] as $label => $color)
+        @foreach (['● A' => 'var(--widget-accent)', '■ B' => '#08665d', '▲ C' => '#92620d', '◆ D' => '#763690'] as $label => $color)
             <div style="color: {{ $color }}">
                 <dt>{{ $label }}</dt>
                 <dd x-text="counts[{{ $loop->index }}]"></dd>

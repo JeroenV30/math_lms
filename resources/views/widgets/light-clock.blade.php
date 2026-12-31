@@ -1,18 +1,18 @@
 <x-widget title="Een tik van een lichtklok" component="lightClock">
-    <svg :view-box.camel="'0 0 374 196'" class="w-full" font-size="16" fill="#334155"
+    <svg :view-box.camel="'0 0 374 196'" class="w-full" font-size="16" fill="#13241f"
          role="img" :aria-label="'Lichtpuls tussen twee spiegels. De klok beweegt in het lab met ' + fmt(beta) + ' maal de lichtsnelheid.'">
         <text x="12" y="21" font-weight="600">Met de klok mee</text>
         <text x="12" y="114" font-weight="600">Vanuit het lab</text>
         <path d="M12 95H362" stroke="#cbd5e1"/>
-        <g fill="none" stroke="#3b5bdb" stroke-width="2.5" stroke-dasharray="5 3">
+        <g fill="none" stroke="var(--widget-accent)" stroke-width="2.5" stroke-dasharray="5 3">
             <path d="M40 80V32"/>
             <path :d="path"/>
         </g>
-        <g stroke="#1f2933" stroke-width="4" stroke-linecap="round">
+        <g stroke="#13241f" stroke-width="4" stroke-linecap="round">
             <path d="M20 32H60 M20 80H60"/>
             <path :transform="'translate(' + labX + ' 0)'" d="M-20 128H20 M-20 176H20"/>
         </g>
-        <g fill="#9c571b" stroke="white" stroke-width="1.5">
+        <g fill="#92620d" stroke="white" stroke-width="1.5">
             <circle cx="40" :cy="80 - height" r="6"/>
             <circle :cx="labX" :cy="176 - height" r="6"/>
         </g>

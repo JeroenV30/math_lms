@@ -78,16 +78,16 @@ export function normalDistribution(config = {}) {
                 }
                 area += `L${sx(b)} ${sy(0)} Z`;
             }
-            let svg = `<line x1="0" y1="${sy(0)}" x2="${W}" y2="${sy(0)}" stroke="#616e7c"/>`;
+            let svg = `<line x1="0" y1="${sy(0)}" x2="${W}" y2="${sy(0)}" stroke="#4a5d56"/>`;
             for (let k = -3; k <= 3; k++) {
                 const x = this.mu + k * this.sigma;
                 if (x < xmin || x > xmax) continue;
-                svg += `<line x1="${sx(x)}" y1="${sy(0)}" x2="${sx(x)}" y2="${sy(0) + 5}" stroke="#616e7c"/>`
-                    + `<text x="${sx(x)}" y="${sy(0) + 17}" text-anchor="middle" font-size="10" fill="${k === 0 ? '#1f2933' : '#9aa5b1'}" font-family="Inter, sans-serif">${k === 0 ? 'μ' : (k > 0 ? '+' : '−') + Math.abs(k) + 'σ'}</text>`;
+                svg += `<line x1="${sx(x)}" y1="${sy(0)}" x2="${sx(x)}" y2="${sy(0) + 5}" stroke="#4a5d56"/>`
+                    + `<text x="${sx(x)}" y="${sy(0) + 17}" text-anchor="middle" font-size="10" fill="${k === 0 ? '#13241f' : '#4a5d56'}" font-family="inherit">${k === 0 ? 'μ' : (k > 0 ? '+' : '−') + Math.abs(k) + 'σ'}</text>`;
             }
-            svg += `<path d="${area}" fill="#3b5bdb" opacity=".2"/>`;
-            svg += `<path d="${curve}" fill="none" stroke="#3b5bdb" stroke-width="2.5"/>`;
-            svg += `<line x1="${sx(this.mu)}" y1="${sy(0)}" x2="${sx(this.mu)}" y2="${sy(this.pdf(this.mu))}" stroke="#8a5a24" stroke-dasharray="4 3"/>`;
+            svg += `<path d="${area}" fill="var(--widget-accent)" opacity=".2"/>`;
+            svg += `<path d="${curve}" fill="none" stroke="var(--widget-accent)" stroke-width="2.5"/>`;
+            svg += `<line x1="${sx(this.mu)}" y1="${sy(0)}" x2="${sx(this.mu)}" y2="${sy(this.pdf(this.mu))}" stroke="#92620d" stroke-dasharray="4 3"/>`;
             return svg;
         },
 
@@ -138,20 +138,20 @@ export function regression(config = {}) {
 
         get svg() {
             let svg = '';
-            for (let i = 0; i <= this.xmax; i++) svg += `<line x1="${this.sx(i)}" y1="${this.sy(0)}" x2="${this.sx(i)}" y2="${this.sy(this.ymax)}" stroke="#eef0f3"/><text x="${this.sx(i)}" y="${this.sy(0) + 15}" text-anchor="middle" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${i}</text>`;
-            for (let j = 0; j <= this.ymax; j++) svg += `<line x1="${this.sx(0)}" y1="${this.sy(j)}" x2="${this.sx(this.xmax)}" y2="${this.sy(j)}" stroke="#eef0f3"/><text x="${this.sx(0) - 6}" y="${this.sy(j) + 3}" text-anchor="end" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${j}</text>`;
+            for (let i = 0; i <= this.xmax; i++) svg += `<line x1="${this.sx(i)}" y1="${this.sy(0)}" x2="${this.sx(i)}" y2="${this.sy(this.ymax)}" stroke="#eef0f3"/><text x="${this.sx(i)}" y="${this.sy(0) + 15}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${i}</text>`;
+            for (let j = 0; j <= this.ymax; j++) svg += `<line x1="${this.sx(0)}" y1="${this.sy(j)}" x2="${this.sx(this.xmax)}" y2="${this.sy(j)}" stroke="#eef0f3"/><text x="${this.sx(0) - 6}" y="${this.sy(j) + 3}" text-anchor="end" font-size="10" fill="#4a5d56" font-family="inherit">${j}</text>`;
             const { slope, intercept, mx, my } = this.stats;
             if (Number.isFinite(slope)) {
                 const y0 = intercept;
                 const y1 = intercept + slope * this.xmax;
-                svg += `<line x1="${this.sx(0)}" y1="${this.sy(y0)}" x2="${this.sx(this.xmax)}" y2="${this.sy(y1)}" stroke="#8a5a24" stroke-width="2"/>`;
+                svg += `<line x1="${this.sx(0)}" y1="${this.sy(y0)}" x2="${this.sx(this.xmax)}" y2="${this.sy(y1)}" stroke="#92620d" stroke-width="2"/>`;
                 this.points.forEach((p) => {
                     svg += `<line x1="${this.sx(p.x)}" y1="${this.sy(p.y)}" x2="${this.sx(p.x)}" y2="${this.sy(intercept + slope * p.x)}" stroke="#c92a2a" stroke-width="1" stroke-dasharray="3 3" opacity=".6"/>`;
                 });
-                svg += `<circle cx="${this.sx(mx)}" cy="${this.sy(my)}" r="4" fill="none" stroke="#8a5a24" stroke-width="2"/>`;
+                svg += `<circle cx="${this.sx(mx)}" cy="${this.sy(my)}" r="4" fill="none" stroke="#92620d" stroke-width="2"/>`;
             }
             this.points.forEach((p, i) => {
-                svg += `<circle data-i="${i}" cx="${this.sx(p.x)}" cy="${this.sy(p.y)}" r="7" fill="#3b5bdb" stroke="#fff" stroke-width="2" style="cursor:grab"/>`;
+                svg += `<circle data-i="${i}" cx="${this.sx(p.x)}" cy="${this.sy(p.y)}" r="7" fill="var(--widget-accent)" stroke="#fff" stroke-width="2" style="cursor:grab"/>`;
             });
             return svg;
         },
@@ -261,16 +261,16 @@ export function sampling(config = {}) {
             const max = Math.max(1, ...counts);
             const bw = this.W / bins;
             const sx = (x) => ((x - lo) / (hi - lo)) * this.W;
-            let svg = `<line x1="0" y1="${this.H - 20}" x2="${this.W}" y2="${this.H - 20}" stroke="#616e7c"/>`;
-            for (let x = 0; x <= hi; x += 10) svg += `<text x="${sx(x)}" y="${this.H - 5}" text-anchor="middle" font-size="10" fill="#9aa5b1" font-family="Inter, sans-serif">${x}</text>`;
+            let svg = `<line x1="0" y1="${this.H - 20}" x2="${this.W}" y2="${this.H - 20}" stroke="#4a5d56"/>`;
+            for (let x = 0; x <= hi; x += 10) svg += `<text x="${sx(x)}" y="${this.H - 5}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${x}</text>`;
             counts.forEach((c, i) => {
                 if (c) {
                     const h = (c / max) * (this.H - 40);
-                    svg += `<rect x="${i * bw + 1}" y="${this.H - 20 - h}" width="${bw - 2}" height="${h}" fill="#3b5bdb" opacity=".75"/>`;
+                    svg += `<rect x="${i * bw + 1}" y="${this.H - 20 - h}" width="${bw - 2}" height="${h}" fill="var(--widget-accent)" opacity=".75"/>`;
                 }
             });
-            svg += `<line x1="${sx(this.mu)}" y1="8" x2="${sx(this.mu)}" y2="${this.H - 20}" stroke="#8a5a24" stroke-width="2" stroke-dasharray="5 3"/>`;
-            svg += `<text x="${sx(this.mu) + 4}" y="16" font-size="11" fill="#8a5a24" font-family="Inter, sans-serif">μ</text>`;
+            svg += `<line x1="${sx(this.mu)}" y1="8" x2="${sx(this.mu)}" y2="${this.H - 20}" stroke="#92620d" stroke-width="2" stroke-dasharray="5 3"/>`;
+            svg += `<text x="${sx(this.mu) + 4}" y="16" font-size="11" fill="#92620d" font-family="inherit">μ</text>`;
             if (this.last) {
                 svg += `<line x1="${sx(this.last.low)}" y1="30" x2="${sx(this.last.high)}" y2="30" stroke="${this.covered ? '#2b8a3e' : '#c92a2a'}" stroke-width="3"/>`
                     + `<circle cx="${sx(this.last.mean)}" cy="30" r="4" fill="${this.covered ? '#2b8a3e' : '#c92a2a'}"/>`;
@@ -340,13 +340,13 @@ export function dice(config = {}) {
             const H = 200;
             const bw = W / outs.length;
             const max = Math.max(...outs.map((s) => Math.max(this.theoretical(s), this.relative(s)))) * 1.15 || 1;
-            let svg = `<line x1="0" y1="${H - 20}" x2="${W}" y2="${H - 20}" stroke="#616e7c"/>`;
+            let svg = `<line x1="0" y1="${H - 20}" x2="${W}" y2="${H - 20}" stroke="#4a5d56"/>`;
             outs.forEach((s, i) => {
                 const h = (this.relative(s) / max) * (H - 30);
                 const th = (this.theoretical(s) / max) * (H - 30);
-                svg += `<rect x="${i * bw + bw * 0.15}" y="${H - 20 - h}" width="${bw * 0.7}" height="${h}" fill="#3b5bdb" opacity=".7"/>`;
-                svg += `<line x1="${i * bw + bw * 0.1}" y1="${H - 20 - th}" x2="${i * bw + bw * 0.9}" y2="${H - 20 - th}" stroke="#8a5a24" stroke-width="2.5"/>`;
-                svg += `<text x="${i * bw + bw / 2}" y="${H - 5}" text-anchor="middle" font-size="10" fill="#616e7c" font-family="Inter, sans-serif">${s}</text>`;
+                svg += `<rect x="${i * bw + bw * 0.15}" y="${H - 20 - h}" width="${bw * 0.7}" height="${h}" fill="var(--widget-accent)" opacity=".7"/>`;
+                svg += `<line x1="${i * bw + bw * 0.1}" y1="${H - 20 - th}" x2="${i * bw + bw * 0.9}" y2="${H - 20 - th}" stroke="#92620d" stroke-width="2.5"/>`;
+                svg += `<text x="${i * bw + bw / 2}" y="${H - 5}" text-anchor="middle" font-size="10" fill="#4a5d56" font-family="inherit">${s}</text>`;
             });
             return svg;
         },

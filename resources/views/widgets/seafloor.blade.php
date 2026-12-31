@@ -1,5 +1,5 @@
 <x-widget title="Spreiding van de zeebodem" component="seafloor">
-    <svg :view-box.camel="'0 0 372 148'" class="w-full" font-size="16" fill="#334155" role="img"
+    <svg :view-box.camel="'0 0 372 148'" class="w-full" font-size="16" fill="#13241f" role="img"
          :aria-label="'Basalt van ' + age + ' miljoen jaar oud ligt ' + westKm + ' km ten westen en ' + eastKm + ' km ten oosten van de rugas.'">
         <g text-anchor="middle" font-weight="600">
             <text x="54" y="23">West</text>
@@ -8,7 +8,7 @@
         </g>
         <rect x="26" y="42" width="320" height="48" fill="#edf2f7"/>
         <g x-html="bands"></g>
-        <path d="M186 31V92" stroke="#98421d" stroke-width="3"/>
+        <path d="M186 31V92" stroke="#92620d" stroke-width="3"/>
         <g stroke="#183451" stroke-width="3">
             <path :transform="'translate(' + (186 - westKm * 0.4) + ' 0)'" d="M0 37V94"/>
             <path :transform="'translate(' + (186 + eastKm * 0.4) + ' 0)'" d="M0 37V94"/>

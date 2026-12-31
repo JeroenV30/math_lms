@@ -13,7 +13,7 @@
             <div class="grid aspect-square w-full max-w-48 grid-cols-6 gap-0.5 border border-line-strong p-0.5" role="img"
                  :aria-label="{court: 'Een gesloten blok rond een binnenplaats', rows: 'Twee parallelle stroken met ruimte ertussen', tower: 'Een vierkante toren in het midden'}[plan]">
                 <template x-for="(built, index) in cells" :key="index">
-                    <div class="aspect-square" :class="built ? 'bg-[#204bad]' : 'bg-[#e4ebf3]'"></div>
+                    <div class="aspect-square" :class="built ? 'bg-[#1c5e9e]' : 'bg-[#e4ebf3]'"></div>
                 </template>
             </div>
             <dl class="min-w-0 flex-auto space-y-2 tabular-nums" aria-live="polite" aria-atomic="true">

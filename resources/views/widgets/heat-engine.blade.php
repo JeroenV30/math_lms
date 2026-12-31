@@ -27,13 +27,13 @@
                 <span x-text="format(limit * 100) + ' %'"></span>
             </div>
             <div class="relative flex h-5 rounded-sm border border-line" aria-hidden="true">
-                <div class="rounded-l-sm bg-[#204bad]" :style="{width: limit * 100 + '%'}"></div>
-                <div class="grow rounded-r-sm bg-[#98421d]"></div>
+                <div class="rounded-l-sm bg-[var(--widget-accent)]" :style="{width: limit * 100 + '%'}"></div>
+                <div class="grow rounded-r-sm bg-[#92620d]"></div>
                 <div class="absolute -top-1 -bottom-1 w-0.5 -translate-x-1/2 bg-ink ring-2 ring-white" :style="{left: requested / input * 100 + '%'}"></div>
             </div>
             <dl class="text-xs">
-                <div class="flex flex-wrap justify-between gap-x-2 text-[#204bad]"><dt>Arbeid bij de grens</dt><dd x-text="format(maxWork) + ' kJ'"></dd></div>
-                <div class="flex flex-wrap justify-between gap-x-2 text-[#98421d]"><dt>Afvoer bij de grens</dt><dd x-text="format(minHeat) + ' kJ'"></dd></div>
+                <div class="flex flex-wrap justify-between gap-x-2 text-[color:var(--widget-accent)]"><dt>Arbeid bij de grens</dt><dd x-text="format(maxWork) + ' kJ'"></dd></div>
+                <div class="flex flex-wrap justify-between gap-x-2 text-[#92620d]"><dt>Afvoer bij de grens</dt><dd x-text="format(minHeat) + ' kJ'"></dd></div>
                 <div class="mt-1 flex flex-wrap justify-between gap-x-2"><dt>Streep bij het doel</dt><dd x-text="format(requested / input * 100) + ' %'"></dd></div>
             </dl>
             <p class="border-t border-line pt-2" x-text="verdict"></p>

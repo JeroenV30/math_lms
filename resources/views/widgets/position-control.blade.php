@@ -1,9 +1,9 @@
 <x-widget title="Positie regelen" component="positionControl">
     <div class="flex flex-wrap justify-between gap-2 text-sm font-medium">
         <span class="text-accent">● Positie (cm)</span>
-        <span class="text-[#9c571b]">┄ Doel <span x-text="target"></span> cm</span>
+        <span class="text-[#92620d]">┄ Doel <span x-text="target"></span> cm</span>
     </div>
-    <svg :view-box.camel="'0 0 408 246'" class="mt-2 w-full" font-size="16" fill="#334155"
+    <svg :view-box.camel="'0 0 408 246'" class="mt-2 w-full" font-size="16" fill="#13241f"
          role="img" :aria-label="'Posities in cm vanaf stap 0 tot en met 6. ' + positions.map(fmt).join(' → ')"
          x-html="svg"></svg>
     <div class="text-center text-sm">Stap</div>

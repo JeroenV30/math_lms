@@ -98,11 +98,11 @@ export function babylonian({ value = 75 } = {}) {
                 ? `<rect x="2" y="8" width="${width - 4}" height="44" rx="4" fill="none" stroke="#c9b48f" stroke-dasharray="4 3"/>`
                 : '';
             this.tens(digit).forEach((t) => {
-                svg += `<path transform="translate(${t * 22} ${t % 2 === 0 ? 6 : 26})" d="M18 2 L2 12 L18 22 L12 12 Z" fill="#8a5a24"/>`;
+                svg += `<path transform="translate(${t * 22} ${t % 2 === 0 ? 6 : 26})" d="M18 2 L2 12 L18 22 L12 12 Z" fill="#92620d"/>`;
             });
             this.units(digit).forEach((u) => {
                 const p = this.unitPos(u, digit);
-                svg += `<path transform="translate(${p.x} ${p.y})" d="M0 0 H12 L7 7 V20 H5 V7 Z" fill="#8a5a24"/>`;
+                svg += `<path transform="translate(${p.x} ${p.y})" d="M0 0 H12 L7 7 V20 H5 V7 Z" fill="#92620d"/>`;
             });
             return svg;
         },

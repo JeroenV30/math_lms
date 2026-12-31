@@ -2,7 +2,8 @@
 export function setupFigureViewer(root = document) {
     if (!window.HTMLDialogElement?.prototype.showModal) return;
 
-    for (const image of root.querySelectorAll('article figure.figure > img')) {
+    for (const image of root.querySelectorAll('figure.figure > img')) {
+        if (image.closest('button, a, label')) continue;
         const open = document.createElement('button');
         open.type = 'button';
         open.className = 'figure-open';
@@ -10,7 +11,21 @@ export function setupFigureViewer(root = document) {
         const label = document.createElement('span');
         label.textContent = 'Vergroten';
         image.before(open);
-        open.append(image, label);
+        if (image.getAttribute('src').endsWith('.svg')) {
+            const scroll = document.createElement('span');
+            scroll.className = 'figure-scroll';
+            scroll.append(image);
+            open.addEventListener('keydown', event => {
+                if (!['ArrowLeft', 'ArrowRight'].includes(event.key) || scroll.scrollWidth <= scroll.clientWidth) return;
+                event.preventDefault();
+                scroll.scrollBy(event.key === 'ArrowRight' ? 100 : -100, 0);
+            });
+            open.append(scroll);
+            label.className = 'figure-action';
+        } else {
+            open.append(image);
+        }
+        open.append(label);
         open.addEventListener('click', () => showFigure(image));
     }
 }

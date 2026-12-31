@@ -3,7 +3,7 @@
     <template x-if="valid">
         <div>
             <div class="text-sm font-medium">Radiale snelheid (km/s)</div>
-            <svg :view-box.camel="'0 0 350 297'" class="w-full" font-size="16" fill="#334155" role="img"
+            <svg :view-box.camel="'0 0 350 297'" class="w-full" font-size="16" fill="#13241f" role="img"
                  :aria-label="count + ' waarnemingen. De helling is ' + Math.round(slope) + ' km/s per Mpc.'">
                 <path d="M56 22H328 M56 67H328 M56 112H328 M56 157H328 M56 247H328 M124 22V247 M192 22V247 M260 22V247 M328 22V247" stroke="#cbd5e1"/>
                 <path d="M56 22V247 M56 202H328" stroke="#475569" stroke-width="1.5"/>

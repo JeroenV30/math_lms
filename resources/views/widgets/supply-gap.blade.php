@@ -17,13 +17,13 @@
                         </div>
                         <div class="flex h-4 overflow-hidden rounded-sm" aria-hidden="true">
                             <div class="bg-[#226335]" :style="{width: wind / demand * 100 + '%'}"></div>
-                            <div class="bg-[#204bad]" :style="{width: option.battery / demand * 100 + '%'}"></div>
+                            <div class="bg-[var(--widget-accent)]" :style="{width: option.battery / demand * 100 + '%'}"></div>
                             <div class="bg-[#70429c]" :style="{width: option.imported / demand * 100 + '%'}"></div>
                             <div class="bg-danger" :style="{width: option.gap / demand * 100 + '%'}"></div>
                         </div>
                         <dl class="grid grid-cols-2 gap-1 text-xs">
                             <div class="text-[#226335]"><dt>Wind</dt><dd x-text="fmt(wind) + ' MW'"></dd></div>
-                            <div class="text-[#204bad]"><dt>Batterij</dt><dd x-text="fmt(option.battery) + ' MW'"></dd></div>
+                            <div class="text-[color:var(--widget-accent)]"><dt>Batterij</dt><dd x-text="fmt(option.battery) + ' MW'"></dd></div>
                             <div class="text-[#70429c]"><dt>Invoer</dt><dd x-text="fmt(option.imported) + ' MW'"></dd></div>
                             <div class="text-danger"><dt>Tekort</dt><dd x-text="fmt(option.gap) + ' MW'"></dd></div>
                         </dl>

@@ -9,7 +9,7 @@
                 <div>
                     <div class="mb-1 text-xs text-muted" x-text="n - 1"></div>
                     <div class="grid h-10 place-items-center rounded-sm border text-base"
-                         :class="position === n - 1 ? 'border-[#204bad] bg-[#204bad] text-white' : 'border-line-strong bg-mist'"
+                         :class="position === n - 1 ? 'border-[var(--widget-accent)] bg-[var(--widget-accent)] text-white' : 'border-line-strong bg-mist'"
                          x-text="n <= count ? '●' : '□'"></div>
                     <div class="mt-1 h-4 text-xs font-bold text-accent" x-text="position === n - 1 ? '▲' : ''"></div>
                 </div>

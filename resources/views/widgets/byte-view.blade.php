@@ -11,7 +11,7 @@
                                     @click="toggle(weight)">
                                 <span class="block py-1 text-xs" x-text="weight"></span>
                                 <span class="block rounded-sm border py-1.5 text-lg font-semibold"
-                                      :class="bit(weight) ? 'border-[#204bad] bg-[#204bad] text-white' : 'border-line bg-white text-ink'"
+                                      :class="bit(weight) ? 'border-[var(--widget-accent)] bg-[var(--widget-accent)] text-white' : 'border-line bg-white text-ink'"
                                       x-text="bit(weight)"></span>
                             </button>
                         </template>

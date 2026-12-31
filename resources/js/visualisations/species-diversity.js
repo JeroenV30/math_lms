@@ -13,9 +13,9 @@ export function speciesDiversity() {
         get percent() { return formatter.format(this.different); },
         get marks() {
             const shapes = [
-                '<circle r="6" fill="#204bad"/>',
+                '<circle r="6" fill="var(--widget-accent)"/>',
                 '<rect x="-5.5" y="-5.5" width="11" height="11" fill="#08665d"/>',
-                '<path d="M0 -7L7 6H-7Z" fill="#98421d"/>',
+                '<path d="M0 -7L7 6H-7Z" fill="#92620d"/>',
                 '<path d="M0 -7L7 0L0 7L-7 0Z" fill="#763690"/>',
             ];
             let i = 0;

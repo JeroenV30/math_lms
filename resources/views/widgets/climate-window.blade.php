@@ -3,10 +3,10 @@
     <template x-if="valid">
         <div>
             <div class="flex flex-wrap gap-x-4 gap-y-1 text-sm">
-                <span class="font-semibold text-[#3855ad]">Jaarafwijking (°C)</span>
+                <span class="font-semibold text-[#1c5e9e]">Jaarafwijking (°C)</span>
                 <span class="font-semibold text-[#a94512]">Geselecteerd gemiddelde</span>
             </div>
-            <svg :view-box.camel="'0 0 386 216'" class="mt-2 w-full" font-size="16" fill="#334155" role="img"
+            <svg :view-box.camel="'0 0 386 216'" class="mt-2 w-full" font-size="16" fill="#13241f" role="img"
                  :aria-label="'Jaarafwijkingen van ' + first + ' tot en met ' + last + '. Gemiddelde voor ' + label + ' is ' + temperature" x-html="svg"></svg>
             <fieldset x-id="['period']" class="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm">
                 <legend class="mb-1">Aantal jaren</legend>

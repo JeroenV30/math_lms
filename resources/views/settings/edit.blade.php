@@ -35,7 +35,7 @@
 
         <section class="card mt-6 p-6" aria-labelledby="voice-title" x-data="voiceSettings()">
             <p id="voice-title" class="text-sm font-semibold text-ink">Voorlezen</p>
-            <p class="mt-1 text-sm text-muted">Kies Voorlezen bovenaan een les om de tekst en formules te beluisteren. De beschikbare stemmen hangen af van je browser.</p>
+            <p class="mt-1 text-sm text-muted">Kies ‘Lees voor’ bovenaan een les om de tekst en formules te beluisteren. De beschikbare stemmen hangen af van je browser.</p>
             <template x-if="supported">
                 <div>
                     <label for="voice" class="mt-4 block text-sm text-ink">Stem</label>

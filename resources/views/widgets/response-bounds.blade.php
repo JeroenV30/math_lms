@@ -12,14 +12,14 @@
             </label>
             <div>
                 <div class="flex h-7 overflow-hidden rounded-sm" aria-hidden="true">
-                    <div class="bg-[#204bad]" :style="{width: segments[0]}"></div>
-                    <div class="bg-[#204bad]/45" :style="{width: segments[1]}"></div>
-                    <div class="bg-[#98421d]/45" :style="{width: segments[2]}"></div>
-                    <div class="bg-[#98421d]" :style="{width: segments[3]}"></div>
+                    <div class="bg-[var(--widget-accent)]" :style="{width: segments[0]}"></div>
+                    <div class="bg-[var(--widget-accent)]/45" :style="{width: segments[1]}"></div>
+                    <div class="bg-[#92620d]/45" :style="{width: segments[2]}"></div>
+                    <div class="bg-[#92620d]" :style="{width: segments[3]}"></div>
                 </div>
                 <div class="mt-2 flex flex-wrap justify-between gap-x-3 text-xs">
-                    <span class="text-[#204bad]" x-text="'Ja · ' + (positive + extra)"></span>
-                    <span class="text-[#98421d]" x-text="'Nee · ' + (n - positive - extra)"></span>
+                    <span class="text-[color:var(--widget-accent)]" x-text="'Ja · ' + (positive + extra)"></span>
+                    <span class="text-[#92620d]" x-text="'Nee · ' + (n - positive - extra)"></span>
                 </div>
                 <p x-show="missing > 0" class="mt-1 text-xs">De lichte delen zijn de veronderstelde antwoorden.</p>
             </div>

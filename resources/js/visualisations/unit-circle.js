@@ -17,12 +17,12 @@ export function unitCircle({ angle = 30 } = {}) {
         get svg() {
             const cx = 220, cy = 205, r = 150;
             const x = cx + r * this.cosine, y = cy - r * this.sine;
-            return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#f8fafc" stroke="#616e7c"/>`
-                + `<path d="M 40 ${cy} H 405 M ${cx} 25 V 385" fill="none" stroke="#616e7c"/>`
-                + `<path d="M ${cx} ${cy} L ${x} ${cy} L ${x} ${y} Z" fill="#eef2ff" stroke="#3b5bdb" stroke-width="2"/>`
-                + `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#1f2933" stroke-width="2"/>`
-                + `<circle cx="${x}" cy="${y}" r="5" fill="#6741d9"/>`
-                + `<g font-family="sans-serif" font-size="13" fill="#1f2933">`
+            return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="#f8fafc" stroke="#4a5d56"/>`
+                + `<path d="M 40 ${cy} H 405 M ${cx} 25 V 385" fill="none" stroke="#4a5d56"/>`
+                + `<path d="M ${cx} ${cy} L ${x} ${cy} L ${x} ${y} Z" fill="#eef2ff" stroke="var(--widget-accent)" stroke-width="2"/>`
+                + `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="#13241f" stroke-width="2"/>`
+                + `<circle cx="${x}" cy="${y}" r="5" fill="#5e2a66"/>`
+                + `<g font-family="sans-serif" font-size="13" fill="#13241f">`
                 + `<text x="410" y="210">x</text><text x="226" y="24">y</text>`
                 + `<text x="372" y="225">1</text><text x="57" y="225">−1</text>`
                 + `<text x="228" y="56">1</text><text x="228" y="361">−1</text>`

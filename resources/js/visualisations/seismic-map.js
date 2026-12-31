@@ -31,7 +31,7 @@ export function seismicMap({ a, b, c, factor } = {}) {
         },
         get map() {
             let arcs = '', dots = '';
-            const colors = ['#204bad', '#9c4110', '#007268'];
+            const colors = ['#1c5e9e', '#9c4110', '#007268'];
             const bar = 10 ** Math.floor(Math.log10(80 / scale));
             const length = [5, 2, 1].find(n => n * bar * scale <= 80) * bar;
             for (let i = 0; i < (this.third ? 3 : 2); i++) {
@@ -46,7 +46,7 @@ export function seismicMap({ a, b, c, factor } = {}) {
                 arcs += `<circle ${pos} r="${radii[i] * scale}" fill="none" stroke="${colors[i]}" stroke-width="2"/>`;
                 dots += `<circle ${pos} r="4" fill="${colors[i]}"/><text x="${x + 7}" y="${y - 6}" fill="${colors[i]}" stroke="white" stroke-width="3" paint-order="stroke">${'ABC'[i]}</text>`;
             }
-            return arcs + dots + `<path d="M22 339v5h${length * scale}v-5" fill="none" stroke="#334155" stroke-width="2"/>
+            return arcs + dots + `<path d="M22 339v5h${length * scale}v-5" fill="none" stroke="#13241f" stroke-width="2"/>
                 <text x="22" y="334">${fmt(length)} km</text>`;
         },
     };

@@ -163,8 +163,7 @@
 
     :root[data-theme='dark'] img[src$='.svg'] {
         background-color: #ffffff;
-        border-radius: 0.5rem;
-        padding: 0.5rem;
+        border-radius: 3px;
     }
 
     :root[data-theme='dark'] .figure img:not([src$='.svg']) {
@@ -376,7 +375,33 @@
         @apply block w-full cursor-zoom-in rounded-lg;
     }
 
-    .figure-open span {
+    .figure-open .figure-scroll {
+        display: block;
+        overflow-x: auto;
+        overscroll-behavior-x: contain;
+        scrollbar-width: thin;
+    }
+
+    .figure-open:has(.figure-scroll) {
+        container-type: inline-size;
+    }
+
+    @container (width < 34rem) {
+        .figure-scroll img {
+            min-width: 34rem;
+            max-height: none;
+            height: auto;
+        }
+
+        .figure-action::before {
+            content: 'Schuif opzij of ';
+        }
+
+        .figure-action { text-transform: lowercase; }
+        .figure-action::first-letter { text-transform: uppercase; }
+    }
+
+    .figure-open > span:last-child {
         @apply mt-2 inline-block font-sans text-xs font-medium text-accent underline underline-offset-2;
     }
 
@@ -695,6 +720,7 @@
     /* ---------- Widgets ---------- */
 
     .widget {
+        --widget-accent: var(--vak, #1c5e9e);
         @apply my-8 rounded-xl border border-line bg-paper font-sans;
     }
 

@@ -13,11 +13,11 @@
         @endif
 
         @foreach ($groups as $letter => $entries)
-            <section data-group id="letter-{{ $letter }}" class="mt-12 scroll-mt-24">
+            <section data-group id="letter-{{ $letter }}" class="mt-12">
                 <h2 class="border-b border-line pb-2 font-serif text-2xl font-semibold text-ink">{{ $letter }}</h2>
                 <dl class="divide-y divide-line">
                     @foreach ($entries as $entry)
-                        <div data-entry id="{{ \Illuminate\Support\Str::slug($entry['term']) }}" class="grid scroll-mt-24 gap-1 py-4 sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-6">
+                        <div data-entry id="{{ \Illuminate\Support\Str::slug($entry['term']) }}" class="grid gap-1 py-4 sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-6">
                             <dt class="font-semibold text-ink">{!! $markdown->inline($entry['term']) !!}</dt>
                             <dd>
                                 <p class="font-serif text-ink-soft">{!! $markdown->inline($entry['definition']) !!}</p>

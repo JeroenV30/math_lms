@@ -35,8 +35,8 @@ export function ionisation({ pairs = '' } = {}) {
             });
             this.columns.forEach((column, i) => {
                 const [a, b] = column.energies.map(y);
-                out += `<rect x="${x(i) - 13}" y="${a}" width="12" height="${220 - a}" rx="2" fill="#3b5bdb"/>
-                        <rect x="${x(i) + 1}" y="${b}" width="12" height="${220 - b}" fill="#9c571b"/>`;
+                out += `<rect x="${x(i) - 13}" y="${a}" width="12" height="${220 - a}" rx="2" fill="var(--widget-accent)"/>
+                        <rect x="${x(i) + 1}" y="${b}" width="12" height="${220 - b}" fill="#92620d"/>`;
             });
             return out;
         },

@@ -22,7 +22,7 @@
                                     <span x-text="value"></span>
                                 </div>
                                 <div class="mt-1 h-3 overflow-hidden rounded-sm bg-line" aria-hidden="true">
-                                    <div class="h-full" :class="index ? 'bg-[#98421d]' : 'bg-[#204bad]'" :style="{width: (value / 12 * 100) + '%'}"></div>
+                                    <div class="h-full" :class="index ? 'bg-[#92620d]' : 'bg-[#1c5e9e]'" :style="{width: (value / 12 * 100) + '%'}"></div>
                                 </div>
                             </div>
                         </template>

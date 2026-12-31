@@ -19,7 +19,7 @@
                             <strong x-text="fmt(group.value)"></strong>
                         </div>
                         <div class="h-5 overflow-hidden rounded-sm bg-mist" aria-hidden="true">
-                            <div class="h-full" :style="{width: group.width, backgroundColor: group.label === 'A' ? '#204bad' : '#08665d'}"></div>
+                            <div class="h-full" :style="{width: group.width, backgroundColor: group.label === 'A' ? '#1c5e9e' : '#08665d'}"></div>
                         </div>
                     </div>
                 </template>

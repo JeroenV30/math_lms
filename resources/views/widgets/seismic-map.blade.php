@@ -6,9 +6,9 @@
                 <label class="inline-flex items-center gap-2"><input type="checkbox" x-model="third">Station C tonen</label>
                 <label class="inline-flex items-center gap-2"><input type="checkbox" x-model="bands">Foutmarges tonen</label>
             </div>
-            <svg :view-box.camel="'0 0 372 356'" class="mx-auto w-full max-w-sm" font-size="16" font-weight="600" fill="#334155"
+            <svg :view-box.camel="'0 0 372 356'" class="mx-auto w-full max-w-sm" font-size="16" font-weight="600" fill="#13241f"
                  role="img" aria-label="Afstandscirkels rond de stations op de kaart. Het noorden ligt boven.">
-                <path d="M344 48V19L337 29M344 19L351 29" stroke="#334155" stroke-width="2" fill="none"/>
+                <path d="M344 48V19L337 29M344 19L351 29" stroke="#13241f" stroke-width="2" fill="none"/>
                 <text x="344" y="66" text-anchor="middle">N</text>
                 <g x-html="map"></g>
             </svg>

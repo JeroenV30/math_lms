@@ -139,6 +139,11 @@ Soorten: `history` (historisch kader), `definition`, `theory`, `example`
 
 `![Alt-tekst](/images/history/ishango.jpg "Bijschrift — bron, licentie")`
 
+Teken eigen SVG’s met inkt `#13241F`, het accent van de vakfamilie uit `content/domains.json` en oker `#92620D`.
+Behoud betekenisvolle kleuren bij bijvoorbeeld water of een legenda. Onderscheid reeksen ook met tekst, lijnstijlen of vormen.
+Gebruik minimaal 14 px voor labels bij een viewBox van 600 breed en schaal de letters evenredig mee bij een bredere figuur.
+Controleer de figuur op de mobiele weergave van 544 px binnen het schuifbare kader.
+
 Een afbeelding met titel wordt een `<figure>` met bijschrift. Gebruik alleen eigen
 SVG-diagrammen of afbeeldingen met een vrije licentie (publiek domein, CC0, CC BY,
 CC BY-SA) en zet maker + licentie in het bijschrift. Registreer elke externe

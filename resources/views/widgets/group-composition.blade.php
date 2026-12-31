@@ -13,12 +13,12 @@
                         <strong x-text="'Uitkomst ' + fmt(group.average) + '%'"></strong>
                     </p>
                     <div class="flex h-4 overflow-hidden rounded-sm" aria-hidden="true">
-                        <div class="bg-[#204bad]" :style="{width: (100 - group.share) + '%'}"></div>
-                        <div class="bg-[#98421d]" :style="{width: group.share + '%'}"></div>
+                        <div class="bg-[#1c5e9e]" :style="{width: (100 - group.share) + '%'}"></div>
+                        <div class="bg-[#92620d]" :style="{width: group.share + '%'}"></div>
                     </div>
                     <div class="mt-1 flex flex-wrap justify-between gap-x-2 text-xs">
-                        <span class="text-[#204bad]" x-text="'Deelgroep 1 · ' + fmt(100 - group.share) + '%'"></span>
-                        <span class="text-[#98421d]" x-text="'Deelgroep 2 · ' + fmt(group.share) + '%'"></span>
+                        <span class="text-[#1c5e9e]" x-text="'Deelgroep 1 · ' + fmt(100 - group.share) + '%'"></span>
+                        <span class="text-[#92620d]" x-text="'Deelgroep 2 · ' + fmt(group.share) + '%'"></span>
                     </div>
                 </div>
             </template>
