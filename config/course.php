@@ -77,11 +77,7 @@ return [
 
     'review_session_size' => 10,
 
-    'review_mix' => [
-        'weak' => 0.60,
-        'normal' => 0.25,
-        'random' => 0.15,
-    ],
+    'review_per_topic' => 3,
 
     'weak_threshold' => 70,
 

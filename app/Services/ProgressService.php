@@ -189,6 +189,25 @@ class ProgressService
         return ['module' => $module, 'lesson' => $lesson, 'read' => $module->lessons->count() - $unread->count()];
     }
 
+    public function courseProgress(): array
+    {
+        $modules = $this->content->availableModules();
+        $readByModule = LessonProgress::whereNotNull('completed_at')->get()->groupBy('module_id');
+        $passedIds = ModuleProgress::whereIn('status', [ModuleProgress::COMPLETED, ModuleProgress::MASTERED])->pluck('module_id');
+        $read = $lessons = $passed = $quizzes = 0;
+        foreach ($modules as $module) {
+            $lessons += $module->lessons->count();
+            $read += $module->lessons->pluck('slug')->intersect($readByModule->get($module->id, collect())->pluck('lesson_slug'))->count();
+            if ($this->content->hasQuiz($module)) {
+                $quizzes++;
+                $passed += (int) $passedIds->contains($module->id);
+            }
+        }
+        $percentage = 100 * ($read + $passed) / max(1, $lessons + $quizzes);
+
+        return compact('read', 'lessons', 'passed', 'quizzes', 'percentage');
+    }
+
     public function dashboard(): array
     {
         $progress = $this->all();
@@ -201,7 +220,7 @@ class ProgressService
             'total_modules' => $total,
             'started' => $started,
             'completed' => $completed,
-            'percentage' => $total > 0 ? (int) round($completed / $total * 100) : 0,
+            ...$this->courseProgress(),
             'continue' => $this->continueTarget(),
             'mastery' => $mastery,
             'strongest' => $mastery->sortByDesc('score')->first(),

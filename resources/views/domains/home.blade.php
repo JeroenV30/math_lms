@@ -6,32 +6,49 @@
     <x-page-header level="map" :domain="null"
                    :eyebrow="$page['eyebrow'] ?? null"
                    :title="$page['title'] ?? 'Wat wil je leren?'"
-                   :intro="$page['intro'] ?? null" />
+                   :intro="$steps ? null : ($page['intro'] ?? null)" />
 
     <div class="container-page mt-10">
-        <section class="card mb-6 flex flex-wrap items-center justify-between gap-5 p-5 sm:p-6" aria-label="Mijn Leerhuis">
-            @if ($resume)
-                <div class="min-w-0 flex-1 basis-64">
-                    <p class="eyebrow">Verder leren · {{ $resume['domain']['name'] }}</p>
-                    <a class="mt-2 block font-serif text-xl font-semibold text-ink hover:underline" href="{{ $resume['url'] }}">{{ $resume['title'] }}</a>
-                    <p class="mt-1 text-sm text-muted">{{ $resume['module']->title }}</p>
-                </div>
-            @else
-                <div>
-                    <h2 class="font-serif text-xl font-semibold">Mijn Leerhuis</h2>
-                    <p class="mt-1 text-sm text-muted">Je dagprogramma, voortgang en bewaarde lessen.</p>
-                </div>
-            @endif
-            <div class="flex flex-wrap gap-2">
-                @if ($resume)<a href="{{ $resume['url'] }}" class="btn btn-primary">Ga verder →</a>@endif
-                <a class="btn btn-secondary" href="{{ route('study.index') }}">Mijn Leerhuis</a>
+        @if ($steps)
+            <div class="mb-6 grid gap-5 lg:grid-cols-3">
+                <section class="card min-w-0 p-5 sm:p-7 lg:col-span-2" aria-labelledby="plan">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <h2 class="section-title" id="plan">Vandaag leren</h2>
+                        <nav class="flex flex-wrap gap-1" aria-label="Beschikbare tijd">
+                            @foreach ([15, 30, 60] as $duration)
+                                <a class="btn {{ $minutes === $duration ? 'btn-primary' : 'btn-secondary' }}" href="{{ route('home', ['minuten' => $duration]) }}" @if ($minutes === $duration) aria-current="true" @endif>{{ $duration }} min</a>
+                            @endforeach
+                        </nav>
+                    </div>
+                    <ol class="mt-5 divide-y divide-line border-t border-line">
+                        @foreach ($steps as $step)
+                            <li><a href="{{ $step['url'] }}" class="flex items-center justify-between gap-3 py-4 hover:text-accent">
+                                <span class="font-medium">{{ $step['label'] }}</span>
+                                <span class="shrink-0 text-sm text-muted">{{ $step['minutes'] }} min →</span>
+                            </a></li>
+                        @endforeach
+                    </ol>
+                    <p class="text-sm text-muted">De tijden zijn een richtlijn. Je programma verandert mee met je laatste pogingen.</p>
+                </section>
+                <section class="card min-w-0 p-5 sm:p-7">
+                    <p class="eyebrow">Deze week</p>
+                    <p class="mt-3 font-serif text-4xl font-semibold tabular-nums">{{ $thisWeek }}@if ($goal)<span class="text-muted"> / {{ $goal }}</span>@endif</p>
+                    <p class="mt-2 text-sm text-muted">Nieuwe lessen afgerond sinds maandag</p>
+                    @if ($goal)
+                        <div class="progress-track mt-4 h-2"><div class="progress-bar" style="width: {{ min(100, 100 * $thisWeek / $goal) }}%"></div></div>
+                        @if ($thisWeek >= $goal)<p class="mt-2 text-sm text-success">Weekdoel bereikt</p>@endif
+                    @endif
+                    <a href="{{ route('settings.edit') }}#weekly_goal" class="link mt-4 inline-block text-sm">Weekdoel {{ $goal ? 'wijzigen' : 'instellen' }}</a>
+                </section>
             </div>
-        </section>
+
+            <a href="{{ route('study.index') }}" class="btn btn-secondary mb-6">Mijn Leerhuis →</a>
+        @endif
         @if ($reviews->isNotEmpty())
             <section class="card mb-8 p-5" aria-labelledby="reviews-title">
                 <h2 id="reviews-title" class="eyebrow">Vandaag herhalen</h2>
                 <p class="mt-1 text-sm text-ink-soft">
-                    {{ $reviews->sum() }} {{ $reviews->sum() === 1 ? 'oefening staat' : 'oefeningen staan' }} klaar, zodat oudere stof blijft hangen.
+                    {{ $reviews->sum() }} {{ $reviews->sum() === 1 ? 'oefening' : 'oefeningen' }} over {{ $reviewTopics }} {{ $reviewTopics === 1 ? 'onderwerp' : 'onderwerpen' }}
                 </p>
                 <ul class="mt-4 flex flex-wrap gap-2">
                     @foreach ($reviews as $id => $count)

@@ -21,7 +21,7 @@ class StudyTest extends TestCase
     public function test_resume_tracks_the_actual_lesson_and_week_goal(): void
     {
         $this->useFixtureContent();
-        $this->get('/')->assertOk()->assertDontSee('Ga verder');
+        $this->get('/')->assertOk()->assertDontSee('Vandaag leren');
         $this->post('/instellingen', ['weekly_goal' => 3])->assertRedirect();
         $this->get(self::LESSON)->assertOk();
         $this->get('/kennis/wiskunde/cursus/tellen/toets')->assertOk();
@@ -30,7 +30,7 @@ class StudyTest extends TestCase
         $this->get('/')->assertSee('Acht schapen');
         $this->post(self::LESSON.'/gelezen')->assertRedirect();
         $this->get('/')->assertSee('Vermenigvuldigen');
-        $this->get('/mijn-leerhuis?minuten=15')->assertOk()->assertViewHas('goal', 3)
+        $this->get('/?minuten=15')->assertOk()->assertViewHas('goal', 3)
             ->assertViewHas('thisWeek', 1)->assertViewHas('steps', fn ($steps) => array_sum(array_column($steps, 'minutes')) === 15);
         $this->post('/kennis/wiskunde/cursus/tellen/les/theorie/gelezen');
         $this->get('/')->assertSee('Hoofdstuktoets');
@@ -96,7 +96,7 @@ class StudyTest extends TestCase
         $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '407'])->assertOk();
         TopicMastery::where('topic', 'multiplication')->update(['next_review_at' => now()->subMinute()]);
         foreach ([15, 30, 60] as $minutes) {
-            $view = $this->get('/mijn-leerhuis?minuten='.$minutes)->assertOk()->assertViewHas('thisWeek', 0);
+            $view = $this->get('/?minuten='.$minutes)->assertOk()->assertViewHas('thisWeek', 0);
             $steps = $view->viewData('steps');
             $this->assertCount(3, $steps);
             $this->assertSame($minutes, array_sum(array_column($steps, 'minutes')));

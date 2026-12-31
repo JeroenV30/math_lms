@@ -17,6 +17,8 @@ class DomainController extends Controller
     public function home(DomainService $domains, StudyService $study): View
     {
         $visible = $study->visible();
+        $minutes = request()->integer('minuten');
+        $minutes = in_array($minutes, [15, 30, 60], true) ? $minutes : 30;
 
         return view('domains.home', [
             'page' => $domains->overview()['home'] ?? [],
@@ -25,19 +27,18 @@ class DomainController extends Controller
                 'domains' => $domains->inSection($section['id']),
             ])->filter(fn (array $section) => $section['domains']->isNotEmpty())->values(),
             'domains' => $domains->all(),
-            // Herhalingen van vandaag, per domein: wie meer domeinen volgt, ziet ze hier bij elkaar.
-            'reviews' => $study->reviews($visible),
-            'resume' => $study->resume($visible),
+            ...$study->program($visible, $minutes),
         ]);
     }
 
     /**
      * Kaart van menselijke kennis: alle kennisdomeinen.
      */
-    public function index(DomainService $domains): View
+    public function index(DomainService $domains, StudyService $study): View
     {
         return view('domains.index', [
             'section' => $domains->section('kennis'),
+            'overview' => $study->overview($study->visible()->filter(fn ($domain) => $domains->sectionOf($domain) === 'kennis')),
             'domains' => $domains->inSection('kennis'),
         ]);
     }
@@ -45,10 +46,11 @@ class DomainController extends Controller
     /**
      * De toepassingen, per groep (SubCode, Persoonlijk).
      */
-    public function applications(DomainService $domains): View
+    public function applications(DomainService $domains, StudyService $study): View
     {
         return view('domains.applications', [
             'section' => $domains->section('toepassingen'),
+            'overview' => $study->overview($study->visible()->where('section', 'toepassingen')),
             'groups' => $domains->groups('toepassingen'),
         ]);
     }

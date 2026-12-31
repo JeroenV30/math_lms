@@ -15,9 +15,8 @@ use Random\Randomizer;
 /**
  * Selecteert herhalingsvragen (spaced repetition).
  *
- * Onderwerpen waarvan next_review_at verstreken is komen terug, gemengd:
- * 60% zwakke onderwerpen, 25% normale herhaling, 15% oude willekeurige stof.
- * Zo wordt niet alleen het zwakste onderwerp eindeloos herhaald.
+ * Begin bij het zwakste onderwerp en geef elk onderwerp eerst één beurt.
+ * Een korte sessie bevat alleen vragen die echt aan de beurt zijn.
  */
 class ReviewService
 {
@@ -40,62 +39,46 @@ class ReviewService
             ->keyBy('topic');
     }
 
-    /**
-     * De herhalingsset van vandaag.
-     *
-     * @return Collection<int, array{exercise: Exercise, reason: string}>
-     */
+    public function sessionSize(int $dueTopics): int
+    {
+        return min(config('course.review_session_size'), max(0, $dueTopics) * config('course.review_per_topic'));
+    }
+
+    /** @return Collection<int, array{exercise: Exercise, reason: string, topic: string}> */
     public function session(?int $size = null): Collection
     {
-        $size ??= (int) config('course.review_session_size');
         $due = $this->dueTopics();
-
-        if ($due->isEmpty()) {
+        $limit = min($size ?? PHP_INT_MAX, $this->sessionSize($due->count()));
+        if ($limit < 1) {
             return collect();
         }
 
-        $pool = $this->pool();
-
-        if ($pool->isEmpty()) {
-            return collect();
+        $random = new Randomizer(new Mt19937(crc32(Carbon::today()->toDateString())));
+        $queues = [];
+        foreach ($random->shuffleArray($this->pool()->values()->all()) as $exercise) {
+            foreach ($exercise->topics as $topic) {
+                if ($due->has($topic)) {
+                    $queues[$topic][] = $exercise;
+                }
+            }
         }
-
-        $weakThreshold = (int) config('course.weak_threshold');
-        $weakTopics = $due->filter(fn (TopicMastery $t) => $t->score < $weakThreshold)->keys()->all();
-        $normalTopics = $due->filter(fn (TopicMastery $t) => $t->score >= $weakThreshold)->keys()->all();
-
-        $mix = config('course.review_mix');
-        $wanted = [
-            'weak' => (int) round($size * $mix['weak']),
-            'normal' => (int) round($size * $mix['normal']),
-        ];
-        $wanted['random'] = max(0, $size - $wanted['weak'] - $wanted['normal']);
-
-        // Dezelfde volgorde gedurende de dag, zodat de set niet bij elke refresh verandert.
-        $randomizer = new Randomizer(new Mt19937(crc32(Carbon::today()->toDateString())));
-        $shuffled = collect($randomizer->shuffleArray($pool->values()->all()));
-
-        $buckets = [
-            'weak' => $shuffled->filter(fn (Exercise $e) => array_intersect($e->topics, $weakTopics) !== []),
-            'normal' => $shuffled->filter(fn (Exercise $e) => array_intersect($e->topics, $normalTopics) !== []),
-            'random' => $shuffled,
-        ];
 
         $selected = collect();
-        $carry = 0;
-
-        foreach (['weak', 'normal', 'random'] as $reason) {
-            $take = $wanted[$reason] + $carry;
-            $picked = $buckets[$reason]
-                ->reject(fn (Exercise $e) => $selected->has($e->id))
-                ->take($take);
-
-            foreach ($picked as $exercise) {
-                $selected->put($exercise->id, ['exercise' => $exercise, 'reason' => $reason]);
+        for ($round = 0; $round < config('course.review_per_topic'); $round++) {
+            foreach ($due as $topic => $mastery) {
+                while (! empty($queues[$topic])) {
+                    $exercise = array_pop($queues[$topic]);
+                    if ($selected->has($exercise->id)) {
+                        continue;
+                    }
+                    $reason = $mastery->score < config('course.weak_threshold') ? 'weak' : 'normal';
+                    $selected->put($exercise->id, compact('exercise', 'reason', 'topic'));
+                    if ($selected->count() === $limit) {
+                        return $selected->values();
+                    }
+                    break;
+                }
             }
-
-            // Wat een emmer niet kan vullen, schuift door naar de volgende.
-            $carry = $take - $picked->count();
         }
 
         return $selected->values();
@@ -108,16 +91,25 @@ class ReviewService
      */
     public function dueCount(): int
     {
+        return $this->summary()['count'];
+    }
+
+    public function summary(): array
+    {
         $key = implode(':', [
-            'review-due',
+            'review-due-2',
             $this->courses->currentId() ?? CourseRegistry::DEFAULT,
             Carbon::today()->toDateString(),
-            $this->dueTopics()->count(),
+            md5(json_encode($this->dueTopics()->pluck('score', 'topic'))),
             ExerciseAttempt::query()->max('id') ?? 0,
             LessonProgress::query()->count(),
         ]);
 
-        return Cache::remember($key, Carbon::now()->addHour(), fn () => $this->session()->count());
+        return Cache::remember($key, Carbon::now()->addHour(), function () {
+            $items = $this->session();
+
+            return ['count' => $items->count(), 'topics' => $items->pluck('topic')->unique()->count()];
+        });
     }
 
     /**
@@ -138,7 +130,7 @@ class ReviewService
             ->flip();
 
         return $this->content->allExercises()
-            ->filter(fn (Exercise $e) => in_array($e->moduleId, $studiedModules, true))
+            ->filter(fn (Exercise $e) => $e->type !== 'text' && ! $e->leansOnLesson() && in_array($e->moduleId, $studiedModules, true))
             ->reject(fn (Exercise $e) => $doneToday->has($e->id));
     }
 }

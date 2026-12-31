@@ -12,11 +12,12 @@
         <section class="card p-6 lg:col-span-2" aria-labelledby="voortgang">
             <div class="flex items-baseline justify-between gap-4">
                 <h2 id="voortgang" class="eyebrow">Voortgang</h2>
-                <span class="font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['percentage'] }}%</span>
+                <span class="font-serif text-3xl font-semibold text-ink tabular-nums">{{ $stats['percentage'] > 0 && $stats['percentage'] < 1 ? '<1' : floor($stats['percentage']) }}%</span>
             </div>
             <div class="progress-track mt-4 h-2.5">
-                <div class="progress-bar" style="width: {{ max($stats['percentage'], $stats['started'] > 0 ? 1 : 0) }}%"></div>
+                <div class="progress-bar" style="width: {{ $stats['percentage'] }}%"></div>
             </div>
+            <p class="mt-3 text-sm text-muted">{{ $stats['read'] }} van {{ $stats['lessons'] }} lessen gelezen · {{ $stats['passed'] }} van {{ $stats['quizzes'] }} toetsen gehaald</p>
             <dl class="mt-4 flex flex-wrap gap-x-8 gap-y-2 text-sm text-muted">
                 <div><dt class="inline">Gestart:</dt> <dd class="inline font-medium text-ink">{{ $stats['started'] }} van {{ $stats['total_modules'] }} {{ $stats['total_modules'] === 1 ? 'module' : 'modules' }}</dd></div>
                 <div><dt class="inline">Afgerond:</dt> <dd class="inline font-medium text-ink">{{ $stats['completed'] }}</dd></div>
@@ -28,6 +29,8 @@
                     <div>
                         <p class="eyebrow">{{ $stats['started'] > 0 ? 'Ga verder' : 'Begin hier' }}</p>
                         <p class="mt-1 font-serif text-xl font-semibold text-ink">Module {{ $target['module']->id }} – {{ $target['module']->title }}</p>
+                        <p class="mt-2 text-sm text-muted">{{ $target['read'] }} van {{ $target['module']->lessons->count() }} lessen</p>
+                        <div class="progress-track my-2 h-1.5 bg-paper"><div class="progress-bar" style="width: {{ 100 * $target['read'] / max(1, $target['module']->lessons->count()) }}%"></div></div>
                         @if ($target['lesson'])
                             <p class="mt-0.5 text-sm text-muted">Les {{ $target['lesson']->position }}: {{ $target['lesson']->title }}</p>
                         @endif

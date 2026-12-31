@@ -173,6 +173,11 @@ class ContentService
         )->map(fn (array $data) => Exercise::fromArray($module->id, $data))->keyBy('id');
     }
 
+    public function hasQuiz(Module $module): bool
+    {
+        return is_file($this->modulePath($module).'/quiz.json');
+    }
+
     /**
      * @return array{title: string, intro: ?string, questions: Collection<string, Exercise>}|null
      */

@@ -242,10 +242,27 @@ class CourseFlowTest extends TestCase
         $this->get('/kennis/wiskunde')
             ->assertOk()
             ->assertSee('1 van 2 modules')
-            ->assertSee('50%')
+            ->assertSee('33%')
             ->assertSee('Vermenigvuldigen');
 
         $this->get('/kennis/wiskunde/voortgang')->assertOk()->assertSee('Correct eerste poging');
+    }
+
+    public function test_review_is_limited_to_due_topics_and_read_lessons_count(): void
+    {
+        $service = app(ReviewService::class);
+        $this->assertSame([0, 3, 9, 10, 10], array_map($service->sessionSize(...), [0, 1, 3, 4, 15]));
+        $this->post('/kennis/wiskunde/cursus/tellen/les/introductie/gelezen');
+        $this->get('/kennis/wiskunde')->assertSee('1 van 2 lessen gelezen')->assertSee('33%');
+        $this->get('/kaart')->assertSee('1 van 2 lessen gelezen');
+        $this->postJson('/kennis/wiskunde/oefening/01-001/controleer', ['answer' => '1']);
+        $this->travel(6)->hours();
+        $items = $service->session();
+        $this->assertNotEmpty($items);
+        $this->assertLessThanOrEqual(3, $items->count());
+        foreach ($items as $item) {
+            $this->assertContains('multiplication', $item['exercise']->topics);
+        }
     }
 
     public function test_review_questions_come_back_later(): void

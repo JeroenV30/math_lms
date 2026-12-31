@@ -2,7 +2,7 @@
 
 @section('content')
     <x-page-header eyebrow="Spaced repetition" title="Vandaag herhalen"
-                   intro="Oude stof komt terug voordat je die vergeet. De mix: vooral zwakke onderwerpen, wat normale herhaling en een beetje willekeurige oudere stof.">
+                   intro="Oude stof komt terug voordat je die vergeet. Je oefent de onderwerpen die aan de beurt zijn. De zwakste komen eerst.">
         @if ($dueTopics->isNotEmpty())
             <ul class="mt-6 flex flex-wrap gap-2" aria-label="Onderwerpen die aan de beurt zijn">
                 @foreach ($dueTopics as $topic)
@@ -22,7 +22,7 @@
                     <p class="mb-2 text-xs text-muted">
                         <span class="font-semibold tracking-wide text-ink uppercase">Herhalingsvraag – module {{ $module->id }}</span>
                         · {{ $module->title }}
-                        · {{ ['weak' => 'zwak onderwerp', 'normal' => 'normale herhaling', 'random' => 'oudere stof'][$item['reason']] }}
+                        · {{ ['weak' => 'zwak onderwerp', 'normal' => 'normale herhaling'][$item['reason']] }}
                     </p>
                     @include('exercises.card', ['exercise' => $item['exercise'], 'context' => 'review', 'state' => null])
                 </div>

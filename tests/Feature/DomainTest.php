@@ -95,7 +95,7 @@ class DomainTest extends TestCase
             ->assertOk()
             ->assertSee('Kaart van menselijke kennis')
             ->assertSee('in voorbereiding')
-            ->assertSee('beschikbaar')
+            ->assertDontSee('>beschikbaar</span>', false)
             // De kaart toont alleen kennisdomeinen; toepassingen staan op hun eigen pagina (wel in de zijbalk).
             ->assertDontSee('De regeling voor speur- en ontwikkelingswerk.');
     }
