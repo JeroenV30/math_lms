@@ -20,7 +20,7 @@ Twee lezers zeggen respectievelijk ‘De wereld komt van God’ en ‘De wereld 
 Met de tweede premisse is de stap naar de conclusie geldig. Nu kun je de werkelijke vraag aanwijzen. Waarom zou afhankelijkheid een eerste moment vereisen? Beide lezers kunnen het over God eens zijn en uiteenlopen over die vraag.
 :::
 
-{{ exercise: 03-001 }}
+{{ exercise: 03-034 }}
 
 ## Waarom een bewijs iets verandert
 
@@ -28,7 +28,7 @@ Maimonides vergelijkt passages over de schepping met passages waarin God lichame
 
 Met *demonstratie* bedoelen de denkers in deze module een bewijs dat kennis kan opleveren. Hoe meer zo'n bewijs van een aanvechtbare premisse afhangt, hoe minder reden het geeft om een vertrouwde uitleg te herzien. Een sluitende vorm is een begin. Je hebt ook redenen nodig om de uitgangspunten te aanvaarden. De mogelijkheid dat de lezer bij een denkfout uitkomt, geldt zowel voor de filosoof als voor de uitlegger van de Schrift.
 
-{{ exercise: 03-002 }}
+{{ exercise: 03-035 }}
 
 ## Waarom deze drie steden?
 

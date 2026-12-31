@@ -28,7 +28,7 @@ Een cursusleider noemt een regel en trekt daaruit een conclusie.
 Bij een eerste lezing streep je de herhaling van ‘lesgeven in lokaal 4’ aan. Daarna vraag je waarop P1 betrekking heeft. Noor behoort volgens P2 tot de groep waarvoor de regel geldt. Daardoor kun je P1 toepassen op precies de persoon uit P2. Vervang je P1, P2 en C door drie onafhankelijke letters, dan gaat die verbinding verloren. Wil je haar behouden, dan moet je de algemene regel en de naam Noor uit elkaar houden.
 :::
 
-{{ exercises: 05-001 }}
+{{ exercises: 05-033 }}
 
 ## Wanneer mag je ‘dus’ zeggen?
 

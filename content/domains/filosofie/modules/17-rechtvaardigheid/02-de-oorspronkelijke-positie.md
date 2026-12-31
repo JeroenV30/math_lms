@@ -8,7 +8,7 @@ Stel dat de bewoners het reglement vaststellen voordat zij weten welke woning zi
 
 De *oorspronkelijke positie* is Rawls' model van een billijke uitgangssituatie voor de keuze van rechtvaardigheidsbeginselen. De positie is een gedachte-experiment. Er hoeft geen moment in de geschiedenis te zijn waarop burgers werkelijk zo bijeenkwamen of hun handtekening zetten. Het model helpt te onderzoeken welke redenen burgers als vrije en gelijke personen aan elkaar zouden kunnen geven. De inzet gaat verder dan het beheer van een lift. Het gaat om beginselen voor instituties die rechten, kansen en economische vooruitzichten over een leven mede bepalen (*A Theory of Justice*, §§3–4).
 
-{{ exercises: 17-001 }}
+{{ exercises: 17-034 }}
 
 ## Wat de sluier weglaat en wat de deelnemers weten
 
@@ -28,7 +28,7 @@ C. Het aangevoerde persoonlijke voordeel kan bij een keuze onder de sluier geen 
 De conclusie sluit die specifieke reden uit. Misschien kan iemand een algemene reden geven, zoals een empirisch onderbouwde verbetering van de kwaliteit van opleidingen. Dan moet je die reden afzonderlijk onderzoeken en nagaan wat de voorrang voor alle kandidaten doet.
 :::
 
-{{ exercises: 17-002, 17-003 }}
+{{ exercises: 17-035, 17-003 }}
 
 ## Van billijke voorwaarden naar een beginsel
 

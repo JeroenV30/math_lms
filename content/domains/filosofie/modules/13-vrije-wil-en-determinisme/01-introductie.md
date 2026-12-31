@@ -25,7 +25,7 @@ C. De voorzitter kan moreel worden aangesproken op de bevestiging van het beslui
 P2 en P3 vragen om eigen bewijs. Misschien zag de voorzitter een verwisseld dossier of bewoog een ander haar hand. Het logboek levert een aanwijzing voor P1 en laat die mogelijkheden open. Met P3 verschijnt bovendien een filosofische vraag: welke vorm van controle zou voldoende zijn in dit geval?
 :::
 
-{{ exercises: 13-001, 13-002 }}
+{{ exercises: 13-034, 13-002 }}
 
 ## Waarom een wereldbeeld ertoe doet
 

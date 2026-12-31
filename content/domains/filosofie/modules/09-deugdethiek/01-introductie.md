@@ -24,7 +24,7 @@ C. De vinder bezit de deugd van eerlijkheid.
 Als beide premissen waar zijn, volgt de conclusie. Maar iemand kan denken dat er cameratoezicht is en alleen daarom teruggeven wat die anders zou houden. In dat geval blijft P1 waar en biedt P2 geen goede algemene regel. Een voorzichtiger oordeel luidt dat de daad enige aanwijzing kan geven voor eerlijkheid. Om de kracht van die aanwijzing te bepalen, onderzoek je de omstandigheden en de reden van de handelende persoon.
 :::
 
-{{ exercise: 09-001 }}
+{{ exercise: 09-033 }}
 
 ## Welke reden krijgt voorrang?
 
@@ -32,7 +32,7 @@ Neem een andere situatie. Je ontdekt dat je tijdens een vergadering een collega 
 
 In deze module gebruik je deugdentaal om zulke redenen te onderzoeken. Aristoteles helpt je vragen welk karakter zich door herhaalde keuzes vormt en welk oordeel een situatie verdient. De aan Confucius toegeschreven gesprekken in de *Lunyu* helpen je zien wat een gedeelde vorm, zoals een openbare verontschuldiging, in een relatie kan uitdrukken. Rosalind Hursthouse onderzoekt hoe begrippen als eerlijkheid en rechtvaardigheid richting geven aan een besluit. Je houdt bij elke stap bij welke premisse betwistbaar is. Dat twee benaderingen soms dezelfde keuze steunen, maakt hun redenen nog niet gelijk.
 
-{{ exercise: 09-002 }}
+{{ exercise: 09-034 }}
 
 ## Wat je gaat onderzoeken
 

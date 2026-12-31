@@ -14,7 +14,7 @@ Denk aan bewoners die een wijkzaal gebruiken voor een debat over de besteding va
 
 De eerste vraag gaat over inmenging. Wie kan een optie afsluiten en met welk recht? De tweede vraag betreft zeggenschap. Wanneer is een besluit werkelijk mede van degenen die eraan onderworpen zijn? Met de derde komt een mechanisme in beeld. Mensen gaan vooraf inschatten welk gedrag wordt beloond en passen hun optreden daarop aan. De vierde betreft erkenning. Sommige deelnemers worden door terugkerende procedures als minder bevoegde gesprekspartners behandeld. Het is mogelijk dat een maatregel een probleem uit één van deze beschrijvingen oplost en tegelijk een ander probleem versterkt.
 
-{{ exercises: 18-001, 18-002 }}
+{{ exercises: 18-034, 18-002 }}
 
 ## Van een recht naar een argument
 

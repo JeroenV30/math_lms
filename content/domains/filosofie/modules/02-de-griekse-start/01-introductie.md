@@ -8,7 +8,7 @@ Stel dat je alleen deze passage hebt. Op een museumkaartje staat dat Thales aan 
 
 Je kunt op twee plaatsen bezwaar maken. Een vermoeden van Aristoteles krijgt op het kaartje de status van een verslag van Thales' eigen gedachtengang. En een verband tussen vocht en voeding krijgt de status van een bewijs over alles wat er is. Je kunt het tweede bezwaar ook hebben als er morgen een brief van Thales wordt gevonden die het eerste bezwaar wegneemt. Een redenering kan uitstekend gedocumenteerd zijn en toch een stap missen.
 
-{{ exercises: 02-001, 02-002 }}
+{{ exercises: 02-033, 02-034 }}
 
 ## Hoe een vraag verandert als je haar opschrijft
 

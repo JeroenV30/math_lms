@@ -32,7 +32,7 @@ Bekijk de vraag: "Is een kopie van je geest op een computer nog jij?"
 Je ziet dat de vraag pas hanteerbaar wordt als je weet welk deel je bedoelt. Wie vindt dat "de wetenschap het moet beslissen", beantwoordt hoogstens het eerste deel.
 :::
 
-{{ exercises: 01-003, 01-004, 01-005 }}
+{{ exercises: 01-038, 01-004, 01-005 }}
 
 ## Filosofie en wetenschap
 

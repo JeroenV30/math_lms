@@ -3,13 +3,12 @@
   "intro": "Beoordeel vijftien redeneringen en analyses. Gebruik de gegeven premissen en houd waarheidswaarden, reikwijdte en mogelijke tegengevallen uit elkaar.",
   "questions": [
     {
-      "id": "05-T01",
-      "type": "choice",
+      "id": "05-T16",
+      "type": "multiple",
       "mode": "independent",
       "difficulty": 1,
       "context": "Laat $V$ betekenen dat het veld open is en $T$ dat de sporthal open is. Het veld is gesloten en de sporthal is open.",
-      "question": "Wat zijn in deze situatie de waarden van eerst $V\\lor T$ en daarna $V\\land T$?",
-      "answer": "Waar en onwaar.",
+      "question": "Geef de waarheidswaarden van de disjunctie $V\\lor T$ en de conjunctie $V\\land T$. Gebruik 1 voor waar en 0 voor onwaar.",
       "solution": [
         "De sporthal is open, dus minstens één locatie is open.",
         "Het gesloten veld maakt de combinatie van twee open locaties onwaar."
@@ -18,118 +17,88 @@
         "logic",
         "concepts"
       ],
-      "choices": [
-        "Onwaar en waar.",
-        "Waar en onwaar.",
-        "Onwaar en onwaar.",
-        "Waar en waar."
-      ],
-      "hints": [
-        "Lees de twee verbindingswoorden afzonderlijk."
-      ],
-      "feedback": [
+      "hints": [],
+      "parts": [
         {
-          "answer": "Onwaar en waar.",
-          "message": "Eén open locatie volstaat voor de disjunctie en is te weinig voor de conjunctie."
+          "label": "disjunctie",
+          "answer": 1,
+          "type": "numeric"
+        },
+        {
+          "label": "conjunctie",
+          "answer": 0,
+          "type": "numeric"
         }
       ]
     },
     {
-      "id": "05-T02",
-      "type": "choice",
+      "id": "05-T17",
+      "type": "multiple",
       "mode": "independent",
       "difficulty": 1,
       "context": "Een reparateur zegt: ‘Als de nieuwe accu geplaatst is, start de machine.’ Onderdelen buiten de accu worden in deze uitspraak niet genoemd.",
-      "question": "Welke waarneming maakt de materiële implicatie onwaar?",
-      "answer": "De nieuwe accu is geplaatst en de machine start niet.",
+      "question": "Geef een tegenvoorbeeld voor de uitspraak. Gebruik 1 voor waar en 0 voor onwaar bij beide deeluitspraken.",
       "solution": [
-        "De linkerkant is waar doordat de nieuwe accu geplaatst is.",
-        "Dat de machine niet start maakt de rechterkant onwaar.",
-        "Die combinatie weerspreekt de afspraak."
+        "Een tegenvoorbeeld heeft een ware voorwaarde en een onwaar gevolg. De accu is dus geplaatst (1), maar de machine start niet (0)."
       ],
       "topics": [
         "logic",
         "argument"
       ],
-      "choices": [
-        "De nieuwe accu ontbreekt en de machine start met de oude accu.",
-        "De nieuwe accu ontbreekt en de machine start niet.",
-        "De nieuwe accu is geplaatst en de machine start na inschakeling.",
-        "De nieuwe accu is geplaatst en de machine start niet."
-      ],
-      "hints": [
-        "Kijk waar de voorwaarde geldt terwijl het gevolg faalt."
-      ],
-      "feedback": [
+      "hints": [],
+      "parts": [
         {
-          "answer": "De nieuwe accu ontbreekt en de machine start met de oude accu.",
-          "message": "Een rij met een onwaar antecedent maakt de gegeven implicatie waar."
+          "label": "accu geplaatst",
+          "answer": 1,
+          "type": "numeric"
+        },
+        {
+          "label": "machine start",
+          "answer": 0,
+          "type": "numeric"
         }
       ]
     },
     {
-      "id": "05-T03",
-      "type": "choice",
+      "id": "05-T18",
+      "type": "term",
       "mode": "independent",
       "difficulty": 2,
       "context": "Als het nummer is geverifieerd, activeert het systeem de code. Het nummer is geverifieerd.",
-      "question": "Wat kan je uit deze twee premissen geldig afleiden?",
-      "answer": "Het systeem activeert de code.",
+      "question": "Welke geldige redeneervorm gebruik je om af te leiden dat het systeem de code activeert? Geef de Latijnse term.",
+      "answer": "modus ponens",
       "solution": [
-        "De tweede premisse bevestigt de voorwaarde in de eerste premisse.",
-        "Met modus ponens leid je de activering af."
+        "De eerste premisse koppelt verificatie aan activering. De tweede bevestigt de voorwaarde. Met modus ponens leid je de activering af."
       ],
       "topics": [
         "logic",
         "argument"
       ],
-      "choices": [
-        "Het systeem activeert de code.",
-        "Alleen bij een geverifieerd nummer wordt de code geactiveerd.",
-        "Het systeem kan elke willekeurige code verifiëren.",
-        "Het nummer zou ook zonder activering geverifieerd zijn."
-      ],
-      "hints": [
-        "Bevestig het antecedent en trek het consequent."
-      ],
-      "feedback": [
-        {
-          "answer": "Alleen bij een geverifieerd nummer wordt de code geactiveerd.",
-          "message": "De regel zegt wat verificatie oplevert en beschrijft geen noodzakelijke voorwaarde voor activering."
-        }
+      "hints": [],
+      "accept": [
+        "bevestiging van het antecedent"
       ]
     },
     {
-      "id": "05-T04",
-      "type": "choice",
+      "id": "05-T19",
+      "type": "term",
       "mode": "independent",
       "difficulty": 2,
       "context": "Wie een live demonstratie geeft, draagt een zendmicrofoon. Willem draagt een zendmicrofoon en iemand concludeert dat hij een live demonstratie geeft.",
-      "question": "Welke situatie is een tegenvoorbeeld voor die stap?",
-      "answer": "Willem draagt de microfoon tijdens een besloten repetitie.",
+      "question": "Welke formele redeneerfout maakt de spreker door uit het gevolg de voorwaarde af te leiden?",
+      "answer": "bevestiging van het consequens",
       "solution": [
-        "Willem draagt een microfoon, zoals de tweede premisse stelt.",
-        "De regel voor live demonstraties blijft gelden.",
-        "De repetitie is geen live demonstratie, dus de conclusie is onwaar."
+        "Bevestiging van het consequens keert de implicatie ten onrechte om. Willem kan de microfoon bijvoorbeeld ook bij een besloten repetitie dragen."
       ],
       "topics": [
         "logic",
         "fallacies"
       ],
-      "choices": [
-        "Willem draagt de microfoon tijdens een live demonstratie.",
-        "Willem geeft een live demonstratie zonder zendmicrofoon.",
-        "Willem draagt de microfoon tijdens een besloten repetitie.",
-        "Willem woont een demonstratie bij zonder microfoon om te doen."
-      ],
-      "hints": [
-        "Houd de microfoon van Willem en de regel in stand."
-      ],
-      "feedback": [
-        {
-          "answer": "Willem draagt de microfoon tijdens een live demonstratie.",
-          "message": "De conclusie blijft hier waar. Een tegenvoorbeeld moet haar onwaar maken."
-        }
+      "hints": [],
+      "accept": [
+        "bevestigen van het consequens",
+        "consequens bevestigen",
+        "omkering"
       ]
     },
     {

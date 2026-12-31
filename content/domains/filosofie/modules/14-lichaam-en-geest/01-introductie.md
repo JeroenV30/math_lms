@@ -16,7 +16,7 @@ Je kunt in de scène vragen wat het terugtrekken van het been veroorzaakt. Daarv
 
 Die vragen lokken verschillende soorten antwoorden uit. Iemand die zegt dat de persoon over pijn rapporteert, geeft een reden om de pijn toe te schrijven. Daarmee is nog geen van de theoretische antwoorden vastgesteld. Iemand die zegt dat een ervaring een lichamelijk proces is, doet een uitspraak over wat de ervaring is. Ook als die uitspraak waar is, kan het lastig blijven uit gedrag op te maken wat een bepaalde persoon voelt. Kijk steeds welke vraag aan het begin staat voordat je beoordeelt of het gegeven antwoord werkelijk verder helpt.
 
-{{ exercises: 14-001 }}
+{{ exercises: 14-032 }}
 
 ## Een verandering van gezichtspunt
 
@@ -34,7 +34,7 @@ C. Het schrikken en het geregistreerde proces waren één gebeurtenis.
 De gevolgtrekking heeft deze verzwegen premisse nodig. Een klok die slaat en een deur die tegelijkertijd dichtvalt, weerleggen die premisse. Je kunt Mira daarom vragen om een betere reden voor identiteit zonder haar waarneming van de samenloop in twijfel te trekken.
 :::
 
-{{ exercises: 14-002 }}
+{{ exercises: 14-033 }}
 
 ## Hoe je een antwoord opbouwt
 

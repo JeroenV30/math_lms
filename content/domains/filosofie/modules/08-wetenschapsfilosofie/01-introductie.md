@@ -20,7 +20,7 @@ C. De andere planten zullen vermoedelijk ook sneller groeien bij twintig graden.
 P2 verdient zelfstandig onderzoek. In het voorbeeld kan het ene resultaat mede afhangen van het beschikbare licht. De grotere reikwijdte kost dus een extra aanname, zelfs wanneer de oorspronkelijke metingen foutloos zijn.
 :::
 
-{{ exercise: 08-001 }}
+{{ exercise: 08-035 }}
 
 ## Wat een test kan veranderen
 

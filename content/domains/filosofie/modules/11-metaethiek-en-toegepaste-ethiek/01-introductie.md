@@ -18,7 +18,7 @@ Neem de zin *De manege behoort over te stappen*. In een toegepast gesprek vraag 
 Een uitspraak over de spreker, *De eigenaar keurt de demonstratie af*, kun je toetsen door de houding van de eigenaar te onderzoeken. De zin *De demonstratie verdient afkeuring* kan die eigenaar ook gebruiken om het standpunt van de rest van het team te bekritiseren. De twee zinnen hebben dus verschillende taken in het gesprek. Hoe je het verschil verklaart, is een probleem voor een meta-ethische theorie.
 :::
 
-{{ exercises: 11-001, 11-002 }}
+{{ exercises: 11-035, 11-036 }}
 
 ## Waarom een duidelijke uitkomst toch uitleg vraagt
 

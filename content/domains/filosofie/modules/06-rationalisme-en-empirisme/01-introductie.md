@@ -8,7 +8,7 @@ Stel dat iemand je zo overtuigend misleidt dat je je zelfs vergist over waar je 
 
 In Descartes’ tekst gaat het om een overtuiging die zelfs waar blijft terwijl je haar probeert weg te denken. Een misleider kan je laten denken dat er een deur tegenover je staat terwijl er alleen een scherm hangt. De overtuiging over de deur raakt dan haar grond kwijt. De misleider kan even goed bewerken dat jij dénkt dat je niet bestaat. Zolang jij die gedachte denkt, bestaat degene die zich vergist in ieder geval op dat moment. Een uitspraak over wat je ervaart en een uitspraak over de wereld waarin je je bevindt, zijn dus verschillend kwetsbaar. De tweede meditatie probeert die asymmetrie uit te buiten.
 
-{{ exercise: 06-001 }}
+{{ exercise: 06-035 }}
 
 ## Hoe een overtuiging ontstaat
 

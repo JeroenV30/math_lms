@@ -37,7 +37,7 @@ Iemand beweert: "Een leven zonder onderzoek is niet de moeite waard." Dat is een
 
 Let op wat hier gebeurde. De bewering werd niet verworpen en ook niet klakkeloos geaccepteerd. Ze werd opgesplitst in onderdelen die je afzonderlijk kunt beoordelen. Dat is de werkwijze van het hele vak.
 
-{{ exercises: 01-001, 01-002 }}
+{{ exercises: 01-036, 01-037 }}
 
 {{ goals }}
 

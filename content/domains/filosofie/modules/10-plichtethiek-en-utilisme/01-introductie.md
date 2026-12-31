@@ -23,7 +23,7 @@ C. De bestuurder moet naar het andere spoor sturen.
 De conclusie volgt uit deze drie zinnen samen. Als iemand zegt dat de bestuurder niemand doelbewust in bestaand gevaar mag brengen, kan die persoon P1 en P2 aanvaarden en P3 afwijzen. Als iemand ontdekt dat de andere route ook een bezet perron bereikt, verandert de feitelijke beschrijving in P1 of P2. Zo kun je precies aangeven wat een redenenverschil is en wat een feitenverschil is.
 :::
 
-{{ exercises: 10-001, 10-002 }}
+{{ exercises: 10-034, 10-002 }}
 
 ## Twee vragen aan dezelfde handeling
 

@@ -26,7 +26,7 @@ Overtuigingskracht is een derde kwestie. Een overtuigende voordracht kan ervoor 
 
 Er zijn ook redeneringen die een conclusie aannemelijker maken zonder haar af te dwingen. Stel dat een getuige de enige bekende toegang tot een gebouw vanuit haar raam kon zien en geen bezoeker heeft waargenomen. Dat is een reden om te twijfelen of de bezoeker er was. Een kort moment van afleiding blijft mogelijk. De sterkte van de conclusie hangt onder meer af van het zicht, de duur van de observatie en de beschikbaarheid van andere informatie.
 
-{{ exercises: 04-001, 04-002 }}
+{{ exercises: 04-033, 04-002 }}
 
 ## Wat je gaat onderzoeken
 

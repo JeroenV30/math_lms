@@ -26,7 +26,7 @@ C. Deze beheerder heeft recht op betaling.
 De conclusie volgt nu uit de premissen. De bezette brug geeft echter aanleiding om P2 te betwijfelen. Bijna iedereen kan uit angst betalen. In dat geval laat het betaalgedrag de werking van macht zien, terwijl de rechtvaardiging van de heffing nog openstaat.
 :::
 
-{{ exercises: 16-001, 16-002 }}
+{{ exercises: 16-033, 16-034 }}
 
 ## Wat een contract zou verklaren
 

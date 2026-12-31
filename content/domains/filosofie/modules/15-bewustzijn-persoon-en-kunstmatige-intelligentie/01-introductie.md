@@ -28,7 +28,7 @@ Met de tweede premisse volgt de conclusie. Om de premisse te toetsen, neem je ee
 
 Dit verschil tussen de geldigheid van een redenering en de onderbouwing van haar premissen komt terug wanneer je grote vragen terugbrengt tot kleine gevolgtrekkingen. De proefleider kan zijn uitspraak beperken tot de prestatie. Hij kan ook de ruimere conclusie behouden en uitleggen welke bewijskracht hij aan bepaald gedrag toekent. Met de tweede aanpak maak je zichtbaar op welk punt nieuwe gegevens hem van oordeel zouden kunnen doen veranderen.
 
-{{ exercises: 15-001, 15-002, 15-003 }}
+{{ exercises: 15-033, 15-034, 15-003 }}
 
 ## Een persoon terugvinden in de tijd
 

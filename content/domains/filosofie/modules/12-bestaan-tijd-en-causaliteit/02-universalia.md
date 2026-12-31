@@ -10,7 +10,7 @@ Eén antwoord zegt dat de stalen exemplaren zijn van dezelfde eigenschap. Een an
 
 Een **universale** is een herhaalbare eigenschap of relatie die meerdere exemplaren kunnen hebben, zoals eenzelfde rood of eenzelfde relatie van even lang zijn. De realist over universalia neemt zulke gedeelde kenmerken op in zijn beschrijving van wat er is. Het realisme over een bepaalde eigenschap laat de vraag open of iedere willekeurige overeenkomst een bijbehorende eigenschap heeft. Een theorie kan erkennen dat elektrische lading een reëel gedeeld kenmerk is en toch weigeren een universale aan te nemen voor alles wat op dinsdag naast een emmer staat. Met een zin die waar is van tien voorwerpen heb je nog weinig reden om iedere groepering op dezelfde manier te verklaren.
 
-{{ exercises: 12-001, 12-002 }}
+{{ exercises: 12-035, 12-002 }}
 
 ## Plato’s gelijke stokken
 
