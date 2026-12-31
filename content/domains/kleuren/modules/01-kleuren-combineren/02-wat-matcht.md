@@ -14,7 +14,7 @@ Bij **complementair contrast** maak je gebruik van kleuren die tegenover elkaar 
 Je draagt marineblauw met lichtblauw en vervangt het lichte blauw door crème. Het verschil tussen licht en donker blijft ongeveer even groot. Wat is er veranderd aan de tintrelatie?
 :::
 
-{{ exercises: 01-003, 01-004 }}
+{{ exercises: 01-013, 01-014 }}
 
 ## Geef elke kleur een taak
 

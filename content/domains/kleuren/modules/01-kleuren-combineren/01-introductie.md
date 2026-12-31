@@ -28,7 +28,7 @@ In deze cursus betekent *matchen* dat kleuren samen het effect geven dat jij zoe
 Leg een koraalrood shirt, een bordeauxrode trui en een oudroze sjaal naast elkaar. Eerst bepaal je de familie. Ze neigen alle drie naar rood of roodroze, al is koraal warmer door zijn oranje zweem. Vervolgens vergelijk je lichtheid. De bordeauxrode trui is het donkerst. Tot slot schat je de verzadiging. Als het koraalrood het sterkst opvalt en de sjaal grijzig oogt, beschrijf je dat verschil als helder tegenover gedempt. Zo kun je precies benoemen wat je in de outfit wilt aanpassen.
 :::
 
-{{ exercises: 01-001, 01-002 }}
+{{ exercises: 01-011, 01-012 }}
 
 ## Zo kijk je naar kleding in plaats van naar een scherm
 
