@@ -32,7 +32,7 @@ Stap 2. Dat is $800$ beeldjes.
 Stap 3. Bij 24 beeldjes per seconde, de latere geluidsnorm, zou diezelfde film maar $800 / 24 \approx 33$ seconden duren. Dat verklaart waarom stomme films die met sound-snelheid worden vertoond te snel lijken te bewegen.
 :::
 
-{{ exercises: 01-001, 01-002, 01-003 }}
+{{ exercises: 01-001, 01-002, 01-013 }}
 
 ## De legende van de trein
 

@@ -24,4 +24,4 @@ De derde stap, digitale opname en vertoning, kwam later. *Star Wars: Episode II*
 
 Digitale camera's openden ook nieuwe vormen. In *Russian Ark* (2002, Aleksandr Sokoerov) volgt één opname van 96 minuten een verteller door de Hermitage in Sint-Petersburg. Dat was alleen mogelijk omdat de opname digitaal op een harde schijf stond en niet op rollen film van elf minuten. De lange take kreeg daarna een nieuw leven, soms echt, soms (zoals in *Birdman*, 2014) gesimuleerd met verborgen sneden. Wie een lange take ziet, kan zich afvragen wat hij toevoegt: onmiddellijkheid, virtuositeit, of de illusie van tijd die doorloopt.
 
-{{ exercises: 04-001, 04-002, 04-003, 04-004 }}
+{{ exercises: 04-001, 04-013, 04-014, 04-004 }}

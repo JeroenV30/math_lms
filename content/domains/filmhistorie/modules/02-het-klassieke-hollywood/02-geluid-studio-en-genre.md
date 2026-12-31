@@ -44,4 +44,4 @@ Hollywood kende zijn eigen vorm van zelfcensuur. De sector richtte in 1922 een b
 
 De code werkte op twee manieren. Hij beperkte wat gezegd kon worden, maar dwong de makers ook tot suggestie: een blik, een schaduw, een deur die sluit. Een deel van de stijl van de film noir en de romantische komedie is dus mede een gevolg van deze beperkingen. De Hays Code werd in 1968 vervangen door het kijkwijzersysteem van de MPAA.
 
-{{ exercises: 02-003, 02-004, 02-005 }}
+{{ exercises: 02-013, 02-014, 02-005 }}

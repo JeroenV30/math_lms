@@ -18,7 +18,7 @@ Het begrip Nouvelle Vague (nieuwe golf) werd in 1957 door de journaliste Franço
 
 Godards *À bout de souffle* gaat verder in het breken van regels. Hij gebruikt de jump cut als stijlmiddel, filmt met een camera in de hand in Parijse straten, en laat zijn personages verwijzen naar films, boeken en schilderijen. Een veelverteld verhaal wil dat de jump cuts ontstonden omdat de eerste montage te lang was en Godard liever scènes uit het midden knipte dan complete scènes te schrappen; het verhaal wordt vaak herhaald, maar is een verklaring achteraf, en wat vaststaat is dat hij het effect behield. De Nouvelle Vague had verder niet één stijl: Rohmer maakte gesprekfilms, Resnais en Varda (die al in 1955 *La Pointe courte* maakte) bewogen zich eerder tussen documentaire en essay.
 
-{{ exercises: 03-001, 03-002, 03-003 }}
+{{ exercises: 03-001, 03-013, 03-003 }}
 
 ## Europese auteurs
 
