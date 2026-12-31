@@ -119,31 +119,26 @@
       ]
     },
     {
-      "id": "01-T05",
-      "type": "choice",
+      "id": "01-T16",
+      "type": "numeric",
       "mode": "independent",
       "difficulty": 3,
-      "question": "Wat is het oplossend vermogen van deze microscoop?",
+      "question": "Bereken het oplossend vermogen van deze microscoop in nanometer.",
       "context": "Een lichtmicroscoop gebruikt licht van $\\lambda = 400\\ \\text{nm}$ en een objectief met $\\text{NA} = 1{,}0$. Voor het oplossend vermogen geldt $d = \\lambda / (2\\,\\text{NA})$.",
-      "choices": [
-        "$200\\ \\text{nm}$",
-        "$400\\ \\text{nm}$",
-        "$800\\ \\text{nm}$",
-        "$0{,}2\\ \\text{mm}$"
-      ],
-      "answer": "$200\\ \\text{nm}$",
+      "answer": 200,
       "hints": [],
       "solution": [
         "$d = \\lambda / (2\\,\\text{NA}) = 400 / (2 \\cdot 1{,}0) = 200\\ \\text{nm}$."
       ],
-      "feedback": [
-        {
-          "answer": "$400\\ \\text{nm}$",
-          "message": "Je vergat de $2$ in de noemer."
-        }
-      ],
       "topics": [
         "microscopy"
+      ],
+      "unit": "nm",
+      "feedback": [
+        {
+          "answer": 400,
+          "message": "Je vergat de $2$ in de noemer."
+        }
       ]
     },
     {
