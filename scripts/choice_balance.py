@@ -1,5 +1,6 @@
 """Controleert of het juiste antwoord bij keuzevragen te raden is aan zijn lengte.
 
+  python scripts/choice_balance.py share [domein]             aandeel meerkeuze per toets
   python scripts/choice_balance.py report [domein]            percentages per module
   python scripts/choice_balance.py list <domein> [NN,NN]      vragen waar het goede antwoord het langst is
   python scripts/choice_balance.py apply <domein> <bestand>   foute alternatieven vervangen
@@ -41,6 +42,21 @@ def longest(item):
     correct = normalize(item['answer'])
     choices = [normalize(c) for c in item['choices']]
     return len(correct) > max(len(c) for c in choices if c != correct)
+
+
+def share(domains):
+    changes = affected = 0
+    for domain in domains:
+        for path in files(domain):
+            if path.name != 'quiz.json':
+                continue
+            quiz = load(path)
+            choices = sum(q['type'] == 'choice' for q in quiz)
+            excess = max(0, choices - len(quiz) * 3 // 5)
+            changes += excess
+            affected += int(excess > 0)
+            print(f'{domain} {path.parent.name}: {choices}/{len(quiz)} ({choices / max(1, len(quiz)):.0%}), boven streefwaarde: {excess}')
+    print(f'{affected} toetsen boven de streefwaarde van 60%, samen {changes} vragen erboven.')
 
 
 def report(domains):
@@ -155,7 +171,9 @@ def replace(domain, source):
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8')
     args = sys.argv[1:]
-    if args[:1] == ['report']:
+    if args[:1] == ['share']:
+        share(args[1:] or sorted(p.name for p in ROOT.iterdir() if p.is_dir()))
+    elif args[:1] == ['report']:
         report(args[1:] or sorted(p.name for p in ROOT.iterdir() if p.is_dir()))
     elif args[:1] == ['list'] and len(args) > 1:
         show(args[1], set(args[2].split(',')) if len(args) > 2 else None)

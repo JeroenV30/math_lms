@@ -207,8 +207,17 @@ class ContentService
             return null;
         }
 
-        return $this->exercises($module)->get($id)
+        $exercise = $this->exercises($module)->get($id)
             ?? ($this->quiz($module)['questions'] ?? null)?->get($id);
+        if ($exercise) {
+            return $exercise;
+        }
+
+        // Oude resultaten en back-ups blijven verwijzen naar de oorspronkelijke vraag.
+        $archive = $this->readOptionalJson($this->modulePath($module).'/question-archive.json');
+        $old = $archive[$id] ?? null;
+
+        return $old ? Exercise::fromArray($module->id, $old, isQuizQuestion: str_contains($id, '-T')) : null;
     }
 
     /**

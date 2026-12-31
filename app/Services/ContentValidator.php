@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Services\AnswerCheckers\AnswerCheckerFactory;
 use App\Services\AnswerCheckers\ChoiceChecker;
+use App\Services\AnswerCheckers\TermChecker;
 use App\ValueObjects\Exercise;
 use App\ValueObjects\Module;
 use Throwable;
@@ -284,6 +285,22 @@ class ContentValidator
             $this->errors[] = "{$id}: onbekend antwoordtype '{$exercise->type}'.";
 
             return;
+        }
+
+        if ($exercise->type === 'term') {
+            $accept = $exercise->options['accept'] ?? [];
+            if (! is_array($accept) || ! array_is_list($accept) || ! is_string($exercise->answer)) {
+                $this->errors[] = "{$id}: verwacht een begrip en een lijst met schrijfwijzen.";
+
+                return;
+            }
+            $seen = [];
+            foreach ([$exercise->answer, ...$accept] as $variant) {
+                $term = is_string($variant) ? TermChecker::normalize($variant) : '';
+                $this->expect(preg_match('/\p{L}/u', $term) && substr_count($term, ' ') < 4, "{$id}: gebruik een begrip of naam van één tot vier woorden.");
+                $this->expect(! isset($seen[$term]), "{$id}: dubbele schrijfwijze bij term.");
+                $seen[$term] = true;
+            }
         }
 
         // Het opgegeven antwoord moet door zijn eigen checker als goed worden herkend.

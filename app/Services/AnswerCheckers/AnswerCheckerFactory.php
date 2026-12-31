@@ -19,6 +19,7 @@ class AnswerCheckerFactory
         'interval' => IntervalChecker::class,
         'multiple' => MultipleChecker::class,
         'text' => TextChecker::class,
+        'term' => TermChecker::class,
         'choice' => ChoiceChecker::class,
         'order' => OrderChecker::class,
     ];

@@ -24,6 +24,7 @@ return [
     |
     */
 
+    'quiz_choice_target' => 0.60,
     'completed_score' => 70,
     'mastered_score' => 85,
 

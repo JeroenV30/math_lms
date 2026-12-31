@@ -49,6 +49,7 @@ final readonly class Exercise
                 'require_simplified' => $data['require_simplified'] ?? null,
                 'allow_decimal' => $data['allow_decimal'] ?? null,
                 'form' => $data['form'] ?? null,
+                'accept' => $data['accept'] ?? null,
                 'min_length' => $data['min_length'] ?? null,
                 'unit' => $data['unit'] ?? null,
             ], fn ($value) => $value !== null),
@@ -187,6 +188,6 @@ final readonly class Exercise
 
     public function inputWidth(?string $type = null): string
     {
-        return in_array($type ?? $this->type, ['expression', 'interval', 'coordinate'], true) ? 'w-56' : 'w-40';
+        return in_array($type ?? $this->type, ['expression', 'interval', 'coordinate', 'term'], true) ? 'w-56' : 'w-40';
     }
 }

@@ -220,6 +220,7 @@ blijven in een codeblok letterlijk staan.
 | `interval` | string `"[2; 8⟩"` | `tolerance` | `[2; 8]`, `⟨2; 8]`, `<2, 8]`, `(2, 8)`, `[3; ∞⟩`, `2 ≤ x < 8`, `x > 3` |
 | `multiple` | – (gebruik `parts`) | per deel de opties van zijn type | één invoerveld per deel |
 | `text` | modelantwoord (string) | `min_length` (standaard 40) | open antwoord in een tekstvak; niet automatisch beoordeeld |
+| `term` | één begrip of naam | `accept` (optionele lijst schrijfwijzen) | kort, automatisch beoordeeld invulantwoord |
 | `choice` | tekst van het juiste alternatief | `choices` (lijst, minstens 2) | meerkeuze: één alternatief aanklikken; ook in toetsen |
 | `order` | lijst items in de juiste volgorde (minstens 3) | – | ordenen: de items verschijnen geschud en worden met ↑/↓ verschoven; ook in toetsen |
 
@@ -236,8 +237,20 @@ Bij `multiple` staat in plaats van `answer` een lijst `parts`:
 Bij `choice` (meerkeuze) staan de alternatieven in `choices`; `answer` is de tekst
 van het juiste alternatief, zodat je de volgorde vrij kunt veranderen. Gebruik
 `feedback` om bij een bekend fout alternatief uit te leggen waarom het niet klopt.
-Goede afleiders zijn denkbare misvattingen, geen onzin. Voor domeinen zonder
-rekenwerk is `choice` het type voor toetsvragen (`text` mag niet in een toets).
+Goede afleiders zijn denkbare misvattingen. Een toets mag geen onbeoordeelde `text` bevatten.
+
+Gebruik `term` als één begrip of naam van hooguit vier woorden het antwoord is.
+Hoofdletters, accenten, extra spaties, koppeltekens en een lidwoord vooraan tellen
+niet mee. De checker vergelijkt verder exact. Noteer andere geldige schrijfwijzen
+in `accept` en vermijd dubbelen na normalisatie. Gebruik voor getallen `numeric`.
+
+```json
+{ "type": "term", "question": "Welk selectiemiddel gaf elke kandidaat dezelfde kans?", "answer": "loting", "accept": ["loten"] }
+```
+
+Zie de [richtlijnen voor toetsen](TOETSVRAGEN_BRIEF.md) voor de vraagverdeling en versiehistorie.
+
+Voorbeeld van een meerkeuzevraag
 
 ```json
 "type": "choice",

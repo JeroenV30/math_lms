@@ -112,7 +112,7 @@ class ExerciseService
         }
 
         $answer = match ($exercise->type) {
-            'fraction', 'expression', 'coordinate', 'interval', 'choice' => (string) $exercise->answer,
+            'fraction', 'expression', 'coordinate', 'interval', 'choice', 'term' => (string) $exercise->answer,
             default => $this->numbers->format(is_string($exercise->answer)
                 ? ($this->numbers->parse($exercise->answer) ?? 0)
                 : $exercise->answer),
@@ -161,6 +161,7 @@ class ExerciseService
         $checker = $this->checkers->for($exercise->type);
         $options = [...$exercise->options, 'require_simplified' => false];
 
+        unset($options['accept']);
         foreach ($exercise->feedback as $rule) {
             if (isset($rule['answer'], $rule['message'])
                 && $checker->check($answer, $rule['answer'], $options)->correct) {

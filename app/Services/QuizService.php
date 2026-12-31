@@ -67,7 +67,11 @@ class QuizService
             ->reject(fn (Exercise $e) => $seen->has($e->id));
 
         $randomizer = new Randomizer(new Mt19937(crc32($module->id.'-'.$previous->id)));
-        $selection = collect($randomizer->shuffleArray($pool->values()->all()))->take($size);
+        // Behoud de gelote volgorde, maar reserveer waar mogelijk ruimte voor andere vraagvormen.
+        $shuffled = collect($randomizer->shuffleArray($pool->values()->all()))->keyBy('id');
+        $minimum = $size - (int) floor($size * config('course.quiz_choice_target'));
+        $reserved = $shuffled->reject(fn (Exercise $e) => $e->isChoice())->take($minimum);
+        $selection = $reserved->concat($shuffled->except($reserved->keys())->take($size - $reserved->count()));
 
         // Een kleine module heeft te weinig nieuwe vragen: vul aan met de toetsvragen.
         if ($selection->count() < $size) {
