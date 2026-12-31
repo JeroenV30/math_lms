@@ -15,6 +15,8 @@ for (const colorScheme of ['light', 'dark']) {
             course + '/les/introductie', course + '/toets', result, '/kennis/wiskunde/voortgang', '/instellingen', '/dev/widgets', '/mijn-leerhuis']) {
             expect((await page.goto(url)).ok(), url).toBeTruthy();
             await page.evaluate(() => document.fonts.ready);
+            // De kaart ook met een geopende toelichting en gedempte rijen.
+            if (url === '/kaart') await page.getByLabel('Denker').selectOption('leibniz');
             const { violations } = await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']).analyze();
             const problems = violations.map(v => [v.id, v.nodes.length, v.nodes.slice(0, 12).map(node => node.target), v.nodes[0].failureSummary]);
             expect.soft(problems, colorScheme + ' ' + url).toEqual([]);

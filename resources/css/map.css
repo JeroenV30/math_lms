@@ -1,37 +1,57 @@
+/* Geregistreerd als getal, zodat inzoomen kan bewegen. */
+@property --from { syntax: '<number>'; inherits: true; initial-value: 0; }
+@property --scale { syntax: '<number>'; inherits: true; initial-value: 1; }
+
 @layer components {
     .map-board { background: var(--color-bord); color: white; padding-bottom: 2rem; }
-    .map-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; padding-block: 2.2rem; }
+    .map-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem 2.5rem; padding-block: 1.8rem 0; }
     .map-heading h1 { font-size: clamp(2.4rem, 5.3vw, 4.75rem); line-height: 1.08; }
-    .map-heading p { max-width: 26.875rem; font-size: 1.18rem; color: #d5e4dc; }
+    .map-heading p { max-width: 43rem; font-size: 1.1rem; color: #d5e4dc; }
+    .map-controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; margin-top: 1rem; }
+    .map-controls[hidden] { display: none; }
+    .map-controls label { display: flex; align-items: center; gap: .6rem; font-weight: 600; }
+    .map-controls select { min-height: 2.75rem; max-width: 100%; padding: .3rem .6rem; font-weight: 400; color: white; background: var(--color-bord); border: 1px solid #7fa899; border-radius: 3px; }
     .knowledge-map {
         --names: 13.25rem;
-        --step: clamp(2.8rem, 3.45vw, 3.5rem);
-        display: grid;
+        --step: clamp(2.8rem, 3.2vw, 3.15rem);
+        --mid: .5;
         position: relative;
-        grid-template-columns: var(--names) 1fr;
-        grid-auto-rows: var(--step);
-        margin: 2rem 0 2.1rem;
+        height: calc(var(--height) * var(--step));
+        margin: 4.4rem 0 2.4rem;
+        transition: --from .45s ease-in-out, --scale .45s ease-in-out;
     }
-    .map-plot { position: absolute; inset: 0 0 0 var(--names); pointer-events: none; }
-    .map-period { position: absolute; inset-block: -.35rem; border-left: 1px solid #2b6153; }
-    .map-period span { position: absolute; bottom: 100%; left: .25rem; font-size: .88rem; color: #c6dbd0; white-space: nowrap; }
-    .map-thread { position: absolute; inset-block: 0; color: var(--color-geel); }
+    /* Alles op de tijdas: --x is het percentage op de hele as, --from en --scale kiezen het zichtbare deel. */
+    .map-period, .map-tick, .map-thread, .map-lane i { position: absolute; left: calc((var(--x) - var(--from)) * var(--scale) * 1%); }
+    .map-plot { position: absolute; inset: 0 0 0 var(--names); pointer-events: none; container-type: inline-size; }
+    /* Ook tijdens het uitzoomen blijven kerven en draden binnen de tijdas. */
+    .map-plot, .map-lane { overflow-x: clip; }
+    .map-period, .map-tick { inset-block: -.35rem; border-left: 1px solid #2b6153; }
+    .map-tick[hidden] { display: none; }
+    .map-period > span, .map-tick > span { position: absolute; bottom: 100%; left: 0; padding: 0 .25rem .1rem; font-size: .84rem; line-height: 1.35; color: #c6dbd0; white-space: nowrap; }
+    /* Schuif het jaartal alleen naar links voor zover het buiten de tijdas valt. */
+    .map-tick > span { transform: translateX(min(0px, calc((100 - (var(--x) - var(--from)) * var(--scale)) * 1cqw - 100% - 1px))); }
+    .map-period b { display: block; font-size: .88rem; font-weight: 600; color: white; }
+    .map-period[data-period="0"] > span { padding-inline: 0; }
+    .ready .map-period > span { pointer-events: auto; cursor: pointer; }
+    .ready .map-period > span:hover b { text-decoration: underline; text-underline-offset: .2em; }
+    .zoomed .map-period { display: none; }
+    .map-thread { inset-block: 0; color: var(--color-geel); }
     .map-thread::before, .map-thread:has(b)::after {
         content: '';
         position: absolute;
-        top: calc((var(--first) + .5) * var(--step));
+        top: calc((var(--first) + var(--mid)) * var(--step));
         height: calc((var(--last) - var(--first)) * var(--step));
         border-left: 1px solid currentColor;
         opacity: .63;
     }
     .map-thread:has(b)::after {
-        top: calc((var(--last) + .5) * var(--step));
-        height: calc((var(--rows) - var(--last) - .5) * var(--step) + .4rem);
+        top: calc((var(--last) + var(--mid)) * var(--step));
+        height: calc((var(--height) - var(--last) - var(--mid)) * var(--step) + .4rem);
         border-left-style: dashed;
     }
     .map-thread i {
         position: absolute;
-        top: calc((var(--row) + .5) * var(--step));
+        top: calc((var(--at) + var(--mid)) * var(--step));
         width: 5px;
         height: 5px;
         background: currentColor;
@@ -41,15 +61,37 @@
     .map-thread b { position: absolute; top: calc(100% + .35rem); font-size: .9rem; font-weight: 600; transform: translateX(-50%); }
     .map-thread b[data-align="right"] { transform: translateX(-100%); }
     .map-thread b[data-align="left"] { transform: none; }
-    .map-subject { align-self: stretch; display: flex; align-items: center; justify-content: end; padding-right: .9rem; text-align: right; line-height: 1.2; font-size: .95rem; font-weight: 600; }
+    .following .map-thread { opacity: .16; }
+    .map-thread.hovered, .map-thread.followed { opacity: 1; z-index: 1; }
+    .map-thread.hovered::before, .map-thread.followed::before { opacity: 1; border-left-width: 3px; margin-left: -1px; }
+    .map-thread.followed i { width: 11px; height: 11px; }
+    .map-row { position: absolute; inset-inline: 0; top: calc(var(--at) * var(--step)); height: var(--step); display: grid; grid-template-columns: var(--names) 1fr; }
+    .map-subject { display: flex; align-items: center; justify-content: end; padding-right: .9rem; text-align: right; line-height: 1.2; font-size: .95rem; font-weight: 600; }
     .map-subject:hover, .map-caption a { text-decoration: underline; text-underline-offset: .2em; }
+    .following .map-row:not(.followed) .map-subject { color: #a9c6ba; font-weight: 400; }
     .map-board :focus-visible { outline-color: currentColor; }
     .map-lane { position: relative; }
-    .map-lane:has(i) { cursor: pointer; }
+    .map-lane[role] { cursor: pointer; }
     .map-lane::before { content: ''; position: absolute; top: 50%; width: 100%; border-top: 1px solid #56887b; }
-    .map-lane i { position: absolute; inset-block: 23%; width: 1.7px; background: #f2f7f3; opacity: .82; }
-    .map-lane .selected { inset-block: 6%; width: 4px; background: var(--color-geel); opacity: 1; z-index: 1; }
-    .map-tip { position: absolute; max-width: min(100%, 24rem); z-index: 2; background: white; color: #13241f; padding: .65rem .85rem; border-radius: 3px; text-decoration: underline; text-underline-offset: 3px; }
+    .map-lane i { inset-block: 23%; width: 1.7px; background: var(--ink); opacity: .85; }
+    .zoomed .map-lane i { width: 3px; }
+    .following .map-lane i { opacity: .28; }
+    .map-lane .hovered, .following .map-lane .hovered { inset-block: 12%; width: 4px; background: white; opacity: 1; z-index: 1; }
+    .map-lane .selected, .following .map-lane .followed { inset-block: 6%; width: 4px; background: var(--color-geel); opacity: 1; z-index: 1; }
+    .map-tip { position: absolute; max-width: min(100%, 24rem); z-index: 3; pointer-events: none; background: white; color: #13241f; padding: .5rem .75rem; border-radius: 3px; }
+    .map-panel { position: sticky; bottom: 0; z-index: 4; display: flex; align-items: start; justify-content: space-between; gap: 1rem 2.5rem; max-height: 60vh; overflow-y: auto; padding: 1.1rem 1.3rem 1.2rem; background: #0b2f27; border-radius: 3px; }
+    .map-panel[hidden] { display: none; }
+    .map-panel h2 { font-size: 1.35rem; line-height: 1.25; }
+    .map-panel-text { min-width: 0; overflow-wrap: anywhere; }
+    .map-panel [data-body] { max-width: 44rem; margin-top: .35rem; }
+    .map-panel [data-links] { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.2rem; margin-top: .35rem; }
+    .map-panel [data-links] :is(a, button) { display: inline-flex; align-items: center; min-height: 2rem; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; }
+    .map-panel-actions { display: flex; flex: none; align-items: center; gap: .5rem; }
+    .map-panel-actions span { margin-right: .5rem; color: #c6dbd0; font-size: .94rem; }
+    .map-panel-actions button { min-height: 2.75rem; padding: 0 .9rem; border: 1px solid #7fa899; border-radius: 3px; cursor: pointer; }
+    .map-panel-actions button[hidden] { display: none; }
+    .map-panel-actions button:hover { background: #1b5044; }
+    .map-panel-actions button:disabled { opacity: .45; cursor: default; background: none; }
     .map-caption { color: #c6dbd0; font-size: .94rem; padding-top: .5rem; }
     .map-caption a { color: white; margin-left: .35rem; }
     .map-families { display: grid; grid-template-columns: 3fr 2.6fr 2.6fr 3fr; gap: 1.25rem; padding-top: var(--gutter); }
@@ -64,32 +106,55 @@
         .map-families section:has(> :nth-child(3):last-child) .domain-sign { width: 9.4rem; }
         .map-families section:has(> :nth-child(3):last-child) svg { stroke-width: 1.1; }
     }
-    @media (width < 85rem) {
-        .map-period:first-child span { display: none; }
+    @media (width >= 74rem) {
+        .map-heading { display: grid; grid-template-columns: auto minmax(0, 38rem); }
+        .map-controls { flex-wrap: nowrap; }
+        .map-controls label { min-width: 0; }
+        .map-controls select { min-width: 0; width: 100%; }
+    }
+    @media (width < 89rem) {
+        .map-period[data-period="0"] > span { display: none; }
     }
     @media (width < 74rem) {
         .map-families { grid-template-columns: repeat(2, 1fr); }
-        .map-period:nth-child(5) span, .map-period:nth-child(7) span { display: none; }
-        .map-thread b, .map-thread:has(b)::after { display: none; }
-        .knowledge-map { margin-bottom: .6rem; }
+        /* Smalle perioden: het jaartal past, de naam niet. Die staat in de keuzelijst. */
+        .map-period b, .map-thread b, .map-thread:has(b)::after { display: none; }
+        .map-period:nth-last-child(1 of .map-period) > span { transform: translateX(-50%); }
+        .knowledge-map { margin-block: 2.8rem .6rem; }
         .map-heading p { max-width: 36rem; }
     }
     @media (width < 52rem) {
-        .knowledge-map { --names: clamp(7rem, 33vw, 12rem); --step: 3.25rem; }
-        .map-subject { font-size: .875rem; padding-right: .5rem; hyphens: auto; overflow-wrap: anywhere; }
-        .map-heading { padding-block: 1.5rem; gap: .8rem; }
+        /* De naam staat boven zijn rij, zodat de kerven de volle breedte krijgen. */
+        .knowledge-map { --names: 0rem; --step: 3.7rem; --mid: .696; }
+        .map-row { display: block; }
+        .map-subject { position: relative; z-index: 2; width: fit-content; height: 1.45rem; padding: 0 .5rem 0 0; background: var(--color-bord); text-align: left; font-size: .94rem; white-space: nowrap; }
+        .map-lane { height: calc(var(--step) - 1.45rem); }
+        .map-lane i { inset-block: 8%; width: 1.3px; }
+        .zoomed .map-lane i { width: 2px; }
+        .map-heading { padding-block: 1.5rem 0; gap: .8rem; }
+        .map-heading > div { width: 100%; }
         .map-heading h1 { font-size: clamp(2.1rem, 11vw, 2.85rem); }
         .map-heading p { font-size: 1.06rem; }
-        .map-period span { font-size: .8rem; }
-        .map-period:nth-child(3) span { display: none; }
-        .map-lane i { width: 1px; opacity: .65; }
+        .map-period > span, .map-tick > span { font-size: .78rem; padding-inline: .1rem; }
+        .map-controls label { flex: 1 1 12rem; flex-direction: column; align-items: stretch; gap: .25rem; min-width: 0; }
+        .map-panel { flex-direction: column; margin-inline: -.5rem; padding: .9rem 1rem; gap: .7rem; }
+        .map-panel-text { flex: none; width: 100%; }
+        .map-panel h2 { font-size: 1.15rem; }
+        .map-panel-actions { flex-wrap: wrap; width: 100%; }
+        .map-panel-actions span { flex-basis: 100%; }
+        .map-panel-actions button { padding-inline: .7rem; }
         .map-caption a { display: block; margin: .25rem 0 0; }
     }
     @media (width < 40rem) {
         .map-families { grid-template-columns: 1fr; }
-        .map-period:nth-child(4) span { display: none; }
-        .map-period:nth-child(6) span { transform: translateX(-40%); }
         .map-tile { position: relative; min-height: 8rem; justify-content: center; padding: 1rem 6rem 1rem 1rem; }
         .map-tile .domain-sign { position: absolute; right: .6rem; width: 4.6rem; }
+    }
+    @media (width < 26rem) {
+        .map-controls label { display: grid; grid-template-columns: 4.25rem minmax(0, 1fr); align-items: center; }
+        .map-period:nth-last-child(1 of .map-period) > span { transform: translateX(-59%); }
+    }
+    @media (width < 23rem) {
+        .map-period > span, .map-tick > span { font-size: .7rem; }
     }
 }

@@ -198,18 +198,107 @@ test('Wisselen en naslag werken met het toetsenbord', async ({page}) => {
     }
 });
 
-test('De kaart opent de geselecteerde gebeurtenis en heeft één vaklink per rij', async ({page}) => {
+test('De kaart toont bij een kerf de uitleg en een link naar de tijdlijn', async ({page}) => {
     await page.goto('/kaart');
     await expect(page.locator('.map-subject')).toHaveCount(10);
     await expect(page.locator('.map-lane a')).toHaveCount(0);
     const lane = page.locator('.map-lane').first();
-    await lane.hover({ position: {x: 2, y: 10} });
-    const tip = page.locator('.map-tip');
-    await expect(tip).toContainText('Lebombo');
-    const target = await tip.getAttribute('href');
-    await lane.click({ position: {x: 2, y: 10} });
+    const panel = page.locator('[data-map-panel]');
+    await lane.hover({ position: {x: 2, y: 20} });
+    await expect(page.locator('.map-tip')).toContainText('Lebombo');
+    await expect(panel).toBeHidden();
+    await lane.click({ position: {x: 2, y: 20} });
+    await expect(panel).toContainText('Lebombo');
+    await expect(panel.getByRole('button', {name: 'Vorige'})).toBeDisabled();
+    await panel.getByRole('button', {name: 'Volgende'}).click();
+    await expect(panel).toContainText('Kerf 2 van');
+    const link = panel.getByRole('link');
+    const target = await link.getAttribute('href');
+    await link.click();
     await expect(page).toHaveURL(target);
     await expect(page.locator('li:target')).toBeInViewport();
+});
+
+test('Een denker en een periode zijn op de kaart te volgen', async ({page}) => {
+    await page.goto('/kaart');
+    const panel = page.locator('[data-map-panel]');
+    const thinker = page.getByLabel('Denker');
+    await thinker.selectOption('leibniz');
+    await expect(panel).toContainText('Gottfried Wilhelm Leibniz');
+    await expect(page.locator('.map-row.followed')).toHaveCount(4);
+    await expect(page.locator('.map-thread.followed')).toHaveCount(1);
+    await expect(page.locator('.map-lane .followed').first()).toBeVisible();
+    // De laatste rij van deze denker mag niet achter het paneel zitten.
+    const last = await page.locator('.map-row.followed').last().boundingBox();
+    expect(last.y + last.height).toBeLessThanOrEqual((await panel.boundingBox()).y + 1);
+    for (const link of await panel.getByRole('link').all()) {
+        expect((await page.request.get(await link.getAttribute('href'))).ok()).toBeTruthy();
+    }
+    await page.getByLabel('Periode').selectOption({label: 'Twintigste eeuw'});
+    await expect(panel).toBeHidden();
+    await expect(page.locator('.map-tick:visible')).toHaveText(['1900', '1920', '1940', '1960', '1980']);
+    // Leibniz leefde buiten deze periode, dus de kaart gaat terug naar het geheel.
+    await thinker.selectOption('leibniz');
+    await expect(page.getByLabel('Periode')).toHaveValue('');
+    await page.keyboard.press('Escape');
+    await expect(panel).toBeHidden();
+    await expect(thinker).toHaveValue('');
+});
+
+test('De kerven zijn met het toetsenbord te doorlopen', async ({page}) => {
+    await page.goto('/kaart');
+    const lane = page.getByRole('slider', {name: 'Kerven van Wiskunde'});
+    await lane.focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(lane).toHaveAttribute('aria-valuenow', '1');
+    await expect(lane).toHaveAttribute('aria-valuetext', /Lebombo/);
+    await page.keyboard.press('ArrowRight');
+    await expect(lane).toHaveAttribute('aria-valuenow', '2');
+    await page.keyboard.press('End');
+    await expect(lane).toHaveAttribute('aria-valuenow', await lane.getAttribute('aria-valuemax'));
+    await expect(page.locator('[data-map-panel]')).toBeVisible();
+    await expect(lane).toBeFocused();
+});
+
+test('De bediening van de kaart blijft binnen de gekozen periode', async ({page}) => {
+    await page.goto('/kaart');
+    const period = page.getByLabel('Periode');
+    const panel = page.locator('[data-map-panel]');
+    const lane = page.getByRole('slider', {name: 'Kerven van Wiskunde'});
+    await period.selectOption({label: 'Twintigste eeuw'});
+    await lane.press('ArrowRight');
+    await expect(period).toHaveValue('5');
+    await expect(lane).toHaveAttribute('aria-valuetext', /19\d\d/);
+    await expect(panel.getByRole('button', {name: 'Vorige'})).toBeDisabled();
+    await lane.press('End');
+    await expect(panel.getByRole('button', {name: 'Volgende'})).toBeDisabled();
+    await lane.press('ArrowRight');
+    await expect(period).toHaveValue('5');
+    await period.selectOption({label: 'Prehistorie'});
+    const empty = page.locator('[data-subject="filosofie"] .map-lane');
+    await expect(empty).toHaveAttribute('aria-hidden', 'true');
+    await expect(empty).not.toHaveAttribute('tabindex');
+    await period.selectOption('');
+    await expect(empty).toHaveRole('slider');
+});
+
+test('De kaart blijft binnen het scherm tijdens het uitzoomen', async ({page}) => {
+    await page.setViewportSize({width: 390, height: 844});
+    await page.goto('/kaart');
+    const period = page.getByLabel('Periode');
+    await period.selectOption({label: 'Eenentwintigste eeuw'});
+    const map = page.locator('[data-map]');
+    await map.evaluate(el => Promise.all(el.getAnimations().map(anim => anim.finished)));
+    await period.selectOption('');
+    const maxWidth = await map.evaluate(async el => {
+        let width = document.documentElement.scrollWidth;
+        while (el.getAnimations().some(anim => anim.playState === 'running')) {
+            await new Promise(requestAnimationFrame);
+            width = Math.max(width, document.documentElement.scrollWidth);
+        }
+        return width;
+    });
+    expect(maxWidth).toBe(390);
 });
 
 test('Mobiele les bevat lessen en paragraaflinks direct onder de titel', async ({page}) => {
@@ -223,17 +312,34 @@ test('Mobiele les bevat lessen en paragraaflinks direct onder de titel', async (
     await expect(page.locator(':target')).toBeInViewport();
 });
 
-test('Op een telefoon toont de eerste tik een link naar de kerf', async ({ browser, baseURL }) => {
+test('Op een telefoon opent een tik de uitleg van de kerf', async ({ browser, baseURL }) => {
     const page = await browser.newPage({ baseURL, hasTouch: true, viewport: { width: 390, height: 844 } });
     await page.goto('/kaart');
     const lane = page.locator('.map-lane').first();
-    await lane.tap({position: {x: 2, y: 10}});
-    const link = page.locator('.map-tip');
-    await expect(link).toContainText('Lebombo');
-    await expect(link).toBeVisible();
-    await link.tap();
+    expect((await lane.boundingBox()).width).toBeGreaterThan(340);
+    await lane.tap({position: {x: 2, y: 20}});
+    const panel = page.locator('[data-map-panel]');
+    await expect(panel).toContainText('Lebombo');
+    await panel.getByRole('link').tap();
     await expect(page.locator('li:target')).toBeInViewport();
     await page.close();
+});
+
+test('De jaartallen boven de kaart overlappen niet', async ({page}) => {
+    await page.emulateMedia({reducedMotion: 'reduce'});
+    await page.goto('/kaart');
+    await page.evaluate(() => document.fonts.ready);
+    for (const width of [320, 390, 768, 832, 1024, 1200, 1360, 1424, 1440]) {
+        await page.setViewportSize({width, height: 900});
+        const plot = await page.locator('.map-plot').boundingBox();
+        for (const period of ['', '0', '1', '2', '3', '4', '5', '6']) {
+            await page.getByLabel('Periode').selectOption(period);
+            const labels = await page.locator('.map-period > span:visible, .map-tick > span:visible').evaluateAll(nodes =>
+                nodes.filter(node => node.textContent.trim() && node.offsetWidth > 12).map(node => node.getBoundingClientRect()).sort((a, b) => a.left - b.left));
+            labels.slice(1).forEach((label, i) => expect.soft(labels[i].right, `${width} px, periode ${period}`).toBeLessThanOrEqual(label.left + 1));
+            expect.soft(labels.at(-1).right, `${width} px, periode ${period}`).toBeLessThanOrEqual(plot.x + plot.width + 1);
+        }
+    }
 });
 
 test('De namen onder de kaart overlappen niet', async ({page}) => {

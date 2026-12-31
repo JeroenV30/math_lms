@@ -10,9 +10,28 @@ The Art of War (`art-of-war`) is een boekcursus: Sunzi's tekst hoofdstuk voor ho
 (`section`/`group` in domains.json, cursus in `content/domains/<id>/`, pagina's onder `/kennis/<id>`).
 Contentagents voor een toepassing krijgen ook `docs/domains/toepassingen.md` (kortere modules, peiljaar bij bedragen).
 
-Laravel 13 (PHP 8.4+) + SQLite + Blade/Alpine/Tailwind 4/KaTeX. Lokale leeromgeving volgens `build_plan.docx`.
+Lokale leeromgeving met Laravel 13 (PHP 8.4+), SQLite, Blade, Alpine, Tailwind 4 en KaTeX.
+Zie `docs/BOUWPLAN.md` voor de lesstof en `docs/KERFSTOK.md` voor de interface.
 
-Dit bestand is de enige bron met projectinstructies; `CLAUDE.md` importeert het. Pas dus alleen `AGENTS.md` aan.
+Dit bestand is de enige bron met projectinstructies. `CLAUDE.md` importeert het. Pas projectinstructies alleen hier aan.
+
+## Kaart van kennis (`/kaart`)
+
+- `app/Services/KnowledgeMap.php` bouwt de kaart uit de zichtbare vakken in de sectie `kennis`.
+  Gebruik de volgorde, perioden, vakgroepen, `map_color` en `timeline.map_names` uit `content/domains.json`.
+  Toepassingen blijven buiten de kaart, ook als ze een tijdlijn hebben.
+- Toon een gebeurtenis bij ieder betrokken vak met de eigen titel, samenvatting, personen en tijdlijnlink uit dat vak.
+  Tel een gedeelde id één keer in het totaal. Een gele draad verbindt vakken met dezelfde persoons-id.
+- De tijdas is logaritmisch in de prehistorie en verder per periode lineair. Een grensjaar hoort bij de nieuwe periode.
+  Houd de volgorde van de kerven in `resources/views/domains/index.blade.php` gelijk aan de gegevens in `DomainController`.
+  De bediening staat in `resources/js/knowledge-map.js`, de opmaak in `resources/css/map.css`.
+- Controleer op desktop en telefoon of jaartallen en namen leesbaar blijven bij in- en uitzoomen.
+  Test muis, aanraking en toetsenbord, ook bij lege rijen. Vorige en Volgende blijven binnen de gekozen periode.
+  Controleer de toelichting, het volgen van een denker en de links naar de juiste gebeurtenis en persoon.
+  Gebruik `php artisan test --filter KnowledgeMapTest` en `node --test tests/JavaScript/knowledge-map.test.mjs`
+  voor gerichte controles en draai daarna de volledige interfacecontroles hieronder.
+
+## Ontwikkeling en controles
 
 - Lesstof hoort in `content/` (Markdown/JSON), nooit in controllers, Blade of JS. Formaat: `docs/CONTENT_GUIDE.md`.
 - Na contentwijzigingen: `php artisan content:validate`, `php artisan test` en `node scripts/check-katex.mjs` (rendert alle formules met KaTeX, zonder browser).
@@ -22,7 +41,7 @@ Dit bestand is de enige bron met projectinstructies; `CLAUDE.md` importeert het.
   (ook tussen domeinen: daar hoort het dezelfde id te zijn), één id voor twee verschillende dingen, identieke
   vragen, dubbele begrippen/leerdoelen/verwijzingen in een module.json en letterlijk herhaalde alinea's.
   Toetsvragen moeten los leesbaar zijn (geen "Dezelfde …", "hierboven", "vorige vraag"; `Exercise::leansOnLesson`).
-  Dezelfde controles (plus JS- en Python-tests) draaien in GitHub Actions bij elke push (`.github/workflows/ci.yml`).
+  GitHub Actions draait deze controles, de JS- en Python-tests en de browsertests bij pushes naar `main` en bij pull requests (`.github/workflows/ci.yml`).
 - Antwoordtypen: numeric, decimal, fraction, expression, coordinate, interval, multiple, text, term, choice, order (zie docs/CONTENT_GUIDE.md §4). Checkers in app/Services/AnswerCheckers, geregistreerd in AnswerCheckerFactory.
 - Keuzevragen: de app schudt de alternatieven (`Exercise::shuffledChoices`), dus verwijs in uitleg nooit naar "de eerste optie". Het goede
   antwoord mag niet steeds het langste zijn: `python scripts/choice_balance.py report <domein>` (hooguit 40% per module; werkwijze in `docs/KEUZEVRAGEN_BRIEF.md`).

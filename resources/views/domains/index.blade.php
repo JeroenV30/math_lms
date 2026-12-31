@@ -6,17 +6,40 @@
         <div class="wide-page">
             <div class="map-heading">
                 <h1 id="map-title">{{ $section['crumb'] }}</h1>
-                <p>Elke kerf is een gebeurtenis, {{ number_format($total, 0, ',', '.') }} in totaal. Een gele draad verbindt vakken die dezelfde denker delen.</p>
+                <div>
+                    <p>De kerven tonen {{ number_format($total, 0, ',', '.') }} gebeurtenissen. Sommige komen bij meerdere vakken terug. Een gele draad verbindt vakken die een denker delen.</p>
+                    <form class="map-controls" data-map-controls hidden>
+                        <label>Periode
+                            <select name="periode" autocomplete="off">
+                                <option value="">Alle perioden</option>
+                                @foreach ($periods as $i => $period)
+                                    <option value="{{ $i }}">{{ $period['title'] }}</option>
+                                @endforeach
+                            </select>
+                        </label>
+                        <label>Denker
+                            <select name="denker" autocomplete="off">
+                                <option value="">Volg een denker</option>
+                                @foreach ($threads as $id => $thread)
+                                    <option value="{{ $id }}">{{ $thread['name'] }} ({{ count($thread['subjects']) }} vakken)</option>
+                                @endforeach
+                            </select>
+                        </label>
+                    </form>
+                </div>
             </div>
-            <div class="knowledge-map" style="--rows:{{ max(1, count($lanes)) }}" data-map>
+            <div class="knowledge-map" style="--height:{{ $height }}" data-map>
                 <div class="map-plot" aria-hidden="true">
-                    @foreach ($periods as $period)
-                        <span class="map-period" style="left:{{ $period['x'] }}%"><span>{{ $period['label'] }}</span></span>
+                    @foreach ($periods as $i => $period)
+                        <span class="map-period" style="--x:{{ $period['x'] }}" data-period="{{ $i }}"><span><b>{{ $period['label'] }}</b>{{ $period['start'] ?: "\u{00a0}" }}</span></span>
+                        @foreach ($period['ticks'] as $tick)
+                            <span class="map-tick" style="--x:{{ $tick['x'] }}" data-period="{{ $i }}" hidden><span>{{ $tick['label'] }}</span></span>
+                        @endforeach
                     @endforeach
-                    @foreach ($threads as $thread)
-                        <span class="map-thread" style="left:{{ $thread['x'] }}%; --first:{{ min($thread['rows']) }}; --last:{{ max($thread['rows']) }}">
-                            @foreach ($thread['rows'] as $row)
-                                <i style="--row:{{ $row }}"></i>
+                    @foreach ($threads as $id => $thread)
+                        <span class="map-thread" data-person="{{ $id }}" style="--x:{{ $thread['x'] }}; --first:{{ min($thread['rows']) }}; --last:{{ max($thread['rows']) }}">
+                            @foreach ($thread['rows'] as $at)
+                                <i style="--at:{{ $at }}"></i>
                             @endforeach
                             @if ($thread['label'])
                                 <b data-align="{{ $thread['align'] }}">{{ $thread['label'] }}</b>
@@ -25,16 +48,30 @@
                     @endforeach
                 </div>
                 @foreach ($lanes as $domain)
-                    <a class="map-subject" href="{{ route('domains.show', $domain['id']) }}">{{ $domain['name'] }}</a>
-                    <div class="map-lane" aria-hidden="true" data-timeline="{{ route('history.index', ['domain' => $domain['id']]) }}">
-                        @foreach ($events[$domain['id']] as $event)
-                            <i style="left:{{ $event['x'] }}%" data-id="{{ $event['id'] }}" data-label="{{ $event['year'] }} — {{ $event['title'] }}"></i>
-                        @endforeach
+                    <div class="map-row" style="--at:{{ $domain['at'] }}; --ink:{{ $domain['ink'] }}" data-subject="{{ $domain['id'] }}">
+                        <a class="map-subject" href="{{ route('domains.show', $domain['id']) }}">{{ $domain['name'] }}</a>
+                        <div class="map-lane" aria-hidden="true">
+                            @foreach ($events[$domain['id']] as $event)<i style="--x:{{ $event['x'] }}"></i>@endforeach
+                        </div>
                     </div>
                 @endforeach
-                <a class="map-tip" hidden></a>
+                <span class="map-tip" aria-hidden="true" hidden></span>
             </div>
-            <p class="map-caption">De tijdschaal verschilt per periode. <a href="{{ route('history.all') }}">Bekijk de volledige tijdlijn</a></p>
+            <section class="map-panel" data-map-panel aria-label="Toelichting bij de kaart" hidden>
+                <div class="map-panel-text">
+                    <h2></h2>
+                    <p data-body></p>
+                    <p data-links></p>
+                </div>
+                <div class="map-panel-actions">
+                    <span data-count></span>
+                    <button type="button" data-step="-1">Vorige</button>
+                    <button type="button" data-step="1">Volgende</button>
+                    <button type="button" data-close>Sluiten</button>
+                </div>
+            </section>
+            <script type="application/json" data-map-data>@json($mapData)</script>
+            <p class="map-caption">De tijdschaal verschilt per periode. Een draad staat bij de tijd waarin de denker leefde. <a href="{{ route('history.all') }}">Bekijk de volledige tijdlijn</a></p>
         </div>
     </section>
 
@@ -51,7 +88,7 @@
                         <x-domain-sign :domain="$domain" size="tile" inherit />
                         <strong>{{ $domain['name'] }}</strong>
                         @if ($oldest)
-                            <span>Oudste kerf — {{ $oldest['title'] }}</span>
+                            <span>Oudste kerf: {{ $oldest['title'] }}</span>
                         @endif
                         @unless ($domains->isAvailable($domain))
                             <span>{{ mb_strtolower($domains->stageLabel($domain)) }}</span>

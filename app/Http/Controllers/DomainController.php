@@ -8,6 +8,7 @@ use App\Services\DomainService;
 use App\Services\KnowledgeMap;
 use App\Services\StudyService;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Support\Arr;
 use Illuminate\View\View;
 
 class DomainController extends Controller
@@ -37,10 +38,23 @@ class DomainController extends Controller
      */
     public function index(DomainService $domains, StudyService $study, KnowledgeMap $map): View
     {
+        $data = $map->build();
+
         return view('domains.index', [
             'section' => $domains->section('kennis'),
             'overview' => $study->overview($study->visible()->filter(fn ($domain) => $domains->sectionOf($domain) === 'kennis')),
-            ...$map->build(),
+            ...$data,
+            // Voor het script op de kaart, in de volgorde van de kerven per rij.
+            'mapData' => [
+                'periods' => array_map(fn ($period) => ['x' => $period['x'], 'width' => $period['width']], $data['periods']),
+                'subjects' => $data['lanes']->mapWithKeys(fn ($domain) => [$domain['id'] => [
+                    'name' => $domain['name'],
+                    'timeline' => route('history.index', ['domain' => $domain['id']]),
+                    'people' => route('people.index', ['domain' => $domain['id']]),
+                    'events' => $data['events'][$domain['id']],
+                ]]),
+                'people' => array_map(fn ($person) => Arr::only($person, ['name', 'lived', 'known_for', 'subjects', 'x']), $data['threads']),
+            ],
         ]);
     }
 
