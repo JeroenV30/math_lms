@@ -32,7 +32,7 @@ Stap 3: welke bijdrage? Het project levert een elektrische hoogtemperatuurwarmte
 Stap 4: waar is dat te meten? In de vermeden CO₂-uitstoot en het energieverbruik per eenheid product. Een bewering als "past bij de energietransitie" bewijst niets; een getal wel.
 :::
 
-{{ exercises: 02-001, 02-002, 02-005 }}
+{{ exercises: 02-012, 02-002, 02-005 }}
 
 ## Het industriebeleid sinds 2026
 
