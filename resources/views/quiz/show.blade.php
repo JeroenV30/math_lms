@@ -31,9 +31,9 @@
                 <span x-show="unavailable">Je browser kan dit concept niet bewaren.</span>
                 <button type="button" class="link" x-show="restored || answered" @click="resetAnswers()">Wis antwoorden</button>
             </div>
-            <dialog x-ref="warning" aria-labelledby="open-title" class="m-auto max-w-md rounded-xl bg-paper p-6 text-ink shadow-lg backdrop:bg-black/50">
+            <dialog x-ref="warning" aria-labelledby="open-title" aria-describedby="open-details" class="m-auto max-w-md rounded-xl bg-paper p-6 text-ink shadow-lg backdrop:bg-black/50">
                 <h2 class="section-title" id="open-title">Nog niet alles beantwoord</h2>
-                <p class="my-4">Je hebt nog geen antwoord gegeven bij <span x-text="(missing.length === 1 ? 'vraag ' : 'vragen ') + new Intl.ListFormat('nl').format(missing.map(String))"></span>. Onbeantwoorde vragen tellen als fout voor je score.</p>
+                <p id="open-details" class="my-4">Je hebt nog geen antwoord gegeven bij <span x-text="(missing.length === 1 ? 'vraag ' : 'vragen ') + new Intl.ListFormat('nl').format(missing.map(String))"></span>. Onbeantwoorde vragen tellen als fout voor je score.</p>
                 <div class="flex flex-wrap gap-3">
                     <button class="btn btn-primary" type="button" autofocus @click="review()">Terug naar de toets</button>
                     <button class="btn btn-secondary" type="button" @click="submitQuiz(true)">Toch inleveren</button>
@@ -53,17 +53,19 @@
                         </span>
                     </header>
                     <div class="exercise-body">
-                        @if ($question->context)
-                            <div class="exercise-question mb-3 text-ink-soft">{!! $markdown->render($question->context) !!}</div>
-                        @endif
-                        <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
+                        <div id="q-{{ $question->id }}-prompt">
+                            @if ($question->context)
+                                <div class="exercise-question mb-3 text-ink-soft">{!! $markdown->render($question->context) !!}</div>
+                            @endif
+                            <div class="exercise-question">{!! $markdown->render($question->question) !!}</div>
+                        </div>
                         @if ($question->isOrder())
                             <div class="mt-4" data-order="answers[{{ $question->id }}][]" data-initial="{{ json_encode($question->shuffledItems(), JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) }}"
                                  x-data="quizOrder(@js($question->shuffledItems()))" @restore-order="restore($event.detail)">
                                 <x-order-list :items="$question->shuffledItems()" :uid="'q-'.$question->id" :name="'answers['.$question->id.'][]'" />
                             </div>
                         @elseif ($question->isChoice())
-                            <fieldset class="mt-4 space-y-2">
+                            <fieldset aria-describedby="q-{{ $question->id }}-prompt" class="mt-4 space-y-2">
                                 <legend class="sr-only">Antwoord op vraag {{ $loop->iteration }}</legend>
                                 @foreach ($question->shuffledChoices() as $choice)
                                     <label class="choice">
@@ -78,11 +80,11 @@
                                 @foreach ($question->parts() as $i => $part)
                                     <div class="flex max-w-full flex-wrap items-center gap-2">
                                         <label for="q-{{ $question->id }}-{{ $i }}" class="font-serif text-ink">{{ $part['label'] }} =</label>
-                                        <input id="q-{{ $question->id }}-{{ $i }}" type="text" name="answers[{{ $question->id }}][{{ $part['label'] }}]"
+                                        <input aria-describedby="q-{{ $question->id }}-prompt{{ ! empty($part['unit']) ? ' '.'q-'.$question->id.'-unit-'.$i : '' }}" id="q-{{ $question->id }}-{{ $i }}" type="text" name="answers[{{ $question->id }}][{{ $part['label'] }}]"
                                                inputmode="{{ $question->inputMode($part['type'] ?? 'numeric') }}" autocomplete="off" spellcheck="false"
                                                class="input w-32 tabular-nums" placeholder="{{ $question->placeholder($part['type'] ?? 'numeric') }}">
                                         @if (! empty($part['unit']))
-                                            <span class="text-sm text-muted">{{ $part['unit'] }}</span>
+                                            <span id="q-{{ $question->id }}-unit-{{ $i }}" class="text-sm text-muted">{{ $part['unit'] }}</span>
                                         @endif
                                     </div>
                                 @endforeach
@@ -90,14 +92,14 @@
                         @else
                         <div class="mt-4 flex flex-wrap items-center gap-2">
                             @if ($question->unit === '€')
-                                <span class="text-muted">€</span>
+                                <span id="q-{{ $question->id }}-unit" class="text-muted">€</span>
                             @endif
                             <label for="q-{{ $question->id }}" class="sr-only">Antwoord op vraag {{ $loop->iteration }}</label>
-                            <input id="q-{{ $question->id }}" type="text" name="answers[{{ $question->id }}]" value="{{ old('answers.'.$question->id) }}"
+                            <input aria-describedby="q-{{ $question->id }}-prompt{{ ! empty($question->unit) ? ' '.'q-'.$question->id.'-unit' : '' }}" id="q-{{ $question->id }}" type="text" name="answers[{{ $question->id }}]" value="{{ old('answers.'.$question->id) }}"
                                    inputmode="{{ $question->inputMode() }}" autocomplete="off" spellcheck="false"
                                    class="input {{ $question->inputWidth() === 'w-56' ? 'w-56' : 'w-44' }} tabular-nums" placeholder="{{ $question->placeholder() }}">
                             @if ($question->unit && $question->unit !== '€')
-                                <span class="text-sm text-muted">{{ $question->unit }}</span>
+                                <span id="q-{{ $question->id }}-unit" class="text-sm text-muted">{{ $question->unit }}</span>
                             @endif
                         </div>
                         @endif

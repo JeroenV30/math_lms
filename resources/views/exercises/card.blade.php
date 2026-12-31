@@ -41,18 +41,20 @@
     </header>
 
     <div class="exercise-body">
-        @if ($exercise->context)
-            <div class="exercise-question mb-3 text-ink-soft">{!! $markdown->render($exercise->context) !!}</div>
-        @endif
-        <div class="exercise-question">{!! $markdown->render($exercise->question) !!}</div>
+        <div id="{{ $uid }}-prompt">
+            @if ($exercise->context)
+                <div class="exercise-question mb-3 text-ink-soft">{!! $markdown->render($exercise->context) !!}</div>
+            @endif
+            <div class="exercise-question">{!! $markdown->render($exercise->question) !!}</div>
+        </div>
 
         <form class="mt-4 flex flex-wrap items-center gap-2" @submit.prevent="check()" novalidate>
             @if ($exercise->type === 'text')
                 <label for="{{ $uid }}-input" class="sr-only">Jouw antwoord</label>
-                <textarea id="{{ $uid }}-input" rows="4" class="input w-full font-sans text-[0.95rem] leading-relaxed" placeholder="Schrijf je antwoord in een paar zinnen…"
+                <textarea aria-describedby="{{ $uid }}-prompt" id="{{ $uid }}-input" rows="4" class="input w-full font-sans text-[0.95rem] leading-relaxed" placeholder="Schrijf je antwoord in een paar zinnen…"
                           x-model="answer" @focus="start()" @input="edited()" :disabled="isCorrect"></textarea>
             @elseif ($exercise->isChoice())
-                <fieldset class="w-full space-y-2">
+                <fieldset aria-describedby="{{ $uid }}-prompt" class="w-full space-y-2">
                     <legend class="sr-only">Kies een antwoord</legend>
                     @foreach ($exercise->shuffledChoices() as $i => $choice)
                         <label class="choice" :class="{ 'choice-selected': answer === @js($choice), 'choice-correct': isCorrect && answer === @js($choice), 'choice-wrong': status === 'incorrect' && answer === @js($choice) }">
@@ -68,12 +70,12 @@
                 @foreach ($exercise->parts() as $i => $part)
                     <div class="flex max-w-full flex-wrap items-center gap-2">
                         <label for="{{ $uid }}-input-{{ $i }}" class="font-serif text-ink">{{ $part['label'] }} =</label>
-                        <input id="{{ $uid }}-input-{{ $i }}" type="text" inputmode="{{ $exercise->inputMode($part['type'] ?? 'numeric') }}" autocomplete="off" spellcheck="false"
+                        <input aria-describedby="{{ $uid }}-prompt{{ ! empty($part['unit']) ? ' '.$uid.'-unit-'.$i : '' }}" id="{{ $uid }}-input-{{ $i }}" type="text" inputmode="{{ $exercise->inputMode($part['type'] ?? 'numeric') }}" autocomplete="off" spellcheck="false"
                                class="input {{ $exercise->inputWidth($part['type'] ?? 'numeric') === 'w-56' ? 'w-44' : 'w-28' }} font-sans tabular-nums" placeholder="{{ $exercise->placeholder($part['type'] ?? 'numeric') }}"
                                x-model="answer[@js($part['label'])]" @focus="start()" @input="edited()" :disabled="isCorrect"
                                :class="{ 'border-success bg-success-soft': isCorrect, 'border-danger': status === 'incorrect' }">
                         @if (! empty($part['unit']))
-                            <span class="text-sm text-muted">{{ $part['unit'] }}</span>
+                            <span id="{{ $uid }}-unit-{{ $i }}" class="text-sm text-muted">{{ $part['unit'] }}</span>
                         @endif
                     </div>
                 @endforeach
@@ -81,14 +83,14 @@
                 <label for="{{ $uid }}-input" class="sr-only">Jouw antwoord</label>
                 <div class="flex max-w-full flex-wrap items-center gap-2">
                     @if ($exercise->unit === '€')
-                        <span class="text-muted">€</span>
+                        <span id="{{ $uid }}-unit" class="text-muted">€</span>
                     @endif
-                    <input id="{{ $uid }}-input" type="text" inputmode="{{ $exercise->inputMode() }}" autocomplete="off" spellcheck="false"
+                    <input aria-describedby="{{ $uid }}-prompt{{ ! empty($exercise->unit) ? ' '.$uid.'-unit' : '' }}" id="{{ $uid }}-input" type="text" inputmode="{{ $exercise->inputMode() }}" autocomplete="off" spellcheck="false"
                            class="input {{ $exercise->inputWidth() }} font-sans tabular-nums" placeholder="{{ $exercise->placeholder() }}"
                            x-model="answer" @focus="start()" @input="edited()" :disabled="isCorrect"
                            :class="{ 'border-success bg-success-soft': isCorrect, 'border-danger': status === 'incorrect' }">
                     @if ($exercise->unit && $exercise->unit !== '€')
-                        <span class="text-sm text-muted">{{ $exercise->unit }}</span>
+                        <span id="{{ $uid }}-unit" class="text-sm text-muted">{{ $exercise->unit }}</span>
                     @endif
                 </div>
             @endif
@@ -143,6 +145,9 @@
         @if (count($exercise->solution) > 0)
             <div class="solution" x-cloak x-show="solutionShown" x-transition.opacity>
                 <p class="mb-2 text-xs font-semibold tracking-wide text-muted uppercase">{{ $exercise->type === 'text' ? 'Modelantwoord' : 'Uitgewerkte oplossing' }}</p>
+                @if ($exercise->type === 'term')
+                    <p class="mb-2 font-medium">{{ $exercise->answer }}</p>
+                @endif
                 <ol>
                     @foreach ($exercise->solution as $step)
                         <li>{!! $markdown->inline($step) !!}</li>

@@ -67,7 +67,10 @@ test('Concept blijft bewaard, lege vragen geven een waarschuwing en dubbele inze
     await expect(field).toHaveValue('12');
     await expect(page.getByRole('status').filter({hasText:'teruggezet'})).toBeVisible();
     await page.getByText('Toets inleveren').click();
-    await page.getByText('Terug naar de toets').click();
+    const warning = page.getByRole('dialog', { name: 'Nog niet alles beantwoord' });
+    await expect(warning).toHaveAccessibleDescription(/geen antwoord gegeven bij vragen .*tellen als fout/);
+    await expect(warning.getByRole('button', { name: 'Terug naar de toets' })).toBeFocused();
+    await page.keyboard.press('Enter');
     await expect(page.locator('dialog')).not.toBeVisible();
     await page.getByText('Toets inleveren').click();
     await page.getByText('Toch inleveren').click();
@@ -94,9 +97,17 @@ test('Na een goed antwoord krijgt de feedback focus en kun je de les hervatten',
 test('De drie proefmodules en een hersteld concept met een volgordevraag', async ({page, context}) => {
     await page.goto('/kennis/biologie/cursus/de-cel/toets');
     await expect(page.locator('#q-01-T16')).toHaveAttribute('inputmode', 'decimal');
+    await expect(page.locator('#q-01-T16')).toHaveAccessibleDescription(/nm$/);
     const subsidy = '/kennis/economie/cursus/het-nederlandse-subsidielandschap';
     await page.goto(subsidy + '/les/wie-verstrekt-wat');
     const input = page.locator('section[id^="ex-04-013-"] input[type=text]');
+    await expect(input).toHaveAccessibleDescription(/Hoe heet het Europese kaderprogramma/);
+    await input.fill('Onbekend programma');
+    await input.press('Enter');
+    const card = page.locator('section[id^="ex-04-013-"]');
+    await expect(card.locator('.feedback-incorrect')).toBeVisible();
+    await card.getByRole('button', { name: 'Toon oplossing' }).click();
+    await expect(card.locator('.solution').getByText('Horizon Europe', {exact:true})).toBeVisible();
     await input.fill('Horizon Europa');
     await input.press('Enter');
     await expect(page.locator('.feedback-correct')).toBeFocused();
@@ -104,6 +115,8 @@ test('De drie proefmodules en een hersteld concept met een volgordevraag', async
     await expect(page.locator('#q-04-T11')).toBeVisible();
 
     await page.goto('/kennis/geschiedenis/cursus/de-griekse-wereld/toets');
+    await expect(page.locator('#q-06-T16')).toHaveAccessibleDescription(/zelfstandige gemeenschap/);
+    await expect(page.locator('fieldset').first()).toHaveAccessibleDescription(/.+/);
     await page.locator('#q-06-T16').fill('polis');
     const order = page.locator('[data-order]').first();
     const first = order.locator('.order-text').first();

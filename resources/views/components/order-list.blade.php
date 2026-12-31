@@ -3,7 +3,7 @@
 
 {{-- Ordenen: items verschuiven met knoppen (werkt met toetsenbord en op een telefoon).
      Verwacht in de omliggende Alpine-scope: answer (array), move(i, stap), isCorrect en status. --}}
-<ol class="order-list w-full" id="{{ $uid }}-order" aria-label="Zet de items in de goede volgorde"
+<ol aria-describedby="{{ $uid }}-prompt" class="order-list w-full" id="{{ $uid }}-order" aria-label="Zet de items in de goede volgorde"
     x-data="{ html: @js(collect($items)->mapWithKeys(fn ($item) => [$item => $markdown->inline($item)])) }">
     <template x-for="(item, i) in answer" :key="item">
         <li class="order-item" :class="{ 'order-correct': isCorrect, 'order-wrong': status === 'incorrect' }">
