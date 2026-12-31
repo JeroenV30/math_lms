@@ -3,24 +3,21 @@
   "intro": "10 vragen. Je hebt 70% nodig om de module af te ronden, 85% voor 'beheerst'.",
   "questions": [
     {
-      "id": "02-T01",
-      "type": "choice",
+      "id": "02-T11",
+      "type": "term",
       "mode": "guided",
       "difficulty": 1,
-      "question": "Welk woord uit de definitie van S&O maakt dat 'nieuw voor de markt' niet genoeg is?",
-      "choices": [
-        "Technisch nieuw",
-        "Fysiek",
-        "Systematisch",
-        "Lidstaat"
-      ],
-      "answer": "Technisch nieuw",
+      "question": "Welke twee woorden uit de definitie van S&O drukken uit dat vernieuwing voor de markt alleen onvoldoende is?",
+      "answer": "technisch nieuw",
       "hints": [],
       "solution": [
         "Het gaat om technische nieuwheid, niet om marktnieuwheid."
       ],
       "topics": [
         "rd-definition"
+      ],
+      "accept": [
+        "technische nieuwheid"
       ]
     },
     {
@@ -45,24 +42,22 @@
       ]
     },
     {
-      "id": "02-T03",
-      "type": "choice",
+      "id": "02-T12",
+      "type": "term",
       "mode": "guided",
       "difficulty": 2,
-      "question": "Wanneer eindigt een ontwikkelingsproject volgens de WBSO?",
-      "choices": [
-        "Zodra het werkingsprincipe is aangetoond",
-        "Zodra het product wordt verkocht",
-        "Zodra de productie op volle toeren draait",
-        "Na twaalf maanden"
-      ],
-      "answer": "Zodra het werkingsprincipe is aangetoond",
+      "question": "Wat moet bij een WBSO-ontwikkelingsproject zijn aangetoond om het technische ontwikkeltraject af te sluiten? Geef de vakterm.",
+      "answer": "werkingsprincipe",
       "hints": [],
       "solution": [
-        "Daarna is het geen S&O meer."
+        "Zodra het werkingsprincipe is aangetoond, is de technische onzekerheid uit deze ontwikkelvraag weggenomen."
       ],
       "topics": [
         "technical-development"
+      ],
+      "accept": [
+        "technische werkingsprincipe",
+        "technisch werkingsprincipe"
       ]
     },
     {
@@ -171,18 +166,12 @@
       ]
     },
     {
-      "id": "02-T09",
-      "type": "choice",
+      "id": "02-T13",
+      "type": "numeric",
       "mode": "guided",
       "difficulty": 4,
       "question": "Een ontwikkelaar werkt een maand 160 uur. Hij besteedt 100 uur aan een technisch knelpunt in een bestaand systeem dat hij zelf oplost, 40 uur aan het bouwen van schermen met bekende technieken en 20 uur aan onderhoud. Hoeveel uur kan hoogstens als S&O worden opgevoerd?",
-      "choices": [
-        "100 uur",
-        "160 uur",
-        "140 uur",
-        "60 uur"
-      ],
-      "answer": "100 uur",
+      "answer": 100,
       "hints": [],
       "solution": [
         "Alleen de uren voor het technische knelpunt tellen.",
@@ -190,39 +179,21 @@
       ],
       "topics": [
         "technical-development"
-      ],
-      "feedback": [
-        {
-          "answer": "160 uur",
-          "message": "Je telt alle uren. Bouwwerk met bekende technieken en onderhoud tellen niet mee."
-        }
       ]
     },
     {
-      "id": "02-T10",
-      "type": "choice",
+      "id": "02-T14",
+      "type": "numeric",
       "mode": "guided",
       "difficulty": 4,
       "question": "Een bedrijf bouwt een prototype (500 uur) dat het na het aantonen van het principe sloopt, en daarna een eerste machine (900 uur) die het aan een klant verkoopt. Hoeveel uur is hoogstens S&O?",
-      "choices": [
-        "500 uur",
-        "1.400 uur",
-        "900 uur",
-        "0 uur"
-      ],
-      "answer": "500 uur",
+      "answer": 500,
       "hints": [],
       "solution": [
         "Het prototype heeft geen gebruikerswaarde, de verkochte machine wel."
       ],
       "topics": [
         "technical-development"
-      ],
-      "feedback": [
-        {
-          "answer": "1.400 uur",
-          "message": "De verkochte machine heeft gebruikerswaarde. Die uren tellen niet mee."
-        }
       ]
     }
   ]

@@ -12,7 +12,7 @@ Een waterbedrijf bouwt een zuiveringsinstallatie. Er zijn drie scenario's. In he
 De les van dit voorbeeld: dezelfde klant, hetzelfde eindproduct, en toch drie verschillende uitkomsten. Wat telt is niet het product maar welk deel van het werk een technisch knelpunt oplost.
 :::
 
-{{ exercises: 02-001, 02-002, 02-003 }}
+{{ exercises: 02-012, 02-002, 02-003 }}
 
 ## Waar de S&O ophoudt: prototype en werkingsprincipe
 
