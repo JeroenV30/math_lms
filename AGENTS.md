@@ -23,9 +23,11 @@ Dit bestand is de enige bron met projectinstructies; `CLAUDE.md` importeert het.
   vragen, dubbele begrippen/leerdoelen/verwijzingen in een module.json en letterlijk herhaalde alinea's.
   Toetsvragen moeten los leesbaar zijn (geen "Dezelfde …", "hierboven", "vorige vraag"; `Exercise::leansOnLesson`).
   Dezelfde controles (plus JS- en Python-tests) draaien in GitHub Actions bij elke push (`.github/workflows/ci.yml`).
-- Antwoordtypen: numeric, decimal, fraction, expression, coordinate, interval, multiple, text, choice, order (zie docs/CONTENT_GUIDE.md §4). Checkers in app/Services/AnswerCheckers, geregistreerd in AnswerCheckerFactory.
+- Antwoordtypen: numeric, decimal, fraction, expression, coordinate, interval, multiple, text, term, choice, order (zie docs/CONTENT_GUIDE.md §4). Checkers in app/Services/AnswerCheckers, geregistreerd in AnswerCheckerFactory.
 - Keuzevragen: de app schudt de alternatieven (`Exercise::shuffledChoices`), dus verwijs in uitleg nooit naar "de eerste optie". Het goede
   antwoord mag niet steeds het langste zijn: `python scripts/choice_balance.py report <domein>` (hooguit 40% per module; werkwijze in `docs/KEUZEVRAGEN_BRIEF.md`).
+- Gebruik voor toetsen 60% meerkeuze als streefwaarde, met inhoudelijke uitzonderingen volgens `docs/TOETSVRAGEN_BRIEF.md`. Controleer met `python scripts/choice_balance.py share <domein>`.
+- Na wijzigingen in de interface draai je `npm run build` en `npm run test:browser` met Chromium. Alleen de hoofdsessie voert de browsertests uit.
 - Een nieuwe databasemigratie wordt bij `start.bat` automatisch uitgevoerd; anders `php artisan migrate`.
 - Widgets: Alpine-componenten in `resources/js/visualisations/`, views in `resources/views/widgets/`. Binnen `<svg>` geen `<template x-for>` gebruiken (werkt niet); genereer de SVG-inhoud als string met `x-html`, en bind `viewBox` als `:view-box.camel`.
 - Regels voor beheersing, toetsdrempels en herhaling staan in `config/course.php`.

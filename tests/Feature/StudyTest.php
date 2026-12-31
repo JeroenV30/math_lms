@@ -158,6 +158,24 @@ class StudyTest extends TestCase
             ->assertViewHas('results', fn ($r) => $r->currentPage() === $r->lastPage() && $r->count() > 0);
     }
 
+    public function test_pilot_terms_work_in_lessons_and_quizzes_and_old_answers_stay_readable(): void
+    {
+        $this->postJson('/kennis/economie/oefening/04-013/controleer', ['answer' => 'horizon europa'])->assertJson(['correct' => true]);
+        $url = '/kennis/geschiedenis/cursus/de-griekse-wereld/toets';
+        $selection = $this->get($url)->viewData('questions');
+        $this->post($url, ['answers' => []])->assertSessionHasErrors('revision');
+        $this->assertDatabaseCount('quiz_attempts', 0);
+        $this->submitQuiz($url, ['answers' => ['06-T16' => 'De POLIS', '06-T02' => $selection['06-T02']->shuffledItems()]])->assertRedirect();
+        $attempt = QuizAttempt::sole();
+        $this->assertSame(1, $attempt->correct);
+        $this->assertSame(7, $attempt->score);
+        $this->assertDatabaseMissing('exercise_attempts', ['exercise_id' => '06-T02']);
+        $this->get($url.'/'.$attempt->id)->assertOk()->assertSee('polis')->assertSee('niet beantwoord');
+        $old = QuizAttempt::create(['course' => 'geschiedenis', 'module_id' => 6, 'score' => 0, 'correct' => 0, 'total' => 1,
+            'answers' => [['id' => '06-T01', 'answer' => 'Een soort wet', 'correct' => false]]]);
+        $this->get($url.'/'.$old->id)->assertOk()->assertSee('Wat was een polis?')->assertSee('Een soort wet')->assertDontSee('niet beantwoord');
+    }
+
     public function test_every_module_has_enough_independent_questions_for_a_fresh_retake(): void
     {
         $courses = app(CourseRegistry::class);
@@ -168,6 +186,10 @@ class StudyTest extends TestCase
                     QuizAttempt::create(['module_id' => $module->id, 'score' => 0, 'correct' => 0, 'total' => $initial->count(),
                         'answers' => $initial->map(fn ($q) => ['id' => $q->id])->values()->all()]);
                     $retake = app(QuizService::class)->questions($module);
+                    $eligible = $content->exercises($module)->reject(fn ($e) => $e->type === 'text' || $e->leansOnLesson());
+                    $other = $eligible->reject(fn ($e) => $e->isChoice())->count();
+                    $target = (int) floor($initial->count() * .6);
+                    $this->assertLessThanOrEqual(max($target, $initial->count() - $other), $retake->where('type', 'choice')->count(), $id.' '.$module->slug);
                     $this->assertCount($initial->count(), $retake);
                     $this->assertEmpty($initial->keys()->intersect($retake->keys()), $id.' '.$module->slug);
                 }

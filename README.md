@@ -15,9 +15,9 @@ Gebouwd volgens `build_plan.docx`.
 
 ## Mijn Leerhuis
 
-Ga via de startpagina of het menu naar **Mijn Leerhuis** (`/mijn-leerhuis`). Je ziet de voortgang van je zichtbare cursussen en kiest een programma van 15, 30 of 60 minuten. De tijd per onderdeel is een schatting. Het programma combineert openstaande fouten, geplande herhaling en verder lezen. Stel in **Instellingen** desgewenst een weekdoel in. Iedere nieuw afgeronde les telt één keer, vanaf maandag.
+Na je eerste leeractiviteit kies je op de startpagina een programma van 15, 30 of 60 minuten. **Mijn Leerhuis** (`/mijn-leerhuis`) toont je zichtbare cursussen, fouten, herhalingen en bewaarde lessen. De tijd per onderdeel is een schatting. Het programma combineert openstaande fouten, geplande herhaling en verder lezen. Stel in **Instellingen** desgewenst een weekdoel in. Iedere nieuw afgeronde les telt één keer, vanaf maandag.
 
-- **Verder leren** opent je laatst bezochte ongelezen les, de eerstvolgende ongelezen les of de toets.
+- **Verder leren** opent je laatst bezochte ongelezen les, de eerstvolgende ongelezen les of de toets. Een bezoek telt na 20 zichtbare seconden, bij een ingeleverde oefening of bij het afronden van de les.
 - **Fouten oefenen** staat ook onder Oefenen en bij de toetsuitslag. Bekijk je vorige poging, filter op onderwerp of lees de bijbehorende les terug. Zodra je de vraag goed beantwoordt, verdwijnt ze bij het vernieuwen uit de lijst. Je oorspronkelijke toetsscore blijft staan.
 - Open **Notitie en bladwijzer** onder een lestitel en kies **Opslaan**. Via `/mijn-leerhuis/bewaard` kun je je teksten en bladwijzers terugvinden. Alles staat lokaal in dezelfde leeromgeving. Iedereen met toegang tot dit profiel kan de notities lezen.
 - Zoek via `/zoeken` in alle zichtbare cursussen of binnen een domein. Filter op domein en soort resultaat en blader per twintig treffers door de lijst.
@@ -135,7 +135,7 @@ ExerciseService ──► AnswerCheckerFactory ──► tien antwoordtypen, inc
        └──► ProgressService (module_progress: afgerond ≥ 70%, beheerst ≥ 85%)
                     │
                     ▼
-             ReviewService (60% zwak · 25% normaal · 15% oude stof)
+             ReviewService (maximaal drie vragen per gepland onderwerp en tien per sessie)
 ```
 
 Instelbare regels (drempels, beheersingspunten, herhalingsintervallen en -groei) staan in
@@ -145,6 +145,26 @@ Herhaling: elk onderwerp heeft een ondergrens voor het interval die uit de
 beheersing volgt (4 uur tot 30 dagen). Gaat een herhaling op tijd en zonder hulp
 goed, dan verdubbelt het interval (tot 180 dagen); een fout antwoord zet het
 terug. Eerder oefenen schuift de herhaling op, maar laat het interval niet groeien.
+
+## Toetsen en voortgang
+
+Elke gelezen les en elke gehaalde toets tellen één keer voor de voortgang van de cursus.
+Tijdens een toets bewaart je browser een concept op dit adres. Bij een verlopen sessie
+kun je de toets opnieuw openen. Na inleveren vervalt alleen het bijbehorende concept.
+Een verlopen toetsversie levert geen tweede poging op.
+
+Een overgeslagen vraag telt mee in het totaal van de toets en levert geen punten op.
+Alleen ingevulde antwoorden tellen voor fouten en beheersing. De verandering per onderwerp
+is begrensd op 20 punten per toets. Een herkansing gebruikt nieuwe vragen en streeft naar
+maximaal 60% meerkeuze voor zover er geschikte vragen zijn.
+
+### Oude bezoeken
+
+Met `php artisan progress:prune-visits` bekijk je aantallen losse bezoeken.
+De opdracht verandert standaard niets. Ook een onafgeronde leessessie kan een los bezoek
+zijn. Maak vooraf een back-up. Controleer de selectie met `--before=JJJJ-MM-DD` met de
+datum van ingebruikname als grens. Alleen met die datum én `--force` worden de geselecteerde
+bezoeken zonder gelezen lessen, notities, opgaven of toetsen verwijderd.
 
 ## Back-up
 
@@ -182,7 +202,14 @@ GitHub Actions draait bij elke push alle onderstaande controles
 php artisan content:validate
 php artisan test
 node scripts/check-katex.mjs
+npm run build
+npx playwright install chromium
+npm run test:browser
 ```
+
+De browsertests gebruiken poort 8123 en een eigen database onder
+`storage/framework/testing/`. Ze controleren ook toetsenbordbediening en voeren
+axe uit in beide thema’s. Controle met een schermlezer blijft apart nodig.
 
 Voor de interactieve visualisaties (PowerShell):
 
