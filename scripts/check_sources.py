@@ -4,9 +4,11 @@ import collections
 import concurrent.futures
 import http.client
 import ipaddress
+import json
 import re
 import socket
 import time
+from datetime import date
 from pathlib import Path
 from urllib import error, parse, request
 
@@ -39,11 +41,14 @@ class PublicRedirects(request.HTTPRedirectHandler):
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
-def check(url):
+def check(url, *, revalidate=False):
     try:
         public_url(url)
         opener = request.build_opener(PublicRedirects())
-        req = request.Request(url, headers={'User-Agent': 'HetLeerhuis-LinkCheck/1.0'})
+        headers = {'User-Agent': 'HetLeerhuis-LinkCheck/1.0'}
+        if revalidate:
+            headers['Cache-Control'] = 'no-cache'
+        req = request.Request(url, headers=headers)
         with opener.open(req, timeout=12) as result:
             if parse.urlsplit(url).path.lower().endswith('.pdf') and result.headers.get_content_type() == 'text/html':
                 return 'PDF opent als webpagina'
@@ -73,11 +78,51 @@ def check_host(urls):
     return findings
 
 
+def recheck_missing(results):
+    # Wacht tot de overige hosts klaar zijn. Respecteer ook latere limietmeldingen.
+    limited = {parse.urlsplit(url).hostname for url, status in results.items() if status == 'HTTP 429'}
+    if 'HTTP 404' in results.values():
+        time.sleep(10)
+    for url, status in results.items():
+        if status != 'HTTP 404':
+            continue
+        host = parse.urlsplit(url).hostname
+        if host in limited:
+            results[url] = 'HTTP 404 (hercontrole overgeslagen na HTTP 429)'
+            continue
+        time.sleep(0.75)
+        results[url] = check(url, revalidate=True)
+        if results[url] == 'HTTP 429':
+            limited.add(host)
+
+
+def write_report(path, links, results, verified, today):
+    missing, uncertain = [], []
+    for url, locations in links.items():
+        status = results.get(url, 'Niet getest na HTTP 429')
+        if status == 'OK':
+            continue
+        category = missing if status in ('HTTP 404', 'HTTP 410') else uncertain
+        if status == 'HTTP 404' and url in verified:
+            checked = date.fromisoformat(verified[url])
+            if 0 <= (today - checked).days < 90:
+                category = uncertain
+                status = f'HTTP 404 (extern bevestigd op {checked})'
+                print(f'Waarschuwing: {status}  {url}')
+        category.append(f'{status}  {url}\n    ' + '\n    '.join(locations))
+
+    summary = f'{len(links)} links, {len(missing)} herhaaldelijk niet gevonden, {len(uncertain)} nader te controleren.'
+    print(summary)
+    path.write_text('\n'.join([summary, '\nNiet gevonden', *missing, '\nHandmatig controleren', *uncertain, '']), encoding='utf-8')
+    return int(bool(missing))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--list', action='store_true', help='Tel de links zonder internetverzoeken')
     parser.add_argument('--domain', choices=sorted(p.name for p in (ROOT / 'content/domains').iterdir() if p.is_dir()))
     parser.add_argument('--report', type=Path, default=Path('broncontrole.txt'))
+    parser.add_argument('--verified', type=Path, help='JSON met elders gecontroleerde URL’s en controledatums')
     args = parser.parse_args()
     links = sources(ROOT / 'content/domains' / (args.domain or ''))
     groups = collections.defaultdict(list)
@@ -87,22 +132,13 @@ def main():
     if args.list:
         return 0
 
+    verified = json.loads(args.verified.read_text(encoding='utf-8')) if args.verified else {}
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         results = {}
         for group in pool.map(check_host, sorted(groups.values(), key=len, reverse=True)):
             results.update(group)
-    missing, uncertain = [], []
-    for url, locations in links.items():
-        status = results.get(url, 'Niet getest na HTTP 429')
-        if status == 'OK':
-            continue
-        category = missing if status in ('HTTP 404', 'HTTP 410') else uncertain
-        category.append(f'{status}  {url}\n    ' + '\n    '.join(locations))
-
-    summary = f'{len(links)} links, {len(missing)} tweemaal niet gevonden, {len(uncertain)} nader te controleren.'
-    print(summary)
-    args.report.write_text('\n'.join([summary, '\nNiet gevonden', *missing, '\nHandmatig controleren', *uncertain, '']), encoding='utf-8')
-    return int(bool(missing))
+    recheck_missing(results)
+    return write_report(args.report, links, results, verified, date.today())
 
 
 if __name__ == '__main__':

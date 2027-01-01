@@ -23,10 +23,12 @@ jobs:
         with:
           python-version: '3.12'
       - name: Controleer de bronnen
-        run: python scripts/check_sources.py
+        run: python scripts/check_sources.py --verified scripts/verified_sources.json
       - name: Samenvatting
         if: always() && hashFiles('broncontrole.txt') != ''
-        run: head -n 1 broncontrole.txt >> "$GITHUB_STEP_SUMMARY"
+        run: |
+          head -n 1 broncontrole.txt >> "$GITHUB_STEP_SUMMARY"
+          awk '/^HTTP 404 \(extern bevestigd op / {print "- Waarschuwing: " $0}' broncontrole.txt >> "$GITHUB_STEP_SUMMARY"
       - name: Bewaar rapport met bestandsnamen en regelnummers
         if: always()
         uses: actions/upload-artifact@v4

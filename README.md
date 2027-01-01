@@ -179,7 +179,9 @@ Back-ups vanaf versie 2 bevatten ook de notities en bladwijzers. Terugzetten van
 
 ## Broncontrole
 
-GitHub Actions draait **Broncontrole** op de eerste dag van de maand. Je kunt deze workflow ook handmatig starten. Het rapport `broncontrole.txt` vermeldt de lesbestanden en regelnummers. De workflow meldt een fout na twee antwoorden met HTTP 404 of 410 voor dezelfde link. Andere gevallen zoals tijdelijke uitval, toegangsbeperkingen en een pdf die als webpagina opent vragen om handmatige controle. De controle beoordeelt bereikbaarheid en wijzigt geen lesstof.
+GitHub Actions draait **Broncontrole** op de eerste dag van de maand. Je kunt deze workflow ook handmatig starten. Het rapport `broncontrole.txt` vermeldt de lesbestanden en regelnummers. De controle probeert een HTTP 404 of 410 na twee seconden opnieuw. Bij een aanhoudende 404 volgt na de volledige scan nog een poging met `Cache-Control: no-cache`. Na een HTTP 429 stoppen alle verzoeken aan die host. Tijdelijke uitval, toegangsbeperkingen en een pdf die als webpagina opent vragen om handmatige controle. De controle wijzigt geen lesstof.
+
+Een herhaalde HTTP 404 of 410 laat de workflow mislukken. Soms geeft alleen GitHub een 404. Controleer dan buiten GitHub of de pagina bereikbaar is en de juiste inhoud toont. Leg pas daarna de exacte URL zonder fragment en de controledatum vast in `scripts/verified_sources.json`. Met `--verified scripts/verified_sources.json` blijft de workflow die URL testen en verschijnt een 404 gedurende 90 dagen als waarschuwing in de samenvatting en het rapport. Daarna telt de fout automatisch weer mee. Een 410 blijft een fout. Lokaal geldt standaard geen uitzondering.
 
 Lokaal tel je met `python scripts/check_sources.py --list` de unieke externe links in de Markdown-lessen. Gebruik bijvoorbeeld `python scripts/check_sources.py --domain kleuren` voor een kleine controle of laat de domeinkeuze weg voor alle cursussen.
 
